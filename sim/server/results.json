@@ -36,16 +36,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "4ad35ffe4e40e5a3"
+  "server/todo.py": "2fc0050918cde1d3"
  },
  "seen": {
   "first start, seconds": [
    true,
-   10.9
+   11.4
   ],
   "all signals reach the screens, seconds": [
    true,
-   14.7
+   2.5
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -73,7 +73,7 @@
   ],
   "leak: on the screens, seconds": [
    true,
-   0.5
+   1.5
   ],
   "smoke: red line with the card, seconds": [
    true,
@@ -88,8 +88,7 @@
    [
     "emergency",
     "leak",
-    "mode",
-    "water"
+    "mode"
    ]
   ],
   "and Home Assistant has shown its sign of life": [
@@ -98,17 +97,17 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   2.5
+   12.5
   ],
   "they arrive, danger included": [
    true,
    [
+    "The following integrations and platforms could not be set up",
     "Login attempt or request with invalid authentication from lo",
     "The house stays in HOME. The knob is on HOME; the screens ca",
     "**SMOKE. Everyone out now** Follow the card. Go back in only",
     "ALARM in the house: smoke, gas, carbon monoxide, bad air or ",
     "Leak found. Water is shut off. 2 times.",
-    "Do not drink from the taps. Use the sealed bottles. 2 times.",
     "Mode changed."
    ]
   ],
@@ -146,7 +145,7 @@
    true,
    [
     "Gusts up to 12 mph (5.4 m/s), typed in, just now",
-    "Strongest wind on the roof in the 2 minutes watched: 5 mph (2.2 m/s)",
+    "Strongest wind on the roof in the 1 minutes watched: 5 mph (2.2 m/s)",
     "Limit for tonight's gusts 18 mph (8.0 m/s): six straps set, ground firm and dry",
     "Low of 11.1 \u00b0C (52 \u00b0F), typed in, just now",
     "Outside now: 12 \u00b0C (53.6 \u00b0F)"
@@ -159,7 +158,7 @@
     [
      "Gusts up to 12 mph (5.4 m/s), typed in, just now",
      "Gusts up to 7 mph (3.1 m/s), from the weather service, just now",
-     "Strongest wind on the roof in the 2 minutes watched: 5 mph (2.2 m/s)",
+     "Strongest wind on the roof in the 1 minutes watched: 5 mph (2.2 m/s)",
      "Limit for tonight's gusts 18 mph (8.0 m/s): six straps set, ground firm and dry",
      "Low of 11.1 \u00b0C (52 \u00b0F), typed in, just now",
      "Low of -20 \u00b0C (-4 \u00b0F), from the weather service, just now",
@@ -177,7 +176,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   40.1
+   39.4
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -190,7 +189,7 @@
   "towing, all settled, weighed, ticked: no reason found, seconds": [
    true,
    [
-    1.5,
+    1.0,
     [
      "At most 55 mph. Bends at most 40 mph, and always at least 10 mph less than the yellow sign says; without a sign, at least 10 mph under the legal limit, tight ones slower still. Street corners at most 10 mph.",
      "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."
@@ -198,7 +197,7 @@
     "[]",
     [
      [],
-     40795.0
+     40460.0
     ]
    ]
   ],
@@ -220,11 +219,11 @@
   ],
   "server hangs: the open screen is covered, seconds": [
    true,
-   "7.2"
+   "7.1"
   ],
   "server goes on: uncovered, seconds": [
    true,
-   "4.9"
+   "5.1"
   ],
   "server killed: covered, seconds": [
    true,
@@ -232,15 +231,15 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.3"
+   "2.6"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.26
+   0.17
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
-   166
+   167
   ],
   "the screens say unknown, not the last value": [
    true,
@@ -252,7 +251,7 @@
   ],
   "cable pulled: the screens call themselves blind, seconds": [
    true,
-   30.4
+   30.3
   ],
   "cable back, seconds": [
    true,
@@ -261,7 +260,7 @@
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    19.4,
+    18.1,
     "ha"
    ]
   ],
@@ -271,7 +270,7 @@
   ],
   "backup while running, tried at once": [
    true,
-   "backup: 84 files, tried, 2.1 MB"
+   "backup: 83 files, tried, 2.0 MB"
   ],
   "one changed bit is noticed": [
    true,
@@ -284,8 +283,8 @@
   "restored: history is there, rows before and after": [
    true,
    [
-    3013,
-    3122
+    3051,
+    3160
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -297,7 +296,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1550"
+   "0 of 1529"
   ]
  }
 }
