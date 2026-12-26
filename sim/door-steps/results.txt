@@ -53,7 +53,7 @@ FRAME AND HOLDERS: stress, yield, factor, asked
   holder arm 12 x 72 under the front jaw, pressed, a third person on the plate's edge: 183 of 345, 1.88 times, 1.5 asked
   holder arm's inner end, 2 kN at the plate's inner edge: 19 of 345, 18.07 times, 1.5 asked
   jaw's upper lip, lifted by the rear crossbar: 202 of 500, 2.48 times, 1.5 asked
-  jaw's upper lip with a sling gone, lift from flight3d.py: 210 of 500, 2.38 times, 1.5 asked
+  jaw's upper lip with a sling gone, lift from flight3d.py: 228 of 500, 2.19 times, 1.5 asked
   latch, 1 kN outward on one, lever 25: 78 of 345, 4.42 times, 1.5 asked
   wheel axle, one wheel takes all of a side and is dragged sideways: 247 of 450, 1.82 times, 1.5 asked
   axle pressing in its boss: 56 of 105, 1.88 times, 1.5 asked

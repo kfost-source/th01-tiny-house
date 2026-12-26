@@ -28,7 +28,7 @@ C was looked at closely: [MORryde StepAbove](https://www.rvupgradestore.com/MORr
 - **Foot:** two panels of 13 at the lowest tread, outside the links, pinned to the heads of its pivots, each on **two nylon wheels of 80 x 24 that roll outward.** The wheels sit on the panel's inner face, right under the links and pivots, so the weight goes straight up. Two captive screws hold a panel. The four lowest pivots are of a harder stainless steel (860 yield, ASSUMED). Board: 1.2 m along the flight, 0.8 across, 60 past the wheels on each side. If a wheel sticks, the panel's smooth lower edge slides.
 - **Handrail** on treads 1 and 3. A steel knee, tube 38 x 38 x 3 in a plastic sleeve, stands upright in the socket and past the links, steps outward 221 to 259 above the tread and goes on 220 deep into the hollow glass-fibre post of 50, glued in. Two steel bands, 60 high and 4 thick, sit tight round the post, at its foot and round the knee's upper end, so the tube is kept from splitting. The rail's tube turns in clamp rings on the posts, so it swings with the links. It stands 410 off the flight's middle at the rear door, 530 at the front one. **That leaves a gap of 80 or 200 between tread and post foot,** a point for the trial with small children in mind. Flights are the same at both doors, knees differ.
 - **Socket** of 50 outside, in an aluminium cage between the two crossbars: front cheek 12, rear cheek 22 thick, a plate of 10 round the socket's mouth, a collar at its lower end. The grating has a framed opening of 50 x 50 for the knee. Two sockets a flight, on the side away from the door's hinge; so each flight is made left-handed or right-handed.
-- **Cage's bolts:** four of 16, stainless of class 109, level through the crossbars at half height, 20 and 249 from the flight's middle. Low round heads on washer plates 24 x 38, whose tab bends up as the lock; thread in steel inserts in the cage, greased, thread glue forbidden. **28 Nm gives 10.9 to 15.9 kN of pull (friction ASSUMED). That keeps the joint shut, and each bolt is thick enough to hold when it has come loose.** Tightened again after a day and a week, looked at at every hanging. The front cheek lies flat on its crossbar, so nothing stands in the socket's way; the rear cheek reaches its crossbar over welded blocks of 28 x 38 x 24. The outer bolts pass through the pivots' plugs, the inner ones through a glued aluminium filler. The two slings lie between the bolts, at 177 and 215.
+- **Cage's bolts:** four of 16, stainless of class 109, level through the crossbars at half height, 20 and 249 from the flight's middle. Hexagon heads on washer plates 24 x 38, whose tab bends up against a flat of the head as the lock; thread in steel inserts in the cage, greased, thread glue forbidden. **28 Nm gives 10.9 to 15.9 kN of pull (friction ASSUMED). That keeps the joint shut, and each bolt is thick enough to hold when it has come loose.** Tightened again after a day and a week, looked at at every hanging. The front cheek lies flat on its crossbar, so nothing stands in the socket's way; the rear cheek reaches its crossbar over welded blocks of 28 x 38 x 24. The outer bolts pass through the pivots' plugs, the inner ones through a glued aluminium filler. The two slings lie between the bolts, at 177 and 215.
 
 ## How it hangs on the house
 
@@ -48,7 +48,7 @@ Two people, 2 kN each (1.5 times 300 lb), on the front edges, both 165 to the sa
 
 | Part | Times | Asked |
 | --- | --- | --- |
-| Link, worst case, with twist | 3.0 to breaking | 2.5 |
+| Link, worst case, with twist | 2.7 to breaking | 2.5 |
 | Link at its pivot, pressed | 4.2 to breaking | 2.5 |
 | Crossbars: a person's edge; over the jaw with the sling's pull; at the sling | 4.1; 2.6; 4.8 (aluminium filler inside) to breaking | 2.5 |
 | Handrail post, 890 N sideways; **crossbar with that push and a person on the tread** | 2.9; **2.5** to breaking | 2.5 |
@@ -62,7 +62,7 @@ Two people, 2 kN each (1.5 times 300 lb), on the front edges, both 165 to the sa
 | Post's wall across its fibres above the band (strength 70 MPa ASSUMED), knee pressing near the corners | 2.9 to breaking | 2.5 |
 | **The same if the knee pressed evenly** | **1.2, so the glue has to fill the post solid; pull test first** | 2.5 |
 | One of a side's slings gone: the other sling; the crossbar it hangs on | 1.6 times inside its working load; 3.5 to breaking | 1.0; 2.5 |
-| Rear: guard bar; arm alone; pin under the bar; jaw's lip | 4.8; 1.6; 1.8; 2.4 to yield | 1.5 |
+| Rear: guard bar; arm alone; pin under the bar; jaw's lip | 4.8; 1.6; 1.8; 2.2 to yield | 1.5 |
 | **Front: arm at the sleeve's mouth** | **1.6 to yield** | 1.5 |
 | Front: base plate; rail's web with the new plate; rail's flanges | 2.1; 3.6; 2.0 to yield | 1.5 |
 
@@ -137,18 +137,18 @@ Savings to look at with the first sample: shorter pivots, arm tops in aluminium,
 
 ## Simulated on the computer
 
-Two programs with the same beams, twenty-one cases, the flight's own weight in all: our own frame program (CALCULATED, `flight3d.py`, results in `flight3d.txt`), in which feet only press and slings only pull, and CalculiX (SIMULATED, `ccx_flight.py`, `simulated.txt`). **They agree within about 12% on every bending stress above 20 MPa, save one small one, 17 against 20.** Twist is added in the frame program alone. The table takes the frame program.
+Two programs with the same beams, twenty-three cases, the flight's own weight in all: our own frame program (CALCULATED, `flight3d.py`, results in `flight3d.txt`), in which feet only press and slings only pull, and CalculiX (SIMULATED, `ccx_flight.py`, `simulated.txt`). **They agree within about 12% on every bending stress above 20 MPa, save one small one, 17 against 20.** Twist is added in the frame program alone. The table takes the frame program.
 
 | Times to breaking (glass fibre) or yield (metal) | Hand | Frame program | Asked |
 | --- | --- | --- | --- |
-| Link, two people of 2 kN, lower end in the air | 4.6 | 3.1 | 2.5 |
+| Link, two people of 2 kN on the lowest tread, lower end in the air | 4.4 | 2.8 | 2.5 |
 | Crossbar, push on the rail and people of 1,334 N | 2.5 | 4.2 | 2.5 |
 | **Knee, 890 N on the rail, steep flight** | 1.8 | **1.57** | 1.5 |
 | Post, the same | 3.6 | 2.9 | 2.5 |
 | Pivot, two people and the push | 3.0 | 2.5 | 1.5 |
 | Cage's bolts, 890 N along the flight: least pull given against pull needed | 2.6 | 2.6 | 1.5 |
 | House slides sideways, two people on the steps, wheels dragged: link; pivot | none; 1.9 | 4.2; 1.9 | 2.5; 1.5 |
-| Fault, one of a side's two slings gone, with and without push on the rail: link; crossbar; pivot; cage's cheek | none; 3.5; none; none | 3.0; 3.8; 2.1; **1.55** | 2.5; 2.5; 1.5; 1.5 |
+| Fault, one of a side's two slings gone, with and without push on the rail: link; crossbar; pivot; cage's cheek | none; 3.5; none; none | 2.7; 3.8; 2.1; **1.55** | 2.5; 2.5; 1.5; 1.5 |
 | Fault, one side of the foot over a hole 50 deep: link; crossbar; pivot | none | 3.7; 6.0; 2.4 | 2.5; 2.5; 1.5 |
 
 - **In the two faults every part keeps its everyday factor.**
@@ -160,6 +160,8 @@ Two programs with the same beams, twenty-one cases, the flight's own weight in a
 ## Open
 
 - **The landing plate, 785 over the ground, has no handrail of its own:** the rail starts 320 out from the wall. A grab handle beside each door, or a rail on the plate, is still to be designed; until then hands hold the door frame.
+- **Real parts for the cage's bolts are still to be named:** head, lock and thread insert. The insert drawn here leaves only 1 mm of wall for its two threads. A bolt that turned out by itself would let the rail fall.
+- **Two people squeezed onto the same side of the lowest tread, with the lower end in the air: about 2.4 to breaking, 2.5 asked** (separate reader's sum). With one of them in the middle it is 2.8, and 2.7 with a sling gone too.
 - **Posts with their glued knees** still have to be drawn into the folded packet; 2 to spare in height.
 
 ## Before anybody relies on it
@@ -218,7 +220,7 @@ First look: ten faults. Second look, at the mended design: rail, slings, packet,
 | Rear cheek 1.4 to 1.5 with its twist | Thicker, mended again below |
 | Socket's mouth without a sum, about 0.65 to first yield | Top plate, web and collar, 2.1 |
 | Grating without an opening for the knee | Framed opening 50 x 50 |
-| Insert at the front cheek | Named, 8 long, 1.6 at the highest pull |
+| Insert at the front cheek | 8 long, 1.7 at the highest pull; a real part still to be named |
 | Door leaf 23 to spare instead of 26 | Finer steps in the sum |
 | Second look: sling's front strand would saw on the grating | Notch, framed; its depth mended again below |
 | Second look: disc springs too wide beside the sling | Springs left out, sizes given, tightening again by rule |
@@ -231,12 +233,12 @@ First look: ten faults. Second look, at the mended design: rail, slings, packet,
 | --- | --- |
 | Notch of 72 left 3.4 to the sling, 0.8 stretched; sling's thickness written nowhere | 94 clear, sling 10 at most, a test of the notch itself; rear cheek 28 off the crossbar, so 9 of air there too |
 | Wheel axle counted with half the load: 1.0 to 1.26 to yield | Wheel moved under the link, lever 15 instead of 30; one wheel takes all, table below |
-| Pivot counted with the force at the panel instead of the wheel: 1.30 | Wheel right under it: 2.6 |
+| Pivot counted with the force at the panel instead of the wheel: 1.30 | Wheel right under it: 3.3, with drag 1.9 |
 | Floor of the bolts' pull and grease left open | Greased, 28 Nm; holds when loose too |
 | Cheek's hole for the insert left out | Taken off |
 | Board barely wider than the wheels | Wheels moved in: 60 to spare |
 
-**Seventh reader, on the state with every size set.** Notch, straight load on the foot, front cheek, weights and packet held. Its three main points and the smaller ones are mended here; the same reader looks again below.
+**Seventh reader, on the state with every size set.** Notch, straight load on the foot, front cheek, weights and packet held. Its three main points and the smaller ones are mended here; its second look found the sizes holding and said yes to the design stage; two last points in the final rows.
 
 | Seventh reader | Now |
 | --- | --- |
@@ -246,3 +248,5 @@ First look: ten faults. Second look, at the mended design: rail, slings, packet,
 | Heel right on the notch's frame | 2.7, now the printed figure |
 | Flight's own weight missing in some sums | In the sums of links, slings and foot, and in both programs |
 | Landing plate without a rail | Named as open above |
+| Second look: tab against a round head cannot stop it from turning | Hexagon head, tab against its flat |
+| Second look: both people on the lowest tread in the air, missing | Two cases more, one at the side and one in the middle; worse place named as open |

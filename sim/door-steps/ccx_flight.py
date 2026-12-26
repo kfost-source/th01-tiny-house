@@ -12,7 +12,7 @@ R, C, Q, K = D["rail"], D["rail"]["cage"], D["rail"]["post"], D["link"]
 TWO = lambda *t: [(i, 165, 2000) for i in t]
 # name: angle, loads (tread, place across, N at the front edge), push on the rail's end sideways, fault
 RUNS = {"ground_treads_1_2": (S.LEVEL, TWO(1, 2), 0, ""), "ground_treads_2_3": (S.LEVEL, TWO(2, 3), 0, ""), "air_treads_2_3": (S.STOP, TWO(2, 3), 0, ""),
-        "ground_both_on_the_lowest": (S.LEVEL, TWO(3, 3), 0, ""), "ground_dragged_sideways": (S.LEVEL, TWO(2, 3), 0, "drag"), "ground_dragged_the_other_way": (S.LEVEL, TWO(2, 3), 0, "drag back"),
+        "ground_both_on_the_lowest": (S.LEVEL, TWO(3, 3), 0, ""), "air_both_on_the_lowest": (S.STOP, [(3, 165, 2000), (3, 0, 2000)], 0, ""), "fault_outer_sling_gone_both_on_the_lowest": (S.STOP, [(3, 165, 2000), (3, 0, 2000)], 0, "sling"), "ground_dragged_sideways": (S.LEVEL, TWO(2, 3), 0, "drag"), "ground_dragged_the_other_way": (S.LEVEL, TWO(2, 3), 0, "drag back"),
         "ground_push_out": (S.LEVEL, [(1, 165, 1334)], 890, ""), "ground_push_in": (S.LEVEL, [(1, 165, 1334)], -890, ""), "air_push_out": (S.STOP, [(3, 165, 1334)], 890, ""), "air_push_in": (S.STOP, [(3, 165, 1334)], -890, ""),
         "ground_two_people_and_push_out": (S.LEVEL, [(1, 165, 1334), (2, 165, 1334)], 890, ""), "air_two_people_and_push_out": (S.STOP, [(2, 165, 1334), (3, 165, 1334)], 890, ""), "air_two_people_and_push_in": (S.STOP, [(2, -165, 1334), (3, -165, 1334)], -890, ""),
         "ground_push_along_out": (S.LEVEL, [(1, 165, 1334)], 890, "along"), "ground_push_along_in": (S.LEVEL, [(1, 165, 1334)], -890, "along"), "air_push_along_out": (S.STOP, [(3, 165, 1334)], 890, "along"), "air_push_along_in": (S.STOP, [(3, 165, 1334)], -890, "along"),

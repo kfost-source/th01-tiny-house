@@ -52,6 +52,32 @@ ground_both_on_the_lowest: loose: A +1
   holders, rear and front crossbar: side -1 73 and -1, side +1 -917 and 989
   rail's upper end sideways 0, lowest tread higher at the rail's side by -0
 
+air_both_on_the_lowest: all feet or slings at work
+  LINK: 74 of 207, 2.79 times, 2.5 asked, near u 96 v 320 z 501
+  BAR: 46 of 207, 4.49 times, 2.5 asked, near u 570 v -165 z -128
+  REAR: 25 of 105, 4.28 times, 1.5 asked, near u 448 v 249 z -128
+  CHEEK: 49 of 105, 2.13 times, 1.5 asked, near u 545 v 249 z -128
+  KNEE: 10 of 345, 33.74 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 2 of 207, 105.34 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 0 of 207, 1255.46 times, 2.5 asked, near u 377 v 530 z 1108
+  PIVOT: 257 of 600, 2.34 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 2583 N of pull to keep from tipping, 10900 given: 4.22 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -3258 and 4879, side +1 -6862 and 9661; slings -1 3685, +1 5984
+  rail's upper end sideways 7, lowest tread higher at the rail's side by -4
+
+fault_outer_sling_gone_both_on_the_lowest: all feet or slings at work
+  LINK: 78 of 207, 2.66 times, 2.5 asked, near u 118 v -320 z 455
+  BAR: 50 of 207, 4.12 times, 2.5 asked, near u 170 v 177 z 729
+  REAR: 27 of 105, 3.89 times, 1.5 asked, near u 176 v 249 z 455
+  CHEEK: 51 of 105, 2.05 times, 1.5 asked, near u 545 v 249 z -128
+  KNEE: 13 of 345, 26.80 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 2 of 207, 83.69 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 0 of 207, 997.39 times, 2.5 asked, near u 467 v 530 z 913
+  PIVOT: 290 of 600, 2.07 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 3285 N of pull to keep from tipping, 10900 given: 3.32 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -3583 and 5204, side +1 -6536 and 9336; slings -1 3647, +1 6021
+  rail's upper end sideways 10, lowest tread higher at the rail's side by -7
+
 ground_dragged_sideways: loose: A +1
   LINK: 35 of 207, 5.97 times, 2.5 asked, near u 442 v 320 z 381
   BAR: 36 of 207, 5.76 times, 2.5 asked, near u 664 v 165 z 348

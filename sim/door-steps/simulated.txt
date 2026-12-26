@@ -16,6 +16,14 @@ ground_both_on_the_lowest: loads 4420, held up by 4420
   LINK 12 / 13, KNEE 7 / 7, POST 2 / 2, RAIL 0 / 0
   rail's upper end sideways 0 / 0, lowest tread higher at the rail's side by -0 / -0
 
+air_both_on_the_lowest: loads 4420, held up by 4420
+  LINK 64 / 66, KNEE 10 / 10, POST 2 / 2, RAIL 0 / 0
+  rail's upper end sideways 6 / 7, lowest tread higher at the rail's side by -3 / -4
+
+fault_outer_sling_gone_both_on_the_lowest: loads 4420, held up by 4420
+  LINK 65 / 64, KNEE 12 / 13, POST 2 / 2, RAIL 0 / 0
+  rail's upper end sideways 9 / 10, lowest tread higher at the rail's side by -5 / -7
+
 ground_dragged_sideways: loads 4420, held up by 4420
   LINK 32 / 33, KNEE 4 / 4, POST 1 / 1, RAIL 0 / 0
   rail's upper end sideways 3 / 3, lowest tread higher at the rail's side by -0 / -0
