@@ -51,7 +51,7 @@ USES = {}                                                                       
 for _i, _l in enumerate(LINES):
     for _n in [c.lstrip("/") for c in contacts(_l["row"])] + _l["from"]: USES.setdefault(_n, set()).add(_i)
 PLAIN = sorted({c.lstrip("/") for l in LINES for c in contacts(l["row"])} - COILS)
-OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "ASK.HB1", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD", "KEY.", "FLS.", "OUT10.")      # not pressed, not chosen, not shut, not cold
+OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "HBS", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD", "KEY.", "FLS.", "OUT10.")      # not pressed, not chosen, not shut, not cold
 HEALTHY = {c: not c.startswith(OPEN_AT_REST) for c in PLAIN}
 
 
@@ -120,7 +120,10 @@ class House:
         """Something breaks while the house runs."""
         self.cut, self.weld, self.stuck, self.frozen = self.cut | set(cut), self.weld | set(weld), self.stuck | set(stuck), self.frozen | set(frozen); return self.settle()
 
-    def night(self, post=True): return self.set(NLday=False, NLslp=True, NLp30=post, NLbat=not post, NLnop=not post)
+    def night(self, post=True): return self.set(NLday=False, NLslp=True, NLp30=post, NLbat=not post, NLnop=not post, NLwat=post)
+
+    def ask_hob(self): return self.set(HBS=True).set(HBS=False)
+    def end_hob(self): return self.set(HBE=False).set(HBE=True)
 
 
 AIR = {"EXCHANGER", "SPAREFAN", "BEDFAN", "DOORFAN", "HOOD", "MIXFANS", "GARDENFAN", "HOODFLAP", "GARDENFLAP", "EXCFAST"}      # every fan that may bring smoke or gas in; the gas fans at the units come on top
@@ -169,8 +172,8 @@ def case(name, house=None, **faults):
     event, off, on = CASES[name]; h = house.copy() if house else House(**faults).start(); return lost(h.set(**event), off, on)
 
 
-BASES = {"both climate units on": {}, "cooking, both climate units off": {"ASK__HB1": True, "NOHB": False}, "drying in frost": {"ASK__CK1": False, "ASK__WH": False, "OUT3": False}, "asleep on a post": {"NLday": False, "NLslp": True, "NLnop": False}}      # what the household is doing
-PAIRS = ("NOHB", "T20", "OUT10", "FROST", "HOBA", "SM", "CO", "BG", "WHEEL", "FV", "LT30", "WET", "HOT75", "battery probe", "H60", "RUNS", "TB", "TF")      # two devices: odd and even contacts
+BASES = {"both climate units on": {}, "cooking, both climate units off": {"HBS": True}, "drying in frost": {"ASK__CK1": False, "ASK__WH": False, "OUT3": False}, "asleep on a post": {"NLday": False, "NLslp": True, "NLnop": False}}      # what the household is doing
+PAIRS = ("HTO", "OUT10", "FROST", "HOBA", "SM", "CO", "BG", "WHEEL", "FV", "LT30", "WET", "HOT75", "battery probe", "H60", "RUNS", "TB", "TF")      # two devices: odd and even contacts
 HALVED = ("HOT75", "battery probe", "H60", "RUNS", "TB", "TF", "KEY")                                                   # and own ones for each half
 
 
@@ -187,7 +190,7 @@ def one_fault(f):
     """What one fault that arises while the house runs leaves running in each case. Only that counts, and a call on which no sounder works. A siren that the fault itself had set off before the event is not counted. Second: does it stop all fresh air by itself?"""
     h = running().fault(**f); out = {}
     for state in BASES.values():
-        g = h.copy().set(**state)
+        g = h.copy().set(**state); g = g.set(HBS=False) if "HBS" in state else g      # a press, then let go
         for n in CASES:
             event, off, on = CASES[n]; h2 = g.copy().set(**event); bad = lost(h2, off, on); bad = [b for b in bad if not b.startswith("no ") and not (b in SIRENS and b in g.run)] + (["NO SOUND"] if on & (SIRENS | STAY) and not h2.run & (SIRENS | STAY) else [])
             if bad: out[n] = sorted(set(out.get(n, [])) | set(bad))
@@ -310,6 +313,7 @@ LOST24 = {"supply A gone, B alone": ("V24B", dict(cut=["110A"])), "supply B gone
           "both well, A set higher and feeding the bar": ("V24A", {}), "both well, B's own machines": (None, {}), "both batteries off, the post's supply alone": ("PSD", {})}
 
 
+LATE = {"=GARDENPUMPS": 1, "=DOORFAN": 1, "garden feed pump and its lamp": 1, "=WATERPUMP": 1, "=FLUSHPUMP": 2, "=DOSING": 3}      # after supply comes back: 1 seconds later (KLB; the pump waits for its lamp), 2 a minute (KVB), 3 half an hour (KVA)
 PULL_IN, CONTACTORS = 12, set(C["parts"]["ac"]["coils"] + C["parts"]["pair"]["coils"])      # W more while a large contactor pulls in, A
 
 
@@ -320,14 +324,14 @@ def one_supply(name):
     """Watts on one 24 V supply: everything running at the same time, and the largest single start on top. Coldest hour, all machines asked for."""
     bar, f = LOST24[name]; h = running().set(OUT10=True, OUT3=False).fault(**f); behind = {"SL1", "SL2"}; own = [b for b in ("V24A", "V24B") if b == bar] or (["V24B"] if bar is None else []); bars = own + (["V24E"] if bar else [])
     rows = {k: v for b in bars for k, v in C["load24"][b].items() if k[0] != "=" or k[1:] in h.run}; fed = set(bars) | (behind if bar else set()); coils = sum(coil_w(r) for r in h.on & COILS if any(fed & set(LINES[i]["from"]) for i in MADE[r]))
-    run = coils + sum(v[0] for v in rows.values()); return dict(run=run, start=run + max(v[1] - v[0] for v in rows.values()), back=coils + sum(v[1] for v in rows.values()) + PULL_IN * sum(1 for r in h.on & COILS if r in CONTACTORS and any(set(bars) & set(LINES[i]["from"]) for i in MADE[r])), rows=rows, coils=coils)
+    run = coils + sum(v[0] for v in rows.values()); return dict(run=run, start=run + max(v[1] - v[0] for v in rows.values()), back=coils + sum(v[1] for k, v in rows.items() if k not in LATE) + PULL_IN * sum(1 for r in h.on & COILS if r in CONTACTORS and any(set(bars) & set(LINES[i]["from"]) for i in MADE[r])), then=run + sum(v[1] - v[0] for k, v in rows.items() if LATE.get(k) == 1), rows=rows, coils=coils)
 
 
 def supply_page():
-    v = CONVERTER["v"]; o = ["", "## Can one 24 V supply carry what hangs on it?", "", f"CALCULATED from the list `load24` in `wiring.yaml`, most of it ASSUMED. Everything runs at the same time in the coldest hour; the largest single start comes on top. One converter ({CONVERTER['name']}) gives {CONVERTER['amps']} A for good and {CONVERTER['amps_5s']} A for 5 s (SOURCED), the one planned before gave 15.7.", "", "| Which supply | Runs, W | A | With the largest start, A | All starts in one moment, A | Holds, without that moment |", "| --- | --- | --- | --- | --- | --- |"]
+    v = CONVERTER["v"]; o = ["", "## Can one 24 V supply carry what hangs on it?", "", f"CALCULATED from the list `load24` in `wiring.yaml`, most of it ASSUMED. Everything runs at the same time in the coldest hour; the largest single start comes on top. One converter ({CONVERTER['name']}) gives {CONVERTER['amps']} A for good and {CONVERTER['amps_5s']} A for 5 s (SOURCED), the one planned before gave 15.7.", "", "| Which supply | Runs, W | A | With the largest start, A | Comes back after a blackout: first moment, A | seconds later, pumps, A | Holds |", "| --- | --- | --- | --- | --- | --- | --- |"]
     for n in LOST24:
-        r = one_supply(n); a, b = r["run"] / v, r["start"] / v; post = "post" in n; lim = (15, 15) if post else (CONVERTER["amps"], CONVERTER["amps_5s"])
-        o.append(f"| {n} | {r['run']:.0f} | {a:.1f} | {b:.1f} | {r['back'] / v:.1f} | {'**NO**' if a > 1.02 * lim[0] or b > lim[1] else '**yes**' if a < .98 * lim[0] else '**at the limit**'}{', it needs 15 A' if post else ''} |")
+        r = one_supply(n); a, b = r["run"] / v, r["start"] / v; post = "post" in n; lim = (15, 22) if post else (CONVERTER["amps"], CONVERTER["amps_5s"])
+        o.append(f"| {n} | {r['run']:.0f} | {a:.1f} | {b:.1f} | {r['back'] / v:.1f} | {r['then'] / v:.1f} | {'**NO**' if a > 1.02 * lim[0] or max(b, r['back'] / v, r['then'] / v) > lim[1] else '**yes**' if a < .98 * lim[0] else '**at the limit**'}{', it needs 15 A, 22 for a second' if post else ''} |")
     return o
 
 

@@ -36,16 +36,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "4b76e17a0fdffc4b"
+  "server/todo.py": "4ad35ffe4e40e5a3"
  },
  "seen": {
   "first start, seconds": [
    true,
-   3.1
+   10.9
   ],
   "all signals reach the screens, seconds": [
    true,
-   8.1
+   14.7
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -98,7 +98,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   22.5
+   2.5
   ],
   "they arrive, danger included": [
    true,
@@ -109,7 +109,7 @@
     "ALARM in the house: smoke, gas, carbon monoxide, bad air or ",
     "Leak found. Water is shut off. 2 times.",
     "Do not drink from the taps. Use the sealed bottles. 2 times.",
-    "Mode changed. It began 2 min ago; the message was held up."
+    "Mode changed."
    ]
   ],
   "all over: red is gone, seconds": [
@@ -146,7 +146,7 @@
    true,
    [
     "Gusts up to 12 mph (5.4 m/s), typed in, just now",
-    "Strongest wind on the roof in the 1 minutes watched: 5 mph (2.2 m/s)",
+    "Strongest wind on the roof in the 2 minutes watched: 5 mph (2.2 m/s)",
     "Limit for tonight's gusts 18 mph (8.0 m/s): six straps set, ground firm and dry",
     "Low of 11.1 \u00b0C (52 \u00b0F), typed in, just now",
     "Outside now: 12 \u00b0C (53.6 \u00b0F)"
@@ -159,7 +159,7 @@
     [
      "Gusts up to 12 mph (5.4 m/s), typed in, just now",
      "Gusts up to 7 mph (3.1 m/s), from the weather service, just now",
-     "Strongest wind on the roof in the 1 minutes watched: 5 mph (2.2 m/s)",
+     "Strongest wind on the roof in the 2 minutes watched: 5 mph (2.2 m/s)",
      "Limit for tonight's gusts 18 mph (8.0 m/s): six straps set, ground firm and dry",
      "Low of 11.1 \u00b0C (52 \u00b0F), typed in, just now",
      "Low of -20 \u00b0C (-4 \u00b0F), from the weather service, just now",
@@ -177,7 +177,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   40.6
+   40.1
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -190,7 +190,7 @@
   "towing, all settled, weighed, ticked: no reason found, seconds": [
    true,
    [
-    1.0,
+    1.5,
     [
      "At most 55 mph. Bends at most 40 mph, and always at least 10 mph less than the yellow sign says; without a sign, at least 10 mph under the legal limit, tight ones slower still. Street corners at most 10 mph.",
      "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."
@@ -198,7 +198,7 @@
     "[]",
     [
      [],
-     40815.0
+     40795.0
     ]
    ]
   ],
@@ -236,7 +236,7 @@
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.44
+   0.26
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
@@ -248,20 +248,20 @@
   ],
   "back again, seconds": [
    true,
-   2.5
+   1.5
   ],
   "cable pulled: the screens call themselves blind, seconds": [
    true,
-   29.9
+   30.4
   ],
   "cable back, seconds": [
    true,
-   1.5
+   1.0
   ],
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    18.0,
+    19.4,
     "ha"
    ]
   ],
@@ -284,8 +284,8 @@
   "restored: history is there, rows before and after": [
    true,
    [
-    3074,
-    3183
+    3013,
+    3122
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -297,7 +297,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1606"
+   "0 of 1550"
   ]
  }
 }

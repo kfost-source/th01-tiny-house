@@ -4,7 +4,7 @@
 <text x="20" y="100" font-size="12" text-anchor="start" fill="#222">• Two meters a half, Victron BMV-712: one opens at 80%, one at 40%. The night switch picks: 80 on a post, 40 on battery.</text>
 <text x="20" y="116" font-size="12" text-anchor="start" fill="#222">• The meter&#x27;s own relay stays as it was when the meter dies. So its wire runs from the meter&#x27;s own fused feed to a relay of ours: feed lost counts as low. A meter that hangs is found only by the test.</text>
 <text x="20" y="132" font-size="12" text-anchor="start" fill="#222">• BEDTIME MARK STILL BY EYE: no contact here proves 90% on a post, or tonight&#x27;s kWh on battery.</text>
-<text x="20" y="148" font-size="12" text-anchor="start" fill="#222">• Every /K contact is a mirror contact of the machine&#x27;s contactor: it cannot close while a power contact is welded.</text>
+<text x="20" y="148" font-size="12" text-anchor="start" fill="#222">• Every /K contact is a mirror contact of the machine&#x27;s contactor: it cannot close while a power contact is welded. For the hob each row has a repeater of its own, KHX1 or KHX2, which hangs on such a contact.</text>
 <text x="20" y="164" font-size="12" text-anchor="start" fill="#222">• Two rows, two batteries, two lamps. Green is a must, never a permission: today nobody sleeps aboard.</text>
 <rect x="8" y="212" width="2653" height="88" fill="#fff"/>
 <text x="14" y="252" font-size="13" text-anchor="start" fill="#777" font-weight="bold">701</text>
@@ -123,10 +123,8 @@
 <text x="799" y="825" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
 <text x="799" y="836" font-size="9.3" text-anchor="middle" fill="#444">line 503</text>
 <path d="M858 800H909.0M925.0 800H976M909.0 788V812M925.0 788V812" stroke="#6a3d9a" stroke-width="2" fill="none"/>
-<path d="M903.0 813L931.0 787" stroke="#6a3d9a" stroke-width="2"/>
-<text x="917" y="783" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHOB</text>
-<text x="917" y="825" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
-<text x="917" y="836" font-size="9.3" text-anchor="middle" fill="#444">line 505</text>
+<text x="917" y="783" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHX1</text>
+<text x="917" y="825" font-size="9.3" text-anchor="middle" fill="#444">relay, line 536</text>
 <path d="M976 800H1027.0M1043.0 800H1094M1027.0 788V812M1043.0 788V812" stroke="#6a3d9a" stroke-width="2" fill="none"/>
 <path d="M1021.0 813L1049.0 787" stroke="#6a3d9a" stroke-width="2"/>
 <text x="1035" y="783" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KCK</text>
@@ -299,10 +297,8 @@
 <text x="799" y="1101" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
 <text x="799" y="1112" font-size="9.3" text-anchor="middle" fill="#444">line 503</text>
 <path d="M858 1076H909.0M925.0 1076H976M909.0 1064V1088M925.0 1064V1088" stroke="#6a3d9a" stroke-width="2" fill="none"/>
-<path d="M903.0 1089L931.0 1063" stroke="#6a3d9a" stroke-width="2"/>
-<text x="917" y="1059" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHOB</text>
-<text x="917" y="1101" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
-<text x="917" y="1112" font-size="9.3" text-anchor="middle" fill="#444">line 505</text>
+<text x="917" y="1059" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHX2</text>
+<text x="917" y="1101" font-size="9.3" text-anchor="middle" fill="#444">relay, line 537</text>
 <path d="M976 1076H1027.0M1043.0 1076H1094M1027.0 1064V1088M1043.0 1064V1088" stroke="#6a3d9a" stroke-width="2" fill="none"/>
 <path d="M1021.0 1089L1049.0 1063" stroke="#6a3d9a" stroke-width="2"/>
 <text x="1035" y="1059" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KCK</text>

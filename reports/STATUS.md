@@ -2,6 +2,28 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shared numbers, revision 25: the night's water switch (2026-12-26)
+
+- **On paper the house is over its limit: 5,748 kg in the middle, 78 over 5,670.** The likely weights add up to 5,664, 6 under. 9 of 10 draws lie between 5,471 and 6,032; under with 32% odds, through the departure check with 14%. Hitch as before. CALCULATED from mostly ASSUMED weights.
+- **In, provisional ([DEC-069](../decisions/DEC-069.md)):** the wiring of the next section, 1.3 kg, 73 W of relays.
+- **A fourth fresh reader** found one more way for a jammed START button to light the hob (under a held END), closed with a test, and about 20 W missing in the night sum. So the night needs 94.1% of the 95%: **7 W to spare, less than the converters may take at rest. Whether 95% holds is open until that sheet is read.**
+- **Open from that reader, by danger:** a welded contact in line 530 lets the hob come back after that alarm's reset; a stuck relay KHR and a jammed button together can keep both units off without end; a city water inlet without a hose burns 10 W by day.
+- **`NIGHT_SWITCH` stays off, the sleeping ban stands.** Handbook: server and dish off, water at night, checks twice a year.
+- **Next:** wiring (converter's draw at rest, second contact in line 530), plumbing (switches behind XV-102, valve behind the lamp, vessel), control program, parts list (thirteen relays and timers, two switches, six diodes, END button).
+- **Next free numbers:** DEC-070, HZ-76, SAF-51, P-72, FM-P34, FM-C37, FM-W37.
+- What was mended after that reader is read by its author only. Still to be copied to Kurt's computer.
+
+## Wiring: a night on battery, water past the lamp, the hob's button (2026-12-26)
+
+- **A night on battery at +10 °C fits again on paper with 95% at bedtime:** 94.1% needed with server and dish off, only 7 W to spare. Was 102.2% by the same count. Water valves and lamp have their contacts on the sheets now ([DEC-069](../decisions/DEC-069.md), [the page](gate-3/wiring-night-water.md)). The sleeping ban stands, and `NIGHT_SWITCH` stays off until this is built and tried.
+- **The house valve opens only when the lamp says "lit",** and the lamp burns only while water is wanted. At night on battery the taps give 0.4 to 2 L.
+- **24 V:** two diodes in a row for each supply, watch KVA with 30 minutes of delay, 10 AWG behind each converter, starts one after the other: 26 A after a blackout on one supply, was 38.
+- **Hob:** START, END, hour and pause timers are drawn; an alarm ends the request, so the heating comes back by itself.
+- **1.3 kg more** (ASSUMED), sum about 5,664 of 5,670. 221 relays and contactors. Aged battery without heating: 51 h (55), because three loads had been left out.
+- **Open, by danger:** 26 alarm wires still take both units (SAF-21, SAF-22 unmet); a light sensor stuck on "lit" is found only once the program looks; a post that fails while people sleep on "post" leaves the water valves on the battery without a siren; a loose wire at the hob's contactors lets it come back within the hour; the cooker socket comes back after a reset; a short in a large branch sags the bar while one supply is alone; the converters' draw at rest is unread.
+- **Next:** shared numbers (1.3 kg, 54 h), plumbing (pressure and flow switch, valve behind the lamp, vessel), control program (lines 478 to 483, TAPS), handbook.
+- Three fresh separate readers. The third found a START button that, jammed during an alarm, switched the hob on later: mended and tested, and that mend read by a fourth. Still to be copied to Kurt's computer.
+
 ## Shared numbers, revision 24: one 24 V supply (2026-12-26)
 
 - **On paper the house is over its limit: 5,747 kg in the middle, 77 over 5,670.** The likely weights add up to 5,663, 7 under. 9 of 10 draws lie between 5,469 and 6,030; under with 33% odds, through the departure check with 14%. Hitch as before. CALCULATED from mostly ASSUMED weights.
@@ -87,12 +109,27 @@
 - **Still in the old state:** the control program and the wiring sheets draw 30 L/s from the garden through the old duct; CAD draws guard version 4 with too thick runners; parts list and cost carry duct and dryer.
 - **Next free numbers:** see revision 22 above.
 
+## Control program, fifth round: full drains, garden fan, garden flap (2026-12-26)
+
+- **A simulation away from people, collected with revision 25; still to be copied to the owner's computer.** The program follows wiring's lines 460 to 474 (DEC-067, pull request 114): a climate unit with a full drain only heats, the garden fan runs only behind an open flap, the garden's old duct is out. It also asks for 95% at bedtime without shore power and watches the hob's two contactors (lines 475 to 477, DEC-068).
+- **Fresh reader:** "do not merge yet", 12 findings, mended with a test each or listed. **A second one read those mends and the DEC-068 part:** they hold, three points more. Two hob contactors welded while cooking were named by nobody, that alarm sent people to a breaker during a gas alarm, and nights on battery passed above 95%. Mended with tests, read by their author only. 2,514 cases around the hob and shore power, then 1,298 with a live frame, run again (SIMULATED): the first run found one mistake in these mends, a line that said "plug in" beside a live frame; the second is clean, and the counts stay as they were.
+- **Fault cases (SIMULATED), 26,513 and then 9,869 touched ones again:** 202 fail by the fair count, 25 silent, 84 misled. The fourth round said 188; 4 older failures had been skipped, 10 come from new demands and a new rule. No case that held before breaks. Home server test passes.
+- **Open:** heating cable at the outdoor units (line 458), rest of dosing machine and pumps while one 24 V supply is gone, three wires still to be drawn; lines 478 to 483 and the taps (DEC-069) still to be programmed. **Most dangerous:** the rooms unit rests for its drain and the garden unit is dead behind a wire that says "fine": no siren for 8 hours. List: `reports/gate-1/controls.md`, "Fifth round".
+- **Next:** that double failure, lines 478 to 483, the garden unit's heat in the simulated house.
+
+## Control program, fourth round: two dangerous points closed in the simulation (2026-12-26)
+
+- **A simulation away from people, collected with revision 25; still to be copied to the owner's computer.** A battery cell at 54 °C that reads 12% low now sends sleepers out at once. A gust forecast of 15 m/s sends everybody out, with warnings from 8 m/s on (SAF-17). A storm alarm wants a press of the reset of its own.
+- **Two fresh readers, 20 findings,** also on the three mends of the merge: one held, two had gaps (a real fire passed as the fire board's test when its text wire was dead). Mended with a test each or listed; the last mends were read by their author only.
+- **Fault cases, 29,302 run again (SIMULATED):** 188 fail by the fair count, 25 silent, 80 misled. The third round said 159; 15 older failures had been missed (one gas fan's air switch dead in deep cold takes the heat), 16 come from new demands, 2 are mended. No case that held before breaks. Home server test passes.
+- **Open:** by day, 10 to 20 h, one low thermometer in an evenly warm pack still brings only "leave today" at 54 °C; the server's forecast carries no age; new wires for the sheets. List: `reports/gate-1/controls.md`, "Fourth round".
+
 ## Control program, version 3: in as a simulation (2026-12-26)
 
 - **A simulation only, away from people. The big fault run stands on revision 19 of the shared numbers; 8,830 cases that the last mends touch ran again on revision 21: one old failure is gone, none is new from the mends.** All points that held back `4f7c2cd0` are worked through; one of the five "Mended" cases still fails and now says so: the drinking tank's leak behind a broken level sensor.
 - **New:** a planned alarm test of its own at the house (DEC-064), drying by the climate units and the fresh-air exchanger (DEC-061), one start of a battery half by the owner at most (SAF-45), a storm alarm that outlives its meter.
 - **Fault cases again, 26,116 (SIMULATED):** counted fairly, a fault breaks a rule in 159 cases (188 in the full run), 20 silent, 71 heard but misled. "Silent" and "misled" are explained in `reports/gate-1/controls.md`.
-- **Fresh reader before the merge: yes, as a simulation with open points.** The worst finding: the planned test of the fire board cleared real heat at a wheel or a battery and lit READY. Mended with a test, like two more. **Open and dangerous: a battery cell at 54 °C whose thermometer reads 12% low brings only "leave today" to sleepers; a gust forecast of 15 m/s or more sends nobody out by itself (SAF-17); one press of the shared reset can end a storm alarm when no strong forecast is there.** The whole list: `reports/gate-1/controls.md`.
+- **Fresh reader before the merge: yes, as a simulation with open points.** The worst finding: the planned test of the fire board cleared real heat at a wheel or a battery and lit READY. Mended with a test, like two more. The three dangerous points it left open are worked on in the fourth round, above. The whole list: `reports/gate-1/controls.md`.
 - **Worse than before:** five days at -20 °C, plugged in, now fail in the healthy house, 4.5 °C at the end. The dryer's waste heat is gone, and the garden unit's heat is outside the simulated house.
 - **Read by two fresh separate readers, one after the other; both said "keep it out of main" for the state they saw.** Their 21 points are mended or listed as open. The last corrections (`2454a315`) were read by their author only.
 - **Open:** real smoke at the tested device alone passes as the test; one wind meter only; new wires for the sheets (alarm boxes' memory of heat, test switch, handset, first device, outdoor humidity, garden flap); the test card's new step "press the reset, then turn the switch back".

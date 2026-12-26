@@ -1,468 +1,625 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1607 2135" width="1607" height="2135" font-family="Arial, Helvetica, sans-serif"><!-- SPDX-License-Identifier: CERN-OHL-S-2.0. Written by wiring.py from wiring.yaml, do not edit --><rect width="100%" height="100%" fill="#fff"/><text x="20" y="34" font-size="21" text-anchor="start" fill="#222" font-weight="bold">TH-01  E9  Router, dish and water valves</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1843 2487" width="1843" height="2487" font-family="Arial, Helvetica, sans-serif"><!-- SPDX-License-Identifier: CERN-OHL-S-2.0. Written by wiring.py from wiring.yaml, do not edit --><rect width="100%" height="100%" fill="#fff"/><text x="20" y="34" font-size="21" text-anchor="start" fill="#222" font-weight="bold">TH-01  E9  Router, dish and water valves</text>
 <text x="20" y="58" font-size="12.5" text-anchor="start" fill="#b3261e">Concept, NOT FOR CONSTRUCTION. No part bought, built or tested. All contacts drawn without power.</text>
 <text x="20" y="84" font-size="12" text-anchor="start" fill="#222">• The router hangs on both halves, so the phone message gets out with one half dead. The alarm boards also have a phone unit of their own; nobody counts on either.</text>
-<text x="20" y="100" font-size="12" text-anchor="start" fill="#222">• Every water valve is shut by its spring without power. Pump, tank valve and house valve share one chain: leak tape, 15 minutes of pumping, low pressure, full or empty tank. Only a person lets the water back. A leak behind a wall without a tape is</text>
-<text x="20" y="116" font-size="12" text-anchor="start" fill="#222">not found in 60 s.</text>
-<text x="20" y="132" font-size="12" text-anchor="start" fill="#222">• THE CHAIN HOLDS: leak tapes at the foot of the bath cover, on the sink cupboard&#x27;s floor, in the water bay and at both ends of the drinking tank&#x27;s tray; four frost sensors at 5 °C (water bay, heater bay, sink cupboard at the outer wall, box in the</text>
-<text x="20" y="148" font-size="12" text-anchor="start" fill="#222">shower&#x27;s front corner). The person&#x27;s reset counts only with all nine drain knobs shut. It takes pump, both main valves and the water heater.</text>
-<text x="20" y="164" font-size="12" text-anchor="start" fill="#222">• SMOKE OR A HOB ALARM stops the pump and shuts the house valve until a person resets the alarm; the hob alarm also cuts the hob, over both its contactors: the drinking pipes pass near the hob, and water on burning oil is a danger.</text>
-<text x="20" y="180" font-size="12" text-anchor="start" fill="#222">• Trip A and trip B against scalding share no part, no fuse and no valve.</text>
-<text x="20" y="196" font-size="12" text-anchor="start" fill="#222">• Waste tank at 90% shuts the house valve by wire. The acid rinse may not hang on this switch (SAF-46): still open.</text>
-<rect x="8" y="244" width="1591" height="88" fill="#fff"/>
-<text x="14" y="284" font-size="13" text-anchor="start" fill="#777" font-weight="bold">901</text>
-<text x="142" y="272" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
-<path d="M50 280H146V280H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 280H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="271.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="284" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
-<text x="209" y="265" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 280H1222" stroke="#00695c" stroke-width="2"/>
-<rect x="1222" y="265" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1265" y="284" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">ROUTER</text>
-<text x="1342" y="276" font-size="11.5" text-anchor="start" fill="#222">Phone-network router, 3 W</text>
-<rect x="8" y="336" width="1591" height="88" fill="#f6f7f9"/>
-<text x="14" y="376" font-size="13" text-anchor="start" fill="#777" font-weight="bold">902</text>
-<text x="142" y="364" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24A</text>
-<path d="M50 372H146V372H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 372H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="363.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="376" font-size="10.5" text-anchor="middle" fill="#222">5 A</text>
-<text x="209" y="357" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 372H319.0M335.0 372H386M319.0 360V384M335.0 360V384" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="355" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CLKD</text>
-<text x="327" y="397" font-size="9.3" text-anchor="middle" fill="#444">Dish clock</text>
-<path d="M386 372H1222" stroke="#00695c" stroke-width="2"/>
-<rect x="1222" y="357" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1265" y="376" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">DISH</text>
-<text x="1342" y="368" font-size="11.5" text-anchor="start" fill="#222">Dish, 4 h a day off the grid</text>
-<rect x="8" y="428" width="1591" height="180" fill="#fff"/>
-<text x="14" y="468" font-size="13" text-anchor="start" fill="#777" font-weight="bold">903</text>
-<text x="142" y="456" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
-<path d="M50 464H146V464H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 464H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="455.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="468" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
-<text x="209" y="449" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 464H319.0M335.0 464H386M319.0 452V476M335.0 452V476" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="447" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FLOOR.1</text>
-<text x="327" y="489" font-size="9.3" text-anchor="middle" fill="#444">Leak tapes dry and</text>
-<text x="327" y="500" font-size="9.3" text-anchor="middle" fill="#444">whole</text>
-<path d="M386 464H437.0M453.0 464H504M437.0 452V476M453.0 452V476" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="447" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RUNT.1</text>
-<text x="445" y="489" font-size="9.3" text-anchor="middle" fill="#444">Pump has not run 15</text>
-<text x="445" y="500" font-size="9.3" text-anchor="middle" fill="#444">minutes on end</text>
-<path d="M504 464H555.0M571.0 464H622M555.0 452V476M571.0 452V476" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="563" y="447" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LOWP.1</text>
-<text x="563" y="489" font-size="9.3" text-anchor="middle" fill="#444">Opens after 30 s of</text>
-<text x="563" y="500" font-size="9.3" text-anchor="middle" fill="#444">low pressure with the</text>
-<text x="563" y="511" font-size="9.3" text-anchor="middle" fill="#444">pump running</text>
-<path d="M622 464H673.0M689.0 464H740M673.0 452V476M689.0 452V476" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="681" y="447" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">GREY.1</text>
-<text x="681" y="489" font-size="9.3" text-anchor="middle" fill="#444">Grey and waste tank</text>
-<text x="681" y="500" font-size="9.3" text-anchor="middle" fill="#444">not full</text>
-<path d="M740 464H791.0M807.0 464H858M791.0 452V476M807.0 452V476" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="799" y="447" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TLOW.1</text>
-<text x="799" y="489" font-size="9.3" text-anchor="middle" fill="#444">Drinking tank not</text>
-<text x="799" y="500" font-size="9.3" text-anchor="middle" fill="#444">empty</text>
-<path d="M858 464H909.0M925.0 464H976M909.0 452V476M925.0 452V476" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="917" y="447" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FROST.1</text>
-<text x="917" y="489" font-size="9.3" text-anchor="middle" fill="#444">No pipe corner at 5</text>
-<text x="917" y="500" font-size="9.3" text-anchor="middle" fill="#444">°C, four sensors</text>
-<text x="917" y="511" font-size="9.3" text-anchor="middle" fill="#444">TS-107</text>
-<path d="M976 464H1027.0M1043.0 464H1094M1027.0 452V476M1043.0 452V476" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="1035" y="447" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LEAKR.1</text>
-<text x="1035" y="489" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after a</text>
-<text x="1035" y="500" font-size="9.3" text-anchor="middle" fill="#444">leak</text>
-<path d="M1094 464H1145.0M1161.0 464H1212M1145.0 452V476M1161.0 452V476" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="1153" y="447" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KNOB.1</text>
-<text x="1153" y="489" font-size="9.3" text-anchor="middle" fill="#444">All hand drain knobs</text>
-<text x="1153" y="500" font-size="9.3" text-anchor="middle" fill="#444">shut, a switch at</text>
-<text x="1153" y="511" font-size="9.3" text-anchor="middle" fill="#444">each</text>
-<path d="M1212 464H1212" stroke="#00695c" stroke-width="2"/>
-<path d="M976 556H1027.0M1043.0 556H1094M1027.0 544V568M1043.0 544V568" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="1035" y="539" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW1</text>
-<text x="1035" y="581" font-size="9.3" text-anchor="middle" fill="#444">relay, line 903</text>
-<path d="M1094 556H1212" stroke="#00695c" stroke-width="2"/>
-<path d="M976 464V556M1212 464V556" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M1212 464H1222" stroke="#00695c" stroke-width="2"/>
-<circle cx="1246" cy="464" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1246" y="468" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KFW1</text>
-<text x="1342" y="460" font-size="11.5" text-anchor="start" fill="#222">Dry floor, latched</text>
-<rect x="8" y="612" width="1591" height="180" fill="#f6f7f9"/>
-<text x="14" y="652" font-size="13" text-anchor="start" fill="#777" font-weight="bold">904</text>
-<text x="142" y="640" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
-<path d="M50 648H146V648H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 648H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="639.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="652" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
-<text x="209" y="633" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 648H319.0M335.0 648H386M319.0 636V660M335.0 636V660" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FLOOR.2</text>
-<text x="327" y="673" font-size="9.3" text-anchor="middle" fill="#444">Leak tapes dry and</text>
-<text x="327" y="684" font-size="9.3" text-anchor="middle" fill="#444">whole</text>
-<path d="M386 648H437.0M453.0 648H504M437.0 636V660M453.0 636V660" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RUNT.2</text>
-<text x="445" y="673" font-size="9.3" text-anchor="middle" fill="#444">Pump has not run 15</text>
-<text x="445" y="684" font-size="9.3" text-anchor="middle" fill="#444">minutes on end</text>
-<path d="M504 648H555.0M571.0 648H622M555.0 636V660M571.0 636V660" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="563" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LOWP.2</text>
-<text x="563" y="673" font-size="9.3" text-anchor="middle" fill="#444">Opens after 30 s of</text>
-<text x="563" y="684" font-size="9.3" text-anchor="middle" fill="#444">low pressure with the</text>
-<text x="563" y="695" font-size="9.3" text-anchor="middle" fill="#444">pump running</text>
-<path d="M622 648H673.0M689.0 648H740M673.0 636V660M689.0 636V660" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="681" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">GREY.2</text>
-<text x="681" y="673" font-size="9.3" text-anchor="middle" fill="#444">Grey and waste tank</text>
-<text x="681" y="684" font-size="9.3" text-anchor="middle" fill="#444">not full</text>
-<path d="M740 648H791.0M807.0 648H858M791.0 636V660M807.0 636V660" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="799" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TLOW.2</text>
-<text x="799" y="673" font-size="9.3" text-anchor="middle" fill="#444">Drinking tank not</text>
-<text x="799" y="684" font-size="9.3" text-anchor="middle" fill="#444">empty</text>
-<path d="M858 648H909.0M925.0 648H976M909.0 636V660M925.0 636V660" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="917" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FROST.2</text>
-<text x="917" y="673" font-size="9.3" text-anchor="middle" fill="#444">No pipe corner at 5</text>
-<text x="917" y="684" font-size="9.3" text-anchor="middle" fill="#444">°C, four sensors</text>
-<text x="917" y="695" font-size="9.3" text-anchor="middle" fill="#444">TS-107</text>
-<path d="M976 648H1027.0M1043.0 648H1094M1027.0 636V660M1043.0 636V660" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="1035" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LEAKR.2</text>
-<text x="1035" y="673" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after a</text>
-<text x="1035" y="684" font-size="9.3" text-anchor="middle" fill="#444">leak</text>
-<path d="M1094 648H1145.0M1161.0 648H1212M1145.0 636V660M1161.0 636V660" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="1153" y="631" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KNOB.2</text>
-<text x="1153" y="673" font-size="9.3" text-anchor="middle" fill="#444">All hand drain knobs</text>
-<text x="1153" y="684" font-size="9.3" text-anchor="middle" fill="#444">shut, a switch at</text>
-<text x="1153" y="695" font-size="9.3" text-anchor="middle" fill="#444">each</text>
-<path d="M1212 648H1212" stroke="#00695c" stroke-width="2"/>
-<path d="M976 740H1027.0M1043.0 740H1094M1027.0 728V752M1043.0 728V752" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="1035" y="723" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
-<text x="1035" y="765" font-size="9.3" text-anchor="middle" fill="#444">relay, line 904</text>
-<path d="M1094 740H1212" stroke="#00695c" stroke-width="2"/>
-<path d="M976 648V740M1212 648V740" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M1212 648H1222" stroke="#00695c" stroke-width="2"/>
-<circle cx="1246" cy="648" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1246" y="652" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
-<text x="1342" y="644" font-size="11.5" text-anchor="start" fill="#222">Dry floor, latched, second</text>
-<rect x="8" y="796" width="1591" height="88" fill="#fff"/>
-<text x="14" y="836" font-size="13" text-anchor="start" fill="#777" font-weight="bold">905</text>
-<text x="142" y="824" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
-<path d="M50 832H146V832H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 832H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="823.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="836" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
-<text x="209" y="817" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 832H319.0M335.0 832H386M319.0 820V844M335.0 820V844" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="815" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW1</text>
-<text x="327" y="857" font-size="9.3" text-anchor="middle" fill="#444">relay, line 903</text>
-<path d="M386 832H437.0M453.0 832H504M437.0 820V844M453.0 820V844" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="815" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD1</text>
-<text x="445" y="857" font-size="9.3" text-anchor="middle" fill="#444">relay, line 412</text>
-<path d="M504 832H1222" stroke="#00695c" stroke-width="2"/>
-<rect x="1222" y="817" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1265" y="836" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XV101</text>
-<text x="1342" y="828" font-size="11.5" text-anchor="start" fill="#222">Main valve at the tank, 10 W</text>
-<rect x="8" y="888" width="1591" height="88" fill="#f6f7f9"/>
-<text x="14" y="928" font-size="13" text-anchor="start" fill="#777" font-weight="bold">906</text>
-<text x="142" y="916" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
-<path d="M50 924H146V924H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 924H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="915.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="928" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
-<text x="209" y="909" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 924H319.0M335.0 924H386M319.0 912V936M335.0 912V936" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="907" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
-<text x="327" y="949" font-size="9.3" text-anchor="middle" fill="#444">relay, line 904</text>
-<path d="M386 924H437.0M453.0 924H504M437.0 912V936M453.0 912V936" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="907" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD2</text>
-<text x="445" y="949" font-size="9.3" text-anchor="middle" fill="#444">relay, line 413</text>
-<path d="M504 924H555.0M571.0 924H622M555.0 912V936M571.0 912V936" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="563" y="907" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAP2</text>
-<text x="563" y="949" font-size="9.3" text-anchor="middle" fill="#444">relay, line 433</text>
-<path d="M622 924H673.0M689.0 924H740M673.0 912V936M689.0 912V936" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="681" y="907" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHA1</text>
-<text x="681" y="949" font-size="9.3" text-anchor="middle" fill="#444">relay, line 528</text>
-<path d="M740 924H791.0M807.0 924H858M791.0 912V936M807.0 912V936" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="799" y="907" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHA2</text>
-<text x="799" y="949" font-size="9.3" text-anchor="middle" fill="#444">relay, line 529</text>
-<path d="M858 924H909.0M925.0 924H976M909.0 912V936M925.0 912V936" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="917" y="907" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TRIPA.1</text>
-<text x="917" y="949" font-size="9.3" text-anchor="middle" fill="#444">Scald trip A, 46 °C</text>
-<path d="M976 924H1027.0M1043.0 924H1094M1027.0 912V936M1043.0 912V936" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="1035" y="907" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LW90</text>
-<text x="1035" y="949" font-size="9.3" text-anchor="middle" fill="#444">Waste tank under 90%</text>
-<path d="M1094 924H1222" stroke="#00695c" stroke-width="2"/>
-<rect x="1222" y="909" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1265" y="928" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XV102</text>
-<text x="1342" y="920" font-size="11.5" text-anchor="start" fill="#222">House valve behind the pump, 10 W</text>
-<rect x="8" y="980" width="1591" height="88" fill="#fff"/>
-<text x="14" y="1020" font-size="13" text-anchor="start" fill="#777" font-weight="bold">907</text>
-<text x="142" y="1008" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
-<path d="M50 1016H146V1016H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 1016H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1007.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="1020" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
-<text x="209" y="1001" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 1016H319.0M335.0 1016H386M319.0 1004V1028M335.0 1004V1028" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="999" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TRIPA.2</text>
-<text x="327" y="1041" font-size="9.3" text-anchor="middle" fill="#444">Scald trip A, 46 °C</text>
-<path d="M386 1016H437.0M453.0 1016H504M437.0 1004V1028M453.0 1004V1028" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="999" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">P60.1</text>
-<text x="445" y="1041" font-size="9.3" text-anchor="middle" fill="#444">Tank was at 60 °C,</text>
-<text x="445" y="1052" font-size="9.3" text-anchor="middle" fill="#444">two probes</text>
-<path d="M504 1016H555.0M571.0 1016H622M555.0 1004V1028M571.0 1004V1028" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="563" y="999" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">P60.2</text>
-<text x="563" y="1041" font-size="9.3" text-anchor="middle" fill="#444">Tank was at 60 °C,</text>
-<text x="563" y="1052" font-size="9.3" text-anchor="middle" fill="#444">two probes</text>
-<path d="M622 1016H673.0M689.0 1016H740M673.0 1004V1028M689.0 1004V1028" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="681" y="999" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">T49</text>
-<text x="681" y="1041" font-size="9.3" text-anchor="middle" fill="#444">Heater outlet under</text>
-<text x="681" y="1052" font-size="9.3" text-anchor="middle" fill="#444">49 °C</text>
-<path d="M740 1016H791.0M807.0 1016H858M791.0 1004V1028M807.0 1004V1028" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="799" y="999" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">DV107.1</text>
-<text x="799" y="1041" font-size="9.3" text-anchor="middle" fill="#444">Knob DV-107 shut</text>
-<path d="M858 1016H1222" stroke="#00695c" stroke-width="2"/>
-<rect x="1222" y="1001" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1265" y="1020" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XV105</text>
-<text x="1342" y="1012" font-size="11.5" text-anchor="start" fill="#222">Hot valve A, 8 W</text>
-<rect x="8" y="1072" width="1591" height="88" fill="#f6f7f9"/>
-<text x="14" y="1112" font-size="13" text-anchor="start" fill="#777" font-weight="bold">908</text>
-<text x="142" y="1100" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
-<path d="M50 1108H146V1108H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 1108H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1099.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="1112" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
-<text x="209" y="1093" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 1108H319.0M335.0 1108H386M319.0 1096V1120M335.0 1096V1120" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="1091" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TRIPB</text>
-<text x="327" y="1133" font-size="9.3" text-anchor="middle" fill="#444">Scald trip B, other</text>
-<text x="327" y="1144" font-size="9.3" text-anchor="middle" fill="#444">make</text>
-<path d="M386 1108H437.0M453.0 1108H504M437.0 1096V1120M453.0 1096V1120" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="1091" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">DV107.2</text>
-<text x="445" y="1133" font-size="9.3" text-anchor="middle" fill="#444">Knob DV-107 shut</text>
-<path d="M504 1108H1222" stroke="#00695c" stroke-width="2"/>
-<rect x="1222" y="1093" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1265" y="1112" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XV106</text>
-<text x="1342" y="1104" font-size="11.5" text-anchor="start" fill="#222">Hot valve B behind the coil of pipe</text>
-<rect x="8" y="1164" width="1591" height="88" fill="#fff"/>
-<text x="14" y="1204" font-size="13" text-anchor="start" fill="#777" font-weight="bold">909</text>
-<text x="142" y="1192" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
-<path d="M50 1200H146V1200H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 1200H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1191.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="1204" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
-<text x="209" y="1185" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 1200H319.0M335.0 1200H386M319.0 1188V1212M335.0 1188V1212" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="1183" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
-<text x="327" y="1225" font-size="9.3" text-anchor="middle" fill="#444">relay, line 904</text>
-<path d="M386 1200H437.0M453.0 1200H504M437.0 1188V1212M453.0 1188V1212" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="1183" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD2</text>
-<text x="445" y="1225" font-size="9.3" text-anchor="middle" fill="#444">relay, line 413</text>
-<path d="M504 1200H555.0M571.0 1200H622M555.0 1188V1212M571.0 1188V1212" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="563" y="1183" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LS402</text>
-<text x="563" y="1225" font-size="9.3" text-anchor="middle" fill="#444">Flush cup not full</text>
-<path d="M622 1200H1222" stroke="#00695c" stroke-width="2"/>
-<rect x="1222" y="1185" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1265" y="1204" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XV103</text>
-<text x="1342" y="1196" font-size="11.5" text-anchor="start" fill="#222">Top-up of the flush cup</text>
-<rect x="8" y="1256" width="1591" height="88" fill="#f6f7f9"/>
-<text x="14" y="1296" font-size="13" text-anchor="start" fill="#777" font-weight="bold">910</text>
-<text x="142" y="1284" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
-<path d="M50 1292H146V1292H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 1292H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1283.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="1296" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
-<text x="209" y="1277" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 1292H319.0M335.0 1292H386M319.0 1280V1304M335.0 1280V1304" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="1275" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
-<text x="327" y="1317" font-size="9.3" text-anchor="middle" fill="#444">relay, line 904</text>
-<path d="M386 1292H437.0M453.0 1292H504M437.0 1280V1304M453.0 1280V1304" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="1275" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD2</text>
-<text x="445" y="1317" font-size="9.3" text-anchor="middle" fill="#444">relay, line 413</text>
-<path d="M504 1292H555.0M571.0 1292H622M555.0 1280V1304M571.0 1280V1304" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="563" y="1275" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LS501</text>
-<text x="563" y="1317" font-size="9.3" text-anchor="middle" fill="#444">Feed tank not full</text>
-<path d="M622 1292H1222" stroke="#00695c" stroke-width="2"/>
-<rect x="1222" y="1277" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1265" y="1296" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XV104</text>
-<text x="1342" y="1288" font-size="11.5" text-anchor="start" fill="#222">Top-up of the garden&#x27;s feed tank</text>
-<rect x="8" y="1348" width="1591" height="88" fill="#fff"/>
-<text x="14" y="1388" font-size="13" text-anchor="start" fill="#777" font-weight="bold">911</text>
-<text x="142" y="1376" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24A</text>
-<path d="M50 1384H146V1384H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 1384H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1375.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="1388" font-size="10.5" text-anchor="middle" fill="#222">5 A</text>
-<text x="209" y="1369" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 1384H319.0M335.0 1384H386M319.0 1372V1396M335.0 1372V1396" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="1367" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">UVOK</text>
-<text x="327" y="1409" font-size="9.3" text-anchor="middle" fill="#444">Ultraviolet lamp</text>
-<text x="327" y="1420" font-size="9.3" text-anchor="middle" fill="#444">UV-101 lit</text>
-<path d="M386 1384H437.0M453.0 1384H504M437.0 1372V1396M453.0 1372V1396" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="1367" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW1</text>
-<text x="445" y="1409" font-size="9.3" text-anchor="middle" fill="#444">relay, line 903</text>
-<path d="M504 1384H555.0M571.0 1384H622M555.0 1372V1396M571.0 1372V1396" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="563" y="1367" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
-<text x="563" y="1409" font-size="9.3" text-anchor="middle" fill="#444">relay, line 416</text>
-<path d="M622 1384H673.0M689.0 1384H740M673.0 1372V1396M689.0 1372V1396" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="681" y="1367" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
-<text x="681" y="1409" font-size="9.3" text-anchor="middle" fill="#444">relay, line 904</text>
-<path d="M740 1384H791.0M807.0 1384H858M791.0 1372V1396M807.0 1372V1396" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="799" y="1367" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
-<text x="799" y="1409" font-size="9.3" text-anchor="middle" fill="#444">relay, line 417</text>
-<path d="M858 1384H909.0M925.0 1384H976M909.0 1372V1396M925.0 1372V1396" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="917" y="1367" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHA1</text>
-<text x="917" y="1409" font-size="9.3" text-anchor="middle" fill="#444">relay, line 528</text>
-<path d="M976 1384H1027.0M1043.0 1384H1094M1027.0 1372V1396M1043.0 1372V1396" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="1035" y="1367" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHA2</text>
-<text x="1035" y="1409" font-size="9.3" text-anchor="middle" fill="#444">relay, line 529</text>
-<path d="M1094 1384H1222" stroke="#00695c" stroke-width="2"/>
-<rect x="1222" y="1369" width="89.39999999999999" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1267" y="1388" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">WATERPUMP</text>
-<text x="1342" y="1380" font-size="11.5" text-anchor="start" fill="#222">Drinking pump P-101, under the room unit:</text>
-<text x="1342" y="1394" font-size="11.5" text-anchor="start" fill="#222">off with the dosing machine at the 3%</text>
-<text x="1342" y="1408" font-size="11.5" text-anchor="start" fill="#222">warning, and when the lamp UV-101 is not</text>
-<text x="1342" y="1422" font-size="11.5" text-anchor="start" fill="#222">proven lit</text>
-<rect x="8" y="1440" width="1591" height="88" fill="#f6f7f9"/>
-<text x="14" y="1480" font-size="13" text-anchor="start" fill="#777" font-weight="bold">915</text>
-<text x="142" y="1468" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24A</text>
-<path d="M50 1476H146V1476H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 1476H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1467.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="1480" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
-<text x="209" y="1461" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 1476H319.0M335.0 1476H386M319.0 1464V1488M335.0 1464V1488" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="1459" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
-<text x="327" y="1501" font-size="9.3" text-anchor="middle" fill="#444">relay, line 416</text>
-<path d="M386 1476H437.0M453.0 1476H504M437.0 1464V1488M453.0 1464V1488" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="1459" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
-<text x="445" y="1501" font-size="9.3" text-anchor="middle" fill="#444">relay, line 417</text>
-<path d="M504 1476H1222" stroke="#00695c" stroke-width="2"/>
-<rect x="1222" y="1461" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1265" y="1480" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">UVLAMP</text>
-<text x="1342" y="1472" font-size="11.5" text-anchor="start" fill="#222">Its lamp UV-101, off at the same moment</text>
-<text x="1342" y="1486" font-size="11.5" text-anchor="start" fill="#222">(supply A)</text>
-<rect x="8" y="1532" width="1591" height="88" fill="#fff"/>
-<text x="14" y="1572" font-size="13" text-anchor="start" fill="#777" font-weight="bold">916</text>
-<text x="142" y="1560" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24A</text>
-<path d="M50 1568H146V1568H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 1568H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1559.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="1572" font-size="10.5" text-anchor="middle" fill="#222">7 A</text>
-<text x="209" y="1553" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 1568H319.0M335.0 1568H386M319.0 1556V1580M335.0 1556V1580" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="1551" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
-<text x="327" y="1593" font-size="9.3" text-anchor="middle" fill="#444">relay, line 416</text>
-<path d="M386 1568H437.0M453.0 1568H504M437.0 1556V1580M453.0 1556V1580" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="1551" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
-<text x="445" y="1593" font-size="9.3" text-anchor="middle" fill="#444">relay, line 417</text>
-<path d="M504 1568H555.0M571.0 1568H622M555.0 1556V1580M571.0 1556V1580" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="563" y="1551" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW1</text>
-<text x="563" y="1593" font-size="9.3" text-anchor="middle" fill="#444">relay, line 903</text>
-<path d="M622 1568H673.0M689.0 1568H740M673.0 1556V1580M689.0 1556V1580" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="681" y="1551" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
-<text x="681" y="1593" font-size="9.3" text-anchor="middle" fill="#444">relay, line 904</text>
-<path d="M740 1568H791.0M807.0 1568H858M791.0 1556V1580M807.0 1556V1580" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="799" y="1551" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KVB</text>
-<text x="799" y="1593" font-size="9.3" text-anchor="middle" fill="#444">relay, line 141</text>
-<path d="M858 1568H1222" stroke="#00695c" stroke-width="2"/>
-<rect x="1222" y="1553" width="89.39999999999999" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1267" y="1572" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">FLUSHPUMP</text>
-<text x="1342" y="1564" font-size="11.5" text-anchor="start" fill="#222">Rests while supply B is gone, so that A</text>
-<text x="1342" y="1578" font-size="11.5" text-anchor="start" fill="#222">alone can carry the shared bar. Flush</text>
-<text x="1342" y="1592" font-size="11.5" text-anchor="start" fill="#222">pump P-402 in the bath, own pressure</text>
-<text x="1342" y="1606" font-size="11.5" text-anchor="start" fill="#222">switch. It has brushes, so it stops at</text>
-<text x="1342" y="1620" font-size="11.5" text-anchor="start" fill="#222">the 3% warning with the others, and with</text>
-<text x="1342" y="1634" font-size="11.5" text-anchor="start" fill="#222">the water chain</text>
-<rect x="8" y="1624" width="1591" height="180" fill="#f6f7f9"/>
-<text x="14" y="1664" font-size="13" text-anchor="start" fill="#777" font-weight="bold">912</text>
-<text x="142" y="1652" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
-<path d="M50 1660H146V1660H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 1660H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1651.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="1664" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
-<text x="209" y="1645" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 1660H319.0M335.0 1660H386M319.0 1648V1672M335.0 1648V1672" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="1643" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FLOOR.3</text>
-<text x="327" y="1685" font-size="9.3" text-anchor="middle" fill="#444">Leak tapes dry and</text>
-<text x="327" y="1696" font-size="9.3" text-anchor="middle" fill="#444">whole</text>
-<path d="M386 1660H437.0M453.0 1660H504M437.0 1648V1672M453.0 1648V1672" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="1643" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">GREY.3</text>
-<text x="445" y="1685" font-size="9.3" text-anchor="middle" fill="#444">Grey and waste tank</text>
-<text x="445" y="1696" font-size="9.3" text-anchor="middle" fill="#444">not full</text>
-<path d="M504 1660H555.0M571.0 1660H622M555.0 1648V1672M571.0 1648V1672" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="563" y="1643" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FROST.3</text>
-<text x="563" y="1685" font-size="9.3" text-anchor="middle" fill="#444">No pipe corner at 5</text>
-<text x="563" y="1696" font-size="9.3" text-anchor="middle" fill="#444">°C, four sensors</text>
-<text x="563" y="1707" font-size="9.3" text-anchor="middle" fill="#444">TS-107</text>
-<path d="M622 1660H673.0M689.0 1660H740M673.0 1648V1672M689.0 1648V1672" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="681" y="1643" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LEAKR.3</text>
-<text x="681" y="1685" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after a</text>
-<text x="681" y="1696" font-size="9.3" text-anchor="middle" fill="#444">leak</text>
-<path d="M740 1660H791.0M807.0 1660H858M791.0 1648V1672M807.0 1648V1672" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="799" y="1643" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KNOB.3</text>
-<text x="799" y="1685" font-size="9.3" text-anchor="middle" fill="#444">All hand drain knobs</text>
-<text x="799" y="1696" font-size="9.3" text-anchor="middle" fill="#444">shut, a switch at</text>
-<text x="799" y="1707" font-size="9.3" text-anchor="middle" fill="#444">each</text>
-<path d="M858 1660H858" stroke="#00695c" stroke-width="2"/>
-<path d="M622 1752H673.0M689.0 1752H740M673.0 1740V1764M689.0 1740V1764" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="681" y="1735" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFT1</text>
-<text x="681" y="1777" font-size="9.3" text-anchor="middle" fill="#444">relay, line 912</text>
-<path d="M740 1752H858" stroke="#00695c" stroke-width="2"/>
-<path d="M622 1660V1752M858 1660V1752" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M858 1660H1222" stroke="#00695c" stroke-width="2"/>
-<circle cx="1246" cy="1660" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1246" y="1664" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KFT1</text>
-<text x="1342" y="1656" font-size="11.5" text-anchor="start" fill="#222">City water allowed, latched</text>
-<rect x="8" y="1808" width="1591" height="180" fill="#fff"/>
-<text x="14" y="1848" font-size="13" text-anchor="start" fill="#777" font-weight="bold">913</text>
-<text x="142" y="1836" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
-<path d="M50 1844H146V1844H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 1844H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1835.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="1848" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
-<text x="209" y="1829" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 1844H319.0M335.0 1844H386M319.0 1832V1856M335.0 1832V1856" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="1827" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FLOOR.4</text>
-<text x="327" y="1869" font-size="9.3" text-anchor="middle" fill="#444">Leak tapes dry and</text>
-<text x="327" y="1880" font-size="9.3" text-anchor="middle" fill="#444">whole</text>
-<path d="M386 1844H437.0M453.0 1844H504M437.0 1832V1856M453.0 1832V1856" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="1827" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">GREY.4</text>
-<text x="445" y="1869" font-size="9.3" text-anchor="middle" fill="#444">Grey and waste tank</text>
-<text x="445" y="1880" font-size="9.3" text-anchor="middle" fill="#444">not full</text>
-<path d="M504 1844H555.0M571.0 1844H622M555.0 1832V1856M571.0 1832V1856" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="563" y="1827" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FROST.4</text>
-<text x="563" y="1869" font-size="9.3" text-anchor="middle" fill="#444">No pipe corner at 5</text>
-<text x="563" y="1880" font-size="9.3" text-anchor="middle" fill="#444">°C, four sensors</text>
-<text x="563" y="1891" font-size="9.3" text-anchor="middle" fill="#444">TS-107</text>
-<path d="M622 1844H673.0M689.0 1844H740M673.0 1832V1856M689.0 1832V1856" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="681" y="1827" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LEAKR.4</text>
-<text x="681" y="1869" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after a</text>
-<text x="681" y="1880" font-size="9.3" text-anchor="middle" fill="#444">leak</text>
-<path d="M740 1844H791.0M807.0 1844H858M791.0 1832V1856M807.0 1832V1856" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="799" y="1827" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KNOB.4</text>
-<text x="799" y="1869" font-size="9.3" text-anchor="middle" fill="#444">All hand drain knobs</text>
-<text x="799" y="1880" font-size="9.3" text-anchor="middle" fill="#444">shut, a switch at</text>
-<text x="799" y="1891" font-size="9.3" text-anchor="middle" fill="#444">each</text>
-<path d="M858 1844H858" stroke="#00695c" stroke-width="2"/>
-<path d="M622 1936H673.0M689.0 1936H740M673.0 1924V1948M689.0 1924V1948" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="681" y="1919" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFT2</text>
-<text x="681" y="1961" font-size="9.3" text-anchor="middle" fill="#444">relay, line 913</text>
-<path d="M740 1936H858" stroke="#00695c" stroke-width="2"/>
-<path d="M622 1844V1936M858 1844V1936" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M858 1844H1222" stroke="#00695c" stroke-width="2"/>
-<circle cx="1246" cy="1844" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1246" y="1848" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KFT2</text>
-<text x="1342" y="1840" font-size="11.5" text-anchor="start" fill="#222">The same, second</text>
-<rect x="8" y="1992" width="1591" height="88" fill="#f6f7f9"/>
-<text x="14" y="2032" font-size="13" text-anchor="start" fill="#777" font-weight="bold">914</text>
-<text x="142" y="2020" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
-<path d="M50 2028H146V2028H150" stroke="#00695c" stroke-width="2" fill="none"/>
-<path d="M150 2028H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="2019.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
-<text x="209" y="2032" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
-<text x="209" y="2013" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
-<path d="M268 2028H319.0M335.0 2028H386M319.0 2016V2040M335.0 2016V2040" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="327" y="2011" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFT1</text>
-<text x="327" y="2053" font-size="9.3" text-anchor="middle" fill="#444">relay, line 912</text>
-<path d="M386 2028H437.0M453.0 2028H504M437.0 2016V2040M453.0 2016V2040" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="445" y="2011" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFT2</text>
-<text x="445" y="2053" font-size="9.3" text-anchor="middle" fill="#444">relay, line 913</text>
-<path d="M504 2028H555.0M571.0 2028H622M555.0 2016V2040M571.0 2016V2040" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="563" y="2011" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
-<text x="563" y="2053" font-size="9.3" text-anchor="middle" fill="#444">relay, line 416</text>
-<path d="M622 2028H673.0M689.0 2028H740M673.0 2016V2040M689.0 2016V2040" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="681" y="2011" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
-<text x="681" y="2053" font-size="9.3" text-anchor="middle" fill="#444">relay, line 417</text>
-<path d="M740 2028H791.0M807.0 2028H858M791.0 2016V2040M807.0 2016V2040" stroke="#00695c" stroke-width="2" fill="none"/>
-<text x="799" y="2011" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TFULL.1</text>
-<text x="799" y="2053" font-size="9.3" text-anchor="middle" fill="#444">Drinking tank not</text>
-<text x="799" y="2064" font-size="9.3" text-anchor="middle" fill="#444">full</text>
-<path d="M858 2028H1222" stroke="#00695c" stroke-width="2"/>
-<rect x="1222" y="2013" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
-<text x="1265" y="2032" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XVIN</text>
-<text x="1342" y="2024" font-size="11.5" text-anchor="start" fill="#222">Inlet valve for city water into the tank,</text>
-<text x="1342" y="2038" font-size="11.5" text-anchor="start" fill="#222">outdoors, shut without current and at the</text>
-<text x="1342" y="2052" font-size="11.5" text-anchor="start" fill="#222">3% warning</text>
-<text x="20" y="2120" font-size="11" text-anchor="start" fill="#555">Two bars: contact, closed while its relay is held in or all is well. Bars with a stroke: closed while the relay is OFF. Circle: relay or contactor coil. Square box: machine. Round box: a supply made here, used on other lines. A, B: battery halves.</text></svg>
+<text x="20" y="100" font-size="12" text-anchor="start" fill="#222">• Every water valve is shut by its spring without power. Pump, tank valve and house valve share one chain: leak tape, 15 minutes of pumping, low pressure, full or empty tank. Only a person lets the water back. A leak behind a wall without a tape is not found in 60 s.</text>
+<text x="20" y="116" font-size="12" text-anchor="start" fill="#222">• THE CHAIN HOLDS: leak tapes at the foot of the bath cover, on the sink cupboard&#x27;s floor, in the water bay and at both ends of the drinking tank&#x27;s tray; four frost sensors at 5 °C (water bay, heater bay, sink cupboard at the outer wall, box in the shower&#x27;s front corner). The person&#x27;s</text>
+<text x="20" y="132" font-size="12" text-anchor="start" fill="#222">reset counts only with all nine drain knobs shut. It takes pump, both main valves and the water heater.</text>
+<text x="20" y="148" font-size="12" text-anchor="start" fill="#222">• SMOKE OR A HOB ALARM stops the pump and shuts the house valve until a person resets the alarm; the hob alarm also cuts the hob, over both its contactors: the drinking pipes pass near the hob, and water on burning oil is a danger.</text>
+<text x="20" y="164" font-size="12" text-anchor="start" fill="#222">• Trip A and trip B against scalding share no part, no fuse and no valve.</text>
+<text x="20" y="180" font-size="12" text-anchor="start" fill="#222">• Waste tank at 90% shuts the house valve by wire. The acid rinse may not hang on this switch (SAF-46): still open.</text>
+<rect x="8" y="228" width="1827" height="88" fill="#fff"/>
+<text x="14" y="268" font-size="13" text-anchor="start" fill="#777" font-weight="bold">901</text>
+<text x="142" y="256" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 264H146V264H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 264H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="255.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="268" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="249" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 264H1458" stroke="#00695c" stroke-width="2"/>
+<rect x="1458" y="249" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1501" y="268" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">ROUTER</text>
+<text x="1578" y="260" font-size="11.5" text-anchor="start" fill="#222">Phone-network router, 3 W</text>
+<rect x="8" y="320" width="1827" height="88" fill="#f6f7f9"/>
+<text x="14" y="360" font-size="13" text-anchor="start" fill="#777" font-weight="bold">902</text>
+<text x="142" y="348" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24A</text>
+<path d="M50 356H146V356H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 356H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="347.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="360" font-size="10.5" text-anchor="middle" fill="#222">5 A</text>
+<text x="209" y="341" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 356H319.0M335.0 356H386M319.0 344V368M335.0 344V368" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="339" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CLKD</text>
+<text x="327" y="381" font-size="9.3" text-anchor="middle" fill="#444">Dish clock</text>
+<path d="M386 356H1458" stroke="#00695c" stroke-width="2"/>
+<rect x="1458" y="341" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1501" y="360" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">DISH</text>
+<text x="1578" y="352" font-size="11.5" text-anchor="start" fill="#222">Dish, 4 h a day off the grid</text>
+<rect x="8" y="412" width="1827" height="180" fill="#fff"/>
+<text x="14" y="452" font-size="13" text-anchor="start" fill="#777" font-weight="bold">903</text>
+<text x="142" y="440" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 448H146V448H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 448H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="439.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="452" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="433" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 448H319.0M335.0 448H386M319.0 436V460M335.0 436V460" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FLOOR.1</text>
+<text x="327" y="473" font-size="9.3" text-anchor="middle" fill="#444">Leak tapes dry and</text>
+<text x="327" y="484" font-size="9.3" text-anchor="middle" fill="#444">whole</text>
+<path d="M386 448H437.0M453.0 448H504M437.0 436V460M453.0 436V460" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RUNT.1</text>
+<text x="445" y="473" font-size="9.3" text-anchor="middle" fill="#444">Pump has not run 15</text>
+<text x="445" y="484" font-size="9.3" text-anchor="middle" fill="#444">minutes on end</text>
+<path d="M504 448H555.0M571.0 448H622M555.0 436V460M571.0 436V460" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LOWP.1</text>
+<text x="563" y="473" font-size="9.3" text-anchor="middle" fill="#444">Opens after 30 s of</text>
+<text x="563" y="484" font-size="9.3" text-anchor="middle" fill="#444">low pressure with the</text>
+<text x="563" y="495" font-size="9.3" text-anchor="middle" fill="#444">pump running</text>
+<path d="M622 448H673.0M689.0 448H740M673.0 436V460M689.0 436V460" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">GREY.1</text>
+<text x="681" y="473" font-size="9.3" text-anchor="middle" fill="#444">Grey and waste tank</text>
+<text x="681" y="484" font-size="9.3" text-anchor="middle" fill="#444">not full</text>
+<path d="M740 448H791.0M807.0 448H858M791.0 436V460M807.0 436V460" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="799" y="431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TLOW.1</text>
+<text x="799" y="473" font-size="9.3" text-anchor="middle" fill="#444">Drinking tank not</text>
+<text x="799" y="484" font-size="9.3" text-anchor="middle" fill="#444">empty</text>
+<path d="M858 448H909.0M925.0 448H976M909.0 436V460M925.0 436V460" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="917" y="431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FROST.1</text>
+<text x="917" y="473" font-size="9.3" text-anchor="middle" fill="#444">No pipe corner at 5</text>
+<text x="917" y="484" font-size="9.3" text-anchor="middle" fill="#444">°C, four sensors</text>
+<text x="917" y="495" font-size="9.3" text-anchor="middle" fill="#444">TS-107</text>
+<path d="M976 448H1027.0M1043.0 448H1094M1027.0 436V460M1043.0 436V460" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1035" y="431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LEAKR.1</text>
+<text x="1035" y="473" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after a</text>
+<text x="1035" y="484" font-size="9.3" text-anchor="middle" fill="#444">leak</text>
+<path d="M1094 448H1145.0M1161.0 448H1212M1145.0 436V460M1161.0 436V460" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1153" y="431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KNOB.1</text>
+<text x="1153" y="473" font-size="9.3" text-anchor="middle" fill="#444">All hand drain knobs</text>
+<text x="1153" y="484" font-size="9.3" text-anchor="middle" fill="#444">shut, a switch at</text>
+<text x="1153" y="495" font-size="9.3" text-anchor="middle" fill="#444">each</text>
+<path d="M1212 448H1212" stroke="#00695c" stroke-width="2"/>
+<path d="M976 540H1027.0M1043.0 540H1094M1027.0 528V552M1043.0 528V552" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1035" y="523" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW1</text>
+<text x="1035" y="565" font-size="9.3" text-anchor="middle" fill="#444">relay, line 903</text>
+<path d="M1094 540H1212" stroke="#00695c" stroke-width="2"/>
+<path d="M976 448V540M1212 448V540" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M1212 448H1458" stroke="#00695c" stroke-width="2"/>
+<circle cx="1482" cy="448" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1482" y="452" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KFW1</text>
+<text x="1578" y="444" font-size="11.5" text-anchor="start" fill="#222">Dry floor, latched</text>
+<rect x="8" y="596" width="1827" height="180" fill="#f6f7f9"/>
+<text x="14" y="636" font-size="13" text-anchor="start" fill="#777" font-weight="bold">904</text>
+<text x="142" y="624" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 632H146V632H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 632H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="623.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="636" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="617" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 632H319.0M335.0 632H386M319.0 620V644M335.0 620V644" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="615" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FLOOR.2</text>
+<text x="327" y="657" font-size="9.3" text-anchor="middle" fill="#444">Leak tapes dry and</text>
+<text x="327" y="668" font-size="9.3" text-anchor="middle" fill="#444">whole</text>
+<path d="M386 632H437.0M453.0 632H504M437.0 620V644M453.0 620V644" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="615" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">RUNT.2</text>
+<text x="445" y="657" font-size="9.3" text-anchor="middle" fill="#444">Pump has not run 15</text>
+<text x="445" y="668" font-size="9.3" text-anchor="middle" fill="#444">minutes on end</text>
+<path d="M504 632H555.0M571.0 632H622M555.0 620V644M571.0 620V644" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="615" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LOWP.2</text>
+<text x="563" y="657" font-size="9.3" text-anchor="middle" fill="#444">Opens after 30 s of</text>
+<text x="563" y="668" font-size="9.3" text-anchor="middle" fill="#444">low pressure with the</text>
+<text x="563" y="679" font-size="9.3" text-anchor="middle" fill="#444">pump running</text>
+<path d="M622 632H673.0M689.0 632H740M673.0 620V644M689.0 620V644" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="615" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">GREY.2</text>
+<text x="681" y="657" font-size="9.3" text-anchor="middle" fill="#444">Grey and waste tank</text>
+<text x="681" y="668" font-size="9.3" text-anchor="middle" fill="#444">not full</text>
+<path d="M740 632H791.0M807.0 632H858M791.0 620V644M807.0 620V644" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="799" y="615" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TLOW.2</text>
+<text x="799" y="657" font-size="9.3" text-anchor="middle" fill="#444">Drinking tank not</text>
+<text x="799" y="668" font-size="9.3" text-anchor="middle" fill="#444">empty</text>
+<path d="M858 632H909.0M925.0 632H976M909.0 620V644M925.0 620V644" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="917" y="615" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FROST.2</text>
+<text x="917" y="657" font-size="9.3" text-anchor="middle" fill="#444">No pipe corner at 5</text>
+<text x="917" y="668" font-size="9.3" text-anchor="middle" fill="#444">°C, four sensors</text>
+<text x="917" y="679" font-size="9.3" text-anchor="middle" fill="#444">TS-107</text>
+<path d="M976 632H1027.0M1043.0 632H1094M1027.0 620V644M1043.0 620V644" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1035" y="615" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LEAKR.2</text>
+<text x="1035" y="657" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after a</text>
+<text x="1035" y="668" font-size="9.3" text-anchor="middle" fill="#444">leak</text>
+<path d="M1094 632H1145.0M1161.0 632H1212M1145.0 620V644M1161.0 620V644" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1153" y="615" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KNOB.2</text>
+<text x="1153" y="657" font-size="9.3" text-anchor="middle" fill="#444">All hand drain knobs</text>
+<text x="1153" y="668" font-size="9.3" text-anchor="middle" fill="#444">shut, a switch at</text>
+<text x="1153" y="679" font-size="9.3" text-anchor="middle" fill="#444">each</text>
+<path d="M1212 632H1212" stroke="#00695c" stroke-width="2"/>
+<path d="M976 724H1027.0M1043.0 724H1094M1027.0 712V736M1043.0 712V736" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1035" y="707" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
+<text x="1035" y="749" font-size="9.3" text-anchor="middle" fill="#444">relay, line 904</text>
+<path d="M1094 724H1212" stroke="#00695c" stroke-width="2"/>
+<path d="M976 632V724M1212 632V724" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M1212 632H1458" stroke="#00695c" stroke-width="2"/>
+<circle cx="1482" cy="632" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1482" y="636" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
+<text x="1578" y="628" font-size="11.5" text-anchor="start" fill="#222">Dry floor, latched, second</text>
+<rect x="8" y="780" width="1827" height="88" fill="#fff"/>
+<text x="14" y="820" font-size="13" text-anchor="start" fill="#777" font-weight="bold">905</text>
+<text x="142" y="808" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 816H146V816H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 816H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="807.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="820" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="801" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 816H319.0M335.0 816H386M319.0 804V828M335.0 804V828" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="799" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLwat.1</text>
+<text x="327" y="841" font-size="9.3" text-anchor="middle" fill="#444">Night switch: open</text>
+<text x="327" y="852" font-size="9.3" text-anchor="middle" fill="#444">only asleep without a</text>
+<text x="327" y="863" font-size="9.3" text-anchor="middle" fill="#444">post, so the water</text>
+<text x="327" y="874" font-size="9.3" text-anchor="middle" fill="#444">valves rest</text>
+<path d="M386 816H437.0M453.0 816H504M437.0 804V828M453.0 804V828" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="799" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW1</text>
+<text x="445" y="841" font-size="9.3" text-anchor="middle" fill="#444">relay, line 903</text>
+<path d="M504 816H555.0M571.0 816H622M555.0 804V828M571.0 804V828" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="799" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD1</text>
+<text x="563" y="841" font-size="9.3" text-anchor="middle" fill="#444">relay, line 412</text>
+<path d="M622 816H1458" stroke="#00695c" stroke-width="2"/>
+<rect x="1458" y="801" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1501" y="820" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XV101</text>
+<text x="1578" y="812" font-size="11.5" text-anchor="start" fill="#222">Main valve at the tank, 10 W</text>
+<rect x="8" y="872" width="1827" height="88" fill="#f6f7f9"/>
+<text x="14" y="912" font-size="13" text-anchor="start" fill="#777" font-weight="bold">906</text>
+<text x="142" y="900" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 908H146V908H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 908H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="899.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="912" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="893" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 908H319.0M335.0 908H386M319.0 896V920M335.0 896V920" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="891" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KDW</text>
+<text x="327" y="933" font-size="9.3" text-anchor="middle" fill="#444">relay, line 918</text>
+<path d="M386 908H437.0M453.0 908H504M437.0 896V920M453.0 896V920" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="891" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TAPS.1</text>
+<text x="445" y="933" font-size="9.3" text-anchor="middle" fill="#444">The program lets the</text>
+<text x="445" y="944" font-size="9.3" text-anchor="middle" fill="#444">taps run. Stays</text>
+<text x="445" y="955" font-size="9.3" text-anchor="middle" fill="#444">closed while the</text>
+<text x="445" y="966" font-size="9.3" text-anchor="middle" fill="#444">program is off or</text>
+<path d="M504 908H555.0M571.0 908H622M555.0 896V920M571.0 896V920" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="891" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">UVOK.2</text>
+<text x="563" y="933" font-size="9.3" text-anchor="middle" fill="#444">Ultraviolet lamp</text>
+<text x="563" y="944" font-size="9.3" text-anchor="middle" fill="#444">UV-101 lit: both of</text>
+<text x="563" y="955" font-size="9.3" text-anchor="middle" fill="#444">its LED units</text>
+<path d="M622 908H673.0M689.0 908H740M673.0 896V920M689.0 896V920" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="891" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
+<text x="681" y="933" font-size="9.3" text-anchor="middle" fill="#444">relay, line 904</text>
+<path d="M740 908H791.0M807.0 908H858M791.0 896V920M807.0 896V920" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="799" y="891" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD2</text>
+<text x="799" y="933" font-size="9.3" text-anchor="middle" fill="#444">relay, line 413</text>
+<path d="M858 908H909.0M925.0 908H976M909.0 896V920M925.0 896V920" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="917" y="891" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KAP2</text>
+<text x="917" y="933" font-size="9.3" text-anchor="middle" fill="#444">relay, line 433</text>
+<path d="M976 908H1027.0M1043.0 908H1094M1027.0 896V920M1043.0 896V920" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1035" y="891" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHA1</text>
+<text x="1035" y="933" font-size="9.3" text-anchor="middle" fill="#444">relay, line 528</text>
+<path d="M1094 908H1145.0M1161.0 908H1212M1145.0 896V920M1161.0 896V920" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1153" y="891" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHA2</text>
+<text x="1153" y="933" font-size="9.3" text-anchor="middle" fill="#444">relay, line 529</text>
+<path d="M1212 908H1263.0M1279.0 908H1330M1263.0 896V920M1279.0 896V920" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1271" y="891" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TRIPA.1</text>
+<text x="1271" y="933" font-size="9.3" text-anchor="middle" fill="#444">Scald trip A, 46 °C</text>
+<path d="M1330 908H1381.0M1397.0 908H1448M1381.0 896V920M1397.0 896V920" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1389" y="891" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LW90</text>
+<text x="1389" y="933" font-size="9.3" text-anchor="middle" fill="#444">Waste tank under 90%</text>
+<path d="M1448 908H1458" stroke="#00695c" stroke-width="2"/>
+<rect x="1458" y="893" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1501" y="912" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XV102</text>
+<text x="1578" y="904" font-size="11.5" text-anchor="start" fill="#222">Opens only when water is wanted and the</text>
+<text x="1578" y="918" font-size="11.5" text-anchor="start" fill="#222">lamp UV-101 is lit, so no water passes a</text>
+<text x="1578" y="932" font-size="11.5" text-anchor="start" fill="#222">dark lamp by it. House valve behind the</text>
+<text x="1578" y="946" font-size="11.5" text-anchor="start" fill="#222">pump, 10 W</text>
+<rect x="8" y="964" width="1827" height="88" fill="#fff"/>
+<text x="14" y="1004" font-size="13" text-anchor="start" fill="#777" font-weight="bold">907</text>
+<text x="142" y="992" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 1000H146V1000H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 1000H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="991.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="1004" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="985" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1000H319.0M335.0 1000H386M319.0 988V1012M335.0 988V1012" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="983" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLwat.3</text>
+<text x="327" y="1025" font-size="9.3" text-anchor="middle" fill="#444">Night switch: open</text>
+<text x="327" y="1036" font-size="9.3" text-anchor="middle" fill="#444">only asleep without a</text>
+<text x="327" y="1047" font-size="9.3" text-anchor="middle" fill="#444">post, so the water</text>
+<text x="327" y="1058" font-size="9.3" text-anchor="middle" fill="#444">valves rest</text>
+<path d="M386 1000H437.0M453.0 1000H504M437.0 988V1012M453.0 988V1012" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="983" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TRIPA.2</text>
+<text x="445" y="1025" font-size="9.3" text-anchor="middle" fill="#444">Scald trip A, 46 °C</text>
+<path d="M504 1000H555.0M571.0 1000H622M555.0 988V1012M571.0 988V1012" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="983" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">P60.1</text>
+<text x="563" y="1025" font-size="9.3" text-anchor="middle" fill="#444">Tank was at 60 °C,</text>
+<text x="563" y="1036" font-size="9.3" text-anchor="middle" fill="#444">two probes</text>
+<path d="M622 1000H673.0M689.0 1000H740M673.0 988V1012M689.0 988V1012" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="983" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">P60.2</text>
+<text x="681" y="1025" font-size="9.3" text-anchor="middle" fill="#444">Tank was at 60 °C,</text>
+<text x="681" y="1036" font-size="9.3" text-anchor="middle" fill="#444">two probes</text>
+<path d="M740 1000H791.0M807.0 1000H858M791.0 988V1012M807.0 988V1012" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="799" y="983" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">T49</text>
+<text x="799" y="1025" font-size="9.3" text-anchor="middle" fill="#444">Heater outlet under</text>
+<text x="799" y="1036" font-size="9.3" text-anchor="middle" fill="#444">49 °C</text>
+<path d="M858 1000H909.0M925.0 1000H976M909.0 988V1012M925.0 988V1012" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="917" y="983" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">DV107.1</text>
+<text x="917" y="1025" font-size="9.3" text-anchor="middle" fill="#444">Knob DV-107 shut</text>
+<path d="M976 1000H1458" stroke="#00695c" stroke-width="2"/>
+<rect x="1458" y="985" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1501" y="1004" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XV105</text>
+<text x="1578" y="996" font-size="11.5" text-anchor="start" fill="#222">Hot valve A, 8 W</text>
+<rect x="8" y="1056" width="1827" height="88" fill="#f6f7f9"/>
+<text x="14" y="1096" font-size="13" text-anchor="start" fill="#777" font-weight="bold">908</text>
+<text x="142" y="1084" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 1092H146V1092H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 1092H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1083.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="1096" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="1077" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1092H319.0M335.0 1092H386M319.0 1080V1104M335.0 1080V1104" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="1075" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLwat.4</text>
+<text x="327" y="1117" font-size="9.3" text-anchor="middle" fill="#444">Night switch: open</text>
+<text x="327" y="1128" font-size="9.3" text-anchor="middle" fill="#444">only asleep without a</text>
+<text x="327" y="1139" font-size="9.3" text-anchor="middle" fill="#444">post, so the water</text>
+<text x="327" y="1150" font-size="9.3" text-anchor="middle" fill="#444">valves rest</text>
+<path d="M386 1092H437.0M453.0 1092H504M437.0 1080V1104M453.0 1080V1104" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="1075" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TRIPB</text>
+<text x="445" y="1117" font-size="9.3" text-anchor="middle" fill="#444">Scald trip B, other</text>
+<text x="445" y="1128" font-size="9.3" text-anchor="middle" fill="#444">make</text>
+<path d="M504 1092H555.0M571.0 1092H622M555.0 1080V1104M571.0 1080V1104" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="1075" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">DV107.2</text>
+<text x="563" y="1117" font-size="9.3" text-anchor="middle" fill="#444">Knob DV-107 shut</text>
+<path d="M622 1092H1458" stroke="#00695c" stroke-width="2"/>
+<rect x="1458" y="1077" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1501" y="1096" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XV106</text>
+<text x="1578" y="1088" font-size="11.5" text-anchor="start" fill="#222">Hot valve B behind the coil of pipe</text>
+<rect x="8" y="1148" width="1827" height="88" fill="#fff"/>
+<text x="14" y="1188" font-size="13" text-anchor="start" fill="#777" font-weight="bold">909</text>
+<text x="142" y="1176" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 1184H146V1184H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 1184H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1175.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="1188" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="1169" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1184H319.0M335.0 1184H386M319.0 1172V1196M335.0 1172V1196" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="1167" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLwat.6</text>
+<text x="327" y="1209" font-size="9.3" text-anchor="middle" fill="#444">Night switch: open</text>
+<text x="327" y="1220" font-size="9.3" text-anchor="middle" fill="#444">only asleep without a</text>
+<text x="327" y="1231" font-size="9.3" text-anchor="middle" fill="#444">post, so the water</text>
+<text x="327" y="1242" font-size="9.3" text-anchor="middle" fill="#444">valves rest</text>
+<path d="M386 1184H437.0M453.0 1184H504M437.0 1172V1196M453.0 1172V1196" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="1167" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
+<text x="445" y="1209" font-size="9.3" text-anchor="middle" fill="#444">relay, line 904</text>
+<path d="M504 1184H555.0M571.0 1184H622M555.0 1172V1196M571.0 1172V1196" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="1167" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD2</text>
+<text x="563" y="1209" font-size="9.3" text-anchor="middle" fill="#444">relay, line 413</text>
+<path d="M622 1184H673.0M689.0 1184H740M673.0 1172V1196M689.0 1172V1196" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="1167" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LS402</text>
+<text x="681" y="1209" font-size="9.3" text-anchor="middle" fill="#444">Flush cup not full</text>
+<path d="M740 1184H1458" stroke="#00695c" stroke-width="2"/>
+<rect x="1458" y="1169" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1501" y="1188" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XV103</text>
+<text x="1578" y="1180" font-size="11.5" text-anchor="start" fill="#222">Top-up of the flush cup</text>
+<rect x="8" y="1240" width="1827" height="88" fill="#f6f7f9"/>
+<text x="14" y="1280" font-size="13" text-anchor="start" fill="#777" font-weight="bold">910</text>
+<text x="142" y="1268" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 1276H146V1276H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 1276H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1267.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="1280" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="1261" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1276H319.0M335.0 1276H386M319.0 1264V1288M335.0 1264V1288" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="1259" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLwat.7</text>
+<text x="327" y="1301" font-size="9.3" text-anchor="middle" fill="#444">Night switch: open</text>
+<text x="327" y="1312" font-size="9.3" text-anchor="middle" fill="#444">only asleep without a</text>
+<text x="327" y="1323" font-size="9.3" text-anchor="middle" fill="#444">post, so the water</text>
+<text x="327" y="1334" font-size="9.3" text-anchor="middle" fill="#444">valves rest</text>
+<path d="M386 1276H437.0M453.0 1276H504M437.0 1264V1288M453.0 1264V1288" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="1259" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
+<text x="445" y="1301" font-size="9.3" text-anchor="middle" fill="#444">relay, line 904</text>
+<path d="M504 1276H555.0M571.0 1276H622M555.0 1264V1288M571.0 1264V1288" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="1259" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD2</text>
+<text x="563" y="1301" font-size="9.3" text-anchor="middle" fill="#444">relay, line 413</text>
+<path d="M622 1276H673.0M689.0 1276H740M673.0 1264V1288M689.0 1264V1288" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="1259" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LS501</text>
+<text x="681" y="1301" font-size="9.3" text-anchor="middle" fill="#444">Feed tank not full</text>
+<path d="M740 1276H1458" stroke="#00695c" stroke-width="2"/>
+<rect x="1458" y="1261" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1501" y="1280" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XV104</text>
+<text x="1578" y="1272" font-size="11.5" text-anchor="start" fill="#222">Top-up of the garden&#x27;s feed tank</text>
+<rect x="8" y="1332" width="1827" height="88" fill="#fff"/>
+<text x="14" y="1372" font-size="13" text-anchor="start" fill="#777" font-weight="bold">911</text>
+<text x="142" y="1360" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24A</text>
+<path d="M50 1368H146V1368H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 1368H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1359.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="1372" font-size="10.5" text-anchor="middle" fill="#222">5 A</text>
+<text x="209" y="1353" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1368H319.0M335.0 1368H386M319.0 1356V1380M335.0 1356V1380" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="1351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLwat.2</text>
+<text x="327" y="1393" font-size="9.3" text-anchor="middle" fill="#444">Night switch: open</text>
+<text x="327" y="1404" font-size="9.3" text-anchor="middle" fill="#444">only asleep without a</text>
+<text x="327" y="1415" font-size="9.3" text-anchor="middle" fill="#444">post, so the water</text>
+<text x="327" y="1426" font-size="9.3" text-anchor="middle" fill="#444">valves rest</text>
+<path d="M386 1368H437.0M453.0 1368H504M437.0 1356V1380M453.0 1356V1380" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="1351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TAPS.2</text>
+<text x="445" y="1393" font-size="9.3" text-anchor="middle" fill="#444">The program lets the</text>
+<text x="445" y="1404" font-size="9.3" text-anchor="middle" fill="#444">taps run. Stays</text>
+<text x="445" y="1415" font-size="9.3" text-anchor="middle" fill="#444">closed while the</text>
+<text x="445" y="1426" font-size="9.3" text-anchor="middle" fill="#444">program is off or</text>
+<path d="M504 1368H555.0M571.0 1368H622M555.0 1356V1380M571.0 1356V1380" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="1351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">XVO</text>
+<text x="563" y="1393" font-size="9.3" text-anchor="middle" fill="#444">Main valve XV-101</text>
+<text x="563" y="1404" font-size="9.3" text-anchor="middle" fill="#444">stands open, its end</text>
+<text x="563" y="1415" font-size="9.3" text-anchor="middle" fill="#444">switch</text>
+<path d="M622 1368H673.0M689.0 1368H740M673.0 1356V1380M689.0 1356V1380" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="1351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">UVOK.1</text>
+<text x="681" y="1393" font-size="9.3" text-anchor="middle" fill="#444">Ultraviolet lamp</text>
+<text x="681" y="1404" font-size="9.3" text-anchor="middle" fill="#444">UV-101 lit: both of</text>
+<text x="681" y="1415" font-size="9.3" text-anchor="middle" fill="#444">its LED units</text>
+<path d="M740 1368H791.0M807.0 1368H858M791.0 1356V1380M807.0 1356V1380" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="799" y="1351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW1</text>
+<text x="799" y="1393" font-size="9.3" text-anchor="middle" fill="#444">relay, line 903</text>
+<path d="M858 1368H909.0M925.0 1368H976M909.0 1356V1380M925.0 1356V1380" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="917" y="1351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
+<text x="917" y="1393" font-size="9.3" text-anchor="middle" fill="#444">relay, line 416</text>
+<path d="M976 1368H1027.0M1043.0 1368H1094M1027.0 1356V1380M1043.0 1356V1380" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1035" y="1351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
+<text x="1035" y="1393" font-size="9.3" text-anchor="middle" fill="#444">relay, line 904</text>
+<path d="M1094 1368H1145.0M1161.0 1368H1212M1145.0 1356V1380M1161.0 1356V1380" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1153" y="1351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
+<text x="1153" y="1393" font-size="9.3" text-anchor="middle" fill="#444">relay, line 417</text>
+<path d="M1212 1368H1263.0M1279.0 1368H1330M1263.0 1356V1380M1279.0 1356V1380" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1271" y="1351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHA1</text>
+<text x="1271" y="1393" font-size="9.3" text-anchor="middle" fill="#444">relay, line 528</text>
+<path d="M1330 1368H1381.0M1397.0 1368H1448M1381.0 1356V1380M1397.0 1356V1380" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1389" y="1351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHA2</text>
+<text x="1389" y="1393" font-size="9.3" text-anchor="middle" fill="#444">relay, line 529</text>
+<path d="M1448 1368H1458" stroke="#00695c" stroke-width="2"/>
+<rect x="1458" y="1353" width="89.39999999999999" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1503" y="1372" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">WATERPUMP</text>
+<text x="1578" y="1364" font-size="11.5" text-anchor="start" fill="#222">Drinking pump P-101, under the room unit:</text>
+<text x="1578" y="1378" font-size="11.5" text-anchor="start" fill="#222">off with the dosing machine at the 3%</text>
+<text x="1578" y="1392" font-size="11.5" text-anchor="start" fill="#222">warning, and when the lamp UV-101 is not</text>
+<text x="1578" y="1406" font-size="11.5" text-anchor="start" fill="#222">proven lit</text>
+<rect x="8" y="1424" width="1827" height="88" fill="#f6f7f9"/>
+<text x="14" y="1464" font-size="13" text-anchor="start" fill="#777" font-weight="bold">915</text>
+<text x="142" y="1452" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24A</text>
+<path d="M50 1460H146V1460H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 1460H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1451.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="1464" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="1445" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1460H319.0M335.0 1460H386M319.0 1448V1472M335.0 1448V1472" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="1443" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
+<text x="327" y="1485" font-size="9.3" text-anchor="middle" fill="#444">relay, line 416</text>
+<path d="M386 1460H437.0M453.0 1460H504M437.0 1448V1472M453.0 1448V1472" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="1443" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
+<text x="445" y="1485" font-size="9.3" text-anchor="middle" fill="#444">relay, line 417</text>
+<path d="M504 1460H555.0M571.0 1460H622M555.0 1448V1472M571.0 1448V1472" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="1443" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KDL</text>
+<text x="563" y="1485" font-size="9.3" text-anchor="middle" fill="#444">relay, line 919</text>
+<path d="M622 1460H1458" stroke="#00695c" stroke-width="2"/>
+<rect x="1458" y="1445" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1501" y="1464" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">UVLAMP</text>
+<text x="1578" y="1456" font-size="11.5" text-anchor="start" fill="#222">Its lamp UV-101, off at the same moment</text>
+<text x="1578" y="1470" font-size="11.5" text-anchor="start" fill="#222">(supply A). Lit only while water is</text>
+<text x="1578" y="1484" font-size="11.5" text-anchor="start" fill="#222">wanted</text>
+<rect x="8" y="1516" width="1827" height="180" fill="#fff"/>
+<text x="14" y="1556" font-size="13" text-anchor="start" fill="#777" font-weight="bold">917</text>
+<text x="142" y="1544" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 1552H146V1552H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 1552H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1543.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="1556" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1537" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1552H319.0M335.0 1552H386M319.0 1540V1564M335.0 1540V1564" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="1535" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW1</text>
+<text x="327" y="1577" font-size="9.3" text-anchor="middle" fill="#444">relay, line 903</text>
+<path d="M386 1552H437.0M453.0 1552H504M437.0 1540V1564M453.0 1540V1564" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="1535" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
+<text x="445" y="1577" font-size="9.3" text-anchor="middle" fill="#444">relay, line 904</text>
+<path d="M504 1552H555.0M571.0 1552H622M555.0 1540V1564M571.0 1540V1564" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="1535" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">PSW</text>
+<text x="563" y="1577" font-size="9.3" text-anchor="middle" fill="#444">Pressure behind</text>
+<text x="563" y="1588" font-size="9.3" text-anchor="middle" fill="#444">XV-102 has fallen: a</text>
+<text x="563" y="1599" font-size="9.3" text-anchor="middle" fill="#444">tap is open. Set</text>
+<text x="563" y="1610" font-size="9.3" text-anchor="middle" fill="#444">under the pump&#x27;s</text>
+<path d="M622 1552H622" stroke="#00695c" stroke-width="2"/>
+<path d="M504 1644H555.0M571.0 1644H622M555.0 1632V1656M571.0 1632V1656" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="1627" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FSW</text>
+<text x="563" y="1669" font-size="9.3" text-anchor="middle" fill="#444">Water flows behind</text>
+<text x="563" y="1680" font-size="9.3" text-anchor="middle" fill="#444">XV-102, flow switch</text>
+<path d="M622 1644H622" stroke="#00695c" stroke-width="2"/>
+<path d="M504 1552V1644M622 1552V1644" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M622 1552H673.0M689.0 1552H740M673.0 1540V1564M689.0 1540V1564" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="1535" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLwat.5</text>
+<text x="681" y="1577" font-size="9.3" text-anchor="middle" fill="#444">Night switch: open</text>
+<text x="681" y="1588" font-size="9.3" text-anchor="middle" fill="#444">only asleep without a</text>
+<text x="681" y="1599" font-size="9.3" text-anchor="middle" fill="#444">post, so the water</text>
+<text x="681" y="1610" font-size="9.3" text-anchor="middle" fill="#444">valves rest</text>
+<path d="M740 1552H740" stroke="#00695c" stroke-width="2"/>
+<path d="M622 1644H673.0M689.0 1644H740M673.0 1632V1656M689.0 1632V1656" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="1627" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">PHT</text>
+<text x="681" y="1669" font-size="9.3" text-anchor="middle" fill="#444">Two minutes since</text>
+<text x="681" y="1680" font-size="9.3" text-anchor="middle" fill="#444">water was wanted,</text>
+<text x="681" y="1691" font-size="9.3" text-anchor="middle" fill="#444">timer; starts anew</text>
+<text x="681" y="1702" font-size="9.3" text-anchor="middle" fill="#444">once pressure is back</text>
+<path d="M740 1644H740" stroke="#00695c" stroke-width="2"/>
+<path d="M622 1552V1644M740 1552V1644" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M740 1552H1458" stroke="#00695c" stroke-width="2"/>
+<circle cx="1482" cy="1552" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1482" y="1556" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KDT</text>
+<text x="1578" y="1548" font-size="11.5" text-anchor="start" fill="#222">Water is wanted: a tap opens and the</text>
+<text x="1578" y="1562" font-size="11.5" text-anchor="start" fill="#222">pressure behind XV-102 falls, or water</text>
+<text x="1578" y="1576" font-size="11.5" text-anchor="start" fill="#222">flows. Holds on 60 s, so that the</text>
+<text x="1578" y="1590" font-size="11.5" text-anchor="start" fill="#222">pressure tank fills again. Asleep on</text>
+<text x="1578" y="1604" font-size="11.5" text-anchor="start" fill="#222">battery it ends after 2 min, so an empty</text>
+<text x="1578" y="1618" font-size="11.5" text-anchor="start" fill="#222">pressure tank or a stuck switch keeps</text>
+<text x="1578" y="1632" font-size="11.5" text-anchor="start" fill="#222">nothing lit till morning. Off while the</text>
+<text x="1578" y="1646" font-size="11.5" text-anchor="start" fill="#222">water chain is latched</text>
+<rect x="8" y="1700" width="1827" height="88" fill="#f6f7f9"/>
+<text x="14" y="1740" font-size="13" text-anchor="start" fill="#777" font-weight="bold">918</text>
+<text x="142" y="1728" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 1736H146V1736H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 1736H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1727.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="1740" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1721" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1736H319.0M335.0 1736H386M319.0 1724V1748M335.0 1724V1748" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="1719" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KDT</text>
+<text x="327" y="1761" font-size="9.3" text-anchor="middle" fill="#444">relay, line 917</text>
+<path d="M386 1736H1458" stroke="#00695c" stroke-width="2"/>
+<circle cx="1482" cy="1736" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1482" y="1740" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KDW</text>
+<text x="1578" y="1732" font-size="11.5" text-anchor="start" fill="#222">Its contacts: first the lamp, then the</text>
+<text x="1578" y="1746" font-size="11.5" text-anchor="start" fill="#222">house valve and the pump</text>
+<rect x="8" y="1792" width="1827" height="88" fill="#fff"/>
+<text x="14" y="1832" font-size="13" text-anchor="start" fill="#777" font-weight="bold">919</text>
+<text x="142" y="1820" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 1828H146V1828H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 1828H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1819.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="1832" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1813" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1828H319.0M335.0 1828H386M319.0 1816V1840M335.0 1816V1840" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="1811" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KDW</text>
+<text x="327" y="1853" font-size="9.3" text-anchor="middle" fill="#444">relay, line 918</text>
+<path d="M386 1828H1458" stroke="#00695c" stroke-width="2"/>
+<circle cx="1482" cy="1828" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1482" y="1832" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KDL</text>
+<text x="1578" y="1824" font-size="11.5" text-anchor="start" fill="#222">The lamp&#x27;s relay, lets go 5 s after the</text>
+<text x="1578" y="1838" font-size="11.5" text-anchor="start" fill="#222">valve, so the lamp still burns while</text>
+<text x="1578" y="1852" font-size="11.5" text-anchor="start" fill="#222">XV-102 shuts</text>
+<rect x="8" y="1884" width="1827" height="88" fill="#f6f7f9"/>
+<text x="14" y="1924" font-size="13" text-anchor="start" fill="#777" font-weight="bold">916</text>
+<text x="142" y="1912" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24A</text>
+<path d="M50 1920H146V1920H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 1920H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1911.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="1924" font-size="10.5" text-anchor="middle" fill="#222">7 A</text>
+<text x="209" y="1905" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1920H319.0M335.0 1920H386M319.0 1908V1932M335.0 1908V1932" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="1903" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
+<text x="327" y="1945" font-size="9.3" text-anchor="middle" fill="#444">relay, line 416</text>
+<path d="M386 1920H437.0M453.0 1920H504M437.0 1908V1932M453.0 1908V1932" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="1903" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
+<text x="445" y="1945" font-size="9.3" text-anchor="middle" fill="#444">relay, line 417</text>
+<path d="M504 1920H555.0M571.0 1920H622M555.0 1908V1932M571.0 1908V1932" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="1903" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW1</text>
+<text x="563" y="1945" font-size="9.3" text-anchor="middle" fill="#444">relay, line 903</text>
+<path d="M622 1920H673.0M689.0 1920H740M673.0 1908V1932M689.0 1908V1932" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="1903" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFW2</text>
+<text x="681" y="1945" font-size="9.3" text-anchor="middle" fill="#444">relay, line 904</text>
+<path d="M740 1920H791.0M807.0 1920H858M791.0 1908V1932M807.0 1908V1932" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="799" y="1903" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KVB</text>
+<text x="799" y="1945" font-size="9.3" text-anchor="middle" fill="#444">relay, line 141</text>
+<path d="M858 1920H1458" stroke="#00695c" stroke-width="2"/>
+<rect x="1458" y="1905" width="89.39999999999999" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1503" y="1924" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">FLUSHPUMP</text>
+<text x="1578" y="1916" font-size="11.5" text-anchor="start" fill="#222">Rests while supply B is gone, so that A</text>
+<text x="1578" y="1930" font-size="11.5" text-anchor="start" fill="#222">alone can carry the shared bar. Flush</text>
+<text x="1578" y="1944" font-size="11.5" text-anchor="start" fill="#222">pump P-402 in the bath, own pressure</text>
+<text x="1578" y="1958" font-size="11.5" text-anchor="start" fill="#222">switch. It has brushes, so it stops at</text>
+<text x="1578" y="1972" font-size="11.5" text-anchor="start" fill="#222">the 3% warning with the others, and with</text>
+<text x="1578" y="1986" font-size="11.5" text-anchor="start" fill="#222">the water chain</text>
+<rect x="8" y="1976" width="1827" height="180" fill="#fff"/>
+<text x="14" y="2016" font-size="13" text-anchor="start" fill="#777" font-weight="bold">912</text>
+<text x="142" y="2004" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 2012H146V2012H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 2012H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="2003.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="2016" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="1997" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 2012H319.0M335.0 2012H386M319.0 2000V2024M335.0 2000V2024" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="1995" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FLOOR.3</text>
+<text x="327" y="2037" font-size="9.3" text-anchor="middle" fill="#444">Leak tapes dry and</text>
+<text x="327" y="2048" font-size="9.3" text-anchor="middle" fill="#444">whole</text>
+<path d="M386 2012H437.0M453.0 2012H504M437.0 2000V2024M453.0 2000V2024" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="1995" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">GREY.3</text>
+<text x="445" y="2037" font-size="9.3" text-anchor="middle" fill="#444">Grey and waste tank</text>
+<text x="445" y="2048" font-size="9.3" text-anchor="middle" fill="#444">not full</text>
+<path d="M504 2012H555.0M571.0 2012H622M555.0 2000V2024M571.0 2000V2024" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="1995" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FROST.3</text>
+<text x="563" y="2037" font-size="9.3" text-anchor="middle" fill="#444">No pipe corner at 5</text>
+<text x="563" y="2048" font-size="9.3" text-anchor="middle" fill="#444">°C, four sensors</text>
+<text x="563" y="2059" font-size="9.3" text-anchor="middle" fill="#444">TS-107</text>
+<path d="M622 2012H673.0M689.0 2012H740M673.0 2000V2024M689.0 2000V2024" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="1995" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LEAKR.3</text>
+<text x="681" y="2037" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after a</text>
+<text x="681" y="2048" font-size="9.3" text-anchor="middle" fill="#444">leak</text>
+<path d="M740 2012H791.0M807.0 2012H858M791.0 2000V2024M807.0 2000V2024" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="799" y="1995" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KNOB.3</text>
+<text x="799" y="2037" font-size="9.3" text-anchor="middle" fill="#444">All hand drain knobs</text>
+<text x="799" y="2048" font-size="9.3" text-anchor="middle" fill="#444">shut, a switch at</text>
+<text x="799" y="2059" font-size="9.3" text-anchor="middle" fill="#444">each</text>
+<path d="M858 2012H858" stroke="#00695c" stroke-width="2"/>
+<path d="M622 2104H673.0M689.0 2104H740M673.0 2092V2116M689.0 2092V2116" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="2087" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFT1</text>
+<text x="681" y="2129" font-size="9.3" text-anchor="middle" fill="#444">relay, line 912</text>
+<path d="M740 2104H858" stroke="#00695c" stroke-width="2"/>
+<path d="M622 2012V2104M858 2012V2104" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M858 2012H1458" stroke="#00695c" stroke-width="2"/>
+<circle cx="1482" cy="2012" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1482" y="2016" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KFT1</text>
+<text x="1578" y="2008" font-size="11.5" text-anchor="start" fill="#222">City water allowed, latched</text>
+<rect x="8" y="2160" width="1827" height="180" fill="#f6f7f9"/>
+<text x="14" y="2200" font-size="13" text-anchor="start" fill="#777" font-weight="bold">913</text>
+<text x="142" y="2188" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 2196H146V2196H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 2196H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="2187.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="2200" font-size="10.5" text-anchor="middle" fill="#222">1 A</text>
+<text x="209" y="2181" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 2196H319.0M335.0 2196H386M319.0 2184V2208M335.0 2184V2208" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="2179" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FLOOR.4</text>
+<text x="327" y="2221" font-size="9.3" text-anchor="middle" fill="#444">Leak tapes dry and</text>
+<text x="327" y="2232" font-size="9.3" text-anchor="middle" fill="#444">whole</text>
+<path d="M386 2196H437.0M453.0 2196H504M437.0 2184V2208M453.0 2184V2208" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="2179" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">GREY.4</text>
+<text x="445" y="2221" font-size="9.3" text-anchor="middle" fill="#444">Grey and waste tank</text>
+<text x="445" y="2232" font-size="9.3" text-anchor="middle" fill="#444">not full</text>
+<path d="M504 2196H555.0M571.0 2196H622M555.0 2184V2208M571.0 2184V2208" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="2179" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FROST.4</text>
+<text x="563" y="2221" font-size="9.3" text-anchor="middle" fill="#444">No pipe corner at 5</text>
+<text x="563" y="2232" font-size="9.3" text-anchor="middle" fill="#444">°C, four sensors</text>
+<text x="563" y="2243" font-size="9.3" text-anchor="middle" fill="#444">TS-107</text>
+<path d="M622 2196H673.0M689.0 2196H740M673.0 2184V2208M689.0 2184V2208" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="2179" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LEAKR.4</text>
+<text x="681" y="2221" font-size="9.3" text-anchor="middle" fill="#444">Hand reset after a</text>
+<text x="681" y="2232" font-size="9.3" text-anchor="middle" fill="#444">leak</text>
+<path d="M740 2196H791.0M807.0 2196H858M791.0 2184V2208M807.0 2184V2208" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="799" y="2179" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KNOB.4</text>
+<text x="799" y="2221" font-size="9.3" text-anchor="middle" fill="#444">All hand drain knobs</text>
+<text x="799" y="2232" font-size="9.3" text-anchor="middle" fill="#444">shut, a switch at</text>
+<text x="799" y="2243" font-size="9.3" text-anchor="middle" fill="#444">each</text>
+<path d="M858 2196H858" stroke="#00695c" stroke-width="2"/>
+<path d="M622 2288H673.0M689.0 2288H740M673.0 2276V2300M689.0 2276V2300" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="2271" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFT2</text>
+<text x="681" y="2313" font-size="9.3" text-anchor="middle" fill="#444">relay, line 913</text>
+<path d="M740 2288H858" stroke="#00695c" stroke-width="2"/>
+<path d="M622 2196V2288M858 2196V2288" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M858 2196H1458" stroke="#00695c" stroke-width="2"/>
+<circle cx="1482" cy="2196" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1482" y="2200" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KFT2</text>
+<text x="1578" y="2192" font-size="11.5" text-anchor="start" fill="#222">The same, second</text>
+<rect x="8" y="2344" width="1827" height="88" fill="#fff"/>
+<text x="14" y="2384" font-size="13" text-anchor="start" fill="#777" font-weight="bold">914</text>
+<text x="142" y="2372" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
+<path d="M50 2380H146V2380H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 2380H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="2371.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="2384" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="2365" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 2380H319.0M335.0 2380H386M319.0 2368V2392M335.0 2368V2392" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">NLwat.8</text>
+<text x="327" y="2405" font-size="9.3" text-anchor="middle" fill="#444">Night switch: open</text>
+<text x="327" y="2416" font-size="9.3" text-anchor="middle" fill="#444">only asleep without a</text>
+<text x="327" y="2427" font-size="9.3" text-anchor="middle" fill="#444">post, so the water</text>
+<text x="327" y="2438" font-size="9.3" text-anchor="middle" fill="#444">valves rest</text>
+<path d="M386 2380H437.0M453.0 2380H504M437.0 2368V2392M453.0 2368V2392" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFT1</text>
+<text x="445" y="2405" font-size="9.3" text-anchor="middle" fill="#444">relay, line 912</text>
+<path d="M504 2380H555.0M571.0 2380H622M555.0 2368V2392M571.0 2368V2392" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFT2</text>
+<text x="563" y="2405" font-size="9.3" text-anchor="middle" fill="#444">relay, line 913</text>
+<path d="M622 2380H673.0M689.0 2380H740M673.0 2368V2392M689.0 2368V2392" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="681" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK1</text>
+<text x="681" y="2405" font-size="9.3" text-anchor="middle" fill="#444">relay, line 416</text>
+<path d="M740 2380H791.0M807.0 2380H858M791.0 2368V2392M807.0 2368V2392" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="799" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KSPK2</text>
+<text x="799" y="2405" font-size="9.3" text-anchor="middle" fill="#444">relay, line 417</text>
+<path d="M858 2380H909.0M925.0 2380H976M909.0 2368V2392M925.0 2368V2392" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="917" y="2363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">TFULL.1</text>
+<text x="917" y="2405" font-size="9.3" text-anchor="middle" fill="#444">Drinking tank not</text>
+<text x="917" y="2416" font-size="9.3" text-anchor="middle" fill="#444">full</text>
+<path d="M976 2380H1458" stroke="#00695c" stroke-width="2"/>
+<rect x="1458" y="2365" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1501" y="2384" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XVIN</text>
+<text x="1578" y="2376" font-size="11.5" text-anchor="start" fill="#222">Rests asleep on battery. Inlet valve for</text>
+<text x="1578" y="2390" font-size="11.5" text-anchor="start" fill="#222">city water into the tank, outdoors, shut</text>
+<text x="1578" y="2404" font-size="11.5" text-anchor="start" fill="#222">without current and at the 3% warning</text>
+<text x="20" y="2472" font-size="11" text-anchor="start" fill="#555">Two bars: contact, closed while its relay is held in or all is well. Bars with a stroke: closed while the relay is OFF. Circle: relay or contactor coil. Square box: machine. Round box: a supply made here, used on other lines. A, B: battery halves.</text></svg>
