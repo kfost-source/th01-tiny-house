@@ -38,6 +38,7 @@ def hardware_faults():
     yield "refr_rooms_1", "dead inside", {"refr_rooms_1": "dead inside"}
     for k in ("relay_hob", "relay_hob_2"): yield k, "stuck closed", {k: "stuck closed"}
     yield "relay_khd", "stuck in", {"relay_khd": "stuck in"}
+    for k, v in (("uv_lamp", "dead"), ("uv_sensor", "stuck on"), ("tap_switch", "dead"), ("tap_switch", "stuck on"), ("psu_a", "dead"), ("psu_b", "dead"), ("hob_timers", "dead"), ("hob_start", "jammed")): yield k, v, {k: v}
     yield "hood_motor", "dead", {"hood_motor": "dead"}
     for i in (1, 2): yield f"gas_contact_{i}", "wire broken", {f"gas_contact_{i}": "wire broken"}
     yield "alarm reset", "jammed", {"jam_alarm": True}
@@ -228,11 +229,13 @@ DEMANDS = {
     "damp garden at 5 C, the rear tank is full": (3600, 5, ev(drain_full={"garden": True}, rh=.62), dict(hour=10.0, t_out=5, soc=1.0, sun_w=lambda now: 2000.0)),
     "warm day, the rooms unit's funnel is full": (3600, 5, ev(drain_full={"rooms": True}), dict(hour=12.0, t_out=30, t_room=27.0, soc=1.0, sun_w=lambda now: 2500.0)),
     "warm evening, the funnel is full, then frost": (12 * 3600, 20, ev(drain_full={"rooms": True}), dict(hour=19.0, t_out=lambda now: 18 - 2.5 * max(0, now / 3600 % 24 - 19 if now / 3600 % 24 >= 19 else now / 3600 % 24 + 5), t_room=26.5)),
+    "the rooms unit rests, the garden unit is dead behind a wire that says fine": (8 * 3600, 20, lambda h: (h.drain_full.update(rooms=True), h.faults.update(garden_unit="dead", gu_ok=True)), dict(hour=22.0, t_out=12.0, shore=1500.0, soc=1.0)),
+    "a hose at the inlet, the tank a third full": (4 * 3600, 5, lambda h: (setattr(h, "shore_water", True), h.level.update(fresh=.33)), dict(hour=12.0)),
     "a gust of 16 m/s is forecast at noon": (1800, 5, ev(forecast_gust=16.0, storm_due=True), dict(hour=12.0, obey=False)),
-    "a gust of 16 m/s is forecast at night": (1800, 5, ev(forecast_gust=16.0, storm_due=True), dict(hour=1.0, obey=False)),
+    "a gust of 16 m/s is forecast at night": (1800, 5, ev(forecast_gust=16.0, storm_due=True), dict(shore=1500.0, hour=1.0, obey=False)),
     "a gust of 16 m/s is forecast, then the server falls silent": (6 * 3600, 10, "forecast, dead server", dict(hour=12.0, obey=False)),
     "a gust of 13 m/s is forecast, five straps, a live frame": (900, 5, ev(forecast_gust=13.0, straps=5, frame_v=230.0), dict(hour=12.0, obey=False)),
-    "smoke at night while a gust of 16 m/s is forecast": (900, 5, ev(forecast_gust=16.0, storm_due=True, smoke_at={2: True}), dict(hour=1.0, obey=False)),
+    "smoke at night while a gust of 16 m/s is forecast": (900, 5, ev(forecast_gust=16.0, storm_due=True, smoke_at={2: True}), dict(shore=1500.0, hour=1.0, obey=False)),
     "a cell at 54 C in a warm pack, late in the evening": (900, 1, ev(cell_over=10.0), dict(hour=21.0, t_out=30, t_batt=44.0)),
     "a cell at 54 C in a warm pack, two asleep": (900, 1, ev(cell_over=10.0), dict(hour=23.0, t_out=30, t_batt=44.0)),
     "strong wind at night, then the wind meter dies": (3 * 3600, 5, "gust, dead meter", dict(hour=23.0, obey=False)),

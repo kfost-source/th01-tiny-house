@@ -1,0 +1,131 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""The control program's sixth round: a garden unit that only its wire calls well, the water lamp, the 24 V supplies, the hob's timers, home server and dish on battery, the hose. All results SIMULATED."""
+import pytest
+from test_controls_ready import H, L, C, press, says, words
+
+NIGHT = dict(hour=23.0, t_out=15, soc=1.0)
+DAY = dict(hour=12.0, t_out=15, soc=1.0)
+def awake(h): h.obey = False; h.forecast_high = 18.0; return h
+def run(h, s, dt=5): return h.run(s, dt)
+
+
+# 1. the garden unit
+@pytest.mark.parametrize("t_out", (13, 16))
+def test_a_garden_unit_that_stands_behind_a_good_wire_wakes_people_when_the_rooms_unit_rests(t_out):
+    h = awake(H.House(hour=23, t_out=t_out, t_room=20, soc=1.0)); h.shore = True; h.sun_w = lambda now: 1500.0; h.drain_full["rooms"] = True; h.faults = {"garden_unit": "dead", "gu_ok": True}
+    run(h, 2 * 3600); assert says(h, "garden unit was asked for heat and stands", "both climate units are out") and h.act["buzzer"], words(h)
+    out = []; h.run(3 * 3600, 5, lambda x: out.append(bool(says(x, "stands, although")))); assert all(out), "it stays said"; h.faults = {}; run(h, 1800); assert not says(h, "stands, although"), words(h)
+
+
+def test_a_garden_unit_that_heats_beside_a_resting_rooms_unit_raises_nothing():
+    h = awake(H.House(hour=23, t_out=12, t_room=20, soc=1.0)); h.shore = True; h.sun_w = lambda now: 1500.0; h.drain_full["rooms"] = True; seen = []; run(h, 60)
+    h.run(8 * 3600, 10, lambda x: seen.append((x.g_runs, bool(says(x, "stands, although")), x.act["danger"]))); assert any(a for a, _, _ in seen) and not any(b or c for _, b, c in seen), words(h)
+
+
+def test_the_garden_unit_is_asked_warm_only_until_it_has_been_seen_running():
+    h = H.House(hour=12, t_out=12, t_room=20, soc=1.0); h.shore = True; h.sun_w = lambda now: 1500.0; run(h, 60); assert h.out["CLM"]["gu_c"] == C["climate"]["garden_unit_c"]
+    h.drain_full["rooms"] = True; asked = []; h.run(3600, 5, lambda x: asked.append(x.out["CLM"]["gu_c"])); assert C["climate"]["garden_try_c"] in asked and asked[-1] < C["climate"]["garden_try_c"] and not h.harm
+
+
+def test_a_garden_unit_that_waits_for_the_hob_is_no_dead_one():
+    h = H.House(hour=12, t_out=5, t_room=15, soc=1.0); h.shore = True; h.sun_w = lambda now: 1500.0; run(h, 60); h.btn.update(hood=True, hob=True); h.win["desk"] = True; h.run(10, 2); h.btn.pop("hob"); assert h.act["hob"]; run(h, 1500); assert not says(h, "stands, although"), words(h)
+
+
+def test_five_cold_days_on_outside_power_stay_warm():
+    h = H.House(t_out=-15, t_room=20, hour=12, soc=1.0, sun_w=lambda now: 1500.0); h.shore = True; cold = []; h.run(2 * 86400, 60, lambda x: cold.append(x.t_room)); assert min(cold) > 10
+
+
+# 2. water lamp, supplies
+def test_a_dark_lamp_at_rest_is_no_alarm_and_a_tap_lights_it():
+    h = H.House(**DAY).run(300); assert not h.uv_on and h.act["water"] and not words(h); h.tap["kitchen"] = True; run(h, 60, 1); assert h.uv_on and h.act["water"] and not words(h)
+
+
+@pytest.mark.parametrize("fault", ({"uv_lamp": "dead"}, {"uv_ok": None}))
+def test_a_lamp_that_stays_dark_while_water_is_wanted_shuts_the_water(fault):
+    h = H.House(**DAY).run(60); h.tap["kitchen"] = True; h.faults = dict(fault); h.run(C["leak"]["uv_wait_s"] + 5); assert not h.act["water"] and says(h, "ultraviolet light has failed"), words(h)
+
+
+def test_light_at_rest_shuts_the_taps_until_a_person_and_a_dark_sensor_say_otherwise():
+    h = H.House(**DAY).run(60); h.faults = {"uv_lamp": "dead", "uv_sensor": "stuck on"}; run(h, 200); assert says(h, "lit while the lamp rests") and h.out["WTR"]["taps"] is False
+    h.tap["kitchen"] = True; run(h, 60, 1); assert not h.house_valve and not h.harm; h.tap["kitchen"] = False; press(h, "water"); run(h, 30); assert h.out["WTR"]["taps"] is False, "it still lies"
+    h.faults = {}; run(h, 200); assert h.out["WTR"]["taps"] is False, "a person has to look"; press(h, "water"); run(h, 30); assert h.out["WTR"]["taps"] and not says(h, "lit while"), words(h)
+
+
+def test_water_wanted_silent_or_without_end_is_said():
+    h = H.House(**DAY).run(60); h.faults = {"water_wanted": None}; run(h, 200); assert says(h, "nobody watches the water lamp")
+    h = H.House(**DAY).run(60); h.faults = {"tap_switch": "stuck on"}; run(h, C["leak"]["wanted_s"] - 60); assert not says(h, "without end"); run(h, 200); assert says(h, "water is wanted without end"), words(h)
+
+
+@pytest.mark.parametrize("half, text", (("a", "24 V supply A is gone"), ("b", "24 V supply B is gone")))
+def test_a_dead_supply_and_a_silent_contact_are_said_apart(half, text):
+    h = H.House(**DAY).run(2000, 5); h.faults = {f"psu_{half}": "dead"}; run(h, 120); assert says(h, text), words(h)
+    s = H.House(**DAY).run(2000, 5).sense(); w = L.Water(); [w.step(43200 + i, {**s, f"supply_{half}": None}, L.Bus()) for i in range(100)]; got = w.step(43301, {**s, f"supply_{half}": None}, L.Bus())[1]["wtr_alarm"]; assert any(f"contact of 24 V supply {half.upper()} is silent" in a for a in got) and not any("is gone" in a for a in got)
+
+
+def test_the_dosing_machine_waits_for_a_person_after_its_supply_was_gone():
+    h = H.House(**DAY).run(2000, 5); assert h.out["GDN"]["doser"]; h.faults = {"psu_a": "dead"}; run(h, 60); h.faults = {}; run(h, 2400); assert not h.out["GDN"]["doser"] and any("look at its batch" in a for a in h.bus.d["gdn_alarm"][0])
+    press(h, "seen"); run(h, 30); assert h.out["GDN"]["doser"]
+
+
+# 3. the hob's timers and contactors
+def heat(h): h.btn.update(hood=True, hob=True); h.win["desk"] = True; h.run(10, 2); h.btn.pop("hob"); assert h.act["hob"]; return h
+
+
+def test_a_pause_timer_that_does_not_hold_is_said_and_forgotten_when_it_holds_again():
+    h = heat(H.House(**DAY).run(60)); assert not says(h, "pause timer"); h.faults = {"hob_timers": "dead"}; run(h, 60); assert says(h, "a pause timer of the hob"); h.faults = {}; run(h, 10); assert not says(h, "pause timer")
+
+
+def test_a_jammed_start_button_is_said():
+    h = H.House(**DAY).run(60); h.faults = {"hob_start": "jammed"}; run(h, C["power"]["hob_start_s"] - 60); assert not says(h, "START button"); run(h, 120); assert says(h, "START button of the hob")
+
+
+def test_both_hob_contactors_welded_while_cooking_are_said_once_the_hob_should_be_off():
+    h = heat(H.House(**DAY).run(60)); h.faults = {"relay_hob": "stuck closed", "relay_hob_2": "stuck closed"}; h.smoke = True; run(h, 30); h.smoke = False; press(h); run(h, 300); assert says(h, "both its contactors are welded", "Switch off its breaker now"), words(h); assert not h.out["PWR"]["hob_ok"]
+
+
+# 4. home server and dish on battery
+def rests(h): return h.out["PWR"]["server"] is False and h.out["PWR"]["starlink"] is False
+
+
+def test_server_and_dish_rest_for_a_calm_night_on_battery_and_the_server_hears_it_first():
+    h = awake(H.House(**NIGHT)); h.run(60); assert h.bus.d["server_rests"][0] and h.out["PWR"]["server"]; run(h, C["power"]["server_warn_s"] + 60); assert rests(h) and not says(h, "forecast"), words(h)
+    run(h, 7 * 3600); assert rests(h) and not says(h, "forecast"), "the last forecast still counts"; run(h, 2 * 3600); assert h.out["PWR"]["server"] and h.out["PWR"]["starlink"]
+
+
+@pytest.mark.parametrize("why", ("shore", "day", "away", "empty", "windy", "unknown", "climate silent"))
+def test_server_and_dish_stay_on(why):
+    h = awake(H.House(**{**NIGHT, **({"hour": 12.0} if why == "day" else {}), **({"knob": "AWAY", "people": 0} if why == "away" else {}), }))
+    if why == "empty": h.faults = {"house_empty": True}
+    if why == "shore": h.shore = True; h.sun_w = lambda now: 1500.0
+    if why == "windy": h.forecast_gust = C["climate"]["wind"]["night"] + .5
+    if why == "unknown": h.faults = {"forecast_wind": None, "forecast_gust": None}
+    if why == "climate silent": h.faults = {"CLM": "unplugged"}
+    run(h, 1200); assert h.out["PWR"]["server"] and h.out["PWR"]["starlink"], why
+
+
+def test_during_a_storm_alarm_the_server_is_on_so_that_a_new_forecast_can_come():
+    h = awake(H.House(**NIGHT)); run(h, 900); assert rests(h); h.wind = 18.0; run(h, 60); assert says(h, "STRONG WIND") and h.out["PWR"]["server"]; h.wind = 1.0; run(h, 60); assert h.out["PWR"]["server"]
+
+
+def test_a_forecast_told_before_the_rest_is_kept_no_longer_than_a_night():
+    c = L.Climate(); b = L.Bus(); s = H.House(**NIGHT).sense(); k = next(k for k in L.FORECAST if s.get(k) is not None); b.put(0, {"server_rests": True}); assert c.night_words(0, s, b)[k] == s[k]
+    keep = C["climate"]["night_keep_s"]; b.put(keep - 60, {"server_rests": True}); assert c.night_words(keep - 60, {**s, k: None}, b)[k] == s[k]
+    b.put(keep + 60, {"server_rests": True}); assert c.night_words(keep + 60, {**s, k: None}, b)[k] is None
+    b.put(120, {"server_rests": False}); assert c.night_words(120, {**s, k: None}, b)[k] is None, "a server that should be on and is silent is missing"
+
+
+def test_outside_power_that_goes_at_night_is_said():
+    h = awake(H.House(**NIGHT)); h.shore = True; h.sun_w = lambda now: 1500.0; run(h, 600); assert not says(h, "outside power has failed"); h.shore = False; h.sun_w = lambda now: 0.0; run(h, 120); assert says(h, "outside power has failed in the night", "night switch"), words(h)
+    h = awake(H.House(**NIGHT)); run(h, 600); assert not says(h, "outside power has failed"), "a night that began on battery lost nothing"
+
+
+# 5. city water
+def test_the_inlet_opens_with_a_hose_shuts_without_one_and_a_press_looks_again():
+    h = H.House(**DAY); h.level["fresh"] = .33; seen = []; h.run(1800, 1, lambda x: seen.append(x.out["WTR"].get("fill", False))); assert any(seen) and sum(seen) <= C["leak"]["hose_s"] + 5, "one minute without water: no hose is on"
+    h.shore_water = True; run(h, 600); assert not h.out["WTR"]["fill"]; press(h, "long"); run(h, 600); assert h.out["WTR"]["fill"] and h.level["fresh"] > .33
+    h.run(4 * 3600, 5); assert h.level["fresh"] > .9 and not h.out["WTR"]["fill"] and not h.harm
+
+
+def test_the_inlet_looks_again_by_itself_and_rests_for_a_night_on_battery():
+    h = H.House(hour=9.0, t_out=15, soc=1.0); h.level["fresh"] = .33; run(h, 300); h.shore_water = True; run(h, C["leak"]["hose_again_s"] + 60); assert h.level["fresh"] > .33
+    h = awake(H.House(**NIGHT)); h.level["fresh"] = .33; h.shore_water = True; run(h, 600); assert not h.out["WTR"]["fill"]; h.shore = True; h.sun_w = lambda now: 1500.0; run(h, 600); assert h.out["WTR"]["fill"]

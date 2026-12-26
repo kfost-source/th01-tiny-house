@@ -8,6 +8,14 @@ seen_s: 43200           # "seen" keeps the chirp of an alarm off this long. Dang
 clock_step_s: 10        # a clock set back by no more than this is only put right. ASSUMED
 stale_s: 10              # a bus value older than this is treated as missing
 leak:
+  uv_wait_s: 10          # water wanted and no light for this long: the lamp has failed (line 483). ASSUMED
+  uv_after_s: 60         # light this long after water was wanted: the sensor or the lamp's relay lies. ASSUMED
+  wanted_s: 900          # water wanted this long while next to nothing flows (line 480, wiring's page)
+  supply_s: 60           # a 24 V supply gone for this long (lines 478, 479). ASSUMED
+  fill_from: 0.78        # city water fills the drinking tank from here
+  fill_to: 0.95
+  hose_s: 60             # inlet open and no water for this long: no hose. ASSUMED
+  hose_again_s: 21600    # and this long until it looks again. ASSUMED
   flow_l_min: 0.5        # SOURCED, SYS-009
   arrival_l_min: 0.1     # finer limit in Arrival mode: the leak test after the road
   no_fixture_s: 20       # flow with every tap shut
@@ -41,7 +49,8 @@ power:                   # state of charge at which each stage of shedding start
   hob_test_s: 30
   hob_weld_s: 10         # a contactor that is in for this long though it has to be out. ASSUMED
   hob_wire_s: 60
-  hob_request_s: 3660    # the timer behind the hob's button asks for an hour at most (line 505)
+  hob_start_s: 300       # START not let go for this long: held or jammed (line 482). ASSUMED
+  server_warn_s: 300     # home server and dish: this long between the word "you rest" and the cut, for a clean stop. ASSUMED
   shed: [0.45, 0.35, 0.25, 0.12]      # for each battery half by itself: they run apart
   volts_fine: 51.4       # above this, lightly loaded, a half is not nearly empty, whatever one level sensor says
   night_wake: 0.40       # on a cold night on battery this level in either half wakes people, loud at once: the heat will not last until morning. Climate, CALCULATED, under review
@@ -168,6 +177,11 @@ climate:
   screens_wind_m_s: 10   # and come in above this wind, or when the wind is not known. ASSUMED
   cooling_late_s: 200    # cooling asked for this long and the unit does not run, although it reports no fault: such units wait about 3 minutes between starts
   wind_blind_s: 60       # asleep and the wind meter dead for this long: people are woken and leave. ASSUMED
+  garden_unit_c: 18      # the garden unit helps the rooms unit below this, and takes the rooms' own setting when that one rests or fails. ASSUMED
+  garden_try_c: 28       # while the rooms unit rests for its drain, the garden unit is asked for this until its running current has been seen. ASSUMED
+  garden_band_k: 1.5     # colder than its setting by this much it has to run, whatever its own thermostat reads. ASSUMED
+  post_lost_s: 60        # shore power gone for this long while people sleep on it. ASSUMED
+  night_keep_s: 43200    # the last forecast counts this long while the home server rests for a night on battery. ASSUMED
   heating_late_s: 600    # asked for heat and standing still for this long: counts as a climate unit that is out. ASSUMED
   leave_after_s: 1800    # everyone leaves if the cooling is not back by then. Our own choice, not a medical rule; never longer
   co2_alarm_own: 2000    # ppm, SAF-14, separate alarm with its own battery
