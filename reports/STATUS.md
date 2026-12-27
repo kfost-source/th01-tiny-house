@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Climate after house draft 12: boxes, foot, boot, pipe bends, funnel (2026-12-27)
+
+- **Yes to the electric boxes over the rear door and to their cables, with conditions** ([the page](gate-3/climate-draft12.md), [DEC-075](../decisions/DEC-075.md)): the pipes' screwed joints stay about 400 mm from each box, cables run in one piece, boxes closed. **No unit is filled before a test with a heavy, harmless gas, read inside the boxes too; SAF-25 stays unmet.**
+- **Two faults of draft 12 on the frost side, mended on paper:** the boot's open end would freeze with the outdoor air; it now holds to about -13 °C, -12 in strong wind. The lower cord's start cost 1.3 °C. SAF-22 stays unmet until the cold test.
+- **Refrigerant pipes:** plain soft copper cut to length, bent by tool to 24 and 14 mm. Filled sets that ask for 100 mm have no room. So the unit's maker has to allow cut pipes.
+- **Units' feet:** low nut holds (12.8 kN against 9.4); glue and a split pin lock it. The clamping force has little to spare and gets measured at the shaker test PT-55.
+- **Rooms unit's funnel can be cleared from indoors beside a live frame,** unit off, gas fans running; an electrician has to agree and the reach has to be tried.
+- **Weight 0.96 kg less,** likely sum 5,668.9 of 5,670 before the entry steps; 5,669.3 with wiring's open 0.4 kg.
+- One fresh separate reader, twelve findings worked in; the mends are read by their author only. Next: CAD draws `cad/route/climate_draft12.yaml`. Still to be copied to Kurt's computer.
+
 ## Wiring: hot water waits for cold, boxes over the rear door (2026-12-27)
 
 - **Both hot valves rest shut and open only when a tap is open, the lamp is lit, cold water stands under pressure and the house valve has left "shut"** (lines 905 to 923, [the page](gate-3/wiring-hot-lock.md)). SIMULATED with 1,876 single faults. **Hot water stays forbidden and SAF-18 unmet until a draw from rest has been measured at the tap.**

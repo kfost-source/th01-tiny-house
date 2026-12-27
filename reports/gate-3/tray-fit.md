@@ -96,6 +96,8 @@ A plane model of the sheet (5 mm grid, sheet alloy with 160 W/mK, ASSUMED) with 
 - The unit's own cold air, snow in the trays, wind above 25 W/m²K, and lumps of ice that fall from the coil are left out: 1 kg of ice takes a tray's whole heat for more than an hour.
 - Thermostat between run 2 and 3, at (5,036 / 1,580), the coldest spot. The two eyes stay: spout and notch.
 
+**Newer, 2026-12-27: [climate-draft12.md](climate-draft12.md) wins** on the foot's lock, boot and its cable, the lower cord's start, and on how the refrigerant pipes are bent and where their joints stand.
+
 ## 4. Refrigerant pipes
 
 | | Garden unit (upper) | Rooms unit (lower) |

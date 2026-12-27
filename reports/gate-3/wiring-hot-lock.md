@@ -63,7 +63,7 @@ Behind all of it stand both scald trips at 46 °C. They share nothing with the n
 - **Height:** the switches' middle at 1,999, a handle turned up a little higher; the usual limit is 2.0 m ([ECMag](https://www.ecmag.com/magazine/articles/article-detail/how-high-is-too-high-height-limitations-for-switches-and-circuit-breakers)). The upper row needs a step, with the door shut. An electrician judges it.
 - **Aluminium sheet,** 1.0, lids 1.5, edges rounded by 6, lids screwed.
 
-**The climate side:**
+**The climate side** ([climate's answer: yes to building here, with conditions; filling waits for the heavy-gas test](climate-draft12.md)):
 
 - **Air:** the fans blow down from z 1,871; the boxes start at 1,936. The units blow forward from z 2,007 and draw from above: 120 at the sides stay free.
 - **Leaking gas:** it is heavier than air and falls into the trays, whose ends lie 70 beside the boxes. The boxes stand over no tray and hold back no gas. They were under the garden unit's tray before, beside its fans.

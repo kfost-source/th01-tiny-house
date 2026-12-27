@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What climate asks the next house draft to change at the two outdoor units and beside the indoor units (reports/gate-3/climate-draft12.md). mm, plan axes. Read by sim/moisture/climate_draft12.py. PROVISIONAL; sizes ASSUMED until products are chosen.
+joint: {rooms_y_at_most: 480, garden_y: [1670, 1900]}      # screwed joints of the refrigerant pipes, behind the indoor units over their own leak trays: rooms on the sun side of its hole, garden between box and hole. Both about 400 or more from their box
+foot:                # in place of the bent locking washer
+  squeeze: 1         # each rubber ring, set by a sleeve 2 shorter
+  under_nut: 0       # the low nut sits on the washer of 40
+  pin: {d: 1.6, long: 16, over_nut: 1.5}      # split pin through the stud, a second lock of another kind
+  stud_over_nut: 4
+  torque_nm: 10
+  k: [0.15, 0.25]    # friction figure of glued stainless threads, ASSUMED
+  sleeve_mpa: 450    # sleeve turned from cold-drawn A4 bar
+boot:                # boot, sleeve and cable are one piece that slides up 20 on the pipe
+  z: [310, 884]
+  cable_to: 317      # warm end; its cap ends at 310
+  cable_middle: 19.8      # from the pipe's middle, so that it lies on the sleeve; drawn 19
+  turns: {n: 1, z: [317, 323]}      # round the sleeve's lower end, 10 W/m as the rest
+  lead: {leaves_side_z: 850, slack: 60, kind: "plain lead without heat, joined to the warm cable inside the boot at z 870; open loop beside the boot to the upper tray's box of tails"}
+  sleeve: {wall: 1, inside: 32.2, from: 298, to: 372, kind: aluminium}      # in place of the plastic one
+  ring: {z: [884, 905], kind: "soft split foam ring round the pipe over the boot, comes out first"}
+cord_lower_start: [[4869, 1831], [4869, 1875], [4843, 1875], [4843, 2078]]      # touches two sides of the sump, then goes on as drawn
+bend: {gas: 24, liquid: 14}      # middle line: what lever benders for 3/8 and 1/4 in make on bare soft copper, before the foam goes on
+funnel: {bore: 25, stub: 135, cup_l: 0.06, push_mbar: 20, tube: {d: 8, long: 900}, syringe_ml: 100}      # stub between flap and rim; cup ASSUMED
+kg:                  # against what the weight list and house draft 12 hold; masses CALCULATED from the sizes here where a size is given, else ASSUMED
+  soft copper cut to length in place of two filled sets of 4.88 m: -1.08      # 7.0 m (garden 3.0 with its coil, rooms 3.8 and 0.2 indoors) against 9.76, 0.39 kg/m
+  eight bent locking washers go: -0.02
+  eight split pins and longer studs: 0.02
+  aluminium sleeve in place of the plastic one: 0.01
+  boot's foam, cable 57 longer with one turn, soft ring: 0.02
+  lower tray's cord 0.07 m longer: 0.01
+  tube and syringe for the funnel: 0.08
