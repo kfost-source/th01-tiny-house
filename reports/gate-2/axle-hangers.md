@@ -1,5 +1,19 @@
 # Axle hangers: long life misses on paper; lighter frame; two holes in the floor
 
+## UNFINISHED, paused 2026-12-27: hangers with the factor of 1.35 inside the limit
+
+**Work in progress, branch gate2/hanger-reserve. Nobody draws or builds from it; build step R2 stays stopped.** Everything below this section still describes the state before.
+
+- **Proposed:** front plate 10 mm on the 9.5 wall, rear plate 15 mm on a tube wall of 12.7. Files changed: `sim/gooseneck/axle_hanger.yaml`, `.py`, `.txt`. The frame's file, DEC-074 and the weights still hold the old sizes (12 mm, 9.5), so the test that compares them is expected to fail until they follow.
+- **Life at the lower bolts, rear, 1.35 included:** 0.94 by hand, 0.90 in the solid; front 0.53 and 0.48. SIMULATED and CALCULATED.
+- **Beside the weld, 1.35 included:** ground 0.87 front, 0.82 rear; as welded 1.13 and 1.07, so grinding is a condition.
+- **OPEN, the hardest point: beside a washer of the rear lower bolts** the solid gives 56 to 62 of 67 for plain plate, 1.13 to 1.24 with 1.35; held only on the rail's face 72, which is 1.07 before the factor and 1.45 with it (side run, coarse mesh; its line comes into the `.txt` with the next run). The model holds each bolt stiffer than the rail's web does. Whether the code's class for bolted plates already covers this is a question for the reader; other ways are 16 to 18 mm, bigger washers or a softer hold in the model.
+- **Weight:** plates with weld 68.5, thicker tube walls 51.5, together 120.0, 19.1 more than the 100.9 booked. Likely sum about 5,658 of 5,670 kg, middle about 5,745, 75 over. Hitch: about 1 to 2 kg less by a rough sum, still to be run.
+- **Strength:** 2.0 or more of 1.5 with 60% on one axle; the rails 1.92 at 0.5 g sideways.
+- **The same question elsewhere:** the rail's web beside the axles (0.90) and the riser's foot (0.95) carry no 1.35 either.
+- **Overflow of the rear tank, from the frame's side:** both holes, house 4,330/500 and 4,330/180, are free: no cross-member within 260 mm, bracket's leg 66 from the first hole's edge, the rail's flange 52 from the second one's. The rear legs stand at frame x 6,730: whoever draws them leaves the pipe free, frame x 6,749 to 6,785, y -875 to -911, and its way forward to x 6,587, y -1,123. The roof vent above the floor touches no frame part. Read from the frame's file by the author; shell still looks at the floor.
+- **First on resuming:** settle the washer point, rerun `axle_hanger.py` (about 25 minutes), then carry the sizes into `chassis/frame-v1.yaml`, DEC-074, tests and weights, run the hitch load, have a separate reader look, run the whole suite. No reader has seen this part and the suite was not run.
+
 > **WAITS FOR A REDESIGN. Drawing or building from this page is forbidden for now.** A fresh reader found the wheel's straight push missing in the sum at the bolts: the life there is **1.02 of the limit, over it,** where 0.96 stood (CALCULATED). The rear tank's vent of section "Two holes" is withdrawn too. 2026-12-27, shared numbers.
 
 2026-12-27, trailer. Design stage: SIMULATED on the computer and CALCULATED by hand from ASSUMED sections; a shaker test of one real hanger comes next. Decision: [DEC-074](../../decisions/DEC-074.md).

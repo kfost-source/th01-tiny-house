@@ -2,6 +2,10 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## PAUSED: axle hangers with a safety reserve (2026-12-27)
+
+- **Unfinished, on branch gate2/hanger-reserve.** Rear plate 15 mm on a 12.7 wall, front 10 mm on 9.5: 0.94 at the bolts with the factor of 1.35, hand and solid agree. Open: stress beside the washers, up to 1.45 with the factor in a stiff model. 19 kg more, likely sum about 5,658. **R2 stays stopped.** State and next steps: [the page](gate-2/axle-hangers.md), first section.
+
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
 
 - **WAITING FOR A REDESIGN, so nobody draws or builds from them:** the **axle hangers** (DEC-074), the **stand and filter of the garden's 25 L feed tank** (DEC-076) and the **roof vent of the rear dirty tank** (SAF-46). What fails:

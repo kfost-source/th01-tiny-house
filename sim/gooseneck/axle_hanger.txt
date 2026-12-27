@@ -1,28 +1,32 @@
 AXLE HANGER. SIMULATED with CalculiX and the frame model, hand sums CALCULATED; sections ASSUMED. Design stage, shaker test planned. 22.5% of 5,670 kg on the hitch, frame alone.
-Stress at 1 g that lasts 80,000 km three times, no safety factor on it (1.35 where a crack endangers people): cut edge 67.3, beside a weld 48.4 (stress led to the toe), through a weld 19.4, at the bolts 48
+Stress at 1 g that lasts 80,000 km three times, before the safety factor of 1.35 where a crack endangers people; lines that say 1.35 have it in: cut edge 67.3, beside a weld 48.4 (stress led to the toe), through a weld 19.4, at the bolts 48
 
 CURES BY HAND, stress at 1 g of what lasts, kg for all four hangers against the drawing of 2026-12-26
   0 as drawn on 2026-12-26, moments with their signs, corner 2.0: 74 of 67, use 1.10; +0.0 kg
   1 the same in 16 mm plate: 51 of 67, use 0.75; +22.9 kg
   2 a rib 60 x 10 welded over the notch, its weld ends decide: 39 of 43, use 0.90; +6.2 kg
-  3 the tube may lean freely in its clamp: the rails then take the side push alone: safety 1.26 of 1.5 asked; about -4 kg
+  3 the tube may lean freely in its clamp: the rails then take the side push alone: safety 1.25 of 1.5 asked; about -4 kg
   4 bolts press the tube against a wide seat: the shoe stands on the tube's flat, 9.5 inside its walls; 42 kN a bolt bend the wall to 285 and the flat to 513 of 317: yields there while the bolts are tightened, so the pull is lost, and in the hard cases more is asked. WITHDRAWN; shoes that hold the corners are still to be looked at
-  5 PLATE WELDED ROUND THE TUBE by the axle's maker (chosen): model below; +3.7 kg
+  5 plate of 12 welded round a tube of 9.53 wall, both axles alike: at the bolts by hand front 17, rear 49 of 48, 1.37 with 1.35, MISSES; +3.7 kg
+  6 THE SAME, front plate 10 on a wall of 9.53, rear 15 on 12.7 (chosen): model below; +22.8 kg
 
-PLATE AND TUBE AS ONE SOLID, 48063 and 48063 tetrahedra of 10 nodes
-LIFE, stress at 1 g, use of the limit, over 1 misses; edges of the welds as welded
-  front: tube beside the weld, outer side 44, use 0.91 (door side); plate beside the weld, outer face 34, use 0.69 (door side); tube beside the weld, inner side 31, use 0.63 (door side); plate beside the weld, inner face 23, use 0.48 (sun side); plate's edge 20, use 0.29 (door side); through the weld, by hand 5, use 0.26 (sun side). Hardest weld's edge 0.91 as welded, 0.70 ground smooth
-  rear: tube beside the weld, outer side 50, use 1.03 (door side); plate beside the weld, outer face 39, use 0.80 (door side); tube beside the weld, inner side 33, use 0.69 (door side); plate beside the weld, inner face 26, use 0.55 (door side); plate's edge 24, use 0.36 (door side); through the weld, by hand 5, use 0.26 (sun side). Hardest weld's edge 1.03 as welded, 0.79 ground smooth
-  check with 134135 tetrahedra, rear: tube beside the weld, outer side 48, use 0.99 (door side); plate beside the weld, outer face 38, use 0.79 (door side); tube beside the weld, inner side 31, use 0.63 (door side); plate beside the weld, inner face 25, use 0.51 (door side); plate's edge 26, use 0.39 (door side); through the weld, by hand 5, use 0.26 (sun side). Hardest weld's edge 0.99 as welded, 0.76 ground smooth
-  the tube by hand, plain bending inside the hanger: 18 at 1 g; the frame model's sum holds it to weld class 50, 26.9
-  plate at its lower bolts, by hand with the holes off, both bendings and the straight push (the solid is held stiffly there and is left out above z 560): 49 of 48, use 1.02, 1.37 with the factor of 1.35   MISSES
+PLATE AND TUBE AS ONE SOLID, 54289 and 68780 tetrahedra of 10 nodes
+LIFE, stress at 1 g, use of the limit, over 1 misses; edges of the welds as welded, without the 1.35 but where it says so
+  front: tube beside the weld, outer side 40, use 0.84 (door side); plate beside the weld, outer face 31, use 0.63 (door side); tube beside the weld, inner side 29, use 0.59 (door side); plate beside the weld, inner face 20, use 0.41 (sun side); plate's edge 18, use 0.26 (door side); through the weld, by hand 5, use 0.26 (sun side). Hardest weld's edge 0.84 as welded, 0.64 ground smooth, WITH 1.35 1.13 and 0.87
+    at the lower bolts, limit 48: by hand over the whole width 19; in the solid 17 over the strip of the bolt at -131 (door side), use 0.36, WITH 1.35 0.48; beside a washer 31 of 67 for plain plate, with 1.35 0.63
+  rear: tube beside the weld, outer side 38, use 0.79 (door side); plate beside the weld, outer face 37, use 0.76 (door side); tube beside the weld, inner side 26, use 0.53 (door side); plate beside the weld, inner face 28, use 0.58 (door side); plate's edge 25, use 0.37 (door side); through the weld, by hand 5, use 0.28 (sun side). Hardest weld's edge 0.79 as welded, 0.61 ground smooth, WITH 1.35 1.07 and 0.82
+    at the lower bolts, limit 48: by hand over the whole width 33; in the solid 32 over the strip of the bolt at 0 (door side), use 0.67, WITH 1.35 0.90; beside a washer 62 of 67 for plain plate, with 1.35 1.24
+  check with 190820 tetrahedra, rear: tube beside the weld, outer side 37, use 0.76 (door side); plate beside the weld, outer face 36, use 0.74 (door side); tube beside the weld, inner side 23, use 0.48 (door side); plate beside the weld, inner face 27, use 0.57 (door side); plate's edge 27, use 0.40 (door side); through the weld, by hand 5, use 0.28 (sun side). Hardest weld's edge 0.76 as welded, 0.58 ground smooth, WITH 1.35 1.02 and 0.78
+    at the lower bolts, limit 48: by hand over the whole width 33; in the solid 32 over the strip of the bolt at 0 (door side), use 0.67, WITH 1.35 0.90; beside a washer 56 of 67 for plain plate, with 1.35 1.13
+  front tube by hand, plain bending inside the hanger: 16 at 1 g; the frame model's sum holds it to weld class 50, 26.9
+  rear tube by hand, plain bending inside the hanger: 14 at 1 g; the frame model's sum holds it to weld class 50, 26.9
 
 STRENGTH, 1.5 asked, all of the frame's load cases, largest stress led to the weld's edge against yield; second number: 60% on one axle, all loads times 1.2
-  plate away from the weld: 239 of 460, 1.92 times, 1.60 with 60% on one axle (rear, side 0.5 g)
-  tube beside the weld: 159 of 317, 2.00 times, 1.66 with 60% on one axle (rear, side 0.5 g and braking 0.4 g)
-  plate beside the weld: 242 of 460, 1.90 times, 1.58 with 60% on one axle (rear, side 0.5 g)
-  through the weld: 23 of 262, 11.34 times, 9.45 with 60% on one axle (front, side 0.5 g and braking 0.4 g)
+  plate away from the weld: 172 of 460, 2.68 times, 2.23 with 60% on one axle (rear, side 0.5 g)
+  tube beside the weld: 132 of 317, 2.40 times, 2.00 with 60% on one axle (front, side 0.5 g and braking 0.4 g)
+  plate beside the weld: 183 of 460, 2.51 times, 2.09 with 60% on one axle (front, side 0.5 g and braking 0.4 g)
+  through the weld: 23 of 262, 11.26 times, 9.38 with 60% on one axle (rear, side 0.5 g and braking 0.4 g)
 
 WEIGHT, kg
-  plates: front 16.1, rear 16.1
-  all four plates with 1.5 of weld 65.8, thicker wall of both axle tubes 35.1, together 100.9, no clamps; before 97.2, first booked 87
+  plates: front 13.4, rear 20.1
+  all four plates with 1.5 of weld 68.5, thicker wall of both axle tubes 51.5, together 120.0, no clamps; the state before 100.9, with clamps 97.2, first booked 87
