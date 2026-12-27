@@ -92,4 +92,4 @@ A separate reader found the round corners missing in the first model and the wel
 
 ## Evidence
 
-`sim/gooseneck/axle_hanger.py` and `.txt` (CalculiX, 48,063 small solids of ten nodes, 134,135 for the check), `light_parts.py` and `.txt`, `guard_and_clamps.py` for the guard alone.
+`sim/gooseneck/axle_hanger.py` and `.txt` (CalculiX, 48,063 small solids of ten nodes, 134,135 for the check; the line for the bolts was run again alone on 2026-12-27 with the straight push, the coarse solid as well with the same results, the finer one ran out of its 25 minutes and stands from the first run), `light_parts.py` and `.txt`, `guard_and_clamps.py` for the guard alone.
