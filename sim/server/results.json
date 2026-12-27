@@ -41,11 +41,11 @@
  "seen": {
   "first start, seconds": [
    true,
-   11.0
+   4.1
   ],
   "all signals reach the screens, seconds": [
    true,
-   2.5
+   5.6
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -53,7 +53,7 @@
   ],
   "a resident asks for Energy saver, knob on AUTO": [
    true,
-   1.0
+   1.5
   ],
   "a second change within 15 minutes of house time has to wait": [
    true,
@@ -97,7 +97,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   26.5
+   10.5
   ],
   "they arrive, danger included": [
    true,
@@ -107,7 +107,7 @@
     "**SMOKE. Everyone out now** Follow the card. Go back in only",
     "ALARM in the house: smoke, gas, carbon monoxide, bad air or ",
     "Leak found. Water is shut off. 2 times.",
-    "Mode changed. It began 2 min ago; the message was held up."
+    "Mode changed."
    ]
   ],
   "all over: red is gone, seconds": [
@@ -124,13 +124,13 @@
   ],
   "all settled, ticked and typed in: no reason found, seconds": [
    true,
-   1.5
+   1.0
   ],
   "52 typed on a screen in \u00b0F stays 52 there and is 11.1 \u00b0C for the rules": [
    true,
    [
     "Gusts up to 12 mph (5.4 m/s), typed in, just now",
-    "Strongest wind on the roof in the 2 minutes watched: 5 mph (2.2 m/s)",
+    "Strongest wind on the roof in the 1 minutes watched: 5 mph (2.2 m/s)",
     "Limit for tonight's gusts 18 mph (8.0 m/s): six straps set, ground firm and dry",
     "Low of 11.1 \u00b0C (52 \u00b0F), typed in, just now",
     "Outside now: 12 \u00b0C (53.6 \u00b0F)"
@@ -167,7 +167,7 @@
   ],
   "Forget all answers: every box empty, seconds": [
    true,
-   0.5
+   1.0
   ],
   "with hours of five seconds: no reason found": [
    true,
@@ -175,7 +175,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   39.9
+   39.5
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -188,7 +188,7 @@
   "towing, all settled, weighed, ticked: no reason found, seconds": [
    true,
    [
-    1.0,
+    0.5,
     [
      "At most 55 mph. Bends at most 40 mph, and always at least 10 mph less than the yellow sign says; without a sign, at least 10 mph under the legal limit, tight ones slower still. Street corners at most 10 mph.",
      "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."
@@ -196,7 +196,7 @@
     "[]",
     [
      [],
-     40875.0
+     40360.0
     ]
    ]
   ],
@@ -218,7 +218,7 @@
   ],
   "server hangs: the open screen is covered, seconds": [
    true,
-   "6.9"
+   "7.1"
   ],
   "server goes on: uncovered, seconds": [
    true,
@@ -230,15 +230,15 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.7"
+   "1.8"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.21
+   5.23
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
-   167
+   166
   ],
   "the screens say unknown, not the last value": [
    true,
@@ -250,7 +250,7 @@
   ],
   "cable pulled: the screens call themselves blind, seconds": [
    true,
-   30.3
+   30.4
   ],
   "cable back, seconds": [
    true,
@@ -259,8 +259,8 @@
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    17.7,
-    "mosquitto"
+    18.8,
+    "ha"
    ]
   ],
   "history whole afterwards": [
@@ -277,13 +277,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   14.6
+   12.7
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    3121,
-    3230
+    2978,
+    3087
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -295,7 +295,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1608"
+   "0 of 1505"
   ]
  }
 }
