@@ -57,9 +57,23 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   PARK: "Truck plug sits in its parking socket"
   NLday: "Night switch: closed only awake"
   NLwat: "Night switch: open only asleep without a post, so the water valves rest"
-  PSW: "PS-102: cold side behind XV-102 under 1.2 bar, a tap is open. Under the pump's start pressure"
-  PSH: "PS-103: hot main under 1.2 bar, a hot tap is open"
-  PSC: "PS-102, upper contact: cold water is there, closes at 1.5 bar rising, opens at 1.2 falling. One change-over contact can do both jobs"
+  PSW: "PS-102: cold side behind XV-102 under 1.0 bar, a tap is open. Under the pump's start pressure"
+  PSH: "PS-103: hot main under 1.0 bar, a hot tap is open"
+  PSC: "PS-102, upper contact: cold water is there, closes at 1.3 bar rising, opens at 1.0 falling. One change-over contact can do both jobs"
+  PRS: "PS-101: the pump side has pressure, closes at 0.5 bar rising, opens at 0.3 falling"
+  FILLB: "FILL button, pressed: first filling after a drain"
+  FILT: "Four minutes of filling, a timer of its own: runs from the press, opens when they are over, starts anew only with a new press"
+  RB1: "Rinse button 1, pressed"
+  RB2: "Rinse button 2, held"
+  RINT: "Ten minutes for a rinse, runs from the press as the filling timer does"
+  DVO: "Knob DV-107 stands open, the other contact of its switch"
+  HVB: "Cold by-pass HV-102 has been let go, a switch at its handle"
+  T40: "Three probes under 40 °C: trip A, trip B, end of the coil"
+  RINA: "Program: 2 L have run, by-pass let go for 10 s, no probe rose. Dead program: open"
+  RINB: "Program: 1.5 L more have run with button 2. Dead program: open"
+  TOV: "Under 3 °C at the end of the rear tank's overflow, thermostat"
+  GTAPE: "Garden's leak tapes dry and whole"
+  HV6: "Feed tank's drain valve HV-106 stands shut"
   ZSH: "ZS-102: house valve XV-102 stands shut, its end switch"
   PHT: "Two minutes since water was wanted, timer; starts anew once pressure is back and flow has stopped"
   TAPS: "The program lets the taps run. Stays closed while the program is off or dead"
@@ -108,6 +122,8 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   HOBA: "Hob alarm quiet: two devices of different make, one contact each. Each stays in alarm until reset by hand"
   FROST: "No pipe corner at 5 °C, four sensors TS-107"
   KNOB: "All hand drain knobs shut, a switch at each"
+  LS103: "LS-103: water at the heater's top, reset by hand"
+  LS104: "LS-104: element wet and no hotter than its water, reset by hand"
   WHP: "Water heater: water stands in it, valve end switch"
   ASK: "This machine is wanted now"
   BEDL: "Hand switch at the bed: garden lamps"
@@ -133,7 +149,7 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   BEDC: "Bed warmer than 15 °C"
   FLOOR: "Leak tapes dry and whole"
   RUNT: "Pump has not run 15 minutes on end"
-  LOWP: "Opens after 30 s of low pressure with the pump running"
+  LOWP: "PS-101 again: opens after 30 s of low pressure with the pump running"
   GREY: "Grey and waste tank not full"
   TLOW: "Drinking tank not empty"
   TFULL: "Drinking tank not full"
@@ -142,7 +158,7 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   TRIPA: "Scald trip A, 46 °C"
   TRIPB: "Scald trip B, other make"
   P60: "Tank was at 60 °C, two probes"
-  T49: "Heater outlet under 49 °C"
+  T49: "Mixer outlet under 49 °C"
   DV107: "Knob DV-107 shut"
   UVOK: "Ultraviolet lamp UV-101 lit: both of its LED units"
   LS402: "Flush cup not full"
@@ -270,6 +286,7 @@ sheets:
       - {n: 319, from: [L48B], row: [F1, KSB, KBG1, KBG2, [[KADB], [KACB, KPB1, KPB2]]], to: [KTWB], once: true, does: "The same for half B"}
       - {n: 317, from: [BUS$h], row: [F3, KTW$h, TKR.$h, "[60 °C, hand reset; 80 °C fuse]"], to: ["=REARMAT$h"], does: "Rear dirty tank: mat of this half, 60 W, with its own thermostat under the foam, round the outlet valve too. One mat alone holds 5 °C down to -28 °C outdoors in still air"}
       - {n: 318, from: [BUS$h], row: [F3, KTW$h, TKF.$h, "[60 °C, hand reset; 80 °C fuse]"], to: ["=FRONTMAT$h"], does: "Front dirty tank: the same, 80 W"}
+      - {n: 320, from: [BUSB], row: [F1, KTWB, TOV, "[80 °C fuse]"], to: ["=OVERFLOWWARM"], once: true, does: "Bare end of the rear dirty tank's overflow under the floor: 4 W cord for 48 V on half B, so that it stays open in frost"}
       - {n: 313, from: [L48A], row: [F1, KSA, CS1A, TRON.1], to: [KTR1], once: true, does: "Truck charging, contactor 1"}
       - {n: 314, from: [L48A], row: [F1, KSCA, CS2A, TRON.2], to: [KTR2], once: true, does: "Truck charging, contactor 2"}
       - {n: 315, from: [TRUCK], row: ["[60 A at the truck]", "[charger 12/48 V, 360 W]", KTR1, KTR2], to: ["=TRUCKCHARGE"], once: true, does: "Truck to battery A, cut on the 48 V side"}
@@ -286,7 +303,7 @@ sheets:
       - "ONE GAS FAN WITHOUT AIR stops both climate units, hob, heaters, lamps, pump and dosing machine by relay. Nobody sleeps there until it is mended; a second one: everybody out (the program's text)."
       - "DRYING is done by the climate units and the exchanger. The fast step, 45 L/s instead of 15, takes about 60 W more, waits while the water heater runs, and in frost needs the frost heater, so the 30 A post. All its air comes from the bath."
       - "GARDEN FLAP: drive and garden fan hang on one line, 436, so one cut stops the fan and lets the spring shut both leaves. Each leaf has its own end switch at the end far from the drive, with two separate changeover blocks: one for the program, one for the wires here. The fan gets power only while BOTH leaves have moved away. Without power both leaves are shut."
-      - "THE PROGRAM READS lines 460 to 496: both or neither contact of a leaf means a fault. A tray at the outdoor units under 0 °C for 30 minutes, or with water at its notch, is a fault too: ice beside the rear door (lines 484, 485, sheet E8). Water in the exchanger's tray gives a warning, the exchanger runs on."
+      - "THE PROGRAM READS lines 460 to 497: both or neither contact of a leaf means a fault. A tray at the outdoor units under 0 °C for 30 minutes, or with water at its notch, is a fault too: ice beside the rear door (lines 484, 485, sheet E8). Water in the exchanger's tray gives a warning, the exchanger runs on."
       - "ROAD: with the truck plug out of its parking socket every fan, climate unit, heater, lamp and water valve is off. Garden pumps, refrigerator and alarms run on."
       - "Room lamps are not switched by gas: a lamp that burns on makes no spark, the switch would. Whether anything here may switch in battery gas is a fire engineer's question."
     lines:
@@ -369,6 +386,7 @@ sheets:
       - {n: 494, from: [SIR], row: [KZS], to: ["=IN_HOUSE_SHUT"], does: "To the program: house valve stands shut. Out while no water is wanted: stuck open or a broken wire. The lamp burns by itself; the program takes TAPS back, so pump and main valve rest, and says 'use the canister'"}
       - {n: 495, from: [SIR], row: [KHW], to: ["=IN_HOT_OPEN"], does: "To the program: hot may flow. In while no water is wanted: KHW is stuck, hot water off"}
       - {n: 496, from: [PCT], row: ["[plain wire]"], to: ["=IN_COLD_THERE"], does: "To the program: PS-102 says cold water is there. For minutes while the house valve is shut and water flows: stuck, taps off over TAPS"}
+      - {n: 497, from: [SIR], row: [KFL], to: ["=IN_FILLING"], does: "To the program: filling. In for more than five minutes: KFL is stuck and nothing guards the pump against running dry, call"}
       - {n: 484, from: [SIR], row: [YWL.1, YTL.1], to: ["=IN_TRAY_LOW"], does: "To the program: lower warm tray, spout and notch over 0 °C, no water 5 under the notch. Open: ice or water beside the rear door within hours. The unit goes on heating. It counts only while a unit has had power for 45 minutes: a resting tray is cold by plan"}
       - {n: 485, from: [SIU], row: [YWU.1, YTU.1], to: ["=IN_TRAY_UP"], does: "The same for the upper tray"}
       - {n: 486, from: [SIU], row: [GCC], to: ["=IN_GARDEN_COOLS"], does: "To the program (garden_unit_cools): own thermometer on the garden unit's indoor coil, closed while the coil is 5 K colder than the garden's air. A broken wire reads 'heats': so the program compares it with the unit's own report"}
@@ -380,10 +398,11 @@ sheets:
       - {n: 490, from: [SIR], row: [KHQ1], to: ["=IN_HOB_ASK1"], does: "To the program: hob request 1 is in. In without request 2: a stuck START contact, and it keeps the rooms unit off. Both in and no hob for a minute: a stuck contactor KG1 or KG2 holds the hob back and both units rest: say 'press END'"}
       - {n: 491, from: [SIU], row: [KHQ2], to: ["=IN_HOB_ASK2"], does: "The same for request 2 and the garden unit"}
       - {n: 437, from: [V24E], row: [F2, KAIR1, KAIR2, KRG1, KRG2, ASK.FL], to: ["=HOODFLAP"], does: "Hood flap, shut by its spring"}
-      - {n: 438, from: [V24B], row: [F5, KRG1, KRG2, KLB], to: ["=GARDENPUMPS"], does: "Garden pumps, off only in a refrigerant leak. Own water chain of the garden not drawn"}
+      - {n: 438, from: [V24B], row: [F5, KRG1, KRG2, KLB, GTAPE.2], to: ["=GARDENPUMPS"], does: "Garden pumps, off in a refrigerant leak and when a leak tape on the garden's floor is wet or cut"}
+      - {n: 440, from: [V24B], row: [F5, KSPK1, KSPK2, KLB, FLOOR.5, GTAPE.3, HV6.2, ASK.FEED], to: ["=GARDENFEED"], does: "Feed pump P-501 and its lamp UV-501 in the rear corner under the room unit: off at the 3% warning, while a leak tape of the garden or of the house is wet (the tank stands over the water bay) and while the feed tank is being drained"}
       - {n: 424, from: [INVB], row: ["[15 A, 5 mA breaker]", KPR, KSPK2, KAIR2, AIRX.2], to: ["=PREHEATER"], does: "Frost heater of the exchanger, 1 kW, only while air flows through it"}
       - {n: 454, from: [V24E], row: [F1, KSPK1, KAIR1, KPB1, KNA, AIRX.1, KHX1, /KCK], to: [KPR], does: "Frost heater's contactor: half B on a 30 A post, exchanger's panel A alive, hob and cooker socket off"}
-      - {n: 425, from: [V24B], row: [F15, KSPK1, KSPK2, KVA], to: ["=DOSING"], does: "Rests while supply A is gone, so that B alone can carry the shared bar. Nutrient dosing machine, off from the 3% refrigerant warning on. These relays sit outside the gas area"}
+      - {n: 425, from: [V24B], row: [F15, KSPK1, KSPK2, KVA, GTAPE.4], to: ["=DOSING"], does: "Off with a wet garden floor too: it opens the feed valves. Rests while supply A is gone, so that B alone can carry the shared bar. Nutrient dosing machine, off from the 3% refrigerant warning on. These relays sit outside the gas area"}
   - id: E5
     title: "Night lock, machines on 120 V and the room unit's changeover"
     notes:
@@ -405,7 +424,7 @@ sheets:
     lines:
       - {n: 501, from: [V24E], row: [F1, KSPK2, KHA2, ASK.WH], to: [KFA], does: "Shared contactor ahead of the water heater, off with a hob alarm"}
       - {n: 502, from: [V24E], row: [F1, KSPK2, KHA2, [[/KHOB, ASK.B], [KHQ2, NLday.2, KHD, /KRU, /KG1, /KG2]]], to: [KFB], does: "Shared contactor ahead of hob and cooker socket. It stays out while the hob's contactor is in though nobody asked for the hob: a welded KHOB leaves the hob dead and the climate units free"}
-      - {n: 503, from: [V24E], row: [F1, NLday.1, KSPK1, ASK.WH1, OCA, WHP.1, WHP.2, KFW1, KHA1], to: [KWH], does: "Water heater: only with water in it, no hob alarm, water chain well (leak, low pressure, frost, latched), and while the room unit rests or runs low"}
+      - {n: 503, from: [V24E], row: [F1, NLday.1, KSPK1, ASK.WH1, OCA, WHP.1, WHP.2, KFW1, KHA1, /KR1, LS103, LS104], to: [KWH], does: "Water heater: only with water in it, off for the whole ten minutes of a filling or rinse, no dry element, no hob alarm, water chain well (leak, low pressure, frost, latched), and while the room unit rests or runs low"}
       - {n: 505, from: [V24E], row: [F1, NLday.3, KSPK1, KHQ1, KHQ2, KHD, KHA1, /KRU, /KG1, /KG2, KGA1, KGA2], to: [KHOB], does: "Hob"}
       - {n: 506, from: [V24E], row: [F1, NLday.4, KSPK1, KHA1, KHX2, ASK.CK1], to: [KCK], does: "Cooker socket"}
       - {n: 507, from: [V24E], row: [F1, KSPK1, KAIR1, /KRB, /KHQ2, [[KHX2], [/KFB]], /KPT2, ASK.GU1, [[KDRG], [KOC1], [KOC2]]], to: [KG1], does: "Garden unit, contactor 1"}
@@ -519,20 +538,20 @@ sheets:
       - "Every water valve is shut by its spring without power. Pump, tank valve and house valve share one chain: leak tape, 15 minutes of pumping, low pressure, full or empty tank. Only a person lets the water back. A leak behind a wall without a tape is not found in 60 s."
       - "THE CHAIN HOLDS: leak tapes in a row, each with a resistor at its end: dish at the foot of the bath cover, dish behind the sink cupboard, floor of the sink cupboard, tray under the whole water bay, floor behind the shower's sheets in both gaps, both ends of the drinking tank's tray; four frost sensors at 5 °C (water bay, heater bay, sink cupboard at the outer wall, box in the shower's front corner, that one screwed to the metal between both valves). The person's reset counts only with all nine drain knobs shut. It takes pump, both main valves and the water heater."
       - "SMOKE OR A HOB ALARM stops the pump and shuts the house valve until a person resets the alarm; the hob alarm also cuts the hob, over both its contactors: the drinking pipes pass near the hob, and water on burning oil is a danger."
-      - "HOT WAITS FOR COLD: lamp, house valve, cold side over 1.5 bar, then both hot valves (KHW). At the end the hot valves shut 5 s before the house valve. KHW only keeps them shut longer: the trips stand behind it as before."
+      - "HOT WAITS FOR COLD: lamp, house valve, cold side over 1.3 bar, pump side under pressure, then both hot valves (KHW, PS-101). At the end the hot valves shut 5 s before the house valve. KHW only keeps them shut longer: the trips stand behind it as before."
       - "Trip A and trip B against scalding share no part, no fuse and no valve."
       - "Waste tank at 90% shuts the house valve by wire. The acid rinse may not hang on this switch (SAF-46): still open."
     lines:
       - {n: 901, from: [V24E], row: [F2], to: ["=ROUTER"], does: "Phone-network router, 3 W"}
       - {n: 902, from: [V24A], row: [F5, CLKD], to: ["=DISH"], does: "Dish, 4 h a day off the grid"}
-      - {n: 903, from: [V24E], row: [F1, FLOOR.1, RUNT.1, LOWP.1, GREY.1, TLOW.1, FROST.1, [[LEAKR.1, KNOB.1], [KFW1]]], to: [KFW1], does: "Dry floor, latched"}
-      - {n: 904, from: [V24E], row: [F1, FLOOR.2, RUNT.2, LOWP.2, GREY.2, TLOW.2, FROST.2, [[LEAKR.2, KNOB.2], [KFW2]]], to: [KFW2], does: "Dry floor, latched, second"}
+      - {n: 903, from: [V24E], row: [F1, FLOOR.1, RUNT.1, [[LOWP.1], [KFL]], GREY.1, TLOW.1, FROST.1, [[LEAKR.1, KNOB.1], [KFW1]]], to: [KFW1], does: "Dry floor, latched"}
+      - {n: 904, from: [V24E], row: [F1, FLOOR.2, RUNT.2, [[LOWP.2], [KFL]], GREY.2, TLOW.2, FROST.2, [[LEAKR.2, KNOB.2], [KFW2]]], to: [KFW2], does: "Dry floor, latched, second"}
       - {n: 905, from: [V24E], row: [F2, NLwat.1, TAPS.3, KFW1, KRD1], to: ["=XV101"], does: "Main valve at the tank, 10 W. The program can shut it with the taps, for a house valve that is stuck open"}
-      - {n: 906, from: [V24E], row: [F2, KDW, TAPS.1, UVOK.2, KFW2, KRD2, KAP2, KHA1, KHA2, TRIPA.1, LW90], to: ["=XV102"], does: "Opens only when water is wanted and the lamp UV-101 is lit, so no water passes a dark lamp by it. House valve behind the pump, 10 W"}
-      - {n: 907, from: [V24E], row: [F2, KHW, TRIPA.2, P60.1, P60.2, T49, DV107.1], to: ["=XV105"], does: "Hot valve A, 8 W, shut between draws. KHW opens it once cold water is there"}
-      - {n: 908, from: [V24E], row: [F2, NLwat.4, KHW, /KZS, TRIPB, DV107.2], to: ["=XV106"], does: "Hot valve B behind the coil of pipe, in a row with A. It also waits by a contact of its own until the house valve has really left 'shut', so a stuck KHW leaves no hot tap ahead of the cold. Rests asleep on battery: the pump rests then, and an empty pressure tank would leave hot alone"}
-      - {n: 909, from: [V24E], row: [F2, NLwat.6, KFW2, KRD2, LS402], to: ["=XV103"], does: "Top-up of the flush cup"}
-      - {n: 910, from: [V24E], row: [F2, NLwat.7, KFW2, KRD2, LS501], to: ["=XV104"], does: "Top-up of the garden's feed tank"}
+      - {n: 906, from: [V24E], row: [F2, KDW, TAPS.1, UVOK.2, KFW2, KRD2, KAP2, KHA1, KHA2, [[TRIPA.1], [KR1]], LW90], to: ["=XV102", KHV], does: "KHV: a small relay beside the valve, in while the valve has power. Opens only when water is wanted and the lamp UV-101 is lit, so no water passes a dark lamp by it. House valve behind the pump, 10 W"}
+      - {n: 907, from: [V24E], row: [F2, KHW, /KR1, TRIPA.2, P60.1, P60.2, T49, DV107.1], to: ["=XV105"], does: "Hot valve A, 8 W, shut between draws. KHW opens it once cold water is there. Shut during every filling and rinse"}
+      - {n: 908, from: [V24E], row: [F2, [[[[NLwat.4, KHW, /KZS, PRS, /KR1], [KFL, KR1, TRIPA.3]], TRIPB], [KR2, KR1, RB2]], DV107.2], to: ["=XV106"], does: "Hot valve B behind the coil of pipe, in a row with A. It also waits by a contact of its own until the house valve has really left 'shut', so a stuck KHW leaves no hot tap ahead of the cold. Rests asleep on battery: the pump rests then, and an empty pressure tank would leave hot alone. PS-101 (PRS) shuts it whenever the pump side has no pressure, so also in the morning until main valve and pump have come. Filling opens it for cold water only while both trips are well, rinse button 2 only after the first half; valve A is shut in both"}
+      - {n: 909, from: [V24E], row: [F2, NLwat.6, KFW2, KRD2, /KR1, LS402], to: ["=XV103"], does: "Top-up of the flush cup"}
+      - {n: 910, from: [V24E], row: [F2, NLwat.7, KFW2, KRD2, KSPK1, KSPK2, GTAPE.1, HV6.1, /KR1, LS501], to: ["=XV104"], does: "Top-up of the garden's feed tank in the rear corner, under the room unit: off at the 3% warning, with a wet garden floor, while the tank is being drained and during a rinse"}
       - {n: 911, from: [V24A], row: [F5, NLwat.2, TAPS.2, XVO, UVOK.1, KFW1, KSPK1, KFW2, KSPK2, KHA1, KHA2], to: ["=WATERPUMP"], does: "Drinking pump P-101, under the room unit: off with the dosing machine at the 3% warning, and when the lamp UV-101 is not proven lit"}
       - {n: 915, from: [V24A], row: [F2, KSPK1, KSPK2, [[KDL], [/KZS]]], to: ["=UVLAMP"], does: "Its lamp UV-101, off at the same moment (supply A). Lit while water is wanted, and by itself whenever the house valve has left 'shut', also with the water chain latched"}
       - {n: 917, from: [V24E], row: [F1, KFW1, KFW2, [[PSW], [PSH, NLwat.3], [FSW]], [[NLwat.5], [PHT]]], to: [KDH], does: "Water is wanted: a cold or a hot tap opens and the pressure on its side falls, or water flows. Holds on 55 s, so that the pressure tank fills again. Asleep on battery it ends after 2 min, so an empty pressure tank or a stuck switch keeps nothing lit till morning. Off while the water chain is latched. PS-103 is left out asleep on battery, when no hot water comes and its low pressure would use up the 2 min. It stays unplugged until hot water is released: an empty hot main calls without end"}
@@ -541,7 +560,11 @@ sheets:
       - {n: 919, from: [V24E], row: [F1, KDW], to: [KDL], does: "The lamp's relay, lets go 5 s after the valve, so the lamp still burns while XV-102 shuts"}
       - {n: 921, from: [V24E], row: [F1, ZSH], to: [KZS], does: "House valve stands shut. Out: it has left 'shut', or the wire is broken: the lamp burns"}
       - {n: 922, from: [V24E], row: [F1, PSC], to: [">PCT"], does: "Cold water is there"}
-      - {n: 923, from: [PCT], row: [KDH, UVOK.4], to: [KHW], does: "HOT MAY FLOW: water is wanted, the lamp is lit and the cold side stands over 1.5 bar. Any one of them gone, or a broken wire: both hot valves shut"}
+      - {n: 923, from: [PCT], row: [KDH, UVOK.4, KHV], to: [KHW], does: "HOT MAY FLOW: water is wanted, the lamp is lit, the house valve has power and the cold side stands over 1.3 bar. Any one of them gone, or a broken wire: both hot valves shut"}
+      - {n: 924, from: [V24E], row: [F1, RINT, [[RB1, /KR2], [FILLB.2, /KR2], [KR1]]], to: [KR1], does: "RINSE OR FILLING, ten minutes from the press: hot valve A shut, top-ups locked so that the meter counts only this water, house valve allowed though trip A stands. After a power cut: from the start. A stuck KR2 lets no rinse begin"}
+      - {n: 925, from: [V24E], row: [F1, KR1, T40.1, T40.2, T40.3, [[DVO, HVB.1, RINA], [KR2]]], to: [KR2], does: "Rinse, first half done: knob DV-107 open, 2 L through the by-pass, by-pass let go, three probes under 40 °C by wire. A probe that rises takes it back"}
+      - {n: 926, from: [V24E], row: [F1, KR2, DV107.3, HVB.2, RINB], to: ["=TRIPRESET"], does: "Lets the reset buttons of both scald trips work: only after the whole rinse, knob shut, by-pass let go. To buy: trips that go on tripping with the reset held"}
+      - {n: 927, from: [V24E], row: [F1, FILT, [[FILLB.1], [KFL]]], to: [KFL], does: "FILLING, four minutes: the pump may run past its low-pressure guard and hot valve B lets cold water through the by-pass; water heater off. A jammed button gives four minutes once"}
       - {n: 916, from: [V24A], row: [F7, KSPK1, KSPK2, KFW1, KFW2, KVB], to: ["=FLUSHPUMP"], does: "Rests while supply B is gone, so that A alone can carry the shared bar. Flush pump P-402 in the bath, own pressure switch. It has brushes, so it stops at the 3% warning with the others, and with the water chain"}
       - {n: 912, from: [V24E], row: [F1, FLOOR.3, GREY.3, FROST.3, [[LEAKR.3, KNOB.3], [KFT1]]], to: [KFT1], does: "City water allowed, latched"}
       - {n: 913, from: [V24E], row: [F1, FLOOR.4, GREY.4, FROST.4, [[LEAKR.4, KNOB.4], [KFT2]]], to: [KFT2], does: "The same, second"}
@@ -594,5 +617,5 @@ load24:
     "=GARDENFLAP": [1.5, 5, "S, drying-duct.md; start A"]
     "=GARDENPUMPS": [55, 120, A]
     "shower fan": [8, 16, "A, water/loads-water-climate.csv"]
-    "garden feed pump and its lamp": [54, 114, A]
+    "=GARDENFEED": [54, 114, A]
     "=DOSING": [237, 237, "S, ICD-01, its peak held on; 36 W on average"]

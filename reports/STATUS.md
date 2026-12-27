@@ -25,11 +25,12 @@
 
 ## Wiring: hot water waits for cold, boxes over the rear door (2026-12-27)
 
-- **Both hot valves rest shut and open only when a tap is open, the lamp is lit, cold water stands under pressure and the house valve has left "shut"** (lines 905 to 923, [the page](gate-3/wiring-hot-lock.md)). SIMULATED with 1,876 single faults. **Hot water stays forbidden and SAF-18 unmet until a draw from rest has been measured at the tap.**
-- **The two electric boxes move over the rear door,** 120 mm clear of both climate units, over 200 from the leak fans; a lockable switch in each instead of one for both ([DEC-073](../decisions/DEC-073.md)). Climate and an electrician still have to agree, CAD has to draw them (`electronics/power/rear_boxes.yaml`).
+- **Both hot valves rest shut and open only when a tap is open, the lamp is lit, cold water stands under pressure, the pump side has pressure and the house valve has left "shut"** (lines 905 to 927, [the page](gate-3/wiring-hot-lock.md)). SIMULATED with 1,958 single electrical faults, also in the morning after a night on battery. **Hot water stays forbidden and SAF-18 unmet until a draw from rest has been measured at the tap.**
+- **The two electric boxes move over the rear door,** 120 mm clear of both climate units, over 200 from the leak fans; a lockable switch in each instead of one for both ([DEC-077](../decisions/DEC-077.md)). Climate says yes with conditions, an electrician still has to judge, CAD has to draw them (`electronics/power/rear_boxes.yaml`).
 - **Every cable has its place in its own unit's wall hole.** A tripped cut-out of a warm tray calls over board 1.
-- **Weight: no change,** likely sum 5,669.9 of 5,670. **About 0.4 kg of cables to the trays may be missing in the list; a 5 L vessel at the heater would cover it.** The leads of the loose ground panels bring half a kilogram only.
-- One fresh separate reader, nine points, all worked in or named; the mends are read by their author only. Still to be copied to Kurt's computer.
+- **New by wire:** FILL button (4 minutes past the low-pressure guard), two rinse buttons after a scald trip, garden feed pump, its lamp and top-up valve off at the 3% gas warning, 4 W cord at the rear tank's overflow.
+- **Weight 1.4 kg more, tray cables included:** likely sum 5,670.5 of 5,670, 0.5 over; plumbing's 5 L vessel at the heater would make 5,670.0. The leads of the loose ground panels bring half a kilogram only.
+- Two fresh separate readers, nine points each, all worked in or named; the last nine mends are read by their author only. Still to be copied to Kurt's computer.
 
 ## Plumbing: frost, front valve box, drains, switches, places (2026-12-27)
 

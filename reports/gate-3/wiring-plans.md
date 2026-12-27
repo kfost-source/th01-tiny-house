@@ -8,7 +8,7 @@
 - **One whole sensor or switch that always says "well" goes unnoticed** for refrigerant, wet floor, the truck plug's socket, one gas fan's air switch, and the main or red switch itself. Smoke, carbon monoxide, battery gas, wheels, frame watch, water and heat at the batteries have two devices each.
 - **That checks the plan on paper, not a house.** Still to be tried: two faults at once, shorts between wires, wrong wiring, timing, fire in the bay.
 - **72 hours without sun is not reachable where the house needs heat.** Aged battery, everything off that may go off: about 51 h with no heating at all, 21 h in a Minneapolis January.
-- Weight of the power equipment: 163 kg, was 154. The old packs' cables are out, 232 relays and contactors are in.
+- Weight of the power equipment: 164 kg, was 154. The old packs' cables are out, 238 relays and contactors are in.
 - The relays need more power than planned: 73 W off the grid instead of 12.
 - **New on 2026-12-26:** [a full drain stops a climate unit only over 10 °C outdoors, garden flap, hob alarm, frost sensors in the water chain](wiring-frost-flap.md). That page counts where it differs.
 - **New on 2026-12-25, evening: a lock in the wires.** After heat, battery gas, water or fire at the batteries, or when a half drops out by itself, START stays dead until a professional turns a key inside the closed bay (section "The lock"). It holds after a power loss, and a dead sensor locks too. **Two readers got past the first versions. The lock is now a new, simpler one (DEC-063):** a permit for one start, spent when BOX is pressed. A program walked it through every order of switching, with all parts well and with every single fault: no way past on paper. **It stands on a proof that the maker's box is really closed; that part is still to be found.**
@@ -232,7 +232,7 @@ From the [manual, version 2.0](https://manuals.plus/_mg/master-lv-battery-manage
 | Fuses, breakers, buses, solar shutdown | 19.0 with contactors | 15.0 |
 | Relays and contactors, counted | | 26.6 |
 | Charge meters, earth-fault switch | | 2.4 |
-| **All power equipment and wiring** | **153.8** | **163.4** |
+| **All power equipment and wiring** | **153.8** | **163.8** |
 
 - Buttons, lamps, key switches, start timers and the emptying resistor, about 2.5 kg (A), are not in it.
 - The capacitor row (12 kg, A) and the alarm boards (9 kg, A) are not in it.
