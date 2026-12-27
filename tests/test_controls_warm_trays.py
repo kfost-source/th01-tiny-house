@@ -390,10 +390,32 @@ def test_a_flickering_contact_at_a_warm_tray_is_no_ice():
 @pytest.mark.parametrize("wind, told, wakes", ((2.0, 4.0, False), (6.0, 4.0, True), (2.0, 7.0, True), (2.0, None, True), (None, 4.0, True)))
 def test_in_strong_wind_the_sleeping_line_is_the_trays_line(wind, told, wakes, monkeypatch):
     monkeypatch.setitem(L.CFG["trays"], "cold_tested", True); assert C["climate"]["sleep_low_c"]["shore2"] < -4 < C["trays"]["wind_c"]
-    h = post(H.House(t_out=-4, hour=23, soc=1.0)); h.forecast_gust = told; h.wind = wind or 2.0; h.faults = {"wind": None} if wind is None else {}; run(h, 600); assert says(h, "TOO COLD OUTSIDE FOR WHAT STILL WORKS") == wakes, words(h)
+    h = post(H.House(t_out=-4, hour=23, soc=1.0)); h.forecast_gust = told; h.wind = wind or 2.0; h.faults = {"wind": None} if wind is None else {}; run(h, 600); assert says(h, "TOO COLD OUTSIDE FOR") == (wakes and None not in (wind, told)), "a short silence wakes nobody"; run(h, 900); assert says(h, "TOO COLD OUTSIDE FOR WHAT STILL WORKS") == wakes, words(h)
 
 
 def test_a_gust_counts_for_an_hour_and_the_server_knows_the_same_line():
     import may_we as W
     h = post(H.House(t_out=-4, hour=22, soc=1.0)); h.forecast_gust = 4.0; h.wind = 6.0; run(h, 300); h.wind = 2.0; run(h, 1800); assert says(h, "TOO COLD OUTSIDE"); run(h, 2400); assert not says(h, "TOO COLD OUTSIDE"), words(h)
     assert W.TRAY_WIND_C == C["trays"]["wind_c"] + C["climate"]["forecast_error_k"] and abs(W.TRAY_WIND_MPH * .44704 - C["trays"]["wind_m_s"]) < .05
+
+
+# 11. what the fourth fresh reader found
+def test_a_typed_strong_forecast_and_a_set_clock_count_for_the_line(monkeypatch):
+    monkeypatch.setitem(L.CFG["trays"], "cold_tested", True); h = post(H.House(t_out=-4, hour=3, soc=1.0)); h.forecast_gust = 4.0; run(h, 300); assert not says(h, "TOO COLD OUTSIDE"); h.faults = {"forecast_wind": 7.0, "forecast_wind_age_h": 1.0}; run(h, 100); assert says(h, "TOO COLD OUTSIDE"), words(h)
+    h.faults = {}; run(h, 100); h.wind = 6.0; run(h, 100); h.wind = 2.0; h.now -= 9000; run(h, 1200); assert says(h, "TOO COLD OUTSIDE"), words(h)
+
+
+def test_a_chattering_contact_hides_no_dead_cable_and_a_mended_tray_is_soon_good():
+    h = frost(t_out=-5); h.faults = {"cable_low": "dead"}; seen = []
+    def chatter(x): x.faults.update(tray_low=True) if int(x.now - x.start) % 40 < 20 else x.faults.pop("tray_low", None); seen.append(count(x, "REAR STEPS"))
+    run(h, 60); h.run(4 * 3600, 5, chatter); assert seen[-1]
+    h.faults = {"cable_low": "dead"}; run(h, 20 * 3600); h.faults = {}
+    def flicker(x): x.faults.update(tray_low=False) if (x.now - x.start) % 240 < 10 else x.faults.pop("tray_low", None)
+    h.run(6 * 3600, 10, flicker); assert not says(h, "REAR STEPS"), words(h)
+
+
+def test_beside_a_live_frame_the_screens_keep_the_advice_and_drop_the_plug():
+    import todo as T
+    for _, _, do, _ in T.RULES: assert "lug in" not in T.no_plug(do) or "o not plug" in do, do
+    assert T.no_plug("Plug in outside power, or leave with your pets before the heat.") == "Leave plug and cable alone. Leave with your pets before the heat."
+    do = " ".join(x["do"] for x in T.todo({"alarms": ["THE FRAME IS LIVE: stay inside"], "t_out": -9, "shore_ok": False, "level_fresh": 20, "level_waste": 70}, most=99)); assert "Leave now" in do and "plug into" not in do and "Fill it" not in do and "empty it" not in do, do

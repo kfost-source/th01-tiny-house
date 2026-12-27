@@ -211,6 +211,12 @@ OUTDOORS = re.compile(r"[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook 
 ALL_OUT = re.compile(r"(?i)every(one|body) (leaves?|goes outside) now|water and leave now|ready, leave|get out\b|wake up and leave|(?-i:STRONG WIND|LEAVE NOW)")      # the panel's ALL_OUT and strong wind; a test holds them equal
 
 
+
+def no_plug(do):
+    """The same advice without the plug: beside a live frame nobody touches the cable."""
+    rest = re.sub(r"Plug in outside power(, or |\. ?)|, or plug into a 30 A post", "", do); return do if rest == do else "Leave plug and cable alone. " + ". ".join(x[:1].upper() + x[1:] for x in rest.split(". "))
+
+
 def rule(alarm): return next(((lv, do, card) for words, lv, do, card in RULES if words in alarm), ELSE)
 
 
@@ -222,7 +228,7 @@ def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=(), straps=False):
     if blind_s is None: return [item(SOON, "This server has just started and has not heard the house yet", "Believe the panel by the door, not the screens."), *(item(*o) for o in own)]
     if blind_s > 30: return [item(SOON, "This screen does not hear the house", "Believe the panel by the door, not the screens. Look at the cable between server and gateway."), *(item(*o) for o in own)]
     words = " ".join(v.get("alarms") or []); live = "THE FRAME IS LIVE" in words or "THE FRAME MAY BE LIVE" in words; go = bool(set(v.get("emergency") or ()) - {"person"}) or bool(ALL_OUT.search(words))
-    item = lambda lv, title, do="", card=None: {"level": lv, "title": title[:150], "do": "Leave plug and cable alone: first follow the alarm about the frame." if live and re.search(r"[Pp]lug in", do) else do, "card": card or ""}      # a live cable
+    item = lambda lv, title, do="", card=None: {"level": lv, "title": title[:150], "do": no_plug(do) if live else do, "card": card or ""}      # a live cable
     out = [item(DANGER, *(lambda t, c: (t, "Follow the card. Go back in only when the fire service or a technician says so." if k != "person" else "Ask what is wrong. Call for help.", c))(*EMERGENCY.get(k, (f"EMERGENCY: {k}", FIRE)))) for k in v.get("emergency") or []]
     for a in v.get("alarms") or []:
         lv, do, card = rule(a)
@@ -231,8 +237,8 @@ def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=(), straps=False):
     n = lambda k: v.get(k) if isinstance(v.get(k), (int, float)) else None; said = " ".join(v.get("alarms") or [])
     hint = lambda cond, title, do: out.append(item(HINT, title, do)) if cond else None
     soc = [n(k) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b") if n(k) is not None]
-    hint(n("level_fresh") is not None and n("level_fresh") < 35, "Drinking tank under a third", "Fill it soon.")
-    hint(n("level_waste") is not None and 65 <= n("level_waste") <= 80, "Waste tank two thirds full", "Plan to empty it.")
+    hint(n("level_fresh") is not None and n("level_fresh") < 35, "Drinking tank under a third", "Fill it soon." if not (live or go) else "This waits: first follow the alarms.")
+    hint(n("level_waste") is not None and 65 <= n("level_waste") <= 80, "Waste tank two thirds full", "Plan to empty it." if not (live or go) else "This waits: first follow the alarms.")
     shore = v.get("shore_ok") is True; line = (LIMITS or {}).get("both_c" if shore else "battery_c")      # card 4, read by limits.py
     if line is None: own = (*own, (SOON, "The limits from the handbook are missing on this server", "Use the printed cards."))
     out += [item(*o) for o in own]; cold = line is not None and n("t_out") is not None and n("t_out") < line
