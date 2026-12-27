@@ -51,7 +51,7 @@ USES = {}                                                                       
 for _i, _l in enumerate(LINES):
     for _n in [c.lstrip("/") for c in contacts(_l["row"])] + _l["from"]: USES.setdefault(_n, set()).add(_i)
 PLAIN = sorted({c.lstrip("/") for l in LINES for c in contacts(l["row"])} - COILS)
-OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "HBS", "SEEN", "GCC", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD", "KEY.", "FLS.", "OUT10.")      # not pressed, not chosen, not shut, not cold
+OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "HBS", "SEEN", "GCC", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD", "KEY.", "FLS.", "OUT10.", "ZSH", "FILLB", "RB1", "RB2", "DVO", "T40", "RINA", "RINB", "TOV")      # not pressed, not chosen, not shut, not cold; ZSH: a tap runs, so the house valve stands open; T40: hot water in the pipes
 HEALTHY = {c: not c.startswith(OPEN_AT_REST) for c in PLAIN}
 
 
@@ -131,7 +131,7 @@ UNITS = {"ROOMUNIT", "GARDENUNIT"}
 TRAYS = {"TRAYLOW", "TRAYUP"}      # warm trays under the outdoor units: live only with a unit
 MATS = {"REARMATA", "REARMATB", "FRONTMATA", "FRONTMATB"}      # dirty tanks
 GASFANS = {f"GASFAN{x}" for x in ("R1", "R2", "R3", "R4", "G1", "G2", "G3")}
-UNDER = {"DOSING", "WATERPUMP", "UVLAMP"}      # stand under the room unit: off together
+UNDER = {"DOSING", "WATERPUMP", "UVLAMP", "GARDENFEED", "XV104"}      # stand under the room unit: off together
 LAMPS = {"STRIPSA", "STRIPSB", "BARSA", "BARSB"}
 HEAT = {"WATERHEATER", "HOB", "COOKER", "PREHEATER"}
 CHARGE = {"SOLARA", "SOLARB", "SHOREA", "SHOREB", "TRUCKCHARGE"}
@@ -315,7 +315,7 @@ LOST24 = {"supply A gone, B alone": ("V24B", dict(cut=["110A"])), "supply B gone
           "both well, A set higher and feeding the bar": ("V24A", {}), "both well, B's own machines": (None, {}), "both batteries off, the post's supply alone": ("PSD", {})}
 
 
-LATE = {"=GARDENPUMPS": 1, "=DOORFAN": 1, "garden feed pump and its lamp": 1, "=WATERPUMP": 1, "=FLUSHPUMP": 2, "=DOSING": 3}      # after supply comes back: 1 seconds later (KLB; the pump waits for its lamp), 2 a minute (KVB), 3 half an hour (KVA)
+LATE = {"=GARDENPUMPS": 1, "=DOORFAN": 1, "=GARDENFEED": 1, "=WATERPUMP": 1, "=FLUSHPUMP": 2, "=DOSING": 3}      # after supply comes back: 1 seconds later (KLB; the pump waits for its lamp), 2 a minute (KVB), 3 half an hour (KVA)
 PULL_IN, CONTACTORS = 12, set(C["parts"]["ac"]["coils"] + C["parts"]["pair"]["coils"])      # W more while a large contactor pulls in, A
 
 

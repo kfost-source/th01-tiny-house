@@ -48,7 +48,7 @@
 | **At the front wall, and over the truck on bed deck or shelf** | **nothing** |
 
 - [ ] **Only these places and weights.** Hitch too heavy: empty the stairs first.* <!-- sway, SAF-38 -->
-- [ ] **Steps, place still to be settled:** front ones, 164 lb (74 kg), in the truck; rear ones in the aisle. **Until settled both crates stay at home.*** <!-- SAF-40, SAF-08, guides -->
+- [ ] **Steps, place unsettled:** front ones and landing rails, 203 lb (92 kg), in the truck; rear ones in the aisle. **Until settled both crates stay at home.*** <!-- SAF-40, SAF-08, guides -->
 - [ ] Every latch shut. Nothing loose. <!-- SAF-05, SAF-08 -->
 - [ ] At most 295 lb (134 kg) in the last metre at the rear wall.* <!-- SAF-38, guides -->
 

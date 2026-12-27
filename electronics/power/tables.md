@@ -17,8 +17,8 @@
 | A room unit hard, heater held off | 1700 | 2300 | 77% | pass |
 | A if that relay fails | 2390 | 2990 | 109% | over |
 | B no cooking | 1210 | 2110 | 55% | pass |
-| A in frost, garden unit at rest | 1784 | 2384 | 81% | pass, cold rating |
-| B in frost on a 30 A post | 2396 | 3296 | 109% | pass, cold rating |
+| A in frost, garden unit at rest | 1792 | 2392 | 81% | pass, cold rating |
+| B in frost on a 30 A post | 2394 | 3294 | 109% | pass, cold rating |
 | B cooker socket | 1910 | 2810 | 87% | pass |
 | B cooking | 2110 | 3010 | 96% | pass |
 | B if the pause fails | 3010 | 3910 | 137% | over |
@@ -74,7 +74,7 @@
 - hours_a_12_to_5pct: 18.5
 - hours_b_12_to_5pct: 12.8
 - hours_b_with_95w_frost: 5.7
-- power electronics and wiring: 163.2 kg against 116 kg budgeted; this size adds 0 kg of battery and panels
+- power electronics and wiring: 163.8 kg against 116 kg budgeted; this size adds 0 kg of battery and panels
 
 ## Settings and shared limits
 
@@ -110,7 +110,7 @@
 | Four solar controllers (S) | 0 | 6.8 |
 | Truck charger (S) | 5 | 1.8 |
 | Fuses, breakers, buses, solar shutdown | 14 | 15.0 |
-| Relays and contactors of sheets E1 to E9 | 0 | 28.5 |
+| Relays and contactors of sheets E1 to E9 | 0 | 29.1 |
 | Four charge meters with shunts, earth-fault switch | 0 | 2.4 |
 | Two house panels and own/other switches | 5 | 6.0 |
 | Bus and truck cables, from the schedule | 6 | 8.2 |

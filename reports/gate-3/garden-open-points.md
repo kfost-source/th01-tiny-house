@@ -1,5 +1,7 @@
 # The garden's last open points for the house drawing
 
+**Newer, and it counts first: [garden after house draft 12](garden-draft12.md)** (feed tank, floor tray, spout, catch tray, weight).
+
 2026-12-25, floor plan 5, main 87362d45. Design stage: CALCULATED by hand and tried in the CAD route's own 3D model, a trial with water still to come. `python garden/open_points.py` gives every number, `python garden/open_points_fit.py` repeats the try in the model (needs build123d). The CAD files, the plan and `params/th01.yaml` are as they were; the changes are listed here for their owners.
 
 **Result:**

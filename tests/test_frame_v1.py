@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Frame version 1: the drawing data and the model say the same, and nothing stands where it cannot."""
-import math, sys
+import math, re, sys
 from pathlib import Path
 import pytest, yaml
 pytest.importorskip("scipy")
@@ -48,3 +48,39 @@ def test_new_bolts_miss_sleeves_and_member_angles():
 def test_tube_behind_the_neck_fits_between_the_flanges():
     r = D["neck"]["cross_members"]["rear"]; dx, dz = r["x"] - 1545, r["z"] - 1464.7; m = math.hypot(dx, dz); out = 448.6 + (500 - 448.6) * (1 - math.degrees(math.atan2(dz, dx)) / 90)
     assert m - r["d"] / 2 - 258 > 25 and out - 8 - m - r["d"] / 2 > 25
+
+
+def test_battery_tubes_stand_where_the_battery_puts_them():
+    low = (R / "sim/floor-pack-road/lower_frame.yaml").read_text(encoding="utf-8"); z = D["battery_tubes"]["z"]; assert z == [550, 630] and D["axles"]["hangers"]["z"][0] < z[0] and z[1] < D["axles"]["hangers"]["z"][1] and "590" in low
+    assert all(str(sum(z) // 2) in (R / "sim/gooseneck" / n).read_text(encoding="utf-8") for n in ("neck_frame.py", "hanger_bolts.py"))
+
+
+def test_guard_and_clamps_show_what_holds_and_what_fails():
+    import guard_and_clamps as C
+    bad = [r[0] for r in C.guard() if r[3] < r[4]]; assert len(bad) == 2 and bad[0].startswith("AS DRAWN") and bad[1].startswith("without a first fold")
+    assert (R / "sim/gooseneck/guard_and_clamps.txt").read_text(encoding="utf-8") == C.report(); b, x = C.G["bar"], D["rear_guard"]["bar"]["box"]; assert [x[1] - x[0], x[5] - x[4], x[3] - x[2]] == [b["along"], b["high"], b["length"]] and x[0] - 7230 - C.G["end_plates"]["at_rail"][2] - C.G["end_plates"]["at_bar"][2] == C.G["crush"]["long"]
+
+
+def test_axle_hanger_file_frame_and_result_agree():
+    H = yaml.safe_load((R / "sim/gooseneck/axle_hanger.yaml").read_text(encoding="utf-8")); t = (R / "sim/gooseneck/axle_hanger.txt").read_text(encoding="utf-8"); h, p, u = D["axles"]["hangers"], H["plate"], H["tube"]
+    assert h["z"] == [p["outline"][-1][1], p["outline"][0][1]] and all(b - a == 2 * p["outline"][0][0] for a, b in h["x"]) and u["z"] == D["axles"]["tubes"]["z"] and u["wall"] == pytest.approx(3 / 8 * 25.4, abs=.01)
+    for n, mid in zip(("front", "rear"), D["axles"]["tubes"]["x_middle"]): assert p["bolts"][n] == [x - mid for x in D["hanger_bolts"][n]["hanger"]]
+    assert p["bolt_z"] == D["hanger_bolts"]["z"] and p["outline"][-1][1] < u["z"][0] - 30 and all(x > u["half"] + 60 for x, _ in p["outline"])      # the plate closes round the tube with room for the weld
+    life = [float(x) for x in re.findall(r"use (\d\.\d\d)", t.split("LIFE,")[1].split("STRENGTH")[0])]; assert len(life) == 19 and max(life) < 1.05 and "UNDER 1.5" not in t; ground = [float(x) for x in re.findall(r"(\d\.\d\d) ground smooth", t)]; assert len(ground) == 3 and max(ground) < .85
+    kg = [next(q["kg"][1] for q in D["parts"] if q["part"].startswith(n)) for n in ("axle hangers", "two 7000 lb axles")]; assert f"of weld {kg[0]:.1f}, thicker wall of both axle tubes {kg[1] - 291:.1f}" in t
+
+
+def test_a_clamp_with_a_strong_pull_bends_the_tube_past_yield():
+    import axle_hanger as A
+    assert max(A.fold()) > A.D["tube"]["yield"]
+
+
+def test_floor_holes_miss_the_frame():
+    f = D["floor_holes"]; web = D["rails"]["web"][0]; x, y = f["heater_drain"]["frame_at"]; r = f["heater_drain"]["hole"] / 2
+    assert [x - 2437, y + 1073] == f["heater_drain"]["house_at"] and y + r < 685 and D["foot_tube"]["box"][1] < x - r and x + r < min(D["cross_members"]["x"]) - 51 and x + r - 2437 < 120
+    v = f["rear_tank_overflow"]; r = v["hole"] / 2; way = yaml.safe_load((R / "water/plumbing/plumbing.yaml").read_text(encoding="utf-8"))["rear_tank_overflow"]["way"]
+    assert "rear_tank_vent" not in f and v["up_house_at"] == way[0][:2] and v["down_house_at"] == way[4][:2]      # plumbing's places win
+    for k in ("up", "down"):
+        (x, y), at = v[k + "_frame_at"], v[k + "_house_at"]; assert [x - 2437, y + 1073] == at and all(abs(x - c) > 51 + r for c in D["cross_members"]["x"])
+    x, y = v["up_house_at"]; assert 3775 + 34 < x - r and x + r < 4435 - 34 and y - 16 > 465 and math.hypot(x - 4352, y - 590) > r + 30 + 30 and abs(v["down_frame_at"][1]) - r > 823      # over the tank, beside the can's funnel; outside the rail's flange
+    assert abs(v["up_frame_at"][1]) + r < min(b["leg_to_y"] for b in D["brackets_on_webs"]["rails"].values() if isinstance(b, dict) and "leg_to_y" in b and b["x"][0] > 6000)

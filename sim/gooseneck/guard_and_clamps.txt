@@ -1,0 +1,21 @@
+HAND SUMS by guard_and_clamps.py, CALCULATED from ASSUMED sections. Design stage: press test of a crush tube, then the crash simulation come next.
+
+REAR GUARD. One tube folds at 192 kN on average
+  AS DRAWN, steel of 345: bar's middle under 350 kN, kNm against all of it yielding: 26.0 of 17.4, 0.67 times, 1.0 asked   FAILS
+  bar of 700, middle under 350 kN, kNm against first yield: 26.0 of 29.7, 1.14 times, 1.0 asked
+  the same against all of it yielding: 26.0 of 35.3, 1.36 times, 1.0 asked
+  bar over an arm, beside a weld: 13.5 of 23.7, 1.76 times, 1.0 asked
+  50 kN in the middle: 17.9 of 29.7, 1.66 times, 1.0 asked
+  50 kN at 850: 6.8 of 23.7, 3.52 times, 1.0 asked
+  force both tubes hold while they fold, kN, against 350 asked: 350.0 of 384.7, 1.10 times, 1.0 asked
+  work in 63 mm, kJ, against 20 asked: 20.0 of 24.2, 1.21 times, 1.0 asked
+  bar's middle with all the tubes hold, against all of it yielding: 28.6 of 35.3, 1.24 times, 1.0 asked
+  without a first fold pressed in: squash load of a tube, kN, against what the bar holds: 380.2 of 237.6, 0.62 times, 1.0 asked   FAILS
+  first peak ASKED of a tube, 215 kN, against what the bar holds: 215.0 of 237.6, 1.11 times, 1.0 asked
+  end plate of 20 bent by a tube's overhanging half, at the arm plate's face, kNm at the peak: 2.5 of 3.5, 1.44 times, 1.0 asked
+  arm plate 12 x 100, MPa, its steel to be of 355, at the peak: 179.2 of 355.0, 1.98 times, 1.0 asked
+  one of the four bolts M16, sheared through the thread, kN against breaking, at the peak: 65.3 of 75.4, 1.15 times, 1.0 asked
+  rail's web, aluminium of 7.4, behind a bolt, MPa against 2.5 times 262, at the peak: 551.9 of 655.0, 1.19 times, 1.0 asked
+
+KG
+  guard: crush tubes, end plates, less the plates they replace: 3.9

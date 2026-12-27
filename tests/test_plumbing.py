@@ -126,19 +126,68 @@ def test_frost_water_of_kitchen_and_front_corner_drops_through_air():
     F = D["indoor_funnels"]; N = D["nodes"]; K = D["corner_drain"]; assert list(F) == ["kitchen"] and set(F["kitchen"]["valves"] + K["valves"]) == {"DV-108", "DV-109", "DV-110", "DV-111"} and F["kitchen"]["joins"] in {q["id"] for q in D["used"]}
     for k in (F["kitchen"], K): assert k["outlet_z"] - k["rim_z"] >= 40 and all(N[v]["z"] * 1000 - k["outlet_z"] >= 75 for v in k["valves"])      # open drop; 75: body of the valve, ASSUMED
     s = C.empties(D)[1]; assert s["cold"]["litres"] + s["hot"]["litres"] < C.used_litres(D)["rear, kitchen"] / .9 * .1      # even all of it fits above the tank's stop
+def test_the_trays_branch_sits_on_straight_pipe_of_the_sinks_drain():
+    """Same heights in all four files; branch between the bend's end and the cupboard's floor; the frost line falls to a point on the drain."""
+    from pathlib import Path
+    import math, yaml
+    R = Path(__file__).resolve().parent.parent / "cad" / "route"; f = lambda n: yaml.safe_load((R / n).read_text(encoding="utf-8")); k, t, c = f("kitchen.yaml"), f("outdoor_units.yaml")["tee"], f("ceiling_water.yaml")["sink_drain"]["way"]; w = next(q for q in D["used"] if q["id"] == "D3")["way"]
+    assert w[1:3] == c and [v[2] for v in c] == k["drain"]["bend_z"] == t["sink"][2:4] and t["at"] == c[1][:2]
+    a, b = c; run = ((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2) ** .5; assert (a[2] - b[2]) / run > .15
+    end = b[2] - t["sink"][4] * math.tan(math.atan2(run, a[2] - b[2]) / 2); assert 85 <= t["z"][0] < t["z"][1] <= end and D["places"]["tray_tee_on_D3"] == [*t["at"], sum(t["z"]) / 2]      # end of a bend of that radius
+    l = D["indoor_funnels"]["kitchen"]["line"]; assert all(p[2] > q[2] for p, q in zip(l, l[1:])); e = l[-1]; s = (e[0] - a[0]) / (b[0] - a[0]); assert abs(a[1] + s * (b[1] - a[1]) - e[1]) < 2 and abs(a[2] + s * (b[2] - a[2]) - e[2]) < 2
 def test_front_frost_valves_open_before_their_pipes_freeze():
-    import frost_corner as X; r = X.main(); w = r["coldest_pipe_when_the_valve_opens"]; assert w["old"] < -3 and w["new"] > .5 and (h := r["hard_cases_valve_1_C_late_and_warmest_place"])["openings covered"]["-37 C outdoors"] == -2.1 < 0 < h["openings open, all rooms alike"]["-37 C outdoors"] == w["new"] and all(t > .5 for v in r["rear_risers_1_C_late"].values() for t in v.values())      # by hand sums; a trial has to measure it
-    assert all(D["nodes"][v]["z"] < D["nodes"][n]["z"] == min(D["nodes"][m]["z"] for m in g) for v, n, g in (("DV-110", "CN", ("CN", "CS", "CB", "CF")), ("DV-111", "HN", ("HN", "HS", "HB", "HF"))))
-    b = D["corner_drain"]["box"]; assert max(b[0], b[2]) < 60 and r["false_opening_at_18_C_indoors_needs_outdoors_below"] < -45
+    import frost_grid as X; r = X.main()["cases"]; old = r.pop("as drawn in house draft 11"); assert old["front"]["-37 C outdoors"]["coldest_pipe_c"] < -3      # the sum finds the fault it was made for
+    low = lambda o: min(v["coldest_pipe_c"] for x in o.values() for k, v in x.items() if "outdoors" in k); two = {n: low(r.pop(n)) for n in X.FAULTS_IN_PAIRS}; assert min(two.values()) == pytest.approx(-.4, abs=.05)      # two things wrong at once: told on the page
+    for n, o in r.items(): f = o["front"]; assert set(o) == {"front", "kitchen, cold", "kitchen, hot", "water bay, pump", "water bay, suction", "water bay, cold"} and low(o) >= .8 and all(f[k]["other_places_may_be_colder_than_the_bath_by_k"] >= 2.4 for k in f if "outdoors" in k), n
+    n = "as designed, all packed, openings covered"; assert low(r[n]) >= 1.5; k = r["openings of the sink cupboard free"]["kitchen, cold"]["-20 C outdoors"]; assert k["room_at_the_alarm_c"] <= 12 < 20 < r[n]["kitchen, cold"]["-20 C outdoors"]["room_at_the_alarm_c"]      # why the openings are required
+    assert X.kitchen(plate=0, packed=True, body=X.WOOD)["kitchen, cold"][0]["cold drop"] > .39      # the 60 mm of air behind the goods count as 60, not as a whole cupboard
+    f = r[n]["front"]; assert f["-37 C outdoors"]["room_when_it_opens_on_time_c"] < 16 and f["shares"]["sensor"] >= max(f["shares"][v] for v in ("DV-110", "DV-111")) - .003      # the alarm feels what the valves feel
+def test_the_heat_sum_by_hand():
+    import numpy as np, frost_grid as X; c = X.Cut(1000, 1000); c.sx[:] = c.sy[:] = 0; f = c.solve(); assert f((800, -5)) == pytest.approx(.30 * .13 + .30 * .0025 / (.135 / (1 / .30 - .17)), rel=.02)      # a bare wall far from the corner: U times the inner film
+    assert X.room_when(3, .25, -37) == pytest.approx((3 + .25 * 37) / .75) and X.place(X.room_when(2, .2, -37), .2, -37) == pytest.approx(2)
+def test_the_front_box_and_its_ways():
+    K = D["corner_drain"]; N = D["nodes"]; b = K["box"]; i = [b[0], b[1] - 1.5 - K["foam_mm"], b[2], b[3] - 1.5 - K["foam_mm"]]
+    for v, foot in (("DV-110", "CN"), ("DV-111", "HN")):
+        w, o = K["ways"][v], K["outlets"][v]; assert w[0][2] == N[foot]["z"] * 1000 and w[-1][2] == pytest.approx(N[v]["z"] * 1000) and o[0][2] == w[-1][2] - K["body_high"] and o[-1][2] == K["outlet_z"] and all(p[2] > q[2] for l in (w, o) for p, q in zip(l, l[1:]))
+        x, y, _ = w[-1]; assert i[0] <= x - 17 and x + 17 <= i[1] and i[2] <= y - 17 and y + 17 <= i[3]      # the body fits inside the foam
+    (x, y, _), (u, w, _) = (K["ways"][v][-1] for v in K["valves"]); assert abs(x - u) >= 34 and K["plate_z"][1] < N["CN"]["z"] * 1000 - 10
+    y = json.loads(json.dumps(__import__("yaml").safe_load((ROOT / "cad/route/ceiling_water.yaml").read_text(encoding="utf-8"))["corner_box"])); assert y["ways"] == K["ways"] and y["sensor"] == K["sensor"]
+def test_pressure_behind_the_house_valve():
+    import plumbing_points as X; r = X.main(); h = r["behind_the_house_valve"]; at = D["behind_house_valve"]["PS-102"]; assert h["switch_order_ok"] and h["warmed_from_10_to_30_c_bar"] < 3.6 and min(h["cooled_from_20_to_10_c_bar"], h["hot_main_cooled_from_43_to_20_c_bar"]) > at["shuts_falling_bar"] + at["spread_bar"] and h["water_after_the_call_ml"][0] >= 50 and h["lasts_s_after_the_call"][0] >= 1.0 and h["heater_from_8_to_65_c_bar"] < 3.6
+    assert r["clash"] == [] and r["rear_tank"]["water_to_z"]["crest of the overflow"]["lid_mpa"] < 20 / 1.5 < 20 < r["rear_tank"]["water_to_z"]["sink's waste, overflow blocked"]["lid_mpa"] and 1 < min(r["rear_tank"]["days"].values()) and X.pressure(1.0, 0, 0, .5) == pytest.approx(X.ATM) and r["weight"]["likely_sum_before_kg"] + r["weight"]["added_kg"] < r["weight"]["limit_kg"]
+    assert D["nodes"]["XV-102"]["z"] > D["nodes"]["UV-101"]["z"] > D["nodes"]["CW"]["z"] and D["caught_water"]["own_hole"]["trap"]["z"][1] <= D["caught_water"]["own_hole"]["rim_z"] - 35 and D["caught_water"]["hoses"]["rooms unit"][-1][2] - 7 - D["caught_water"]["own_hole"]["rim_z"] >= 40
+def test_a_full_rear_tank_runs_over_far_from_the_door_before_anything_else():
+    """Second reader, 2026-12-27: crest lower than trays' notch and kitchen funnel, also one degree out of level; end where the frost drain's hose starts; coil relieved; pressures leave room; the flap can be drawn out."""
+    import plumbing_points as X; r = X.main(); o, v = r["overflow"], D["rear_tank_overflow"]; z = v["runs_over_z"]; low = min(X.TRAY_NOTCH * 1000, D["indoor_funnels"]["kitchen"]["rim_z"]); assert z + v["bore_mm"] + 1450 * math.tan(math.radians(1)) < low and v["way"][3][2] - v["bore_mm"] / 2 >= z - 10 and o["falls"] and o["the_same_one_degree_out"] >= .3
+    e, f = v["way"][-1], D["rear_corner_outlet"]["pipe"][-1]; assert math.dist(e[:2], f) <= 60 and math.dist(e[:2], f) > 16 + 25 and D["rear_tank_vent"]["top_z"] >= 1930 + 914      # both ends over one funnel, the vent 3 ft over the rear door
+    p = r["pressure_to_spare_bar"]; assert min(p["at_rest_over_opening"], p["one_tap_of_6_l_min_over_opening"]) >= 0 > p["the_same_if_the_house_valve_loses_0_55"] and 5.5 < p["hot_stays_up_to_l_min"] < 7 and [g for g in D["guards"] if g["id"] == "PS-101"][0]["low_bar"] + .1 < p["pump_with_two_taps_bar"]
+    k = D["heater_bay"]["coil_relief"]; assert any(k["valve"] in q and "HC" in q for q in D["pipes"] if isinstance(q, list)) and D["behind_house_valve"]["pump_bar"][1] + .1 < k["opens_at_most_bar"] < k["parts_hold_bar"] and r["overflow_end"]["open_down_to_c"] <= -25
+    assert all(w == [] for w in r["in_the_way_to_the_rooms_funnel"].values())
+def test_parts_list_buys_what_the_page_says():
+    import csv; q = {k["tag"] if "tag" in k else next(iter(k.values())): " ".join(str(v) for v in k.values()) for k in csv.DictReader((ROOT / "water/plumbing/parts.csv").open(encoding="utf-8"))}; b = D["behind_house_valve"]
+    for n in ("PS-102", "PS-103"): assert f"{b['PS-102']['shuts_falling_bar']} bar falling" in q[n] and f"{b['PS-102']['opens_rising_bar']} rising" in q[n]
+    for n in ("AC-103", "AC-104"): assert f"{b[n]['gas_bar']}" in q[n] and "0.8" not in q[n].split("3.5 bar")[-1]
+    assert {"ZS-102", "FS-102", "overflow of the rear tank"} <= set(q)
+def test_hot_water_waits_for_cold_water():
+    import plumbing_points as X; a, b = X.hot_without_cold(), X.hot_without_cold(False); assert a == ["PS-102 stuck on 'cold water there', no water ahead of XV-102"] and "none, lamp still dark" in b      # the one left is cold water lost with the new guard dead: the two trips stand behind it, scald.py
+    assert X.lasts(.16, .8, .9) < .2 < X.lasts(.16, .3, 1.1)      # the first setting was empty before the lamp was lit
+def test_places_for_cad_agree_with_the_pipe_list():
+    N, W = D["nodes"], D["places"]; B = W["water_bay"]
+    for n, p in B.items(): assert (p["port"] if isinstance(p, dict) else p)[2] == pytest.approx(N[n]["z"] * 1000, abs=1), n
+    m = {(q["a"], q["b"]): q["m"] for q in C.pipes(D)}; at = lambda n: B[n]["port"] if isinstance(B[n], dict) else B[n]
+    for (a, b), l in m.items():
+        if a in B and b in B: assert math.dist(at(a), at(b)) / 1000 <= l + .05, (a, b, math.dist(at(a), at(b)))
+    c = D["heater_bay"]["coil"]; assert c["turns"] * math.pi * (c["across"] - 16) / 1000 == pytest.approx(7.2, abs=.1) and c["z"][1] - 8 == pytest.approx(N["TS-106"]["z"] * 1000, abs=1) and c["z"][0] + 8 == pytest.approx(N["HC"]["z"] * 1000, abs=1)
+    for k, pts in {**{f"basin {a}": v for a, v in W["basin"].items()}, **{f"kitchen {a}": v for a, v in W["kitchen_tap"].items()}}.items(): assert sum(math.dist(p, q) for p, q in zip(pts, pts[1:])) / 1000 <= .82, k
 def test_weight_of_the_change_is_told_with_its_bad_case():
     import weight_change as X; r = X.main(); c, t = r["check"], {k[:10]: v for k, v in r["taken_out"].items()}; h = r["house"]; assert h["as planned"]["likely_sum_kg"][1] <= X.LIMIT < h["flush pump and thin pipe refused"]["likely_sum_kg"][1] and r["net_kg"] == 1.0 and D["nodes"]["AC-101"]["vessel"] == 5.0 and abs(c["front_tank"] - t["front dirt"]) <= .1 and abs(c["drinking_floor"] - t["drinking t"]) <= .1 and abs(c["thin_drains"] - t["drain pipe"]) <= .1
     w = P.walls_mpa(); assert w["lid"] < 20 and w["inner_wall"] < 20 and w["widest_cell_mm"] == 355      # factor 1.5 is in it; polyethylene gives way at about 20
 def test_ceiling_way_is_the_one_in_the_pipe_list():
     W, N = D["ceiling_way"], D["nodes"]; z = lambda n: N[n]["z"] * 1000
-    for line, pts in (("cold", {0: "CW", 1: "CR", 3: "CU", 6: "CE", 7: "CF", 8: "CB", 9: "CN"}), ("cold_kitchen", {0: "CU", 3: "CX", 4: "CK"}), ("hot", {0: "HN", 1: "HB", 2: "HF", 3: "HE", 7: "HU", 10: "HX", 11: "HK"})):
+    for line, pts in (("cold", {0: "CW", 1: "CR", 3: "CU", 6: "CE", 7: "CF", 8: "CB", 10: "CN"}), ("cold_kitchen", {0: "CU", 3: "CX", 4: "CK"}), ("hot", {0: "HN", 2: "HB", 3: "HF", 4: "HE", 8: "HU", 11: "HX", 12: "HK"})):
         for i, n in pts.items(): assert n is None or W[line][i][2] == pytest.approx(z(n), abs=1), (line, n)
     m = {(q["a"], q["b"]): q["m"] for q in C.pipes(D)}; run = lambda l, a, b: sum(math.dist(p, q) for p, q in zip(W[l][a:b], W[l][a + 1:b + 1])) / 1000
-    for k, l, a, b in ((("CR", "CW"), "cold", 0, 1), (("CU", "CR"), "cold", 1, 3), (("CU", "CE"), "cold", 3, 6), (("CE", "CF"), "cold", 6, 7), (("CU", "CX"), "cold_kitchen", 0, 3), (("CX", "CK"), "cold_kitchen", 3, 4), (("HE", "HF"), "hot", 2, 3), (("HU", "HE"), "hot", 3, 7), (("HU", "HX"), "hot", 7, 10), (("HX", "HK"), "hot", 10, 11), (("CB", "CN"), "cold", 8, 9), (("HB", "HN"), "hot", 0, 1)): assert run(l, a, b) <= m[k] < run(l, a, b) + .16, k
+    for k, l, a, b in ((("CR", "CW"), "cold", 0, 1), (("CU", "CR"), "cold", 1, 3), (("CU", "CE"), "cold", 3, 6), (("CE", "CF"), "cold", 6, 7), (("CU", "CX"), "cold_kitchen", 0, 3), (("CX", "CK"), "cold_kitchen", 3, 4), (("HE", "HF"), "hot", 3, 4), (("HU", "HE"), "hot", 4, 8), (("HU", "HX"), "hot", 8, 11), (("HX", "HK"), "hot", 11, 12), (("CB", "CN"), "cold", 8, 10), (("HB", "HN"), "hot", 0, 2)): assert run(l, a, b) <= m[k] < run(l, a, b) + .16, k
     assert json.loads((ROOT / "water/plumbing/ceiling_fit.json").read_text(encoding="utf-8"))["overlaps"] == []
 def test_one_wall_in_each_garden_tank():
     import garden_walls as X; r = X.main(); assert r["inside_the_band"] and r["kg"] < 1.0 and r["moved_with"] < .4 * r["moved_without"]

@@ -1,8 +1,8 @@
 # The floor under garden and dosing machine on three plates
 
-2026-12-25, third version, for the dosing machine 450 mm further forward. `python garden/floor_points.py` checks and draws. CALCULATED; places from plumbing, interfaces, interior and the garden.
+2026-12-27, fourth version: thinner plates and stronger foam by [shell](../gate-2/shell-rear-units.md). `python garden/floor_points.py` checks and draws. CALCULATED; places from plumbing, interfaces, interior and the garden.
 
-**Result: three aluminium plates of 8 mm, 31 kg, carry every pull; one spot is 4% over our own careful limit.** A computer check by the shell thread follows.
+**Result: two aluminium plates of 6 mm and one of 4 carry every pull inside our limits, 25.4 kg with bushes and a strip of stronger foam** (31 with 8 mm before). Shell simulated all pulls at once: 0.89 of what we allow. A pull test comes next.
 
 ![Three plates from above](floor-under-garden.svg)
 
@@ -14,16 +14,19 @@
 
 Plate 2 does not run on to plate 3: nothing pulls between them, and that saves about 11 kg.
 
-**The rule** (shell, by hand): 7 kN hold on 8 mm if the bolt is 100 mm from the plate's edge and 250 from the next pull; at 165 mm they fail. We measure from bolt to bolt. **Our limits for what stands nearer (ASSUMED):** two pulls together 5.3 kN, a pull with all its near neighbours 8.
+**The foam:** a strip of 80 kg/m³ at x 1,430 to 3,400, y 252 to 420, over the frame's rail.
 
-- **The one over:** the glass front's front post and the long garden tanks' first ring, 86 mm apart, **5.5 kN** of 5.3 (the front pulls 2.6 since its top is heavier, [garden-front-head.md](garden-front-head.md)). Shell's run decides. A second spot, at the garden tray's front foot, is under the limit since plumbing's newer pulls for the smaller drinking tank (df3da6da: 1.1 to 2.9 kN a place).
+**The rule.** We measure from bolt to bolt; each bolt stands 100 mm or more from the plate's edge. **Two pulls nearer than 250 mm: 6.3 kN together** (shell, SIMULATED for post and ring on 6 mm). **A pull with all its near neighbours: 7.3** (the hardest group, 6.55 kN, uses 0.89 with every pull at once). Separate plates of 160 x 160 keep 5.3.
+
+- **Hardest pair:** the glass front's front post and the long garden tanks' first ring, 86 mm apart, **5.5 kN** of 6.3.
+- **Hardest group:** the garden tray's front foot with narrow tank, long tank and drinking tank, 6.55 kN of 7.3.
 - **The drinking tank's two rows** now stand 250 mm apart, so they count singly.
 - **No bolt is nearer than 100 mm to an edge.**
 
 ## Load ring and drains
 
-- **The front load ring of floor plan 5, x 2,455, y 880, has to move to y 1,090 or more.** A wider or shifted gap does not help: the ring pulls up to 4.6 kN (interfaces) and stands 205 mm from the drinking tank's rear row, 6.0 together against 5.3. The gap stays where the tank's two pipes come up, x 2,440.
-- **The old hole at x 3,800, y 400 goes** (plumbing). The garden tray's drain comes down through plate 3 at x 4,192, y 546, with 100 mm of plate to the next bolt; so shell must run plate 3 with that hole. The funnel's hole is at x 4,352, y 590, beside the plate.
+- **The front load ring of floor plan 5, x 2,455, y 880, has to move to y 1,090 or more.** A wider or shifted gap does not help: the ring pulls up to 4.6 kN (interfaces) and stands 205 mm from the drinking tank's rear row, 6.0 together against 6.3 with the thinner plates, too little to spare. The gap stays where the tank's two pipes come up, x 2,440.
+- **The old hole at x 3,800, y 400 goes** (plumbing). The garden tray's drain through plate 3 at x 4,192, y 546 goes too ([garden after draft 12](garden-draft12.md)); a plate drawn with that hole holds as well. The funnel's hole is at x 4,352, y 590, beside the plate.
 
 ## Places
 

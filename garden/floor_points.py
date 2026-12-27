@@ -5,7 +5,9 @@ mm; x from the front wall, y from the sun wall. Loads kN upward with the factor 
 from math import hypot
 from pathlib import Path
 OUT = Path(__file__).resolve().parents[1] / "reports/gate-3/floor-under-garden.svg"
-THICK, ONE, PAIR, EDGE, APART = 8, 8.0, 5.3, 100, 250                          # mm; kN for one pull alone and, ASSUMED, for all that pull within 250 mm of it; kN for two nearer than that; mm to the plate's edge and to the next pull's nearest bolt. Shell, by hand, 2026-12-25: 7 kN hold at 250 mm, not at 165; 5.3 is its value for one pull on 6 mm
+THICK = {"1": 6, "2": 6, "3": 4}                                               # mm, aluminium 6061; foam strip of 80 kg/m3 over the rail, x 1,430 to 3,400, y 252 to 420 (reports/gate-2/shell-rear-units.md, sections 2, 4 and 6)
+ONE, PAIR, SINGLE, EDGE, APART = 7.3, 6.3, 5.3, 100, 250                       # kN for a pull with all its near neighbours, for two nearer than 250 mm, for two on a separate plate of 160 x 160; mm to the plate's edge and to the next pull's nearest bolt. 6.3: shell's limit for post and ring, 100 mm apart, SIMULATED. 7.3: with every pull at once shell's run uses 0.89 of what we allow, and the hardest group here is 6.55 kN: 6.55 / 0.89
+WITH = 25.4                                                                    # kg, shell's count: plates, bushes with collars, filling, foam strip less the plain foam it replaces
 STRIP = 1.13                                                                   # kN on one ring of the narrow garden tank: 51 kg, 3 g, factor 1.5, half at each side, the other strap lost
 TANK = {(2270, 355): 2.0, (2270, 665): 1.4, (2590, 355): 1.6, (2590, 665): 1.1, (2890, 355): 2.9, (2890, 665): 2.0}   # kN at each place of the drinking tank, one strap of a pair lost, plumbing df3da6da
 PLATES = {"1": [(1430, 2233, 135, 925), (2233, 2400, 252, 925)], "2": [(2480, 3391, 252, 925)], "3": [(4032, 4302, 505, 865)]}   # each as rectangles side by side; 3 is a little more than shell's 250 x 350, 8.1 kN in its middle
@@ -25,7 +27,7 @@ COVER = (2233, 4153, 252)                                                       
 def middle(g): B = g[2]; return sum(x for x, _ in B) / len(B), sum(y for _, y in B) / len(B)
 def between(a, b): return min(hypot(x - u, y - v) for x, y in a[2] for u, v in b[2])                # nearest bolts
 def area(): return sum((b - a) * (d - c) for R in PLATES.values() for a, b, c, d in R) / 1e6
-def kg(t=THICK): return area() * t * 2.7
+def kg(t=None): return sum((b - a) * (d - c) * (t or THICK[n]) for n, R in PLATES.items() for a, b, c, d in R) * 2.7e-6
 
 
 def to_edge(x, y):
@@ -40,7 +42,7 @@ def near(g): return [h for h in G if h is not g and between(g, h) < APART and no
 
 
 def misses():
-    """What stands too near an edge; two pulls nearer than 250 mm that come to more than 5.3 kN; a pull that comes to more than 8 with all its near neighbours."""
+    """What stands too near an edge; two pulls nearer than 250 mm that come to more than 6.3 kN; a pull that comes to more than 7.3 with all its near neighbours."""
     edge = [(g[0], b, to_edge(*b)) for g in G for b in g[2] if to_edge(*b) < EDGE]; both, more = [], []
     for g in G:
         N = near(g)
@@ -55,7 +57,7 @@ def draw():
     S, W, H = .38, 1230, 640; X, Y = lambda x: (x - 1400) * S + 60, lambda y: (y - 100) * S + 75; T = lambda x, y, s, z=13, a="start", c="#222", w="normal": f'<text x="{x:.0f}" y="{y:.0f}" font-size="{z}" text-anchor="{a}" fill="{c}" font-weight="{w}">{s}</text>'
     box = lambda a, b, c, d, f, st="none", e="": f'<rect x="{X(a):.1f}" y="{Y(c):.1f}" width="{(b - a) * S:.1f}" height="{(d - c) * S:.1f}" fill="{f}" stroke="{st}" {e}/>'
     C = {"drinking tank": "#1f5fa8", "long garden tanks, ring": "#c2189b", "narrow garden tank, rings": "#7a4fb0", "garden tray foot": "#2e7d32", "glass front, front post": "#8a5a00", "glass front, middle foot": "#8a5a00", "glass front, rear post": "#8a5a00", "dosing machine, foot": "#b3261e", "side wall 1": "#555"}
-    L = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="Helvetica, Arial, sans-serif">', f'<rect width="{W}" height="{H}" fill="#fff"/>', T(60, 30, "Three floor plates under garden and dosing machine, from above (mm, to scale)", 18, w="bold"), T(60, 50, f"CALCULATED places for floor plan 5, not for ordering. Aluminium, {THICK} mm. Number at each pull: kN upward, factor 1.5. Red ring: over our limit"),
+    L = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="Helvetica, Arial, sans-serif">', f'<rect width="{W}" height="{H}" fill="#fff"/>', T(60, 30, "Three floor plates under garden and dosing machine, from above (mm, to scale)", 18, w="bold"), T(60, 50, f"CALCULATED places for floor plan 5, not for ordering. Aluminium, plates 1 and 2 of 6 mm, plate 3 of 4. Number at each pull: kN upward, factor 1.5. Red ring: over our limit"),
          box(PACK[0], PACK[1], 120, 960, "#fdf1e3"), T(X(PACK[0]) + 6, Y(960) - 6, "Battery below, x 2,540 to 3,760: no bolt through the floor, only blind ones", 12, c="#8a4b00"), box(COVER[0], COVER[1], 120, COVER[2], "#d9d9d9"), T(X(2300), Y(195), "Wheel cover", 12)]
     L.append(box(*CAN, "#e8f0fb", "#1f5fa8", 'stroke-dasharray="5 4"') + T(X(CAN[0]) + 8, Y(430), "Can, slides out", 12, c="#1f5fa8"))
     for n, R in PLATES.items():
@@ -74,6 +76,6 @@ def draw():
 
 
 if __name__ == "__main__":
-    OUT.write_text(draw(), encoding="utf-8"); print(f"{area():.2f} m2, {kg():.1f} kg at {THICK} mm")
-    for n, v in zip(("too near an edge", "two pulls nearer than 250 mm, over 5.3 kN together", "one with all its near neighbours, over 8"), misses()): print(f"{n}: {v or 'none'}")
+    OUT.write_text(draw(), encoding="utf-8"); print(f"{area():.2f} m2, plates alone {kg():.1f} kg, {WITH} with bushes and foam strip")
+    for n, v in zip(("too near an edge", "two pulls nearer than 250 mm, over 6.3 kN together", "one with all its near neighbours, over 7.3"), misses()): print(f"{n}: {v or 'none'}")
     for i, g in enumerate(G): [print(f"  {g[0]} / {h[0]}: {between(g, h):.0f} mm, {g[1] + h[1]:.2f} kN") for h in near(g) if G.index(h) > i]

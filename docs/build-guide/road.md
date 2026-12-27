@@ -27,7 +27,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 4. Work out the weight and its middle, along and across. Work out the axle place for the planned hitch load.
 5. Compare it with the drawn place, the middle between the axles 5,630 mm behind the pin. **The axles may stand at most 20 mm to either side of it.** More than that, stop: the battery's place, the rear dirty tank, the gas pipes and closed linings would all have to move.
 
->i **The planned share on the hitch is open.** The weight study comes out at 21.1%, by calculation, 1,196 kg at 5,670; the scale must show 1,070 to 1,225 kg, so that it neither sways nor overloads the neck. The axles are therefore planned at 5,610, the forward end of that play. **On paper the house weighs 5,754 kg in the middle of the estimates, 84 over the limit: this step's 3% fails on paper today,** and things have to come out. The mount must reach the place that comes out.
+>i **The planned share on the hitch is open.** The weight study comes out at 20.8%, by calculation, 1,178 kg at 5,670; the scale must show 1,070 to 1,225 kg, so that it neither sways nor overloads the neck. The axles are therefore planned at 5,610, the forward end of that play. **On paper the house weighs 5,726 kg in the middle of the estimates, 56 over the limit: this step's 3% fails on paper today,** and things have to come out. The mount must reach the place that comes out.
 
 **Hold point:** Weight, middle, and axle place. **Limit:** The two readings agree within 0.5%, which leaves the hitch load about 15 to 30 kg unsure. Total with axles, garden water and cargo 5,670 kg or less, with 3% to spare. The trailer engineer signs the axle place. (Source: SYS-001, chassis.md)
 
@@ -52,14 +52,15 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Level build stands]{Qty: 1, Cat: tool}
 * [Axle hanger drill template]{Qty: 1, Cat: tool}
 
-1. Keep the house on all six stands. Jacks alone are forbidden.
-2. Clamp the template. A second person measures it from the hitch and from the other side before the first hole.
-3. Drill and ream. Catch the chips.
-4. **At the four places the hanger shares with the battery's cross tubes the holes exist already.** Draw the bolts outward, take the 8 mm packer out and put the hanger in its place, **one tube end at a time, the frame resting on its stands,** the other three ends bolted tight. The hanger is drilled to suit; the shared holes stay where they are. **At x 3,760 the rear tube reaches past the hanger: there an 8 mm packer stays for good.**
-5. Bolt the hangers with isolation, M16, through the web plates that are there since step T3. The axle tube lies in the hanger's notch and is clamped; **no weld on an axle tube.** Then the axles, the brakes with anti-lock, and the wheels.
-6. Fit the breakaway switch with its own battery. With the wheels clear of the floor, pull it and try each wheel with a torque bar.
+1. **STOP. This step waits for the new axle hangers; hanging an axle is forbidden until it is redrawn.** DEC-074 withdraws the clamp of the axle tube: the axle's maker welds the hanger plates all round the tube, and their long life still misses on paper. Such an axle goes up as one piece, so both ends of the battery's cross tube there are open at once: the battery comes out or stands propped first.
+2. Keep the house on all six stands. Jacks alone are forbidden.
+3. Clamp the template. A second person measures it from the hitch and from the other side before the first hole.
+4. Drill and ream. Catch the chips.
+5. **At the four places the hanger shares with the battery's cross tubes the holes exist already.** Draw the bolts outward, take the 8 mm packer out and put the hanger in its place, **one tube end at a time, the frame resting on its stands,** the other three ends bolted tight. The hanger is drilled to suit; the shared holes stay where they are. **At x 3,760 the rear tube reaches past the hanger: there an 8 mm packer stays for good.**
+6. Bolt the hangers with isolation, M16, through the web plates that are there since step T3. **On the site nobody welds on an axle tube; only the axle's maker does, before the rubber goes in.** Then the axles, the brakes with anti-lock, and the wheels.
+7. Fit the breakaway switch with its own battery. With the wheels clear of the floor, pull it and try each wheel with a torque bar.
 
->! **STILL TO BE DRAWN:** The clamp between axle tube and hanger: still to be settled, and a clamp on one face only could use twice the hanger's life. The axle maker's chart is missing.
+>! **STILL TO BE DRAWN:** The axle hangers: plates welded round the tube by the axle's maker miss their long life on paper (DEC-074), a redesign and a shaker test come first; the order of this step with axles that arrive with their plates. The axle maker's chart is missing.
 
 **Hold point:** Axles square to the hitch, bolts, wheel nuts. **Limit:** Axles 900 mm apart. Left and right distance from hitch to axle within 3 mm (ASSUMED). Torque marked by a second person. Anti-lock ring and sensor on every wheel. Every wheel holds the engineer's torque for 15 minutes after the breakaway pull. (Source: DEC-018, SAF-04)
 

@@ -104,7 +104,36 @@ def test_treads_match_the_floor():
     t = D["treads"]; assert D["plate"]["top"] == pytest.approx((t["n"] + 1) * t["rise"]); assert D["plate"]["top"] - t["rise"] == t["first_top"]; rear_edge = M.A0 + M.FIRST * cos(M.LEVEL) - M.OVER; assert D["plate"]["u"][1] == pytest.approx(rear_edge, abs=1)      # first going as long as the others
 
 
-def test_two_people_squeezed_to_one_side_stay_named_as_unmet():
-    """The link falls short here. When a stronger link mends it, these cases move to RUNS and the words on the pages change."""
-    low = {n: F3.factors(n, F3.settle(n))["LINK"][0] for n in F.SHORT}; assert len(low) == 5 and all(2.1 < v < 2.5 for v in low.values()), low
-    worst = f"{min(low.values()):.1f}"; assert all(f"**{worst} to breaking, 2.5 asked" in (ROOT / p).read_text(encoding="utf-8") for p in ("reports/gate-2/door-steps.md", "decisions/DEC-062.md", "reports/STATUS.md"))
+def test_two_people_squeezed_to_one_side_stay_among_the_runs():
+    names = [n for n in F.RUNS if "squeezed" in n or n.startswith("one_away")]; assert len(names) == 5 and len(F.RUNS) == 28
+    low = min(F3.factors(n, F3.settle(n))["LINK"][0] for n in names); assert 2.5 <= low < 3 and f"**{low:.1f} to breaking, 2.5 asked" in (ROOT / "reports/gate-2/door-steps.md").read_text(encoding="utf-8")
+
+
+def test_links_hold_with_a_worn_and_with_a_cold_sleeve():
+    keep = F.SEC["PIN"]
+    try:
+        for e in D["pivot"]["sleeve_range"]:
+            F.SEC["PIN"] = F.pin(e)
+            for n in ("both_squeezed_away_from_the_rail_its_sling_gone", "both_squeezed_to_the_rails_side_sling_gone"): assert all(f >= ask for f, ask, *_ in F3.factors(n, F3.settle(n)).values()), (e, n)
+    finally: F.SEC["PIN"] = keep
+
+
+def test_filler_stays_inside_the_link_and_off_the_plate():
+    k, q = D["link"], D["link"]["filler"]; assert q["size"][0] + 1 <= k["high"] - 2 * k["wall"] and q["size"][1] + 1 <= k["wide"] - 2 * k["wall"] and D["pivot"]["sleeve"] < q["size"][0] - 8 and M.FIRST - q["up"] - D["pivot"]["sleeve"] / 2 >= 60
+
+
+def test_handrail_stands_where_us_stairs_ask():
+    """Straight up from the line through the treads' front edges to the rail's top, IRC R311.7.8.1: 864 to 965."""
+    back = M.GAP + M.OVER - (M.GAP / 2 + D["rail"]["post_past_tread_middle"]); top = D["rail"]["over_edge"] - back * D["treads"]["rise"] / D["treads"]["go"] + D["rail"]["d"] / 2 / cos(M.LEVEL); assert top == pytest.approx(869, abs=1) and 864 <= top <= 965
+
+
+def test_landing_rail_holds_and_fits():
+    g = D["landing"]; assert [r for d in ("rear", "front") for r in M.landing(d)[0] if r[3] < r[4]] == [] and [r for r in M.with_landing_push() if r[3] < r[4]] == []
+    r = g["rail"]; assert r["u"][0] + 10 <= r["clamps_u"][0] < g["post"]["u"] < r["clamps_u"][1] <= r["u"][1] - 10
+    assert g["rail"]["over_plate"] + g["rail"]["d"] / 2 >= 914; b, q, c, s = g["beam"], g["sleeve"], g["clear"], g["socket"]
+    assert q["z"][0] > c["gas_pipe_top"] + 25 and q["z"][1] < c["third_bar_under"] - 25 and (q["z"][0] + q["z"][1]) / 2 == b["z"] and g["arm_end"]["z"][1] < c["third_bar_under"]
+    assert g["post"]["u"] + s["side"] / 2 <= c["leg_u"] and g["post"]["u"] - s["side"] / 2 > c["floor_u"] and b["side"] < q["side"] - 2 * q["wall"] + .1 and g["post"]["side"] <= s["side"] - 2 * s["wall"]
+    assert all(v > D["link"]["v"] + 60 for v in g["rail"]["v"].values()) and g["rail"]["v"]["rear"] + g["rail"]["d"] / 2 + 38 <= c["unit_v"]
+
+
+def test_folded_steps_can_be_handled_in_the_aisle(): assert D["packet"]["place"][1] - M.packet()["width"] >= 50

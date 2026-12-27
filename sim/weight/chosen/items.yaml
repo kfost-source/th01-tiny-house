@@ -9,22 +9,22 @@ ticket_error: .0033  # standard deviation, ASSUMED
 common_error: .03    # one error on everything but the chassis, ASSUMED
 # item: [owner, low, likely, high, how known, what settles it]
 items:
-  "chassis": [trailer, 1550, 1708, 1880, "chassis/frame-v1.yaml, version 1.1 (gate2/frame-v1-1): 1,693 likely, 1,550 to 1,880; the middle is taken as the mean of the three, because the range reaches further up. Axles, wheels, legs, coupler and the sleeves for the front steps in it; battery tubes, spare wheel and the arms of the front steps not. Up to 8 kg of the rear guard may be counted twice", "axle maker's real weight; a frame drawing; the scale"]
+  "chassis": [trailer, 1550, 1674, 1812, "34 less with DEC-074 (reports/gate-2/axle-hangers.md): outriggers, edge beams, doubled angles and heavier flats out 47.5, hangers welded round thicker axle tubes 13.9 more than booked; the hangers miss the code's factor for long life, so this may grow again. chassis/frame-v1.yaml, version 1.1: 1,659 likely, 1,550 to 1,812; the middle is taken as the mean of the three, because the range reaches further up. Axles, wheels, legs, coupler and the sleeves for the front steps in it; battery tubes, spare wheel and the arms of the front steps not. Up to 8 kg of the rear guard may be counted twice", "axle maker's real weight; a frame drawing; the scale"]
   "skins and foam": [shell, 595, 645, 755, "floor plan 5 has 0.63 m2 more wall where the garden window ends earlier; CALCULATED panel by panel, panels.py, rebuilt by a separate reviewer; foam SOURCED; skins of 1.2 and 0.8 mm ASSUMED", "maker's sheet for the skin; weigh 1 m2 of finished panel"]
   "battery system: two batteries in the floor, 23.6 kWh, with mounts, guard, fire floor, pipes, cables": [electrical, 498, 533, 583, "DEC-055 (gate2/floor-pack afbea51a) with guard version 5 of 41 kg and four steel feet 1 (reports/gate-3/battery-guard.md; its runs are still to come), hand sums, range ASSUMED", "the maker's drawing, then CAD of the hanging frame"]
   "belongings": [Kurt, 270.0, 270.0, 270.0, "a rule: 270 kg for two", "weigh what you would really take"]
   "windows and rear glass door": [shell, 190, 204, 224, "windows thread, told by the coordinator, less 16 for the garden window of 2.15 instead of 2.78 m2 (floor plan 5), taken at 26 kg/m2, ASSUMED; kitchen window out, air flap in, frames ASSUMED", "makers' sheets, one built sash"]
   "other furniture, inner walls, coatings, lamps, power bay box": [interior, 144, 167, 194, "ASSUMED; ten cupboard blocks 126 of stock material (gate2/plan-2-check, tube-frame.md); entry steps (12) and table with stools (17) taken out of it, they have their own lines", "cut lists from CAD, then a maker's board weight"]
   "table and two stools, strapped in the aisle": [interior, 9, 14, 17, "14 in floor plan 5, 8.9 as drawn in CAD, ASSUMED; the frozen plan straps them over the rear steps", "weigh them"]
-  "tanks, pumps, pipes, filters, heater": [water, 159, 184, 207, "3 more for the plumbing of DEC-066: 5.4 of channel, covers and hoses, 0.9 for the kitchen outlet that this list never held, 1 for small parts (ASSUMED), less the 4.4 that can be traced here (front dirty tank 2.0, flush pump 1.4, drinking tank floor 0.6, heater vessel 0.4); thin drain pipe and capped shower parts, 1.45, are taken off nowhere because this list may never have held them. Before that 7 more for trays, straps, drains and hoses, which plumbing now counts 11 higher than this list did, part of it in the line of the rear dirty tank; drinking tank 165 L instead of 200, about 2 less (gate2/quick-drain); with two pressure vessels and pump of gate4/buying-order; drain parts 2 and walls in the rear dirty tank 1.2 (PR 89)", "makers' sheets for tanks; try how much water stays after draining"]
+  "tanks, pumps, pipes, filters, heater": [water, 160, 185.8, 210, "1.8 for frost metal, small vessels, switches, overflow of the rear tank and dry flaps (reports/gate-3/plumbing-open-points.md). The garden drains D5 and D8, 2.3, leave the design; no source shows that this line ever held them, so nothing is taken off. Before that 3 more for the plumbing of DEC-066: 5.4 of channel, covers and hoses, 0.9 for the kitchen outlet that this list never held, 1 for small parts (ASSUMED), less the 4.4 that can be traced here (front dirty tank 2.0, flush pump 1.4, drinking tank floor 0.6, heater vessel 0.4); thin drain pipe and capped shower parts, 1.45, are taken off nowhere because this list may never have held them. Before that 7 more for trays, straps, drains and hoses, which plumbing now counts 11 higher than this list did, part of it in the line of the rear dirty tank; drinking tank 165 L instead of 200, about 2 less (gate2/quick-drain); with two pressure vessels and pump of gate4/buying-order; drain parts 2 and walls in the rear dirty tank 1.2 (PR 89)", "makers' sheets for tanks; try how much water stays after draining"]
   "dosing machine": [garden, 154.5, 162.5, 178.5, "CALCULATED from its design files, never weighed; range ASSUMED", "put the real machine on a scale"]
-  "cables, fuses, boxes, rack, safety parts": [electrical, 122.4, 145.35, 171.2, "3.35 for the trays' relay, box in two halves, four 5 mA switches, earthed metal round both feeds, wires and thermostats of the dirty tanks' mats, ASSUMED (reports/gate-3/wiring-warm-trays.md); 1.3 for thirteen relays and timers, water switches, diodes and END button, ASSUMED (reports/gate-3/wiring-night-water.md); 0.6 for seven more relays, larger converters, second hob alarm and contact blocks, ASSUMED (reports/gate-3/wiring-one-supply.md); 1.1 for the second 24 V feed, outdoor thermostats and seven relays, ASSUMED (reports/gate-3/wiring-frost-flap.md); before that CALCULATED cable schedule without 17.5 of battery cables, which are in the battery's list; fuses and contactors overlap a little, not split; rest ASSUMED", "cable routes from CAD; makers' sheets for fuses and boxes"]
-  "trays, shelves, lamps": [garden, 85, 98, 110, "garden rack for floor plan 5 summed part by part, one tilted root tray, lamps on 28 V, CALCULATED (reports/gate-3/garden-rack.md)", "makers' sheets for lamps and shelves; draw the trays"]
+  "cables, fuses, boxes, rack, safety parts": [electrical, 123.4, 146.7, 173.4, "1.4 for the trays' cables, six relays, two timers, buttons and the overflow's cord, ASSUMED (reports/gate-3/wiring-hot-lock.md); 3.35 for the trays' relay, box in two halves, four 5 mA switches, earthed metal round both feeds, wires and thermostats of the dirty tanks' mats, ASSUMED (reports/gate-3/wiring-warm-trays.md); 1.3 for thirteen relays and timers, water switches, diodes and END button, ASSUMED (reports/gate-3/wiring-night-water.md); 0.6 for seven more relays, larger converters, second hob alarm and contact blocks, ASSUMED (reports/gate-3/wiring-one-supply.md); 1.1 for the second 24 V feed, outdoor thermostats and seven relays, ASSUMED (reports/gate-3/wiring-frost-flap.md); before that CALCULATED cable schedule without 17.5 of battery cables, which are in the battery's list; fuses and contactors overlap a little, not split; rest ASSUMED", "cable routes from CAD; makers' sheets for fuses and boxes"]
+  "trays, shelves, lamps": [garden, 82.4, 95.4, 107.4, "2.6 less for plastic liners of 1.0 mm (reports/gate-3/garden-draft12.md); garden rack for floor plan 5 summed part by part, one tilted root tray, lamps on 28 V, CALCULATED (reports/gate-3/garden-rack.md)", "makers' sheets for lamps and shelves; draw the trays"]
   "ground panels with backing": [electrical, 100, 110, 130, "panels SOURCED, backing ASSUMED", "build and weigh one ground panel"]
-  "climate units": [climate, 68, 76.1, 87.2, "2.9 more on balance for two warm trays, boot, pipe through the wall, trap and valve in place of the older tray of 1.2, ASSUMED (reports/gate-3/meltwater.md, tray-fit.md); part SOURCED: makers' sheets; two ACiQ units 72; the separate dryer of 24 is out, units and fresh-air exchanger dry (DEC-061, reports/gate-3/garden-dryer.md); range ASSUMED", "choose the models"]
+  "climate units": [climate, 67.2, 75.3, 86.4, "0.8 less, copper cut to length (reports/gate-3/climate-draft12.md); 2.9 more on balance for two warm trays, boot, pipe through the wall, trap and valve in place of the older tray of 1.2, ASSUMED (reports/gate-3/meltwater.md, tray-fit.md); part SOURCED: makers' sheets; two ACiQ units 72; the separate dryer of 24 is out, units and fresh-air exchanger dry (DEC-061, reports/gate-3/garden-dryer.md); range ASSUMED", "choose the models"]
   "roof panels and mounts": [electrical, 82, 87, 97, "85 to 90 kg by gate2/roof-panel-mounts (3ab3d1c)", "choose the mount"]
   "plants, wet root media, water in full channels, gutters": [garden, 57, 77, 104, "9 less for trays of 1.10 instead of 1.5 m2 in floor plan 5, ASSUMED; channels stay full on the road, 24 L by the sway study", "plant one tray, let it drain and weigh it"]
-  "heated covers, outside doors, panel storage, wheel covers, small parts": [all, 52.0, 69.0, 91.0, "ASSUMED; stone guard and battery heating now come with the battery", "draw them in CAD"]
+  "heated covers, outside doors, panel storage, wheel covers, small parts": [all, 51.3, 68.3, 90.3, "covers before the garden tanks of thinner sheet, 0.7 less (reports/gate-3/garden-draft12.md); ASSUMED; stone guard and battery heating now come with the battery", "draw them in CAD"]
   "ducts, fans, air exchanger, mounts": [climate, 61.4, 74.5, 92.4, "the old outdoor wall arms out, 4.5 of the 10 for mounts, split by judgment (reports/gate-3/tray-fit.md, section 7), the uprights in their own line replace them; two drip troughs of 4.3 out, given up on 2026-12-25 and never taken from this line (trace: reports/gate-1/gooseneck-weight.md); drip tray under the exchanger 0.55 (DEC-066); garden's duct and flap are out, 3 less (reports/gate-3/drying-duct.md); PR 84 partly CALCULATED, exchanger with preheater 19, silencers, hood flap; wall heaters out", "duct routes from CAD; maker's sheet for the exchanger"]
   "edge angles and corner glue": [shell, 57, 66, 82, "ASSUMED laminate, 1.2 kg/m", "weigh a 1 m corner sample"]
   "frames round openings": [shell, 42, 63, 92, "ASSUMED, 1.7 kg/m", "draw one window opening and its frame in CAD"]
@@ -38,7 +38,7 @@ items:
   "corner patches, back-up bolts, rear bars": [shell, 31, 41, 56, "CALCULATED from the shell runs, bolt weight ASSUMED", "draw the places of places.csv"]
   "dosing machine base, side walls, can, new parts": [garden, 32, 47, 65, "can for rejected batches 2 to 3, ASSUMED; base and road mounts about 27 CALCULATED by garden, side walls 12 and parts 5 ASSUMED", "draw them in CAD, check road shock"]
   "bed": [interior, 28, 36, 43, "slow-burning mattress 33 SOURCED, base ASSUMED", "choose the mattress; draw the base"]
-  "rear guard": [trailer, 21, 35, 53, "ASSUMED", "decide whether the rear cross-member can be the guard, then draw it"]
+  "rear guard": [trailer, 20, 33.9, 53, "ASSUMED; crush tubes with end plates 3.9 in place of the 5 booked for its arms (reports/gate-2/frame-v1-1.md)", "decide whether the rear cross-member can be the guard, then draw it"]
   "worktop, sink, hob, hood, slides": [interior, 31, 37, 47, "ASSUMED, hob SOURCED; hoods weigh 5.1 to 9.1 by gate4/buying-order", "choose sink, worktop and hood"]
   "controls and network": [controls, 25.0, 35.0, 50.0, "ASSUMED", "parts list with makers' sheets"]
   "kitchen board": [interior, 23, 33, 47, "ASSUMED, between two SOURCED boards", "choose a board with a fire class; cut list"]
@@ -57,15 +57,15 @@ items:
   "two roof anchors for a person": [shell, 9, 12, 17, "CALCULATED plates, rest ASSUMED", "draw them; pull test"]
   "frame under the power bay": [interior, 7, 12, 18, "ASSUMED", "strength of the cupboards' end panels at 3 g"]
   "garden blind": [interior, 6.6, 9.9, 13.6, "DEC-043, not checked here", "choose the blind"]
-  "catch tray under the eye rinse": [garden, 0.5, 1.0, 2.0, "about 1, ASSUMED (reports/gate-3/garden-open-points.md); how bag and tray are held is open and in no list", "draw tray and holder"]
+  "catch tray under the eye rinse": [garden, 0.4, 0.5, 1.0, "summed with its hose (reports/gate-3/garden-draft12.md); how bag and tray are held is open and in no list", "draw tray and holder"]
   "eye rinse, empty": [safety, 1, 1.6, 3, "gate4/buying-order, one reader", "choose it"]
   "level unit": [controls, 4, 7, 11, "about, DEC-032 as read by the reviewer", "maker's sheet"]
   "hinges, push bars, gas springs of three windows": [climate, 3, 5, 8, "PR 59", "order them"]
   "wool curtain and felt": [interior, 2, 3, 5, "interior thread, reports/gate-2/cabinets.md on its branch (912f96b)", "choose the cloth"]
   "reflecting mats for the garden glass": [climate, 0.8, 1.3, 2, "ASSUMED", "buy them"]
-  "rear steps, ride in the aisle": [interior, 55, 63.2, 75, "flight with plate and rail 52.5, two holders 10.8, CALCULATED from ASSUMED sections (reports/gate-2/door-steps.md, DEC-062); range ASSUMED", "draw them, weigh the first set"]
+  "rear steps, ride in the aisle": [interior, 58, 66.5, 79, "flight with plate and rail 54.6, two holders 10.8, sleeves for the landing's rail 1.1, CALCULATED from ASSUMED sections (reports/gate-2/door-steps.md, DEC-062, DEC-073); range ASSUMED", "draw them, weigh the first set"]
   "stronger plates on the frame for the front steps": [trailer, 4.5, 5.7, 7.5, "plate on the rail 2.3, thicker base plates 3.4, CALCULATED (DEC-062); newer than the chassis line above", "goes into the frame's own list with its next version"]
-  "front steps, with plate and two arms": [interior, 64, 74.3, 88, "the same flight 52.5, two arms 21.9, CALCULATED from ASSUMED sections (DEC-062); range ASSUMED", "draw them, weigh the first set"]
+  "front steps, with plate, two arms and the landing rails of both doors": [interior, 79, 91.9, 109, "the same flight 54.6, two arms 23.9, sleeves 1.1, landing rails 12.2, CALCULATED from ASSUMED sections (DEC-062, DEC-073); range ASSUMED", "draw them, weigh the first set"]
   "fire board behind the hob, food drawers": [interior, 12, 18, 26, "layout version 3, ASSUMED; the 12 for rear steps are in their own line", "draw them"]
   "capacitors in the power bay": [electrical, 9, 12, 18, "ASSUMED", "choose them"]
   "bars, flap and brackets at the bed windows": [interior, 7, 10.8, 14, "windows thread, proposed; its flap may be in the windows too, up to 3", "draw them"]
@@ -73,6 +73,7 @@ items:
   "rear dirty tank moved, mat, spare pump, drain handles": [water, 4, 8, 14, "ASSUMED", "drawing of the pipes"]
   "one lift-out wall in each garden tank": [garden, 0.6, 0.9, 1.4, "three polyethylene walls of 5 mm, CALCULATED (water/plumbing/garden_walls.py), provisional until a shaking trial", "weigh them"]
   "uprights, arms, posts and wall plates of the outdoor units": [shell, 7.5, 8.4, 10.0, "CALCULATED from sizes line by line, tubes of 3 mm, posts through the arms, larger wall plates for the storm; bolts, joints and welds ASSUMED (reports/gate-2/shell-rear-units.md); range ASSUMED", "draw them, weigh the first set"]
+  "garden floor tray, feed tank's stand, hand pump": [garden, 2.8, 3.86, 5.5, "tray and front angle 1.33, stand and straps 0.99, pump with hose 0.50, seals, lines, small parts 1.04; metal CALCULATED, small parts ASSUMED (reports/gate-3/garden-draft12.md, DEC-076); the stand waits for a new place of its front post", "draw them, weigh the tray"]
   "garden floor plates": [garden, 18.5, 26.9, 32.5, "two aluminium plates of 6 mm and one of 4 with 37 bushes and a strip of stronger foam, as drawn in house draft 12 (reports/gate-2/house-draft-v12.md); shell counts 25.4 (reports/gate-2/shell-rear-units.md); was 31 with 8 mm (reports/gate-3/floor-under-garden.md); range ASSUMED", "weigh the plates and a piece of the strip"]
 
 # The owner's plan, chosen 2026-12-25, and what costs nobody anything. kg: [most, likely, least] out of the house; truck: kg that ride there instead
@@ -80,7 +81,7 @@ plan:
   120 of 270 kg of belongings:           {kg: [120, 120, 120], truck: 120, why: "owner's choice, DEC-040"}
   20 kg of belongings without a name:    {kg: [20, 20, 20],    truck: 0,   why: "stay at home, DEC-065: the storage list names 104.5 of the 150 kg booked for the house (reports/gate-2/storage.md); 130 stay booked"}
   shorter electrical routes:             {kg: [21, 16, 6],     truck: 0,   why: "drawn routes, no safety part touched; 5 for the shorter battery cables taken out, they are gone from this list"}
-  front steps with plate and arms:       {kg: [88, 74.3, 64],  truck: 74.3, why: "somebody has to get in on arrival; layout and trailer. A place across the front of the bed is proposed in door-steps.md, for about 100 litres of boxes"}
+  front steps and both landing rails:    {kg: [109, 91.9, 79], truck: 91.9, why: "somebody has to get in on arrival; layout and trailer. A place across the front of the bed is proposed in door-steps.md, for about 100 litres of boxes"}
   drinking water filled on arrival:      {kg: [20, 18, 10],    truck: 20,  why: "20 L in bottles in the truck"}
   shore cord and ground leads:           {kg: [12, 8, 4],      truck: 8,   why: "loose parts"}
   anchors of the ground panels:          {kg: [13, 11, 8],     truck: 11,  why: "most of their line, DEC-072: loose parts, used only beside unfolded panels; the straps stay"}
@@ -107,7 +108,7 @@ rejected:            # looked at and closed
   four battery packs: "never 72 hours without sun in January"
   one climate unit, no diesel heater: "one failure ends all cooling, or all heat in frost"
 
-known_frame: [1618, 1708, 1798]      # what "known to 90 kg either way" means. Not reached
+known_frame: [1584, 1674, 1764]      # what "known to 90 kg either way" means. Not reached
 rows:                                # name: [steps, known frame?]
   as designed, nothing taken out:                       none
   the owner's plan:                                     [[], false]
@@ -120,8 +121,8 @@ rows:                                # name: [steps, known frame?]
   only the eight ground panels at home:                 [[eight], false]
   panels at home and the four lighter parts:            [[eight, aluminium, corner bolts, ducts, controls], false]
 
-# In the truck, kg: sim/loading/results.txt 439, less table and two seats 21, which ride in the house by floor plan 5, plus the front steps 74. Mostly ASSUMED
-truck: {people: 150, hitch kit: 60, load: 492, sticker_lb: 4500}     # 4,200 until the front steps weighed 74; SAF-05 asks 4,500 for the same reason
+# In the truck, kg: sim/loading/results.txt 439, less table and two seats 21, which ride in the house by floor plan 5, plus the front steps 80 and both landing rails 12. Mostly ASSUMED
+truck: {people: 150, hitch kit: 60, load: 510, sticker_lb: 4500}     # 4,200 until the front steps grew; SAF-05 asks 4,500 for the same reason
 hitch: {limit: 1225, least_share: .188}      # as shown on the scale, reviewed figures told on 2026-12-25; the frame that has to carry them is not proven
 
 # Open, not in the numbers
@@ -129,6 +130,6 @@ open:
   spare wheel: "44 kg, in the truck bed by the loading plan; the row with it on the house stays as a side case"
   night insulation: "the 32 kg of shutters are gone; nobody has shown that blind and curtain replace them"
   skylight hooks: "none planned any more (coordinator, 2026-12-25); no line held them"
-  front steps: "counted in the truck; the loading plan has no place for them yet. In the house they would add 74"
+  front steps: "counted in the truck; the loading plan has no place for them yet. In the house they would add 80, the landing rails 12"
   table and stools: "DEC-040's list had them in the truck, the frozen plan has them in the aisle: 14 kg here, first thing to change if the scale says no"
   belongings: "gate2/storage (def29bf), ASSUMED, nobody has weighed a household: 215 of 270 kg, 74 in the truck and 141 in the house, plus 14 for a food pull-out in the house. That split puts 155 in the house, 5 more than here. With 120 in the truck as the owner chose, 95 + 14 = 109 would stay, 41 less. 270 is counted"

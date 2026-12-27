@@ -17,12 +17,18 @@ RUNS = {"ground_treads_1_2": (S.LEVEL, TWO(1, 2), 0, ""), "ground_treads_2_3": (
         "ground_two_people_and_push_out": (S.LEVEL, [(1, 165, 1334), (2, 165, 1334)], 890, ""), "air_two_people_and_push_out": (S.STOP, [(2, 165, 1334), (3, 165, 1334)], 890, ""), "air_two_people_and_push_in": (S.STOP, [(2, -165, 1334), (3, -165, 1334)], -890, ""),
         "ground_push_along_out": (S.LEVEL, [(1, 165, 1334)], 890, "along"), "ground_push_along_in": (S.LEVEL, [(1, 165, 1334)], -890, "along"), "air_push_along_out": (S.STOP, [(3, 165, 1334)], 890, "along"), "air_push_along_in": (S.STOP, [(3, 165, 1334)], -890, "along"),
         "fault_outer_sling_gone": (S.STOP, TWO(2, 3), 0, "sling"), "fault_outer_sling_gone_push_out": (S.STOP, [(2, 165, 1334), (3, 165, 1334)], 890, "sling"), "fault_hole_on_the_rails_side": (S.LEVEL, TWO(2, 3), 0, "hole"), "fault_hole_on_the_other_side": (S.LEVEL, [(2, -165, 2000), (3, -165, 2000)], 0, "other hole")}
-# Known shortfalls, all in the air: both people squeezed onto one side of the lowest tread, and one in the middle on the side away from the rail with that side's outer sling gone. The link falls short of 2.5 here. Run by flight3d.py alone, kept apart so that nobody reads them as reached
-SHORT = {"both_squeezed_to_the_rails_side": (S.STOP, TWO(3, 3), 0, ""), "both_squeezed_away_from_the_rail": (S.STOP, [(3, -165, 2000), (3, -165, 2000)], 0, ""), "both_squeezed_to_the_rails_side_sling_gone": (S.STOP, TWO(3, 3), 0, "sling"),
-         "both_squeezed_away_from_the_rail_its_sling_gone": (S.STOP, [(3, -165, 2000), (3, -165, 2000)], 0, "other sling"), "one_away_from_the_rail_one_in_the_middle_its_sling_gone": (S.STOP, [(3, -165, 2000), (3, 0, 2000)], 0, "other sling")}
+# Two people squeezed onto one side of the lowest tread, in the air: 2.2 of 2.5 until the links got their filler
+RUNS.update({"both_squeezed_to_the_rails_side": (S.STOP, TWO(3, 3), 0, ""), "both_squeezed_away_from_the_rail": (S.STOP, [(3, -165, 2000), (3, -165, 2000)], 0, ""), "both_squeezed_to_the_rails_side_sling_gone": (S.STOP, TWO(3, 3), 0, "sling"),
+         "both_squeezed_away_from_the_rail_its_sling_gone": (S.STOP, [(3, -165, 2000), (3, -165, 2000)], 0, "other sling"), "one_away_from_the_rail_one_in_the_middle_its_sling_gone": (S.STOP, [(3, -165, 2000), (3, 0, 2000)], 0, "other sling")})
+# A link sits on its pivot through a plastic sleeve, which lets it lean a little: stiffness against leaning = E d l^3 / (12 t), in line with the shaft's own, 40 long. The shaft's E is lowered to give both together
+def pin(e):
+    p = D["pivot"]; i = np.pi * p["d"] ** 4 / 64; lean = e * p["d"] * K["wide"] ** 3 / 12 / ((p["sleeve"] - p["d"]) / 2); own = 3 * 193000 * i / (K["v"] - D["holder"]["v"]); soft = 193000 / (1 + own / lean); a = (12 * i) ** .25; return a, a, 0, soft, soft / 2.6, (0, 0, 1), 600, 1.5
 # name: width along the first axis, height across it, wall (0 full), E, G (CalculiX takes E/2.6 instead: a beam lying at an angle cannot have its own G there), first axis, limit, factor asked
-SEC = {"LINK": (K["wide"], K["high"], K["wall"], 17200, 2900, (0, 1, 0), 207, 2.5), "BAR": (38, 38, D["crossbar"]["wall"], 17200, 2900, (1, 0, 0), 207, 2.5), "POST": (50, 50, Q["wall"], 17200, 2900, (1, 0, 0), 207, 2.5), "KNEE": (Q["knee_side"], Q["knee_side"], Q["knee_wall"], 205000, 79000, (1, 0, 0), 345, 1.5),
-       "RAIL": (38, 38, 4, 17200, 2900, (0, 1, 0), 207, 2.5), "CHEEK": (*C["cheek"], 0, 69000, 26000, (1, 0, 0), 105, 1.5), "REAR": (C["rear_cheek"], C["cheek"][1], 0, 69000, 26000, (1, 0, 0), 105, 1.5), "ARM": (24, 38, 0, 69000, 26000, (0, 1, 0), 105, 1.5), "WEB": (120, 60, 0, 69000, 26000, (0, 1, 0), 105, 1.5), "PIN": (14, 14, 0, 193000, 74000, (0, 0, 1), 600, 1.5), "GRATE": (100, 25, 0, 6000, 1000, (0, 1, 0), 207, 2.5)}
+SEC = {"LINK": (K["wide"], K["high"], K["wall"], 17200, 2900, (0, 1, 0), 207, 2.5), "FILLED": (K["wide"], K["high"], K["wall"], 17200, 2900, (0, 1, 0), 207, 2.5), "BAR": (38, 38, D["crossbar"]["wall"], 17200, 2900, (1, 0, 0), 207, 2.5), "CORED": (38, 38, D["crossbar"]["wall"], 17200, 2900, (1, 0, 0), 207, 2.5), "POST": (50, 50, Q["wall"], 17200, 2900, (1, 0, 0), 207, 2.5), "KNEE": (Q["knee_side"], Q["knee_side"], Q["knee_wall"], 205000, 79000, (1, 0, 0), 345, 1.5),
+       "RAIL": (38, 38, 4, 17200, 2900, (0, 1, 0), 207, 2.5), "CHEEK": (*C["cheek"], 0, 69000, 26000, (1, 0, 0), 105, 1.5), "REAR": (C["rear_cheek"], C["cheek"][1], 0, 69000, 26000, (1, 0, 0), 105, 1.5), "ARM": (24, 38, 0, 69000, 26000, (0, 1, 0), 105, 1.5), "WEB": (120, 60, 0, 69000, 26000, (0, 1, 0), 105, 1.5), "PIN": pin(D["pivot"]["sleeve_e"]), "GRATE": (100, 25, 0, 6000, 1000, (0, 1, 0), 207, 2.5)}
+
+
+CORE = {"FILLED": ("LINK", K["filler"]["size"]), "CORED": ("BAR", [25, 25])}      # tubes with an aluminium bar glued in: the links beside the first tread, the first tread's rear crossbar
 
 
 def props(part):
@@ -30,14 +36,21 @@ def props(part):
     w, h, t = SEC[part][:3]
     if part == "RAIL": i = np.pi * (w ** 4 - (w - 2 * t) ** 4) / 64; return np.pi * t * (w - t), i, i, 2 * i, 2 * i / w, 2 * i / w
     if not t: keep = S.HOLED if part in ("CHEEK", "REAR") else 1; return w * h, w * h ** 3 / 12, h * w ** 3 / 12, min(w, h) ** 3 * max(w, h) / 3, W(w, h) * keep, W(h, w) * (S.THIN if keep < 1 else 1)
+    if part in CORE:                                                           # tube and aluminium bar as one, counted in glass fibre
+        a, y, x, j, *_ = props(CORE[part][0]); e, (d, b), sl = 69000 / SEC[part][3], CORE[part][1], D["pivot"]["sleeve"] if part == "FILLED" else 0; y1, x1 = y + e * b * d ** 3 / 12, x + e * d * b ** 3 / 12; return a + e * d * b, y1, x1, j + 26000 / SEC[part][4] * d * b ** 3 / 3 * (1 - .63 * b / d), (y1 - 2 * K["wall"] * sl ** 3 / 12 - e * b * sl ** 3 / 12) / (h / 2), x1 / (w / 2)
     y, x = S.tube(w, h, t), S.tube(h, w, t); hole = 2 * t * D["pivot"]["sleeve"] ** 3 / 12 / (h / 2) if part == "LINK" else 0; return A(w, h, t), y * h / 2, x * w / 2, 2 * t * (w - t) ** 2 * (h - t) ** 2 / (w + h - 2 * t), y - hole, x
+
+
+def bored(part):
+    """Section modulus sideways where the pivot's hole takes the middle out of the link's wide faces."""
+    w, h, t = SEC[part][:3]; sl = D["pivot"]["sleeve"]; lost = 2 * (sl * t ** 3 / 12 + sl * t * ((w - t) / 2) ** 2) + (69000 / SEC[part][3] * sl * K["filler"]["size"][1] ** 3 / 12 if part == "FILLED" else 0); return props(part)[5] - lost / (w / 2)
 
 
 def twisted(part, stress, turn):
     """Bending and pull together with the shear of a twist. Metal: von Mises. Glass fibre: shares of 207 MPa along the fibres and of 31 MPa in shear added up (31 is a common value for such tubes, ASSUMED)."""
-    w, h, t = SEC[part][:3]; thin, deep = min(w, h), max(w, h)
+    w, h, t = SEC[part][:3]; thin, deep = min(w, h), max(w, h); turn = turn * (props(CORE[part][0])[3] / props(part)[3] if part in CORE else 1)
     if part == "RAIL": shear = abs(turn) / (np.pi * (w - t) ** 2 / 2 * t)
-    elif t: shear = abs(turn) / (2 * (w - t) * (h - t) * t)
+    elif t: shear = abs(turn) * min((1 + t * (w + h - 2 * t) / ((w - t) * (h - t))) / (2 * (w - t) * (h - t) * t), (3 + 1.8 * thin / deep) / (deep * thin ** 2))      # the outer skin gets more than the middle of a thick wall, at most what a full bar would show
     else: shear = abs(turn) * (3 + 1.8 * thin / deep) / (deep * thin ** 2) / (S.THIN if part in ("CHEEK", "REAR") else 1)
     return stress + shear * 207 / 31 if SEC[part][6] == 207 else (stress ** 2 + 3 * shear ** 2) ** .5
 
@@ -60,10 +73,14 @@ def deck(th, loads, push, how, lifted=()):
         for s in (-1, 1):
             for i in range(N + 1):
                 u, z = at(k, i); link[k, s, i] = node(u, s * V, z)
-                if i: beam("LINK", link[k, s, i - 1], link[k, s, i], 6)
+                if not i: continue
+                a, b = link[k, s, i - 1], link[k, s, i]; way = (xyz[b] - xyz[a]) / np.linalg.norm(xyz[b] - xyz[a]) * K["filler"]["up" if i == 1 else "down"]      # filled on both sides of the first tread's pivot
+                if i == 1: m = node(*(xyz[b] - way)); beam("LINK", a, m, 6); beam("FILLED", m, b, 6)
+                elif i == 2: m = node(*(xyz[a] + way)); beam("FILLED", a, m, 6); beam("LINK", m, b, 6)
+                else: beam("LINK", a, b, 6)
         for i in range(N + 1):
             u, z = at(k, i); row = {v: node(u, v, z) for v in places}; bar[k, i] = row
-            for p, q in zip(places, places[1:]): beam("BAR", row[p], row[q])
+            for p, q in zip(places, places[1:]): beam("CORED" if (k, i) in (("A", 1), ("B", 0)) else "BAR", row[p], row[q])
             for s in (-1, 1): tip = node(u, s * H, z); beam("PIN", link[k, s, i], tip); join(link[k, s, i], row[s * V], (1, 2, 3)); join(tip, row[s * H], (1, 3))      # pivot: 40 deep in the crossbar's plug, held at both ends, so it turns about its own axis only
     for i in range(N + 1):
         for v in (-H, 0, H):                                                 # grating on its clips: keeps the crossbars level, leaves them free to bend

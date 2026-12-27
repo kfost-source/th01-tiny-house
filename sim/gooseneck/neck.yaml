@@ -22,7 +22,7 @@ sections:                                                   # handbook sizes fro
   lap:   {mat: steel, kind: channel, d: 254, b: 88, tf: 18, tw: 14}           # welded from plate, one piece with the riser's foot
   battery tube: {mat: steel, kind: tube, d: 80, b: 80, t: 4}              # battery's third tube, in the battery's list, of steel with 700 yield, counted as 345; stands in for a cross-member behind the axles
   foot tube: {mat: steel, kind: tube, d: 76, b: 102, t: 4.8}                # 4x3x3/16 in, lying flat, welded to the webs of the lower corner pieces; stays under the outdoor unit. The 4 in channel falls to 1.29 at 0.5 g sideways with braking since no cross-member stands at the rails' front
-  flat:  {mat: steel, kind: bar, d: 8, b: 50}                                # lies flat, held up by the deck floor
+  flat:  {mat: steel, kind: bar, d: 8, b: 50}                                # lies flat, held up by the deck floor. Built as 40 x 6 since DEC-074, light_parts.py: nothing else changes by more than 1%, so older runs stand; the same for the axle tube's wall of 9.53, which axle_hanger.py sets itself
   arm:   {mat: steel, kind: bar, d: 300, b: 100}                             # not a part: ties the shell's twist to the beams
   C12:   {mat: aluminium, kind: channel, d: 305, b: 102, tf: 11.9, tw: 7.4}
   C5:    {mat: aluminium, kind: tube, d: 127, b: 102, t: 4.8}               # closed tube 5x4x3/16 in, was a 5 in channel: carries side loads without help of the shell

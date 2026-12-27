@@ -96,6 +96,8 @@ A plane model of the sheet (5 mm grid, sheet alloy with 160 W/mK, ASSUMED) with 
 - The unit's own cold air, snow in the trays, wind above 25 W/m²K, and lumps of ice that fall from the coil are left out: 1 kg of ice takes a tray's whole heat for more than an hour.
 - Thermostat between run 2 and 3, at (5,036 / 1,580), the coldest spot. The two eyes stay: spout and notch.
 
+**Newer, 2026-12-27: [climate-draft12.md](climate-draft12.md) wins** on the foot's lock, boot, its cable and the upper tray's collar, the lower cord's start, and on how the refrigerant pipes are bent and where their joints stand.
+
 ## 4. Refrigerant pipes
 
 | | Garden unit (upper) | Rooms unit (lower) |
@@ -109,7 +111,7 @@ A plane model of the sheet (5 mm grid, sheet alloy with 160 W/mK, ASSUMED) with 
 - Both pairs lie flat on the wall in the strip y 2,150 to 2,280 behind the units, 28 deep of the 104 there; the rooms pair passes the upper tray's set-back end.
 - **Spare length:** one flat coil, 250 across, on the wall over the upper unit. The [set's manual](https://hvacdirect.com/media/pdf/Infinity-DIYC-LS-R454B-im-en-01-080725.pdf) allows bends of 100 radius and more, at most three times. **This way has more bends than three: the maker has to say whether that means one spot or the whole pipe.** Else a pipe cut to length and filled by the technician.
 - **A sister unit's [manual](https://hvacdirect.com/media/pdf/Infinity-DIYC-MZ-ODU-im-om-en-01-060325(16122300A25232).pdf) asks for 3 m of pipe at least, against shaking and noise.** The garden pair needs its coil for that.
-- **For SAF-25: no joint near the rear door.** The rooms unit's hole lies 100 from the door's side. Its pipes run over the door in one piece, and the screwed joint goes to the sun side of the hole or down to the valves.
+- **For SAF-25: no joint near the rear door.** The rooms unit's hole lies 100 from the door's side. Its pipes run over the door in one piece, and the joint goes to the sun side of the hole, pressed and permanent, or down to the valves (a screwed one is forbidden indoors, [climate-draft12.md](climate-draft12.md), section 4).
 - **Valves:** ASSUMED on the corner side, as such units usually have them. Then valve cover and pipes stand up to about 65 past the side wall's face: 2,482 wide, 2,591 allowed on the road. The first thing to look for on the real unit.
 
 ## 5. Feet, and what the maker's data must show

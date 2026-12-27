@@ -92,7 +92,7 @@ groups:
       - [W1, "Broken drinking tank, before any tank is filled", "Hose or barrel with a 25 mm hole, 200 L, clock", "Once, with the real pan and drain", "All of it runs outdoors; nothing at the places of the battery and the power bay", "SAF-35. The alarm within 60 s is tried in step R6", second, "Larger drain or pan. No water system is filled"]
       - [W1, "Tank fixings", "Torque wrench, sandbags or water weight, one fixing opened", "Each tank, each fixing in turn", "Tank does not move", "SAF-08", second, "Stronger bracket"]
   - title: "Gas-tight sleeves and pipes for the refrigerant"
-    intro: "**The sleeves are drawn on paper (DEC-035, branch gate2/refrigerant-sleeves), still to be built, and SAF-25 is unmet.** The certified technician decides every figure here. The gas valves stay shut until step C5, when gas fans and alarm work."
+    intro: "**The sleeves are drawn on paper (DEC-035, branch gate2/refrigerant-sleeves), still to be built, and SAF-25 is unmet.** The certified technician decides every figure here. The gas valves stay shut until every condition of step C5 is met."
     rows:
       - [C1, "Where the pipes run", "Eyes, photographs with a ruler", "Whole length, before the linings", "No joint inside a wall, a sleeve or the garden's box where it can be avoided; every joint can be reached", "Project rule, ASSUMED", refrigeration, "Lay the pipe again. The wall stays open"]
       - [C1, "Fresh-air intake and duct slopes", "Tape, level, a cup of water", "Whole length", "3 m or more from exhaust and battery vent. No low point without a drain", "SAF-14, SAF-23", second, "Move it before the lining"]

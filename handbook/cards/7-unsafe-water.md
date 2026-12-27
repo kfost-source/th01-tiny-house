@@ -6,6 +6,7 @@
 
 - The panel says the ultraviolet lamp failed, or that there is salt in the water.* <!-- controls -->
 - The drinking tank was above 25 °C (77 °F) for a day. <!-- SAF-12 -->
+- A gas, smoke or carbon monoxide alarm has just been, or both halves were off: **no tap until the reset, then run each tap for a minute.*** <!-- SAF-12, water -->
 - Odd taste, smell or colour. Flood water or sewage was near the tank. <!-- NO RULE -->
 
 **Do**

@@ -101,15 +101,15 @@
    "ok": true
   },
   "A in frost, garden unit at rest": {
-   "run_w": 1784,
-   "start_w": 2384,
-   "share_of_hot_rating": 0.8109090909090909,
+   "run_w": 1792,
+   "start_w": 2392,
+   "share_of_hot_rating": 0.8145454545454546,
    "ok": true
   },
   "B in frost on a 30 A post": {
-   "run_w": 2396,
-   "start_w": 3296,
-   "share_of_hot_rating": 1.089090909090909,
+   "run_w": 2394,
+   "start_w": 3294,
+   "share_of_hot_rating": 1.0881818181818181,
    "ok": true
   },
   "B cooker socket": {
@@ -745,7 +745,7 @@
    },
    "Relays and contactors of sheets E1 to E9": {
     "now": 0,
-    "new": 28.495
+    "new": 29.07
    },
    "Four charge meters with shunts, earth-fault switch": {
     "now": 0,
@@ -785,7 +785,7 @@
    }
   },
   "now": 116,
-  "new": 163.22506016
+  "new": 163.80006016
  },
  "saver": {
   "saver": {

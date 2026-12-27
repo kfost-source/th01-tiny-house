@@ -1,6 +1,6 @@
 # Three plumbing points: kitchen water, walls in the garden tanks, water from the air
 
-2026-12-26, version 3, floor plan 5, shared numbers revision 22. Design stage: CALCULATED on paper and tried in the 3D model of the house, trial with water still to come. Decision: [DEC-066](../../decisions/DEC-066.md). Where it differs, this page counts before [plumbing in floor plan 5](../gate-2/plumbing-plan-5.md), [quick frost drain](../gate-2/quick-frost-drain.md) and [water off-grid](../gate-2/water-off-grid.md).
+2026-12-26, version 3, floor plan 5, shared numbers revision 22. Design stage: CALCULATED on paper and tried in the 3D model of the house, trial with water still to come. Decision: [DEC-066](../../decisions/DEC-066.md). **Newer: [open points](plumbing-open-points.md) (2026-12-27) counts before this page on frost, front valve box, leak tapes, drains and places; the frost figures here (0.9, -2.1, -0.6 °C) are replaced there.** Where it differs, this page counts before [plumbing in floor plan 5](../gate-2/plumbing-plan-5.md), [quick frost drain](../gate-2/quick-frost-drain.md) and [water off-grid](../gate-2/water-off-grid.md).
 
 **Result:**
 
@@ -14,7 +14,7 @@
 
 **Read by fresh separate readers:** 15 and 8 findings on version 1, see the changelog; 11 on version 2, 14 more on its mended state. This version answers them: heating goes on in every stop, the 5 °C rule limits drying only, hard frost cases printed, 8 L tank back, honest weight. What stays open is named below. **A fourth fresh reader went over those mends,** repeated the frost sums and named 11 points more, worked in on 2026-12-26 by the shared numbers' thread and read by their author only.
 
-x from the front wall, y from the sun wall, z over the lower floor, middle of each pipe, all in mm. `water/plumbing/plumbing.yaml` holds everything; `empties.py`, `ceiling_fit.py`, `frost_corner.py`, `garden_walls.py`, `caught_water.py` and `weight_change.py` repeat the sums.
+x from the front wall, y from the sun wall, z over the lower floor, middle of each pipe, all in mm. `water/plumbing/plumbing.yaml` holds everything; `empties.py`, `ceiling_fit.py`, `frost_grid.py` (in place of `frost_corner.py`, which made the tables below), `garden_walls.py`, `caught_water.py` and `weight_change.py` repeat the sums.
 
 ## 1. Drinking water to the kitchen, basin, shower and heater
 
@@ -71,7 +71,7 @@ It is more than the kitchen: the strip along the sun wall also carried the cold 
 
 ### The front corner in frost
 
-A pipe between outer wall and inner sheet is colder than the room. How much, is a fixed share of the difference between room and outdoors (`frost_corner.py`, CALCULATED; wall U 0.30, the target; air films and corner effects ASSUMED).
+A pipe between outer wall and inner sheet is colder than the room. How much, is a fixed share of the difference between room and outdoors (CALCULATED by the older sum, replaced by [the grid](plumbing-open-points.md#1-frost); wall U 0.30, the target; air films and corner effects ASSUMED).
 
 | Place | Share |
 | --- | --- |

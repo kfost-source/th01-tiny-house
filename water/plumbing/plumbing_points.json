@@ -1,0 +1,146 @@
+{
+ "behind_the_house_valve": {
+  "water_before_the_call_ml": [
+   35,
+   48
+  ],
+  "water_after_the_call_ml": [
+   50,
+   56
+  ],
+  "lasts_s_after_the_call": [
+   1.0,
+   1.1
+  ],
+  "drip_of_1_ml_a_minute_calls_every_min": [
+   35,
+   48
+  ],
+  "warmed_from_10_to_30_c_bar": 3.4,
+  "cooled_from_20_to_10_c_bar": 1.87,
+  "hot_main_cooled_from_43_to_20_c_bar": 1.72,
+  "relief_opens_bar": 4.0,
+  "heater_from_8_to_65_c_bar": 3.1,
+  "switch_order_ok": true,
+  "night_from_the_tank_l": [
+   0.5,
+   1.9
+  ]
+ },
+ "hot_without_cold": {
+  "hot valves wait for the cold side": [
+   "PS-102 stuck on 'cold water there', no water ahead of XV-102"
+  ],
+  "as wired today": [
+   "none, lamp still dark",
+   "none, no water ahead of XV-102, lamp still dark",
+   "none, no water ahead of XV-102",
+   "PS-102 stuck on 'cold water there', lamp still dark",
+   "PS-102 stuck on 'cold water there', no water ahead of XV-102, lamp still dark",
+   "PS-102 stuck on 'cold water there', no water ahead of XV-102",
+   "PS-102 stuck on 'wanted', lamp still dark",
+   "PS-102 stuck on 'wanted', no water ahead of XV-102, lamp still dark",
+   "PS-102 stuck on 'wanted', no water ahead of XV-102",
+   "PS-103 stuck on 'wanted', lamp still dark",
+   "PS-103 stuck on 'wanted', no water ahead of XV-102, lamp still dark",
+   "PS-103 stuck on 'wanted', no water ahead of XV-102",
+   "PS-103 dead, lamp still dark",
+   "PS-103 dead",
+   "PS-103 dead, no water ahead of XV-102, lamp still dark",
+   "PS-103 dead, no water ahead of XV-102",
+   "XV-102 stuck shut, lamp still dark",
+   "XV-102 stuck shut",
+   "XV-102 stuck shut, no water ahead of XV-102, lamp still dark",
+   "XV-102 stuck shut, no water ahead of XV-102",
+   "XV-102 stuck open, no water ahead of XV-102, lamp still dark",
+   "XV-102 stuck open, no water ahead of XV-102",
+   "lamp dead, lamp still dark",
+   "lamp dead",
+   "lamp dead, no water ahead of XV-102, lamp still dark",
+   "lamp dead, no water ahead of XV-102",
+   "light sensor stuck on 'lit', no water ahead of XV-102, lamp still dark",
+   "light sensor stuck on 'lit', no water ahead of XV-102",
+   "relay 'wanted' stuck in, lamp still dark",
+   "relay 'wanted' stuck in, no water ahead of XV-102, lamp still dark",
+   "relay 'wanted' stuck in, no water ahead of XV-102",
+   "XV-105 stuck open, lamp still dark",
+   "XV-105 stuck open, no water ahead of XV-102, lamp still dark",
+   "XV-105 stuck open, no water ahead of XV-102",
+   "XV-106 stuck open, lamp still dark",
+   "XV-106 stuck open, no water ahead of XV-102, lamp still dark",
+   "XV-106 stuck open, no water ahead of XV-102"
+  ]
+ },
+ "rear_tank": {
+  "litres_to_the_stop": 63,
+  "days": {
+   "without trays or units": 3.0,
+   "trays at their most": 1.8,
+   "Denver, garden unit takes half": 2.8,
+   "Denver, frost: trays at their most and the garden unit dries alone": 1.6,
+   "Minneapolis, garden unit takes half": 2.6,
+   "Minneapolis, frost: trays at their most and the garden unit dries alone": 1.5,
+   "Seattle, garden unit takes half": 2.6,
+   "Seattle, frost: trays at their most and the garden unit dries alone": 1.5,
+   "Phoenix, garden unit takes half": 2.6,
+   "Phoenix, frost: trays at their most and the garden unit dries alone": 1.5,
+   "Atlanta, garden unit takes half": 2.4,
+   "Atlanta, frost: trays at their most and the garden unit dries alone": 1.3
+  },
+  "room_over_the_stop_l": 7.0,
+  "hours_to_full_after_the_stop": {
+   "trays alone": 10.0,
+   "trays and sink": 4.4
+  },
+  "widest_cell_mm": 280,
+  "water_to_z": {
+   "trays' notch": {
+    "z_mm": 285,
+    "lid_mpa": 10.2,
+    "push_on_the_capped_funnel_n": 3.9
+   },
+   "crest of the overflow": {
+    "z_mm": 181,
+    "lid_mpa": 7.7,
+    "push_on_the_capped_funnel_n": 2.5
+   },
+   "sink's waste, overflow blocked": {
+    "z_mm": 717,
+    "lid_mpa": 20.6,
+    "push_on_the_capped_funnel_n": 9.7
+   }
+  },
+  "meltwater_warmed_from_1_to_5_c_w": 2.9,
+  "one_mat_holds_5_c_down_to_c": -27
+ },
+ "overflow": {
+  "metres": 1.33,
+  "kg": 0.21,
+  "litres_a_second_before_the_notch": 0.39,
+  "the_same_one_degree_out": 0.32,
+  "falls": true,
+  "pipe_ends_from_the_door_m": 1.01
+ },
+ "overflow_end": {
+  "open_down_to_c": -31
+ },
+ "pressure_to_spare_bar": {
+  "at_rest_over_opening": 0.5,
+  "one_tap_of_6_l_min_over_opening": 0.04,
+  "the_same_if_the_house_valve_loses_0_55": -0.46,
+  "hot_stays_up_to_l_min": 6.3,
+  "pump_with_two_taps_bar": 0.47
+ },
+ "in_the_way_to_the_rooms_funnel": {
+  "funnel, 50 wide": [],
+  "flap, 50 wide": [],
+  "tube or flat fingers, 70 wide and 38 high, to the rim": []
+ },
+ "clash": [],
+ "weight": {
+  "added_kg": 1.81,
+  "likely_sum_before_kg": 5668,
+  "limit_kg": 5670,
+  "could_come_out_kg": 1.3
+ }
+}

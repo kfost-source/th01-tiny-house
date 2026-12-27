@@ -256,7 +256,7 @@ No drawing of the whole house is released, so no step may be built. In these ste
 | S11 | Lay the raised floor over the truck | Bolts of the raised floor on brackets at the neck's webs |
 | S9 | Fit windows, skylight and door | Outside screens and the skylight's frame are still to be drawn. Ladder points: a study's sketch only |
 | W1 | Hang and strap the tanks | Tanks made to size, their brackets, and the heat shield under the rear tank |
-| W2 | Drains and vents | The heater's drain has no place. The vent of the rear tank neither |
+| W2 | Drains and vents | The heater's drain pipe to its floor hole at x 65, y 1,690; the heater stays empty until it is drawn. The way of the rear tank's roof vent, which crosses the garden's feed filter |
 | E1 | Run cables before the linings | Sleeves and seals of the lead holes |
 | E2 | Prepare the two batteries on the bench | **The cradle.** Plug covers, fuse case, and how a hand reaches the fuse past the guard. The control box's own manual was closed to us |
 | E3 | Fit out the power bay | Contactor box, inside main switch with its two start buttons, and the meter between frame and stake |
@@ -271,7 +271,7 @@ No drawing of the whole house is released, so no step may be built. In these ste
 | G5 | Put the garden into the house | The rear post of the garden front stands under the skylight's hole: what holds it there is still to be calculated. Film frames are a study's idea |
 | D2 | Bay, tray, lock and road mounts | The machine's mounting points for the road |
 | D5 | Eye and skin rinse, before any acid | Its fixing. No product chosen |
-| R2 | Drill the webs and hang the axles | The clamp between axle tube and hanger: still to be settled, and a clamp on one face only could use twice the hanger's life. The axle maker's chart is missing |
+| R2 | Drill the webs and hang the axles | The axle hangers: plates welded round the tube by the axle's maker miss their long life on paper (DEC-074), a redesign and a shaker test come first; the order of this step with axles that arrive with their plates. The axle maker's chart is missing |
 | R3 | Fire boards on the rails, and the batteries' way up | Fixing of the boards |
 | F2 | Gas pipes of the battery, with their leak test | Route and heights are in a study. How much air a tight pipe may take is still to be set. Still to be drawn: folding joint, wall fixing, membranes, blow fan, cover at the rear steps, and a free place for the tail lamp |
 | R4 | Hitch, legs, jacks and chains | Ratings and drawings of legs, rear jacks and neck prop |
