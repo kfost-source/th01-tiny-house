@@ -419,3 +419,40 @@ def test_beside_a_live_frame_the_screens_keep_the_advice_and_drop_the_plug():
     for _, _, do, _ in T.RULES: assert "lug in" not in T.no_plug(do) or "o not plug" in do, do
     assert T.no_plug("Plug in outside power, or leave with your pets before the heat.") == "Leave plug and cable alone. Leave with your pets before the heat."
     do = " ".join(x["do"] for x in T.todo({"alarms": ["THE FRAME IS LIVE: stay inside"], "t_out": -9, "shore_ok": False, "level_fresh": 20, "level_waste": 70}, most=99)); assert "Leave now" in do and "plug into" not in do and "Fill it" not in do and "empty it" not in do, do
+
+
+# 12. what the fifth fresh reader found
+def test_no_alarm_is_cut_so_that_its_advice_changes():
+    import bridge as B, todo as T
+    for two in (False, True):
+        for asleep in (False, True): a = L.fan_words(two, asleep, False, True); cut = B.believable("alarms", {"alarms": [a]})[0]; assert T.beside({"alarms": [cut]}) == T.beside({"alarms": [a]}) == (False, True) and T.rule(cut) == T.rule(a), a
+
+
+@pytest.mark.parametrize("danger", ({"alarms": ["THE FRAME IS LIVE: stay inside"]}, {"emergency": ["smoke"]}))
+def test_the_sleep_page_holds_the_same_errands_back(danger):
+    import may_we as W, todo as T
+    from test_may_we import HOUSE, NIGHT, SETTLED, TIME, said
+    a = ["ICE CAN FORM AT THE REAR STEPS within hours", "THE REAR DIRTY TANK IS ABOUT TO FREEZE: empty it now", "stale air: open a window", "freezing and battery low: get outside power"]; v = {**HOUSE, "t_out": 2, "shore_ok": False, "co2_a": 1500, "alarms": a, "emergency": []}
+    do = lambda v: " ".join(x["do"] for x in W.sleep(v, said({**NIGHT, "s_low": 2}), TIME, SETTLED, (8, 60))["why"]) + " ".join(x["do"] for x in T.todo(v, most=99)); full = do(v); assert "grit" in full and "bed window" in full
+    v = {**v, "alarms": a + danger.get("alarms", []), "emergency": danger.get("emergency", [])}; held = do(v); assert "grit" not in held and "mpty this tank" not in held, held
+    if "emergency" in danger: assert "pen a bed window" not in held, held
+    else: assert "Plug into" not in held and "Get outside power" not in held, held
+
+
+def test_the_panel_asks_for_no_outside_power_beside_a_live_frame():
+    h = post(H.House(hour=17, t_out=36, soc=.4)); h.shore = False; h.sun_w = lambda now: 0.0; h.obey = False; run(h, 1800); assert says(h, "get outside power"), words(h); h.frame_v = 230.0; run(h, 100); assert says(h, "THE FRAME IS LIVE: stay inside", "NOT ENOUGH POWER TO COOL") and not count(h, "get outside power", "STILL GET OUT", "leave with your pets"), words(h)
+
+
+def test_a_restart_keeps_the_strong_wind_line(monkeypatch):
+    monkeypatch.setitem(L.CFG["trays"], "cold_tested", True); h = post(H.House(t_out=-4, hour=1, soc=1.0)); h.faults = {"forecast_gust": None}; run(h, 1800); assert says(h, "TOO COLD OUTSIDE")
+    h.now -= 1800; run(h, 120); assert says(h, "TOO COLD OUTSIDE"), words(h)
+
+
+def test_an_old_typed_gust_counts_until_nine(monkeypatch):
+    monkeypatch.setitem(L.CFG["trays"], "cold_tested", True); h = post(H.House(t_out=-4, hour=21, soc=1.0)); h.forecast_gust = 4.0; h.faults = {"forecast_wind": 7.0, "forecast_wind_age_h": 1.0}; run(h, 100); h.faults = {}; run(h, 5 * 3600); assert says(h, "TOO COLD OUTSIDE"), words(h)
+
+
+def test_a_contact_closed_three_quarters_of_the_time_hides_no_dead_cable():
+    h = frost(t_out=-5); h.faults = {"cable_low": "dead"}; seen = []
+    def loose(x): x.faults.update(tray_low=True) if int(x.now - x.start) % 40 < 30 else x.faults.pop("tray_low", None); seen.append(count(x, "REAR STEPS"))
+    run(h, 60); h.run(int(4.8 * 3600), 5, loose); assert seen[-1]

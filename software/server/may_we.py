@@ -6,7 +6,7 @@ import math
 import todo as T
 NO, NONE = "No", "No reason found against it"; HOUR = 3600
 WRONG_C, WRONG_MPH = 1.0, 5.0      # ASSUMED: so much colder, or windier, than the forecast says it can become, and the forecast is not believed
-TRAY_WIND_C, TRAY_WIND_MPH = 2, 11.2      # FORECAST line in strong wind after the cold test: wind_c (-3, real) and forecast_error_k (5) of software/control/settings.yaml, and wind_m_s
+TRAY_WIND_C, TRAY_WIND_MPH = 2, 11.18      # FORECAST line in strong wind after the cold test: wind_c (-3, real) and forecast_error_k (5) of software/control/settings.yaml, and wind_m_s
 TRAY_C, TRAY_TESTED = 3, False       # reports/gate-3/meltwater.md and tray-fit.md: True only once both trays have passed their cold test, together with `trays: cold_tested` in software/control/settings.yaml
 NIGHT_SWITCH = False       # the switch that puts water valves and water lamp off for a night on battery (SYS-006, DEC-068). True only once it is built and tried and card 4 says so
 WIND_MIN = 10              # ASSUMED: minutes within the last hour that the wind must have been watched
@@ -86,7 +86,7 @@ class Said:
 
 class Page:
     """Collects reasons, most pressing first."""
-    def __init__(self, page, said, now): self.page, self.said, self.now, self.why, self.facts = page, said, now, [], []
+    def __init__(self, page, said, now): self.page, self.said, self.now, self.why, self.facts = page, said, now, [], []; self.live = self.go = False
     def no(self, rank, title, do="", card=""): self.why.append((rank, {"title": title[:150], "do": do[:200], "card": card or ""}))
     def number(self, k, name, card=""):
         x = self.said.get(self.now, k)
@@ -103,7 +103,7 @@ class Page:
         for k, title, card in L["open"]:
             if k in kinds: self.no(OPEN, title, "The handbook says: until then nobody " + ("tows." if k == "tow" else "sleeps here."), card)
     def end(self, more=()):
-        most = 9; why = [x for _, x in sorted(self.why, key=lambda r: r[0])]; n = len(why); why = why[:most] + ([{"title": f"{n - most} more reasons", "do": "They show when the ones above are gone.", "card": ""}] if n > most else [])
+        most = 9; why = [{**x, "do": T.hold_back(x["do"], self.live, self.go, T.DANGER if r == FIRST else T.SOON)} for r, x in sorted(self.why, key=lambda r: r[0])]; n = len(why); why = why[:most] + ([{"title": f"{n - most} more reasons", "do": "They show when the ones above are gone.", "card": ""}] if n > most else [])      # beside a danger no reason sends people to steps, tanks or cable
         return {"answer": NO if n else NONE, "count": n, "why": why, "facts": self.facts, "more": [] if n else list(more)}
 
 
@@ -118,8 +118,9 @@ def house(p, v, calm=()):
     if v.get("mode") in (None, "START"): p.no(UNKNOWN, "The house does not say which mode it is in", "Read the panel by the door.")
     if v.get("emergency") or v.get("mode") == "EMERGENCY": p.no(FIRST, "Emergency on the panel", "Page Now, then the card.", "0-which-card")
     if v.get("emergency") is None: p.no(UNKNOWN, "The house does not report its emergencies", "Read the panel by the door.")
+    p.live, p.go = T.beside(v)
     for a in v.get("alarms") or ():
-        lv, do, card = T.rule(a)
+        lv, do, card = T.rule(a); do = T.hold_back(do, p.live, p.go, lv, a)
         if lv == T.DANGER or not a.startswith(calm or "\0"): p.no(FIRST if lv == T.DANGER else FIRM, "Alarm: " + a[:110], do, card)
     if v.get("alarms") is None: p.no(UNKNOWN, "The house does not report its alarms", "Read the panel by the door.")
     if v.get("burner_on"): p.no(FIRM, "A heater with a flame runs", "Nobody sleeps while it runs, and nobody tows with it.", T.COLD)

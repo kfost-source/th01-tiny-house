@@ -20,7 +20,7 @@ def believable(name, status):
     kind = next(k for k, d in SIG.items() if name in d); s = SIG[kind][name]; a, _, b = s.get("word", name).partition("."); x = status.get(a); x = x.get(b) if b and isinstance(x, dict) else None if b else x
     if kind == "yesno": return x if type(x) is bool else None
     if kind == "word": return None if not isinstance(x, str) or ("words" in s and x not in s["words"]) else re.sub(r"[^\w ,.:;()%°-]", "", x)[:120]
-    if kind == "list": return None if not isinstance(x, list) else [re.sub(r"[^\w ,.:;()%°/-]", "", str(i))[:200] for i in x[:40]]
+    if kind == "list": return None if not isinstance(x, list) else [re.sub(r"[^\w ,.:;()%°/-]", "", str(i))[:700] for i in x[:40]]
     if type(x) not in (int, float): return None
     x *= s.get("scale", 1); lo, hi = s["range"]
     if not lo <= x <= hi: return None
