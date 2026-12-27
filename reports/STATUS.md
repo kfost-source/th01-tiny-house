@@ -11,6 +11,17 @@
 - Weight: 2.5 kg here, left out since; 0.8 for CAD's sheets, in.
 - A fresh separate reader accepted the slot and stopped the first meltwater design; the mends are read by their author only. **Next:** wiring (own line), CAD (trays, pipe, hose, curtain rail), plumbing and guides (third hose), shared numbers. Still to be copied to Kurt's computer.
 
+## Rule for a blow from below, control program's sixth round in (2026-12-27)
+
+- **New rule SAF-51, hazard HZ-76: a blow from below stays out of the battery.** 40 kN on a hard 30 mm point and 45 kN from a jack, all ASSUMED, our own numbers. **Unmet:** the guard holds in simulation, at a slot's edge just at the edge of the mesh rule; the press test PT-54 comes before it is built. Nothing tells a driver of a blow yet.
+- **The control program's sixth round is in** (the section on its sixth round), a simulation away from people. A third fresh reader read its last mends: heating, fresh air and sirens stay as they should. Five points mended with tests, read by their author only; the largest: a tank leaking under a dry floor strip while the hose runs was named after 45 to 170 L, now after 5 to 9 with 3 to 7 L/min.
+- 2,985 cases around the city water, the water lamp and the gas fans, run again with these mends (SIMULATED): every count stays as it was, no case breaks anew.
+- **New failure rows:** FM-W37, a stuck level sensor beside a dry floor strip hides a tank leak; FM-K27, a controller that restarts again and again is named by nobody and hides slow faults. Both need a second fault or a hidden one; SYS-006 stays unmet as before.
+- **Both night switches stay off, the sleeping ban stands.** Shared numbers stay at revision 26.
+- **Next, control program:** count the press of "seen" in the wake-up rule (read as a lasting contact today), count restarts, a trial of the garden unit every evening, frost rule for the hose, a least time on for the server. **Wiring:** the program's contact in line 914, "seen" to climate and garden controller, the garden unit's set temperature, `garden_unit_cools`, `garden_fan_turns`, the heating cable's line. **Climate:** meltwater, second design in reading.
+- **Next free numbers:** DEC-072 (071 is wiring's), HZ-77, SAF-52, P-72, FM-P34, FM-C37, FM-W38, FM-K28, PT-55.
+- Still to be copied to Kurt's computer.
+
 ## Shared numbers, revision 26: house draft 11 and the battery guard are in (2026-12-26)
 
 - **On paper the house is over its limit: 5,749 kg in the middle, 79 over 5,670.** The likely weights add up to 5,665, 5 under. 9 of 10 draws lie between 5,471 and 6,033; under with 32% odds, through the departure check with 14%. CALCULATED from mostly ASSUMED weights.
@@ -20,7 +31,7 @@
 - **New test PT-54:** the guard's sheet under a press, hard punches of 30 mm, one rounded, one with an edge, 40 kN at a slot's edge and between two slots. It comes before the guard is built.
 - **Open for wiring:** a line of its own for any heating cable at the outdoor units, off the 24 V bar; line 458 holds 2 A, the cable asked 2.8 to 3.2.
 - **Next:** climate (meltwater), wiring (that line), CAD (draft 12), control program's sixth round.
-- **Next free numbers:** DEC-071, HZ-76, SAF-51, P-72, FM-P34, FM-C37, FM-W37, PT-55.
+- **Next free numbers:** see the section above.
 - Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 25: the night's water switch (2026-12-26)
@@ -130,13 +141,21 @@
 - **Still in the old state:** the control program and the wiring sheets draw 30 L/s from the garden through the old duct; CAD draws guard version 4 with too thick runners; parts list and cost carry duct and dryer.
 - **Next free numbers:** see revision 22 above.
 
+## Control program, sixth round: garden unit's word, water lamp, night on battery (2026-12-26)
+
+- **A simulation away from people, branch `gate3/controls-6`; still to be copied to the owner's computer.** The most dangerous point is closed: a garden unit that is dead behind a wire that says "fine" counts as dead after 10 minutes of being asked, also for the siren. Lines 478 to 483 and TAPS (DEC-069) are programmed: water lamp, 24 V supplies, hob timers. Home server and dish rest in a calm night on battery and come back at any alarm. The city water inlet opens only with a hose.
+- **Five cold days at -20 °C on shore power now end above 11 °C** (SIMULATED): the simulated house had left out the garden unit's heat. Unmet by the healthy house: the coldest day in Minneapolis, two days in the strict saver at -10 °C.
+- **Two fresh readers:** 15 findings, then 9 in the mends; all but one mended with a test each. A third one read those nine: five more, see the top of this page.
+- **Fault cases (SIMULATED), 26,926:** 203 fail by the fair count, 24 silent, 92 misled; the fifth round said 202, 25 and 84. 7 older failures are gone, 8 are new: 4 because the simulated server now loses its forecast with its power, 2 with a stuck level sensor, a dry floor strip and a tank leak at once, 1 with a climate controller that restarts every 3 seconds, 1 older one skipped before. The home server's test passes (502 seconds).
+- **Open:** list in `reports/gate-1/controls.md`, "Sixth round". `NIGHT_SWITCH` stays off, the sleeping ban stands.
+- **Next:** wiring draws the contact in line 914, `btn_seen`, the garden unit's set temperature, `garden_unit_cools`, `garden_fan_turns`; home server learns a clean stop; control program: evening trial of the garden unit, heating cable (line 458), starts one after the other.
+
 ## Control program, fifth round: full drains, garden fan, garden flap (2026-12-26)
 
 - **A simulation away from people, collected with revision 25; still to be copied to the owner's computer.** The program follows wiring's lines 460 to 474 (DEC-067, pull request 114): a climate unit with a full drain only heats, the garden fan runs only behind an open flap, the garden's old duct is out. It also asks for 95% at bedtime without shore power and watches the hob's two contactors (lines 475 to 477, DEC-068).
 - **Fresh reader:** "do not merge yet", 12 findings, mended with a test each or listed. **A second one read those mends and the DEC-068 part:** they hold, three points more. Two hob contactors welded while cooking were named by nobody, that alarm sent people to a breaker during a gas alarm, and nights on battery passed above 95%. Mended with tests, read by their author only. 2,514 cases around the hob and shore power, then 1,298 with a live frame, run again (SIMULATED): the first run found one mistake in these mends, a line that said "plug in" beside a live frame; the second is clean, and the counts stay as they were.
 - **Fault cases (SIMULATED), 26,513 and then 9,869 touched ones again:** 202 fail by the fair count, 25 silent, 84 misled. The fourth round said 188; 4 older failures had been skipped, 10 come from new demands and a new rule. No case that held before breaks. Home server test passes.
-- **Open:** heating cable at the outdoor units (line 458), rest of dosing machine and pumps while one 24 V supply is gone, three wires still to be drawn; lines 478 to 483 and the taps (DEC-069) still to be programmed. **Most dangerous:** the rooms unit rests for its drain and the garden unit is dead behind a wire that says "fine": no siren for 8 hours. List: `reports/gate-1/controls.md`, "Fifth round".
-- **Next:** that double failure, lines 478 to 483, the garden unit's heat in the simulated house.
+- **Open:** heating cable at the outdoor units (line 458), rest of dosing machine and pumps while one 24 V supply is gone, three wires still to be drawn; the rest was closed in the sixth round, above. List: `reports/gate-1/controls.md`, "Fifth round".
 
 ## Control program, fourth round: two dangerous points closed in the simulation (2026-12-26)
 

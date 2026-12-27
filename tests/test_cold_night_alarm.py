@@ -60,7 +60,7 @@ def test_a_thermometer_that_reads_warm_blinds_one_chain_only(sensor):
 
 def test_warm_air_stuck_on_warm_is_caught_by_the_supply_or_the_cold_bed():
     a, _, first = A.night(house(-3), "shore, both", {"warm_air_1": "stuck on warm"}, hours=2, each=BAD["unit_1"]); assert "unit_1" in a.c[0].lamps
-    a, _, first = A.night(house(-12, t_room=17), "shore, both", {"warm_air_1": "stuck on warm"}, hours=9, each=fails(1, {"heatpump": "runs, does nothing"})); assert first and "bed" in a.c[0].lamps and "unit_1" not in a.c[0].lamps, a.h.t_room
+    a, _, first = A.night(house(-12, t_room=17), "shore, both", {"warm_air_1": "stuck on warm"}, hours=9, each=fails(1, {"heatpump": "runs, does nothing", "garden_unit": "dead"})); assert first and "bed" in a.c[0].lamps and "unit_1" not in a.c[0].lamps, a.h.t_room
 
 
 def test_a_flat_main_battery_sounds_both_chains():

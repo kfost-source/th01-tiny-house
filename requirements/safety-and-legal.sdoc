@@ -797,6 +797,21 @@ RELATIONS:
   VALUE: SYS-001
 
 [REQUIREMENT]
+UID: SAF-51
+STATUS: Draft
+OWNER_ROLE: Structures
+HAZARDS: HZ-76
+TITLE: A blow from below stays out of the battery
+STATEMENT: A stone, a kerb, a jack in the wrong place or the ground itself shall not dent, pierce or shift the battery under the floor.
+PASS_LIMIT: **Point:** a hard body 30 mm wide, rounded and with an edge, pressed up with 40 kN (ASSUMED, our own number) anywhere on the guard, slot's edges included: no tear, no open crack, and nothing touches the battery. **Jack:** 45 kN (ASSUMED) at any place of the battery's lower frame where a jack can stand, and 31 kN (ASSUMED) at the guard's free side: guard and frame hold, and every part keeps 3 mm or more to the fire floor. **Shape:** nothing of the battery, its leads or its gas pipes lies lower than its guard, and the slots keep 0.030 m2 open for gas. **Afterwards:** after any hard blow, a crack in the guard or a dent that is new, everybody leaves the house, charging stops, and a trained person looks at the battery from below before anybody goes back in. After every lift with a jack the fire floor is looked at.
+PROOF: PT-54, the sheet under a press, before the guard is built. Then a jack under the real guard and frame with a dummy of the battery's weight, and a look at every marked jack place.
+BASIS: 40 kN is nearly the whole weight on a misplaced jack, 45 kN, on one 30 mm point; both ASSUMED. No rule for a trailer's battery with such a number has been found. 3 mm, 0.030 m2 and the look afterwards come from the battery studies, provisional.
+STANDING: Not met: SIMULATED only (reports/gate-3/battery-guard.md, DEC-070). The 3 mm sheet holds 50 kN in every run; at a slot's edge it holds just at the edge of the mesh rule, and by an older tear rule it may fail at 38 to 39 kN. The lower frame passes its five jack cases. Open: a real piece under a press, a hit at speed, points under 30 mm, a push from the side at the rear end, the gas pipes' own guard (hand sums only), and how a driver notices a blow at all.
+RELATIONS:
+- TYPE: Parent
+  VALUE: SYS-001
+
+[REQUIREMENT]
 UID: LEG-01
 STATUS: Draft
 OWNER_ROLE: Compliance

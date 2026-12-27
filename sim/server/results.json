@@ -36,16 +36,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "4ad35ffe4e40e5a3"
+  "server/todo.py": "2fc0050918cde1d3"
  },
  "seen": {
   "first start, seconds": [
    true,
-   10.9
+   4.1
   ],
   "all signals reach the screens, seconds": [
    true,
-   14.7
+   5.6
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -53,7 +53,7 @@
   ],
   "a resident asks for Energy saver, knob on AUTO": [
    true,
-   1.0
+   1.5
   ],
   "a second change within 15 minutes of house time has to wait": [
    true,
@@ -73,11 +73,11 @@
   ],
   "leak: on the screens, seconds": [
    true,
-   0.5
+   1.5
   ],
   "smoke: red line with the card, seconds": [
    true,
-   1.5
+   1.0
   ],
   "the card opens without internet": [
    true,
@@ -88,8 +88,7 @@
    [
     "emergency",
     "leak",
-    "mode",
-    "water"
+    "mode"
    ]
   ],
   "and Home Assistant has shown its sign of life": [
@@ -98,7 +97,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   2.5
+   10.5
   ],
   "they arrive, danger included": [
    true,
@@ -108,7 +107,6 @@
     "**SMOKE. Everyone out now** Follow the card. Go back in only",
     "ALARM in the house: smoke, gas, carbon monoxide, bad air or ",
     "Leak found. Water is shut off. 2 times.",
-    "Do not drink from the taps. Use the sealed bottles. 2 times.",
     "Mode changed."
    ]
   ],
@@ -177,7 +175,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   40.1
+   39.5
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -190,7 +188,7 @@
   "towing, all settled, weighed, ticked: no reason found, seconds": [
    true,
    [
-    1.5,
+    0.5,
     [
      "At most 55 mph. Bends at most 40 mph, and always at least 10 mph less than the yellow sign says; without a sign, at least 10 mph under the legal limit, tight ones slower still. Street corners at most 10 mph.",
      "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."
@@ -198,13 +196,13 @@
     "[]",
     [
      [],
-     40795.0
+     40360.0
     ]
    ]
   ],
   "the roof measures 31 mph, the forecast says 12: No, seconds": [
    true,
-   1.0
+   1.5
   ],
   "arrived: the answers for the trip are gone, seconds": [
    true,
@@ -220,7 +218,7 @@
   ],
   "server hangs: the open screen is covered, seconds": [
    true,
-   "7.2"
+   "7.1"
   ],
   "server goes on: uncovered, seconds": [
    true,
@@ -232,11 +230,11 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.3"
+   "1.8"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.26
+   5.23
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
@@ -261,7 +259,7 @@
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    19.4,
+    18.8,
     "ha"
    ]
   ],
@@ -279,13 +277,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   14.2
+   12.7
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    3013,
-    3122
+    2978,
+    3087
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -297,7 +295,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1550"
+   "0 of 1505"
   ]
  }
 }
