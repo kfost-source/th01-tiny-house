@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# What one sees from outside: roof panels with their mounts, outdoor units, wheels, lamps, number plate, frame of the garden window. mm, plan axes. Read by models/outside.py.
+# What one sees from outside: roof panels with their mounts, wheels, lamps, number plate, frame of the garden window. mm, plan axes. Read by models/outside.py.
 # Outer sizes are the plan's blocks (floor plan 5). Every size without a source word is ASSUMED. Bought things are our own simplified drawings. Nothing here is shown to be strong, tight or legal.
 plan: gooseneck-7400
 blocks:              # last read from floor plan 5, 5844de14; the plan file wins when it is there
@@ -9,10 +9,6 @@ blocks:              # last read from floor plan 5, 5844de14; the plan file wins
   roof panel sun 2: [-452, 1602, -64, 1028, 2600, 2635]
   roof panel far 3: [1612, 3666, 1143, 2235, 2600, 2635]
   "roof panel rear, crosswise": [3675, 4767, 46, 2100, 2600, 2635]
-  "drip tray, lower unit": [4823, 5193, 1560, 2280, -30, -5]
-  "drip tray, upper unit": [4823, 5193, 1560, 2280, 600, 630]
-  "outdoor unit, rear": [4823, 5193, 1560, 2280, 0, 495]
-  "outdoor unit, rear, upper": [4823, 5193, 1560, 2280, 645, 1140]
   "tail lamp, sun side": [5010, 5193, -60, 90, -310, -210]
   "tail lamp, door side": [5010, 5193, 2056, 2206, -310, -210]
   number plate and lamp: [5008, 5020, 920, 1226, -345, -190]
@@ -33,7 +29,6 @@ roof:                # sim/roof-mounts/mounts.py and roof-panel-mounts.md of gat
   wire: {d: 2.5, end: 3, out: 34}
   box: [110, 60, 14]                 # junction box
   no_wires: ["roof panel rear, crosswise"]        # OPEN: only 9 mm lie between it and panel far 3, a wire's end needs 45
-unit: {deep: 270, kg: 24.8, fan: 210, sheet: 1.2, foot: [30, 4], arm: [40, 30, 3], plate: 100, tray: 1.5, melt: {fall: 0.02, lip: 20, cable: [40, 490, 4]}}      # 24.8 kg SOURCED (reports/gate-1/climate-units.md, an example type); 720 x 270 x 495 ASSUMED, it stands in the finalists' report without a source. Fan, grille, wall arms, blocks under the feet ASSUMED
 wheel: {rim_wide: 178, sheet: 8, groove: [9, 9], lugs: 8, circle: 165, hub: 124}      # tyre and rim size: cad/route/trailer.yaml. 8 bolts on 165 mm (6.5 in) are usual for this axle class, ASSUMED
 lamp: {housing: 45, lens: 14}
 plate: {t: 1.5, lamp: [70, 9, 24]}
@@ -52,6 +47,3 @@ openings:            # last read from floor plan 5; the plan file wins when it i
 body: {length: 4676, width: 2146}
 not_drawn:
   - ["Two lengthwise wires of each roof panel, all wires of the crosswise one, wire screws, panel cables", "their ends have no agreed place"]
-  - ["Bolts and inner plates of the outdoor units' wall arms", "not designed; roughly 1.1 kN of pull per arm at 3 g, CALCULATED by a reader, on a foam wall: for the shell study"]
-  - ["Drip tray of the upper outdoor unit", "the plan has it; reports/gate-3/garden-flap.md names one tray, under the lower unit, with a lip on its lid. Which of the two holds is for the climate study. Fall and cable shape of the lower tray chosen here"]
-  - ["Pipes and drains of the outdoor units", "no way agreed"]

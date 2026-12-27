@@ -1,0 +1,29 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What sits inside the shell for loads and leads: garden floor plates with bushes, strip of stronger foam, wall plates of the outdoor units, moulded saddle and box for the roof leads. mm, plan axes. Read by models/shell_points.py. PROVISIONAL, design stage.
+# "shell": reports/gate-2/shell-rear-units.md section 6. Places of the floor plates and their bolts: garden/floor_points.py. "chosen": ASSUMED, chosen here for the drawing.
+floor:               # shell, item 8
+  top: -3            # underside of the floor's top skin
+  thick: {"1": 6, "2": 6, "3": 4}
+  strip: {box: [1430, 3400, 252, 420, -138, -3], kg_m3: 80}      # full depth of the foam
+  drain: {at: [4192, 546], side: 54.2}      # the garden drain's hole through plate 3 with its strip, plan opening of 48; floor_points.py has r 21
+  bush: {d: 13, long: 16, collar: [22, 2], thread: 8}      # bush M8 with a collar under the plate; sizes chosen
+wall:                # shell, item 2: behind the outer skin of the rear wall, foam stays whole behind them
+  x: [4806.8, 4811.8]
+  plates:            # y0, y1, z0, z1
+    door side: [[1631, 1711, 0, 120], [1631, 1711, 420, 540], [1611, 1731, 680, 840]]
+    corner side: [[2024, 2144, 0, 120], [2064, 2144, 420, 540], [2024, 2144, 660, 860]]
+  bush: {d: 13, long: 10, collar: [20, 1.5], thread: 8}      # M8, 10 long with a collar; diameters chosen
+leads:               # shell section 3 and item 9; reports/gate-3/wiring-plans.md, way 4
+  x: 3207            # chosen: 7 more than the pages' 3,200, because the end of a panel's wire is drawn at x 3,174 and a panel strip starts at 3,220
+  wide: [47, 43]     # cut and inside
+  bend: 45           # of the saddle's face
+  deep: 13           # leads run so deep down the wall
+  t: 2
+  lap: {t: 0.7, side: 25, along: 60}      # t chosen: the low strip that holds the wires' ends lies 1 over the roof's edge angle
+  box: {x: 60, deep: 69, z: [2324, 2423], corner: 10}
+  gland: {z: 2370, at_y: 2180, rise_deg: 10, tube: [40, 37], to_y: 2126}      # tube chosen
+  lead: {d: 8.6, n: 4, pitch: 9, from_y: 2105}      # 1 x 10 mm2, 8.3 to 8.9 thick, SOURCED on wiring's page
+  cover: {t: 1, z: [2333, 2512]}      # flush cover, open slot at the box's foot; chosen
+not_drawn:
+  - ["Strengthened corners of the bay hatch", "as before"]
+  - ["Load rings of the dosing machine", "their own thread"]

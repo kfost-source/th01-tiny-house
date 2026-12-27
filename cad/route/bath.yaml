@@ -12,7 +12,7 @@ window: [500, 860]             # bath window: first x and lower edge z, the wall
 wall_angle: 40
 tray: {high: 60, t: 4, rim: 34, corner: 40, d: 92}
 sheet: 3
-curtain: {t: 2, wave: 18, pitch: 62, waves: 5, from_floor: 72, rail: 18}
+curtain: {t: 2, wave: 18, pitch: 62, waves: 5, from_floor: 72, rail: 18, hook: {size: [18, 30, 44], under: 14, pin: 4}}      # hook: open at the top, a pin over the rail; the rail lifts off by hand at each change of the air exchanger's filter (reports/gate-3/slot-and-meltwater.md); sizes chosen
 mixer: {z: 1050, x: 150, body: [260, 34]}
 shower_head: {z: 1880, d: 90}
 basin: {wall: 3, bowl: 70}
