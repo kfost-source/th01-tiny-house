@@ -1,4 +1,6 @@
-# Axle hangers: life on paper without reserve; lighter frame; two holes in the floor
+# Axle hangers: long life misses on paper; lighter frame; two holes in the floor
+
+> **WAITS FOR A REDESIGN. Drawing or building from this page is forbidden for now.** A fresh reader found the wheel's straight push missing in the sum at the bolts: the life there is **1.02 of the limit, over it,** where 0.96 stood (CALCULATED). The rear tank's vent of section "Two holes" is withdrawn too. 2026-12-27, shared numbers.
 
 2026-12-27, trailer. Design stage: SIMULATED on the computer and CALCULATED by hand from ASSUMED sections; a shaker test of one real hanger comes next. Decision: [DEC-074](../../decisions/DEC-074.md).
 
@@ -6,12 +8,12 @@
 
 1. **The clamp round the axle tube is withdrawn.** Real tubes have round corners. A shoe can only stand on the flat between them, about 10 mm inside the walls, so tight bolts bend the tube to its yield, by hand. The bolts lose their pull there, and the long life rested on that pull.
 2. **New: each hanger plate is welded all round the axle tube by the axle's maker,** before the rubber goes in, and bolts to the rail as before. The axle tube's wall grows from 6.4 to 9.5 mm.
-3. **Life on paper: 0.96 of the limit at the bolts to the rail, a hand sum, and 0.79 beside the weld when its edges are ground.** With the weld's edges left as welded it is 1.03, over the limit. So grinding is part of the design.
-4. **These numbers have no safety factor.** The code asks 1.35 where a crack would endanger people; with it they become 1.30 and 1.07, over the limit, and 1.39 beside a weld left as welded. **A shaker test of a real hanger decides, before anybody rides on it.**
+3. **Life on paper misses: 1.02 of the limit at the bolts to the rail, a hand sum, and 0.79 beside the weld when its edges are ground.** With the weld's edges left as welded it is 1.03, over the limit. So grinding is part of the design.
+4. **These numbers have no safety factor.** The code asks 1.35 where a crack would endanger people; with it they become 1.37 and 1.07, over the limit, and 1.39 beside a weld left as welded. **A shaker test of a real hanger decides, before anybody rides on it.**
 5. **The hangers save no weight:** 101 kg with the thicker tubes, 97 before. The first model promised 23 kg less and was wrong.
 6. **47 kg come out of the frame's list,** 42 of them booked for parts that neither the drawing nor a strength sum has.
-7. **The house's likely sum falls from about 5,682 to about 5,638 kg of 5,670, 32 under.** The middle of the estimates stays over the limit; the shared numbers set both.
-8. **Both floor holes have a place, and every beam stays whole.**
+7. **The house's likely sum falls to 5,639 kg of 5,670, 31 under** (revision 29, with plumbing, wiring, garden and climate in). The middle of the estimates stays over the limit; the shared numbers set both.
+8. **The heater's floor hole has a place, and every beam stays whole.** The rear tank's two holes wait, see below.
 
 ## Cures compared
 
@@ -40,7 +42,7 @@ Stress at 1 g in MPa against what lasts 80,000 km three times. Weight for all fo
 | Life, tube beside the weld, rear: as welded; ground | 1.03 (0.99 finer mesh); 0.79 |
 | The same at the front | 0.91; 0.70 |
 | Life, plate beside the weld as welded; its cut edge; through the weld by hand | 0.80; 0.39; 0.26 |
-| Life at the bolts to the rail, by hand | 0.96 |
+| Life at the bolts to the rail, by hand: bending 46.1 and straight push 2.6 of 48 MPa | **1.02, misses** |
 | Tube by hand: plain bending 18 of 27, the code's class for welded brackets | 0.67 |
 | Strength, worst case: plate; plate at the weld; tube at the weld, 1.5 asked | 1.92; 1.90; 2.00 |
 | The same with 60% on one axle | 1.60; 1.58; 1.66 |
@@ -72,8 +74,9 @@ Stress at 1 g in MPa against what lasts 80,000 km three times. Weight for all fo
 House axes: x from the front wall, y from the sun wall. Frame axes in `chassis/frame-v1.yaml`, `floor_holes`.
 
 - **Heater's drains:** hole of 45 at **x 65, y 1,690**, straight down between front wall and front dirty tank (it starts at x 120), 81 inside the rail. The pipe ends below the tank, at 440 over the road or lower. 16 L of up to 65 °C come out there: the page's rule that everybody stands 2 m away stays.
-- **Rear tank's vent, way down:** hole of 36 at **x 4,608, y 45** in the water bay, outside the rail, between lamp, filter and corner. The place beside the rooms unit's own hole lies under the pump.
-- **Rear tank's vent, way up:** the tank lies inside the rail and the water bay outside it. A pipe under the floor would have to dip below the rail and would stand full of water. So the vent rises from the tank's lid through the floor at **x 4,290, y 535**, inside the tank's walls and with 35 mm of floor to the dosing can's funnel, and runs indoors to its crest at z 350. **Layout and plumbing have to say how it stands beside the way to the rear door.**
+- **WITHDRAWN, both lines about the rear tank's vent below.** With its crest at z 350 a full tank would come up at the trays' notch, z 285, beside the rear door. Plumbing's overflow with its crest at z 181 takes its place, holes at **x 4,330, y 500 and x 4,330, y 180**, with a roof vent of its own ([page](../gate-3/plumbing-open-points.md)). Trailer and shell still have to look at both holes.
+- *Withdrawn:* **Rear tank's vent, way down:** hole of 36 at **x 4,608, y 45** in the water bay, outside the rail, between lamp, filter and corner. The place beside the rooms unit's own hole lies under the pump.
+- *Withdrawn:* **Rear tank's vent, way up:** the tank lies inside the rail and the water bay outside it. A pipe under the floor would have to dip below the rail and would stand full of water. So the vent rises from the tank's lid through the floor at **x 4,290, y 535**, inside the tank's walls and with 35 mm of floor to the dosing can's funnel, and runs indoors to its crest at z 350. **Layout and plumbing have to say how it stands beside the way to the rear door.**
 - For shell: the floor keeps 42 mm beside the front hole and 27 beside the rear one. A sleeve glued through both skins, as at the battery leads. Its own check comes next.
 
 A separate reader found the round corners missing in the first model and the weld itself missing in the second; both would have hidden a hanger that cracks too early.

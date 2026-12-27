@@ -2,20 +2,35 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
-## Axle hangers: life on paper without reserve; lighter frame, two floor holes (2026-12-27)
+## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
+
+- **WAITING FOR A REDESIGN, so nobody draws or builds from them:** the **axle hangers** (DEC-074), the **stand and filter of the garden's 25 L feed tank** (DEC-076) and the **roof vent of the rear dirty tank** (SAF-46). What fails:
+  - **Hangers:** long life at the bolts to the rail 1.02 of the limit, 1.37 with the code's factor of 1.35; SAF-06 stays unmet. The sum before left out the wheel's straight push. CALCULATED.
+  - **Garden stand:** `garden/feed_tank_fit.py` on the joined design: **FAIL, 3 overlaps.** Its front post touches the drinking pump's suction pipe and stands before the pump and the rooms unit's funnel; its filter and air inlet stand in the roof vent. Frost steps for this tank and room for its drain are open too.
+  - **Vent:** the way of DEC-074's first state is withdrawn, water would have come up beside the rear door. Plumbing's overflow, holes at 4,330/500 and 4,330/180, waits for a look by trailer and shell.
+- **Build step R2 has a STOP:** no axle is hung until it is redrawn. The CAD still shows the old hanger with its notch and the thinner axle tube.
+- **Weight: 5,726 kg in the middle, 56 over 5,670; the likely weights add up to 5,639, 31 under.** 9 of 10 draws lie between 5,464 and 5,992; 36% under the limit, 16% through the departure check. The room comes from 47 kg of frame parts that were booked and neither drawn nor counted on; stronger hangers may take some back. Hitch 1,178 kg at 5,670. Truck 1,945 kg, 96 to spare; its rear axle takes about 4,050 lb of our 4,100. CALCULATED from mostly ASSUMED weights.
+- **Tank vents (DEC-078):** within 3 m of a door or window a roof vent counts when it ends 0.92 m (3 ft) above the opening, as the US model code asks; air intakes keep the 3 m. SAF-46 stays unmet.
+- **Handbook:** card 7 now says "no tap until the reset, then run each tap for a minute" after a gas, smoke or carbon monoxide alarm or a loss of both halves; card 4 names the lamp for too cold outside.
+- **Read by a fresh separate reader:** the wiring of the hot valves held in 1,958 single faults tried in a running draw, the cold night alarm's 3 °C change is right, the earlier readers' points are mended but for those above. The mends made after this reader are read by their author only.
+- **Next:** hangers (trailer), garden stand with plumbing, both overflow holes (trailer, shell); failure rows asked by wiring and plumbing (relay KHW or a contact stuck, one lockable switch forgotten, empty hot main, PS-102 stuck on "there", flap stuck, vessel without gas, tank vent blocked).
+- **Next free numbers:** DEC-079, HZ-77, SAF-52, P-72, FM-P35, FM-C38, FM-W39, FM-K28, PT-57.
+- Still to be copied to Kurt's computer.
+
+## Axle hangers: long life misses on paper; lighter frame, two floor holes (2026-12-27)
 
 - **The clamp round the axle tube is withdrawn (DEC-074):** on a real tube with round corners tight bolts bend the tube to its yield and lose their pull.
-- **New: plates welded all round the tube by the axle's maker,** weld edges ground and coated, tube wall 9.5 instead of 6.4 mm. Life on paper 0.96 of the limit at the bolts to the rail (hand sum) and 0.79 beside the weld, 1.03 without grinding. **With the code's extra factor for cracks that endanger people both go over, 1.30 and 1.07.** A shaker test of a real hanger and an axle maker's word decide; nobody has been asked.
-- **Weight, for the shared numbers:** hangers and thicker tubes 101 kg, 97 before; 47 kg out of the frame's list, 42 of them for parts that neither drawing nor strength sum has. Likely sum about **5,638 of 5,670** with plumbing's new parts in, 5,682 before.
-- **Heater's drains:** floor hole at house x 65, y 1,690. **Rear tank's vent:** down at x 4,608, y 45, up at x 4,290, y 535; every beam stays whole. Shell checks the floor there, layout the riser beside the way to the rear door.
-- **Files:** `reports/gate-2/axle-hangers.md`, `sim/gooseneck/axle_hanger.*`, `light_parts.*`, `chassis/frame-v1.yaml`. **Next:** CAD draws hangers and holes; shared numbers.
+- **New: plates welded all round the tube by the axle's maker,** weld edges ground and coated, tube wall 9.5 instead of 6.4 mm. Life on paper **1.02 of the limit at the bolts to the rail (hand sum, 0.96 until a fresh reader found a load missing)** and 0.79 beside the weld, 1.03 without grinding. **With the code's extra factor for cracks that endanger people 1.37 and 1.07.** A redesign comes first. A shaker test of a real hanger and an axle maker's word decide; nobody has been asked.
+- **Weight, for the shared numbers:** hangers and thicker tubes 101 kg, 97 before; 47 kg out of the frame's list, 42 of them for parts that neither drawing nor strength sum has. The sum stands above, revision 29.
+- **Heater's drains:** floor hole at house x 65, y 1,690. Every beam stays whole. The rear tank's vent of this section's first state is withdrawn, see above.
+- **Files:** `reports/gate-2/axle-hangers.md`, `sim/gooseneck/axle_hanger.*`, `light_parts.*`, `chassis/frame-v1.yaml`. **Next:** redesign of the hangers.
 
 ## Steps at both doors and frame: open points (2026-12-26)
 
 - **Done on paper (DEC-073):** the landing plate has a handrail of its own, 919 mm over the plate, on a steel beam through both holders; both sets ride in the truck. The stair's rail stands 869 mm over the treads' front edges, 864 to 965 asked in US houses. Two people squeezed onto one side of the lowest tread: 2.9 to breaking, 2.5 asked, with aluminium bars glued into the links. Folded steps get 52 mm of room once they lie 25 mm nearer to the low shelves. Battery's cross tubes sit 8 mm lower in the frame's data.
 - **Long life of the axle hangers failed by hand here, 0.25 of what is asked;** DEC-074 above replaces them.
 - **Rear guard, 350 kN:** the bar as drawn holds 0.67 of it. Same box in 700 steel with two crush tubes holds it by hand **on one condition: a tube starts to fold at 215 kN or less, a plain one may need 380.** Press test and crash simulation next.
-- **Weight, for the shared numbers:** steps in the house 3.2 kg more, clamps and guard 9.1 more: likely sum about 5,678 of 5,670, **8 over;** on draft 12's 5,668 about 5,680, 10 over. Truck 17.6 more.
+- **Weight, for the shared numbers:** steps in the house 3.2 kg more, clamps and guard 9.1 more: counted in revision 29 above. Truck 17.6 more.
 - **Open:** the door leaf's stay, a net below the landing's rail, pull test of the glued links, a second program's look at the landing's rail, everything that needs a real sample. **The rear door stays outside the count of ways out.** A fresh reader found 14 points and, at a second look, seven more; all mended or named, the last seven read by their author only.
 - **Files:** `reports/gate-2/door-steps.md`, `reports/gate-2/frame-v1-1.md`, `sim/door-steps/`, `sim/gooseneck/guard_and_clamps.*`, `chassis/frame-v1.yaml`. **Next:** CAD, shared numbers, owner's guides.
 
@@ -23,12 +38,12 @@
 
 - **Refrigerant joints: DEC-035 holds. Whatever can be unscrewed stays outdoors** ([the page](gate-3/climate-draft12.md), [DEC-075](../decisions/DEC-075.md)). Garden pair: screwed outdoors behind the wall. Rooms pair: pressed, permanent joint indoors over its leak tray. **Open until a certified technician and the units' maker agree.** Soft copper cut to length, bent by tool to 24 and 14 mm, the garden's coil becomes one long loop; the new ways clear 2,058 parts of the 3D model, 0 overlaps.
 - **Upper tray's drain near the rear steps:** as drawn its lower end freezes with the outdoor air, and this page's first state left its top cold (-2.6 °C). Now warm along its whole length: lower end to -11.4 °C (-8.0 in strong wind), top to -9.7 (-5.7 in strong wind), longer than the trays themselves (-8.4, -3.0), CALCULATED. SAF-22 stays unmet until the cold test.
-- **Yes with conditions to the electric boxes over the rear door,** and provisionally to **the garden's 25 L tank 257 mm under a leak fan:** 47% of the burnable limit there in place of 41, 67% with one fan dead, about 250% on its lid with all dead (pump, lamp and valve are off then only once wired to the machines-that-spark contacts; today unwired). The gas test decides, tank in place.
+- **Yes with conditions to the electric boxes over the rear door,** and provisionally to **the garden's 25 L tank 257 mm under a leak fan:** 47% of the burnable limit there in place of 41, 67% with one fan dead, about 250% on its lid with all dead (pump, lamp and valve are off then, wired to the machines-that-spark contacts). The gas test decides, tank in place.
 - **The gas valves stay shut and no gas is added until every condition of step C5 is met: heavy-gas test passed, SAF-25 accepted in writing (today unmet), second high-voltage test, every alarm and protection tried, gas fans at both units running with the space round them free, wired alarm working.** SAF-25 stays unmet.
 - **Garden's floor gap: closed along its whole length;** the tray's front angle rises to 130 mm.
 - **Units' feet:** low nut holds (12.8 kN against 9.4), glue and a split pin lock it; the clamping force is measured at PT-55.
 - **Rooms unit's funnel can be cleared from indoors beside a live frame, on paper:** unit off, gas fans running, flap at most 82 mm tall with 3 to spare; an electrician has to agree, a mock-up decides.
-- **Weight 0.78 kg less,** likely sum 5,669.1 of 5,670 before the entry steps; 5,669.5 with wiring's open 0.4 kg.
+- **Weight 0.78 kg less,** counted in revision 29 above.
 - Four fresh readers; the last found geometry, sums and weight right and three texts to mend, mended since. Next: wiring mends its points on this commit, then CAD draws `cad/route/climate_draft12.yaml`. Still to be copied to Kurt's computer.
 
 ## Garden after house draft 12: feed tank, floor tray, trays, weight (2026-12-27)
@@ -37,8 +52,8 @@
 - **Floor tray with leak tape:** one sheet, rim 100 mm, 60 L at 1° out of level, 46 at 3%, 45 asked; emptied with a hand pump. The garden's floor drain D5 goes. **No garden loop runs before the tape stops the pumps.**
 - **Mended on paper:** the root tray's spout, the catch tray, 4.4 mm of room at both ends of the root tray.
 - **Floor plates of 6, 6 and 4 mm carry every garden pull:** 5.5 kN of 6.3 at the hardest pair, 6.55 of 7.3 in a group.
-- **Weight even:** 3.86 kg in, 3.84 out (thinner plastic liners in the rack, now 96 kg), likely sum 5,668.9 of 5,670. About 2.3 kg more if the water list held two drains that leave.
-- Tried in the 3D model of draft 12: 0 overlaps. One fresh separate reader, 14 points worked in or named; the mends are read by their author only. Next: CAD draws section 6's list; filled trials of tank and tray. Still to be copied to Kurt's computer.
+- **Weight even:** 3.86 kg in, 3.84 out (thinner plastic liners in the rack, now 96 kg), counted in revision 29 above; the two drains that leave count as zero, no source shows them in the list.
+- Tried in the 3D model of draft 12 before the join: 0 overlaps; **on the joined design FAIL, 3 overlaps,** see above. One fresh separate reader, 14 points worked in or named; the mends are read by their author only. Next: CAD draws section 6's list; filled trials of tank and tray. Still to be copied to Kurt's computer.
 
 ## Wiring: hot water waits for cold, boxes over the rear door (2026-12-27)
 
@@ -46,7 +61,7 @@
 - **The two electric boxes move over the rear door,** 120 mm clear of both climate units, over 200 from the leak fans; a lockable switch in each instead of one for both ([DEC-077](../decisions/DEC-077.md)). Climate says yes with conditions, an electrician still has to judge, CAD has to draw them (`electronics/power/rear_boxes.yaml`).
 - **Every cable has its place in its own unit's wall hole.** A tripped cut-out of a warm tray calls over board 1.
 - **New by wire:** FILL button (4 minutes past the low-pressure guard), two rinse buttons after a scald trip, garden feed pump, its lamp and top-up valve off at the 3% gas warning, 4 W cord at the rear tank's overflow.
-- **Weight 1.4 kg more, tray cables included:** likely sum 5,670.5 of 5,670, 0.5 over; plumbing's 5 L vessel at the heater would make 5,670.0. The leads of the loose ground panels bring half a kilogram only.
+- **Weight 1.4 kg more, tray cables included:** counted in revision 29 above; plumbing's 5 L vessel at the heater would take 0.5 out. The leads of the loose ground panels bring half a kilogram only.
 - Two fresh separate readers, nine points each, all worked in or named; the last nine mends are read by their author only. Still to be copied to Kurt's computer.
 
 ## Plumbing: frost, front valve box, drains, switches, places (2026-12-27)
@@ -57,8 +72,8 @@
 - **Front valve box** closed against the gap behind the shower's sheets. **Rooms unit's drain:** own way outdoors with a dry flap. **Rear dirty tank in frost: 1.3 to 1.6 days;** a full tank runs over at z 181 into the frost drain's hose; its roof vent is proposed, SAF-46 stays unmet.
 - **House valve stays ahead of the water lamp;** two vessels of 0.16 L, three switches and an end switch behind it. Tray under the water bay, two more leak tapes.
 - **Sink drain's bend 70 mm higher** for the trays' branch. 120 new pieces tried against house draft 12: 0 overlaps.
-- **Weight 1.8 kg more,** likely sum 5,669.8 of 5,670 on draft 12: full. A 5 L vessel at the heater would bring 0.5 back.
-- **Open, blocks building:** the heater's frost drains need a hole in the floor, the heater stays empty until then; the 25 L tank under the stairs stands where mixer and coil go; reach in the water bay; the vent's way.
+- **Weight 1.8 kg more,** counted in revision 29 above. A 5 L vessel at the heater would bring 0.5 back.
+- **Open, blocks building:** the heater's frost drains need their pipe to the new floor hole at x 65, y 1,690, the heater stays empty until then; the 25 L tank under the stairs stands where mixer and coil go; reach in the water bay; the vent's way.
 - One fresh separate reader, 13 findings worked in; the mends are read by their author only. Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 28: house draft 12, cold night alarm at 3 °C (2026-12-27)
@@ -68,7 +83,7 @@
 - **Failure table:** FM-C36 and FM-K27 are heard now, by the seventh round of the control program. 130 rows as before.
 - **Open from draft 12, by danger:** the two electric boxes stand beside the way out, 36 mm from the rear door's opening, the upper one at head height, and near the leak fans' air (climate, wiring); the stud of the units' feet needs a lock and proof for 1.4 kN (climate, shell); the boot's heating cable ends 76 mm above its open end, a likely first place for ice (climate); cable tubes of 16 mm hold two cables at most (wiring); refrigerant pipes are drawn with bends of 30 mm where one maker asks for 100 (climate).
 - **Next:** plumbing and the entry steps come in the collection after this one.
-- **Next free numbers:** DEC-073, HZ-77, SAF-52, P-72, FM-P35, FM-C38, FM-W39, FM-K28, PT-57.
+- **Next free numbers:** see revision 29.
 - Still to be copied to Kurt's computer.
 
 ## Control program, seventh round (2026-12-27)
@@ -90,7 +105,7 @@
 - **Bedtime on battery:** 94.4% of the 95% needed, 5 W to spare, converters at rest still unread. With heating an aged battery lasts about 24 h in Denver, 16 in Minneapolis.
 - **Failure table:** 130 rows, new FM-P34 (that box), FM-C37 (tank full, pipe blocked), FM-W38 (backwater valve); FM-C36 and FM-W22 written anew. 75 can alone hurt somebody or stop something needed.
 - **Next:** wiring (box in two halves, switch, label, trays now 92 and 92 W, a tripped cut-out to the alarm board), CAD (draft 12 with raised units), plumbing (D9, tee), control program's next round (`btn_seen` in `waking`, lines 484 to 493), parts list (relay KYR, six small relays, boxes, four 5 mA switches, four mats, trap, valve).
-- **Next free numbers:** DEC-073, HZ-77, SAF-52, P-72, FM-P35, FM-C38, FM-W39, FM-K28, PT-57.
+- **Next free numbers:** see revision 29.
 - Still to be copied to Kurt's computer.
 
 ## Warm trays round the uprights, refrigerant pipes, units' feet (2026-12-27)

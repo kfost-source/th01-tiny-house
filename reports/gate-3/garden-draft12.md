@@ -1,5 +1,7 @@
 # Garden after house draft 12: feed tank, floor tray, spout, trays, floor
 
+> **THE FEED TANK'S STAND WAITS FOR A REDESIGN. Drawing or building it is forbidden for now.** On the joined design of 2026-12-27 the 3D check `garden/feed_tank_fit.py` says **FAIL, 3 overlaps** with plumbing's newest pipes: the front post at x 4,417 to 4,437 touches the drinking pump's suction pipe (781 mm³), and filter F-501 (80,425 mm³) and air inlet VB-501 (448 mm³) stand in the rear tank's roof vent. The same post stands before the drinking pump and before the way to the rooms unit's funnel. Frost steps for this tank and room for its drain in the 60 mm hole at 4,560/110 are open too. Floor tray, liners, floor plates and trays stand as written.
+
 2026-12-27, floor plan 5, on `gate3/climate-draft12` 5734a516 (house draft 12, newest plumbing, wiring, climate). Design stage: CALCULATED from mostly ASSUMED sizes and tried in the house's own 3D model; water, shaking and hands come next. `python garden/feed_tank.py` gives every number, `python garden/feed_tank_fit.py` repeats the try (needs build123d), `python garden/floor_points.py` the floor. Where it differs it counts before [the garden's open points](garden-open-points.md) and plumbing's proposal for the small tank. CAD files, plan and `params/th01.yaml` are as they were. **Climate has answered since ([its page](climate-draft12.md), section 6): yes to the tank under the fan, provisional, with conditions; the floor gap is closed, so the tray's front angle rises from 100 to 130; likely sum 5,669.1.**
 
 **Result:**
@@ -14,7 +16,7 @@
 
 Measure: x from the front wall, y from the sun wall, z over the lower floor, mm.
 
-**Tried in the house's 3D model:** 1,891 parts of the house, 109 pieces of plumbing, 60 new pieces of ours: **PASS, 0 overlaps.**
+**Tried in the house's 3D model:** 1,891 parts of the house, 109 pieces of plumbing, 60 new pieces of ours: **PASS, 0 overlaps on the state before the join; FAIL, 3 overlaps on the joined one, see the top.**
 
 ## 1. The 25 L tank
 

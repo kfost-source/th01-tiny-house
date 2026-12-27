@@ -79,7 +79,7 @@ SIMULATED, frame alone and with the shell on stiff and soft joints: lowest on yi
 
 ## Open
 
-- **Clamp of axle tube to hanger:** replaced by plates welded round the tube, 0.79 of the life limit beside ground welds and 0.96 at the bolts, on paper; shaker test and an axle maker's word next.
+- **Clamp of axle tube to hanger:** replaced by plates welded round the tube, 0.79 of the life limit beside ground welds, **1.02 at the bolts: misses on paper, a redesign comes first,** then shaker test and an axle maker's word.
 - The guard's crash load: hand sums done, above. Press test of a crush tube first, then the crash simulation.
 - Slack: 1 mm of play in the front sleeves lets the lowest tread sink by about 7 mm; without the shims 2 cm.
 - Rubber skirts, door stay, handrail feet, a load test, and somebody hanging the steps up in the dark.

@@ -59,7 +59,7 @@ Four kinds of water that must stay apart. Every pipe is tested before anything c
 6. Dry trap at every inlet except the toilet.
 7. Close the ends and do the test the inspector has named in writing.
 
->! **STILL TO BE DRAWN:** The heater's drain has no place. The vent of the rear tank neither.
+>! **STILL TO BE DRAWN:** The heater's drain pipe to its floor hole at x 65, y 1,690; the heater stays empty until it is drawn. The way of the rear tank's roof vent, which crosses the garden's feed filter.
 
 >i **SAF-22 (draining before frost) is unmet:** eleven frost valves must all open, and on paper they open too late when the linen cabinet's openings are covered. The front corner has to be tried in the cold.
 

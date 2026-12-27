@@ -78,7 +78,9 @@ def test_a_clamp_with_a_strong_pull_bends_the_tube_past_yield():
 def test_floor_holes_miss_the_frame():
     f = D["floor_holes"]; web = D["rails"]["web"][0]; x, y = f["heater_drain"]["frame_at"]; r = f["heater_drain"]["hole"] / 2
     assert [x - 2437, y + 1073] == f["heater_drain"]["house_at"] and y + r < 685 and D["foot_tube"]["box"][1] < x - r and x + r < min(D["cross_members"]["x"]) - 51 and x + r - 2437 < 120
+    v = f["rear_tank_overflow"]; r = v["hole"] / 2; way = yaml.safe_load((R / "water/plumbing/plumbing.yaml").read_text(encoding="utf-8"))["rear_tank_overflow"]["way"]
+    assert "rear_tank_vent" not in f and v["up_house_at"] == way[0][:2] and v["down_house_at"] == way[4][:2]      # plumbing's places win
     for k in ("up", "down"):
-        v = f["rear_tank_vent"]; (x, y), at = v[k + "_frame_at"], v[k + "_house_at"]; r = v["hole"] / 2; assert [x - 2437, y + 1073] == at and (abs(y) - r > 823 or all(abs(x - c) > 51 + r for c in D["cross_members"]["x"]))
-    x, y = f["rear_tank_vent"]["up_house_at"]; assert 3775 + 34 < x - r and x + r < 4435 - 34 and y - r > 465 + 34 and math.hypot(x - 4352, y - 590) > r + 30 + 30 and abs(f["rear_tank_vent"]["down_frame_at"][1]) - r > 823      # inside the tank's walls, beside the can's funnel; outside the rail's flange
-    assert abs(f["rear_tank_vent"]["up_frame_at"][1]) + r < min(b["leg_to_y"] for b in D["brackets_on_webs"]["rails"].values() if isinstance(b, dict) and "leg_to_y" in b and b["x"][0] > 6000)
+        (x, y), at = v[k + "_frame_at"], v[k + "_house_at"]; assert [x - 2437, y + 1073] == at and all(abs(x - c) > 51 + r for c in D["cross_members"]["x"])
+    x, y = v["up_house_at"]; assert 3775 + 34 < x - r and x + r < 4435 - 34 and y - 16 > 465 and math.hypot(x - 4352, y - 590) > r + 30 + 30 and abs(v["down_frame_at"][1]) - r > 823      # over the tank, beside the can's funnel; outside the rail's flange
+    assert abs(v["up_frame_at"][1]) + r < min(b["leg_to_y"] for b in D["brackets_on_webs"]["rails"].values() if isinstance(b, dict) and "leg_to_y" in b and b["x"][0] > 6000)

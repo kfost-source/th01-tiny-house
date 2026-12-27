@@ -9,7 +9,7 @@ Every line needs a written answer first.
 | The bolts that hold the floors go through flanges where the frame file allows no hole; brackets on the webs are still to be drawn | DEC-031 against chassis/frame-v1.yaml | structures and trailer | P6 |
 | Changing the packers for the axle hangers with the fire floor in place: whether the shared bolts can be drawn outward is still to be tried | manufacturing/plan.yaml, T3 and R2 | CAD and trailer | P6 |
 | The hood's air hole lies 180 mm from the front door's hole, 300 are asked | reports/gate-2/plan-5.md | shell | P5 |
-| The new steel neck and its joint to the aluminium rail are drawn and hold by calculation only. An engineer still has to read them; friction of the faces, axle clamp, legs and coupler are open | chassis/frame-v1.yaml | structures and trailer engineer | P6 |
+| The new steel neck and its joint to the aluminium rail are drawn and hold by calculation only. An engineer still has to read them; friction of the faces, axle hangers (long life misses on paper, DEC-074), legs and coupler are open | chassis/frame-v1.yaml | structures and trailer engineer | P6 |
 | The share of the weight on the hitch, 19.4% by calculation, is still to be weighed. Over 21% or 1,225 kg the frame is unproven | reports/gate-2/plan-5.md | sway | P6 |
 | No released drawing exists. Every size here comes from studies and the frozen floor plan 5 | DEC-026 | CAD | P6 |
 | The weight margin is under the 10% the project asks for | SYS-001, DEC-028 | weight | P6 |
