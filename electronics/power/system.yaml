@@ -51,8 +51,8 @@ loads:
   - {n: Garden lamps,               run: 760, peak: 760, half: AB, bus: 48 V,  shed: 1, note: "16 h, 6 to 22 h; two banks; peak above the 680 W average of 10.9 kWh/day, the most in the moisture model"}
   - {n: Garden mini-split,          run: 900, peak: 1500, half: B, bus: 120 V, shed: 2, note: "A; 9,000 BTU/h class at 115 V, soft start"}
   - {n: Room mini-split,            run: 1100, peak: 1700, half: A, bus: 120 V, shed: 3, note: "A; heating in deep cold draws most"}
-  - {n: Warm tray lower,            run: 84,  peak: 250, half: B, bus: 120 V, shed: 3, note: "CALCULATED cable 84 W; start A, three times for some minutes. With the garden unit on B, else with the rooms unit (E5, 542 to 545). Only under 3 °C"}
-  - {n: Warm tray upper,            run: 102, peak: 310, half: B, bus: 120 V, shed: 2, note: "the same, with the garden unit"}
+  - {n: Warm tray lower,            run: 92,  peak: 100, half: B, bus: 120 V, shed: 3, note: "CALCULATED (tray-fit.md): cord of constant power 89 W and tail 3; start A. With the garden unit on B, else with the rooms unit (E5, 542 to 545). Only under 3 °C"}
+  - {n: Warm tray upper,            run: 92,  peak: 100, half: B, bus: 120 V, shed: 2, note: "the same, with the garden unit"}
   - {n: Water heater,               run: 750, peak: 750, half: A, bus: 120 V, shed: 3, note: "A; a 750 W element, not the usual 1,440 W: heats 12 L in under an hour"}
   - {n: Hob,                        run: 1800, peak: 1800, half: B, bus: 120 V, shed: 3, note: "A; one 15 A plug-in unit. The garden machines pause while it runs"}
   - {n: Cooker socket,              run: 700, peak: 700, half: B, bus: 120 V, shed: 3, note: "A; locked against hob and frost heater by relay (E5)"}

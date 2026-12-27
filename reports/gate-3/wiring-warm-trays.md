@@ -1,5 +1,7 @@
 # Wiring: warm trays outdoors, mats at the dirty tanks, the hob after an alarm
 
+**Newer: [wiring-hot-lock.md](wiring-hot-lock.md)** has the boxes' place over the rear door, two lockable switches, the cables' way, 92 W for each tray and an alarm for a tripped cut-out.
+
 2026-12-26, on `gate3/meltwater-2`. Draws what [meltwater.md](meltwater.md) asks for and closes points left from [wiring-night-water.md](wiring-night-water.md); wins over both on the wiring where they differ. Sheets E2 to E5 and E8 in `electronics/power/wiring/`, made from `electronics/power/wiring.yaml`. **Design stage: logic SIMULATED on the plan as written, watts CALCULATED or ASSUMED, trial on real parts still to come.**
 
 **Read by a third fresh reader (Claude) before it joined the main design, 2026-12-27: it may join as provisional, building waits.** With all relays, 5 mA switches, breakers and wet cables the reader found no single fault that takes both units, with one exception: **the box at the rear wall itself.** The post and an inverter never meet; 492 and 914 are sound; the hob stays off after five more kinds of alarm. The mends below are made by the person who collected it and read by nobody else yet.

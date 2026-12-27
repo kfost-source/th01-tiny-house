@@ -23,7 +23,7 @@ Still true: 26 broken alarm wires each take the heating of both units, on purpos
 | Lamp UV-101, 28 W (line 915) | only while water is wanted, and 60 s longer | the same |
 | House valve XV-102 (906) | only while water is wanted **and the lamp is lit** | the same |
 | Main valve XV-101 (905), pump P-101 (911) | open; pump by its own pressure switch, once XV-101 stands open and the lamp is lit | **off** |
-| Hot valves XV-105, XV-106 (907, 908) | open | **off** |
+| Hot valves XV-105, XV-106 (907, 908) | open; **since 2026-12-27 shut until cold water is there, see [wiring-hot-lock.md](wiring-hot-lock.md)** | **off** until a tap opens |
 | Top-ups of flush cup and feed tank, XV-103, XV-104 (909, 910) | by their floats | **off** |
 | Inlet for city water, XV-IN (914), 10 W | open while the tank is not full, also without a hose | **off** |
 
@@ -38,7 +38,7 @@ Still true: 26 broken alarm wires each take the heating of both units, on purpos
 
 - **A few millilitres pass the lamp in the second before it is lit,** from the pressure held in the pipe between XV-102 and the lamp (ASSUMED). A valve behind the lamp instead of ahead of it would end that: for the plumbing thread.
 - **A light sensor that says "lit" for ever** still lets untreated water through (FM-W17). It can be found now: the lamp is dark at rest, so "lit" without wanted water means a stuck sensor or lamp relay (line 483). The program then shuts the taps over its own contact TAPS (906, 911); until it has that rule nobody looks. **UV-101 is two LED units, and the sensor has to prove both.** A contact UVOK.2 welded in line 906 stays unseen: tried twice a year, lamp unplugged, tap open, nothing may flow.
-- **A house valve XV-102 stuck open** reports itself nowhere, because it has no end switch. With a dark lamp as the second fault the tank's content would pass untreated. Tried together with UVOK.2.
+- **A house valve XV-102 stuck open** reported itself nowhere; since 2026-12-27 end switch ZS-102 lights the lamp by itself and tells the program ([wiring-hot-lock.md](wiring-hot-lock.md)). Before: With a dark lamp as the second fault the tank's content would pass untreated. Tried together with UVOK.2.
 - **The post fails while people sleep on "post":** the night switch keeps its position, so valves and top-ups (about 26 W) go on from the battery, more than the night has to spare. Both green lamps go out, no siren sounds. The program has to wake people or turn to "battery"; until it does, this costs reserve unseen.
 - **A dripping tap slower than the flow switch sees** makes lamp and valve come and go about once a minute.
 - **The pressure switch** has to be set under the pump's start pressure, else "wanted" holds for ever. Pump and pressures are still to be chosen. One second of waiting at each tap is ASSUMED.

@@ -517,19 +517,68 @@ def test_one_dead_part_of_the_hob_costs_one_unit():
     for r in ("KHQ1", "KHQ2", "KPT1", "KPT2"): h = W.running().fault(stuck=[r]).set(OUT10=True); assert len(W.UNITS & h.run) == 1 and "HOB" not in h.run, r
 
 
+def at_rest(h): return h.set(PSW=False, PSH=False, FSW=False).set(ZSH=True)      # all taps shut, the house valve follows
+
+
+def draw(h, supply=True, wire=True):
+    """A hot tap opens at rest, with the pressure left on both sides; then house valve and cold side follow what the relays do. Tells each moment in which hot water flows alone."""
+    alone = []; at_rest(h).set(PSC=True); see = lambda word, cold: alone.append(word) if {"XV105", "XV106"} <= h.run and not cold else None; see("at rest", False); h.set(PSH=True); see("tap open, house valve still shut", False)
+    open_ = "XV102" in h.run; h.set(ZSH=not open_ and wire, PSC=open_ and supply); see("later", open_ and supply); return alone
+
+
+def test_hot_water_waits_for_cold():
+    """SAF-18, reports/gate-3/plumbing-open-points.md: every single fault, with water ahead of the house valve and without."""
+    assert not draw(W.running()) and {"XV102", "XV105", "XV106"} <= W.running().run and not {"XV106"} & at_rest(W.running()).run; late = {}
+    for kind, name, f in W.single_faults():
+        for supply in (True, False):
+            got = draw(at_rest(W.running()).fault(**f), supply)
+            if got: late.setdefault(f"{kind} {name}", set()).update(got)
+    early, dry = {"cut 921", "weld ('908', '/KZS')"}, {"stuck KHW", "weld ('908', 'KHW')", "frozen PSC", "weld ('922', 'PSC')"}; assert set(late) <= early | dry, late
+    assert all(v == ({"tap open, house valve still shut"} if k in early else {"later"}) for k, v in late.items()), late      # early: the cold side still stands under pressure, for the second the valve takes; dry: only without water ahead of the house valve
+
+
+def test_no_hot_water_in_a_night_on_battery():
+    """The pump rests then, so an empty pressure tank is an ordinary state. Found by a fresh reader."""
+    for kind, name, f in W.single_faults():
+        h = W.running().night(post=False).set(PSC=False).fault(**f); assert not {"XV105", "XV106"} <= h.run, (kind, name)
+    for r in ("KHW",): assert not {"XV105", "XV106"} <= W.running().night(post=False).fault(stuck=[r]).run
+    h = W.running().fault(frozen=["PSC"]).night(post=False); assert "XV106" not in h.run
+    h = at_rest(W.running().night(post=False)).set(PSH=True); assert "XV102" not in h.run and "XV102" in h.set(PSW=True).run      # an empty hot main leaves the cold taps their two minutes
+
+
+def test_every_part_of_the_wait_shuts_both_hot_valves():
+    hot = {"XV105", "XV106"}
+    for e in (dict(PSC=False), dict(UVOK=False), dict(ZSH=True), dict(FLOOR=False), dict(PSW=False, PSH=False, FSW=False)): assert "XV106" not in W.running().set(**e).run, e
+    for c in ("917", "922", "923"): assert not hot & W.running().fault(cut=[c]).run, c
+    h = W.running(); h.hold = {"KDT"}; h.set(PSW=False, PSH=False, FSW=False); assert "XV102" in h.run and not hot & h.run      # the end of a draw: hot shuts first
+    for r in ("KHW", "KDH", "KDT", "KZS"):      # and no stuck helper takes away a scald trip
+        assert "XV105" not in W.running().fault(stuck=[r]).set(TRIPA=False).run and "XV106" not in W.running().fault(stuck=[r]).set(TRIPB=False).run, r
+
+
+def test_a_house_valve_stuck_open_burns_the_lamp_and_is_named():
+    h = at_rest(W.running()).set(ZSH=False); assert "UVLAMP" in h.run and "IN_HOUSE_SHUT" not in h.run and "IN_HOUSE_SHUT" in at_rest(W.running()).run
+    assert not {"WATERPUMP", "XV101", "XV102"} & h.set(TAPS=False).run and "UVLAMP" in h.run and "UVLAMP" in h.set(FLOOR=False).run
+    assert "UVLAMP" in at_rest(W.running()).fault(cut=["921"]).run      # a broken wire counts as open
+    assert "IN_COLD_THERE" in W.running().run and "IN_HOT_OPEN" in at_rest(W.running()).fault(stuck=["KHW"]).run
+
+
+def test_a_cut_out_of_a_tray_calls_by_itself():
+    for c in ("YCO__1", "YCO__2"): h = W.running().set(**{c: False}); assert "TRAYCUTSWELL" not in h.run and W.UNITS <= h.run
+
+
 def test_no_water_passes_a_dark_lamp_and_nothing_burns_at_rest():
-    h = W.running(); wet = {"UVLAMP", "XV102", "WATERPUMP"}; assert wet <= h.run and not wet - {"WATERPUMP"} & h.copy().set(PSW=False, FSW=False).run and not wet & h.copy().set(PSW=False, FSW=False, UVOK=False).run and wet <= h.copy().set(PSW=False).run
-    assert not {"XV102", "WATERPUMP"} & h.copy().set(TAPS=False).run and "UVLAMP" not in h.copy().set(FLOOR=False).run      # the program can shut the taps; a latched chain keeps no lamp lit
+    h = W.running(); wet = {"UVLAMP", "XV102", "WATERPUMP"}; assert wet <= h.run and not wet - {"WATERPUMP"} & at_rest(h.copy()).run and not wet & at_rest(h.copy()).set(UVOK=False).run and wet <= h.copy().set(PSW=False, PSH=False).run
+    assert not {"XV102", "WATERPUMP"} & h.copy().set(TAPS=False).run and "XV101" not in h.copy().set(TAPS=False).run and "UVLAMP" not in h.copy().set(FLOOR=False, ZSH=True).run and "UVLAMP" in h.copy().set(FLOOR=False).run      # the program can shut the taps; a latched chain keeps no lamp lit, unless the house valve is stuck open
     assert not {"XV102", "WATERPUMP"} & h.set(UVOK=False).run
-    h = W.running(); h.hold = {"KDL"}; h.set(PSW=False, FSW=False); assert "UVLAMP" in h.run and "XV102" not in h.run      # the valve shuts first
+    h = W.running(); h.hold = {"KDL"}; at_rest(h); assert "UVLAMP" in h.run and "XV102" not in h.run      # the valve shuts first
     for c in ("110A", "915"): g = W.running().fault(cut=[c]).set(UVOK=False); assert "XV102" not in g.run
 
 
 def test_water_rests_in_a_night_on_battery_and_runs_on_a_post():
-    all_ = {"XV101", "XV102", "XV103", "XV104", "XV105", "XV106", "UVLAMP", "WATERPUMP"}; rest = dict(PSW=False, FSW=False)
+    all_ = {"XV101", "XV102", "XV103", "XV104", "XV105", "XV106", "UVLAMP", "WATERPUMP"}; rest = dict(PSW=False, PSH=False, FSW=False, ZSH=True)
     assert not all_ & W.running().night(post=False).set(**rest).run and all_ <= W.running().night(post=True).run
     h = W.running().night(post=False); assert {"UVLAMP", "XV102"} <= h.run and not {"WATERPUMP", "XV101"} & h.run      # a tap at night: what the pressure tank holds, past the lamp
-    assert not all_ & h.copy().set(PHT=False).run and not all_ & h.set(FSW=False, PHT=False).run; assert "WATERPUMP" in h.night(post=True).run      # tank empty: two minutes and all rests; awake or on a post the pump may take longer
+    assert not all_ & h.copy().set(PHT=False).set(ZSH=True).run and not all_ & h.set(FSW=False, PHT=False).set(ZSH=True).run; assert "WATERPUMP" in h.night(post=True).run      # tank empty: two minutes and all rests; awake or on a post the pump may take longer
     assert "WATERPUMP" not in W.running().set(XVO=False).run
 
 
@@ -588,7 +637,7 @@ def test_gas_fans_run_in_a_refrigerant_leak_until_another_alarm(first):
 
 
 def test_pump_lamp_and_dosing_machine_hang_on_the_same_two_relays():
-    for n in W.UNDER: l, = [l for l in W.LINES if "=" + n in l["to"]]; assert {"KSPK1", "KSPK2"} <= set(l["live"]), n
+    for n in W.UNDER: l, = [l for l in W.LINES if "=" + n in l["to"]]; assert all(k in l["live"] for k in ("KSPK1", "KSPK2")), n
     assert W.UNDER <= W.House().start().run
 
 
@@ -618,7 +667,7 @@ def test_bedtime_mark_at_ten_degrees():
 
 def test_what_the_night_sum_leaves_out_has_its_contact():
     """Valves and lamp are left out of the bedtime sum, so each of their lines must have the contact that puts it off."""
-    for n, c in ((905, "NLwat.1"), (906, "KDW"), (907, "NLwat.3"), (908, "NLwat.4"), (911, "NLwat.2"), (914, "NLwat.8"), (915, "KDL")): assert [c in l["row"] for l in W.LINES if l["n"] == n] == [True], n
+    for n, c in ((905, "NLwat.1"), (906, "KDW"), (907, "KHW"), (908, "NLwat.4"), (917, "NLwat.3"), (923, "KDH"), (911, "NLwat.2"), (914, "NLwat.8"), (915, "KDL")): assert [c in W.contacts(l["row"]) for l in W.LINES if l["n"] == n] == [True], n
 
 
 def test_relays_that_can_hang_on_half_a_at_night():
