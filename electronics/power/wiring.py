@@ -51,7 +51,7 @@ USES = {}                                                                       
 for _i, _l in enumerate(LINES):
     for _n in [c.lstrip("/") for c in contacts(_l["row"])] + _l["from"]: USES.setdefault(_n, set()).add(_i)
 PLAIN = sorted({c.lstrip("/") for l in LINES for c in contacts(l["row"])} - COILS)
-OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "HBS", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD", "KEY.", "FLS.", "OUT10.")      # not pressed, not chosen, not shut, not cold
+OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "HBS", "SEEN", "GCC", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD", "KEY.", "FLS.", "OUT10.")      # not pressed, not chosen, not shut, not cold
 HEALTHY = {c: not c.startswith(OPEN_AT_REST) for c in PLAIN}
 
 
@@ -128,6 +128,8 @@ class House:
 
 AIR = {"EXCHANGER", "SPAREFAN", "BEDFAN", "DOORFAN", "HOOD", "MIXFANS", "GARDENFAN", "HOODFLAP", "GARDENFLAP", "EXCFAST"}      # every fan that may bring smoke or gas in; the gas fans at the units come on top
 UNITS = {"ROOMUNIT", "GARDENUNIT"}
+TRAYS = {"TRAYLOW", "TRAYUP"}      # warm trays under the outdoor units: live only with a unit
+MATS = {"REARMATA", "REARMATB", "FRONTMATA", "FRONTMATB"}      # dirty tanks
 GASFANS = {f"GASFAN{x}" for x in ("R1", "R2", "R3", "R4", "G1", "G2", "G3")}
 UNDER = {"DOSING", "WATERPUMP", "UVLAMP"}      # stand under the room unit: off together
 LAMPS = {"STRIPSA", "STRIPSB", "BARSA", "BARSB"}
@@ -140,25 +142,25 @@ HALVES = {"node:BUSA", "node:BUSB"}
 KEEP = HALVES | {"node:SH"}      # goes on
 # what happens, what must then be off, what must be on
 CASES = {
-    "Main switch off": (dict(MAIN=False), HALVES | {"node:SH"} | CHARGE | WARM | UNITS | HEAT | LAMPS | AIR, set()),
-    "Red switch off": (dict(RED=False), HALVES | {"node:SH"} | CHARGE | WARM | UNITS | HEAT | LAMPS | AIR, set()),
-    "Battery gas": (dict(BG=False), AIR | UNITS | LAMPS | HEAT | GASFANS | UNDER | WARM | HALVES, SIRENS),
-    "Refrigerant": (dict(RGR=False), UNITS | LAMPS | HEAT | AIR - {"EXCHANGER", "SPAREFAN"} | {"GARDENPUMPS"} | UNDER, SIRENS | GASFANS | {"EXCHANGER"}),
-    "One gas fan of the room unit without air": (dict(GFR__1=False), UNITS | LAMPS | HEAT | UNDER, {"EXCHANGER"}),
-    "One gas fan of the garden unit without air": (dict(GFG__3=False), UNITS | LAMPS | HEAT | UNDER, {"EXCHANGER"}),
+    "Main switch off": (dict(MAIN=False), HALVES | {"node:SH"} | CHARGE | WARM | UNITS | TRAYS | HEAT | LAMPS | AIR, set()),
+    "Red switch off": (dict(RED=False), HALVES | {"node:SH"} | CHARGE | WARM | UNITS | TRAYS | HEAT | LAMPS | AIR, set()),
+    "Battery gas": (dict(BG=False), AIR | UNITS | TRAYS | LAMPS | HEAT | GASFANS | UNDER | WARM | MATS | HALVES, SIRENS),
+    "Refrigerant": (dict(RGR=False), UNITS | TRAYS | LAMPS | HEAT | AIR - {"EXCHANGER", "SPAREFAN"} | {"GARDENPUMPS"} | UNDER, SIRENS | GASFANS | {"EXCHANGER"}),
+    "One gas fan of the room unit without air": (dict(GFR__1=False), UNITS | TRAYS | LAMPS | HEAT | UNDER, {"EXCHANGER"}),
+    "One gas fan of the garden unit without air": (dict(GFG__3=False), UNITS | TRAYS | LAMPS | HEAT | UNDER, {"EXCHANGER"}),
     "Garden at 30 °C": (dict(LT30=False), LAMPS, {"EXCHANGER"} | GASFANS),
     "No air through the exchanger": (dict(AIRX=False), {"PREHEATER"}, GASFANS),
     "Half A off, exchanger still": (dict(RUNS__A=False, AD__A=False, AC__A=False, DROP__A=False, AIRX=False), {"PREHEATER"}, set()),
-    "Smoke": (dict(SM=False), AIR | UNITS | HEAT | LAMPS | {"node:SH", "DOORMAGNET"} | GASFANS, set()),
-    "Carbon monoxide": (dict(CO=False), AIR | UNITS | GASFANS, set()),
-    "On the road": (dict(PARK=False), AIR | UNITS | LAMPS | HEAT | {"XV101+XV102", "XVIN"} | UNDER, set()),
+    "Smoke": (dict(SM=False), AIR | UNITS | TRAYS | HEAT | LAMPS | {"node:SH", "DOORMAGNET"} | GASFANS, set()),
+    "Carbon monoxide": (dict(CO=False), AIR | UNITS | TRAYS | GASFANS, set()),
+    "On the road": (dict(PARK=False), AIR | UNITS | TRAYS | LAMPS | HEAT | {"XV101+XV102", "XVIN"} | UNDER, set()),
     "Frame live": (dict(FV=False), {"node:SH", "SHOREA", "SHOREB"} | SIRENS, STAY | {"EXCHANGER"}),
     "Battery case too cold": (dict(COLD1=False, COLD2=False, W6H1=False, W6H2=False, AC=False), CHARGE, KEEP),
     "Cells frozen, case warm": (dict(W6H1=False, W6H2=False, AC=False), CHARGE, KEEP),
     "Battery too hot": (dict(HOT1=False, HOT2=False, AC=False), CHARGE | WARM, KEEP),
     "Lamp switch at the bed": (dict(BEDL=False), LAMPS, {"EXCHANGER"}),
     "Floor wet": (dict(FLOOR=False), {"XV101+XV102", "WATERPUMP", "FLUSHPUMP", "XVIN"}, set()),
-    "Fire outside": (dict(WHEEL=False), AIR | UNITS | HEAT | GASFANS | {"DOORMAGNET"}, SIRENS),
+    "Fire outside": (dict(WHEEL=False), AIR | UNITS | TRAYS | HEAT | GASFANS | {"DOORMAGNET"}, SIRENS),
 }
 
 
@@ -337,7 +339,7 @@ def supply_page():
 
 # ---------------------------------------------------------------- drawing
 STEP, H, X0 = 118, 92, 150
-COL = {"L48": "#b3261e", "BUS": "#b3261e", "STOP": "#b3261e", "SUN": "#b3261e", "ALM": "#6a3d9a", "GR": "#6a3d9a", "MAGB": "#6a3d9a", "POST": "#1f4e9c", "SH": "#1f4e9c", "DIR": "#1f4e9c", "INV": "#1f4e9c", "V12": "#8a5a00", "V24": "#00695c", "PSS": "#00695c", "PSD": "#00695c", "SL": "#00695c"}
+COL = {"L48": "#b3261e", "BUS": "#b3261e", "STOP": "#b3261e", "SUN": "#b3261e", "ALM": "#6a3d9a", "GR": "#6a3d9a", "MAGB": "#6a3d9a", "POST": "#1f4e9c", "SH": "#1f4e9c", "DIR": "#1f4e9c", "INV": "#1f4e9c", "RU": "#1f4e9c", "GUL": "#1f4e9c", "YLL": "#1f4e9c", "V12": "#8a5a00", "V24": "#00695c", "PSS": "#00695c", "PSD": "#00695c", "SL": "#00695c"}
 colour = lambda s: next((c for k, c in COL.items() if s.startswith(k)), "#333")
 T = lambda x, y, t, size=11, w="", a="middle", c="#222": f'<text x="{x:.0f}" y="{y:.0f}" font-size="{size}" text-anchor="{a}" fill="{c}"{" font-weight=" + chr(34) + "bold" + chr(34) if w else ""}>{escape(t)}</text>'
 

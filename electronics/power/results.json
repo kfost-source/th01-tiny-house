@@ -100,10 +100,16 @@
    "share_of_hot_rating": 0.55,
    "ok": true
   },
+  "A in frost, garden unit at rest": {
+   "run_w": 1784,
+   "start_w": 2384,
+   "share_of_hot_rating": 0.8109090909090909,
+   "ok": true
+  },
   "B in frost on a 30 A post": {
-   "run_w": 2210,
-   "start_w": 3110,
-   "share_of_hot_rating": 1.0045454545454546,
+   "run_w": 2396,
+   "start_w": 3296,
+   "share_of_hot_rating": 1.089090909090909,
    "ok": true
   },
   "B cooker socket": {
@@ -472,7 +478,7 @@
   },
   {
    "id": "W14",
-   "n": "Frost heaters, 48 V, one per half (2 off)",
+   "n": "Frost heaters of the dirty tanks, 48 V, one per half (2 off)",
    "v": 51.2,
    "a": "frost",
    "m": 5,
@@ -578,7 +584,7 @@
    "m": 5,
    "awg": 12,
    "fuse": 20,
-   "dev": "ground-fault breaker, switch at the machine",
+   "dev": "breaker; in the box at the rear wall 5 mA switches for unit and warm tray, switch at the machine",
    "src": "inverter",
    "amps": 15.4,
    "need": 15.4,
@@ -739,7 +745,7 @@
    },
    "Relays and contactors of sheets E1 to E9": {
     "now": 0,
-    "new": 27.955
+    "new": 28.495
    },
    "Four charge meters with shunts, earth-fault switch": {
     "now": 0,
@@ -779,7 +785,7 @@
    }
   },
   "now": 116,
-  "new": 162.68506015999998
+  "new": 163.22506016
  },
  "saver": {
   "saver": {

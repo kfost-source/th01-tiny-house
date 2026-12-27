@@ -16,7 +16,7 @@
 
 Script and numbers: `sim/loading/` (`plan.yaml`, `loading.py`, `results.txt`). Owners' page: [Packing for moving day](../../handbook/routines/8-packing-the-truck.md).
 
-## In the truck: 436 kg (962 lb)
+## In the truck: 439 kg (968 lb)
 
 | What | kg | Label |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ Script and numbers: `sim/loading/` (`plan.yaml`, `loading.py`, `results.txt`). O
 | **Window ladders:** two for the bed 23.1, one short one for the bath 7.3 | 30.4 | CALCULATED in the ladder design (branch `gate2/escape-times`), partly ASSUMED. The dealer read sells this ladder to fire departments only; the fallback is 2.7 kg heavier each |
 | **Four chocks** | 16.4 | SOURCED: [9 lb each](https://www.webstaurantstore.com/wheel-chock-8x8x12-9lb/829WC689B.html), shipping weight |
 | **Neck prop** | 10.9 | SOURCED: [Ultra-Fab tripod, 24 lb](https://www.etrailer.com/p-UF19-950400.html) |
-| Ground panel anchors | 8 | ASSUMED, DEC-028. The diesel cans are gone with the heater |
+| Ground panel anchors | 11 | ASSUMED, DEC-028, 3 more by DEC-072. The diesel cans are gone with the heater |
 | Shore cord and surge guard | 7.5 | ASSUMED, electrical list |
 | **Four pads,** 305 x 305 x 19 mm of polyethylene | 6.7 | CALCULATED |
 | Two ramps | 6 | ASSUMED, set-up study |

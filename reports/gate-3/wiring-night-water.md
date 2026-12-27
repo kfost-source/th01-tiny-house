@@ -1,5 +1,7 @@
 # Wiring: a night on battery, water past the lamp, the hob's button
 
+> **Newer: [wiring-warm-trays.md](wiring-warm-trays.md)** (trays outdoors, mats at the dirty tanks, hob after an alarm, 94.4% at bedtime) wins where the two differ.
+
 2026-12-26, on revision 24 of the shared numbers, in main with revision 25. Answers the points of the fourth reader on [one 24 V supply](wiring-one-supply.md) and wins over that page where the two differ. Sheets E1, E4, E5, E7 and E9 in `electronics/power/wiring/`, made from `electronics/power/wiring.yaml`. **Design stage: logic SIMULATED on the plan as written, watts mostly ASSUMED, trial on real parts still to come.**
 
 **Result:**
