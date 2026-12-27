@@ -1,0 +1,48 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Garden after house draft 12: the feed tank in the rear corner, the floor tray, spout, catch tray and weight hold together with their page."""
+import re, sys
+from math import hypot
+from pathlib import Path
+import pytest
+ROOT = Path(__file__).resolve().parent.parent; sys.path[:0] = [str(ROOT / "garden")]
+import feed_tank as T, floor_points as F, open_points as O                     # noqa: E402
+PAGE = (ROOT / "reports/gate-3/garden-draft12.md").read_text(encoding="utf-8")
+
+
+def test_a_batch_fits_and_the_overflow_wins():
+    t, o = T.tank(), T.overflow(); assert T.START > T.BATCH and T.STOP < T.EDGE < t["litres_to_the_rim"] and t["z_start"] < t["z_stop"] < t["z_edge"] < T.TANK["box"][5]
+    assert o["head_mm"] < o["to_rim_mm"] and T.LINES["top-up"][-1][2] - T.TANK["box"][5] >= 25 and T.OVER[0][2] == t["z_edge"]
+    for v in (t["z_start"], t["z_stop"], t["z_edge"], t["top_under_fan_mm"]): assert f"{v:,}" in PAGE
+    assert t["left_after_a_batch"] > .5 and T.START - t["cannot_be_drawn"] > T.BATCH and t["bulge_in_years_mm"] < 10 and T.hitch() == -5.6
+
+
+def test_the_tank_stands_on_something():
+    x0, x1, y0, y1, z0, _ = T.PAN; assert T.RAIL[5] == T.LEDGE[1][5] == z0 and T.RAIL[4] == T.POSTS[0][5] and T.RAIL[2] < y1 and T.LEDGE[1][3] > y0 and T.TANK["box"][4] == z0 + 33
+    t = T.tank(); assert t["pan_mpa_road_full"] < 100 and t["post_mpa"] < 20 and t["ledge_screw_n"] < 500
+
+
+def test_down_pipe_ends_in_the_hole_clear_of_the_frost_valves():
+    x, y, z = T.DOWN[-1]; assert z < 0 and hypot(x - 4560, y - 110) + 11 <= 30 and all(hypot(x - a, y - b) > 23 for a, b in T.FROST) and all(a[2] >= b[2] for a, b in zip(T.DOWN, T.DOWN[1:]))
+
+
+def test_leaf_tank_keeps_its_limits(): assert O.STOP["leaf"][0] == 38.9 and "18.9 to 38.9 L" in PAGE and T.STOP == 25
+
+
+def test_floor_tray_holds_what_is_asked():
+    t = T.tray(); assert t["one_degree"] >= T.NEED > t["rim_35"] and t["three_percent"] >= T.NEED and f"{t['level']:.0f} L on a level floor, {t['one_degree']:.0f} L at 1°, {t['one_and_a_half']:.0f} L at 1.5° and {t['three_percent']:.0f} L at 3%" in PAGE; x, y, z = T.HOSE["way"][-1]; assert x + 9.5 < T.TRAY["x"][1] - 1 and z == T.ENDS
+    assert T.TRAY["front"][2] > T.LIP["y"][1] + 9 and T.ENDS > T.TRAY["rim"]; one = lambda s: T.litres(85, 1, s); assert one(5) == pytest.approx(one(10), abs=.6)
+
+
+def test_lip_catch_tray_and_room():
+    assert 800 < T.LIP["y"][0] and T.LIP["y"][1] < 804 and T.LIP["z"][0] < 545 and T.room() == (4.4, 4.4); c = T.catch(); assert min(c["past_the_bag"]) >= 10 and c["to_the_hose"] >= 10
+
+
+def test_weight_ends_even_on_certain_lines_alone():
+    i, o, likely, _ = T.weight(); a, b, c = (sum(q.values()) for q in (i, o, likely)); assert a - b < .05 and f"**{a:.2f}**" in PAGE and f"**{b:.2f}**" in PAGE and f"**Difference {a - b:+.2f} kg" in PAGE and f"{c:.2f} kg:**" in PAGE
+    for v in [*i.values(), *o.values()]: assert f"| {v:.2f} |" in PAGE
+
+
+def test_floor_uses_the_thinner_plates():
+    import yaml
+    assert F.THICK == yaml.safe_load((ROOT / "cad/route/shell_points.yaml").read_text(encoding="utf-8"))["floor"]["thick"] and F.misses() == ([], [], []) and max(g[1] + sum(h[1] for h in F.near(g)) for g in F.G) == pytest.approx(6.55)
+    assert re.search(r"6\.55 \| 7\.3", PAGE)
