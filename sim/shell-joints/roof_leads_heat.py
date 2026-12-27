@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 """How cold does the inside get behind wiring's saddle for the roof leads (reports/gate-3/wiring-plans.md, "Over the roof's edge")? Section through wall and roof with the corner cut round, the channel and the box in the wall, taken as if they ran the whole length of the wall: harder than the real cut of 47 to 60 mm. Air in cut, channel and box counted as outdoor air. SIMULATED.
 Run: python sim/shell-joints/roof_leads_heat.py"""
 import sys
