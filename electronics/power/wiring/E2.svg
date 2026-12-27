@@ -200,14 +200,15 @@
 <text x="14" y="1464" font-size="13" text-anchor="start" fill="#777" font-weight="bold">211</text>
 <text x="142" y="1452" font-size="11.5" text-anchor="end" fill="#1f4e9c" font-weight="bold">SH</text>
 <path d="M50 1460H146V1460H150" stroke="#1f4e9c" stroke-width="2" fill="none"/>
-<path d="M150 1460H268" stroke="#1f4e9c" stroke-width="2"/><rect x="157.0" y="1444.0" width="104" height="32" fill="#fff" stroke="#1f4e9c" stroke-width="1.6"/>
-<text x="209" y="1458" font-size="10.5" text-anchor="middle" fill="#222">15 A, 5 mA</text>
-<text x="209" y="1470" font-size="10.5" text-anchor="middle" fill="#222">breaker</text>
+<path d="M150 1460H268" stroke="#1f4e9c" stroke-width="2"/><rect x="157.0" y="1450.0" width="104" height="20" fill="#fff" stroke="#1f4e9c" stroke-width="1.6"/>
+<text x="209" y="1464" font-size="10.5" text-anchor="middle" fill="#222">15 A breaker</text>
 <path d="M268 1460H750" stroke="#1f4e9c" stroke-width="2"/>
 <rect x="750" y="1445" width="86" height="30" rx="14" fill="#eef3fb" stroke="#1f4e9c" stroke-width="2"/>
 <text x="793" y="1464" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">DIR</text>
-<text x="870" y="1456" font-size="11.5" text-anchor="start" fill="#222">Direct circuit: the room unit only, works</text>
-<text x="870" y="1470" font-size="11.5" text-anchor="start" fill="#222">with both batteries off</text>
+<text x="870" y="1456" font-size="11.5" text-anchor="start" fill="#222">Direct circuit: the room unit and the</text>
+<text x="870" y="1470" font-size="11.5" text-anchor="start" fill="#222">lower warm tray, works with both</text>
+<text x="870" y="1484" font-size="11.5" text-anchor="start" fill="#222">batteries off. The 5 mA switches sit at</text>
+<text x="870" y="1498" font-size="11.5" text-anchor="start" fill="#222">the rear wall, lines 540 and 545</text>
 <rect x="8" y="1516" width="1119" height="88" fill="#f6f7f9"/>
 <text x="14" y="1556" font-size="13" text-anchor="start" fill="#777" font-weight="bold">212</text>
 <text x="142" y="1544" font-size="11.5" text-anchor="end" fill="#1f4e9c" font-weight="bold">SH</text>

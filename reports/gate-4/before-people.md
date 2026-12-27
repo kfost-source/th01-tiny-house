@@ -65,9 +65,9 @@
 
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
-| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Fails:** 5,749 kg in the middle of the estimates, 79 over the limit; about 1 estimate in 3 is under it. The scale decides, and things come out until it passes | Weight |
+| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Fails:** 5,753 kg in the middle of the estimates, 83 over the limit; about 1 estimate in 3 is under it. The scale decides, and things come out until it passes | Weight |
 | Frame, neck joint, axles, coupler and tyres carry the load | SAF-06 | **Fails:** the neck joint is too weak and is being redesigned | Trailer |
-| The hitch carries its right share, measured before each trip | SAF-38 | **Still to be shown:** about 1,205 kg planned, 20 under the most a scale may show; no scale chosen | Sway, weight |
+| The hitch carries its right share, measured before each trip | SAF-38 | **Still to be shown:** about 1,196 kg planned, 29 under the most a scale may show; no scale chosen | Sway, weight |
 | A stone, a kerb or a misplaced jack does not reach the battery under the floor | SAF-51 | **Still to be shown:** the guard's 3 mm sheet holds in simulation, at a slot's edge just at the edge of the mesh rule; the press test PT-54 comes before it is built, and nothing tells the driver of a blow | Structures, fire |
 | The READY lamp stays dark in strong wind, with straps or steps on, with a dead fire board, a warm battery cell or any alarm | SAF-50 | **Fails:** the control program checks none of these but by asking a person | Controls |
 | Dirty tanks are proven empty, every part of them | SAF-48 | **Still to be shown:** no strips drawn, and the controls know one level for each tank | Plumbing, controls |
@@ -78,7 +78,7 @@
 | If the coupler opens, the chains hold | SAF-32 | **Fails** unless the chains are short or soft; none chosen | Trailer |
 | The raised part always stays clear of the truck | SAF-28 | **Fails** at 6 degrees of tilt | Trailer, layout |
 | The house stays on its frame without the glue | SAF-37 | **Fails** in the last merged frame; newer frame holds 0.5 g, in review | Shell, trailer |
-| Nothing over 2 kg comes loose, inside or outside | SAF-08 | **Still to be shown:** no fixing drawn; heavy furniture needs frame bolts | Layout, shell |
+| Nothing over 2 kg comes loose, inside or outside | SAF-08 | **Still to be shown:** no fixing drawn; heavy furniture needs frame bolts. The outdoor units' mount holds by calculation, its welds' long life is open: the house travels with the units on it only after the shaker test PT-55 | Layout, shell |
 | Rear bar, lamps and reflecting tape | SAF-07 | **Still to be shown:** still to be drawn | Trailer |
 | The departure check finds every forgotten thing | SAF-05 | **Still to be shown:** no latch or load sensors chosen | Controls |
 | The truck and the licence fit | LEG-01 | **Still to be shown:** truck still to be chosen | Legal |

@@ -14,5 +14,7 @@ jobs:
       - run: python tools/rebuild.py --quick
       - name: Weather unpacked, so that no test is skipped for lack of it
         run: python reports/gate-0/budget_check.py > /dev/null
+      - name: CalculiX, so that the tests that need a solver run too
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq calculix-ccx && which ccx
       - name: Every test in one go, because some faults show only when the tests share one Python
         run: python -m pytest -q -p no:cacheprovider -rs tests

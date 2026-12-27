@@ -1,0 +1,51 @@
+Walls of 3 mm (chosen), 12 cells across a wall
+
+Ring and washer in place of the cross bolt: all posts in place, any wall bolt open on the road
+  road, hardest on one post, N: pull up 678, push down 1357, sideways 466, bending, Nm 42, pair at the walls 1134
+  road, arm: 172 MPa at [ 35. -11.  18.] from the clamp; +0 +0 -4 g, wall bolt open 3, post open None, top free to turn False
+  road, stub: 151 MPa at [35. -1. 18.] from the clamp; +0 +0 -4 g, wall bolt open 0, post open None, top free to turn False
+  wind, hardest on one post, N: pull up 661, push down 716, sideways 537, bending, Nm 53, pair at the walls 1445
+  wind, arm: 144 MPa at [ 35. -11.  18.] from the clamp; against, wall bolt open None, post open None, top free to turn False
+  wind, stub: 138 MPa at [15.  7. 18.] from the clamp; against, wall bolt open None, post open None, top free to turn True
+
+All posts in place, any wall bolt open on the road
+  road, hardest on one post, N: pull up 678, push down 1357, sideways 466, bending, Nm 42, pair at the walls 1134
+  road, arm: 172 MPa at [ 35. -11.  18.] from the clamp; +0 +0 -4 g, wall bolt open 3, post open None, top free to turn False
+  road, stub: 101 MPa at [25. 11. 18.] from the clamp; +0 +0 -4 g, wall bolt open 0, post open None, top free to turn False
+  wind, hardest on one post, N: pull up 661, push down 716, sideways 537, bending, Nm 53, pair at the walls 1445
+  wind, arm: 142 MPa at [35. 11. 18.] from the clamp; away, no lift, wall bolt open None, post open None, top free to turn True
+  wind, stub: 136 MPa at [25. 11. 18.] from the clamp; away, no lift, wall bolt open None, post open None, top free to turn True
+
+Any one post of either unit open, all wall bolts in place
+  road, hardest on one post, N: pull up 568, push down 1135, sideways 374, bending, Nm 66, pair at the walls 1780
+  road, arm: 158 MPa at [ 33.  11. -18.] from the clamp; +0 +0 -4 g, wall bolt open None, post open (0, 0, 0), top free to turn True
+  road, stub: 155 MPa at [25. 11. 18.] from the clamp; -0.48 +0.3 -2.8 g, wall bolt open None, post open (1, 1, 0), top free to turn False
+  wind, hardest on one post, N: pull up 1080, push down 1179, sideways 688, bending, Nm 102, pair at the walls 2744
+  wind, arm: 222 MPa at [45. -1. 18.] from the clamp; away, no lift, wall bolt open None, post open (1, 0, 1), top free to turn False
+  wind, stub: 240 MPa at [25. 11. 18.] from the clamp; away, no lift, wall bolt open None, post open (1, 1, 1), top free to turn False
+
+Walls of 2 mm, 12 cells across a wall
+
+Ring and washer in place of the cross bolt: all posts in place, any wall bolt open on the road
+  road, hardest on one post, N: pull up 665, push down 1330, sideways 528, bending, Nm 45, pair at the walls 1194
+  road, arm: 253 MPa at [255.  -1.  19.] from the clamp; +0 +0 -4 g, wall bolt open 3, post open None, top free to turn True
+  road, stub: 313 MPa at [35. -1. 19.] from the clamp; +0 +0 -4 g, wall bolt open 0, post open None, top free to turn True
+  wind, hardest on one post, N: pull up 653, push down 708, sideways 613, bending, Nm 59, pair at the walls 1547
+  wind, arm: 221 MPa at [ 35. -11.  19.] from the clamp; against, wall bolt open None, post open None, top free to turn False
+  wind, stub: 225 MPa at [15.  7. 19.] from the clamp; against, no lift, wall bolt open None, post open None, top free to turn True
+
+All posts in place, any wall bolt open on the road
+  road, hardest on one post, N: pull up 665, push down 1330, sideways 528, bending, Nm 45, pair at the walls 1194
+  road, arm: 244 MPa at [ 35. -11.  19.] from the clamp; +0 +0 -4 g, wall bolt open 3, post open None, top free to turn False
+  road, stub: 143 MPa at [28. 10. 19.] from the clamp; +0 +0 -4 g, wall bolt open 0, post open None, top free to turn False
+  wind, hardest on one post, N: pull up 653, push down 708, sideways 613, bending, Nm 59, pair at the walls 1547
+  wind, arm: 206 MPa at [35. 11. 19.] from the clamp; away, no lift, wall bolt open None, post open None, top free to turn True
+  wind, stub: 186 MPa at [15.  7. 19.] from the clamp; away, no lift, wall bolt open None, post open None, top free to turn True
+
+Any one post of either unit open, all wall bolts in place
+  road, hardest on one post, N: pull up 570, push down 1140, sideways 383, bending, Nm 73, pair at the walls 1911
+  road, arm: 222 MPa at [ 33.  11. -19.] from the clamp; +0 +0 -4 g, wall bolt open None, post open (0, 0, 0), top free to turn True
+  road, stub: 212 MPa at [15.  7. 19.] from the clamp; -0.48 +0.3 -2.8 g, wall bolt open None, post open (1, 1, 0), top free to turn False
+  wind, hardest on one post, N: pull up 1056, push down 1153, sideways 778, bending, Nm 112, pair at the walls 2936
+  wind, arm: 312 MPa at [35. 11. 19.] from the clamp; away, no lift, wall bolt open None, post open (0, 1, 1), top free to turn True
+  wind, stub: 321 MPa at [15.  7. 19.] from the clamp; away, no lift, wall bolt open None, post open (1, 1, 1), top free to turn False

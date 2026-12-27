@@ -2,10 +2,63 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shared numbers, revision 27: raised outdoor units on uprights, warm trays, their wiring (2026-12-27)
+
+- **On paper the house is over its limit: 5,753 kg in the middle, 83 over 5,670.** The likely weights add up to 5,666, 4 under. 9 of 10 draws lie between 5,474 and 6,036; under with 31% odds, through the departure check with 14%. CALCULATED from mostly ASSUMED weights.
+- **In, provisional ([DEC-071](../decisions/DEC-071.md)):** outdoor units 35 cm higher, two warm trays that drain through the wall into the rear dirty tank, their wiring, two mats at each dirty tank: 6.25 kg. The outdoor units' mount 8.4 kg, garden floor plates of 6 and 4 mm 5.6 less.
+- **Out:** the four old wall arms, 4.5 kg, which the uprights replace; they stood in the line of ducts and fans. And 3 kg more of the ground panels' loose anchors ride in the truck ([DEC-072](../decisions/DEC-072.md)). The panels' leads would have brought half a kilogram only.
+- **SAF-22 stays unmet:** one dead cable puts ice 0.8 m from the rear door after 3 to 7 hours, and a wet tray stays free of ice only to about -8 °C, -3 in strong wind. So the units' own limit of -5 °C fails in strong wind. **Nobody stays aboard when 3 °C or colder is measured or forecast before morning, until the trays have passed a cold test.** The winter page and two guides say so now; after the test strong wind keeps a limit of -3 °C. The home server's page refuses a cold night for it too; the control program's own line for sleeping (real -5 °C with both units) still has to hear the wind.
+- **Mended after that reader, read by nobody else yet:** the trays' cut-outs at 60 °C (at 40 a hot summer would have tripped them unseen), rain that fills the tank and rests the garden unit, a cap for storage, two single points named below.
+- **Open, by danger:** (1) the box at the rear wall is one part both climate units hang on, two halves are to be drawn; (2) trays stay live while a unit's service switch is off, one lockable switch and a label are to be drawn; (3) the floor funnel D9 has to hold a full tank's water up to 285 mm; (4) the short-circuit current of an inverter may trip the feeds' breakers slowly, for the electrician; (5) shaking on the road: by hand a bump of 1 g goes over the long-life limit of the mount's welds. **The house travels with the units on it only after the shaker test PT-55 has passed,** which also tries the units' own feet; (6) in the 45 m/s storm the wall's foam stands at 1.02 to 1.25 of our own half-strength limit, about 62% of its strength; the pull test PT-56 has to show 2.4 kN at a corner plate; (7) the rooms unit may stand 495 high at most, the example in the CAD list is 556.
+- **Bedtime on battery:** 94.4% of the 95% needed, 5 W to spare, converters at rest still unread. With heating an aged battery lasts about 24 h in Denver, 16 in Minneapolis.
+- **Failure table:** 130 rows, new FM-P34 (that box), FM-C37 (tank full, pipe blocked), FM-W38 (backwater valve); FM-C36 and FM-W22 written anew. 75 can alone hurt somebody or stop something needed.
+- **Next:** wiring (box in two halves, switch, label, trays now 92 and 92 W, a tripped cut-out to the alarm board), CAD (draft 12 with raised units), plumbing (D9, tee), control program's next round (`btn_seen` in `waking`, lines 484 to 493), parts list (relay KYR, six small relays, boxes, four 5 mA switches, four mats, trap, valve).
+- **Next free numbers:** DEC-073, HZ-77, SAF-52, P-72, FM-P35, FM-C38, FM-W39, FM-K28, PT-57.
+- Still to be copied to Kurt's computer.
+
+## Warm trays round the uprights, refrigerant pipes, units' feet (2026-12-27)
+
+- **Both warm trays fit round shell's uprights,** ends set back, one tongue to the wall. [The page](gate-3/tray-fit.md) holds the final list for CAD's draft 12.
+- **Two mistakes of the older page mended:** its even rim spilled toward the rear door at 1° of lean; and its cable left cold spots. Now the notch runs first up to 3% of lean, and the wet floor holds to about -8 °C, -3 in strong wind (CALCULATED; -16 and -8 stood there). **The -5 °C of the units fails in strong wind.**
+- **A dead cable gives 3 to 7 hours.** SAF-22 stays unmet. **Nobody stays aboard at 3 °C or colder until the cold test has passed.**
+- **Refrigerant pipes get about 0.35 m shorter,** a way for both pairs fits. Open: number of bends, joints away from the rear door (SAF-25), side of the valves.
+- **The posts under the units have no way for their load as drawn.** Posts that pass through the arms are accepted by shell, with 3 mm tubes and a bolt M8 across; the top wall bolts sit under the struts at z 760.
+- **The units' own feet at 3 g stay open:** 1.1 kN up, 1.4 down and 0.7 sideways at one foot; the makers' public manuals say nothing about vehicles. List of what the data must show, and our own trial.
+- **Weight:** trays +0.25 kg, against the shared numbers about -0.1. **The old wall arms, about 4.5 kg, are probably still booked beside the uprights that replace them;** out since revision 27. Two fresh readers; the last corrections are read by their author only. Still to be copied to Kurt's computer.
+
+## Shell: raised outdoor units, garden post, roof leads (2026-12-27)
+
+- **The wall arms as drawn in draft 11 fail with the outdoor units 35 cm higher** (6.7 kN on a bolt, 2.6 allowed). Two aluminium uprights with three bolts each hold: 0.91 kN on the road at 3 g with a bolt open, 1.16 in a storm of 45 m/s, where the wall's foam stands slightly over our own limit, at about 62% of its strength. Tubes of 3 mm, posts through the arms with a bolt across, 8.4 kg; the old arms of about 4.5 come out (ASSUMED). [The page](gate-2/shell-rear-units.md).
+- **The garden front's post with the tank ring holds as it is,** 0.56 of what we allow on its large plate. Wiring's saddle for the roof leads holds with hole and box 20 mm lower.
+- **Garden floor plates of 6 mm with a strip of stronger foam over the rail save 5.6 kg** and bring the weak spot beside the rail back to about our limit.
+- **Open: the welds' long life; by hand 1 g up and down goes over it, the everyday 0.3 g stays under; a shaker trial comes before the house travels with units on it.** Also the units' own feet at 3 g, sheets for the stronger foam and the welded aluminium.
+- **Next:** CAD (final list in section 6 of the page), garden (own limit for post and ring), wiring (gland height).
+- Two more fresh readers: the first stopped the second version (storm without lift), the last accepted it with eight corrections. Shared numbers has read those and checked places, weights and the cross bolt again by hand: they agree. Still to be copied to Kurt's computer.
+
+## Wiring: warm trays, mats at the dirty tanks, the hob after an alarm (2026-12-26)
+
+- **Both warm trays under the outdoor units are drawn;** the lower one is live whenever either climate unit runs, from battery A, B or the post ([DEC-071](../decisions/DEC-071.md), [the page](gate-3/wiring-warm-trays.md)). A wet cable leaves the heating.
+- **Both dirty tanks had no warmer on the sheets; now each has two mats,** one a battery half, and an alarm at 2 °C.
+- **The hob stays off after an alarm with any single stuck contact or relay in its request.** The five wires of the control program's sixth round are drawn.
+- **Weight:** 2.0 kg by its own count; 3.0 stand in revision 27.
+- **Bedtime on battery:** 94.4% of 95 needed, 5 W to spare. The converter's draw at rest stands in no public sheet that could be opened; converter and battery box together may lose 32 W.
+- **Frost costs more than thought:** trays and tanks 2.1 kWh a day in Denver, 4.8 in Minneapolis; an aged battery with heating then lasts 24 and 16 h (29 and 21).
+- **Open, by danger:** 26 alarm wires still take both units, the cure weighs about 3 kg (SAF-21, SAF-22 unmet); a loose wire in 502 or 505 brings the hob back within its hour; the cooker socket comes back after a reset; the 5 mA switches at the rear wall need an electrician's yes; backwater valve of the trays' pipe.
+- **Next:** climate (table, energy), CAD (box, mats), control program (lines 484 to 493), handbook.
+- Two fresh separate readers, 16 points; the mends after the second are read by their author only. Still to be copied to Kurt's computer.
+
+## Meltwater of the outdoor units: third design, no hose (2026-12-26)
+
+- **Both outdoor units hang about 35 cm higher on the rear wall; two warm trays drain by themselves through the wall into the sink's drain and the rear dirty tank.** Provisional, on paper; by design no meltwater falls outdoors while the trays are warm. [The page](gate-3/meltwater.md) compares six ways.
+- **One dead cable brings the water back to 0.8 m from the rear door, after 3 to 7 hours (section above);** its alarm comes within the hour. SAF-22 stays unmet.
+- **Cold limit that follows: nobody stays aboard when 3 °C or colder is measured or forecast before morning, until the trays have passed a cold test.**
+- **For wiring:** two lines at 115 V, upper tray 102 W with the garden unit, lower tray 84 W whenever either unit runs; line 458 goes. **Found: the rear dirty tank has no warmer in the wiring sheets,** the frost sums take one for granted.
+- **Weight:** 3.0 kg by its own count; 3.5 stand in revision 27. A second separate reader said no because of one point (the lower tray's power); its cure and nine smaller ones are worked in and read by their author only. Still to be copied to Kurt's computer.
+
 ## Garden's slot checked, new way for the outdoor units' meltwater (2026-12-26)
 
 - **The garden's slot is open in house draft 11: 868 cm², 727 of it free past the tilted root tray, 430 are the least.** The gaps of 856 and 538 cm² beside the posts were other openings, always meant to be sealed; CAD's sheets are right. [The page](gate-3/slot-and-meltwater.md). SAF-25 stays unmet.
-- **Meltwater at the rear door: sent back by a second reader, see revision 26 above.** The design was: Both outdoor trays drain into a warmed hose with its mouth 3.0 m from door and steps, 2 m asked. Ice from the mouth can come inside 2 m after about a day; hose forgotten or cable dead means 0.8 m as before. **SAF-22 stays unmet.**
+- **Meltwater at the rear door: replaced by the section above.** The first design was: both outdoor trays drain into a warmed hose with its mouth 3.0 m from door and steps, 2 m asked. Ice from the mouth can come inside 2 m after about a day; hose forgotten or cable dead means 0.8 m as before. **SAF-22 stays unmet.**
 - **Line 458 fails for the longer cable** (67 W; fuse, and the 24 V supply is at its limit): the cable needs a line of its own.
 - Exchanger's filter door has its room once the shower's curtain rail lifts off; hatch 585; the flap's axles end at x 2,050.
 - Weight: 2.5 kg here, left out since; 0.8 for CAD's sheets, in.
@@ -19,7 +72,7 @@
 - **New failure rows:** FM-W37, a stuck level sensor beside a dry floor strip hides a tank leak; FM-K27, a controller that restarts again and again is named by nobody and hides slow faults. Both need a second fault or a hidden one; SYS-006 stays unmet as before.
 - **Both night switches stay off, the sleeping ban stands.** Shared numbers stay at revision 26.
 - **Next, control program:** count the press of "seen" in the wake-up rule (read as a lasting contact today), count restarts, a trial of the garden unit every evening, frost rule for the hose, a least time on for the server. **Wiring:** the program's contact in line 914, "seen" to climate and garden controller, the garden unit's set temperature, `garden_unit_cools`, `garden_fan_turns`, the heating cable's line. **Climate:** meltwater, second design in reading.
-- **Next free numbers:** DEC-072 (071 is wiring's), HZ-77, SAF-52, P-72, FM-P34, FM-C37, FM-W38, FM-K28, PT-55.
+- **Next free numbers:** see revision 27.
 - Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 26: house draft 11 and the battery guard are in (2026-12-26)

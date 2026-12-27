@@ -11,23 +11,22 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 | Missing | So |
 | --- | --- |
 | Coupler, chains, breakaway switch, legs, jacks | **Stay parked** |
-| Anchor places on the frame, chosen anchors | **Nobody sleeps here** |
-| Steps at both doors (joints still to be designed), ladders at the windows; battery gas judged by a fire engineer | **Nobody sleeps here** |
+| Anchor places on the frame, chosen anchors; steps at both doors (joints still to be designed), ladders at the windows; battery gas judged by a fire engineer | **Nobody sleeps here** |
 | A way to clean the pipes after draining | Bottled water only, no shower |
 | Wake-up alarm for lost heat | **Nobody sleeps here in frost** |
 
 ## The week before
 
 1. Print the [cards](../README.md) and routines, for front door and bed. <!-- NO RULE -->
-2. At home everyone reads cards 0 to 9, 11, 13, 14, every driver card 10. <!-- NO RULE -->
+2. Everyone reads cards 0 to 9, 11, 13, 14, every driver card 10. <!-- NO RULE -->
 3. Find red switch, main water valve, extinguisher, mode knob, alarm buttons.† <!-- SAF-41, M-39, M-53 -->
 4. Do the [practice weekend](6-first-weekend.md), above all the [ways out](3-glass-and-shades.md).† <!-- SAF-16, SAF-40, M-53 -->
 5. Choose [where to park](2-where-to-park.md), and a second place. <!-- guides -->
-6. Check the forecast for the road and every night against the table below. <!-- SAF-43, SAF-30 -->
+6. Check road and every night's forecast against the table below. <!-- SAF-43, SAF-30 -->
 
 ## The day
 
-7. Truck, provisional: single rear wheels, rating 13,500 lb at most, door sticker's payload at least 4,500 lb, rear axle rating less its weighed empty load at least 4,100 lb. **Weigh it.*** Do all of [Before driving off](../routines/2-before-driving-off.md), with [Hitching](../routines/7-hitching.md). How long: [clock](../routines/10-moving-day-sheet.md).* <!-- guides -->
+7. Truck, provisional: single rear wheels, rating at most 13,500 lb, sticker's payload at least 4,500 lb, rear axle rating less its weighed empty load at least 4,100 lb. **Weigh it.*** Do all of [Before driving off](../routines/2-before-driving-off.md), with [Hitching](../routines/7-hitching.md). How long: [clock](../routines/10-moving-day-sheet.md).* <!-- guides -->
 8. At most 55 mph (88 km/h), **wet road 35 (56), its bends 30 (48).*** Nobody rides in the house. **Something in the road: brake, hold your lane. Wind, corners, swaying, burst tyre: card 10.***† <!-- SAF-03, SAF-30, guides, M-45 -->
 9. **Arrive at least 5½ hours before sunset,** one with a helper 6½. <!-- guides -->
 10. Do [Unhitching](../routines/6-unhitching.md) and [Arriving](../routines/1-arriving.md), two people. [Anchors](../routines/16-anchors.md) **before** anyone goes in.*† <!-- guides, SAF-17, M-45 -->
@@ -51,16 +50,15 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 | Forecast or fact | Do |
 | --- | --- |
 | Gusts forecast over 18 mph (8 m/s)* | Sleep elsewhere. Card 8 |
-| A door without its steps hung, locked and stepped on; somebody needs help on steps* | Sleep elsewhere |
+| A door without its steps hung, locked and stepped on; somebody needs help on steps; a dry lawn; no tested wake-up alarm for lost heat, in frost* | Sleep elsewhere |
 | Fewer than six straps on, or a bed window without its ladder; thunderstorm; soaked, soft or steep ground, ice, packed snow, slick mud* | Sleep elsewhere |
 | A real gust of 27 mph (12 m/s), or a storm watch* | Everybody leaves now. Card 8 |
 | The bed fan is dead, a wheel's heat sensor is silent, or no wind meter whose alarm wakes you* | Sleep elsewhere |
 | Battery gas pipe blocked or folded, or any battery sensor silent* | Nobody stays aboard, also awake |
-| Less than an hour after a drive, or one hub hotter than the rest* | Sleep elsewhere |
+| Less than an hour after a drive, one hub hotter than the rest, or the raised bed's door still needs a hand to shut it at an alarm* | Sleep elsewhere |
 | Low under 50 °F (10 °C) on battery, a 20 or 15 A outlet, or with the garden unit only or none. On a 30 A post: 32 °F (0 °C), room unit alone 41 °F (5 °C)* | Sleep elsewhere |
-| The raised bed's door still needs a hand to shut it at an alarm* | Sleep elsewhere |
 | High over 95 °F (35 °C) or low under 23 °F (-5 °C), any day or the day before* | Stay elsewhere |
-| No tested wake-up alarm for lost heat, in frost; a dry lawn* | Sleep elsewhere |
+| 37 °F (3 °C) or colder by morning, until the outdoor warm trays pass their cold test* | Stay elsewhere |
 | 77 °F (25 °C) or more | No child, helpless person or pet alone here. Card 3 |
 
 ---

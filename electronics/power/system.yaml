@@ -51,6 +51,8 @@ loads:
   - {n: Garden lamps,               run: 760, peak: 760, half: AB, bus: 48 V,  shed: 1, note: "16 h, 6 to 22 h; two banks; peak above the 680 W average of 10.9 kWh/day, the most in the moisture model"}
   - {n: Garden mini-split,          run: 900, peak: 1500, half: B, bus: 120 V, shed: 2, note: "A; 9,000 BTU/h class at 115 V, soft start"}
   - {n: Room mini-split,            run: 1100, peak: 1700, half: A, bus: 120 V, shed: 3, note: "A; heating in deep cold draws most"}
+  - {n: Warm tray lower,            run: 84,  peak: 250, half: B, bus: 120 V, shed: 3, note: "CALCULATED cable 84 W; start A, three times for some minutes. With the garden unit on B, else with the rooms unit (E5, 542 to 545). Only under 3 °C"}
+  - {n: Warm tray upper,            run: 102, peak: 310, half: B, bus: 120 V, shed: 2, note: "the same, with the garden unit"}
   - {n: Water heater,               run: 750, peak: 750, half: A, bus: 120 V, shed: 3, note: "A; a 750 W element, not the usual 1,440 W: heats 12 L in under an hour"}
   - {n: Hob,                        run: 1800, peak: 1800, half: B, bus: 120 V, shed: 3, note: "A; one 15 A plug-in unit. The garden machines pause while it runs"}
   - {n: Cooker socket,              run: 700, peak: 700, half: B, bus: 120 V, shed: 3, note: "A; locked against hob and frost heater by relay (E5)"}
@@ -82,7 +84,8 @@ together:
   A room unit hard, heater held off: {half: A, with: [Room mini-split, Room sockets, Fresh-air exchanger, Exchanger's fast step for the garden], bars: 210}
   A if that relay fails: {half: A, with: [Room mini-split, Water heater, Room sockets, Fresh-air exchanger], bars: 210}
   B no cooking:      {half: B, with: [Garden mini-split, Kitchen sockets and hood], bars: 210}
-  B in frost on a 30 A post: {half: B, with: [Garden mini-split, Exchanger's frost heater, Kitchen sockets and hood], bars: 210, cold: true}
+  A in frost, garden unit at rest: {half: A, with: [Room mini-split, Warm tray lower, Room sockets, Fresh-air exchanger, Exchanger's fast step for the garden], bars: 210, cold: true}
+  B in frost on a 30 A post: {half: B, with: [Garden mini-split, Warm tray upper, Warm tray lower, Exchanger's frost heater, Kitchen sockets and hood], bars: 210, cold: true}
   B cooker socket:   {half: B, with: [Garden mini-split, Cooker socket, Kitchen sockets and hood], bars: 210}
   B cooking:         {half: B, with: [Hob, Kitchen sockets and hood], bars: 210}
   B if the pause fails: {half: B, with: [Hob, Kitchen sockets and hood, Garden mini-split], bars: 210}
@@ -105,12 +108,12 @@ circuits:
   - {id: W11F, n: "Each feed of the shared 24 V bar, lines 112 and 139", v: 24.2, a: bar24, m: 2, awg: 12, fuse: 15, dev: "two diodes in a row for each supply, then the fuse with a lamp; one feed carries the whole bar", src: converter}
   - {id: W12, n: "Dosing machine, 24 V",                       v: 24.2, a: dose,  m: 3,   awg: 10, fuse: 15,  dev: fuse, src: converter}
   - {id: W13, n: "Refrigerator, 24 V",                         v: 24.2, a: fridge, m: 4,  awg: 12, fuse: 10,  dev: fuse, src: converter}
-  - {id: W14, n: "Frost heaters, 48 V, one per half (2 off)",  v: 51.2, a: frost, m: 5,   awg: 14, fuse: 10,  dev: fuse and thermostat, src: battery}
+  - {id: W14, n: "Frost heaters of the dirty tanks, 48 V, one per half (2 off)",  v: 51.2, a: frost, m: 5,   awg: 14, fuse: 10,  dev: fuse and thermostat, src: battery}
   - {id: W15, n: "Truck charging lead, 12 V",                  v: 12.2, a: truck, m: 9,   awg: 4,  fuse: 60,  dev: "fuse at the truck battery and at the charger", src: truck}
   - {id: W16, n: "Shore inlet to main breaker",                v: 120,  a: shore, m: 7.5, awg: 10, fuse: 30,  dev: "two-pole breaker, surge and miswiring guard, contactor in the red-switch loop", src: shore}
   - {id: W17, n: "Shore to each inverter (2 off)",             v: 120,  a: shore, m: 1,   awg: 10, fuse: 30,  dev: breaker, src: shore}
   - {id: W18, n: "Inverter to its panel (2 off)",              v: 120,  a: out,   m: 1.5, awg: 10, fuse: 30,  dev: "breaker, then own/other switch that also switches the neutral", src: inverter}
-  - {id: W19, n: "Room mini-split; garden mini-split",         v: 120,  a: split, m: 5,   awg: 12, fuse: 20,  dev: "ground-fault breaker, switch at the machine", src: inverter}
+  - {id: W19, n: "Room mini-split; garden mini-split",         v: 120,  a: split, m: 5,   awg: 12, fuse: 20,  dev: "breaker; in the box at the rear wall 5 mA switches for unit and warm tray, switch at the machine", src: inverter}
   - {id: W20, n: "Hob",                                        v: 120,  a: hob,   m: 2,   awg: 12, fuse: 20,  dev: ground-fault breaker, src: inverter}
   - {id: W21, n: "Water heater; exchanger's frost heater",                 v: 120,  a: small, m: 4,   awg: 14, fuse: 15,  dev: ground-fault breaker, src: inverter}
   - {id: W22, n: "Sockets, rooms and kitchen",                 v: 120,  a: sock,  m: 7,   awg: 12, fuse: 20,  dev: "ground-fault and arc-fault breaker", src: inverter}
