@@ -48,7 +48,7 @@ carrier:             # reports/gate-3/garden-flap.md: two angles under the four 
   hangers: {y: [300, 800], wide: 24, t: 3, foot: 22, bush: 4}      # outline of the maker's bracket and flange; the maker's drawing decides
   bolts: {y: [300, 800], d: 10, head: 4}      # ASSUMED outline of M6 heads, two in each plate side by side
   hooks_y: [247.6, 855.4]
-  hatch: {box: [555.5, 1140.5, 241, 862], t: 10, play: 0.3, catch: [60, 24, 3], catch_x: [700, 1000]}      # lift-out floor of the shelf under the exchanger, nothing is stored there; thickness ASSUMED. The page has x 557 to 1,137, where the tray of 560 to 1,140 passes only after a shift; four turn catches below, chosen here
+  hatch: {box: [555.5, 1140.5, 241, 862], t: 10, play: 0.3, catch: [60, 24, 3], catch_x: [700, 1000], pivot: 18}      # lift-out floor of the shelf under the exchanger, nothing is stored there; thickness ASSUMED. The page has x 557 to 1,137, where the tray of 560 to 1,140 passes only after a shift; four turn catches below, each turns on a screw in the shelf, pivot mm outside the joint, chosen here
   contact: [730, 750, 492, 508, 2126, 2130]      # water contact in the tray, warning only
 pegs: {side: 10, z: [90, 190, 290], play: 0.5}      # three heights at each edge, one on both sides of the wall; heights chosen
 ears: {wide: 40, t: 5, from_edge: 25}

@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Whole house, draft 12 (`reports/gate-2/house-draft-v12.md`): outdoor units on uprights, warm trays with their drain, refrigerant pipes, harder garden floor, saddle for the roof leads, places for wiring's boxes and tank mats, draft 11's faults mended. 0 overlaps. Read twice by a separate reader.
 - Warm trays shaped round the uprights of the raised outdoor units, rim that spills away from the door up to 3% of lean, cable in four runs, ways of the refrigerant pipes, loads on the units' feet (`reports/gate-3/tray-fit.md`, `sim/moisture/tray_fit.py`, `sim/rear-units/unit_feet.py`).
 - Shell for the raised outdoor units (`reports/gate-2/shell-rear-units.md`, `sim/rear-units/`): two aluminium uprights with 3 mm tubes and posts through the arms in place of four arms on short plates, 8.4 kg; garden floor plates of 6 mm with a strip of stronger foam, 5.6 kg less; garden post with tank ring and saddle for the roof leads checked.
 - New safety rule SAF-51 (HZ-76): a blow from below stays out of the battery, 40 kN ASSUMED, unmet until the press test PT-54. Failure rows FM-W37 (hidden tank leak) and FM-K27 (controller that restarts again and again).

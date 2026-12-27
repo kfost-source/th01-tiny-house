@@ -30,6 +30,7 @@ upper:                             # upper.yaml of the study; where it has no si
   sides:                           # close both gaps between the front and what stands behind it, front.yaml ends; thickness and laps chosen here
     entry: {plate: [1560.1, 1561.1, 740, 805], leg: [1560.1, 1590, 804, 805], z: [0.1, 1989.9], foot: [801.5, 52]}      # foot: cut back over the post's foot angle, y and z
     rear: {plate: [3171.9, 3172.9, 740, 805], leg: [3152, 3172.9, 804, 805], z: [0.1, 1249.9]}      # comes out with side wall 1's removable end
+  foot: {deep: 18, t: 1, beside_cabinet: [7.9, 578]}      # beside_cabinet: only so deep up to this y, the control cabinet stands there. Folded foot of the entrance sheet and of the rear end's lower sheet, lies on cupboard and side wall 1 and covers the closing sheets' upper edge; chosen here
   under_ceiling: 42                # the end sheets stay so far below the ceiling at the wall's glued angle; foam closes it
 covers: {number: 3, z: [130, 545], t: 1}
 floor_cover: {x: [1000, 1588], z: [0, 130], t: 1, before: 4}      # from the start of the root trays: the gap stays open before it. before: mm in front of the posts' face, clear of the foot angles; chosen here

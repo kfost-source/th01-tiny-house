@@ -8,9 +8,9 @@ import os
 import yaml
 from spec import HERE, Model
 from build123d import Location
-from models import bath, bed, ceiling_water, door_steps, dosing_hold, dosing_machine, fixtures, floor_battery, garden, garden_fittings, garden_pipes, house, kitchen, ladder_parts, living, openings, outside, stairs, trailer
+from models import bath, bed, ceiling_water, door_steps, dosing_hold, dosing_machine, electric_places, fixtures, floor_battery, garden, garden_fittings, garden_pipes, house, kitchen, ladder_parts, living, openings, outdoor_units, outside, shell_points, stairs, trailer
 TAKES = ("root trays, vines above", "stacked shelves", "low shelves", "garden glass front", "dosing machine", "machine mount bars", "rear guard bar", "garden tanks", "garden tanks 2", "can for rejected batches")
-LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside, door_steps, ceiling_water)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
+LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside, outdoor_units, door_steps, ceiling_water)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
 BAY = 45                                   # mm from the outside of the power bay to the block of its equipment
 LESS = ("TH01-GRW-LED-3301-A", "TH01-GRW-SUN-3411-A", "TH01-GRW-SUN-3412-A")      # the rack's outline of the lamps, which garden_fittings draws, and its two plain pipes, which garden_pipes draws
 LESS += outside.LESS      # outlines of the wheels and of the garden window's frame
@@ -71,6 +71,9 @@ def model(p):
             if (n := q.description) in ("shelf over the bath", "water treatment"): q.shape = max(house.minus(q.shape, ceiling_water.shelf_cuts() if n.startswith("shelf") else own).solids(), key=lambda s: s.volume)
         for q in more:                               # the shower's two sheets open inside the box of the front corner's frost valves
             if b_ := ceiling_water.sheet_cuts().get(q.number[9:17]): o = tuple(q.at[0].position); q.shape = house.minus(q.shape, [[v - o[i // 2] for i, v in enumerate(b_)]])
+        places_ = electric_places.model(p).parts; electric_places.work(keep, places_); more += places_ + shell_points.work(p, keep, more)
+        for q in list(more):
+            if q.number.endswith("SOL-4005-A"): more += shell_points.split_strip(q, p)
         b.rules = [r for r in getattr(b, "rules", []) if not (r[0].endswith("HPM-2004-A") and r[1].endswith("STR-2002-A"))]      # the shelf now has an opening round the air exchanger
     under = floor_battery.model(p).parts; frame = trailer.model(p).parts; cuts = [house.bounds(q.shape.moved(a)) for q in more if "Wall plate" in q.description for a in q.at]
     for q in keep:                                   # recess for the ladder plates in the wall

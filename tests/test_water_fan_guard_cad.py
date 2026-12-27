@@ -137,3 +137,47 @@ def test_guard_version_5():
     g, q = B.guard(), B.G2; k, t = q["top_sheet"]["slots"], q["top_sheet"]; assert (t["thick"], q["runners"]["sheet"], k["along_x"], k["across_y"], k["corner_radius"]) == (3, 2.5, 14, 16.5, 2)
     f = [v for v in g.faces() if abs(v.center().Z - t["z"][1]) < 1e-4 and abs(v.normal_at().Z) > .99]; e = [w for v in f for w in v.inner_wires()]; slots = [w for w in e if len(w.edges()) == 8]; assert len(slots) == 11 * k["count"] and min(w.bounding_box().min.X for w in slots) == pytest.approx(k["x_from"])
     assert len(slots) * (14 * 16.5 - (4 - math.pi) * 4) * 1e-6 == pytest.approx(k["open_m2"], abs=1e-4)
+
+
+def test_hatch_catches_turn_clear_of_the_hatch():
+    """Each catch turns on a screw in the shelf, 15 or more outside the hatch: shut it carries the hatch by 20 or more, turned by a right angle it lets it down."""
+    from build123d import Location
+    h, c = M["STR-4018"], M["STR-4020"]; b = box(h); assert len(c.at) == 4
+    for a in c.at:
+        y = a.position.Y; assert min(abs(y - b[2]), abs(y - b[3])) >= 15 and not b[2] < y < b[3]; s = box(c, a); assert min(s[3], b[3]) - max(s[2], b[2]) >= 20 and 0 < b[4] - s[5] <= .5
+        t = box(c, Location(tuple(a.position), (0, 0, a.orientation.Z + 90))); assert t[3] < b[2] - 1 or t[2] > b[3] + 1
+
+
+def test_flap_link_keeps_a_millimetre():
+    """Rod against both axles' ends and the arms it only passes, over the whole way."""
+    F = {q.number[13:17]: q for q in fixtures.model(P).parts if q.number[5:12] == "CLI-HPM"}; k = fixtures.D["garden_fan"]; ends = max(box(F["4058"], a)[1] for a in F["4058"].at); g, r = k["link"], F["4062"]; x = r.at[0].position.X
+    assert x - ends >= 1 and x - max(box(F["4059"], a)[1] for a in F["4059"].at) >= 1 and box(F["4060"])[0] - x - g["rod"] >= 1
+
+
+def test_garden_front_is_closed_beside_and_over_the_closing_sheets():
+    """Rays from the garden to the rooms through both gaps beside the posts, and up through the slot over them, meet a sheet or strip; foam strips and feet are there and bear."""
+    from build123d import Edge
+    s = {q.number[13:17]: q for q in garden_front.model(P).parts}; assert {"3184", "3185", "3186", "3187", "3188"} <= set(s)
+    all_ = [q.shape.moved(a) for q in s.values() for a in q.at]; hit = lambda a, b: any(v.distance_to(Edge.make_line(a, b)) < 1e-6 for v in all_)
+    for z in (5, 30, 51, 60, 500, 1000, 1500, 1985): assert hit((1540, 770, z), (1600, 770, z)) and hit((1575, 780, z), (1575, 830, z)), z
+    for z in (5, 25, 45): assert hit((1561, 790, z), (1561, 840, z)), z      # the strip at the cut-back foot
+    for z in (5, 500, 1000, 1245): assert hit((3150, 770, z), (3200, 770, z)) and hit((3165, 780, z), (3165, 830, z)), z
+    for y in (20, 60, 400, 750, 790, 803):
+        for x in (1561.5, 1564, 1567.5): assert hit((x, y, 1980), (x, y, 2000)), (x, y)
+        for x in (3163.5, 3167, 3172.5): assert hit((x, y, 1240), (x, y, 1260)), (x, y)
+    e, r = box(s["3183"]), box(s["3181"]); assert e[4] == 1990 and e[0] <= 1550 and r[4] == 1250 and r[1] >= 3180 and e[4] - box(s["3184"])[5] <= .2 and r[4] - box(s["3185"])[5] <= .2      # feet lie on cupboard and side wall 1, no more than 0.2 over the closing sheets
+    F = {q.number[13:17]: q for q in fixtures.model(P).parts}; f = box(F["4073"]); b = box(F["2017"]); assert f[:2] == b[:2] and f[4:] == b[4:] and 0 < b[2] - f[3] <= .1      # foam strip all round the fan's box
+
+
+def test_garden_slot_stays_open_past_the_tray():
+    """Free height straight through the leaves' slot, 612 to 674, cut every 20 mm from leaves and root and leaf trays as drawn; reports/gate-3/slot-and-meltwater.md asks for 700 cm2."""
+    from models import garden_fittings
+    from models.ceiling_water import cube
+    s = [q.shape.moved(a) for q in garden_front.model(P).parts for a in q.at if q.number[13:16] == "311"] + [q.shape.moved(a) for q in garden_fittings.model(P).parts for a in q.at if q.number[9:12] == "SHV"]; s = [(v, v.bounding_box()) for v in s]; s = [(v, b) for v, b in s if b.max.Z > 600 and b.min.Z < 680 and b.max.Y > 770 and b.min.Y < 850]; free = 0
+    for x in range(1610, 3150, 20):
+        cut = []
+        for v, b in s:
+            if b.min.X < x + .1 and b.max.X > x:
+                c = v & cube([x, x + .1, 770, 850, 600, 680]); cut += [(w.bounding_box().min.Z, w.bounding_box().max.Z) for w in c.solids()] if c else []
+        free += 2 * sum(not any(a <= z <= b for a, b in cut) for z in (612.5 + i for i in range(62))) / 10
+    assert 700 <= free <= 900, free
