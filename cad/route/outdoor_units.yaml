@@ -1,0 +1,62 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# The two outdoor climate units with their mount, warm trays, drain, refrigerant pipes and drip cap. mm, plan axes. Read by models/outdoor_units.py. PROVISIONAL, design stage.
+# "shell": reports/gate-2/shell-rear-units.md section 6. "trays": reports/gate-3/tray-fit.md and sim/moisture/tray_fit.py; tests/test_outdoor_units_cad.py holds the numbers together. "chosen": ASSUMED, chosen here for the drawing.
+plan: gooseneck-7400
+blocks:              # last read from floor plan 5; house_changes.yaml moves them to the places drawn here
+  "outdoor unit, rear": [4823, 5193, 1560, 2280, 0, 495]
+  "outdoor unit, rear, upper": [4823, 5193, 1560, 2280, 645, 1140]
+  "drip tray, lower unit": [4823, 5193, 1560, 2280, -30, -5]
+  "drip tray, upper unit": [4823, 5193, 1560, 2280, 600, 630]
+unit: {x: [4919, 5189], y: [1560, 2280], z: [[340, 835], [1005, 1500]], kg: 24.8, fan: 210, foot: {high: 30, t: 4, wide: 52, side: 4}}      # trays: x, y, z. 24.8 kg SOURCED (reports/gate-1/climate-units.md, an example type); fan and foot chosen; foot 52 wide, so that the washer of 40 lies in it
+levels: [240, 905]   # upper faces of the arms, shell
+skin_x: 4813         # rear wall's weather side; the floor's edge angle stands 2.0 proud of it up to z 60, the corner's 1.5
+upright: {x: [4815.2, 4855.2], y: [1671, 2125], z: [35, 905], side: 40, t: 3, cap: 10}      # shell; 0.2 more than its 4,815, as in sim/moisture/meltwater_fit.py
+wall_bolt: {z: [60, 480, 760], hole: 9, d: 8, long: 55, washer: [16, 1.5], head: [13, 5.3], sleeve: [12, 34], pad: [40, 60, 2]}      # shell; washer and head chosen
+arm: {to_x: 5190, stub_y: [2145, 2190], strut: {size: [40, 20, 2], ends: [[4910, -20], [4835, -115]]}}      # shell; strut's ends as x and height against the arm's upper face
+post: {x: [4949, 5159], y: [1671, 2169], d: 20, t: 2, below: 40, above: 90, ring: [25, 3], hole: 20.5, bolt: {d: 8, long: 60, hole: 8.5, below: 30}}      # shell
+joint: {plate: [40, 3], plug: 25, rubber: 10, washer: 3, lock: 1.6, nut: 4, sleeve: [11, 8.4], hat: [40, 2, 4]}      # trays, section 5; plate's thickness, plug, sleeve chosen. A stud with a low nut on top in place of the page's bolt: under the housing a bolt has no room to come out, chosen; hat: across, thick, above the collar
+tray:                # trays, section 1
+  x: [4867, 5193]
+  y: [1560, 2280]
+  tongue: {lower: [1815, 2100], upper: [2030, 2100]}      # from x 4,823
+  tongue_x: 4823
+  side: 10           # foam round the metal
+  under: 20          # foam under it: floor's lowest spot stands so far over the arms
+  fall: 0.02
+  sheet: 0.6
+  spout: {lower: [4840, 1851], upper: [4857, 2070]}
+  rim: [60, 77]      # over the arms: at y 2,280 and at y 1,560
+  notch: {x: [4900, 4960], z: 45}
+  collar: {d: 30, z: 77}
+  sump: {box: [4833, 4865, 1831, 1871], floor: 232, foam: [4827, 4871, 1825, 1877, 212]}      # foam round the sump under the tray chosen
+cord:                # trays, section 3: round, 5 thick, under the floor. The lower one starts 29 beside the spout, clear of the sump; chosen
+  d: 5
+  lower: [[4843, 1880], [4843, 2078], [4893, 2078], [4893, 1580], [4985, 1580], [4985, 2150], [4893, 2150], [4893, 2262], [5088, 2262], [5088, 1580], [5178, 1580], [5178, 2262]]
+  upper: [[4843, 2046], [4893, 2046], [4893, 1580], [4985, 1580], [4985, 2125], [4893, 2125], [4893, 2262], [5088, 2262], [5088, 1580], [5178, 1580], [5178, 2262]]
+  thermostat: {at: [5036, 1580], size: [20, 12, 6]}      # place from trays; size chosen
+  cut_out: {at: [5036, 1640], size: [20, 20, 8]}         # 60 °C, reset by hand; chosen. A lid in the foam under it still to be drawn
+  fuse: {at: [5036, 1690], size: [8, 20, 6]}             # about 80 °C; chosen
+  eye: {size: [8, 8, 8], spout: {lower: [4900, 1851], upper: [4900, 2012]}, notch: [4966, 2256], contact: [4980, 2256], under: 5}      # meltwater.md: thermometers at spout and notch, a water contact 5 under the notch; places chosen
+boot: {side: 55, z: [325, 885], pipe: [32, 25], to: 298, sleeve: {d: 36, pipe_to: 322, up_to: 352, slide: 20}, collar: 14, clip_z: [470, 740]}      # trays; middle at the upper spout. sleeve: bare end that slides up by 20, so that the lower tray comes out; collar: of the upper tray, down into the pipe; both chosen
+wall_pipe: {way: [[4833.7, 1851, 250], [4676, 1851, 245], [4612, 1851, 242], [4612, 1672, 236], [4425, 1672, 229], [4425, 1645, 150], [4362, 1636, 112]], d: 32, bore: 25, bend: 18, ring: [38, 4], sleeve: 74.8, cap: 10}      # reports/gate-3/meltwater.md; bend, ring and cap chosen
+dry_trap: {d: 50, x: 4612, y: [1828, 1704]}
+backwater: {d: 50, y: 1672, x: [4590, 4520]}
+tee: {at: [4340, 1635], sink: [4456, 1851, 180, 130, 50], z: [82, 128], d: 56, drain: 48}      # round the sink's drain pipe D3 as kitchen.py draws it: sink: middle of the sink, heights and radius of its bend. The bend ends at z 90, so the branch sits on the bend; the page has 50, 56 leaves 4 of wall
+end_board: {hole: 40, at: [1851, 243.9]}      # in the sink cupboard's end board, y and z
+pipes:               # refrigerant, trays section 4: middle of each pair; both ends for the valves led level, chosen
+  sizes: {gas: 9.52, liquid: 6.35, wall: 0.8, wrap: 9, apart: 14, bend: 30}      # bend chosen: the maker's 100 has no room at hole and door, see the draft's page
+  garden: [[4676, 2020, 2070], [4838, 2020, 2060], [4838, 2249, 2050], [4838, 2249, 1330], [4866, 2312, 1240], [4915, 2312, 1165], [4949, 2312, 1165]]
+  rooms: [[4676, 600, 2100], [4838, 600, 2090], [4838, 640, 2020], [4838, 2179, 1996], [4838, 2179, 665], [4866, 2312, 575], [4915, 2312, 500], [4949, 2312, 500]]
+  valves: {x: [4950, 5180], y: [2280.2, 2345], z: [[400, 570], [1065, 1235]]}
+  coil: {across: 250, middle: [1800, 1780], turns: 2}      # on the wall over the upper unit; place chosen
+  plug: {garden: [1980, 2060, 2030, 2110], rooms: [560, 640, 2060, 2140], conduit: [20, 16], at: {garden: [1993, 2045], rooms: [600, 2128]}, plate: 10, t: 1}      # foam in both wall holes (house_changes.yaml, plan) round the pipes, a tube for wiring's cables, a plate outside, 10 larger on each side, on sealant; chosen
+  clip: {t: 1.2, wide: 20, garden_z: [1900, 1580], rooms_z: [1700, 1400, 1000], rooms_y: [1000, 1400]}      # chosen
+gutter: {y: [680, 1480], x: [4813.1, 4866], back: 16, z: 1962, deep: 14, fall: 0.02, t: 1}      # under the pipes over the rear door, falls to the corner side; back: flange higher on the wall, screwed and sealed; chosen. The door's hole ends at y 1,460
+drip_cap: {y: [1560, 2080], z: 1560, out: 4925, fall: 20, up: 25, t: 1}      # on the wall over the gap behind the units; ends before the corner's angle and the pipes; chosen
+soft: {ahead: 12, lip: 2, back: 10, bead: [6, 4]}      # rubber on the arms' ends (meltwater.md, open point 2) and on the trays' rear edge, which stand at head height; chosen
+not_drawn:
+  - ["Aluminium tape over the cords, glue, metal skin of the foam", "weight in the page's sums"]
+  - ["Electric cables of units and trays outdoors", "from wiring's boxes through the refrigerant pipes' holes; way still open"]
+  - ["Joint between cord and tail, lid under the cut-out", "small parts, to be chosen with the cord"]
+  - ["Welds, sealant, plastic washers", "named on shell's page"]
+  - ["Real shape of units, feet, valves, dry trap, backwater valve", "outlines; products still to be chosen"]

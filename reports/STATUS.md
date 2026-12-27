@@ -236,6 +236,16 @@
 - **Open:** real smoke at the tested device alone passes as the test; one wind meter only; new wires for the sheets (alarm boxes' memory of heat, test switch, handset, first device, outdoor humidity, garden flap); the test card's new step "press the reset, then turn the switch back".
 - **Next:** the open points above, drying without the duct, the garden unit's heat in the simulated house. Still to be copied to the owner's computer.
 
+## Whole house, draft 12 in FreeCAD, STEP and Blender (2026-12-26)
+
+- **Done:** outdoor units on two uprights, both warm trays with one drain through the wall, refrigerant pipes, 6 mm plates in the garden's floor, saddle for the roof leads, places for wiring's boxes, switch, sensors and tank mats. All three programs match on the road and at home, 0 overlaps. Shared numbers revision 27, left alone.
+- **Draft 11's four faults are mended** (hatch catches, flap rod, open strips over the closing sheets, tests). Thirteen faults put in on purpose are all caught.
+- **Read twice by a separate reader:** ten findings, mended; the second look ran after the last change of the drawing. **Worst: both electric boxes stood in the air stream of the leak fans, over the sink.** They moved.
+- **Open, for a decision between climate and wiring:** boxes and switch now stand 36 mm beside the rear door's opening, 105 deep, the upper at the height of a head, 20 beside the nearest leak fan's jet.
+- **Next, climate:** a lock for the studs at the units' feet and the low nut's strength for 1.4 kN; 76 mm of the boot's end without heat; bends of the refrigerant pipes at 30 mm where one maker asks for 100.
+- **Next, shell:** half a pad at the lowest wall bolt, roof leads at x 3,207. **Plumbing:** raise the bend of the sink's drain by about 45, so that the new branch gets a straight piece. **Wiring:** cable tubes of 16 through the wall, the cables' way. **Garden:** `floor_points.py` still says 8 mm.
+- **Files:** `reports/gate-2/house-draft-v12.md` with pictures beside it; the CAD files `th01-house-draft-v12*` lie only in the cad folders on the owner's computer, outside the repository.
+
 ## Whole house, draft 11 in FreeCAD, STEP and Blender (2026-12-26)
 
 - **Done:** mended plumbing, garden flap on its rubber seat, supports of the air exchanger, strips round the upper garden, outdoor tray and alarm box 2 are drawn. All three programs match on the road and at home, 0 overlaps; whole test set passes. Shared numbers revision 24; revision 25 changes no shape.

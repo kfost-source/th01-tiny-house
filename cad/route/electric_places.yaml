@@ -1,0 +1,38 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Places for what wiring's round 8 asks of the drawing (reports/gate-3/wiring-warm-trays.md) and what earlier rounds left open. mm, plan axes. Read by models/electric_places.py. PROVISIONAL.
+# All places and sizes here are ASSUMED, chosen for the drawing; no product is chosen, and an electrician still has to judge all of it.
+plan: gooseneck-7400
+rear_boxes:          # indoors on the rear wall between door and sink: beside the column of air under the leak fans (those start at y 1,612), off the bowl, dry, warm, reached standing, no cable of a service switch outdoors
+  x: [4571, 4675.9]  # lid's side, wall's side
+  y: [1496, 1592]
+  high: 220
+  sheet: 1.2
+  lid: 2
+  halves: {garden: 1540, rooms: 1250}      # low edge z; two closed boxes, 70 of air between them for the cables
+  parts:             # inside, from the box's own low corner: y, z, size x, y, z; two-pole devices 36 wide
+    garden: {5 mA switch of the garden unit: [10, 120, 70, 36, 88], 5 mA switch of the upper tray: [50, 120, 70, 36, 88], relay KYR that picks the lower tray's feed: [10, 22, 65, 36, 80], fuses of the garden half: [50, 22, 60, 36, 80]}
+    rooms: {5 mA switch of the rooms unit: [10, 120, 70, 36, 88], 5 mA switch of the lower tray: [50, 120, 70, 36, 88], fuses of the rooms half: [50, 22, 60, 36, 80]}
+  glands: {d: 20, long: 14, y: [20, 48, 76], x: 4640}      # under each half
+  bridge: {d: 12, y: 76, x: 4600}      # the one short cable from KYR down to the rooms half, in its own two glands
+  kg: {body: 0.25, lid: 0.08, part: 0.06}
+rear_switch:         # opens both feeds with all poles, can be locked; a full wall between its two decks. 70 under the lower box
+  box: [4591, 4675.9, 1496, 1592, 1050, 1180]
+  knob: {d: 52, deep: 22, bar: [12, 60, 14], hole: 7}
+  kg: 0.35
+label: {box: [4675, 4675.9, 1496, 1592, 930, 1030], text: "Trays and units have two feeds. Open the rear switch, lock it, then test."}
+hob_buttons:         # START and END of the hob's request, right of the pan and over the tap; timers and contactors sit in the power bay's block
+  box: [4425, 4545, 2106, 2145.9, 1230, 1330]
+  button: {d: 24, out: 9, x: [4457, 4513]}
+  kg: 0.35
+outdoor_thermostats: {size: [40, 30, 60], under the house: [4560, 700, -199.3], on the door side's wall: [3560, 2283.1, 1250]}      # low corners; two makes, two cables. The second one: shade and distance from lamps still to be checked on the site
+kitchen_frost_sensor: {d: 8, long: 20, at: [4645.3, 2092, 85.1]}      # lowest cold corner of the sink cupboard, on its floor and end board
+tank_mats:           # between tank and foam (30) of both dirty tanks: two mats, a half each; between them two thermostats with cut-out and fuse, and the contact at 2 °C
+  foam: 30
+  rear: {block: treated greywater, box: [3775, 4435, 465, 1723, -298, -148], watts: 60, kg: 0.5}
+  front: {block: waste tank, box: [120, 760, 383, 1763, -388, -148], watts: 80, kg: 0.6}
+  mat: {edge: 45, t: 2, gap: 40}
+  thermostat: {size: [70, 20, 14], x: [100, 300]}      # from the tank's outline
+  contact: {size: [24, 16, 12], x: 450}
+not_drawn:
+  - ["Contactors, timers of the hob's request, 20 A converters, change-over relays", "inside the power bay's block, wiring orders them there"]
+  - ["Cables from the rear boxes to units and trays", "through the refrigerant pipes' two holes, one feed each; way still to be drawn"]
