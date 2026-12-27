@@ -649,6 +649,20 @@ Open from this round:
 
 **Four fresh separate readers (Claude), each on the mends of the one before: 15, 12, 7 and 6 findings.** The worst of each: a resting garden unit behind a broken hob wire still counted for the night limit; the home server's screen sent people to the icy steps while the panel said leave; a forecast typed at the house was left out of the wind line. All 40 are mended, with tests. **The mends of the last six are read by their author only.** After them 1,510 control and server tests pass.
 
+**Fault cases (SIMULATED): 25,960 of 172,703 run on the final program, `36486684`** (what this round touches, every older failure, a random 2% of the rest; the others stand as they were). Counted over demands that the healthy house meets in both rounds:
+
+| | Fail | Silent | Heard but misled |
+|---|---|---|---|
+| Sixth round | 266 | 24 | 94 |
+| **Now** | **263** | **17** | **97** |
+
+The sixth round's own table says 203 because it left out the five cold days, which the round before had failed.
+
+- **7 of the 24 silent cases are gone:** a climate controller that restarts every few seconds while people sleep in the cold; a wind meter that reads 12% low before departure (two); impossible truck loads (three); a forecast gust that reads zero at night, which is heard now and still ends in failure.
+- **3 cases fail anew.** Two by the new 3 °C rule: the only outdoor thermometer reads far too warm beside a mild forecast, and nobody is told that it is 3 °C or colder. The same fault breaks this rule as a further one in 11 cases that failed before. A second outdoor thermometer would close it. The third, a broken fan wire in the empty house at -20 °C (4.8 °C in the room), fails on main's program just the same; its selection had skipped it.
+- **The 17 silent ones left:** smoke sensor 1 dead inside (3), the gust forecast broken, stuck or zero while a storm is announced (4), the drinking tank's level sensor stuck or too high while the hose runs (2), the wind meter at zero before departure (2), truck load stuck (2), a cell thermometer 12% low, the fire board's battery (2) and the tilt switch stuck on "well". Each hides behind one sensor that looks healthy: a second sensor or the monthly test finds it.
+- The healthy house fails the same two demands as before: Minneapolis' coldest day and two days in the strict saver at -10 °C.
+
 Open from this round:
 
 - **A second blackout of 2 to 28 seconds within ten minutes of the first starts pump and heater together.** Longer ones, and the first one, are kept apart. A controller that is up for 20 to 24 seconds and dark for 31 to 40, again and again, holds the water off.
