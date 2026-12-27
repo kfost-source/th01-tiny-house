@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Pressure behind the house valve, the rear dirty tank with the warm trays, places of the new parts.  python water/plumbing/open_points.py   writes open_points.json
+"""Pressure behind the house valve, the rear dirty tank with the warm trays, places of the new parts.  python water/plumbing/plumbing_points.py   writes plumbing_points.json
 Gas law at one temperature, gauge pressures in bar. Water's growth from the usual table. Pipes count as stiff: the careful side for warming."""
 import json, math
 from itertools import combinations, product
@@ -58,10 +58,10 @@ def boxes():
 
 
 def clash(): return [f"{g}: {a} / {b}" for g, o in boxes().items() for (a, p), (b, q) in combinations(o.items(), 2) if all(p[i] < q[i + 1] and q[i] < p[i + 1] for i in (0, 2, 4))]
-def weight(): k = D["kg_open_points"]; return dict(added_kg=round(sum(k.values()), 2), likely_sum_before_kg=5666, limit_kg=5670, could_come_out_kg=round(sum(q["kg"] for q in D["could_come_out"]), 2))
+def weight(): k = D["kg_open_points"]; return dict(added_kg=round(sum(k.values()), 2), likely_sum_before_kg=5668, limit_kg=5670, could_come_out_kg=round(sum(q["kg"] for q in D["could_come_out"]), 2))
 
 
-def main(): r = dict(behind_the_house_valve=house_valve(), hot_without_cold={"hot valves wait for the cold side": hot_without_cold(), "as wired today": hot_without_cold(False)}, rear_tank=rear_tank(), clash=clash(), weight=weight()); (HERE / "open_points.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
+def main(): r = dict(behind_the_house_valve=house_valve(), hot_without_cold={"hot valves wait for the cold side": hot_without_cold(), "as wired today": hot_without_cold(False)}, rear_tank=rear_tank(), clash=clash(), weight=weight()); (HERE / "plumbing_points.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
 
 
 if __name__ == "__main__": print(json.dumps(main(), indent=1))

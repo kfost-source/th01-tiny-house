@@ -250,7 +250,7 @@ corner_drain:                # both front frost valves in the corner of front an
     DV-110: [[99, 64, 187], [99, 64, 178], [108, 88, 155], [108, 88, 110]]
     DV-111: [[62, 89, 187], [62, 89, 178], [92, 100, 160], [92, 100, 110]]
   sensor: [60, 60, 240]      # TS-107, screwed to the metal between the valves
-  plate_mm: 2                # aluminium, 70 high, z 190 to 260, under the pipes: along both walls from their corner, then out to a clamp round each valve body
+  plate_mm: 1.5              # aluminium, 70 high, z 190 to 260, under the pipes: along both walls from their corner, then out to a clamp round each valve body
   plate_z: [190, 260]
   collar: "strip of foam 20 mm behind the sheets round the opening, x 118 to 138 and y 108 to 128, z 130 to 370, floor and top too, glued to walls and sheets. Its floor falls 3 mm to the box. Each pipe passes in a sleeve of 25 mm that falls inward and starts 30 mm ahead of the strip, so water that runs along a pipe ends in the box"
   hood: "outer walls, top and foam in one piece, comes off whole: two knobs pulled off, two captive thumb screws, no tool. Flange of 12 mm on both sheets with a ring of soft rubber 4 mm; shafts through rubber bushes. Then the opening of 103 mm across and 208 high is free for one hand"
@@ -303,17 +303,17 @@ lighter:                     # kg that come OUT of the plumbing, 2026-12-26, aga
   - {what: "drinking tank: floor 5 mm instead of 6, it lies on its tray everywhere", kg: 0.6, label: CALCULATED, why: "none found; walls and lid stay 6"}
   - {what: "drain pipes of basin, sink, small tank and can funnel in thin 1.8 mm pipe", kg: 1.0, label: CALCULATED, why: "pushed joints, only where a hand reaches; the plumber has to accept it. Garden tray, toilet, shower and relief funnel stay heavy"}
   - {what: "flush pump of 2.2 kg instead of 3.6", kg: 1.4, label: SOURCED, why: "Shurflo 2088-474-144, 4.9 lb by its sheet, on at 1.7, off at 3.1 bar, slower: the 8 L tank gives the flush, the pump refills it in about half a minute"}
-  - {what: "capped parts for a later shower loop: second pan outlet and return pipe", kg: 0.45, label: ASSUMED, why: "fitting the loop later means opening the shower's wall; the empty conduit stays"}
+  - {what: "capped parts for a later shower loop: second pan outlet and return pipe", kg: 0.45, label: ASSUMED, why: "fitting the loop later means opening the shower's wall; the empty conduit went out on 2026-12-27"}
 kg_open_points:              # kg that the points of 2026-12-27 add to the shared numbers of revision 27; ASSUMED but the vessel (maker's sheet) and the metal (CALCULATED)
-  {metal from the corner to both valves: 0.20, the same in water bay and sink cupboard: 0.29, second vessel switch and end switch for the hot side: 0.45, collar flange and rubber ring of the box: 0.15, thicker foam in the box: 0.05, tray in the water bay: 0.10, two more leak tapes with four drip rings and lip: 0.15, dry flap of the rooms unit: 0.05, vessel behind the lamp: 0.20, pressure switch flow switch and tee: 0.35, pipe: 0.07, grilles and rails of the linen strip go: -0.10}
+  {metal from the corner to both valves: 0.15, the same in water bay and sink cupboard: 0.22, second vessel switch and end switch for the hot side: 0.45, collar flange and rubber ring of the box: 0.15, thicker foam in the box: 0.05, tray in the water bay: 0.10, two more leak tapes with four drip rings and lip: 0.15, dry flap of the rooms unit: 0.05, vessel behind the lamp: 0.20, pressure switch flow switch and tee: 0.35, pipe: 0.07, vent of the rear tank: 0.20, grilles and rails of the linen strip go: -0.10, empty conduit for a later shower loop goes: -0.15}
 could_come_out:              # kg, none of it taken yet
   - {what: "spare air inlet VB-BH with its tee", kg: 0.15, why: "the sums can do without; kept until the board trial has shown the 0.30 m rule"}
-  - {what: "5 L vessels in place of both 8 L ones", kg: 1.0, why: "5 L are enough by the sums (3.1 bar at the heater); no flow-through one of that size found that names its weight"}
+  - {what: "5 L vessels in place of both 8 L ones, the heater's first", kg: 1.0, why: "5 L are enough by the sums (3.1 bar at the heater); no flow-through one of that size found that names its weight"}
   - {what: "flow switch FS-102", kg: 0.15, why: "then a slow tap pulses about once a minute"}
 rear_tank_relief:            # 2026-12-27: with every pipe shut a sink full of water would press on the lid of the full rear tank from z 717
-  top_z: 350                 # crest of the tank's vent, which is its overflow too: over the trays' notch (285) and the kitchen funnel's danger, far under the sink. Upside-down U in the water bay, then down and out through the floor beside the rooms unit's hole, a hole of 3 mm at its crest so that it stops by itself. Hole and way: PROPOSED, with CAD and frame
+  top_z: 350                 # crest of the tank's vent, which is its overflow too: over the trays' notch (285) and the kitchen funnel's danger, far under the sink. Upside-down U in the water bay, then down and out through the floor beside the rooms unit's hole, a small air inlet valve at its crest that breaks the siphon and keeps the smell in. Hole and way: PROPOSED, with CAD and frame
   bore_mm: 25
-frost_metal:                 # aluminium 2 mm, 70 high, clamped round the valves' bodies
+frost_metal:                 # aluminium 1.5 mm, 70 high, clamped round the valves' bodies
   water_bay: "z 40 to 110: from the outer corner along the sun wall to x 4,540 and out to DV-102; along the rear wall to y 170, out to DV-104 at y 145 and DV-106 at y 165"
   sink_cupboard: "z 385 to 455: on the far wall x 4,337 to 4,407 behind both drops, out to DV-108 and DV-109"
 behind_house_valve:          # 2026-12-27, for the wiring of DEC-069 (lines 905 to 919). XV-102 STAYS AHEAD of the lamp: there its drain, its air inlet and its short dead end are solved. The vessel behind the lamp gives the first water of each tap, so the metres before the lamp stand still in the second before it is lit
@@ -394,5 +394,5 @@ guards:                      # wired, without software, each with its own relay;
   - {id: TS-108, on: "heater", does: "Two probes, one at the lowest water under the element and one at the top; the colder one counts. Under 55 °C for 2 h: hot valves shut, by wire. They open only when BOTH have read 60 °C or more for 60 min without a break (SAF-12). A lost probe counts as cold. Own cut-out at 80 °C, reset by hand"}
 loop_shower:                 # left out of the first version (coordinator, 2026-12-25, provisional); parts from water/parts.yaml on gate1/dark-days
   parts_kg: {"screen and pump": 2.5, "fine filter": 2.0, "two UV lamps": 0.6, "loop heater": 2.5, "dump valve, sensors, pipes": 2.0}
-  now_kg: {"empty conduit": 0.15}      # ASSUMED
+  now_kg: {"empty conduit": 0.0}       # 0.15 until 2026-12-27, taken out for the weight; the loop then needs its cable led in the open
   drinking_l_day: 71         # 200 L last 2.8 days, water study

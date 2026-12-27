@@ -4,7 +4,7 @@ Needs build123d, about 2 minutes. The drawing holds an older state of the same p
 import json, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent; sys.path[:0] = [str(ROOT / "water/plumbing"), str(ROOT / "cad/route")]
-import empties as C, garden_walls as GW, open_points as OP                                         # noqa: E402
+import empties as C, garden_walls as GW, plumbing_points as OP                                         # noqa: E402
 import spec                                                                    # noqa: E402
 from build123d import Align, Box, Cylinder, Plane, Pos, Vector                  # noqa: E402
 from models import house_detail                                 # noqa: E402
