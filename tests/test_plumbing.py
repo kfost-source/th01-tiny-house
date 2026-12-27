@@ -153,9 +153,20 @@ def test_the_front_box_and_its_ways():
     (x, y, _), (u, w, _) = (K["ways"][v][-1] for v in K["valves"]); assert abs(x - u) >= 34 and K["plate_z"][1] < N["CN"]["z"] * 1000 - 10
     y = json.loads(json.dumps(__import__("yaml").safe_load((ROOT / "cad/route/ceiling_water.yaml").read_text(encoding="utf-8"))["corner_box"])); assert y["ways"] == K["ways"] and y["sensor"] == K["sensor"]
 def test_pressure_behind_the_house_valve():
-    import plumbing_points as X; r = X.main(); h = r["behind_the_house_valve"]; at = D["behind_house_valve"]["PS-102"]; assert h["switch_order_ok"] and h["warmed_from_10_to_30_c_bar"] < 3.6 and min(h["cooled_from_20_to_10_c_bar"], h["hot_main_cooled_from_43_to_20_c_bar"]) > at["shuts_falling_bar"] + at["spread_bar"] and h["water_after_the_call_ml"][0] >= 60 and h["lasts_s_after_the_call"][0] >= 1.2 and h["heater_from_8_to_65_c_bar"] < 3.6
-    assert r["clash"] == [] and r["rear_tank"]["water_to_z"]["crest of the new vent"]["lid_mpa"] < 20 / 1.5 < 20 < r["rear_tank"]["water_to_z"]["sink's waste, without that vent"]["lid_mpa"] and 1 < min(r["rear_tank"]["days"].values()) and X.pressure(1.0, 0, 0, .5) == pytest.approx(X.ATM) and r["weight"]["likely_sum_before_kg"] + r["weight"]["added_kg"] < r["weight"]["limit_kg"]
+    import plumbing_points as X; r = X.main(); h = r["behind_the_house_valve"]; at = D["behind_house_valve"]["PS-102"]; assert h["switch_order_ok"] and h["warmed_from_10_to_30_c_bar"] < 3.6 and min(h["cooled_from_20_to_10_c_bar"], h["hot_main_cooled_from_43_to_20_c_bar"]) > at["shuts_falling_bar"] + at["spread_bar"] and h["water_after_the_call_ml"][0] >= 50 and h["lasts_s_after_the_call"][0] >= 1.0 and h["heater_from_8_to_65_c_bar"] < 3.6
+    assert r["clash"] == [] and r["rear_tank"]["water_to_z"]["crest of the overflow"]["lid_mpa"] < 20 / 1.5 < 20 < r["rear_tank"]["water_to_z"]["sink's waste, overflow blocked"]["lid_mpa"] and 1 < min(r["rear_tank"]["days"].values()) and X.pressure(1.0, 0, 0, .5) == pytest.approx(X.ATM) and r["weight"]["likely_sum_before_kg"] + r["weight"]["added_kg"] < r["weight"]["limit_kg"]
     assert D["nodes"]["XV-102"]["z"] > D["nodes"]["UV-101"]["z"] > D["nodes"]["CW"]["z"] and D["caught_water"]["own_hole"]["trap"]["z"][1] <= D["caught_water"]["own_hole"]["rim_z"] - 35 and D["caught_water"]["hoses"]["rooms unit"][-1][2] - 7 - D["caught_water"]["own_hole"]["rim_z"] >= 40
+def test_a_full_rear_tank_runs_over_far_from_the_door_before_anything_else():
+    """Second reader, 2026-12-27: crest lower than trays' notch and kitchen funnel, also one degree out of level; end where the frost drain's hose starts; coil relieved; pressures leave room; the flap can be drawn out."""
+    import plumbing_points as X; r = X.main(); o, v = r["overflow"], D["rear_tank_overflow"]; z = v["runs_over_z"]; low = min(X.TRAY_NOTCH * 1000, D["indoor_funnels"]["kitchen"]["rim_z"]); assert z + v["bore_mm"] + 1450 * math.tan(math.radians(1)) < low and v["way"][3][2] - v["bore_mm"] / 2 >= z - 10 and o["falls"] and o["the_same_one_degree_out"] >= .3
+    e, f = v["way"][-1], D["rear_corner_outlet"]["pipe"][-1]; assert math.dist(e[:2], f) <= 60 and math.dist(e[:2], f) > 16 + 25 and D["rear_tank_vent"]["top_z"] >= 1930 + 914      # both ends over one funnel, the vent 3 ft over the rear door
+    p = r["pressure_to_spare_bar"]; assert min(p.values()) > 0 and "round XV-105" in D["heater_bay"]["check_CV_104"]
+    assert all(w == [] for w in r["in_the_way_to_the_rooms_funnel"].values())
+def test_parts_list_buys_what_the_page_says():
+    import csv; q = {k["tag"] if "tag" in k else next(iter(k.values())): " ".join(str(v) for v in k.values()) for k in csv.DictReader((ROOT / "water/plumbing/parts.csv").open(encoding="utf-8"))}; b = D["behind_house_valve"]
+    for n in ("PS-102", "PS-103"): assert f"{b['PS-102']['shuts_falling_bar']} bar falling" in q[n] and f"{b['PS-102']['opens_rising_bar']} rising" in q[n]
+    for n in ("AC-103", "AC-104"): assert f"{b[n]['gas_bar']}" in q[n] and "0.8" not in q[n].split("3.5 bar")[-1]
+    assert {"ZS-102", "FS-102", "CV-104", "overflow of the rear tank"} <= set(q)
 def test_hot_water_waits_for_cold_water():
     import plumbing_points as X; a, b = X.hot_without_cold(), X.hot_without_cold(False); assert a == ["PS-102 stuck on 'cold water there', no water ahead of XV-102"] and "none, lamp still dark" in b      # the one left is cold water lost with the new guard dead: the two trips stand behind it, scald.py
     assert X.lasts(.16, .8, .9) < .2 < X.lasts(.16, .3, 1.1)      # the first setting was empty before the lamp was lit

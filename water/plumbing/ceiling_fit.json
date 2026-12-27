@@ -1,6 +1,6 @@
 {
  "parts": 1896,
- "new": 110,
+ "new": 118,
  "meant": [
   [
    "cold 1 water bay",
@@ -106,6 +106,76 @@
    "treatment tray",
    "WAT-FRS-2003 water treatment",
    49156
+  ],
+  [
+   "overflow 1",
+   "SHL-FLR-1001 Floor outside skin",
+   965
+  ],
+  [
+   "overflow 1",
+   "SHL-FLR-1002 Floor foam",
+   92488
+  ],
+  [
+   "overflow 1",
+   "SHL-FLR-1003 Floor firm top foam",
+   16085
+  ],
+  [
+   "overflow 1",
+   "SHL-FLR-1004 Floor top skin",
+   2413
+  ],
+  [
+   "overflow 4",
+   "SHL-FLR-1001 Floor outside skin",
+   965
+  ],
+  [
+   "overflow 4",
+   "SHL-FLR-1002 Floor foam",
+   92488
+  ],
+  [
+   "overflow 4",
+   "SHL-FLR-1003 Floor firm top foam",
+   16085
+  ],
+  [
+   "overflow 4",
+   "SHL-FLR-1004 Floor top skin",
+   2413
+  ],
+  [
+   "tank vent 3",
+   "SHL-ROF-1001 Roof outside skin",
+   965
+  ],
+  [
+   "tank vent 3",
+   "SHL-ROF-1002 Roof firm foam",
+   96510
+  ],
+  [
+   "tank vent 3",
+   "SHL-ROF-1003 Roof inside skin",
+   643
+  ],
+  [
+   "tank vent 3",
+   "PWR-SOL-4001 Roof panel 430 W, thin and flexible",
+   2413
+  ],
+  [
+   "tank vent 3",
+   "PWR-SOL-4003 Glass-fibre strip under a roof panel, part of the roof",
+   1541
+  ],
+  [
+   "tank vent 3",
+   "PWR-SOL-4004 Glue line under a roof panel",
+   1725
   ]
  ],
  "among_themselves": [
@@ -263,6 +333,16 @@
    "stairs coil",
    "heater bay vessel",
    176952
+  ],
+  [
+   "overflow 2",
+   "tank vent 1",
+   9542
+  ],
+  [
+   "overflow 3",
+   "tank vent 1",
+   39
   ]
  ],
  "overlaps": []

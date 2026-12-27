@@ -46,7 +46,7 @@ def hot_without_cold(guard=True):
 def rear_tank():
     stop = C.used_litres(D)["rear, kitchen"]; other = D["used_l_day"]["rear, kitchen"]; t = D["used_tanks"]["rear"]; top = t["box"][5] / 1000; ys = [t["box"][2], *t["walls_y"], t["box"][3]]; b = max(y - x for x, y in zip(ys, ys[1:])); r = {"without trays or units": round(stop / other, 1), "trays at their most": round(stop / (other + MELT), 1)}
     for c, (mean, most) in W.UNITS.items(): r[f"{c}, garden unit takes half"] = round(stop / (other + mean / 2), 1); r[f"{c}, frost: trays at their most and the garden unit dries alone"] = round(stop / (other + MELT + mean), 1)
-    return dict(litres_to_the_stop=stop, days=r, room_over_the_stop_l=round(stop / .9 * .1, 1), hours_to_full_after_the_stop={"trays alone": round(stop / .9 * .1 / .7, 1), "trays and sink": round(stop / .9 * .1 / (.7 + other / 24), 1)}, widest_cell_mm=b, water_to_z={n: dict(z_mm=round(1000 * z), lid_mpa=round(.5 * 9810 * (z - top) / 1e6 * (b / t["wall_mm"]) ** 2, 1), push_on_the_capped_funnel_n=round(9810 * z * math.pi / 4 * .042 ** 2, 1)) for n, z in (("trays' notch", TRAY_NOTCH), ("crest of the new vent", D["rear_tank_relief"]["top_z"] / 1000), ("sink's waste, without that vent", .717))},
+    return dict(litres_to_the_stop=stop, days=r, room_over_the_stop_l=round(stop / .9 * .1, 1), hours_to_full_after_the_stop={"trays alone": round(stop / .9 * .1 / .7, 1), "trays and sink": round(stop / .9 * .1 / (.7 + other / 24), 1)}, widest_cell_mm=b, water_to_z={n: dict(z_mm=round(1000 * z), lid_mpa=round(.5 * 9810 * (z - top) / 1e6 * (b / t["wall_mm"]) ** 2, 1), push_on_the_capped_funnel_n=round(9810 * z * math.pi / 4 * .042 ** 2, 1)) for n, z in (("trays' notch", TRAY_NOTCH), ("crest of the overflow", D["rear_tank_overflow"]["runs_over_z"] / 1000), ("sink's waste, overflow blocked", .717))},
         meltwater_warmed_from_1_to_5_c_w=round(MELT * 4 * 4186 / 86400, 1), one_mat_holds_5_c_down_to_c=round(5 - (MATS_W - MELT * 4 * 4186 / 86400) / TANK_W_K))
 
 
@@ -57,11 +57,29 @@ def boxes():
     return {"water bay": o, "heater bay": {"tank 25 L": h["tank_25_l"]["box"], "heater's box": [10, 690, 1642, 2142, 50, 380], "coil": [mx - r, mx + r, my - r, my + r, *c["z"]], "third tread": [238, 500, 1640, 2144, 669, 689], "its front": [473, 488, 1640, 2144, 462, 667], "fourth front": [223, 238, 1640, 2144, 691, 897], "mixer group": [240, 468, 1890, 2085, 385, 665]}}
 
 
+def reach():
+    """Rooms unit's funnel and flap from the front of the water bay: free way for a hand and for the flap itself, drawn forward after a lift of 27 mm. Names what stands in it."""
+    x, y = D["caught_water"]["own_hole"]["at"]; b = {k: v for k, v in boxes()["water bay"].items() if k != "rooms funnel"} | {n: [p[0] - 11, p[0] + 11, p[1] - 11, p[1] + 11, p[2] - 11, p[2] + 11] for n, p in D["places"]["water_bay"].items() if isinstance(p, list)}
+    ways = {"flap and funnel, 50 wide, lifted by 27": [x - 25, x + 25, y - 25, 235, 22, 177], "tube or flat fingers, 70 wide and 38 high, to the rim": [x - 48, x + 22, y, 235, 152, 190]}
+    return {n: [k for k, v in b.items() if all(w[i] < v[i + 1] and v[i] < w[i + 1] for i in (0, 2, 4))] for n, w in ways.items()}
+
+
+def overflow():
+    """Litres a second over the crest, with the water at the trays' notch; same with the house 1 degree out of level between trays and crest."""
+    o = D["rear_tank_overflow"]; a = math.pi / 4 * (o["bore_mm"] / 1000) ** 2; w = [v for v in o["way"]]; m = sum(math.dist(p, q) for p, q in zip(w, w[1:])) / 1000; tilt = math.radians(1) * 1.45; f = lambda h: round(1000 * a * math.sqrt(2 * 9.81 * h / (2.5 + .03 * m / (o["bore_mm"] / 1000))), 2)
+    h = TRAY_NOTCH - o["runs_over_z"] / 1000 - o["bore_mm"] / 1000; ends = w[-1]; door = D["ways_out"]["rear door"]; return dict(metres=round(m, 2), kg=round(m * math.pi * (o["outside_mm"] - 1.8) * 1.8e-3 * .91, 2), litres_a_second_before_the_notch=f(h), the_same_one_degree_out=f(h - tilt), falls=all(p[2] > q[2] for p, q in zip(w[1:], w[2:])), pipe_ends_from_the_door_m=round(math.dist(ends[:2], door[0]) / 1000, 2))
+
+
+def hot_side():
+    """Lowest pressure at PS-102 in a draw of 6 L/min while the pump starts late, and what stays shut in between both hot valves when it warms by 10 K without the check CV-104."""
+    b = D["behind_house_valve"]; s = b["PS-102"]; low = b["pump_bar"][0] - .1; dyn = sum(C.AT8.values()) * (6 / 8) ** 2; return dict(rest_over_opens=round(low - s["opens_rising_bar"] - s["spread_bar"], 2), draw_over_release_if_the_house_valve_loses_0_55=round(low - .55 - dyn - s["shuts_falling_bar"] - s["spread_bar"], 2))
+
+
 def clash(): return [f"{g}: {a} / {b}" for g, o in boxes().items() for (a, p), (b, q) in combinations(o.items(), 2) if all(p[i] < q[i + 1] and q[i] < p[i + 1] for i in (0, 2, 4))]
 def weight(): k = D["kg_open_points"]; return dict(added_kg=round(sum(k.values()), 2), likely_sum_before_kg=5668, limit_kg=5670, could_come_out_kg=round(sum(q["kg"] for q in D["could_come_out"]), 2))
 
 
-def main(): r = dict(behind_the_house_valve=house_valve(), hot_without_cold={"hot valves wait for the cold side": hot_without_cold(), "as wired today": hot_without_cold(False)}, rear_tank=rear_tank(), clash=clash(), weight=weight()); (HERE / "plumbing_points.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
+def main(): r = dict(behind_the_house_valve=house_valve(), hot_without_cold={"hot valves wait for the cold side": hot_without_cold(), "as wired today": hot_without_cold(False)}, rear_tank=rear_tank(), overflow=overflow(), pressure_to_spare_bar=hot_side(), in_the_way_to_the_rooms_funnel=reach(), clash=clash(), weight=weight()); (HERE / "plumbing_points.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
 
 
 if __name__ == "__main__": print(json.dumps(main(), indent=1))
