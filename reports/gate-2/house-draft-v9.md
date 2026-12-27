@@ -1,5 +1,7 @@
 # The whole house on floor plan 5, draft 9 in FreeCAD, STEP and Blender
 
+**Overtaken by [draft 10](house-draft-v10.md).**
+
 **2026-12-26. Design draft for looking at and for finding conflicts. Release comes later. Strength, tightness, safety and legality are all unproven.**
 
 **Result: all three programs match, and for the first time the clash check finds 0 overlaps, on the road and set up at home.** Draft 8 ([its page](house-draft-v8.md), which counts for everything named nowhere here) with three changes: battery guard version 4, door steps version 2, the garden's open points. Stands on main fc810bab, shared numbers revision 20.

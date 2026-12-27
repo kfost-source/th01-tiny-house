@@ -8,9 +8,9 @@ import os
 import yaml
 from spec import HERE, Model
 from build123d import Location
-from models import bath, bed, door_steps, dosing_hold, dosing_machine, fixtures, floor_battery, garden, garden_fittings, garden_pipes, house, kitchen, ladder_parts, living, openings, outside, stairs, trailer
+from models import bath, bed, ceiling_water, door_steps, dosing_hold, dosing_machine, fixtures, floor_battery, garden, garden_fittings, garden_pipes, house, kitchen, ladder_parts, living, openings, outside, stairs, trailer
 TAKES = ("root trays, vines above", "stacked shelves", "low shelves", "garden glass front", "dosing machine", "machine mount bars", "rear guard bar", "garden tanks", "garden tanks 2", "can for rejected batches")
-LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside, door_steps)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
+LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside, door_steps, ceiling_water)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
 BAY = 45                                   # mm from the outside of the power bay to the block of its equipment
 LESS = ("TH01-GRW-LED-3301-A", "TH01-GRW-SUN-3411-A", "TH01-GRW-SUN-3412-A")      # the rack's outline of the lamps, which garden_fittings draws, and its two plain pipes, which garden_pipes draws
 LESS += outside.LESS      # outlines of the wheels and of the garden window's frame
@@ -24,9 +24,13 @@ def changed(plan):
         for n, q in C[part].items():
             if n not in by: raise SystemExit(f"house_changes.yaml: the plan has no {n}")
             by[n].update(keep(q))
+    if lost := set(C.get("closed") or ()) - {q["name"] for q in plan["openings"]}: raise SystemExit(f"house_changes.yaml: the plan has no opening {sorted(lost)}")
+    plan["openings"] = [q for q in plan["openings"] if q["name"] not in (C.get("closed") or ())]
     if lost := set(C.get("gone") or ()) - {q["name"] for q in plan["blocks"]}: raise SystemExit(f"house_changes.yaml: the plan has no {sorted(lost)}")
     plan["blocks"] = [q for q in plan["blocks"] if q["name"] not in (C.get("gone") or ())]
     if again := {q["name"] for q in plan["blocks"]} & {q["name"] for q in C["new"]}: raise SystemExit(f"house_changes.yaml: the plan has {sorted(again)} now")
+    if again := {q["name"] for q in plan["openings"]} & {q["name"] for q in C.get("holes") or ()}: raise SystemExit(f"house_changes.yaml: the plan has {sorted(again)} now")
+    plan["openings"] += [keep(q) for q in C.get("holes") or ()]
     if C.get("deck"): plan["body"]["deck"]["layers"] = keep(C["deck"])
     plan["blocks"] += [keep(q) for q in C["new"]]; return plan
 
@@ -61,8 +65,13 @@ def model(p):
     lead = [q.shape.moved(q.at[0]) for q in more if q.number[5:12] in ("GRW-DOS", "WAT-FRS") and q.number[13:15] == "35"]
     for q in keep:                                   # side wall 1 is a plain block: what goes through it takes its room
         if q.description.startswith("side wall 1"): q.shape = max(house.minus(q.shape, lead).solids(), key=lambda v: v.volume)      # without the cores of the hollow pipes
-    for q in keep:                                   # the drying duct goes through the end of the shelf over the bath
-        if q.description == "shelf over the bath" and (v := fixtures.D.get("drying")): q.shape = max(house.minus(q.shape, [fixtures.rod(v["d"] / 2 + 1, v["to_fan"] - v["from_exchanger"], (v["from_exchanger"], v["y"], v["z"]), "x")]).solids(), key=lambda s: s.volume)
+    if not os.environ.get("TH01_PLAIN"):             # the shelf over the bath and the block of the water treatment give room to the new pipes
+        own = [q.shape.moved(a) for q in more for a in q.at if a is not None and q.number[5:14] in ("WAT-FRS-3", "CLI-HPM-3") and q.number[13:15] == "36"]
+        for q in keep:
+            if (n := q.description) in ("shelf over the bath", "water treatment"): q.shape = max(house.minus(q.shape, ceiling_water.shelf_cuts() if n.startswith("shelf") else own).solids(), key=lambda s: s.volume)
+        for q in more:                               # the shower's two sheets open inside the box of the front corner's frost valves
+            if b_ := ceiling_water.sheet_cuts().get(q.number[9:17]): o = tuple(q.at[0].position); q.shape = house.minus(q.shape, [[v - o[i // 2] for i, v in enumerate(b_)]])
+        b.rules = [r for r in getattr(b, "rules", []) if not (r[0].endswith("HPM-2004-A") and r[1].endswith("STR-2002-A"))]      # the shelf now has an opening round the air exchanger
     under = floor_battery.model(p).parts; frame = trailer.model(p).parts; cuts = [house.bounds(q.shape.moved(a)) for q in more if "Wall plate" in q.description for a in q.at]
     for q in keep:                                   # recess for the ladder plates in the wall
         if q.description.startswith(("Sun-side", "Far-side")): q.shape = house.minus(q.shape, cuts)

@@ -2,6 +2,27 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Garden's slot checked, new way for the outdoor units' meltwater (2026-12-26)
+
+- **The garden's slot is open in house draft 11: 868 cm², 727 of it free past the tilted root tray, 430 are the least.** The gaps of 856 and 538 cm² beside the posts were other openings, always meant to be sealed; CAD's sheets are right. [The page](gate-3/slot-and-meltwater.md). SAF-25 stays unmet.
+- **Meltwater at the rear door: sent back by a second reader, see revision 26 above.** The design was: Both outdoor trays drain into a warmed hose with its mouth 3.0 m from door and steps, 2 m asked. Ice from the mouth can come inside 2 m after about a day; hose forgotten or cable dead means 0.8 m as before. **SAF-22 stays unmet.**
+- **Line 458 fails for the longer cable** (67 W; fuse, and the 24 V supply is at its limit): the cable needs a line of its own.
+- Exchanger's filter door has its room once the shower's curtain rail lifts off; hatch 585; the flap's axles end at x 2,050.
+- Weight: 2.5 kg here, left out since; 0.8 for CAD's sheets, in.
+- A fresh separate reader accepted the slot and stopped the first meltwater design; the mends are read by their author only. **Next:** wiring (own line), CAD (trays, pipe, hose, curtain rail), plumbing and guides (third hose), shared numbers. Still to be copied to Kurt's computer.
+
+## Shared numbers, revision 26: house draft 11 and the battery guard are in (2026-12-26)
+
+- **On paper the house is over its limit: 5,749 kg in the middle, 79 over 5,670.** The likely weights add up to 5,665, 5 under. 9 of 10 draws lie between 5,471 and 6,033; under with 32% odds, through the departure check with 14%. CALCULATED from mostly ASSUMED weights.
+- **In, provisional ([DEC-070](../decisions/DEC-070.md)):** house draft 11, two closing sheets beside the garden's posts (0.8 kg), the slot measured again, the guard's 3 mm sheet after its last simulations. At a slot's edge it holds, just at the edge of the mesh rule.
+- **Sent back: the warmed hose for the outdoor units' meltwater.** A fresh reader's hand sums: at -20 °C its channel freezes, and the hose's mouth is buried in its own ice after 9 to 18 hours. Four more points in [the page](gate-3/slot-and-meltwater.md). **So meltwater still falls 0.8 m from the rear door, 2 m asked: FAILS, SAF-22.** Its 2.5 kg are left out; the mended way will weigh more, and then the sum has no room left.
+- **The same reader on draft 11's mends:** most hold. Back to CAD: the hatch's catches cannot open; the flap's rod passes its axles with 0.1 mm; 8 to 10 mm stay open over the closing sheets; the tests miss five of nine faults put in on purpose.
+- **New test PT-54:** the guard's sheet under a press, hard punches of 30 mm, one rounded, one with an edge, 40 kN at a slot's edge and between two slots. It comes before the guard is built.
+- **Open for wiring:** a line of its own for any heating cable at the outdoor units, off the 24 V bar; line 458 holds 2 A, the cable asked 2.8 to 3.2.
+- **Next:** climate (meltwater), wiring (that line), CAD (draft 12), control program's sixth round.
+- **Next free numbers:** DEC-071, HZ-76, SAF-51, P-72, FM-P34, FM-C37, FM-W37, PT-55.
+- Still to be copied to Kurt's computer.
+
 ## Shared numbers, revision 25: the night's water switch (2026-12-26)
 
 - **On paper the house is over its limit: 5,748 kg in the middle, 78 over 5,670.** The likely weights add up to 5,664, 6 under. 9 of 10 draws lie between 5,471 and 6,032; under with 32% odds, through the departure check with 14%. Hitch as before. CALCULATED from mostly ASSUMED weights.
@@ -10,7 +31,7 @@
 - **Open from that reader, by danger:** a welded contact in line 530 lets the hob come back after that alarm's reset; a stuck relay KHR and a jammed button together can keep both units off without end; a city water inlet without a hose burns 10 W by day.
 - **`NIGHT_SWITCH` stays off, the sleeping ban stands.** Handbook: server and dish off, water at night, checks twice a year.
 - **Next:** wiring (converter's draw at rest, second contact in line 530), plumbing (switches behind XV-102, valve behind the lamp, vessel), control program, parts list (thirteen relays and timers, two switches, six diodes, END button).
-- **Next free numbers:** DEC-070, HZ-76, SAF-51, P-72, FM-P34, FM-C37, FM-W37.
+- **Next free numbers:** see revision 26 above.
 - What was mended after that reader is read by its author only. Still to be copied to Kurt's computer.
 
 ## Wiring: a night on battery, water past the lamp, the hob's button (2026-12-26)
@@ -134,6 +155,28 @@
 - **Read by two fresh separate readers, one after the other; both said "keep it out of main" for the state they saw.** Their 21 points are mended or listed as open. The last corrections (`2454a315`) were read by their author only.
 - **Open:** real smoke at the tested device alone passes as the test; one wind meter only; new wires for the sheets (alarm boxes' memory of heat, test switch, handset, first device, outdoor humidity, garden flap); the test card's new step "press the reset, then turn the switch back".
 - **Next:** the open points above, drying without the duct, the garden unit's heat in the simulated house. Still to be copied to the owner's computer.
+
+## Whole house, draft 11 in FreeCAD, STEP and Blender (2026-12-26)
+
+- **Done:** mended plumbing, garden flap on its rubber seat, supports of the air exchanger, strips round the upper garden, outdoor tray and alarm box 2 are drawn. All three programs match on the road and at home, 0 overlaps; whole test set passes. Shared numbers revision 24; revision 25 changes no shape.
+- **Read by a fresh separate reader:** fifteen findings; draft 10's last mends hold. **Worst: the flap's rod jammed half open from 12 to 38 degrees, and beside both garden posts lay open gaps of 856 and 538 cm².** Both mended in the drawing by the author, with a test over the whole movement; these mends wait for a second reading.
+- **Next, plumbing thread:** the front corner's valve box leaks backward behind the shower's sheets, unseen, and needs a lid, a seal and a tape; the rooms unit's drain needs a trap or flap against cold air.
+- **Next, climate and garden threads:** take over the shorter axles (x 2,050), the closing sheets beside the posts, the wider channel and the hatch; the exchanger's filter door has 116 of 565 mm; the upper outdoor tray is a closed basin.
+- **Next, wiring thread:** places for the hob's buttons, timers and contactors, the 20 A converters, both outdoor thermostats and the kitchen's frost sensor.
+- **From drafts 9 and 10, still open:** handrail 851 of 864 mm, root tray's spout, catch tray, floor tray with leak sensor, fixings of battery and steps, pipes and tanks under the floor, bath door; the battery guard's finer simulations.
+- **Files:** `reports/gate-2/house-draft-v11.md` with pictures beside it; the CAD files `th01-house-draft-v11*` lie only in the cad folders on the owner's computer, outside the repository.
+
+## Whole house, draft 10 in FreeCAD, STEP and Blender (2026-12-26)
+
+- **Done:** battery guard version 5, the garden fan's box in place of the drying duct, drinking water over the aisle, the can under the sink and the lift-out walls in the garden tanks are drawn. All three programs match on the road and at home, 0 overlaps. Shared numbers revision 20.
+- **Guard version 5 is still unproven.** Seven coarse simulations pass; all ten finer ones have NO RESULT, because the solver crashes on meshes of 77,000 nodes and more. **Next, battery thread:** a mesh that is fine only round the stone, under 68,000 nodes, then the runs once more. The follow-ups `light` and `4` wait for that answer. Five meshes in between, run as an extra, pass at the slot's edge and settle at 9.8% of 12 at 50 kN.
+- **Biggest open point, climate thread:** the garden flap leaves about 44 cm² open when shut, and it has to hold back smoke and refrigerant. It needs a stop frame with rubber. The air exchanger still needs something that carries it.
+- **Pipes, tank walls and can are drawn as provisional:** the plumbing branch is being mended.
+- **Plumbing thread:** tees, valves' pipes, traps, strap; the can meets a hinge arm by 2 to 7 mm on its way out.
+- **From draft 9, still open:** handrail 851 mm where US house stairs ask 864 (from memory); the root tray's spout; catch tray 10 mm short; floor tray with leak sensor, before any loop runs; about 2 mm sideways for the folded steps.
+- **Read by a separate reader:** twelve findings, the drawing's own ones mended. The mended places wait for a second reading.
+- **Files:** `reports/gate-2/house-draft-v10.md` with pictures beside it; the CAD files `th01-house-draft-v10*` lie only in the cad folders on the owner's computer, outside the repository. **To resume here:** join main once pull request 112 and the plumbing branch are in, redraw what plumbing changed, second reading of the mended places. **Next:** flap seal, exchanger's support, pipes and tanks under the floor, fixings of battery and steps.
+
 
 ## Garden's drying: the duct comes out (2026-12-26, morning)
 
@@ -267,7 +310,7 @@
 - **One FAILS:** a 30 mm stone at a slot's edge tears the 2.5 mm sheet at 36.8 kN, 40 asked.
 - **Cure, CALCULATED:** top sheet 3 mm, about 43 to 45 kN, +2.3 kg. Guard 41 kg, battery 533, slots 0.0300 m². Eight ways compared.
 - **New tear rule:** strain averaged over a fixed 2.5 mm, limit 12%, so that every mesh gives the same answer.
-- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg5.py`, `guard_mg.yaml`, `lower_frame.yaml`. **Next:** up to 17 runs, a night or more, on the owner's computer, `guard_mg5_run.py`; then CAD draws the 3 mm sheet. Still to be copied there.
+- **Files:** `reports/gate-3/battery-guard.md`, `sim/floor-pack-road/guard_mg5.py`, `guard_mg.yaml`, `lower_frame.yaml`. **Simulated since:** all twelve fine runs of the 3 mm sheet hold 50 kN, 40 asked, with 10.1% of 12 at most. Seven proof runs confirm the mesh. PASS over a slot, between two slots and on a runner; **at a slot's edge it holds just at the edge of our mesh rule** (9.8% of 10, with rounding 8.6 to 10.9), and single peaks still climb. 2.5 mm is out, 40.2 kN and falling. 3 mm stays the provisional choice; the 12% rule is ASSUMED, by the old rule it may FAIL at 38 to 39 kN. **Next: a press test on a real piece, before building.**
 - **Stays from version 4:** four steel feet in the front legs, sleeves of yield 640, packers at fitting for 280 mm over the road, a look at the fire floor after every lift until a real one is measured.
 
 ## Refrigerant leak above the dosing machine (2026-12-25)

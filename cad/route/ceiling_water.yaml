@@ -1,0 +1,62 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Drinking water over the aisle, water from the air and walls in the garden tanks: what the drawing needs and water/plumbing/plumbing.yaml leaves open. mm, plan axes. Read by models/ceiling_water.py.
+# Ways, boxes and heights come from plumbing.yaml (ceiling_way, caught_water, indoor_funnels) and garden_walls.py; reports/gate-3/plumbing-three-points.md counts. Every size here is ASSUMED, chosen for the drawing. Design stage: water, frost and shaking trials to come.
+plan: gooseneck-7400
+blocks:              # last read from floor plan 5; these two are replaced: the kitchen's frost water now stays in the house
+  "kitchen frost pipe under the floor, out": [4515, 4565, 2036, 2271, -280, -200]
+  "kitchen frost pipe under the floor, forward": [4150, 4515, 2221, 2271, -280, -200]
+pipe: {wall: {h: 1.8, t: 1.8}, bend: 8.2}     # walls from memory for plastic pipe of 1/2 and 3/8 in. Tight corners stand for elbows
+foam: {shortest: 60, off_corner: 15}          # straight pieces only, so far from each corner
+sheet: 0.5                                    # plumbing.yaml: aluminium 0.5; steel near the hob is 0.4 there, drawn 0.5, weight for 0.4
+steel_share: 0.8
+steel_from_x: 2875                            # 1.36 m of the long piece and the 0.74 m to the kitchen: the 2.1 m of the page
+# Differences to the page, needed to close the channel: both crossings run on to the wall behind them, so the two corners at x 4,197 to 4,273 are covered; the end pieces also cover the head of each drop
+crossing_y: [4, 2136]
+shelf_side_x: 1139.4                          # outer face of cover and end piece at the shelf over the bath. The hot pipe leaves 0.65 to x 1,140, so the shelf gives 1 mm along the whole end piece as well
+end_under: 10                                 # so far both low end pieces reach under their crossing, so leak water drops into them
+bath_end_rise: 12                             # floor of the end piece at the bath falls so much toward its drop
+lid_from: 2355                                # floor ring of the raised lid, closed against the channel
+gutter_lip: {x: [4397.8, 4412.8], y: 66}      # narrow end of the gutter under the rooms unit's hose, through the cover in the water bay
+collar: {high: 10, t: 1, lap: 8, play: 0.2}                      # of the hole in the worktop
+funnel: {t: 1.5, high: 40, fall: 0.031}
+# Fittings, 2026-12-26: outlines only, no product is chosen. Places inside the page's boxes chosen here
+tee: {wall: 2.5, arm: 14}
+valve: {side: [24, 36, 68], front: [34, 34, 75]}      # frost valve, kitchen and front corner
+kitchen_valves: {DV-108: [4392, 2065], DV-109: [4366, 2065], top: 443}      # beside each other over the funnel; the page has one place for both, 4,380/2,065
+sink_drain: {way: [[4456, 1851, 180], [4340, 1635, 130]], d: 48}      # plumbing.yaml D3 and kitchen.yaml
+lying_trap: {d: 50, y: [2005, 1885]}
+backwater_valve: {d: 50, y: [1865, 1800]}
+splash: {x: 4407.8, t: 1, y: [2046.6, 2083.4], z: [312, 392]}      # between the frost valves and the garden unit's hose; carried by the funnel's ends
+contact: [8, 8, 14]      # level contact, high in its funnel
+corner_box:          # plumbing.yaml corner_drain gives the outer box, outlets, foam and the sensor's place
+  sheet: 1.5
+  opening: {x: [42, 120], y: [42, 110], z: [146, 354]}      # in both sheets of the shower, inside the box's outline: the box is open to the gap behind them
+  ways: {DV-110: [[20, 20, 300], [50, 50, 292], [100, 64, 286], [100, 64, 278]], DV-111: [[20, 20, 335], [50, 50, 325], [62, 92, 316], [62, 92, 308]]}
+  outlets: {DV-110: [[100, 64, 202.9], [100, 64, 192], [108, 88, 165], [108, 88, 110]], DV-111: [[62, 92, 232.9], [62, 92, 215], [92, 100, 185], [92, 100, 110]]}      # led inward, so that both end over the tray's well (from x 76, y 76) and clear of its rim
+  knobs: {DV-110: {z: 240, axis: y}, DV-111: {z: 270, axis: x}, d: 28, out: 16}
+  shield: [70, 124, 72, 110, 100, 129.9]
+  sensor: [60, 60, 340]
+rooms_funnel: {side: 50, high: 35, stub: 24.8, hole: 25}      # rim, place and stub's end from plumbing.yaml caught_water own_hole
+pressure_tank: {at: [4547, 113], d: 206, z: [560, 895], strap_z: [650, 800]}      # AC-101, 206 x 335 SOURCED (water/plumbing/parts.csv, an example); its place in the water bay chosen here
+tapes:               # a small dish under each foot, with the leak tape in it, so that the first water meets it: x, y, z of the dish; chosen here inside plumbing.yaml's three places
+  water bay floor: [4380, 4424, 3, 84, 2.2, 20]
+  sink cupboard, floor behind it: [4340, 4418, 2102, 2142, 2.2, 20]
+  foot of the bath cover: [1124, 1178, 858, 904, 0.2, 18]
+exchanger_tray: {sheet: 0.5, drip: 14, hook: 2}
+carrier:             # reports/gate-3/garden-flap.md: two angles under the four ceiling plates FP-23
+  angles: {x: [[595, 625], [1075, 1105]], y: [225, 885], z: [2410, 2440], t: 3}
+  hangers: {y: [300, 800], wide: 24, t: 3, foot: 22, bush: 4}      # outline of the maker's bracket and flange; the maker's drawing decides
+  bolts: {y: [300, 800], d: 10, head: 4}      # ASSUMED outline of M6 heads, two in each plate side by side
+  hooks_y: [247.6, 855.4]
+  hatch: {box: [555.5, 1140.5, 241, 862], t: 10, play: 0.3, catch: [60, 24, 3], catch_x: [700, 1000]}      # lift-out floor of the shelf under the exchanger, nothing is stored there; thickness ASSUMED. The page has x 557 to 1,137, where the tray of 560 to 1,140 passes only after a shift; four turn catches below, chosen here
+  contact: [730, 750, 492, 508, 2126, 2130]      # water contact in the tray, warning only
+pegs: {side: 10, z: [90, 190, 290], play: 0.5}      # three heights at each edge, one on both sides of the wall; heights chosen
+ears: {wide: 40, t: 5, from_edge: 25}
+linen_strip: {x: [1120.2, 1179.8], t: 15, openings: {wide: 50, long: 140, front_z: 40, top_y: [340, 480]}, grille: {bars: 4, bar: 2, rail: 20, t: 2}}      # two openings of 60 cm2 free, one low in the front, one in the top, each with a grille and a rail 20 ahead that keeps things off: plumbing-three-points.md; sizes chosen here
+not_drawn:
+  - ["Clips, pads in the roof panel, screws", "small parts, weight in plumbing.yaml"]
+  - ["Real shapes of tees, frost valves, dry trap, backwater valve, pressure tank, sensors", "drawn as outlines; parts still to be chosen"]
+  - ["Pipes from the feet to basin tap, kitchen tap, shower and heater, and the pump's side in the water bay", "lengths and heights in plumbing.yaml, without places for CAD; each tee ends in a short stub there"]
+  - ["Linked handle of the two front knobs and its switch", "to be designed"]
+  - ["Hoses outside, laid on arrival", "outside the house"]
+  - ["Grille of 300 cm2 for the bath door", "the door's kind and place are open in the plan"]
