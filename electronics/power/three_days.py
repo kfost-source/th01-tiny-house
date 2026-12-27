@@ -39,6 +39,11 @@ OFF_ANYWAY = "garden lamps, garden climate unit, preheater, battery warmer"
 JANUARY_72H = {"Phoenix": 19, "Atlanta": 23, "Seattle": 24, "Denver": 34, "Minneapolis": 47}      # tables.md, kWh in 72 h
 OLD_BASE = 5.8                                                                                     # tables.md, kWh a day
 
+# Frost: warm trays under the outdoor units (sim/moisture/meltwater.py, thermostat 3 to 6 C, so 4.5 C on average, both and their boot) and mats of both dirty tanks (water/plumbing/freeze.py, thermostat 5 to 8 C, 6.5 on average)
+TRAYS_W_K, TANKS_W_K = 9.4, 4.2                                                                    # W/K, CALCULATED there
+frost = lambda out: ((TRAYS_W_K * (4.5 - out) if out < 3 else 0) / V120 + TANKS_W_K * max(0, 6.5 - out)) * .024      # kWh a day from the battery
+FROST_DAY = {"Denver": -1, "Minneapolis": -9}                                                      # average January day, C, A
+
 usable = lambda age: KWH * HALVES * age * (1 - FLOOR)
 base = lambda i: sum(v[i] / v[2] for v in LOADS.values())
 heat = lambda city: JANUARY_72H[city] / 3 - OLD_BASE
@@ -49,7 +54,7 @@ A_FULL = 1.1 / V120 + base(1) / 24 / 2                                          
 # Bedtime on battery, forecast low +10 to +15 C, half A. Climate's table for 11.8 kWh halves (nights-on-27-kwh.md): 6.3 kWh above EMPTY, its untouched 20% and 110 W of small loads already in it
 CLIMATE_NEED, CLIMATE_SMALL, COLD_AGED, NIGHT_H = 6.3, .110, .72, 14
 FANS_W = 5 + 8 + 6                                                             # bed fan, four mixing fans, transfer fan to the bed: SYS-006 counts a night only with them running
-NIGHT_W = 16 + 18 + 5 + 25.5 + 22 + 60 + 15 + 6 + 11 + 3 + 5 + 3 + FANS_W     # exchanger, gas fans with their converters (16 W at the fans), second fresh-air fan, alarms, controllers, relays (75 in all, 15 of them can hang only on half B), standby, solar at rest, inverter, router, unit waiting, leak sensors, fans. Server and dish (half A) have to be off. The garden fan (20 W) hangs on half B, line 436
+NIGHT_W = 16 + 18 + 5 + 25.5 + 22 + 62 + 15 + 6 + 11 + 3 + 5 + 3 + FANS_W     # exchanger, gas fans with their converters (16 W at the fans), second fresh-air fan, alarms, controllers, relays (75 in all, 15 of them can hang only on half B), standby, solar at rest, inverter, router, unit waiting, leak sensors, fans. Server and dish (half A) have to be off. The garden fan (20 W) hangs on half B, line 436
 BED_NEED = CLIMATE_NEED + (NIGHT_W / 1000 - CLIMATE_SMALL) * NIGHT_H / .92     # worst case: half A carries all that can hang on it
 VALVES_W = 35                                                                  # water valves held open, sheet E9: 10 + 9 + 8 + 8. NOT in NIGHT_W: the night switch shuts them on battery (NLwat), XV-102 opens only while water is wanted (KDW)
 LAMP_W = 28                                                                    # drinking water lamp UV-101, lit only while water is wanted (KDW, line 915). NOT in NIGHT_W: 0.2 h a day
@@ -63,6 +68,7 @@ def table():
     o = [f"Usable from full down to {FLOOR:.0%}: {usable(1):.1f} kWh new, {usable(AGED):.1f} aged, so {usable(1) / 3:.1f} and {usable(AGED) / 3:.1f} a day.", "", "| kWh a day from the battery | Normal, no post | 72-hour step | What the household does |", "| --- | --- | --- | --- |"]
     o += [f"| {n} | {a / e:.2f} | {b / e:.2f} | {t} |" for n, (a, b, e, t) in LOADS.items()] + [f"| **Together, no heating or cooling** | **{base(0):.1f}** | **{base(1):.1f}** | off as well: {OFF_ANYWAY} |", "", "| Average January day | Heating, kWh a day | Together | Hours, new | Hours, aged | Battery needed for 72 h, aged |", "| --- | --- | --- | --- | --- | --- |"]
     o += [f"| {c} | {h:.1f} | {base(1) + h:.1f} | {hours(1, base(1) + h):.0f} | {hours(AGED, base(1) + h):.0f} | {3 * (base(1) + h) / AGED / (1 - FLOOR):.0f} kWh |" for c, h in [("No heating or cooling needed", 0.)] + [(c, heat(c)) for c in JANUARY_72H]]
+    o += ["", "| Average January day, living aboard with the trays warm | Trays and dirty tanks, kWh a day | Together | Hours, new | Hours, aged |", "| --- | --- | --- | --- | --- |"] + [f"| {c}, {t} C | {frost(t):.1f} | {base(1) + heat(c) + frost(t):.1f} | {hours(1, base(1) + heat(c) + frost(t)):.0f} | {hours(AGED, base(1) + heat(c) + frost(t)):.0f} |" for c, t in FROST_DAY.items()]
     o += ["", f"Half A with the room unit flat out: {A_FULL:.2f} kW.", "", "| From this mark to 12% | kWh in one aged half | Hours, flat out | Hours, and a tenth lost to cold |", "| --- | --- | --- | --- |"]
     return "\n".join(o + [f"| {m:.0%} | {above(m):.1f} | {above(m) / A_FULL:.1f} | {above(m, cold=.9) / A_FULL:.1f} |" for m in (.9, .8, .5, .4)] + ["", f"Bedtime at +10 to +15 C: needs {BED_NEED:.1f} kWh above empty with every small load on half A; a cold, aged half at 90% holds {bed_has(.9):.1f}. Bedtime charge that carries it: {mark(BED_NEED):.1%} with water valves and water lamp off for the night; {mark(BED_NEED_LAMP):.1%} with the lamp on, {VALVES_W} W of valves off; {mark(BED_NEED_VALVES):.1%} with the valves open and the lamp off; {mark(BED_NEED_DRAWN):.1%} with both on, as drawn before the night contacts: more than a full battery."]) + "\n"
 

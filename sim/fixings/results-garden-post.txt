@@ -1,0 +1,6 @@
+mesh 45: ring at x 1,700 alone: foam at the pair 0.34 of the allowed half strength (x 1720, y 770, z 124), beside the rail 0.19, skins and plate 0.09
+mesh 45: post's rear bolt alone: foam at the pair 0.32 of the allowed half strength (x 1631, y 814, z 124), beside the rail 0.16, skins and plate 0.09
+mesh 45: both, post's rear bolt pulled, front bolt gone: foam at the pair 0.56 of the allowed half strength (x 1675, y 814, z 124), beside the rail 0.35, skins and plate 0.14
+mesh 45: both, and every other pull on plate 1 at full value: foam at the pair 0.56 of the allowed half strength (x 1675, y 814, z 124), beside the rail 0.82, skins and plate 0.14
+mesh 45: the same, both rings at full value: foam at the pair 0.64 of the allowed half strength (x 1675, y 965, z 124), beside the rail 0.94, skins and plate 0.16
+mesh 45: ring moved to x 1,760, every other pull: foam at the pair 0.51 of the allowed half strength (x 1675, y 965, z 124), beside the rail 0.84, skins and plate 0.13

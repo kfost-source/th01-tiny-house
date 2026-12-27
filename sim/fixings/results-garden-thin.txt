@@ -1,0 +1,8 @@
+8 mm, 31.5 kg: foam near the plates 0.64 at x 1675 y 965, beside the rail 1.03, skins 0.16, plate 0.03; dosing machine's plate: foam 0.31, plate 0.01
+6 mm, 23.6 kg: foam near the plates 0.86 at x 1675 y 814, beside the rail 1.07, skins 0.20, plate 0.04; dosing machine's plate: foam 0.40, plate 0.02
+5 mm, 19.7 kg: foam near the plates 1.04 at x 1675 y 814, beside the rail 1.09, skins 0.22, plate 0.06; dosing machine's plate: foam 0.49, plate 0.03
+4 mm, 15.7 kg: foam near the plates 1.26 at x 1675 y 814, beside the rail 1.12, skins 0.24, plate 0.08; dosing machine's plate: foam 0.61, plate 0.04
+3 mm, 11.8 kg: foam near the plates 1.53 at x 1675 y 814, beside the rail 1.14, skins 0.25, plate 0.11; dosing machine's plate: foam 0.76, plate 0.06
+mesh 45, 8 mm, firm foam beside the rail: plates 1 and 2, 29.4 kg: foam near the plates 0.62 at x 1675 y 778, beside the rail 0.61 at x 2892 y 336 z 18, skins 0.17, plate 0.03; plate 3, 2.1 kg: foam 0.31, plate 0.01
+mesh 45, 6 mm, firm foam beside the rail: plates 1 and 2, 22.0 kg: foam near the plates 0.87 at x 1675 y 778, beside the rail 0.65 at x 2892 y 402 z 126, skins 0.21, plate 0.04; plate 3, 1.6 kg: foam 0.40, plate 0.02
+By hand from garden_floor.run at a mesh of 30 mm, 6 mm plates, no mesh correction: strip of 80 kg/m3 (y 252 to 420): foam at the plates 0.76, strip 0.79 at x 2877 y 408 z 126, XPS beside the rail 0.52. Tried and left: the lighter roof foam of 48 kg/m3 (y 252 to 500, +1.0 kg): 1.01 at x 2877 y 336 z 18; the strip only from x 2,233 on: 0.94.

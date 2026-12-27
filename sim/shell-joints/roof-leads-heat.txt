@@ -1,0 +1,9 @@
+room 21.0 C, 55%: dew point 11.6 C; garden air 16.3
+corner as it is, still corner: coldest inside 17.2 C at 139 from the wall's outside, 124 under the roof's top; 6.8 W for each metre of wall
+corner as it is, behind things in the bay: coldest inside 14.9 C at 139 from the wall's outside, 124 under the roof's top; 6.4 W for each metre of wall
+corner cut round, channel, no box, still corner: coldest inside 17.1 C at 139 from the wall's outside, 124 under the roof's top; 6.8 W for each metre of wall
+corner cut round, channel, no box, behind things in the bay: coldest inside 14.8 C at 139 from the wall's outside, 124 under the roof's top; 6.4 W for each metre of wall
+with the box, 69 deep, still corner: coldest inside 15.9 C at 139 from the wall's outside, 124 under the roof's top; 7.7 W for each metre of wall
+with the box, 69 deep, behind things in the bay: coldest inside 13.1 C at 139 from the wall's outside, 124 under the roof's top; 7.2 W for each metre of wall
+with a box 55 deep, still corner: coldest inside 16.4 C at 139 from the wall's outside, 124 under the roof's top; 7.4 W for each metre of wall
+with a box 55 deep, behind things in the bay: coldest inside 13.8 C at 139 from the wall's outside, 124 under the roof's top; 6.9 W for each metre of wall

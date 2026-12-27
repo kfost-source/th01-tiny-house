@@ -17,7 +17,8 @@
 | A room unit hard, heater held off | 1700 | 2300 | 77% | pass |
 | A if that relay fails | 2390 | 2990 | 109% | over |
 | B no cooking | 1210 | 2110 | 55% | pass |
-| B in frost on a 30 A post | 2210 | 3110 | 100% | pass, cold rating |
+| A in frost, garden unit at rest | 1784 | 2384 | 81% | pass, cold rating |
+| B in frost on a 30 A post | 2396 | 3296 | 109% | pass, cold rating |
 | B cooker socket | 1910 | 2810 | 87% | pass |
 | B cooking | 2110 | 3010 | 96% | pass |
 | B if the pause fails | 3010 | 3910 | 137% | over |
@@ -42,12 +43,12 @@
 | W11F | Each feed of the shared 24 V bar, lines 112 and 139 | 24.2 | 9.0 | 12 AWG | 20 | 15 | 2 | 0.9 | two diodes in a row for each supply, then the fuse with a lamp; one feed carries the whole bar | pass |
 | W12 | Dosing machine, 24 V | 24.2 | 9.8 | 10 AWG | 30 | 15 | 3 | 1.0 | fuse | pass |
 | W13 | Refrigerator, 24 V | 24.2 | 5.0 | 12 AWG | 20 | 10 | 4 | 1.0 | fuse | pass |
-| W14 | Frost heaters, 48 V, one per half (2 off) | 51.2 | 2.1 | 14 AWG | 15 | 10 | 5 | 0.4 | fuse and thermostat | pass |
+| W14 | Frost heaters of the dirty tanks, 48 V, one per half (2 off) | 51.2 | 2.1 | 14 AWG | 15 | 10 | 5 | 0.4 | fuse and thermostat | pass |
 | W15 | Truck charging lead, 12 V | 12.2 | 33.2 | 4 AWG | 85 | 60 | 9 | 4.9 | fuse at the truck battery and at the charger | pass |
 | W16 | Shore inlet to main breaker | 120 | 24.0 | 10 AWG | 30 | 30 | 7.5 | 1.2 | two-pole breaker, surge and miswiring guard, contactor in the red-switch loop | pass |
 | W17 | Shore to each inverter (2 off) | 120 | 24.0 | 10 AWG | 30 | 30 | 1 | 0.2 | breaker | pass |
 | W18 | Inverter to its panel (2 off) | 120 | 20.0 | 10 AWG | 30 | 30 | 1.5 | 0.2 | breaker, then own/other switch that also switches the neutral | pass |
-| W19 | Room mini-split; garden mini-split | 120 | 15.4 | 12 AWG | 20 | 20 | 5 | 0.8 | ground-fault breaker, switch at the machine | pass |
+| W19 | Room mini-split; garden mini-split | 120 | 15.4 | 12 AWG | 20 | 20 | 5 | 0.8 | breaker; in the box at the rear wall 5 mA switches for unit and warm tray, switch at the machine | pass |
 | W20 | Hob | 120 | 15.0 | 12 AWG | 20 | 20 | 2 | 0.3 | ground-fault breaker | pass |
 | W21 | Water heater; exchanger's frost heater | 120 | 8.3 | 14 AWG | 15 | 15 | 4 | 0.6 | ground-fault breaker | pass |
 | W22 | Sockets, rooms and kitchen | 120 | 12.0 | 12 AWG | 20 | 20 | 7 | 0.9 | ground-fault and arc-fault breaker | pass |
@@ -73,7 +74,7 @@
 - hours_a_12_to_5pct: 18.5
 - hours_b_12_to_5pct: 12.8
 - hours_b_with_95w_frost: 5.7
-- power electronics and wiring: 162.7 kg against 116 kg budgeted; this size adds 0 kg of battery and panels
+- power electronics and wiring: 163.2 kg against 116 kg budgeted; this size adds 0 kg of battery and panels
 
 ## Settings and shared limits
 
@@ -109,7 +110,7 @@
 | Four solar controllers (S) | 0 | 6.8 |
 | Truck charger (S) | 5 | 1.8 |
 | Fuses, breakers, buses, solar shutdown | 14 | 15.0 |
-| Relays and contactors of sheets E1 to E9 | 0 | 28.0 |
+| Relays and contactors of sheets E1 to E9 | 0 | 28.5 |
 | Four charge meters with shunts, earth-fault switch | 0 | 2.4 |
 | Two house panels and own/other switches | 5 | 6.0 |
 | Bus and truck cables, from the schedule | 6 | 8.2 |

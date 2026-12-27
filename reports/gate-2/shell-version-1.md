@@ -4,6 +4,8 @@
 
 **In short:** the shell holds the road, also with a softer skin. Things are fixed to aluminium plates glued in **while the panels are made; none can be added later.** The ladder plates pass, two of them without any spare. The house may be slept in only up to a forecast gust of 8 m/s.
 
+**Newer, 2026-12-27:** outdoor units' uprights, garden floor plates of 6 mm with a foam strip, saddle for the roof leads: [shell-rear-units.md](shell-rear-units.md). It wins over the lines below on these parts.
+
 ## Rechecked on 2026-12-25, these values win
 
 House as frozen floor plan 5 (fffbbb7e), battery of 524 kg under the floor, trailer frame version 1 (d4b363aa). SIMULATED, `sim/deck-shell/plan5.py`, 100 mm mesh.
