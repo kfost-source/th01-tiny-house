@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Controls, version 3, seventh round (simulated): a dead cable in a warm tray is said after 45 minutes, cold dirty tanks and their mats are watched, nobody stays aboard at 3 °C or colder until the trays' cold test, a sleeping line of its own in strong wind after it, evening trial of the garden unit, starts one after the other, restarting controllers named, errands held back beside a danger on panel and screens (`reports/gate-1/controls.md`).
 - Warm trays shaped round the uprights of the raised outdoor units, rim that spills away from the door up to 3% of lean, cable in four runs, ways of the refrigerant pipes, loads on the units' feet (`reports/gate-3/tray-fit.md`, `sim/moisture/tray_fit.py`, `sim/rear-units/unit_feet.py`).
 - Shell for the raised outdoor units (`reports/gate-2/shell-rear-units.md`, `sim/rear-units/`): two aluminium uprights in place of four arms on short plates, 5.6 kg; garden floor plates of 6 mm with a strip of stronger foam, 5.8 kg less; garden post with tank ring and saddle for the roof leads checked.
 - New safety rule SAF-51 (HZ-76): a blow from below stays out of the battery, 40 kN ASSUMED, unmet until the press test PT-54. Failure rows FM-W37 (hidden tank leak) and FM-K27 (controller that restarts again and again).
