@@ -2,10 +2,18 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Axle hangers: life on paper without reserve; lighter frame, two floor holes (2026-12-27)
+
+- **The clamp round the axle tube is withdrawn (DEC-074):** on a real tube with round corners tight bolts bend the tube to its yield and lose their pull.
+- **New: plates welded all round the tube by the axle's maker,** weld edges ground and coated, tube wall 9.5 instead of 6.4 mm. Life on paper 0.96 of the limit at the bolts to the rail (hand sum) and 0.79 beside the weld, 1.03 without grinding. **With the code's extra factor for cracks that endanger people both go over, 1.30 and 1.07.** A shaker test of a real hanger and an axle maker's word decide; nobody has been asked.
+- **Weight, for the shared numbers:** hangers and thicker tubes 101 kg, 97 before; 47 kg out of the frame's list, 42 of them for parts that neither drawing nor strength sum has. Likely sum about **5,638 of 5,670** with plumbing's new parts in, 5,682 before.
+- **Heater's drains:** floor hole at house x 65, y 1,690. **Rear tank's vent:** down at x 4,608, y 45, up at x 4,290, y 535; every beam stays whole. Shell checks the floor there, layout the riser beside the way to the rear door.
+- **Files:** `reports/gate-2/axle-hangers.md`, `sim/gooseneck/axle_hanger.*`, `light_parts.*`, `chassis/frame-v1.yaml`. **Next:** CAD draws hangers and holes; shared numbers.
+
 ## Steps at both doors and frame: open points (2026-12-26)
 
 - **Done on paper (DEC-073):** the landing plate has a handrail of its own, 919 mm over the plate, on a steel beam through both holders; both sets ride in the truck. The stair's rail stands 869 mm over the treads' front edges, 864 to 965 asked in US houses. Two people squeezed onto one side of the lowest tread: 2.9 to breaking, 2.5 asked, with aluminium bars glued into the links. Folded steps get 52 mm of room once they lie 25 mm nearer to the low shelves. Battery's cross tubes sit 8 mm lower in the frame's data.
-- **FAILS by hand: long life of the axle hangers with their new clamps, 0.25 of what is asked,** at the notch over the axle tube. Strength holds. A plate model of two cures comes before hanger steel is cut.
+- **Long life of the axle hangers failed by hand here, 0.25 of what is asked;** DEC-074 above replaces them.
 - **Rear guard, 350 kN:** the bar as drawn holds 0.67 of it. Same box in 700 steel with two crush tubes holds it by hand **on one condition: a tube starts to fold at 215 kN or less, a plain one may need 380.** Press test and crash simulation next.
 - **Weight, for the shared numbers:** steps in the house 3.2 kg more, clamps and guard 9.1 more: likely sum about 5,678 of 5,670, **8 over;** on draft 12's 5,668 about 5,680, 10 over. Truck 17.6 more.
 - **Open:** the door leaf's stay, a net below the landing's rail, pull test of the glued links, a second program's look at the landing's rail, everything that needs a real sample. **The rear door stays outside the count of ways out.** A fresh reader found 14 points and, at a second look, seven more; all mended or named, the last seven read by their author only.

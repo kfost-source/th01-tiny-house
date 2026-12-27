@@ -1,4 +1,4 @@
-HAND SUMS by guard_and_clamps.py, CALCULATED from ASSUMED sections. Design stage: crash simulation, plate model and tests come next.
+HAND SUMS by guard_and_clamps.py, CALCULATED from ASSUMED sections. Design stage: press test of a crush tube, then the crash simulation come next.
 
 REAR GUARD. One tube folds at 192 kN on average
   AS DRAWN, steel of 345: bar's middle under 350 kN, kNm against all of it yielding: 26.0 of 17.4, 0.67 times, 1.0 asked   FAILS
@@ -17,32 +17,5 @@ REAR GUARD. One tube folds at 192 kN on average
   one of the four bolts M16, sheared through the thread, kN against breaking, at the peak: 65.3 of 75.4, 1.15 times, 1.0 asked
   rail's web, aluminium of 7.4, behind a bolt, MPa against 2.5 times 262, at the peak: 551.9 of 655.0, 1.19 times, 1.0 asked
 
-CLAMP OF AXLE TUBE TO HANGER, longer legs, grooved shoes, strap below
-  hanger's leg at the notch's root, twist of 7.8 kNm (side 0.5 g and braking 0.4 g): 213.2 of 700.0, 3.28 times, 1.5 asked
-  the same at 1 g for a long life, stress in the rounded corner, one leg alone; limit of the plate at its bolts: 90.2 of 48.0, 0.53 times, 1.0 asked   FAILS
-  the same with the strap sharing it between both legs: 45.1 of 48.0, 1.06 times, 1.0 asked
-  hanger bent across its plate over the notch (shock 3 g): 217.6 of 700.0, 3.22 times, 1.5 asked
-  BOTH TOGETHER at 1 g for a long life, bending across the plate added to the shared twist: 189.2 of 48.0, 0.25 times, 1.0 asked   FAILS
-  strap bent by its studs over the tube's edge: 400.0 of 700.0, 1.75 times, 1.5 asked
-  strap's end of 34 beyond its slot, sheared by half the push: 81.8 of 700.0, 8.56 times, 1.5 asked
-  tube's walls under the top shoe, 34 kN and the studs: 64.2 of 317.0, 4.94 times, 1.5 asked
-  tube's walls under a side shoe, twist: 86.7 of 317.0, 3.66 times, 1.5 asked
-  tube sliding sideways, kN against the studs' grip: 6.9 of 24.0, 3.48 times, 1.5 asked
-  shoes and strap keep the tube from leaning, kNm against the studs' pull over 140: 1.9 of 5.6, 2.96 times, 1.5 asked
-  strap and studs, wheel hanging: kN against the studs' pull: 2.6 of 80.0, 30.77 times, 1.5 asked
-
-FORCES AT THE TUBE'S MIDDLE, kN and kNm
-  one g: up 11.4, side 0.6, along 0.0, twist 0.8, lean 0.6, root 0.6; up 9.0, side 0.7, along 0.0, twist 1.7, lean 0.5, root 0.5
-  shock 3 g: up 34.1, side 1.9, along 0.1, twist 2.5, lean 1.9, root 1.7; up 26.9, side 2.1, along 0.1, twist 5.1, lean 1.6, root 1.4
-  braking 0.8 g: up 8.2, side 0.2, along 11.9, twist 3.5, lean 0.4, root 0.5; up 5.6, side 0.6, along 9.1, twist 4.7, lean 0.2, root 0.3
-  side 0.5 g: up 20.6, side 3.7, along 0.6, twist 3.8, lean 0.8, root 1.0; up 1.9, side 6.9, along 0.8, twist 5.0, lean 1.6, root 1.0
-  side 0.5 g and braking 0.4 g: up 18.8, side 3.3, along 12.4, twist 2.7, lean 0.7, root 0.9; up -2.6, side 3.6, along 2.2, twist 7.8, lean 0.6, root 0.3
-  one wheel 100 mm up: up 18.7, side 0.9, along 0.1, twist 4.1, lean 0.9, root 1.0
-
 KG
   guard: crush tubes, end plates, less the plates they replace: 3.9
-  a hanger's longer legs: 3.7
-  its shoes: 2.5
-  its strap, studs and lugs: 4.7
-  all four clamps with the longer legs: 43.3
-  hangers and clamps together, booked 87: 97.2

@@ -58,7 +58,7 @@ SIMULATED, frame alone and with the shell on stiff and soft joints: lowest on yi
 | Front sleeves | 17 |
 | Arm plates of the guard; up to 8 may be counted already | 17 |
 
-## Rear guard in a crash and axle clamps, hand sums (2026-12-26)
+## Rear guard in a crash, hand sums (2026-12-26)
 
 `sim/gooseneck/guard_and_clamps.py`, results in `guard_and_clamps.txt`. CALCULATED, sections ASSUMED.
 
@@ -75,20 +75,11 @@ SIMULATED, frame alone and with the shell on stiff and soft joints: lowest on yi
 - **Change:** the bar in 700 steel, same outside. Between each rail's end and the bar a crush tube 112 long takes the place of the 12 x 100 plate, with end plates 100 x 100, 20 thick at the rail and 10 at the bar. **3.9 kg more, 5 booked.** The steps' load on it: 2.2 to yield.
 - **The order is what counts: the tube has to fold before the bar bends or a bolt breaks.** So its first fold is pressed in when it is made, and a press has to show 215 kN or less at the start. **Until then the guard holds on paper under that condition only.** The folding force comes from a formula remembered, and speed raises it, perhaps by a fifth (ESTIMATED). The sums stand for the rule's slow test only.
 
-| Clamp of an axle tube, worst of six load cases | Times | Asked |
-| --- | --- | --- |
-| Hanger's leg beside the notch, twist of 7.8 kNm | 3.3 to yield | 1.5 |
-| Hanger bent across its plate | 3.2 to yield | 1.5 |
-| Strap bent by its studs; its end beyond the slot; tube's walls; tube sliding along | 1.75; 8.6; 3.7; 3.5 | 1.5 |
-| **Long life at 1 g: twist and bending across, in the notch's corner** | **0.25** | 1.0 |
-
-- **Idea:** the hanger's plate reaches down on both sides of the tube to z 212. Grooved aluminium shoes sit on top and at both sides, a strap with four M12 studs pulls the tube up from below. It is the same on both faces, so the plate is pulled in its middle, and the axle tube stays free of welds.
-- **The long life fails by hand.** The plate bends across where the notch narrows it. Two cures for the plate model: shoes that let the tube lean a little, or a rib across the notch. **Hanger steel is cut only after that.**
-- **Weight:** hangers with clamps 97 kg, 87 booked (range 70 to 112): 10 more.
+**Axle clamps:** withdrawn on 2026-12-27; the plates are welded round the tube instead, [axle-hangers.md](axle-hangers.md) (DEC-074). The older sums stand in commit 5ec885ba.
 
 ## Open
 
-- **Clamp of axle tube to hanger:** hand sums done, above. Plate model of two cures comes before hanger steel is cut.
+- **Clamp of axle tube to hanger:** replaced by plates welded round the tube, 0.79 of the life limit beside ground welds and 0.96 at the bolts, on paper; shaker test and an axle maker's word next.
 - The guard's crash load: hand sums done, above. Press test of a crush tube first, then the crash simulation.
 - Slack: 1 mm of play in the front sleeves lets the lowest tread sink by about 7 mm; without the shims 2 cm.
 - Rubber skirts, door stay, handrail feet, a load test, and somebody hanging the steps up in the dark.
