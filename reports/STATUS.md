@@ -2,6 +2,18 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Wiring: warm trays, mats at the dirty tanks, the hob after an alarm (2026-12-26)
+
+- **Both warm trays under the outdoor units are drawn;** the lower one is live whenever either climate unit runs, from battery A, B or the post ([DEC-071](../decisions/DEC-071.md), [the page](gate-3/wiring-warm-trays.md)). A wet cable leaves the heating.
+- **Both dirty tanks had no warmer on the sheets; now each has two mats,** one a battery half, and an alarm at 2 °C.
+- **The hob stays off after an alarm with any single stuck contact or relay in its request.** The five wires of the control program's sixth round are drawn.
+- **2.0 kg more (ASSUMED): likely sum 5,669.9 of 5,670, the room is used up; the middle about 5,754, 84 over.** First to come out: the leads of the loose ground panels, about 5 kg.
+- **Bedtime on battery:** 94.4% of 95 needed, 5 W to spare. The converter's draw at rest stands in no public sheet that could be opened; converter and battery box together may lose 32 W.
+- **Frost costs more than thought:** trays and tanks 2.1 kWh a day in Denver, 4.8 in Minneapolis; an aged battery with heating then lasts 25 and 17 h (29 and 21).
+- **Open, by danger:** 26 alarm wires still take both units, the cure weighs about 3 kg (SAF-21, SAF-22 unmet); a loose wire in 502 or 505 brings the hob back within its hour; the cooker socket comes back after a reset; the 5 mA switches at the rear wall need an electrician's yes; backwater valve of the trays' pipe.
+- **Next:** shared numbers (2.0 kg, 94.4%), climate (table, energy), CAD (box, mats), control program (lines 484 to 493), handbook.
+- Two fresh separate readers, 16 points; the mends after the second are read by their author only. Still to be copied to Kurt's computer.
+
 ## Meltwater of the outdoor units: third design, no hose (2026-12-26)
 
 - **Both outdoor units hang about 35 cm higher on the rear wall; two warm trays drain by themselves through the wall into the sink's drain and the rear dirty tank.** Provisional, on paper; by design no meltwater falls outdoors while the trays are warm. [The page](gate-3/meltwater.md) compares six ways.
