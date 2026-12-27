@@ -4,15 +4,15 @@
 
 **Question:** does the house with the 7.4 m gooseneck stay under 12,500 lb (5,670 kg) with everything aboard, and may it leave? (SYS-001, SAF-05)
 
-**Answer: probably not, before something comes out.** With floor plan 5, frame version 1.1, battery, drying without a dryer (DEC-061) and the owner's plan the middle of the draws is **5,750 kg, 80 over the limit;** 9 of 10 draws lie between 5,472 and 6,034. It is **really under the limit with about 32%** odds. The check stops it from 12,250 lb (5,557 kg) shown, because a scale can be wrong, and **it passes the weight part of that check with about 14%.** For 95% about 493 kg are missing.
+**Answer: probably not, before something comes out.** With floor plan 5, frame version 1.1, battery, drying without a dryer (DEC-061) and the owner's plan the middle of the draws is **5,753 kg, 83 over the limit;** 9 of 10 draws lie between 5,474 and 6,036. It is **really under the limit with about 31%** odds. The check stops it from 12,250 lb (5,557 kg) shown, because a scale can be wrong, and **it passes the weight part of that check with about 14%.** For 95% about 496 kg are missing.
 
-**Newest change, 2026-12-27 (revision 27): the outdoor units hang higher, on uprights, over two warm trays. 12.35 kg in, 13.1 out. Likely sum 5,664 kg, 6 under the limit; the middle is 80 over.**
+**Newest change, 2026-12-27 (revision 27): the outdoor units hang higher, on uprights, over two warm trays. 14.65 kg in, 13.1 out. Likely sum 5,666 kg, 4 under the limit; the middle is 83 over.**
 
 | | kg | |
 | --- | --- | --- |
 | Two warm trays, boot, pipe through the wall, on balance with the older tray of 1.2 ([page](../gate-3/tray-fit.md)) | +2.9 | trays CALCULATED, rest ASSUMED |
 | Their wiring, box in two halves, mats' wires and thermostats ([page](../gate-3/wiring-warm-trays.md)) | +3.35 | ASSUMED, 1.0 of it by a fresh reader |
-| Uprights, arms, posts and wall plates ([page](../gate-2/shell-rear-units.md)) | +6.1 | CALCULATED, small parts ASSUMED as the fresh reader counts them; shell's own 5.6 |
+| Mount: uprights, arms, posts, joints and wall plates ([page](../gate-2/shell-rear-units.md)) | +8.4 | CALCULATED line by line, bolts and welds ASSUMED; tubes of 3 mm and larger wall plates are 2 of it |
 | **The four old wall arms,** inside the 10 kg for mounts in the line of ducts and fans | -4.5 | split by judgment, ASSUMED |
 | **Garden floor plates** of 6 and 4 mm with stronger foam in place of 8 mm | -5.6 | CALCULATED, collars and filling counted; shell's own -5.8 |
 | **Anchors of the ground panels:** 11 of about 15 ride in the truck, 8 before ([DEC-072](../../decisions/DEC-072.md)) | -3.0 | room beside them in the loading plan: 111 mm |
@@ -52,14 +52,14 @@ CALCULATED from mostly ASSUMED weights, 200,000 draws. **They move by a few poin
 
 | | Middle | Really under 12,500 lb | Passes 12,250 lb | Missing for 95% |
 | --- | --- | --- | --- | --- |
-| As designed, nothing taken out | 6,019 kg | 2% | under 1% | 764 kg |
-| **The owner's plan** | **5,750** | **32%** | **14%** | **493** |
-| The same, frame 50 kg heavier | 5,800 | 22% | 9% | 544 |
-| The same, frame 100 kg heavier | 5,850 | 14% | 5% | 594 |
-| The same, spare wheel on the house | 5,794 | 23% | 9% | 538 |
-| Owner's plan + wheels, corners, ducts, controls lighter | 5,695 | 44% | 22% | 439 |
-| + body half a metre shorter | 5,597 | 66% | 41% | 341 |
-| Owner's plan, eight ground panels stay at home | 5,630 | 59% | 34% | 373 |
+| As designed, nothing taken out | 6,021 kg | 2% | under 1% | 766 kg |
+| **The owner's plan** | **5,753** | **31%** | **14%** | **496** |
+| The same, frame 50 kg heavier | 5,803 | 22% | 8% | 546 |
+| The same, frame 100 kg heavier | 5,853 | 14% | 5% | 596 |
+| The same, spare wheel on the house | 5,797 | 23% | 9% | 540 |
+| Owner's plan + wheels, corners, ducts, controls lighter | 5,698 | 44% | 21% | 441 |
+| + body half a metre shorter | 5,599 | 66% | 41% | 343 |
+| Owner's plan, eight ground panels stay at home | 5,632 | 59% | 34% | 375 |
 
 - **Not in the odds:** the hitch share, a flooding system for the battery (35 to 45 kg, left out by DEC-055), up to 7 kg of water left in drained tanks.
 - **Fewer than 1 trip in 1,000** would leave while really too heavy. That holds for one weighing with a chance error of 2% in 19 of 20 (ASSUMED). A scale that always reads low, or weighing again until it passes, breaks it.
@@ -105,7 +105,7 @@ The front steps are no longer on this list: with their plate and arms, 74 kg, th
 
 - **Together about 250 kg.** After that nothing comes out without tools, and the mass engineer decides.
 - **Kitchen last,** because taking weight from behind the axles makes the hitch's share larger. By earlier sums from a start of 19.8% the kitchen first adds about a point more than this order. Today's start is higher, see the next line.
-- **The hitch scale must still show 1,070 to 1,225 kg, house level** (provisional; the frame that carries it is still to be proven). **About 21.1% are expected: 1,197 kg at 5,670 kg, the heaviest house allowed to drive, and 1,214 at the middle weight, 11 under the most the scale may show.** Read it to one point of share either way, about 60 kg. The axles are planned at 5,610 mm behind the pin, 20 further forward than drawn. The sway study's own sum gives 1,222 at 5,670. An earlier count said 1,150 to 1,175: a separate reader found belongings, furniture and cables placed too far back in it. Rough, from hand positions, `sim/weight/chosen/balance.py`.
+- **The hitch scale must still show 1,070 to 1,225 kg, house level** (provisional; the frame that carries it is still to be proven). **About 21.1% are expected: 1,196 kg at 5,670 kg, the heaviest house allowed to drive, and 1,214 at the middle weight, 11 under the most the scale may show.** Read it to one point of share either way, about 60 kg. The axles are planned at 5,610 mm behind the pin, 20 further forward than drawn. The sway study's own sum gives 1,222 at 5,670. An earlier count said 1,150 to 1,175: a separate reader found belongings, furniture and cables placed too far back in it. Rough, from hand positions, `sim/weight/chosen/balance.py`.
 - **Weigh near home first.** At a public scale nothing can be left behind.
 - **Never:** fire extinguishers, alarms, escape ladders, eye rinse, first aid, entry steps, house anchors and straps, chocks, the 20 L of drinking water, the water around the roots, the battery, any part that holds the house together.
 - **Not simply into the truck:** it has about 114 kg to spare by a sticker of 4,500 lb, and by the loading plan no room.
@@ -147,9 +147,9 @@ The front steps are no longer on this list: with their plate and arms, 74 kg, th
 - **Small doubt:** the third mushroom box, 10 kg, may have been taken out twice.
 - **The odds are probably a little hopeful.** Almost every round of corrections made the house heavier.
 
-## Why the trailer study says 5,630 and this page 5,750
+## Why the trailer study says 5,630 and this page 5,753
 
-**Both added right; they answer different questions, and for "may it drive" 5,750 is the one to use.**
+**Both added right; they answer different questions, and for "may it drive" 5,753 is the one to use.**
 
 | | kg |
 | --- | --- |
@@ -157,7 +157,7 @@ The front steps are no longer on this list: with their plate and arms, 74 kg, th
 | Same thing here, without the dryer: likely weights, frame at the trailer study's 1,693 | 5,648 |
 | Frame taken at the mean of its range | +15 |
 | All other items: ranges reach further up than down | +86 |
-| **Middle of the draws** | **5,750** |
+| **Middle of the draws** | **5,753** |
 
 - **The two sums agreed within 2 kg by chance** until the new steps came, 39 kg heavier, and 20 kg of belongings went out here. Before the dryer went out this list stood 18 kg higher; single lines differ more, both ways. This one has the garden front at 48.4 instead of 38.9 kg, no patches at the hood (11 less), the rear steps with plate and holders at 63, and the front steps in the truck.
 - **The frame is counted with care twice:** its parts sum to 1,642, the trailer study rounds that up to 1,693, and here it is 1,708. If only the parts count, the middle is about 60 kg lower, just at the limit.

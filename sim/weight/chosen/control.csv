@@ -57,7 +57,7 @@ floor covering,interior,21,23,26,"SOURCED 2.9 kg/m2, area ASSUMED",choose the fl
 fridge,interior,17,18,20,"the smaller fridge of the power savings, told by the coordinator","maker's sheet, order it"
 wool curtain and felt,interior,2,3,5,"interior thread, reports/gate-2/cabinets.md on its branch (912f96b)",choose the cloth
 stronger plates on the frame for the front steps,trailer,4.5,5.7,7.5,"plate on the rail 2.3, thicker base plates 3.4, CALCULATED (DEC-062); newer than the chassis line above",goes into the frame's own list with its next version
-"uprights, arms, posts and wall plates of the outdoor units",shell,5.3,6.1,7.6,"CALCULATED from sizes, small parts 1.35 as the fresh reader counts them, longer posts 0.15, larger top plates 0.1 (reports/gate-2/shell-rear-units.md, reports/gate-3/tray-fit.md); range ASSUMED","draw them, weigh the first set"
+"uprights, arms, posts and wall plates of the outdoor units",shell,7.5,8.4,10.0,"CALCULATED from sizes line by line, tubes of 3 mm, posts through the arms, larger wall plates for the storm; bolts, joints and welds ASSUMED (reports/gate-2/shell-rear-units.md); range ASSUMED","draw them, weigh the first set"
 "eye rinse, empty",safety,1,1.6,3,"gate4/buying-order, one reader",choose it
 catch tray under the eye rinse,garden,0.5,1.0,2.0,"about 1, ASSUMED (reports/gate-3/garden-open-points.md); how bag and tray are held is open and in no list",draw tray and holder
 reflecting mats for the garden glass,climate,0.8,1.3,2,ASSUMED,buy them

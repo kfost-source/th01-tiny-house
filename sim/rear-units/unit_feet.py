@@ -7,7 +7,7 @@ import unit_arms as A
 
 def feet(s, best=None):
     best = {} if best is None else best
-    for kind, L in (("road", A.CASES.items()), ("storm", [(w, w) for w in ("away", "against", "to the door side", "to the sun side")])):
+    for kind, L in (("road", A.CASES.items()), ("storm", [(w, w) for w in A.WINDS])):
         for n, v in L:
             for side in (1, -1) if kind == "road" else (1,):
                 A.push(s, "road" if kind == "road" else "wind", v, side); u = s.solve(None)[0]

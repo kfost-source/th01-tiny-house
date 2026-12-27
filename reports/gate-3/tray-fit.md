@@ -138,7 +138,7 @@ A plane model of the sheet (5 mm grid, sheet alloy with 160 W/mK, ASSUMED) with 
 
 ## 6. For CAD, the final list for draft 12
 
-**From shell:** uprights, arms, struts, stubs, wall plates as in its page, **with the top bolt under the strut** (about z 750, being mended there; the reader's own sum with 770: 0.84 kN on the road, 0.95 in the storm; the wall's foam has to be run again).
+**From shell:** uprights, arms, struts, stubs, wall plates as in its page, **with the top bolt under the strut** (**now z 760**, done there; that page also wins on the posts' bolts, M8 across instead of from below, and on the foot's load, 1.4 kN down; the reader's own sum with 770: 0.84 kN on the road, 0.95 in the storm; the wall's foam has to be run again).
 
 **Posts, proposed here for shell to accept:**
 

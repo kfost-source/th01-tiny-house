@@ -3,7 +3,7 @@
 Axes: x out from the wall's outer face, y from the sun side, z from the house floor, mm. N, MPa.   Run: python sim/rear-units/unit_arms.py"""
 import numpy as np
 
-G = 9.81; UNIT, TRAY = 26.0, 3.0                # kg: unit 24.8 (SOURCED, an example type) with cap and valves; tray with cable, foam, post collars and 1 L left in it (ASSUMED)
+G = 9.81; UNIT, TRAY, MOUNT = 26.0, 3.0, 2.0                # kg: unit 24.8 (SOURCED, an example type) with cap and valves; tray with cable, foam, post collars and 1 L left in it (ASSUMED); arms, stubs, posts and foot joints of one unit
 FACE = 4815.2                                   # the wall's outer face with its angle, house x
 FEET_X, FEET_Y = (134., 344.), (1671., 2169.)   # posts under the unit's feet, from cad/route/models/outside.py
 CG = (239., 1920., 250.)                        # unit's middle; upright over the feet. 60 mm sideways for the compressor below (ASSUMED)
@@ -12,6 +12,8 @@ ARM_TOP = (240., 905.); POST = 100.
 Q45 = .5 * 1.25 * 45 ** 2                       # Pa
 CF, UP = 1.9, 1.5                               # on the unit's faces and its lid, ASSUMED at the level the US code gives for small things on a roof
 BOX = (270., 720., 495.)
+WINDS = [a + b for a in ("away", "against", "to the door side", "to the sun side") for b in ("", ", no lift")]          # the lift helps the top bolts when the wind pulls the unit off the wall: with and without
+TRAYS = (326., 720., 77.)                       # the tray stands in the wind too
 AL, ST = 69000., 200000.
 CASES = {f"{a:+.2g} {b:+.2g} {c:+.2g} g": (a, b, c) for a, b, c in [(0, 0, -4), (0, 0, 2), (-.8, 0, -1), (.5, 0, -1), (0, .5, -1), (0, -.5, -1)] + [(a, b, c) for a in (-.48, .3) for b in (.3, -.3) for c in (-2.8, .8)]}     # g toward the rear, the door wall, up: the list of sim/interfaces/fixing_points.py
 
@@ -29,11 +31,12 @@ class Frame:
     def node(s, *p): s.at.append(np.array(p, float)); return len(s.at) - 1
     def bar(s, name, i, j, q): s.bars.append((name, i, j, q))
     def solve(s, open_bolt=None):
-        n = 6 * len(s.at); K = np.zeros((n, n)); F = np.zeros(n); el = []
+        n = 6 * len(s.at); K = np.zeros((n, n)); F = np.zeros(n); el = []; s.foot = []          # foot: what each post hands to its arm at the arm's middle, force and moment, x y z
         for name, i, j, q in s.bars:
             d = s.at[j] - s.at[i]; L = np.linalg.norm(d); ex = d / L; up = np.array([0, 0, 1.]) if abs(ex[2]) < .9 else np.array([1., 0, 0]); ey = np.cross(up, ex); ey /= np.linalg.norm(ey); T = np.kron(np.eye(4), np.array([ex, ey, np.cross(ex, ey)])); k = np.zeros((12, 12)); g = q["E"] / 2.6
             for a, v in ((0, q["E"] * q["A"] / L), (3, g * q["J"] / L)): k[a, a] = k[a + 6, a + 6] = v; k[a, a + 6] = k[a + 6, a] = -v
             for w, r, I, m in ((1, 5, q["Iz"], 1), (2, 4, q["Iy"], -1)): e = q["E"] * I / L ** 3; ix = [w, r, w + 6, r + 6]; k[np.ix_(ix, ix)] += e * np.array([[12, 6 * L * m, -12, 6 * L * m], [6 * L * m, 4 * L * L, -6 * L * m, 2 * L * L], [-12, -6 * L * m, 12, -6 * L * m], [6 * L * m, 2 * L * L, -6 * L * m, 4 * L * L]])
+            if q.get("hinge"): r = [10, 11]; k = k - k[:, r] @ np.linalg.solve(k[np.ix_(r, r)], k[r])          # free to tilt at the far end
             ix = [*range(6 * i, 6 * i + 6), *range(6 * j, 6 * j + 6)]; K[np.ix_(ix, ix)] += T.T @ k @ T; el.append((name, ix, k, T, q))
         for b, (i, kk) in enumerate(s.k):
             if b != open_bolt:
@@ -42,13 +45,14 @@ class Frame:
         u = np.linalg.solve(K, F); out = {}
         for name, ix, k, T, q in el:
             f = k @ T @ u[ix]; v = max(abs(f[o]) / q["A"] + abs(f[o + 4]) * q["h"] / 2 / q["Iy"] + abs(f[o + 5]) * q["b"] / 2 / q["Iz"] for o in (0, 6)); out[name] = max(out.get(name, 0), v)
-            if name == "post": out["post pulls, N"] = max(out.get("post pulls, N", 0), f[6])
+            if name == "post": out["post pulls, N"] = max(out.get("post pulls, N", 0), f[6]); s.foot.append(-(T.T @ f)[:6])
         bolts = [np.zeros(3) if b == open_bolt else np.array([kk[a] * u[6 * i + a] for a in range(3)]) for b, (i, kk) in enumerate(s.k)]          # what the bolt does to the wall: x out of it, y, z along it
         return u, out, bolts
 
 
-def build(y=(1671., 2125.), bolts=(100., 380., 660., 905.), arm=tube(40, 40, 2), upright=tube(40, 40, 2), post=rod(10), haunch=95., bolt_k=(830., 5000., 5000.), units=(0, 1), alone=False, lost=None):
-    """Two uprights on the wall, four arms on them. alone: each arm on its own back plate instead, with two bolts at the heights of "bolts" below its upper face."""
+def build(y=(1671., 2125.), bolts=(100., 380., 660., 905.), arm=tube(40, 40, 2), upright=tube(40, 40, 2), post=rod(10), haunch=95., bolt_k=(830., 5000., 5000.), units=(0, 1), alone=False, lost=None, hinged=False):
+    """Two uprights on the wall, four arms on them. alone: each arm on its own back plate instead, with two bolts at the heights of "bolts" below its upper face. hinged: the unit's rubber lets every post tilt at its top."""
+    post = dict(post, hinge=hinged)
     s = Frame(); s.unit = []; s.bolt_at = []; mid = 20.
     for iy, yy in enumerate(y):
         zs = sorted({*bolts, *[ARM_TOP[u] - 20 for u in units], *[ARM_TOP[u] - 20 - haunch for u in units]}) if not alone else []; ids = {z: s.node(mid, yy, z) for z in zs}
@@ -78,16 +82,16 @@ def push(s, kind, value, side=1):
     """road: g along x, y, z with 1.5; wind: which way it blows, 45 m/s, its force once, gravity beside it."""
     s.f = []
     for u, c in s.cg.items():
-        if kind == "road": v = 1.5 * G * np.array([value[0], value[1], value[2]]); F, T = v * UNIT, v * TRAY
+        if kind == "road": v = 1.5 * G * np.array([value[0], value[1], value[2]]); F, T = v * UNIT, v * (TRAY + MOUNT)
         else:
-            L, W, H = BOX; F = {"away": (CF * W * H, 0, UP * L * W), "against": (-CF * W * H, 0, UP * L * W), "to the door side": (0, CF * L * H, UP * L * W), "to the sun side": (0, -CF * L * H, UP * L * W)}[value]; F = np.array(F) * 1e-6 * Q45 + np.array([0, 0, -UNIT * G]); T = np.array([0, 0, -TRAY * G])
+            where, lift = value.split(",")[0], 0 if "no lift" in value else UP; blow = lambda L, W, H: np.array({"away": (CF * W * H, 0, 0), "against": (-CF * W * H, 0, 0), "to the door side": (0, CF * L * H, 0), "to the sun side": (0, -CF * L * H, 0)}[where]) * 1e-6 * Q45; F = blow(*BOX) + np.array([0, 0, lift * BOX[0] * BOX[1] * 1e-6 * Q45 - UNIT * G]); T = blow(*TRAYS) + np.array([0, 0, -(TRAY + MOUNT) * G])
         r = np.array([0, side * OFF, 0]) if kind == "road" else np.array([0, 0, 0]); s.f.append((c, np.concatenate([F, np.cross(r, F)])))
         d = np.array([0, 0, -POST - CG[2]]); s.f.append((c, np.concatenate([T, np.cross(d, T)])))          # the tray stands on the arms; carried here through the posts, a little too hard on them
 
 
 def worst(s, name="", bolts_too=True):
     top, pull, slide, rows = {}, (0,), (0,), {}
-    for kind, L in (("road", CASES.values()), ("wind", ("away", "against", "to the door side", "to the sun side"))):
+    for kind, L in (("road", CASES.values()), ("wind", WINDS)):
         for v in L:
             for side in (1, -1) if kind == "road" else (1,):
                 push(s, kind, v, side)
@@ -103,13 +107,13 @@ def worst(s, name="", bolts_too=True):
     return rows
 
 
-CHOSEN = dict(bolts=(60., 480., 842.), post=pipe(20, 2))
+CHOSEN = dict(bolts=(60., 480., 760.), post=pipe(20, 2), arm=tube(40, 40, 3), upright=tube(40, 40, 3))
 
 
 def cases(s):
     """Every load on the wall's bolts, for wall.py: [(name, open bolt, [force on the wall at each bolt])]."""
     out = []
-    for kind, L in (("road", CASES.items()), ("wind", [(w, w) for w in ("away", "against", "to the door side", "to the sun side")])):
+    for kind, L in (("road", CASES.items()), ("wind", [(w, w) for w in WINDS])):
         for n, v in L:
             for side in (1, -1) if kind == "road" else (1,):
                 push(s, kind, v, side)
@@ -121,4 +125,10 @@ if __name__ == "__main__":
     worst(build(alone=True, bolts=(20., 80.), haunch=0, y=FEET_Y, arm=dict(tube(30, 40, 3), E=ST), upright=dict(tube(30, 10, 2), E=ST), post=rod(10)), "As CAD draws it, now with posts of 100: four steel arms, each on a plate 100 high, two bolts 60 apart")
     worst(build(alone=True, bolts=(20., 180.), haunch=0, y=FEET_Y, arm=tube(40, 40, 2), upright=tube(40, 40, 2), post=pipe(20, 2)), "Four aluminium arms, each on a plate 200 high, two bolts 160 apart")
     for l in ((1, 0, 0), (1, 0, 1), (1, 1, 0), (1, 1, 1)): worst(build(**CHOSEN, lost=l), f"Chosen, the upper unit's post at the {('door', 'corner')[l[1]]} side, {('near the wall', 'outside')[l[2]]}, open, all wall bolts in place", False)
-    for q in (dict(CHOSEN), dict(CHOSEN, bolts=(60., 320., 580., 842.)), dict(CHOSEN, bolts=(60., 842.)), dict(CHOSEN, arm=tube(40, 30, 2), upright=tube(40, 30, 2))): worst(build(**q), f"Two aluminium uprights, bolts at z {q['bolts']}" + (", tubes 40 x 30 x 2" if "arm" in q else ", tubes 40 x 40 x 2"))
+    for l in (None, (1, 0, 0), (1, 0, 1), (1, 1, 0), (1, 1, 1)): worst(build(**CHOSEN, lost=l, hinged=True), f"Chosen, soft rubber: every post free to tilt at its top, post open: {l}", l is None)
+    thin = dict(CHOSEN, arm=tube(40, 40, 2), upright=tube(40, 40, 2))
+    for name, q in (("Chosen: two uprights, bolts at z 60, 480, 760, tubes 40 x 40 x 3", CHOSEN), ("The same with tubes 40 x 40 x 2", thin), ("Tubes of 2, four bolts each, z 60, 320, 540, 760", dict(thin, bolts=(60., 320., 540., 760.))), ("Tubes of 2, two bolts each, z 60, 760", dict(thin, bolts=(60., 760.)))): worst(build(**q), name)
+    print("\nStress for each 1 g up or down, without the 1.5, for the welds' long life, MPa:")
+    for name, q in (("tubes of 3", CHOSEN), ("tubes of 2", thin)):
+        for soft in (False, True):
+            s = build(**q, hinged=soft); push(s, "road", (0, 0, -1)); print(f"  {name}, soft rubber {soft}: " + "; ".join(f"wall bolt open {o}: " + ", ".join(f"{k} {v / 1.5:.1f}" for k, v in s.solve(o)[1].items() if k in ("arm", "upright", "haunch")) for o in (None, 0, 2)))

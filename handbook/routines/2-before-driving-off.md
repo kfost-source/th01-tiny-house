@@ -9,7 +9,7 @@
 **The day before**
 
 - [ ] **Both waste tanks empty.** Left after draining, at most: 3 L (3 qt) in front, 2 L (2 qt) at the rear, 4 L (1 gal) in the drinking tank.* <!-- SAF-05, guides -->
-- [ ] Belongings into [the truck](8-packing-the-truck.md): 265 lb (120 kg). The rest by the loading plan at the door.*† **Anchors, prop, ladders and drinking water stay until everybody is out on the day.** <!-- SAF-38, SAF-17, SAF-40, M-47, guides -->
+- [ ] Belongings into [the truck](8-packing-the-truck.md): 265 lb (120 kg). The rest by the loading plan.*† **Anchors, prop, ladders and drinking water stay until everybody is out on the day.** <!-- SAF-38, SAF-17, SAF-40, M-47, guides -->
 
 **Inside**
 
@@ -24,11 +24,11 @@
 
 - [ ] Drinking water: 12 L (3 gal) sealed, soft pouches, on the heated cab's floor.*† <!-- M-42, guides -->
 - [ ] Ground panels still out? **Dry only: switch off, unplug.** Wet: hands off.† <!-- SAF-09, M-43 -->
-- [ ] Shore lead, hoses, screens off or in. Everybody out for good: [packing part 1](8-packing-the-truck.md). **All before the truck backs under.** <!-- SAF-05 -->
+- [ ] Shore lead, hoses, screens off or in. Everybody out: [packing part 1](8-packing-the-truck.md). **All before the truck backs under.** <!-- SAF-05 -->
 - [ ] **Red switch off, then both doors' steps, plates, holders, arms off,** strapped down. Last person's way out: still to be settled.* <!-- SAF-05, SAF-40 -->
 - [ ] All of [Hitching](7-hitching.md).* Anchors stay, caps on. <!-- SAF-05, SAF-17, SAF-27 -->
 - [ ] **Both battery gas pipes (planned) folded, caught, each looked at:** raised, 16 ft (5 m) high.* <!-- SAF-01, SAF-05 -->
-- [ ] Tyre pressure. Wheel nuts by torque wrench. <!-- SAF-31 -->
+- [ ] Tyre pressure. Wheel nuts by torque wrench. Outdoor units' frame: welds whole, all cross bolts in.* <!-- SAF-31, SAF-08, shell -->
 - [ ] **Last: chocks back in, start the battery: [page 18](18-starting-the-battery.md).*** <!-- electrical, SAF-27 -->
 
 **Weigh, and write it down**
@@ -43,7 +43,7 @@
 - [ ] Nobody inside, no animal. Every window's light: fully shut, red flaps down.* Pump lamps in the cab lit? <!-- SAF-28, SAF-27, windows -->
 - [ ] **55 mph (88 km/h) at most. Bends, ramps: 10 mph under the yellow sign; none: at least 10 under the legal limit; 40 mph (64 km/h) at most. Street corner 10 mph (16 km/h). Wind: slower, card 10. Wet road: 35 mph (56 km/h), 30 mph (48 km/h) in every bend.*** <!-- SAF-03, SAF-30, guides -->
 - [ ] **Wind: the table on [card 10](../cards/10-sway-or-burst-tyre.md),** forecast and measured, now and hourly.*† <!-- SAF-30, M-45, sway -->
-- [ ] **Something in the road: brake, hold your lane:** it tips without warning.* <!-- SAF-30, guides -->
+- [ ] **Something in the road: brake, hold your lane.*** <!-- SAF-30, guides -->
 - [ ] **Anti-lock lamp on: brake gently,** stop. <!-- SAF-04, NO RULE -->
 - [ ] After 50 miles: wheel nuts again. <!-- SAF-31 -->
 
