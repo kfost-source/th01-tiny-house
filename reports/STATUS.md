@@ -2,6 +2,23 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Axle hangers: life on paper without reserve; lighter frame, two floor holes (2026-12-27)
+
+- **The clamp round the axle tube is withdrawn (DEC-074):** on a real tube with round corners tight bolts bend the tube to its yield and lose their pull.
+- **New: plates welded all round the tube by the axle's maker,** weld edges ground and coated, tube wall 9.5 instead of 6.4 mm. Life on paper 0.96 of the limit at the bolts to the rail (hand sum) and 0.79 beside the weld, 1.03 without grinding. **With the code's extra factor for cracks that endanger people both go over, 1.30 and 1.07.** A shaker test of a real hanger and an axle maker's word decide; nobody has been asked.
+- **Weight, for the shared numbers:** hangers and thicker tubes 101 kg, 97 before; 47 kg out of the frame's list, 42 of them for parts that neither drawing nor strength sum has. Likely sum about **5,638 of 5,670** with plumbing's new parts in, 5,682 before.
+- **Heater's drains:** floor hole at house x 65, y 1,690. **Rear tank's vent:** down at x 4,608, y 45, up at x 4,290, y 535; every beam stays whole. Shell checks the floor there, layout the riser beside the way to the rear door.
+- **Files:** `reports/gate-2/axle-hangers.md`, `sim/gooseneck/axle_hanger.*`, `light_parts.*`, `chassis/frame-v1.yaml`. **Next:** CAD draws hangers and holes; shared numbers.
+
+## Steps at both doors and frame: open points (2026-12-26)
+
+- **Done on paper (DEC-073):** the landing plate has a handrail of its own, 919 mm over the plate, on a steel beam through both holders; both sets ride in the truck. The stair's rail stands 869 mm over the treads' front edges, 864 to 965 asked in US houses. Two people squeezed onto one side of the lowest tread: 2.9 to breaking, 2.5 asked, with aluminium bars glued into the links. Folded steps get 52 mm of room once they lie 25 mm nearer to the low shelves. Battery's cross tubes sit 8 mm lower in the frame's data.
+- **Long life of the axle hangers failed by hand here, 0.25 of what is asked;** DEC-074 above replaces them.
+- **Rear guard, 350 kN:** the bar as drawn holds 0.67 of it. Same box in 700 steel with two crush tubes holds it by hand **on one condition: a tube starts to fold at 215 kN or less, a plain one may need 380.** Press test and crash simulation next.
+- **Weight, for the shared numbers:** steps in the house 3.2 kg more, clamps and guard 9.1 more: likely sum about 5,678 of 5,670, **8 over;** on draft 12's 5,668 about 5,680, 10 over. Truck 17.6 more.
+- **Open:** the door leaf's stay, a net below the landing's rail, pull test of the glued links, a second program's look at the landing's rail, everything that needs a real sample. **The rear door stays outside the count of ways out.** A fresh reader found 14 points and, at a second look, seven more; all mended or named, the last seven read by their author only.
+- **Files:** `reports/gate-2/door-steps.md`, `reports/gate-2/frame-v1-1.md`, `sim/door-steps/`, `sim/gooseneck/guard_and_clamps.*`, `chassis/frame-v1.yaml`. **Next:** CAD, shared numbers, owner's guides.
+
 ## Climate after house draft 12, second state: joints, drain, garden's tank, floor gap (2026-12-27)
 
 - **Refrigerant joints: DEC-035 holds. Whatever can be unscrewed stays outdoors** ([the page](gate-3/climate-draft12.md), [DEC-075](../decisions/DEC-075.md)). Garden pair: screwed outdoors behind the wall. Rooms pair: pressed, permanent joint indoors over its leak tray. **Open until a certified technician and the units' maker agree.** Soft copper cut to length, bent by tool to 24 and 14 mm, the garden's coil becomes one long loop; the new ways clear 2,058 parts of the 3D model, 0 overlaps.
@@ -349,7 +366,7 @@
 
 - **Done:** one flight for both doors, treads level on hinged links; gives way for 288 mm when the house sinks, follows for 280 when it rises. The four faults of the second reading are mended, and what a fresh reader found after them. Every part calculated reaches its factor on paper in the twenty-three load cases run, the unmet ones below apart, twist, own weight and a house sliding sideways among them, lowest metal 1.55 of 1.5 (cheek of the handrail's cage). CalculiX (SIMULATED) and our own frame program (CALCULATED) agree within about 12% on stresses above 20 MPa, one small one apart. The reading before merging found sling notch and foot short, a fresh reader after it twist, drag and bolts; all mended, see the page's last tables.
 - **Weight, for the shared numbers:** rear steps with holders 63.2 kg instead of 30, frame 5.7 more, front steps in the truck 74.3 instead of 41. House about 5,765 kg in the middle, 95 over 5,670, on revision 19; revision 20 above takes 20 kg of belongings out.
-- **Mount of the handrail:** four bolts of 16 through the crossbars; they hold on paper when loose too. Glued plugs, clips, inserts and the post's foot wait for pull tests. Open: the landing plate has no handrail of its own yet; real parts for the bolts' lock and insert are to be named; two people squeezed onto one side of the lowest tread in the air: **2.2 to breaking, 2.5 asked.**
+- **Mount of the handrail:** four bolts of 16 through the crossbars; they hold on paper when loose too. Glued plugs, clips, inserts and the post's foot wait for pull tests. Open: real parts for the bolts' lock and insert are to be named. The landing plate's handrail and two people on one side of the lowest tread: see the newest section on the steps.
 - **Unmet today:** wet with salt 5,400 ohm to the first tread, 24,000 asked. A wheel caught fast still props up the house. The front steps are lost if the front falls off its legs. **The rear door stays outside the count of ways out until load test, wet test and trials are passed.**
 - **Files:** `reports/gate-2/door-steps.md`, `sim/door-steps/`, `tests/test_door_steps.py`, DEC-062. **Next:** CAD, shared numbers, loading plan and SAF-40 by the list on that page, then a first sample.
 

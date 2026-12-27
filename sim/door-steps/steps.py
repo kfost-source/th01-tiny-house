@@ -41,12 +41,12 @@ EDGE = GAP + OVER                                                               
 CASES = {"level ground, 2 kN each on treads 1 and 2": (LEVEL, [1, 2], True), "level ground, 2 kN each on treads 2 and 3": (LEVEL, [2, 3], True), "house sunk 100, treads 1 and 2": (asin((ALL * sin(LEVEL) - 100) / ALL), [1, 2], True), "lower end in the air at the slings, treads 2 and 3": (STOP, [2, 3], False), "lower end in the air, both on tread 3": (STOP, [3, 3], False)}
 
 
-def cases(share=SIDE): return {n: side(th, [(i, (BOTH if on[0] == on[1] else share) * P["test"], EDGE) for i in on] + [(i, P["own_weight"] / 6, GAP / 2) for i in range(1, N + 1)], g) for n, (th, on, g) in CASES.items()}
+def cases(share=SIDE): return {n: side(th, [(i, (max(BOTH, share) if on[0] == on[1] and share == HOLD else BOTH if on[0] == on[1] else share) * P["test"], EDGE) for i in on] + [(i, P["own_weight"] / 6, GAP / 2) for i in range(1, N + 1)], g) for n, (th, on, g) in CASES.items()}
 
 
 def turning(q_u):
     """Both people on the flight in the air, 2 kN each at the front edges: moment about a line at u = q_u, all of it and the worse holder's part."""
-    c = lambda i: P["test"] * (A0 + EDGE + ALONG[i] * cos(STOP) - q_u); two, one = c(2) + c(3), 2 * c(3); return max(two, one), max(HOLD * two, BOTH * one)
+    c = lambda i: P["test"] * (A0 + EDGE + ALONG[i] * cos(STOP) - q_u); two, one = c(2) + c(3), 2 * c(3); return max(two, one), HOLD * max(two, one)
 
 
 def packet():
@@ -100,10 +100,12 @@ def press(mu, weight, th=LEVEL):
 def weights():
     g = D["grating"]; w = T["free_between_links"]; gf = 1.9e-6; k = {}
     k["plate and three gratings"] = w * (3 * T["deep"] + D["plate"]["u"][1] - D["plate"]["u"][0]) * 1e-6 * g["kg_m2"]; k["eight crossbars"] = 8 * area(38, 38, X["wall"]) * w * gf; k["third bar under the plate"] = area(20, 50, 4) * w * gf; k["four links"] = 4 * area(LK["wide"], 50, LK["wall"]) * (ALL + 2 * LK["past_pivot"]) * gf; k["16 pivots with plugs and bushings"] = 16 * (pi * D["pivot"]["d"] ** 2 / 4 * 75 * 7.9e-6 + 25 * 25 * 70 * 2.7e-6 + .02)
-    k["foot panels with runners"] = 2 * D["foot"]["kg"]; k["rail, two posts"] = (2 * area(50, 50, R["post"]["wall"]) * R["post"]["long"] + pi * (19 ** 2 - 15 ** 2) * R["long"]) * gf; k["eight tie bars"] = 8 * .23 * .04 * .005 * 2700; q = R["post"]; b, h = R["cage"]["cheek"]; k["two steel knees of the rail"] = 2 * area(q["knee_side"], q["knee_side"], q["knee_wall"]) * (q["jog"][1] + 150 + q["into_post"] + (R["v"]["rear"] + R["v"]["front"]) / 2 - R["v"]["socket"]) * 7.85e-6; k["two sockets with cages"] = 2 * ((2 * (R["cage"]["cheek_v"][1] - R["cage"]["cheek_v"][0]) * (b + R["cage"]["rear_cheek"]) / 2 * h + 2 * 122 * 8 * 60 + area(50, 50, R["cage"]["socket_wall"]) * 150) * 2.7e-6 + 4 * .15 + (96 * 74 - 42 ** 2) * 10 * 2.7e-6 + (60 ** 2 - 50 ** 2) * 40 * 2.7e-6 + 2 * 20 * 38 * 24 * 2.7e-6 + 2 * 25 * 25 * 40 * 2.7e-6); k["four slings, clips, quick pins"] = 2.2; k["four bands on the posts, two knee frames"] = 4 * (58 ** 2 - 50 ** 2) * 60 * 7.85e-6 + .2; k["filler in the first tread's rear crossbar"] = 25 ** 2 * 485 * 2.7e-6
+    k["foot panels with runners"] = 2 * D["foot"]["kg"]; k["rail, two posts"] = (2 * area(50, 50, R["post"]["wall"]) * R["post"]["long"] + pi * (19 ** 2 - 15 ** 2) * R["long"]) * gf; k["eight tie bars"] = 8 * .23 * .04 * .005 * 2700; q = R["post"]; b, h = R["cage"]["cheek"]; k["two steel knees of the rail"] = 2 * area(q["knee_side"], q["knee_side"], q["knee_wall"]) * (q["jog"][1] + 150 + q["into_post"] + (R["v"]["rear"] + R["v"]["front"]) / 2 - R["v"]["socket"]) * 7.85e-6; k["two sockets with cages"] = 2 * ((2 * (R["cage"]["cheek_v"][1] - R["cage"]["cheek_v"][0]) * (b + R["cage"]["rear_cheek"]) / 2 * h + 2 * 122 * 8 * 60 + area(50, 50, R["cage"]["socket_wall"]) * 150) * 2.7e-6 + 4 * .15 + (96 * 74 - 42 ** 2) * 10 * 2.7e-6 + (60 ** 2 - 48 ** 2) * 40 * 2.7e-6 + 2 * 20 * 38 * 24 * 2.7e-6 + 2 * 25 * 25 * 40 * 2.7e-6); k["four slings, clips, quick pins"] = 2.2; k["four bands on the posts, two knee frames"] = 4 * (58 ** 2 - 50 ** 2) * 60 * 7.85e-6 + .2; k["fillers in the first tread's rear crossbar and the plate's front one"] = 2 * 25 ** 2 * 485 * 2.7e-6; q = LK["filler"]; k["fillers in the four links"] = 4 * q["size"][0] * q["size"][1] * (q["up"] + q["down"]) * 2.7e-6
     k["one flight, all of it"] = sum(k.values()); a, b = H["arm"]; top = (.355 * a * b * 1e-6 + 5e-5) * 7850
-    k["two rear holders with pins"] = 2 * ((2 * .236 * .05 + .072 * .087 * .75) * .008 * 7850 + top) + 1.6; k["two front arms with pins"] = 2 * (((60 ** 2 - 50 ** 2) * 672e-9 + 2 * .09 * .205 * .006) * 7850 + top) + 1.2; k["doubler on the rail"] = .3 * .28 * .01 * 2700
-    k["front base plates 5 thicker"] = 2 * .16 * .27 * .005 * 7850; k["HOUSE, rear steps and what the frame gains, 30 counted so far"] = k["one flight, all of it"] + k["two rear holders with pins"] + k["doubler on the rail"] + k["front base plates 5 thicker"]; k["TRUCK, front steps, 41 counted so far"] = k["one flight, all of it"] + k["two front arms with pins"]; return k
+    k["two rear holders with pins"] = 2 * ((2 * .236 * .05 + .072 * .087 * .75) * .008 * 7850 + top) + 1.6; k["two front arms with pins"] = 2 * (((60 ** 2 - 48 ** 2) * 672e-9 + 2 * .09 * .205 * .006) * 7850 + top) + 1.2; k["doubler on the rail"] = .3 * .28 * .01 * 2700
+    k["front base plates 5 thicker"] = 2 * .16 * .27 * .005 * 7850; G = D["landing"]; b, p, q, r, e = (G[n] for n in ("beam", "post", "sleeve", "rail", "arm_end")); k["sleeves and deeper arm ends for the landing's rail, a door"] = 2 * (area(q["side"], q["side"], q["wall"]) * q["long"] + (e["u"][1] - e["u"][0]) * (e["z"][1] - e["z"][0] - H["arm"][1]) * H["arm"][0] - q["side"] ** 2 * H["arm"][0]) * 7.85e-6
+    for n, more in (("rear", 0), ("front", 1)): k[f"landing's rail, {n} set, loose"] = (area(b["side"], b["side"], b["wall"]) * (r["v"][n] - 25 - b["inner_v"]) + area(50, 50, 4) * 160) * 7.85e-6 + area(40, 40, 4) * 1000 * 2.7e-6 + pi * (19 ** 2 - 15 ** 2) * (r["u"][1] - r["u"][0]) * 1.9e-6 + .6
+    k["HOUSE, rear steps and what the frame gains, 30 counted so far"] = k["one flight, all of it"] + k["two rear holders with pins"] + k["sleeves and deeper arm ends for the landing's rail, a door"] + k["doubler on the rail"] + k["front base plates 5 thicker"]; k["TRUCK, front steps, 41 counted so far"] = k["one flight, all of it"] + k["two front arms with pins"] + k["sleeves and deeper arm ends for the landing's rail, a door"]; k["TRUCK, both sets of the landing's rail on top"] = k["landing's rail, rear set, loose"] + k["landing's rail, front set, loose"]; return k
 
 
 def frame():
@@ -115,7 +117,7 @@ def frame():
     row("holder arm 12 x 72 under the front jaw, pressed, a third person on the plate's edge", push * (A0 + GAP) / arm); row("holder arm's inner end, 2 kN at the plate's inner edge", 2000 * (180 - 81) / arm); row("jaw's upper lip, lifted by the rear crossbar", lift * 20 / flat(w_, t_), 500.); row("jaw's upper lip with a sling gone, lift from flight3d.py", D["stop"]["fault_lift"] * 20 / flat(w_, t_), 500.)
     b, t = H["latch_bar"]; row("latch, 1 kN outward on one, lever 25", 25000 / flat(b, t)); w_, foot = D["foot"]["wheel"], D["foot"]; load = foot["on_one"]; drag = foot["drag"] * load; tilt = load * (foot["panel_v"][0] - w_["v"]); high = T["first_top"] - 2 * T["rise"] - X["under_top"]; ax = tilt + drag * w_["d"] / 2
     row("wheel axle, one wheel takes all of a side and is dragged sideways", ax / (pi * w_["axle"] ** 3 / 32), 450); row("axle pressing in its boss", 6 * ax / (w_["axle"] * foot["boss"] ** 2) + 4 * load / (w_["axle"] * foot["boss"]), 105); row("foot panel over 120, the same", (tilt + drag * (high - 15)) / flat(120, foot["panel"][2]), 105); row("foot panel's screw M10, one alone against the head's edge, the same", (tilt + drag * high) / 15 / 58, 600)
-    y = D["front"]["outer_face_y"]; at = lambda q: turning(q - y)[1] + HOLD * (P["person"] * (y + D["plate"]["u"][1] - q) + P["own_weight"] * (y + 330 - q)); row("front, a third person on the plate and the own weight in all rows: arm 60 x 60 x 5 at the sleeve's mouth, y 960", at(960) / tube(60, 60, 5)); row("front: post, two plates 90 x 6", at(y - 45) / flat(12, 90)); row("front: sleeve 75 x 75 x 6 at the base plate", at(743) / tube(75, 75, 6))
+    y = D["front"]["outer_face_y"]; at = lambda q: turning(q - y)[1] + HOLD * (P["person"] * (y + D["plate"]["u"][1] - q) + P["own_weight"] * (y + 330 - q)); row("front, a third person on the plate and the own weight in all rows: arm 60 x 60 x 6 at the sleeve's mouth, y 960", at(960) / tube(60, 60, 6)); row("front: post, two plates 90 x 6", at(y - 45) / flat(12, 90)); row("front: sleeve 75 x 75 x 6 at the base plate", at(743) / tube(75, 75, 6))
     mm = at(725); pull = mm / 234; bp = D["front"]["base_plate_t"]; row(f"front: base plate 160 x {bp}", pull * 79.5 / flat(160, bp)); t2 = D["front"]["doubler_t"]; row("front: rail's web beside the bolts, over 240, with the 10 mm doubler", .8 * pull * 29.5 * 3.7 / (20 * (7.4 ** 3 + t2 ** 3)), A); row("front: the doubler itself", .8 * pull * 29.5 * t2 / 2 / (20 * (7.4 ** 3 + t2 ** 3)), A); a, b = 240, 345; row("front: rail's flanges bent by the twist, floor left out", mm / 293 * a * b / (a + b) / flat(11.9, 102), A)
     return out, dict(rear_kNm=m / 1e6, one_holder_kNm=one / 1e6, twist_in_rail_kNm=mm / 1e6, lift_kN=lift / 1000, push_kN=push / 1000)
 
@@ -165,6 +167,30 @@ def glass():
     return out
 
 
+def landing(door="rear"):
+    """Handrail of the landing plate: 890 N at the rail, sideways, along or down. Post in a socket at the end of a beam that lies in both holders' sleeves."""
+    G, y = D["landing"], D["floor"]; b, p, s, r = G["beam"], G["post"], G["socket"], G["rail"]; f = 890.; z = D["plate"]["top"] + r["over_plate"]; out = []; row = lambda n, v, lim, ask: out.append((n, v, lim, lim / v, ask)); zb = tube(b["side"], b["side"], b["wall"]); zp = tube(p["side"], p["side"], p["wall"])
+    skin = lambda a, t: (1 + t * 2 * (a - t) / (a - t) ** 2) / (2 * (a - t) ** 2 * t)                                 # twist's shear at the skin of a square tube, for a moment of 1
+    m = f * (z - b["z"]); reach = max(abs(u - p["u"]) for u in r["u"]); foot = f * (z - s["z"][1]); arm = r["v"][door] - H["v"]
+    row("beam 40 x 40 x 3, push sideways", m / zb, b["yield"], 1.5); row("beam, push along the flight: twist, and its bending between post and holder", ((f * arm / zb) ** 2 + 3 * (m * skin(b["side"], b["wall"])) ** 2) ** .5, b["yield"], 1.5)
+    row("beam, 1,334 N down on the rail's end", ((P["person"] * arm / zb) ** 2 + 3 * (P["person"] * reach * skin(b["side"], b["wall"])) ** 2) ** .5, b["yield"], 1.5)
+    row("post 40 x 40 x 4 at the socket's mouth, push at the rail's end, with twist", ((foot / zp) ** 2 + 3 * (f * reach * skin(p["side"], p["wall"])) ** 2) ** .5, p["yield"], 1.5)
+    w = r["d"]; zr = pi * (w ** 4 - (w - 2 * r["wall"]) ** 4) / 32 / w; row("rail over its post, 1,334 N down at its end, from the clamp ring's edge", P["person"] * (r["u"][1] - r["clamps_u"][1]) / zr, *D["ask"]["glass_bending"])
+    beta, eta = b["side"] / s["side"], b["side"] / s["side"]; hold = b["yield"] * s["wall"] ** 2 * b["side"] * (1 / (2 * eta) + 2 / (1 - beta) ** .5 + eta / (1 - beta)); row("socket's face round the beam's weld, moment in Nm against the formula for tube joints", m / 1000, hold / 1000, 1.5)
+    row("post's walls pressing in the socket", 1.5 * foot / (s["z"][1] - p["z"][0]) / (2 * p["wall"] * (s["z"][1] - p["z"][0]) / 3), 160., 1.5); row("pins of 10 at the rail's head, sheared, 40 apart", P["person"] * reach / 40 / (2 * pi * 25), 270., 1.5)
+    row("weld between beam and socket, twist of the push along the flight", 3 ** .5 * m / (2 * b["side"] ** 2 * b["wall"]), b["yield"], 1.5)
+    q = G["sleeve"]; row("weld of a sleeve in the arm, all the twist on one", 3 ** .5 * m / (2 * q["side"] ** 2 * q["wall"]), 345., 1.5); a, h = H["arm"]; row("holder's arm 12 x 72, all of a push along on one", m / flat(a, h), 345., 1.5)
+    e = 205000 * zb * b["side"] / 2; lean = m * (2 * H["v"] / 3 + arm) / e; up = z - s["z"][1]; post = f * up ** 3 / 3 / 69000 / (zp * p["side"] / 2); return out, dict(moment_Nm=m / 1000, each_holder_up_or_down_N=m / (2 * H["v"]), sideways_mm=lean * (z - b["z"]) + post)
+
+
+def with_landing_push():
+    """Two people of 300 lb on the flight in the air, a third on the plate who pushes the landing's rail outward with 890 N, all at once."""
+    k = P["person"] / P["test"]; z = D["plate"]["top"] + D["landing"]["rail"]["over_plate"]; y = D["front"]["outer_face_y"]; out = []; low = 585; own = P["own_weight"]
+    m = k * turning(-45)[0] + P["person"] * 252 + own * 375 + 890 * (z - low); end = m + (2 * P["person"]) * (7408 - 7230) + P["person"] * (7453 + D["plate"]["u"][1] - 7230)
+    s = HOLD * end / flat(12, 100); out.append(("rear: one arm of the guard bar 12 x 100, 79% on it", s, 345., 345 / s, 1.5)); t = D["guard_arm_tube"]; s = end / tube(t[0], t[0], t[1]); out.append((f"rear: the same as a tube {t[0]} x {t[0]} x {t[1]}, all on one", s, 355., 355 / s, 1.5))
+    q = 960; m = k * turning(q - y)[1] + HOLD * (P["person"] * (y + D["plate"]["u"][1] - q) + own * (y + 330 - q) + 890 * (z - 547)); s = m / tube(60, 60, 6); out.append(("front: arm 60 x 60 x 6 at the sleeve's mouth", s, 345., 345 / s, 1.5)); return out
+
+
 def wet():
     """Ohm of a film of 0.1 mm with 6 g of salt a litre (1 S/m), as in reports/gate-2/escape-ladder-design.md. The plate's pivots count as house metal."""
     film = lambda ring, l, n=1: l / 1000 / (n * ring * 1e-7); return {"to a hand or foot at the first tread": film(140, FIRST, 4), "to a hand on the rail, 0.6 m up its post": film(140, FIRST, 4) + film(200, 600), "to the ground": film(140, ALL, 4)}
@@ -172,8 +198,8 @@ def wet():
 
 def report():
     q = ["CALCULATED by steps.py from ASSUMED sections. Design stage: building, load test and trial still to come. Loads: two people, 2 kN each (1.5 times 300 lb), on the front edges, 165 off the middle.", f"rise {T['rise']} and going {T['go']}, plate 60 under the floor; {degrees(LEVEL):.1f} degrees on level ground; slings stop at {D['stop']['angle']}, folded at {degrees(FOLD):.1f}", ""]
-    for title, rows in (("GLASS FIBRE AND PIVOTS: stress, limit, factor, asked", glass()), ("FRAME AND HOLDERS: stress, yield, factor, asked", frame()[0])): q += [title] + [f"  {n}: {s:.0f} of {f:.0f}, {k:.2f} times, {f'{a} asked' if a else 'for information'}{'' if not a or k >= a else '   FAILS'}" for n, s, f, k, a in rows] + [""]
-    q += ["SUMS " + ", ".join(f"{k} {v:.2f}" for k, v in frame()[1].items()), "", "HOW IT MOVES, mm"] + [f"  {k}: {', '.join(f'{x:.0f}' for x in (v if isinstance(v, tuple) else (v,)))}" for k, v in moves().items()]
+    for title, rows in (("GLASS FIBRE AND PIVOTS: stress, limit, factor, asked", glass()), ("FRAME AND HOLDERS: stress, yield, factor, asked", frame()[0]), ("HANDRAIL OF THE LANDING PLATE, rear", landing("rear")[0]), ("THE SAME, front: longer reach", landing("front")[0]), ("PEOPLE OF 300 lb ON FLIGHT AND PLATE AND A PUSH ON THE LANDING'S RAIL AT ONCE", with_landing_push())): q += [title] + [f"  {n}: {s:.0f} of {f:.0f}, {k:.2f} times, {f'{a} asked' if a else 'for information'}{'' if not a or k >= a else '   FAILS'}" for n, s, f, k, a in rows] + [""]
+    q += ["SUMS " + ", ".join(f"{k} {v:.2f}" for k, v in {**frame()[1], **{f"landing {n}": x for n, x in landing("front")[1].items()}}.items()), "", "HOW IT MOVES, mm"] + [f"  {k}: {', '.join(f'{x:.0f}' for x in (v if isinstance(v, tuple) else (v,)))}" for k, v in moves().items()]
     q += ["", "SINKING HOUSE: force up on both holders together, N; 1,000 allowed. Friction 0.1 to 0.2: wheels, 0.4 to 0.6: wheels stuck, on the runners"] + [f"  ground {low} lower, {degrees(th):.0f} degrees, {who}: " + ", ".join(f"{press(mu, w, th):.0f} at {mu}" for mu in (.1, .2, .4, .6)) + f"; jams at {1 / tan(th):.2f}" for low in (0, 50, 100, 200) for th in [asin((ALL * sin(LEVEL) + low) / ALL)] for who, w in (("empty", .4 * P["own_weight"]), ("a person on the lowest tread", P["person"] + .4 * P["own_weight"]))] + [""]
     q += ["FOLDED, mm: " + ", ".join(f"{k} {v:.0f}" for k, v in packet().items()), "", "WET WITH SALT, ohm; 24,000 asked"] + [f"  {k}: {v:.0f}" for k, v in wet().items()] + ["", "KG"] + [f"  {k}: {v:.1f}" for k, v in weights().items()]; return "\n".join(q) + "\n"
 

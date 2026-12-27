@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Rear guard in a crash, sizes and loads for guard_and_clamps.py. mm, kN, kNm. DESIGN STAGE: hand sums; a crash simulation, a plate model and tests come next.
+guard:
+  bar: {along: 72, high: 100, wall: 6, length: 2266, steel: "700 yield (S700MC sheet, bent and welded along two seams), was 345", yield: 700, seam: 0.8}      # same box as before, so the steps' holders stay. seam: what a weld leaves, ASSUMED
+  arms_at: 715                       # middles, from the house's middle
+  crush: {side: 80, wall: 3.5, steel: S355, yield: 355, flow: 430, long: 112, z: [545, 625], usable: 0.7, peak: 215, triggers: "first fold pressed in at the bar's end when the tube is made, so that the first peak stays at 215 kN or less a tube; without it about 380. ASKED, to be shown on a press"}      # square tube from the rail's end to the bar, in place of the 12 x 100 plate
+  end_plates: {at_rail: [100, 100, 20], at_bar: [100, 100, 10], steel: S355, how: "no ribs: the rail's web and the last cross-member's angle fill their places. The thick plate carries the tube's outer walls to the arm's plate of 12, welded to it all round"}
+  plate: {t: 12, high: 100, lap_bolts: {x: [7004, 7196], z: [456, 638], size: M16 class 8.8}, web: 7.4, web_breaks: 262}      # rail 6061-T6
+  asked: {spread_kN: 350, point_kN: 50, point_at: 850, work_kJ: 20, way: 125}      # 49 CFR 571.223, S5.2, as sim/safety/rear_crash.yaml G1; the point at 3/8 of the width from the middle
+  room: 63                           # sim/safety/rear_crash.yaml: way that is free in any case

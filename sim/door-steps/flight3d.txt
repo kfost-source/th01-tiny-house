@@ -1,367 +1,425 @@
 CALCULATED by flight3d.py: beams, hinges at pivots and rail heads, feet that only press, slings that only pull. Glass fibre against breaking, metal against yield. Pivots: bent at the plug's face by the link's force and by the link's own bending sideways. Faults ask the same factors.
 
 ground_treads_1_2: loose: A +1, A -1
-  LINK: 42 of 207, 4.90 times, 2.5 asked, near u 664 v 320 z 348
-  BAR: 30 of 207, 6.80 times, 2.5 asked, near u 664 v 20 z 348
-  REAR: 9 of 105, 11.41 times, 1.5 asked, near u 287 v 249 z 545
-  CHEEK: 17 of 105, 6.10 times, 1.5 asked, near u 384 v 249 z 545
-  KNEE: 4 of 345, 87.98 times, 1.5 asked, near u 352 v 265 z 545
-  POST: 1 of 207, 215.56 times, 2.5 asked, near u 352 v 530 z 829
-  RAIL: 0 of 207, 4681.06 times, 2.5 asked, near u 692 v 530 z 1227
-  PIVOT: 107 of 600, 5.60 times, 1.5 asked, near u 664 v 320 z 348
-  cage's bolts need 718 N of pull to keep from tipping, 10900 given: 15.19 times, 1.5 asked
-  holders, rear and front crossbar: side -1 70 and 428, side +1 -694 and 2380
+  LINK: 42 of 207, 4.92 times, 2.5 asked, near u 664 v 320 z 348
+  FILLED: 24 of 207, 8.72 times, 2.5 asked, near u 409 v 320 z 545
+  BAR: 35 of 207, 5.93 times, 2.5 asked, near u 664 v 20 z 348
+  CORED: 8 of 207, 25.64 times, 2.5 asked, near u 229 v -165 z 545
+  REAR: 10 of 105, 10.01 times, 1.5 asked, near u 287 v 249 z 545
+  CHEEK: 20 of 105, 5.34 times, 1.5 asked, near u 384 v 249 z 545
+  KNEE: 4 of 345, 90.72 times, 1.5 asked, near u 352 v 265 z 545
+  POST: 1 of 207, 216.05 times, 2.5 asked, near u 862 v 530 z 436
+  RAIL: 0 of 207, 4817.63 times, 2.5 asked, near u 777 v 530 z 1180
+  PIVOT: 73 of 600, 8.21 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 720 N of pull to keep from tipping, 10900 given: 15.14 times, 1.5 asked
+  holders, rear and front crossbar: side -1 121 and 370, side +1 -744 and 2438
   rail's upper end sideways 1, lowest tread higher at the rail's side by -0
 
 ground_treads_2_3: loose: A +1
-  LINK: 35 of 207, 5.85 times, 2.5 asked, near u 622 v 320 z 381
-  BAR: 31 of 207, 6.77 times, 2.5 asked, near u 664 v 20 z 348
-  REAR: 10 of 105, 10.31 times, 1.5 asked, near u 797 v 249 z 152
-  CHEEK: 18 of 105, 5.88 times, 1.5 asked, near u 894 v 249 z 152
-  KNEE: 3 of 345, 102.27 times, 1.5 asked, near u 862 v 265 z 152
-  POST: 1 of 207, 250.56 times, 2.5 asked, near u 862 v 530 z 436
-  RAIL: 0 of 207, 5441.26 times, 2.5 asked, near u 437 v 530 z 1423
-  PIVOT: 104 of 600, 5.75 times, 1.5 asked, near u 664 v 320 z 348
-  cage's bolts need 714 N of pull to keep from tipping, 10900 given: 15.27 times, 1.5 asked
-  holders, rear and front crossbar: side -1 65 and 152, side +1 -702 and 1308
+  LINK: 35 of 207, 5.84 times, 2.5 asked, near u 632 v 320 z 373
+  FILLED: 12 of 207, 17.36 times, 2.5 asked, near u 409 v 320 z 545
+  BAR: 35 of 207, 5.92 times, 2.5 asked, near u 664 v 20 z 348
+  CORED: 4 of 207, 51.56 times, 2.5 asked, near u 170 v 280 z 729
+  REAR: 10 of 105, 10.49 times, 1.5 asked, near u 797 v 249 z 152
+  CHEEK: 18 of 105, 5.85 times, 1.5 asked, near u 894 v 249 z 152
+  KNEE: 3 of 345, 106.94 times, 1.5 asked, near u 862 v 265 z 152
+  POST: 1 of 207, 254.67 times, 2.5 asked, near u 862 v 530 z 436
+  RAIL: 0 of 207, 5678.78 times, 2.5 asked, near u 522 v 530 z 1376
+  PIVOT: 48 of 600, 12.43 times, 1.5 asked, near u 919 v 320 z 152
+  cage's bolts need 511 N of pull to keep from tipping, 10900 given: 21.33 times, 1.5 asked
+  holders, rear and front crossbar: side -1 50 and 163, side +1 -733 and 1344
   rail's upper end sideways 1, lowest tread higher at the rail's side by -0
 
 air_treads_2_3: all feet or slings at work
-  LINK: 67 of 207, 3.09 times, 2.5 asked, near u 96 v 320 z 501
-  BAR: 42 of 207, 4.92 times, 2.5 asked, near u 118 v 249 z 455
-  REAR: 15 of 105, 6.81 times, 1.5 asked, near u 176 v 249 z 455
-  CHEEK: 31 of 105, 3.43 times, 1.5 asked, near u 273 v 249 z 455
-  KNEE: 8 of 345, 42.34 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 2 of 207, 132.20 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 0 of 207, 1575.64 times, 2.5 asked, near u 467 v 530 z 913
-  PIVOT: 221 of 600, 2.71 times, 1.5 asked, near u 170 v 320 z 729
-  cage's bolts need 2345 N of pull to keep from tipping, 10900 given: 4.65 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -2348 and 3379, side +1 -6261 and 9649; slings -1 2036, +1 6094
-  rail's upper end sideways 6, lowest tread higher at the rail's side by -7
+  LINK: 49 of 207, 4.18 times, 2.5 asked, near u 33 v 320 z 637
+  FILLED: 37 of 207, 5.53 times, 2.5 asked, near u 105 v 320 z 482
+  BAR: 33 of 207, 6.30 times, 2.5 asked, near u 434 v 165 z 164
+  CORED: 26 of 207, 7.89 times, 2.5 asked, near u 118 v 249 z 455
+  REAR: 13 of 105, 7.89 times, 1.5 asked, near u 176 v 249 z 455
+  CHEEK: 26 of 105, 3.97 times, 1.5 asked, near u 273 v 249 z 455
+  KNEE: 7 of 345, 48.76 times, 1.5 asked, near u 513 v 265 z -128
+  POST: 1 of 207, 148.62 times, 2.5 asked, near u 513 v 530 z 156
+  RAIL: 0 of 207, 1817.47 times, 2.5 asked, near u 331 v 530 z 1223
+  PIVOT: 180 of 600, 3.34 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 2057 N of pull to keep from tipping, 10900 given: 5.30 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -2088 and 3120, side +1 -6520 and 9909; slings -1 1794, +1 6336
+  rail's upper end sideways 6, lowest tread higher at the rail's side by -6
 
 ground_both_on_the_lowest: loose: A +1
-  LINK: 19 of 207, 10.87 times, 2.5 asked, near u 877 v 320 z 185
-  BAR: 34 of 207, 6.08 times, 2.5 asked, near u 919 v 249 z 152
-  REAR: 19 of 105, 5.47 times, 1.5 asked, near u 797 v 249 z 152
-  CHEEK: 34 of 105, 3.07 times, 1.5 asked, near u 894 v 249 z 152
-  KNEE: 8 of 345, 45.63 times, 1.5 asked, near u 352 v 265 z 545
-  POST: 2 of 207, 111.80 times, 2.5 asked, near u 862 v 530 z 436
-  RAIL: 0 of 207, 2427.86 times, 2.5 asked, near u 437 v 530 z 1423
-  PIVOT: 86 of 600, 6.99 times, 1.5 asked, near u 919 v -320 z 152
-  cage's bolts need 1149 N of pull to keep from tipping, 10900 given: 9.49 times, 1.5 asked
-  holders, rear and front crossbar: side -1 73 and -1, side +1 -917 and 989
+  LINK: 19 of 207, 10.85 times, 2.5 asked, near u 877 v 320 z 185
+  FILLED: 2 of 207, 91.40 times, 2.5 asked, near u 386 v 320 z 563
+  BAR: 37 of 207, 5.54 times, 2.5 asked, near u 919 v 249 z 152
+  CORED: 3 of 207, 60.90 times, 2.5 asked, near u 170 v 280 z 729
+  REAR: 19 of 105, 5.41 times, 1.5 asked, near u 797 v 249 z 152
+  CHEEK: 35 of 105, 3.03 times, 1.5 asked, near u 894 v 249 z 152
+  KNEE: 7 of 345, 47.40 times, 1.5 asked, near u 862 v 265 z 152
+  POST: 2 of 207, 112.87 times, 2.5 asked, near u 862 v 530 z 436
+  RAIL: 0 of 207, 2516.85 times, 2.5 asked, near u 437 v 530 z 1441
+  PIVOT: 59 of 600, 10.16 times, 1.5 asked, near u 739 v 320 z 152
+  cage's bolts need 1014 N of pull to keep from tipping, 10900 given: 10.75 times, 1.5 asked
+  holders, rear and front crossbar: side -1 87 and -15, side +1 -956 and 1028
   rail's upper end sideways 0, lowest tread higher at the rail's side by -0
 
 air_both_on_the_lowest: all feet or slings at work
-  LINK: 74 of 207, 2.79 times, 2.5 asked, near u 96 v 320 z 501
-  BAR: 46 of 207, 4.49 times, 2.5 asked, near u 570 v -165 z -128
-  REAR: 25 of 105, 4.28 times, 1.5 asked, near u 448 v 249 z -128
-  CHEEK: 49 of 105, 2.13 times, 1.5 asked, near u 545 v 249 z -128
-  KNEE: 10 of 345, 33.74 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 2 of 207, 105.34 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 0 of 207, 1255.46 times, 2.5 asked, near u 467 v 530 z 913
-  PIVOT: 257 of 600, 2.34 times, 1.5 asked, near u 170 v 320 z 729
-  cage's bolts need 2583 N of pull to keep from tipping, 10900 given: 4.22 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -3258 and 4879, side +1 -6862 and 9661; slings -1 3685, +1 5984
+  LINK: 52 of 207, 3.98 times, 2.5 asked, near u 33 v 320 z 637
+  FILLED: 41 of 207, 5.01 times, 2.5 asked, near u 118 v 320 z 455
+  BAR: 49 of 207, 4.19 times, 2.5 asked, near u 570 v -165 z -128
+  CORED: 27 of 207, 7.78 times, 2.5 asked, near u 118 v 249 z 455
+  REAR: 26 of 105, 4.10 times, 1.5 asked, near u 448 v 249 z -128
+  CHEEK: 51 of 105, 2.06 times, 1.5 asked, near u 545 v 249 z -128
+  KNEE: 9 of 345, 36.89 times, 1.5 asked, near u 513 v 265 z -128
+  POST: 2 of 207, 112.44 times, 2.5 asked, near u 513 v 530 z 156
+  RAIL: 0 of 207, 1375.08 times, 2.5 asked, near u 467 v 530 z 931
+  PIVOT: 195 of 600, 3.07 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 2119 N of pull to keep from tipping, 10900 given: 5.14 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -3061 and 4682, side +1 -7058 and 9858; slings -1 3504, +1 6164
   rail's upper end sideways 7, lowest tread higher at the rail's side by -4
 
 fault_outer_sling_gone_both_on_the_lowest: all feet or slings at work
-  LINK: 78 of 207, 2.66 times, 2.5 asked, near u 118 v -320 z 455
-  BAR: 50 of 207, 4.12 times, 2.5 asked, near u 170 v 165 z 729
-  REAR: 27 of 105, 3.89 times, 1.5 asked, near u 176 v 249 z 455
-  CHEEK: 51 of 105, 2.05 times, 1.5 asked, near u 545 v 249 z -128
-  KNEE: 13 of 345, 26.80 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 2 of 207, 83.69 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 0 of 207, 997.39 times, 2.5 asked, near u 467 v 530 z 913
-  PIVOT: 290 of 600, 2.07 times, 1.5 asked, near u 170 v 320 z 729
-  cage's bolts need 3285 N of pull to keep from tipping, 10900 given: 3.32 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -3583 and 5204, side +1 -6536 and 9336; slings -1 3647, +1 6021
+  LINK: 61 of 207, 3.41 times, 2.5 asked, near u -10 v 320 z 729
+  FILLED: 46 of 207, 4.54 times, 2.5 asked, near u 118 v -320 z 455
+  BAR: 49 of 207, 4.21 times, 2.5 asked, near u 570 v -165 z -128
+  CORED: 31 of 207, 6.73 times, 2.5 asked, near u 170 v 177 z 729
+  REAR: 26 of 105, 3.97 times, 1.5 asked, near u 448 v 249 z -128
+  CHEEK: 52 of 105, 2.01 times, 1.5 asked, near u 545 v 249 z -128
+  KNEE: 12 of 345, 29.49 times, 1.5 asked, near u 513 v 265 z -128
+  POST: 2 of 207, 89.89 times, 2.5 asked, near u 513 v 530 z 156
+  RAIL: 0 of 207, 1099.32 times, 2.5 asked, near u 377 v 530 z 1126
+  PIVOT: 211 of 600, 2.84 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 2655 N of pull to keep from tipping, 10900 given: 4.11 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -3232 and 4853, side +1 -6887 and 9686; slings -1 3287, +1 6381
   rail's upper end sideways 10, lowest tread higher at the rail's side by -7
 
 ground_dragged_sideways: loose: A +1
-  LINK: 35 of 207, 5.97 times, 2.5 asked, near u 442 v 320 z 381
-  BAR: 36 of 207, 5.76 times, 2.5 asked, near u 664 v 20 z 348
-  REAR: 16 of 105, 6.41 times, 1.5 asked, near u 797 v 173 z 152
-  CHEEK: 20 of 105, 5.26 times, 1.5 asked, near u 894 v 249 z 152
-  KNEE: 4 of 345, 85.24 times, 1.5 asked, near u 862 v 265 z 152
-  POST: 1 of 207, 208.85 times, 2.5 asked, near u 862 v 530 z 436
-  RAIL: 0 of 207, 4535.35 times, 2.5 asked, near u 777 v 530 z 1162
-  PIVOT: 289 of 600, 2.07 times, 1.5 asked, near u 664 v -320 z 348
-  cage's bolts need 985 N of pull to keep from tipping, 10900 given: 11.07 times, 1.5 asked
-  holders, rear and front crossbar: side -1 900 and 961, side +1 -1701 and 663
-  rail's upper end sideways 3, lowest tread higher at the rail's side by -0
+  LINK: 48 of 207, 4.33 times, 2.5 asked, near u 632 v 320 z 373
+  FILLED: 32 of 207, 6.42 times, 2.5 asked, near u 229 v 320 z 545
+  BAR: 41 of 207, 5.11 times, 2.5 asked, near u 664 v 165 z 348
+  CORED: 13 of 207, 15.73 times, 2.5 asked, near u 170 v -320 z 729
+  REAR: 17 of 105, 6.04 times, 1.5 asked, near u 797 v 173 z 152
+  CHEEK: 20 of 105, 5.16 times, 1.5 asked, near u 894 v 249 z 152
+  KNEE: 4 of 345, 96.93 times, 1.5 asked, near u 352 v 265 z 545
+  POST: 1 of 207, 230.84 times, 2.5 asked, near u 862 v 530 z 436
+  RAIL: 0 of 207, 5147.53 times, 2.5 asked, near u 437 v 530 z 1441
+  PIVOT: 207 of 600, 2.89 times, 1.5 asked, near u 484 v -320 z 348
+  cage's bolts need 949 N of pull to keep from tipping, 10900 given: 11.48 times, 1.5 asked
+  holders, rear and front crossbar: side -1 744 and 1115, side +1 -1678 and 642
+  rail's upper end sideways 6, lowest tread higher at the rail's side by -0
 
 ground_dragged_the_other_way: loose: A +1, A -1
-  LINK: 49 of 207, 4.20 times, 2.5 asked, near u 622 v 320 z 381
-  BAR: 28 of 207, 7.49 times, 2.5 asked, near u 664 v 20 z 348
-  REAR: 13 of 105, 8.02 times, 1.5 asked, near u 797 v 249 z 152
-  CHEEK: 19 of 105, 5.53 times, 1.5 asked, near u 894 v 249 z 152
-  KNEE: 3 of 345, 125.14 times, 1.5 asked, near u 862 v 265 z 152
-  POST: 1 of 207, 306.59 times, 2.5 asked, near u 862 v 530 z 436
-  RAIL: 0 of 207, 6658.09 times, 2.5 asked, near u 777 v 530 z 1162
-  PIVOT: 312 of 600, 1.92 times, 1.5 asked, near u 664 v 320 z 348
-  cage's bolts need 802 N of pull to keep from tipping, 10900 given: 13.59 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -906 and -520, side +1 282 and 1967
-  rail's upper end sideways -1, lowest tread higher at the rail's side by -0
+  LINK: 62 of 207, 3.36 times, 2.5 asked, near u 632 v 320 z 373
+  FILLED: 36 of 207, 5.68 times, 2.5 asked, near u 409 v 320 z 545
+  BAR: 33 of 207, 6.35 times, 2.5 asked, near u 664 v 20 z 348
+  CORED: 16 of 207, 13.10 times, 2.5 asked, near u 170 v 280 z 729
+  REAR: 15 of 105, 6.87 times, 1.5 asked, near u 797 v 249 z 152
+  CHEEK: 21 of 105, 5.03 times, 1.5 asked, near u 894 v 249 z 152
+  KNEE: 3 of 345, 116.91 times, 1.5 asked, near u 862 v 265 z 152
+  POST: 1 of 207, 278.41 times, 2.5 asked, near u 862 v 530 z 436
+  RAIL: 0 of 207, 6208.28 times, 2.5 asked, near u 777 v 530 z 1180
+  PIVOT: 226 of 600, 2.65 times, 1.5 asked, near u 484 v 320 z 348
+  cage's bolts need 812 N of pull to keep from tipping, 10900 given: 13.42 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -822 and -613, side +1 199 and 2059
+  rail's upper end sideways -4, lowest tread higher at the rail's side by -0
 
-ground_push_out: loose: A -1, A +1, B -1
-  LINK: 60 of 207, 3.44 times, 2.5 asked, near u 370 v 320 z 575
-  BAR: 29 of 207, 7.15 times, 2.5 asked, near u 229 v 0 z 545
-  REAR: 23 of 105, 4.62 times, 1.5 asked, near u 287 v 249 z 545
-  CHEEK: 58 of 105, 1.81 times, 1.5 asked, near u 384 v 249 z 545
-  KNEE: 206 of 345, 1.68 times, 1.5 asked, near u 352 v 265 z 545
-  POST: 63 of 207, 3.27 times, 2.5 asked, near u 352 v 530 z 829
-  RAIL: 11 of 207, 18.46 times, 2.5 asked, near u 352 v 530 z 1489
-  PIVOT: 221 of 600, 2.72 times, 1.5 asked, near u 409 v 320 z 545
-  cage's bolts need 1113 N of pull to keep from tipping, 10900 given: 9.80 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -576 and -137, side +1 508 and 1255
-  rail's upper end sideways 58, lowest tread higher at the rail's side by -14
+ground_push_out: loose: A -1, B -1, A +1
+  LINK: 42 of 207, 4.97 times, 2.5 asked, near u 170 v 320 z 729
+  FILLED: 46 of 207, 4.47 times, 2.5 asked, near u 386 v 320 z 563
+  BAR: 24 of 207, 8.80 times, 2.5 asked, near u 409 v 0 z 545
+  CORED: 18 of 207, 11.73 times, 2.5 asked, near u 229 v 0 z 545
+  REAR: 27 of 105, 3.86 times, 1.5 asked, near u 287 v 249 z 545
+  CHEEK: 53 of 105, 1.97 times, 1.5 asked, near u 384 v 249 z 545
+  KNEE: 209 of 345, 1.65 times, 1.5 asked, near u 352 v 265 z 545
+  POST: 65 of 207, 3.19 times, 2.5 asked, near u 352 v 530 z 829
+  RAIL: 11 of 207, 18.48 times, 2.5 asked, near u 352 v 530 z 1507
+  PIVOT: 133 of 600, 4.50 times, 1.5 asked, near u 409 v 320 z 545
+  cage's bolts need 871 N of pull to keep from tipping, 10900 given: 12.51 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -583 and -159, side +1 515 and 1278
+  rail's upper end sideways 61, lowest tread higher at the rail's side by -18
 
 ground_push_in: loose: A +1
-  LINK: 37 of 207, 5.60 times, 2.5 asked, near u 409 v -320 z 545
-  BAR: 43 of 207, 4.82 times, 2.5 asked, near u 229 v 0 z 545
-  REAR: 34 of 105, 3.11 times, 1.5 asked, near u 287 v 249 z 545
-  CHEEK: 37 of 105, 2.86 times, 1.5 asked, near u 384 v 249 z 545
-  KNEE: 203 of 345, 1.70 times, 1.5 asked, near u 352 v 265 z 545
-  POST: 62 of 207, 3.33 times, 2.5 asked, near u 352 v 530 z 829
-  RAIL: 11 of 207, 18.55 times, 2.5 asked, near u 352 v 530 z 1489
-  PIVOT: 184 of 600, 3.26 times, 1.5 asked, near u 229 v 320 z 545
-  cage's bolts need 1639 N of pull to keep from tipping, 10900 given: 6.65 times, 1.5 asked
-  holders, rear and front crossbar: side -1 537 and 545, side +1 -813 and 782
-  rail's upper end sideways -52, lowest tread higher at the rail's side by 0
+  LINK: 29 of 207, 7.04 times, 2.5 asked, near u 473 v -320 z 496
+  FILLED: 27 of 207, 7.62 times, 2.5 asked, near u 386 v 320 z 563
+  BAR: 37 of 207, 5.61 times, 2.5 asked, near u 409 v 0 z 545
+  CORED: 28 of 207, 7.51 times, 2.5 asked, near u 229 v 0 z 545
+  REAR: 41 of 105, 2.57 times, 1.5 asked, near u 287 v 249 z 545
+  CHEEK: 30 of 105, 3.51 times, 1.5 asked, near u 384 v 173 z 545
+  KNEE: 206 of 345, 1.67 times, 1.5 asked, near u 352 v 265 z 545
+  POST: 64 of 207, 3.25 times, 2.5 asked, near u 352 v 530 z 829
+  RAIL: 11 of 207, 18.56 times, 2.5 asked, near u 352 v 530 z 1507
+  PIVOT: 131 of 600, 4.57 times, 1.5 asked, near u 229 v 320 z 545
+  cage's bolts need 1176 N of pull to keep from tipping, 10900 given: 9.27 times, 1.5 asked
+  holders, rear and front crossbar: side -1 637 and 465, side +1 -973 and 921
+  rail's upper end sideways -54, lowest tread higher at the rail's side by 0
 
-air_push_out: all feet or slings at work
-  LINK: 43 of 207, 4.84 times, 2.5 asked, near u 96 v 320 z 501
-  BAR: 43 of 207, 4.77 times, 2.5 asked, near u 118 v 0 z 455
-  REAR: 31 of 105, 3.41 times, 1.5 asked, near u 176 v 173 z 455
-  CHEEK: 57 of 105, 1.85 times, 1.5 asked, near u 273 v 249 z 455
-  KNEE: 219 of 345, 1.58 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 72 of 207, 2.89 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 21 of 207, 9.65 times, 2.5 asked, near u 241 v 530 z 1399
-  PIVOT: 215 of 600, 2.79 times, 1.5 asked, near u 298 v 320 z 455
-  cage's bolts need 2069 N of pull to keep from tipping, 10900 given: 5.27 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -876 and 184, side +1 -2769 and 5215; slings -1 8, +1 3634
-  rail's upper end sideways 53, lowest tread higher at the rail's side by -3
+air_push_out: loose: sling -1
+  LINK: 28 of 207, 7.28 times, 2.5 asked, near u 151 v -320 z 383
+  FILLED: 36 of 207, 5.77 times, 2.5 asked, near u 285 v 320 z 482
+  BAR: 38 of 207, 5.43 times, 2.5 asked, near u 298 v 0 z 455
+  CORED: 28 of 207, 7.26 times, 2.5 asked, near u 118 v 0 z 455
+  REAR: 36 of 105, 2.89 times, 1.5 asked, near u 176 v 173 z 455
+  CHEEK: 49 of 105, 2.15 times, 1.5 asked, near u 273 v 249 z 455
+  KNEE: 222 of 345, 1.55 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 73 of 207, 2.83 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 21 of 207, 9.67 times, 2.5 asked, near u 241 v 530 z 1417
+  PIVOT: 114 of 600, 5.26 times, 1.5 asked, near u 298 v 320 z 455
+  cage's bolts need 1534 N of pull to keep from tipping, 10900 given: 7.11 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -981 and 260, side +1 -2664 and 5138; slings +1 3642
+  rail's upper end sideways 58, lowest tread higher at the rail's side by -5
 
 air_push_in: all feet or slings at work
-  LINK: 39 of 207, 5.37 times, 2.5 asked, near u 276 v 320 z 501
-  BAR: 32 of 207, 6.43 times, 2.5 asked, near u 118 v 249 z 455
-  REAR: 39 of 105, 2.71 times, 1.5 asked, near u 176 v 249 z 455
-  CHEEK: 40 of 105, 2.64 times, 1.5 asked, near u 273 v 249 z 455
-  KNEE: 217 of 345, 1.59 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 70 of 207, 2.94 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 21 of 207, 9.70 times, 2.5 asked, near u 241 v 530 z 1399
-  PIVOT: 159 of 600, 3.76 times, 1.5 asked, near u 170 v 320 z 729
-  cage's bolts need 2194 N of pull to keep from tipping, 10900 given: 4.97 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -1167 and 2827, side +1 -2478 and 2572; slings -1 2102, +1 1540
-  rail's upper end sideways -49, lowest tread higher at the rail's side by -2
+  LINK: 29 of 207, 7.20 times, 2.5 asked, near u -10 v 320 z 729
+  FILLED: 33 of 207, 6.20 times, 2.5 asked, near u 285 v 320 z 482
+  BAR: 24 of 207, 8.78 times, 2.5 asked, near u 298 v 0 z 455
+  CORED: 17 of 207, 12.00 times, 2.5 asked, near u 118 v 249 z 455
+  REAR: 43 of 105, 2.42 times, 1.5 asked, near u 176 v 249 z 455
+  CHEEK: 33 of 105, 3.17 times, 1.5 asked, near u 273 v 249 z 455
+  KNEE: 221 of 345, 1.56 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 72 of 207, 2.88 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 21 of 207, 9.71 times, 2.5 asked, near u 241 v 530 z 1417
+  PIVOT: 140 of 600, 4.27 times, 1.5 asked, near u 118 v 320 z 455
+  cage's bolts need 1749 N of pull to keep from tipping, 10900 given: 6.23 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -930 and 2618, side +1 -2715 and 2781; slings -1 2028, +1 1614
+  rail's upper end sideways -52, lowest tread higher at the rail's side by -2
 
-ground_two_people_and_push_out: loose: A +1, A -1
-  LINK: 58 of 207, 3.60 times, 2.5 asked, near u 370 v 320 z 575
-  BAR: 29 of 207, 7.23 times, 2.5 asked, near u 229 v 0 z 545
-  REAR: 22 of 105, 4.68 times, 1.5 asked, near u 287 v 249 z 545
-  CHEEK: 57 of 105, 1.86 times, 1.5 asked, near u 384 v 249 z 545
-  KNEE: 206 of 345, 1.67 times, 1.5 asked, near u 352 v 265 z 545
-  POST: 63 of 207, 3.27 times, 2.5 asked, near u 352 v 530 z 829
-  RAIL: 11 of 207, 18.45 times, 2.5 asked, near u 352 v 530 z 1489
-  PIVOT: 173 of 600, 3.48 times, 1.5 asked, near u 409 v 320 z 545
-  cage's bolts need 915 N of pull to keep from tipping, 10900 given: 11.92 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -487 and 20, side +1 141 and 1831
-  rail's upper end sideways 53, lowest tread higher at the rail's side by -0
+ground_two_people_and_push_out: loose: A -1, A +1
+  LINK: 41 of 207, 5.03 times, 2.5 asked, near u 473 v 320 z 496
+  FILLED: 43 of 207, 4.85 times, 2.5 asked, near u 386 v 320 z 563
+  BAR: 24 of 207, 8.62 times, 2.5 asked, near u 664 v 20 z 348
+  CORED: 17 of 207, 11.88 times, 2.5 asked, near u 229 v 0 z 545
+  REAR: 27 of 105, 3.84 times, 1.5 asked, near u 287 v 249 z 545
+  CHEEK: 53 of 105, 1.98 times, 1.5 asked, near u 384 v 249 z 545
+  KNEE: 209 of 345, 1.65 times, 1.5 asked, near u 352 v 265 z 545
+  POST: 65 of 207, 3.19 times, 2.5 asked, near u 352 v 530 z 829
+  RAIL: 11 of 207, 18.47 times, 2.5 asked, near u 352 v 530 z 1507
+  PIVOT: 119 of 600, 5.02 times, 1.5 asked, near u 409 v 320 z 545
+  cage's bolts need 793 N of pull to keep from tipping, 10900 given: 13.75 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -580 and 85, side +1 234 and 1765
+  rail's upper end sideways 54, lowest tread higher at the rail's side by -0
 
 air_two_people_and_push_out: all feet or slings at work
-  LINK: 58 of 207, 3.55 times, 2.5 asked, near u 96 v 320 z 501
-  BAR: 49 of 207, 4.22 times, 2.5 asked, near u 118 v 0 z 455
-  REAR: 32 of 105, 3.28 times, 1.5 asked, near u 176 v 173 z 455
-  CHEEK: 63 of 105, 1.68 times, 1.5 asked, near u 273 v 249 z 455
-  KNEE: 219 of 345, 1.57 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 72 of 207, 2.87 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 21 of 207, 9.63 times, 2.5 asked, near u 241 v 530 z 1399
-  PIVOT: 238 of 600, 2.52 times, 1.5 asked, near u 298 v 320 z 455
-  cage's bolts need 2423 N of pull to keep from tipping, 10900 given: 4.50 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -1476 and 1059, side +1 -4400 and 7906; slings -1 414, +1 5217
-  rail's upper end sideways 55, lowest tread higher at the rail's side by -5
+  LINK: 37 of 207, 5.61 times, 2.5 asked, near u 33 v 320 z 637
+  FILLED: 43 of 207, 4.77 times, 2.5 asked, near u 285 v 320 z 482
+  BAR: 43 of 207, 4.87 times, 2.5 asked, near u 298 v 0 z 455
+  CORED: 33 of 207, 6.37 times, 2.5 asked, near u 118 v 0 z 455
+  REAR: 38 of 105, 2.75 times, 1.5 asked, near u 176 v 173 z 455
+  CHEEK: 54 of 105, 1.94 times, 1.5 asked, near u 273 v 249 z 455
+  KNEE: 223 of 345, 1.55 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 73 of 207, 2.82 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 21 of 207, 9.65 times, 2.5 asked, near u 241 v 530 z 1417
+  PIVOT: 126 of 600, 4.76 times, 1.5 asked, near u 298 v 320 z 455
+  cage's bolts need 1754 N of pull to keep from tipping, 10900 given: 6.22 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -1411 and 965, side +1 -4466 and 8000; slings -1 211, +1 5421
+  rail's upper end sideways 59, lowest tread higher at the rail's side by -5
 
 air_two_people_and_push_in: all feet or slings at work
-  LINK: 49 of 207, 4.25 times, 2.5 asked, near u 96 v -320 z 501
-  BAR: 41 of 207, 5.11 times, 2.5 asked, near u 118 v -280 z 455
-  REAR: 47 of 105, 2.26 times, 1.5 asked, near u 176 v 249 z 455
-  CHEEK: 31 of 105, 3.34 times, 1.5 asked, near u 273 v 249 z 455
-  KNEE: 216 of 345, 1.60 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 69 of 207, 2.98 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 21 of 207, 9.73 times, 2.5 asked, near u 241 v 530 z 1399
-  PIVOT: 188 of 600, 3.19 times, 1.5 asked, near u 170 v 320 z 729
-  cage's bolts need 2388 N of pull to keep from tipping, 10900 given: 4.57 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -3486 and 6992, side +1 -2391 and 1973; slings -1 5152, +1 480
-  rail's upper end sideways -48, lowest tread higher at the rail's side by 6
+  LINK: 33 of 207, 6.29 times, 2.5 asked, near u 33 v -320 z 637
+  FILLED: 35 of 207, 5.94 times, 2.5 asked, near u 105 v -320 z 482
+  BAR: 23 of 207, 9.11 times, 2.5 asked, near u 434 v -215 z 164
+  CORED: 25 of 207, 8.37 times, 2.5 asked, near u 118 v -280 z 455
+  REAR: 50 of 105, 2.11 times, 1.5 asked, near u 176 v 249 z 455
+  CHEEK: 24 of 105, 4.31 times, 1.5 asked, near u 273 v 249 z 455
+  KNEE: 219 of 345, 1.57 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 71 of 207, 2.92 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 21 of 207, 9.74 times, 2.5 asked, near u 241 v 530 z 1417
+  PIVOT: 130 of 600, 4.61 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 1552 N of pull to keep from tipping, 10900 given: 7.02 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -3585 and 7119, side +1 -2292 and 1846; slings -1 5366, +1 265
+  rail's upper end sideways -52, lowest tread higher at the rail's side by 6
 
 ground_push_along_out: loose: A +1, A -1
-  LINK: 30 of 207, 6.89 times, 2.5 asked, near u 170 v 320 z 729
-  BAR: 33 of 207, 6.23 times, 2.5 asked, near u 170 v 280 z 729
-  REAR: 44 of 105, 2.36 times, 1.5 asked, near u 287 v 249 z 545
-  CHEEK: 52 of 105, 2.01 times, 1.5 asked, near u 384 v 249 z 545
-  KNEE: 124 of 345, 2.77 times, 1.5 asked, near u 352 v 265 z 545
-  POST: 31 of 207, 6.78 times, 2.5 asked, near u 352 v 530 z 829
-  RAIL: 8 of 207, 24.68 times, 2.5 asked, near u 320 v 530 z 1514
-  PIVOT: 189 of 600, 3.17 times, 1.5 asked, near u 170 v 320 z 729
-  cage's bolts need 4263 N of pull to keep from tipping, 10900 given: 2.56 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -353 and 524, side +1 -4383 and 5451
-  rail's upper end sideways -6, lowest tread higher at the rail's side by 0
+  LINK: 28 of 207, 7.52 times, 2.5 asked, near u 170 v 320 z 729
+  FILLED: 13 of 207, 15.96 times, 2.5 asked, near u 386 v 320 z 563
+  BAR: 30 of 207, 6.90 times, 2.5 asked, near u 409 v 249 z 545
+  CORED: 20 of 207, 10.27 times, 2.5 asked, near u 170 v 280 z 729
+  REAR: 47 of 105, 2.22 times, 1.5 asked, near u 287 v 249 z 545
+  CHEEK: 53 of 105, 1.97 times, 1.5 asked, near u 384 v 249 z 545
+  KNEE: 124 of 345, 2.78 times, 1.5 asked, near u 352 v 265 z 545
+  POST: 31 of 207, 6.60 times, 2.5 asked, near u 352 v 530 z 829
+  RAIL: 8 of 207, 24.68 times, 2.5 asked, near u 320 v 530 z 1532
+  PIVOT: 241 of 600, 2.49 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 4222 N of pull to keep from tipping, 10900 given: 2.58 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -227 and 402, side +1 -4597 and 5662
+  rail's upper end sideways -5, lowest tread higher at the rail's side by 0
 
 ground_push_along_in: loose: B +1, B -1
-  LINK: 34 of 207, 6.00 times, 2.5 asked, near u 190 v 320 z 575
-  BAR: 21 of 207, 9.75 times, 2.5 asked, near u 229 v 249 z 545
-  REAR: 41 of 105, 2.59 times, 1.5 asked, near u 287 v 249 z 545
-  CHEEK: 50 of 105, 2.09 times, 1.5 asked, near u 894 v 249 z 152
-  KNEE: 126 of 345, 2.73 times, 1.5 asked, near u 352 v 265 z 545
-  POST: 31 of 207, 6.64 times, 2.5 asked, near u 352 v 530 z 829
-  RAIL: 8 of 207, 24.68 times, 2.5 asked, near u 320 v 530 z 1514
-  PIVOT: 126 of 600, 4.77 times, 1.5 asked, near u 170 v 320 z 729
-  cage's bolts need 3743 N of pull to keep from tipping, 10900 given: 2.91 times, 1.5 asked
-  holders, rear and front crossbar: side -1 454 and -100, side +1 3254 and -2745
+  LINK: 24 of 207, 8.65 times, 2.5 asked, near u 293 v 320 z 496
+  FILLED: 19 of 207, 10.62 times, 2.5 asked, near u 206 v 320 z 563
+  BAR: 21 of 207, 9.91 times, 2.5 asked, near u 919 v 249 z 152
+  CORED: 13 of 207, 16.35 times, 2.5 asked, near u 229 v 249 z 545
+  REAR: 42 of 105, 2.51 times, 1.5 asked, near u 287 v 249 z 545
+  CHEEK: 51 of 105, 2.05 times, 1.5 asked, near u 894 v 249 z 152
+  KNEE: 126 of 345, 2.74 times, 1.5 asked, near u 352 v 265 z 545
+  POST: 32 of 207, 6.46 times, 2.5 asked, near u 352 v 530 z 829
+  RAIL: 8 of 207, 24.68 times, 2.5 asked, near u 320 v 530 z 1532
+  PIVOT: 151 of 600, 3.98 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 3754 N of pull to keep from tipping, 10900 given: 2.90 times, 1.5 asked
+  holders, rear and front crossbar: side -1 395 and -48, side +1 3401 and -2886
   rail's upper end sideways 4, lowest tread higher at the rail's side by 1
 
 air_push_along_out: all feet or slings at work
-  LINK: 37 of 207, 5.53 times, 2.5 asked, near u 96 v 320 z 501
-  BAR: 34 of 207, 6.01 times, 2.5 asked, near u 118 v 249 z 455
-  REAR: 55 of 105, 1.91 times, 1.5 asked, near u 176 v 249 z 455
-  CHEEK: 64 of 105, 1.64 times, 1.5 asked, near u 545 v 249 z -128
+  LINK: 32 of 207, 6.48 times, 2.5 asked, near u -10 v 320 z 729
+  FILLED: 21 of 207, 9.91 times, 2.5 asked, near u 105 v 320 z 482
+  BAR: 35 of 207, 5.99 times, 2.5 asked, near u 570 v 249 z -128
+  CORED: 21 of 207, 10.00 times, 2.5 asked, near u 118 v 249 z 455
+  REAR: 57 of 105, 1.85 times, 1.5 asked, near u 176 v 249 z 455
+  CHEEK: 66 of 105, 1.58 times, 1.5 asked, near u 545 v 249 z -128
   KNEE: 175 of 345, 1.97 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 35 of 207, 5.85 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 21 of 207, 9.77 times, 2.5 asked, near u 241 v 530 z 1399
-  PIVOT: 142 of 600, 4.22 times, 1.5 asked, near u 170 v 320 z 729
-  cage's bolts need 4114 N of pull to keep from tipping, 10900 given: 2.65 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -1819 and 2303, side +1 -5483 and 6753; slings -1 1798, +1 815
-  rail's upper end sideways -7, lowest tread higher at the rail's side by -3
+  POST: 36 of 207, 5.72 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 21 of 207, 9.76 times, 2.5 asked, near u 241 v 530 z 1417
+  PIVOT: 185 of 600, 3.24 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 4009 N of pull to keep from tipping, 10900 given: 2.72 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -1548 and 2032, side +1 -5843 and 7113; slings -1 1662, +1 951
+  rail's upper end sideways -6, lowest tread higher at the rail's side by -3
 
 air_push_along_in: all feet or slings at work
-  LINK: 31 of 207, 6.61 times, 2.5 asked, near u 170 v 320 z 729
-  BAR: 39 of 207, 5.37 times, 2.5 asked, near u 170 v 177 z 729
-  REAR: 50 of 105, 2.09 times, 1.5 asked, near u 176 v 249 z 455
-  CHEEK: 50 of 105, 2.11 times, 1.5 asked, near u 273 v 249 z 455
+  LINK: 28 of 207, 7.43 times, 2.5 asked, near u 170 v 320 z 729
+  FILLED: 17 of 207, 12.40 times, 2.5 asked, near u 285 v 320 z 482
+  BAR: 23 of 207, 9.08 times, 2.5 asked, near u 298 v 0 z 455
+  CORED: 24 of 207, 8.66 times, 2.5 asked, near u 170 v 177 z 729
+  REAR: 51 of 105, 2.04 times, 1.5 asked, near u 176 v 249 z 455
+  CHEEK: 47 of 105, 2.25 times, 1.5 asked, near u 545 v 249 z -128
   KNEE: 176 of 345, 1.96 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 37 of 207, 5.67 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 21 of 207, 9.81 times, 2.5 asked, near u 241 v 530 z 1399
-  PIVOT: 106 of 600, 5.68 times, 1.5 asked, near u 170 v -320 z 729
-  cage's bolts need 3975 N of pull to keep from tipping, 10900 given: 2.74 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -224 and 708, side +1 237 and 1034; slings -1 312, +1 4359
+  POST: 37 of 207, 5.57 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 21 of 207, 9.80 times, 2.5 asked, near u 241 v 530 z 1417
+  PIVOT: 49 of 600, 12.23 times, 1.5 asked, near u 570 v 320 z -128
+  cage's bolts need 3826 N of pull to keep from tipping, 10900 given: 2.85 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -236 and 720, side +1 337 and 933; slings -1 215, +1 4455
   rail's upper end sideways 11, lowest tread higher at the rail's side by -3
 
 fault_outer_sling_gone: all feet or slings at work
-  LINK: 69 of 207, 3.01 times, 2.5 asked, near u 96 v 320 z 501
-  BAR: 51 of 207, 4.08 times, 2.5 asked, near u 170 v 165 z 729
-  REAR: 22 of 105, 4.69 times, 1.5 asked, near u 176 v 249 z 455
-  CHEEK: 42 of 105, 2.53 times, 1.5 asked, near u 273 v 249 z 455
-  KNEE: 11 of 345, 31.81 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 2 of 207, 99.31 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 0 of 207, 1183.65 times, 2.5 asked, near u 377 v 530 z 1108
-  PIVOT: 258 of 600, 2.33 times, 1.5 asked, near u 170 v 320 z 729
-  cage's bolts need 3069 N of pull to keep from tipping, 10900 given: 3.55 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -2657 and 3688, side +1 -5952 and 9340; slings -1 1974, +1 6156
+  LINK: 59 of 207, 3.52 times, 2.5 asked, near u -10 v 320 z 729
+  FILLED: 39 of 207, 5.30 times, 2.5 asked, near u 118 v 320 z 455
+  BAR: 33 of 207, 6.19 times, 2.5 asked, near u 434 v 165 z 164
+  CORED: 31 of 207, 6.72 times, 2.5 asked, near u 170 v 177 z 729
+  REAR: 19 of 105, 5.51 times, 1.5 asked, near u 176 v 249 z 455
+  CHEEK: 36 of 105, 2.95 times, 1.5 asked, near u 273 v 249 z 455
+  KNEE: 9 of 345, 36.32 times, 1.5 asked, near u 513 v 265 z -128
+  POST: 2 of 207, 110.71 times, 2.5 asked, near u 513 v 530 z 156
+  RAIL: 0 of 207, 1353.91 times, 2.5 asked, near u 467 v 530 z 931
+  PIVOT: 197 of 600, 3.04 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 2615 N of pull to keep from tipping, 10900 given: 4.17 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -2247 and 3278, side +1 -6362 and 9750; slings -1 1549, +1 6581
   rail's upper end sideways 9, lowest tread higher at the rail's side by -10
 
 fault_outer_sling_gone_push_out: all feet or slings at work
-  LINK: 62 of 207, 3.31 times, 2.5 asked, near u 276 v 320 z 501
-  BAR: 55 of 207, 3.77 times, 2.5 asked, near u 118 v 0 z 455
-  REAR: 27 of 105, 3.88 times, 1.5 asked, near u 176 v 173 z 455
-  CHEEK: 68 of 105, 1.55 times, 1.5 asked, near u 273 v 249 z 455
-  KNEE: 220 of 345, 1.57 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 72 of 207, 2.86 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 22 of 207, 9.62 times, 2.5 asked, near u 241 v 530 z 1399
-  PIVOT: 280 of 600, 2.14 times, 1.5 asked, near u 298 v 320 z 455
-  cage's bolts need 2383 N of pull to keep from tipping, 10900 given: 4.57 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -1790 and 1373, side +1 -4087 and 7592; slings -1 414, +1 5217
-  rail's upper end sideways 58, lowest tread higher at the rail's side by -9
+  LINK: 43 of 207, 4.83 times, 2.5 asked, near u 33 v 320 z 637
+  FILLED: 47 of 207, 4.42 times, 2.5 asked, near u 285 v 320 z 482
+  BAR: 47 of 207, 4.45 times, 2.5 asked, near u 298 v 0 z 455
+  CORED: 37 of 207, 5.58 times, 2.5 asked, near u 118 v 0 z 455
+  REAR: 35 of 105, 3.01 times, 1.5 asked, near u 176 v 173 z 455
+  CHEEK: 59 of 105, 1.78 times, 1.5 asked, near u 273 v 249 z 455
+  KNEE: 223 of 345, 1.54 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 74 of 207, 2.80 times, 2.5 asked, near u 241 v 530 z 739
+  RAIL: 21 of 207, 9.64 times, 2.5 asked, near u 241 v 530 z 1417
+  PIVOT: 142 of 600, 4.21 times, 1.5 asked, near u 298 v 320 z 455
+  cage's bolts need 1941 N of pull to keep from tipping, 10900 given: 5.62 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -1576 and 1130, side +1 -4301 and 7835; slings -1 39, +1 5592
+  rail's upper end sideways 61, lowest tread higher at the rail's side by -8
 
-fault_hole_on_the_rails_side: loose: A +1, A -1
-  LINK: 56 of 207, 3.73 times, 2.5 asked, near u 442 v 320 z 381
-  BAR: 34 of 207, 6.15 times, 2.5 asked, near u 664 v 20 z 348
-  REAR: 13 of 105, 7.97 times, 1.5 asked, near u 797 v 249 z 152
-  CHEEK: 21 of 105, 4.98 times, 1.5 asked, near u 894 v 249 z 152
-  KNEE: 3 of 345, 108.34 times, 1.5 asked, near u 862 v 265 z 152
-  POST: 1 of 207, 265.44 times, 2.5 asked, near u 862 v 530 z 436
-  RAIL: 0 of 207, 5764.28 times, 2.5 asked, near u 777 v 530 z 1162
-  PIVOT: 244 of 600, 2.46 times, 1.5 asked, near u 664 v -320 z 348
-  cage's bolts need 1431 N of pull to keep from tipping, 10900 given: 7.61 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -488 and 194, side +1 -136 and 1252
+fault_hole_on_the_rails_side: loose: A +1
+  LINK: 61 of 207, 3.37 times, 2.5 asked, near u 452 v 320 z 373
+  FILLED: 32 of 207, 6.49 times, 2.5 asked, near u 206 v 320 z 563
+  BAR: 36 of 207, 5.69 times, 2.5 asked, near u 664 v 20 z 348
+  CORED: 6 of 207, 31.97 times, 2.5 asked, near u 170 v 280 z 729
+  REAR: 12 of 105, 9.10 times, 1.5 asked, near u 797 v 249 z 152
+  CHEEK: 19 of 105, 5.57 times, 1.5 asked, near u 894 v 249 z 152
+  KNEE: 4 of 345, 92.71 times, 1.5 asked, near u 352 v 265 z 545
+  POST: 1 of 207, 220.77 times, 2.5 asked, near u 862 v 530 z 436
+  RAIL: 0 of 207, 4923.04 times, 2.5 asked, near u 607 v 530 z 1310
+  PIVOT: 113 of 600, 5.31 times, 1.5 asked, near u 919 v -320 z 152
+  cage's bolts need 628 N of pull to keep from tipping, 10900 given: 17.35 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -123 and -90, side +1 -523 and 1560
   rail's upper end sideways 22, lowest tread higher at the rail's side by -50
 
-fault_hole_on_the_other_side: loose: A +1
-  LINK: 54 of 207, 3.84 times, 2.5 asked, near u 622 v 320 z 381
-  BAR: 34 of 207, 6.00 times, 2.5 asked, near u 664 v -215 z 348
-  REAR: 17 of 105, 6.20 times, 1.5 asked, near u 797 v 249 z 152
-  CHEEK: 26 of 105, 4.02 times, 1.5 asked, near u 894 v 249 z 152
-  KNEE: 2 of 345, 195.67 times, 1.5 asked, near u 352 v 265 z 545
-  POST: 0 of 207, 479.37 times, 2.5 asked, near u 862 v 530 z 436
-  RAIL: 0 of 207, 10410.23 times, 2.5 asked, near u 607 v 530 z 1292
-  PIVOT: 256 of 600, 2.35 times, 1.5 asked, near u 664 v 320 z 348
-  cage's bolts need 1561 N of pull to keep from tipping, 10900 given: 6.98 times, 1.5 asked
-  holders, rear and front crossbar: side -1 289 and 817, side +1 -921 and 638
-  rail's upper end sideways -22, lowest tread higher at the rail's side by 50
-
-KNOWN SHORTFALLS, unmet: the link under two people of 2 kN on one side of the lowest tread, lower end in the air
+fault_hole_on_the_other_side: loose: A +1, A -1
+  LINK: 61 of 207, 3.39 times, 2.5 asked, near u 632 v 320 z 373
+  FILLED: 31 of 207, 6.59 times, 2.5 asked, near u 206 v -320 z 563
+  BAR: 37 of 207, 5.53 times, 2.5 asked, near u 664 v -165 z 348
+  CORED: 6 of 207, 36.94 times, 2.5 asked, near u 170 v -320 z 729
+  REAR: 15 of 105, 6.89 times, 1.5 asked, near u 797 v 249 z 152
+  CHEEK: 24 of 105, 4.33 times, 1.5 asked, near u 894 v 249 z 152
+  KNEE: 1 of 345, 404.37 times, 1.5 asked, near u 862 v 265 z 152
+  POST: 0 of 207, 962.99 times, 2.5 asked, near u 862 v 530 z 436
+  RAIL: 0 of 207, 21473.59 times, 2.5 asked, near u 777 v 530 z 1180
+  PIVOT: 103 of 600, 5.83 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 893 N of pull to keep from tipping, 10900 given: 12.21 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -10 and 1040, side +1 -613 and 407
+  rail's upper end sideways -23, lowest tread higher at the rail's side by 50
 
 both_squeezed_to_the_rails_side: all feet or slings at work
-  LINK: 84 of 207, 2.46 times, 2.5 asked, near u 96 v 320 z 501   FAILS
-  BAR: 50 of 207, 4.13 times, 2.5 asked, near u 118 v 249 z 455
-  REAR: 19 of 105, 5.46 times, 1.5 asked, near u 448 v 249 z -128
-  CHEEK: 38 of 105, 2.75 times, 1.5 asked, near u 273 v 249 z 455
-  KNEE: 8 of 345, 45.21 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 1 of 207, 141.16 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 0 of 207, 1682.37 times, 2.5 asked, near u 377 v 530 z 1108
-  PIVOT: 264 of 600, 2.27 times, 1.5 asked, near u 170 v 320 z 729
-  cage's bolts need 2764 N of pull to keep from tipping, 10900 given: 3.94 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -2727 and 3758, side +1 -7393 and 10782; slings -1 2543, +1 7125
-  rail's upper end sideways 7, lowest tread higher at the rail's side by -9
+  LINK: 64 of 207, 3.22 times, 2.5 asked, near u 331 v 320 z 383
+  FILLED: 48 of 207, 4.32 times, 2.5 asked, near u 105 v 320 z 482
+  BAR: 40 of 207, 5.24 times, 2.5 asked, near u 570 v 249 z -128
+  CORED: 31 of 207, 6.65 times, 2.5 asked, near u 118 v 249 z 455
+  REAR: 19 of 105, 5.47 times, 1.5 asked, near u 448 v 249 z -128
+  CHEEK: 37 of 105, 2.88 times, 1.5 asked, near u 545 v 249 z -128
+  KNEE: 6 of 345, 53.08 times, 1.5 asked, near u 513 v 265 z -128
+  POST: 1 of 207, 161.80 times, 2.5 asked, near u 513 v 530 z 156
+  RAIL: 0 of 207, 1978.59 times, 2.5 asked, near u 331 v 530 z 1223
+  PIVOT: 205 of 600, 2.93 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 2444 N of pull to keep from tipping, 10900 given: 4.46 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -2337 and 3369, side +1 -7782 and 11171; slings -1 2193, +1 7475
+  rail's upper end sideways 7, lowest tread higher at the rail's side by -8
 
 both_squeezed_away_from_the_rail: all feet or slings at work
-  LINK: 92 of 207, 2.25 times, 2.5 asked, near u 96 v -320 z 501   FAILS
-  BAR: 60 of 207, 3.48 times, 2.5 asked, near u 118 v -215 z 455
-  REAR: 27 of 105, 3.84 times, 1.5 asked, near u 176 v 249 z 455
-  CHEEK: 47 of 105, 2.22 times, 1.5 asked, near u 273 v 249 z 455
-  KNEE: 14 of 345, 24.02 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 3 of 207, 75.00 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 0 of 207, 893.91 times, 2.5 asked, near u 467 v 530 z 913
-  PIVOT: 238 of 600, 2.52 times, 1.5 asked, near u 170 v -320 z 729
-  cage's bolts need 2120 N of pull to keep from tipping, 10900 given: 5.14 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -5428 and 8817, side +1 -4691 and 5723; slings -1 7068, +1 2600
-  rail's upper end sideways 5, lowest tread higher at the rail's side by 11
+  LINK: 66 of 207, 3.16 times, 2.5 asked, near u 331 v -320 z 383
+  FILLED: 52 of 207, 4.00 times, 2.5 asked, near u 105 v -320 z 482
+  BAR: 57 of 207, 3.65 times, 2.5 asked, near u 570 v -215 z -128
+  CORED: 41 of 207, 5.09 times, 2.5 asked, near u 118 v -215 z 455
+  REAR: 26 of 105, 4.00 times, 1.5 asked, near u 448 v 173 z -128
+  CHEEK: 45 of 105, 2.32 times, 1.5 asked, near u 545 v 249 z -128
+  KNEE: 14 of 345, 24.81 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 3 of 207, 75.62 times, 2.5 asked, near u 513 v 530 z 156
+  RAIL: 0 of 207, 924.74 times, 2.5 asked, near u 331 v 530 z 1223
+  PIVOT: 159 of 600, 3.77 times, 1.5 asked, near u 170 v -320 z 729
+  cage's bolts need 1730 N of pull to keep from tipping, 10900 given: 6.30 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -5852 and 9241, side +1 -4267 and 5299; slings -1 7413, +1 2255
+  rail's upper end sideways 6, lowest tread higher at the rail's side by 10
 
 both_squeezed_to_the_rails_side_sling_gone: all feet or slings at work
-  LINK: 86 of 207, 2.41 times, 2.5 asked, near u 96 v 320 z 501   FAILS
-  BAR: 61 of 207, 3.41 times, 2.5 asked, near u 170 v 177 z 729
-  REAR: 26 of 105, 4.02 times, 1.5 asked, near u 176 v 249 z 455
-  CHEEK: 51 of 105, 2.06 times, 1.5 asked, near u 273 v 249 z 455
-  KNEE: 11 of 345, 31.99 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 2 of 207, 99.88 times, 2.5 asked, near u 241 v 530 z 739
-  RAIL: 0 of 207, 1190.42 times, 2.5 asked, near u 467 v 530 z 913
-  PIVOT: 306 of 600, 1.96 times, 1.5 asked, near u 170 v 320 z 729
-  cage's bolts need 3607 N of pull to keep from tipping, 10900 given: 3.02 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -3096 and 4127, side +1 -7024 and 10412; slings -1 2480, +1 7189
-  rail's upper end sideways 11, lowest tread higher at the rail's side by -13
+  LINK: 70 of 207, 2.94 times, 2.5 asked, near u -10 v 320 z 729
+  FILLED: 50 of 207, 4.10 times, 2.5 asked, near u 298 v 320 z 455
+  BAR: 41 of 207, 5.05 times, 2.5 asked, near u 570 v 249 z -128
+  CORED: 37 of 207, 5.54 times, 2.5 asked, near u 170 v 177 z 729
+  REAR: 22 of 105, 4.71 times, 1.5 asked, near u 176 v 249 z 455
+  CHEEK: 43 of 105, 2.44 times, 1.5 asked, near u 273 v 249 z 455
+  KNEE: 9 of 345, 36.88 times, 1.5 asked, near u 513 v 265 z -128
+  POST: 2 of 207, 112.42 times, 2.5 asked, near u 513 v 530 z 156
+  RAIL: 0 of 207, 1374.77 times, 2.5 asked, near u 422 v 530 z 1028
+  PIVOT: 225 of 600, 2.66 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 3100 N of pull to keep from tipping, 10900 given: 3.52 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -2529 and 3561, side +1 -7590 and 10979; slings -1 1911, +1 7757
+  rail's upper end sideways 10, lowest tread higher at the rail's side by -12
 
 both_squeezed_away_from_the_rail_its_sling_gone: all feet or slings at work
-  LINK: 95 of 207, 2.17 times, 2.5 asked, near u 96 v -320 z 501   FAILS
-  BAR: 77 of 207, 2.70 times, 2.5 asked, near u 118 v -177 z 455
-  REAR: 34 of 105, 3.11 times, 1.5 asked, near u 176 v 249 z 455
-  CHEEK: 59 of 105, 1.78 times, 1.5 asked, near u 273 v 249 z 455
-  KNEE: 17 of 345, 19.93 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 3 of 207, 62.22 times, 2.5 asked, near u 513 v 530 z 156
-  RAIL: 0 of 207, 741.56 times, 2.5 asked, near u 467 v 530 z 913
-  PIVOT: 316 of 600, 1.90 times, 1.5 asked, near u 170 v 320 z 729
-  cage's bolts need 2565 N of pull to keep from tipping, 10900 given: 4.25 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -4644 and 8032, side +1 -5476 and 6507; slings -1 6989, +1 2679
-  rail's upper end sideways 4, lowest tread higher at the rail's side by 16
+  LINK: 72 of 207, 2.89 times, 2.5 asked, near u 33 v -320 z 637
+  FILLED: 55 of 207, 3.76 times, 2.5 asked, near u 298 v -320 z 455
+  BAR: 58 of 207, 3.56 times, 2.5 asked, near u 570 v -165 z -128
+  CORED: 53 of 207, 3.92 times, 2.5 asked, near u 118 v -177 z 455
+  REAR: 28 of 105, 3.69 times, 1.5 asked, near u 176 v 249 z 455
+  CHEEK: 47 of 105, 2.22 times, 1.5 asked, near u 273 v 249 z 455
+  KNEE: 17 of 345, 20.45 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 3 of 207, 62.34 times, 2.5 asked, near u 513 v 530 z 156
+  RAIL: 0 of 207, 762.41 times, 2.5 asked, near u 331 v 530 z 1223
+  PIVOT: 192 of 600, 3.12 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 1698 N of pull to keep from tipping, 10900 given: 6.42 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -5351 and 8739, side +1 -4769 and 5800; slings -1 7594, +1 2074
+  rail's upper end sideways 5, lowest tread higher at the rail's side by 15
 
 one_away_from_the_rail_one_in_the_middle_its_sling_gone: all feet or slings at work
-  LINK: 84 of 207, 2.47 times, 2.5 asked, near u 118 v 320 z 455   FAILS
-  BAR: 66 of 207, 3.15 times, 2.5 asked, near u 118 v -177 z 455
-  REAR: 30 of 105, 3.48 times, 1.5 asked, near u 176 v 249 z 455
-  CHEEK: 54 of 105, 1.94 times, 1.5 asked, near u 273 v 249 z 455
-  KNEE: 16 of 345, 21.49 times, 1.5 asked, near u 241 v 265 z 455
-  POST: 3 of 207, 67.09 times, 2.5 asked, near u 513 v 530 z 156
-  RAIL: 0 of 207, 799.54 times, 2.5 asked, near u 377 v 530 z 1108
-  PIVOT: 315 of 600, 1.91 times, 1.5 asked, near u 170 v 320 z 729
-  cage's bolts need 2639 N of pull to keep from tipping, 10900 given: 4.13 times, 1.5 asked
-  holders, rear and front crossbar: side -1 -3928 and 6727, side +1 -6192 and 7813; slings -1 5856, +1 3812
-  rail's upper end sideways 5, lowest tread higher at the rail's side by 11
+  LINK: 60 of 207, 3.44 times, 2.5 asked, near u -10 v -320 z 729
+  FILLED: 47 of 207, 4.37 times, 2.5 asked, near u 118 v 320 z 455
+  BAR: 45 of 207, 4.57 times, 2.5 asked, near u 570 v -165 z -128
+  CORED: 46 of 207, 4.53 times, 2.5 asked, near u 118 v -177 z 455
+  REAR: 30 of 105, 3.49 times, 1.5 asked, near u 448 v 173 z -128
+  CHEEK: 55 of 105, 1.90 times, 1.5 asked, near u 545 v 249 z -128
+  KNEE: 15 of 345, 22.27 times, 1.5 asked, near u 241 v 265 z 455
+  POST: 3 of 207, 67.88 times, 2.5 asked, near u 513 v 530 z 156
+  RAIL: 0 of 207, 830.08 times, 2.5 asked, near u 241 v 530 z 1417
+  PIVOT: 202 of 600, 2.96 times, 1.5 asked, near u 170 v 320 z 729
+  cage's bolts need 1946 N of pull to keep from tipping, 10900 given: 5.60 times, 1.5 asked
+  holders, rear and front crossbar: side -1 -4389 and 7189, side +1 -5730 and 7351; slings -1 6242, +1 3426
+  rail's upper end sideways 6, lowest tread higher at the rail's side by 9
+
+THE SAME WITH ANOTHER SLEEVE between pivot and link, worst of all cases
+  sleeve of 300 MPa: LINK 3.00, FILLED 4.40, BAR 3.41, CORED 3.58, REAR 1.84, CHEEK 1.57, KNEE 1.54, POST 2.79, RAIL 9.63, PIVOT 2.34
+  sleeve of 2000 MPa: LINK 2.61, FILLED 3.57, BAR 3.63, CORED 4.06, REAR 1.85, CHEEK 1.59, KNEE 1.54, POST 2.81, RAIL 9.64, PIVOT 2.55

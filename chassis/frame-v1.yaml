@@ -4,7 +4,7 @@
 # box: [x0, x1, y0, y1, z0, z1]; pair: true = the same part mirrored to the other side (y -> -y). fl = middle line of a flange.
 version: 1.1
 status: "for layout and CAD, 2026-12-25. Parts of version 1 stand where they stood, except the neck's rear cross-member, 43 forward and 20 down; new or changed: steps_at_the_doors, brackets_on_webs, the rear cross-member of the neck, the guard's arm plates with the last cross-member 24 shorter. Sums: sim/gooseneck/fittings.py"
-heights: {rails_top: 699.5, floor_underside: 700, finished_floor: "845, 8 more than before: the floor is drawn 145 thick. Everything of the house above the frame moves up 8, the frame and the battery stay", lowest_part: "axle tubes, 230"}
+heights: {rails_top: 699.5, floor_underside: 700, finished_floor: "845, 8 more than before: the floor is drawn 145 thick. Everything of the house above the frame moves up 8, the frame and the battery stay", lowest_part: "lower edges of the axle hangers, 195; axle tubes 230"}
 materials: {steel: ASTM A572 grade 50 (345 yield), foot: ASTM A572 grade 65 (450 yield), hanger: 700 yield plate, battery: 700 yield, aluminium: 6061-T6}
 neck:
   beam_light: {section: W8x13, d: 203, b: 102, tf: 6.5, tw: 5.8, pair: true, y: 733, z: 1814, x: [-120, 800]}
@@ -17,7 +17,7 @@ neck:
     y: [-729, 729]                                                   # between the webs
     ahead: {section: C4x5.4, d: 102, b: 40, x: 1100, z: 1814}
     rear: {section: tube 4x4x3/16, d: 102, b: 102, x: 1877, z: 1620, turned: "25 degrees, front end down, so that two of its faces point at the curve's centre (x 1545, z 1464.7). In version 1 the channel stood at x 1920, z 1640; the tube would touch the outer flange there", how: "welded to the webs of the upper corner pieces at mid-depth, 58 clear of both flanges", ribs: "behind it on the outer face of each web two ribs 65 x 12, 200 long towards the curve's centre, in line with the tube's two radial faces, ends 10 short of the flanges"}
-  braces: {section: flat 50 x 8, count: 2, crossed: true, from_x: 60, to_x: 1700, z: 1814}
+  braces: {section: flat 40 x 6, count: 2, crossed: true, from_x: 60, to_x: 1700, z: 1814}
 upper_corner:                                                        # one bent piece a side, 53 kg
   pair: true
   y: 733
@@ -42,13 +42,21 @@ welds: {flange_to_web: "both sides, 6 mm, continuous, ground smooth where the cu
 rails: {section: aluminium channel 12 in 8.3 lb/ft, d: 305, b: 102, tf: 11.9, tw: 7.4, pair: true, web: [721, 728.4], flanges: outward to 823, z: [394.5, 699.5], x: [2300, 7230]}
 rail_web_plates: {inner_face: true, t: 12.7 from x 2300 to 3758, was: "to 3500 in version 1; longer for the bolt holes of front steps and bracket a", at_axles: "12.7 mm on the OUTER face between the flanges, x 4590 to 6240, z 407 to 687, y 728.4 to 741.1. Edges chamfered for the rail's inner corner radius, about 10; insulated from steel"}
 cross_members: {section: aluminium tube 5x4x3/16, d: 127, b: 102, between_webs: 1442, shorter: "at x 3305 only 1416 long, the 12.7 web plates lie between web and angles; at x 7100 only 1418, the guard's 12 mm arm plates do", z: [573, 700], x: [3305, 3890, 4500, 7100], ends: "angle 102 x 76 x 12.7 over the web's height on both sides, M12, 16 mm angles at the strap points"}
-battery_tubes: {weight: "not in the frame's 1,610 kg, only in the battery's", source: "DEC-055, sim/floor-pack/dec-055.yaml", x: [5061, 6129], section: tube 80x80x4, z: [558, 638], shelves: under each tube end, ring: "988 mm long, goes in from above with both rails standing: their flanges point outward, 1,442 clear between the webs. The hangers are 12 mm plates on the inner faces, x 4831 to 5281 and 5731 to 6181, z 366 to 684: only 1,418 clear there. Both battery tubes stand wholly on them. So both tubes are 1,412 long with 3 mm of shims at each end and end at the hanger plates. They share the hangers' bolts, see hanger_bolts. Every joint at a rail is bolted, so a rail may also stay loose until the ring is in. Before the floors. The batteries come last, from below, each on its own cradle"}
+battery_tubes: {weight: "not in the frame's 1,610 kg, only in the battery's", source: "DEC-055, sim/floor-pack-road/lower_frame.yaml (8 lower since 2026-12-26)", x: [5061, 6129], section: tube 80x80x4, z: [550, 630], shelves: under each tube end, ring: "988 mm long, goes in from above with both rails standing: their flanges point outward, 1,442 clear between the webs. The hangers are 12 mm plates on the inner faces, x 4831 to 5281 and 5731 to 6181, z 366 to 684: only 1,418 clear there. Both battery tubes stand wholly on them. So both tubes are 1,412 long with 3 mm of shims at each end and end at the hanger plates. They share the hangers' bolts, see hanger_bolts. Every joint at a rail is bolted, so a rail may also stay loose until the ring is in. Before the floors. The batteries come last, from below, each on its own cradle"}
 axles:
   planned: 5610                                                      # from the newest weights: 1,222 kg on the hitch instead of 1,238. Runs at 5630 with 22.5% on the hitch (1,276 kg) cover it, no new run
   middle: 5630                                                       # may move 20 either way with the battery ring in place (DEC-055), then stays; drilled after weighing the bare house. No slots
   hubs: [5180, 6080]
-  tubes: {section: tube 6x4x1/4, x_middle: [5056, 5956], box_x: 102, z: [230, 382], y: [-790, 790], tolerance: 5, why: "passes under the rails, 12.5 mm clear, and is clamped to the hangers, not to the rail. Arm 150 long, hub 84 above the tube's middle under load: an axle that starts about 10 degrees up; the maker's chart has to confirm height and travel"}
-  hangers: {plate: 450 x 12, material: hanger, z: [366, 684], pair: true, face: "inner face of the rail's web, y 709 to 721", holes: no welding on the axle tube, x: [[4831, 5281], [5731, 6181]], cut_off: "never beyond x 6185 at the rear, also when the axles are moved back: the shared bolt at 6197 stands there", notch: "112 wide, open below, root at z 400: the tube lies in it, the plate does not touch it", clamp_space: "keep free on both faces: x over the hanger, |y| 640 to 800, z 215 to 394; on the inner face up to z 430, where the clamp laps the notch. Outside, over the tube, nothing thicker than 6"}
+  tubes: {section: tube 6x4x3/8, x_middle: [5056, 5956], box_x: 102, z: [230, 382], y: [-790, 790], tolerance: 5, why: "passes under the rails, 12.5 mm clear, and carries its hangers welded on, bolted to the rail; 3/8 wall since DEC-074, 1/4 before. Arm 150 long, hub 84 above the tube's middle under load: an axle that starts about 10 degrees up; the maker's chart has to confirm height and travel"}
+  hangers:                                                           # WELDED ROUND THE TUBE by the axle's maker, DEC-074, sizes in sim/gooseneck/axle_hanger.yaml, which wins. Replaces the plate 450 x 318 with its 112 notch and the clamp of 2026-12-26
+    {plate: 450 x 12, material: "fine-grained steel that welds well, 460 yield", z: [195, 684], pair: true, face: "inner face of the rail's web, y 709 to 721", holes: only the axle's maker welds on the tube, before the rubber goes in, x: [[4831, 5281], [5731, 6181]], cut_off: "never beyond x 6185 at the rear, also when the axles are moved back: the shared bolt at 6197 stands there"}
+  hanger_shape:                                                      # x from the tube's middle, the same to both sides
+    outline: "x 225 from z 684 to 540, sloping to 180 at z 420, 170 at z 300 and 120 at z 195; the plate closes under the tube"
+    opening: "the tube's own outline, 102 x 152 with its round corners, at most 1 wider all round"
+    weld: "fillet 10 on both faces, all round the tube, both edges burr-ground all round to a round groove about 0.5 deep, then coated so that road salt stays off; upper edge ends 2.5 under the rail's flange; heat and order of welding: the maker"
+    fit: "outer faces of an axle's two plates 1,436 to 1,442 apart, between the rails' webs; steel shims at the bolts, 3 a side at most, take the rest. The axle comes with its plates and rises from below, before the battery. To take it out, the battery comes out first or stands propped: three bolt columns carry both"
+    lowest: "the plates' lower edge, z 195; the tubes themselves 230"
+    keep_free: "on both faces, x 180 to both sides of the tube's middle, |y| 690 to 740, z 195 to 394"
   wheel_middle_y: 1010
   hub_z: 390
 brackets_on_webs:                                                    # for the shell's back-up bolts, both sides alike. No holes in flanges
@@ -71,6 +79,8 @@ steps_at_the_doors:                                                  # VERSION 2
     holder: "two flat bars 50 x 8 in one piece from z 486 to 760, one on each side of the guard bar with 1 play, joined above the bar by a 6 mm web, z 635 to 760; arm 8 x 40 on top under the plate"
     pin: "25 mm, steel of 640 yield, straight through both flat bars under the bar, middle z 521, holes 26, with a clip that cannot fall out. So the legs end 49 under the bar, not 10"
     clamp: "M10 hand screw with rubber against the bar, holds sideways"
+    stops: "steel blocks 30 x 20 x 8 on the guard bar, one on each side of each holder with 1 of play, against a push along the wall"
+    landing_rail: "handrail of the landing plate, sim/door-steps/steps.yaml, landing: at both doors a square sleeve 50 x 50 x 4 through the inner end of each holder's arm, middle at z 674, 116 inside the holder's outer face; beam, post and rail are loose and ride in the truck"
     hook: "on the outer flat bar two lugs 8 thick, 30 apart, with a 16 mm pin at z 735; the flight's hook drops over it from above, a 10 mm safety pin under it keeps it from lifting"
     foot_pad: "the flight's foot presses on the outer flat bar at z 550 to 570, where the guard bar stands behind it"
   flight: "in each side the two tubes at least 110 apart; lock pin 16 mm, steel, in a glass-fibre sleeve, through aluminium cores of 14 mm glued into both tubes: 13 kN"
@@ -78,7 +88,7 @@ steps_at_the_doors:                                                  # VERSION 2
     holder_x: [3650, 4210]                                           # middles; door hole 3477 to 4383, middle 3930
     sleeves: "stay on the frame, door side only: steel tube 75 x 75 x 6, x 37.5 each side of the middle, y 743 to 960, z 509.5 to 584.5, in the web's middle, welded to a base plate 160 x 270 x 15, y 728.4 to 743.4, z 412 to 682, on the outer face of the rail's web, long edges chamfered 6 for the rail's inner radius. Cap in the open end for the road"
     base_bolts: {size: M12 class 8.8, dx: [-55, 55], z: [430, 664], inside: "upper ones go through the floor brackets a and b, lower ones through a steel bar 160 x 40 x 10", also: "the brackets' own bolts at z 575, x 3590, 3710, 4150 and 4270, pass through these plates"}
-    arms: "tube 60 x 60 x 5, y 745 to 1407, z 517 to 577, slides into the sleeve with plastic shims, 1 play at most; 16 mm pin across at y 930 with a clip. On its end two plates 90 x 6, z 517 to 760, and a pad 60 x 40 x 6 for the foot at z 540 to 580, with the same lugs, pad face and top arm as at the rear, outer face at y 1407"
+    arms: "tube 60 x 60 x 6, y 745 to 1407, z 517 to 577, slides into the sleeve with plastic shims, 1 play at most; 16 mm pin across at y 930 with a clip. On its end two plates 90 x 6, z 517 to 760, and a pad 60 x 40 x 6 for the foot at z 540 to 580, with the same lugs, pad face and top arm as at the rear, outer face at y 1407"
     on_the_road: "arms, plate and flight ride in the truck, strapped down, 8 kg an arm; only the sleeves stay, 259 inside the house's side"
   rules: "one person at a time on the flight while its lower end hangs. The lower end has to slide and give way: a flight that stands locked on the ground would prop up a sinking house"
   not_shown: "rubber skirts and insulation, door stay, handrail's feet, anything tried by a person"
@@ -89,44 +99,48 @@ hanger_bolts:                                                        # x of the 
   rear: {hanger: [5756, 5856, 5956, 6061], tube: [6061, 6197]}         # 6197 stands beyond the hanger, on a 12 mm packer. No bolt between them: the tube's end covers it
   plate: [450, 12]
   friction: 0.25                                                      # ASSUMED, to be tested on the coated faces
-  worst_bolt: {kN_across: 11.7, case: "braking 0.8 g, rear hanger", at_3g: 11.2, pull_kN: 9.8, pull_case: "0.5 g sideways, front, shared bolt", of_the_grip: 0.55, wear: "0.85 of the limit in the rail's web at the holes, 0.91 in the hanger, notch not counted"}   # CALCULATED, sim/gooseneck/hanger_bolts.py. Without a 60 to 40 split between the axles (about a fifth more) and without prying
+  worst_bolt: {kN_across: 11.8, case: "braking 0.8 g, rear hanger", at_3g: 11.1, pull_kN: 9.8, pull_case: "0.5 g sideways, front, shared bolt", of_the_grip: 0.55, wear: "0.87 of the limit in the rail's web at the holes, 0.91 in the hanger; 0.96 by hand with the plate welded round the tube"}   # CALCULATED, sim/gooseneck/hanger_bolts.py. Without a 60 to 40 split between the axles (about a fifth more) and without prying
   battery_kg: 524
   front_share: 0.7                                                   # ASSUMED, high side
 no_holes: "No hole in either flange of the rails, also not for floor fixings, brackets or pipe clamps, anywhere from x 2300 to 6300: life use there is up to 0.6 without holes and 1.1 with. No hole in any flange of neck, corner pieces or riser."
 legs: {front: {x: 2350, y: 750, each_kN: 52}, rear: {x: 6730, each_kN: 28, note: "ahead of the gas pipes and their guard, behind the wheels; the place legs.py was run with"}, lift_mm: 130, lift_note: "needed to roll a battery in under the axle tubes. Stroke to be chosen for it. Only with the house empty, nobody under it, wheels chocked and the frame resting on stands"}
 ears: {front: "12 mm steel plate across the house, x 2200, under the foot tube at each end, y 640 to 712, hole at y 690, z 410. No ear or bracket on any flange of the corner pieces"}
 rear_guard:                                                          # sizes from reports/gate-3/plan-2-against-rules.md, place agreed with DEC-055. ASSUMED, not run on this frame
-  bar: {box: [7372, 7444, -1133, 1133, 535, 635], fixed_by: "height above the road, lower edge 535; the rule allows 560 at most, and 25 are kept for worn tyres and a high nose. Not from the floor"}
-  arms: "12 mm steel plates in one piece on the inner faces of the rails' webs, |y| 709 to 721: x 6965 to 7230 with z 411 to 683, held by the four bolts of the last cross-member's angles, x 7004 and 7196, z 456 and 638, M16 class 8.8 there instead of M12, holes 17.5, also in the strap's ears; from there z 535 to 635 straight back to the bar. No more than 40 mm outside; 175 kN each in a crash. The gas pipes rise at house y 110 to 320, x 7280 to 7362, between bar and rear wall, outside the arms"
-  carries_the_steps: "yes: 2.7 times to yield with everything on one arm, bar 7.7. The guard's own crash load is still not run: 350 kN spread over the bar needs more than a plain tube 100 x 72 x 6"
+  bar: {box: [7372, 7444, -1133, 1133, 535, 635], steel: "700 yield (S700MC), wall 6, bent and welded", fixed_by: "height above the road, lower edge 535; the rule allows 560 at most, and 25 are kept for worn tyres and a high nose. Not from the floor"}
+  arms: "12 mm steel plates in one piece on the inner faces of the rails' webs, |y| 709 to 721: x 6965 to 7230 with z 411 to 683, held by the four bolts of the last cross-member's angles, x 7004 and 7196, z 456 and 638, M16 class 8.8 there instead of M12, holes 17.5, also in the strap's ears; from there z 535 to 635 to the rail's end at x 7230, where they are welded to the 20 mm end plate of the crush tube, see crash. No more than 40 mm outside; 175 kN each in a crash. The gas pipes rise at house y 110 to 320, x 7280 to 7362, between bar and rear wall, outside the arms"
+  crash: "HAND SUMS, sim/gooseneck/guard_and_clamps.py: the bar in 345 steel holds about 0.67 of the 350 kN. The same box in steel of 700 yield holds 1.36 with all of it yielding, 1.14 to first yield. Between the end of each rail, x 7230, and the bar a crush tube 80 x 80 x 3.5 of S355, 112 long, z 545 to 625, with end plates 100 x 100, 20 thick at the rail and 10 at the bar, takes the place of the 12 x 100 plate: both fold at about 385 kN on average and take 24 kJ in 63 mm, 20 asked. CONDITION: the first peak stays at 215 kN a tube or less, first fold pressed in, to be shown on a press, for the rule's slow test only: at the speed of a crash the tubes are stronger; a plain tube may reach 380 and the bar bends at 238. Crash simulation next; the rule itself asks for a test"
+  carries_the_steps: "yes: 2.7 times to yield with everything on one arm, bar 7.7. With the crush tubes 2.2 on one tube, with a push on the landing's rail as well"
   above: "outdoor units start at the floor's height, 845, so they stand clear above the bar; the lamps have to move behind or beside the bar"
 strap_points: {members_x: [3890, 4500, 7100], lower_corner_pieces: true, each_kN: 21, angle_from_upright: [30, 60]}
 limits: {gross_kg: 5670, hitch_kg: 1225, speed_kmh: 88, note: "provisional, not proven"}
+floor_holes:                                                         # DEC-074, for plumbing, layout, shell and CAD. House axes: x from the front wall, y from the sun wall; frame x = house x + 2437, y = house y - 1073
+  heater_drain: {house_at: [65, 1690], frame_at: [2502, 617], hole: 45, way: "straight down between front wall and front dirty tank (starts at house x 120), inside the door-side rail; pipe end at frame z 440 or lower", free: "frame has nothing in x 2300 to 3254, |y| 0 to 685, above z 380 but the tank's own cradle; bolt heads of the overlap reach in to |y| 690"}
+  rear_tank_vent: {down_house_at: [4608, 45], down_frame_at: [7045, -1028], hole: 36, way: "straight down through the water bay's floor, outside the sun-side rail, whose flange ends at house y 250; ends in open air at frame z 640 or higher, clear of the frost pipe (house x 4535 to 4585)", up_house_at: [4290, 535], up_frame_at: [6727, -538], up_way: "from the tank's lid, 18 inside its walls and 83 from the middle of the dosing can's funnel (house 4352, 590), which leaves 35 of floor between the holes, through the floor, then indoors falling both ways from its crest at house z 350: a pipe under the floor would have to pass below the rail and stand full of water", free: "frame has nothing between house x 4,150 and 4,610, y 420 to 1,720 under the floor"}
 keep_free_answers: {rear_dirty_tank: "house y 465 to 500, x 3775 to 4435, z 547 to 697: free, the rail's web begins at house y 352", frost_pipe: "50 wide, house x 4560 from y 110 to -100, then y -100 forward to x 4150: free, the frame has no outriggers behind the wheels and the rail's flange ends at house y 250", gas_pipes: "may not cross the rails at z 394.5 to 699.5 ahead of house x 4793. Cross under them, top of the pipe 385 at most"}
-open: ["clamp of axle tube to hanger, to be checked before steel is cut: a clamp on one face only could use twice the hanger's life", "axle maker's chart: hub 84 above the tube, travel", "legs, jacks and pads as real parts", "lighter front legs", "axle tube with more reserve, 2,160 mm track", "coupler and chains", "rear guard and lamps", "crash sums for the battery", "truck's rear axle and tyres"]
+open: ["axle hangers welded round the tube: long life 0.79 of the limit on paper with ground weld edges, 1.03 without, and 0.96 at the bolts; no safety factor on top (sim/gooseneck/axle_hanger.txt); an axle maker has to accept plates, weld and the 3/8 tube with its rubber, whose push from inside is still to be added; shaker test of one hanger with a piece of tube", "axle maker's chart: hub 84 above the tube, travel", "legs, jacks and pads as real parts", "lighter front legs", "axle tube with more reserve, 2,160 mm track", "coupler and chains", "rear guard: crash simulation; lamps", "crash sums for the battery", "truck's rear axle and tyres"]
 
 # Weight. CALCULATED from ASSUMED sections. kg: low, likely, high. x behind the pin, z above the road, middle of the part in mm; y: half on each side of the middle line at that distance, 0: spread evenly across
 weight:
-  frame_kg: 1693                                                     # likely; range 1,550 to 1,880. Version 1 had 1,610, range 1,475 to 1,790; version 1.1 adds 83, rows marked v1.1. Reviewer's 1,580 plus 12 for the plates beside the axles and 17 for thicker hangers, rounded
+  frame_kg: 1693                                                     # likely; range 1,550 to 1,880, BEFORE DEC-074, which takes out about 33 against these 1,693: see row changes in reports/gate-2/axle-hangers.md; the shared numbers thread sets the new sum. Version 1 had 1,610, range 1,475 to 1,790; version 1.1 adds 83, rows marked v1.1. Reviewer's 1,580 plus 12 for the plates beside the axles and 17 for thicker hangers, rounded
   includes: axles, brakes, wheels, tyres, legs, rear jacks, coupler, chains
   leaves_out: "spare wheel (rides in the truck), the battery's two tubes and ring, all but 5 kg of the rear guard (35 in the rear guard's own row)"
-  list_sum_kg: 1642                                            # sum of the likely column; most parts can only turn out heavier, so for 1693 multiply every part by 1.031
+  list_sum_kg: 1608                                            # sum of the likely column since DEC-074, 1,642 before; most parts can only turn out heavier, so the 1693 stood 3.1% over it
   against_sway_list: "sway's 1,465 is an older sum of likely values: both corners as bent plates and legs of 52 kN instead of 40 are the main part of the difference, and then the 1,610 is not a sum of likely values"
 parts:
   - {part: "neck beams and risers", kg: [71, 71.8, 75], x: 758, y: +-665, z: 1800}
   - {part: "lower corner pieces with the overlaps", kg: [154, 160, 170], x: 2360, y: +-735, z: 620}
   - {part: "upper corner pieces", kg: [102, 106, 113], x: 1660, y: +-735, z: 1700}
   - {part: "pin beam", kg: [37, 38.2, 41], x: 0, y: 0, z: 1730}
-  - {part: "light cross-members, foot brace, diagonals", kg: [57.9, 57.9, 67], x: 1630, y: 0, z: 1400}
+  - {part: "light cross-members, foot brace, diagonals", kg: [52.4, 52.4, 61.5], x: 1630, y: 0, z: 1400}
   - {part: "cover plates, gussets, stiffeners, bolts", kg: [30, 49, 75], x: 1700, y: 0, z: 1200}
   - {part: "lower rails", kg: [118.704, 120.5, 125.332], x: 4765, y: +-745, z: 550}
-  - {part: "aluminium cross-members, outriggers", kg: [50, 55, 63], x: 4881, y: 0, z: 620}
+  - {part: "aluminium cross-members", kg: [32, 33, 37], x: 4881, y: 0, z: 620}
   - {part: "joints of the aluminium frame", kg: [12, 18, 26], x: 4765, y: 0, z: 550}
   - {part: "coating of the steel", kg: [6, 12, 20], x: 758, y: 0, z: 1300}
-  - {part: "edge beams and outriggers of the raised part", kg: [0, 15, 35], x: 1100, y: +-1100, z: 1850}
+  - {part: "edge beams and outriggers of the raised part, neither drawn nor counted on", kg: [0, 0, 10], x: 1100, y: +-1100, z: 1850}
   - {part: "tank cradles and battery packers", kg: [5, 9, 15], x: 4765, y: 0, z: 500}
   - {part: "web plates, clip angles, packers", kg: [49, 60, 76], x: 4215, y: +-735, z: 550}
-  - {part: "axle hangers and mounts for more load", kg: [70, 87, 112], x: 5630, y: +-750, z: 500}
+  - {part: "axle hangers, plates welded round the tubes", kg: [61, 65.8, 74], x: 5630, y: +-750, z: 500}
   - {part: "gooseneck coupler", kg: [22, 27, 38], x: 0, y: 0, z: 1400}
   - {part: "chains and breakaway", kg: [5, 6, 8], x: 0, y: 0, z: 1200}
   - {part: "hitch beam - 10 mm plates 300 long over and under, coupler sleeve 127 square with 12.7 wall, 6 bolts a side in the overlap", kg: [8, 12, 17], x: 500, y: 0, z: 1500}
@@ -135,8 +149,8 @@ parts:
   - {part: "brackets inside the rails every 600 mm", kg: [0, 0, 0], x: 4765, y: +-725, z: 550}      # replaced by the v1.1 row
   - {part: "two landing legs, 52 kN each", kg: [54, 70, 92], x: 2350, y: +-750, z: 600}
   - {part: "rear jacks, lights, tie-down lugs, shelf", kg: [20, 28, 45], x: 6930, y: 0, z: 500}
-  - {part: "two 7000 lb axles with brakes, 6 x 4 in tubes", kg: [266, 291, 328], x: 5630, y: 0, z: 330}
-  - {part: "doubled angles at the axles", kg: [3, 5, 8], x: 5630, y: +-720, z: 560}
+  - {part: "two 7000 lb axles with brakes, 6 x 4 in tubes, wall 3/8", kg: [301, 326.1, 363], x: 5630, y: 0, z: 330}
+  - {part: "doubled angles at the axles, gone with the cross-members there", kg: [0, 0, 0], x: 5630, y: +-720, z: 560}
   - {part: "clamps for the battery guard, jacking points for 28 kN", kg: [3, 5, 9], x: 5630, y: 0, z: 500}
   - {part: "small metal not listed, 5% of the frame", kg: [12, 24, 38], x: 2762, y: 0, z: 800}
   - {part: "four 16 in wheels with tyres", kg: [152, 160, 184], x: 5630, y: +-1010, z: 390}
