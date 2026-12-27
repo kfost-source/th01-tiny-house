@@ -4,7 +4,7 @@ Run with the toolset loaded and ccx on the path:  python sim/gooseneck/axle_hang
 Left out: the push of the axle's rubber on the tube from inside, stress left by welding, the rail's web behind the plate, the axle's rubber."""
 import os, shutil, subprocess, tempfile
 from pathlib import Path
-import gmsh, numpy as np, yaml
+import numpy as np, yaml
 import neck_frame as N, savings as V, rail_local as R
 HERE = Path(__file__).resolve().parent; D = yaml.safe_load((HERE / "axle_hanger.yaml").read_text(encoding="utf-8")); ES = 210000.; TL = 150.; Y0 = 715.; ZT = sum(D["tube"]["z"]) / 2
 CASES = ("one g", "shock 3 g", "braking 0.8 g, all wheels", "side 0.5 g", R.SB, "one wheel 100 mm up"); FREE = [0.]
@@ -39,6 +39,7 @@ def frame_forces(cases=CASES, free=0.):
 
 def bead(o, T):
     """The fillet weld on both faces, a slope from the plate to the tube, all round."""
+    import gmsh
     t, g = D["tube"], D["weld"]["leg"]; hh = (t["z"][1] - t["z"][0]) / 2; add = []
     def flat(off, y): f = o.addRectangle(-t["half"] - off, -hh - off, 0, 2 * (t["half"] + off), 2 * (hh + off), roundedRadius=t["corner"] + off); o.rotate([(2, f)], 0, 0, 0, 1, 0, 0, np.pi / 2); o.translate([(2, f)], 0, y, ZT); return f
     for s in (1, -1):
@@ -50,6 +51,7 @@ def bead(o, T):
 
 def solve(bolts, h=4., H=22.):
     """Plate and tube as one solid, plate held at its bolts. Unit loads on both ends of the tube, told at the tube's middle. Stress at every node for each, kg."""
+    import gmsh                                                       # only here, so that the hand sums run without it
     p, t = D["plate"], D["tube"]; T = p["t"] / 2; gmsh.initialize(); gmsh.option.setNumber("General.Terminal", 0); gmsh.model.add("w"); o = gmsh.model.occ
     try:
         half = [tuple(q) for q in p["outline"]]; pt = [o.addPoint(x, -T, z) for x, z in [*half, *((-x, z) for x, z in reversed(half))]]; pl = [q for q in o.extrude([(2, o.addPlaneSurface([o.addCurveLoop([o.addLine(i, j) for i, j in zip(pt, pt[1:] + pt[:1])])]))], 0, 2 * T, 0) if q[0] == 3]
