@@ -6,7 +6,7 @@ switched off by software. It reads the simulated house only through its own sens
 Figures: the sleeping table in software/control/settings.yaml, and ICD-13 for the rest (all ASSUMED or CALCULATED there).
 """
 import control_house as H
-C = H.C["climate"]; P = H.C["power"]
+C = H.C["climate"]; P = H.C["power"]; T = H.C["trays"]          # trays: warm trays for the thaw water outdoors; until their cold test nobody stays at stay_c or colder
 WATCHES = ("shore", "battery", "unit_1", "unit_2", "outside", "bed")
 KNOB = {"shore, both": ("shore2", ()), "battery, both": ("battery2", ("shore",)), "shore, one": ("shore1", ("unit_2",)), "battery, one": ("battery1", ("shore", "unit_2"))}      # the unit left out is the garden unit: with it alone nobody sleeps here in frost
 WAIT = {"shore": 120, "battery": 0, "unit_1": 120, "unit_2": 120, "outside": 0, "bed": C["bed_wake_s"]}
@@ -25,7 +25,7 @@ class ColdAlarm:
         row, out = KNOB[self.knob]
         if "shore" in x.called and row.startswith("shore"): row = "battery" + row[-1]
         if ("unit_1" in x.called or "unit_2" in x.called): row = row[:-1] + "1" if "unit_1" not in x.called else "none"
-        return C["sleep_low_c"][row]
+        return max(C["sleep_low_c"][row], T["wind_c"] if T["cold_tested"] else T["stay_c"])          # after the test: this box has no wind meter, so the line for strong wind counts on every night
 
     def raw(self, x, w, dt):
         """What the sensor of this watch says right now, True = trouble, with its waiting time."""
@@ -33,7 +33,7 @@ class ColdAlarm:
         if w == "shore": return not h.shore
         if w == "battery": return any(f.get(f"meter_{k}") == "dead" or (1.0 if f.get(f"meter_{k}") == "reads full" else soc[k]) <= (P["night_wake_shore"] if self.knob.startswith("shore") and h.shore and h.t_out(h.now) < 0 else P["night_wake"]) for k in "ab")
         if w in ("unit_1", "unit_2"): return not self.live(int(w[-1]))
-        if w == "outside": v = h.t_out(h.now); return f.get(f"out_{i}") == "dead" or (v + 10 if f.get(f"out_{i}") == "reads warm" else v) < self.line(x)
+        if w == "outside": v = h.t_out(h.now); return f.get(f"out_{i}") == "dead" or (v + 10 if f.get(f"out_{i}") == "reads warm" else v) < self.line(x) + (0 if T["cold_tested"] else .01)          # before the test 3 C itself counts as too cold
         v = h.t_room; return f.get(f"bed_{i}") == "dead" or (v + 10 if f.get(f"bed_{i}") == "reads warm" else v) <= C["bed_wake_c"]
 
     def live(self, n):

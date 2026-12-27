@@ -13,7 +13,7 @@ def pwr(**k): return {**QUIET, **pwr_only(**k)}
 
 
 def pwr_only(**k):
-    d = {**dict(soc_bms=.9, soc_shunt=.9, frost_amps=0, cap_kwh=15, load_w=150, charge_w=0, volts=53.0, cell_max=20.0, cell_ok=True), **k}; return {"frame_live": False, "frame_live_2": False, "batt_t_own": 10, "batt_t_ours": 10, "btn_strict": False, "shore_ok": False, "heater_full": True, "hot_tank_t": 61.0, "night": False, "house_empty": False, "unit_on_b": False, "hob_on": False, "hob_shared": True, "hob_may": True, "hob_pause": False, "hob_button": True, "ac_on": False, **dict.fromkeys(H.TRAY, True), **{f"{n}_{h}": v for n, v in d.items() for h in "ab"}}
+    d = {**dict(soc_bms=.9, soc_shunt=.9, frost_amps=0, cap_kwh=15, load_w=150, charge_w=0, volts=53.0, cell_max=20.0, cell_ok=True), **k}; return {"frame_live": False, "frame_live_2": False, "batt_t_own": 10, "batt_t_ours": 10, "btn_strict": False, "shore_ok": False, "heater_full": True, "hot_tank_t": 61.0, "night": False, "house_empty": False, "unit_on_b": False, "hob_on": False, "hob_shared": True, "hob_may": True, "hob_pause": False, "hob_button": True, "hob_ask1": False, "hob_ask2": False, "ac_on": False, **dict.fromkeys(H.TRAY, True), **{f"{n}_{h}": v for n, v in d.items() for h in "ab"}}
 
 
 LINE = L.CFG["climate"]["sleep_low_c"]; ALL_DEAD = {n: "unplugged" for n in L.CONTROLLERS}
@@ -283,8 +283,11 @@ def test_refrigerator_goes_first_when_freezing_on_a_low_battery():
     f = lambda amps: L.Power().step(0, pwr(soc_bms=.11, soc_shunt=.11, frost_amps=amps), L.Bus())[0]["fridge"]; assert f(0) and not f(2)
 
 
+C_START = L.CFG["power"]["starts_s"]["heater"]      # after a start the water heater is the last big machine
+
+
 def test_strict_saver_starts_by_itself_or_by_hand_and_says_so():
-    b = L.Bus(); b.put(0, {"mode": "SAVER"}); go = lambda **k: L.Power().step(0, {**pwr(**k), "house_empty": True}, b); one = go(soc_bms=1.0, soc_shunt=1.0); assert not one[1]["strict"] and one[0]["hot_water"]
+    b = L.Bus(); b.put(0, {"mode": "SAVER"}); late = lambda p, s: (p.step(0, s, b), p.step(C_START, s, b))[1]; go = lambda **k: late(L.Power(), {**pwr(**k), "house_empty": True}); one = go(soc_bms=1.0, soc_shunt=1.0); assert not one[1]["strict"] and one[0]["hot_water"]
     for r in (go(soc_bms=.6, soc_shunt=.6), go(soc_bms=1.0, soc_shunt=1.0, cap_kwh=8), L.Power().step(0, {**pwr(), "house_empty": True, "btn_strict": True}, b)):
         assert r[1]["strict"] and not r[0]["hot_water"] and not r[0]["starlink"] and any("strict saver" in a.lower() for a in r[1]["pwr_alarm"])
     h = H.House(knob="SAVER", t_out=-20, t_room=14, soc=1.0, hour=9); h.strict = True; h.obey = False; h.run(60); h.btn["burner_start"] = True; h.run(120); assert h.burner and h.act["hp"] == "off" and not h.act["dehum"]
@@ -520,6 +523,9 @@ def test_every_rule_can_fire():
     h = H.House(hour=12, t_out=5, soc=1.0); h.faults = {"CLM": {"out": R.ON["CLM"]}, "leaf_1": "stuck shut", "leaf_wire": "bridged"}; go(h, 120)
     h = H.House(hour=12); h.faults = {"uv_lamp": "dead", "uv_sensor": "stuck on", "WTR": "unplugged"}; h.tap["kitchen"] = True; go(h, 300)
     h = H.House(hour=12); h.shore_water = True; h.level["fresh"] = .05; go(h, 5)
+    quiet = {"CLM": {"say": {"clm_alarm": []}, "out": {"danger": False, "tell_out": False}}, "WTR": {"say": {"wtr_alarm": []}, "out": {"danger": False}}, "PNL": {"say": {"alarms": []}, "out": {"danger": False, "buzzer": False, "tell_out": False, "warn_out": False}}}
+    h = H.House(hour=20, t_out=-12, soc=1.0, sun_w=lambda now: 1500.0); h.obey = False; h.shore = True; h.t_dirty["waste"] = .5; h.faults = {**quiet, "cable_low": "dead", "cable_up": "dead", "mat_a": "dead", "mat_b": "dead"}; go(h, 14 * 3600, 30)
+    h = H.House(); h.faults = {"PNL": {"say": {"alarms": ["THE FRAME IS LIVE: stay inside", "look at the rear steps and grit them"]}}}; go(h, 30)
     assert seen == set(H.House.RULES), set(H.House.RULES) - seen
 
 
@@ -668,18 +674,19 @@ def test_an_alarm_stops_the_flame_but_leaves_the_heater_its_240_s_of_run_on():
 
 @pytest.mark.parametrize("shore, dead, out, wakes", [(1500, None, LINE["shore2"] + 1, False), (1500, None, LINE["shore2"] - 1, True), (0, None, 6, False), (0, None, 4, True), (1500, "garden_unit", LINE["shore1"] + 1, False), (1500, "garden_unit", LINE["shore1"] - 1, True), (0, "garden_unit", 6, False), (0, "garden_unit", 4, True), (1500, "heatpump", 6, False), (1500, "heatpump", 4, True)])
 def test_cold_limits_for_sleeping_follow_power_and_working_units(shore, dead, out, wakes):
-    h = H.House(t_out=out, hour=22.5, soc=1.0, sun_w=lambda now: float(shore)); h.shore = bool(shore); h.obey = False; h.faults = {dead: "dead"} if dead else {}; h.run(1200, 10)
+    h = H.House(t_out=out, hour=22.5, soc=1.0, sun_w=lambda now: float(shore)); h.shore = bool(shore); h.forecast_gust = 4.0; h.obey = False; h.faults = {dead: "dead"} if dead else {}; h.run(1200, 10)
     said = [a for a in h.bus.d["alarms"][0] if "WAKE UP" in a and "HAS STOPPED" not in a]; assert bool(said) == wakes and h.act["danger"] >= wakes, said
 
 
 def test_the_house_moves_to_the_lower_line_when_shore_power_or_a_unit_fails_at_night():
-    h = H.House(t_out=LINE["shore2"] + 1, hour=23, soc=1.0, sun_w=lambda now: 1500.); h.shore = True; h.obey = False; h.run(1200, 10); assert not h.act["danger"]; h.shore = False; h.run(120, 5); assert h.act["danger"]
-    h = H.House(t_out=LINE["shore2"] + 2, hour=23, soc=1.0, sun_w=lambda now: 1500.); h.shore = True; h.obey = False; h.run(1200, 10); assert not h.act["danger"]; h.faults = {"heatpump": "dead"}; h.run(120, 5); assert h.act["danger"] and any("a climate unit is out" in a for a in h.bus.d["alarms"][0])
+    h = H.House(t_out=LINE["shore2"] + 1, hour=23, soc=1.0, sun_w=lambda now: 1500.); h.shore = True; h.forecast_gust = 4.0; h.obey = False; h.run(1200, 10); assert not h.act["danger"]; h.shore = False; h.run(120, 5); assert h.act["danger"]
+    h = H.House(t_out=LINE["shore2"] + 2, hour=23, soc=1.0, sun_w=lambda now: 1500.); h.shore = True; h.forecast_gust = 4.0; h.obey = False; h.run(1200, 10); assert not h.act["danger"]; h.faults = {"heatpump": "dead"}; h.run(120, 5); assert h.act["danger"] and any("a climate unit is out" in a for a in h.bus.d["alarms"][0])
 
 
 @pytest.mark.parametrize("shore, soc, lock, low, gust, warned", [(0, .9, True, 11, 8, False), (0, .9, True, 9, 8, True), (0, .9, None, 11, 8, False), (0, .9, None, 9, 8, True), (0, .9, False, 9, 8, True), (0, .9, True, None, 8, True), (0, .9, True, 12, 9, True), (0, .9, True, 12, None, True),
-    (1500, 1.0, None, LINE["shore2"] + 6, 8, False), (1500, 1.0, None, LINE["shore2"] + 4, 8, True), (1500, .92, None, LINE["shore2"] + 6, 8, False), (1500, .9, None, 3, 8, False)])
-def test_the_evening_before_people_are_told_not_to_sleep_here(shore, soc, lock, low, gust, warned):
+    (1500, 1.0, None, LINE["shore2"] + 6, 4, False), (1500, 1.0, None, LINE["shore2"] + 4, 4, True), (1500, .92, None, LINE["shore2"] + 6, 4, False), (1500, 1.0, None, LINE["shore2"] + 6, 8, True), (1500, 1.0, None, L.CFG["trays"]["wind_c"] + 6, 8, False), (1500, .9, None, 3, 8, False)])
+def test_the_evening_before_people_are_told_not_to_sleep_here(shore, soc, lock, low, gust, warned, monkeypatch):
+    monkeypatch.setitem(L.CFG["trays"], "cold_tested", True)      # the older cold lines by themselves, as they count once the warm trays have passed their cold test
     h = H.House(t_out=8, hour=17, soc=soc, sun_w=lambda now: float(shore)); h.shore = bool(shore); h.night_lock = lock; h.forecast_low, h.forecast_gust = low, gust; h.run(300, 10); a = h.bus.d["alarms"][0]; assert any("DO NOT SLEEP HERE TONIGHT" in x for x in a) == warned and not any("ALL RIGHT" in x.upper() for x in a)
 
 
@@ -780,7 +787,7 @@ def test_an_empty_house_starts_the_heater_only_at_8_degrees():
 
 
 def test_a_unit_that_blows_cool_air_counts_as_failed_and_wakes_people():
-    h = H.House(t_out=LINE["shore2"] + 1, hour=23, t_room=17, soc=1.0, sun_w=lambda now: 1500.); h.shore = True; h.obey = False; h.run(100, 10); h.faults = {"heatpump": "coil thick with frost"}; h.run(900, 10); assert not h.act["danger"]; h.run(1500, 10); assert h.act["danger"] and any("ROOM UNIT IS OUT" in a or "HAS STOPPED" in a for a in h.bus.d["alarms"][0])
+    h = H.House(t_out=LINE["shore2"] + 1, hour=23, t_room=17, soc=1.0, sun_w=lambda now: 1500.); h.shore = True; h.forecast_gust = 4.0; h.obey = False; h.run(100, 10); h.faults = {"heatpump": "coil thick with frost"}; h.run(900, 10); assert not h.act["danger"]; h.run(1500, 10); assert h.act["danger"] and any("ROOM UNIT IS OUT" in a or "HAS STOPPED" in a for a in h.bus.d["alarms"][0])
 
 
 def test_a_cold_bed_and_strong_wind_wake_people():
@@ -882,7 +889,7 @@ def test_the_hottest_occupied_room_decides():
 @pytest.mark.parametrize("trick", ["server says Away", "one wire says the house is empty", "outdoor thermometer reads mild"])
 def test_no_server_and_no_single_wire_can_silence_the_night_alarms(dies, trick):
     h = H.House(t_out=-5, hour=22.5, soc=1.0 if dies == "heatpump" else .38, knob="AUTO" if "server" in trick else "HOME", ask="AWAY" if "server" in trick else None, sun_w=lambda now: 1500. if dies == "heatpump" else 0.); h.shore = dies == "heatpump"; h.obey = False
-    h.forecast_low = -5; h.faults = {"house_empty": True} if "wire" in trick else {"t_out": 12.0} if "mild" in trick else {}; h.run(600, 10)
+    h.forecast_low = -5; h.forecast_gust = 4.0; h.faults = {"house_empty": True} if "wire" in trick else {"t_out": 12.0} if "mild" in trick else {}; h.run(600, 10)
     if dies == "heatpump": assert not h.act["danger"]; h.faults["heatpump"] = "dead"; h.run(600, 10)
     assert h.act["danger"] and any("WAKE UP" in a for a in h.bus.d["alarms"][0])
 
