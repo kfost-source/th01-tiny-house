@@ -24,7 +24,7 @@ SPARK = dict(kva_one_phase=6.89, opening_mm=3.70)           # R-454B, IEC 60335-
 def boxes():
     b, h = BOX["boxes"], BOX["house"]; j = CHANGE["joint"]; hole = BOX["holes"]["rooms"]["hole"]
     v = (b["x"][1] - b["x"][0]) * (b["y"]["rooms"][1] - b["y"]["rooms"][0]) * (b["z"][1] - b["z"][0]) / 1e6
-    return dict(hole_to_box=b["y"]["rooms"][0] - hole[1], joint_to_box=b["y"]["rooms"][0] - j["rooms_y_at_most"], garden_joint_to_box=j["garden_y"][0] - b["y"]["garden"][1], litres=v, breath=v * 10 / 295, box_behind_the_units_front=b["x"][0] - LT.UNIT["x"][0])
+    return dict(hole_to_box=b["y"]["rooms"][0] - hole[1], joint_to_box=b["y"]["rooms"][0] - j["rooms_y_at_most"], garden_joint_to_door=j["garden_outdoors"]["y"] - BOX["house"]["door_y"][1], garden_joint_to_box=j["garden_y"][0] - b["y"]["garden"][1], litres=v, breath=v * 10 / 295, box_behind_the_units_front=b["x"][0] - LT.UNIT["x"][0])
 
 
 def gap_loss():
@@ -42,7 +42,7 @@ def foot(up=1060., side=690., down=1400.):
     closed = (pre[0] - up) * (so ** 2 + si ** 2) / (8 * so)      # moment at which one side of the sleeve comes off: N x W / A
     r_in, r_out = 6.5, 14.; wash = 6 * max(up, down) * (r_out - r_in) / (2 * math.pi * r_in) / OUTDOOR["joint"]["washer"] ** 2
     r = OUTDOOR["joint"]["plate"][0] / 2; rubber = down / (math.pi * (r ** 2 - (so / 2 + .2) ** 2))
-    nut = As * 350; return dict(preload=pre, nut_proof=nut, nut_factor=nut / (pre[1] + max(up, down)), stud=pre[1] / As, stud_loose=m / W + up / As, sleeve=pre[1] / sleeve, moment=m / 1000, opens_at=closed / 1000, washer=wash, rubber=rubber, moment_it_holds=(pre[0] - up) * so / 2 / 1000)
+    nut = As * 350; return dict(preload=pre, nut_proof=nut, nut_factor=nut / (pre[1] + max(up, down)), stud=pre[1] / As, stud_loose=m / W + up / As, sleeve=pre[1] / sleeve, moment=m / 1000, opens_at=closed / 1000, washer=wash, rubber=rubber, moment_it_holds=(pre[0] - up) * so / 2 / 1000, with_friction_030={"opens at": round((t * 1000 / 2.4 - up) * (so ** 2 + si ** 2) / (8 * so) / 1000, 1), "holds": round((t * 1000 / 2.4 - up) * so / 2 / 1000, 1)})
 
 
 def stack():
@@ -52,23 +52,37 @@ def stack():
 
 
 # 3. boot -----------------------------------------------------------------------------------------------------------------
-def boot(kind, out=-5., h=25., draught=0.):
-    """Coldest spot of the boot's lower end, C: a rod along z in 1 mm cells, warmed by the thin cable, cooled through foam or bare. Water brings nothing.
-    draught: m/s of outdoor air that rises through the open pipe; it enters at the lower end, takes heat from the wall and warms on its way (laminar, with the entrance's higher figure)."""
-    b = OUTDOOR["boot"]; c = CHANGE["boot"]; z = np.arange(b["to"], 700, 1.) + .5; now = kind == "drawn"
-    end, foam_from, metal = (b["sleeve"]["up_to"] + b["sleeve"]["slide"] + 2, b["z"][0], None) if now else (c["cable_to"], c["z"][0], c["sleeve"]) if kind == "new" else (c["cable_to"], c["z"][0], None)
-    kA = np.where(z < b["sleeve"]["up_to"], .4 * math.pi * 35.5e-3 * 5e-3, .4 * math.pi * 28.5e-3 * 3.5e-3); r = np.where(z < b["sleeve"]["up_to"], 18., 16.)
-    if metal: on = z < metal["to"]; kA = np.where(on, kA * 0 + 160 * math.pi * 33e-3 * metal["wall"] / 1000 + .4 * math.pi * 28.5e-3 * 3.5e-3, kA); r = np.where(on, 17., r)
-    foam = z > foam_from; half = b["side"] / 2 * 1.08                                      # square boot as a round one
-    loss = np.where(foam, 1 / (np.log(half / r) / (2 * math.pi * .035) + 1 / (h * 2 * math.pi * half / 1000)), h * 2 * math.pi * r / 1000); q = np.where(z > end, TF.TAIL_W, 0.)
-    if kind.startswith("new"): a, b_ = c["turns"]["z"]; on = (z > a) & (z < b_); q = q + on * TF.TAIL_W * c["turns"]["n"] * 2 * math.pi * c["cable_middle"] / 1000 / (on.sum() / 1000)
-    dz = 1e-3; N = z.size; A = np.zeros((N, N)); g = 2 * kA[:-1] * kA[1:] / (kA[:-1] + kA[1:]) / dz; i = np.arange(N - 1); A[i, i + 1] = A[i + 1, i] = -g; d = loss * dz; d[:-1] += g; d[1:] += g; d[0] += h * (math.pi * (r[0] ** 2 - 12.5 ** 2)) * 1e-6
+TRAY_AT = {}
+
+
+def tray_at_spout(out, h):
+    """Mean of the wet upper tray's sheet round its spout, C (tray_fit.py's plane model): the warm end of collar and pipe."""
+    if (out, h) not in TRAY_AT:
+        X, Y, _ = TF.grid("upper"); T = TF.heat("upper", out, h, wet=1.)["T"]; x, y = OUTDOOR["tray"]["spout"]["upper"]; TRAY_AT[out, h] = float(np.nanmean(T[np.hypot(X - x, Y - y) < 14]))
+    return TRAY_AT[out, h]
+
+
+def boot(kind, out=-5., h=25., draught=0., tail=True):
+    """Upper tray's drain from its open end (z 298) to the sheet (924), C: a rod along z in 1 mm cells, warmed by the thin cable and at its upper end by the tray, cooled through foam or bare. Water brings nothing.
+    draught: m/s of outdoor air inside the open pipe, + rises, - falls; it takes heat from the wall and warms on its way (laminar, with the entrance's higher figure).
+    kind: "drawn" as in house draft 12; "first" as this page had it before the second reader; "new". tail: False for a dead cable."""
+    b, c = OUTDOOR["boot"], CHANGE["boot"]; top = OUTDOOR["levels"][1] + OUTDOOR["tray"]["under"] - 1; z = np.arange(b["to"], top, 1.) + .5; N = z.size; half = b["side"] / 2 * 1.08; s = b["sleeve"]      # square boot as a round one
+    if kind == "drawn": warm, foam, metal, collar = (s["up_to"] + s["slide"] + 2, top), (z > b["z"][0]) & ((z < b["z"][1]) | (z > OUTDOOR["levels"][1])), 0, top - b["collar"]
+    else: warm, foam, metal, collar = (c["cable"]["z"] if kind == "new" else [c["cable"]["z"][0], 870]), z > c["z"][0], c["sleeve"]["to"], c["collar_to"] if kind == "new" else top - b["collar"]
+    low = z < (metal or s["up_to"]); r = np.where(low, 18., 16.); kA = .4 * math.pi * 28.5e-3 * 3.5e-3 * np.ones(N)
+    if metal: kA = kA + np.where(z < metal, 160 * math.pi * 34e-3 * c["sleeve"]["wall"] / 1000, 0); r = np.where(z < metal, 17.5, r)
+    kA = kA + np.where(z > collar, 160 * math.pi * 24.6e-3 * .6e-3, 0)
+    loss = np.where(foam, 1 / (np.log(half / r) / (2 * math.pi * .035) + 1 / (h * 2 * math.pi * half / 1000)), h * 2 * math.pi * r / 1000); q = np.where((z > warm[0]) & (z < warm[1]), TF.TAIL_W, 0.)
+    if kind != "drawn": a, b_ = c["turns"]["z"]; on = (z > a) & (z < b_); q = q + on * TF.TAIL_W * c["turns"]["n"] * 2 * math.pi * c["cable_middle"] / 1000 / (on.sum() / 1000)
+    if kind == "new": q = np.where((z > c["slot"]["z"][0]) & (z < c["slot"]["z"][1]), 0., q)
+    q = q * tail; dz = 1e-3; A = np.zeros((N, N)); g = 2 * kA[:-1] * kA[1:] / (kA[:-1] + kA[1:]) / dz; i = np.arange(N - 1); A[i, i + 1] = A[i + 1, i] = -g; d = loss * dz; d[:-1] += g; d[1:] += g; d[0] += h * (math.pi * (r[0] ** 2 - 12.5 ** 2)) * 1e-6
+    rhs = q * dz; end = 2 * kA[-1] / dz; d[-1] += end; rhs[-1] += end * (tray_at_spout(out, h) - out)
     if draught:
-        D = .025; k_air, nu = .024, 1.33e-5; x = (z - z[0] + .5) / 1000; Nu = np.maximum(3.66, 1.08 * (D / x * draught * D / nu * .71) ** (1 / 3)); hb = np.minimum(Nu, 60) * k_air / D * math.pi * D * dz; c = 1.32 * 1005 * draught * math.pi / 4 * D ** 2      # W/K of each cell; W/K the air carries
-        e = 1 - np.exp(-hb / c); d += c * e; keep = np.concatenate([[1.], np.cumprod(1 - e)])      # air arrives at cell i with what the cells below gave it
-        for i_ in range(1, N): j = np.arange(i_); A[i_, j] -= c * e[i_] * e[j] * keep[i_] / keep[j + 1]
-    A[np.arange(N), np.arange(N)] += d
-    t = out + np.linalg.solve(A, q * dz); return dict(z=z, t=t, tip=t[0], coldest=t.min(), bare=int((~foam).sum()), unheated=end - b["to"])
+        D = .025; k_air, nu, v = .024, 1.33e-5, abs(draught); order = np.arange(N) if draught > 0 else np.arange(N)[::-1]; x = (np.arange(N) + .5) / 1000; Nu = np.maximum(3.66, 1.08 * (D / x * v * D / nu * .71) ** (1 / 3)); hb = np.minimum(Nu, 60) * k_air / D * math.pi * D * dz; cap = 1.32 * 1005 * v * math.pi / 4 * D ** 2      # W/K of each cell; W/K the air carries
+        e = 1 - np.exp(-hb / cap); d[order] += cap * e; keep = np.concatenate([[1.], np.cumprod(1 - e)])      # air arrives at a cell with what the cells before gave it
+        for n in range(1, N): j = np.arange(n); A[order[n], order[j]] -= cap * e[n] * e[j] * keep[n] / keep[j + 1]
+    A[np.arange(N), np.arange(N)] += d; t = out + np.linalg.solve(A, rhs); up = z > 700
+    return dict(z=z, t=t, tip=t[0], coldest=t.min(), lower=t[~up].min(), upper=t[up].min(), upper_at=float(z[up][t[up].argmin()]), bare=int((~foam).sum()), unheated=warm[0] - b["to"])
 
 
 def chimney(warm=10., high=.6):
@@ -76,8 +90,14 @@ def chimney(warm=10., high=.6):
     dp = 1.32 * 9.81 * high * warm / 270; a, b = .75 * 1.32, 32 * 1.75e-5 * high / .025 ** 2; return (-b + math.sqrt(b * b + 4 * a * dp)) / 2 / a
 
 
-def boot_limit(kind, h, draught=0.):
-    a = boot(kind, 0., h, draught)["coldest"]; return -a                                             # straight line: rise over the air is the same at every temperature
+DRAUGHTS = (-1., -.4, 0., .4, 1.)
+
+
+def boot_limit(kind, h, part="coldest", draughts=DRAUGHTS):
+    """Coldest outdoor air at which this part of the drain stays at 0 C, worst of the draughts. The tray's own end follows the outdoor air."""
+    a, b = -30., 0.
+    for _ in range(8): m = (a + b) / 2; a, b = (m, b) if min(boot(kind, m, h, v)[part] for v in draughts) < 0 else (a, m)
+    return b
 
 
 # 4. sump ----------------------------------------------------------------------------------------------------------------
@@ -110,16 +130,28 @@ def turns(points):
     return out
 
 
-def straight_left(points, R):
-    """Straight pipe left between bends of radius R, the least of a way; negative: they run into each other."""
-    t = [0.] + [R * math.tan(math.radians(a) / 2) for a in turns(points)] + [0.]; return min(math.dist(a, b) - t[i] - t[i + 1] for i, (a, b) in list(enumerate(zip(points, points[1:])))[1:-1])      # the first leg goes on indoors, the last one inside the valve cover
+def legs(way, n):
+    """Straight pipe left on each leg of one pipe (n: -1 liquid, 1 gas) between bends of its own bender; first and last leg run on."""
+    w = CHANGE["ways"][way]; R = CHANGE["bend"]["gas" if n > 0 else "liquid"]; p = [(x, y + n * 14 * v, z + n * 14 * u) for (x, y, z), (v, u) in zip(w["points"], w["beside"])]
+    t = [0.] + [R * math.tan(math.radians(a) / 2) for a in turns(p)] + [0.]; return [math.dist(a, b) - t[i] - t[i + 1] for i, (a, b) in enumerate(zip(p, p[1:]))]
 
 
 def pipes():
     out = {}
-    for u in ("garden", "rooms"):
-        p = [tuple(q) for q in OUTDOOR["pipes"][u]]; a = turns(p); out[u] = dict(bends=[round(x) for x in a], sum=sum(a), left={R: straight_left(p, R) for R in (24, 30, 40, 100)}, length=sum(math.dist(x, y) for x, y in zip(p, p[1:])) / 1000)
+    for w, q in CHANGE["ways"].items():
+        if w == "coil": out[w] = dict(length=q["turns"] * 2 * math.pi * q["radius"] / 1000); continue
+        p = q["points"]; out[w] = dict(bends=[round(a) for a in turns(p)], liquid=[round(v) for v in legs(w, -1)], gas=[round(v) for v in legs(w, 1)], length=sum(math.dist(a, b) for a, b in zip(p, p[1:])) / 1000)
+    p = [tuple(q) for q in OUTDOOR["pipes"]["rooms"]]; a = turns(p); out["with bends of 100, rooms as drawn"] = min(math.dist(p[i + 1], p[i + 2]) - 100 * (math.tan(math.radians(a[i]) / 2) + math.tan(math.radians(a[i + 1]) / 2)) for i in range(len(a) - 1))
     return out
+
+
+# 5b. garden's feed tank under the first leak fan ------------------------------------------------------------------------
+def lid():
+    """Feed tank's lid (garden/feed_tank.py) under a leak fan of the rooms unit. Loss: a plate this far ahead of a round outlet, 0.1 to 0.3 velocity heads, ASSUMED."""
+    top, under = 1613, LT.BOX_Z; d = .14; h = (under - top) / 1000; v = LT.FAN["q"] / (math.pi / 4 * d ** 2); one, all_ = LT.FAN["q"], LT.flow(4, gap_loss()["gap_cm2"] / 1e4); LFL, GAS = LT.LFL, LT.GAS
+    back = lambda share: 1 / (1 - share / 4)                                                  # this share of one fan's stream goes straight back into the tray
+    return dict(high_mm=under - top, diameters=h / d, ring_against_outlet=4 * h / d, v=v, loss_pa=[k * .5 * 1.2 * v * v for k in (.1, .3)], fan_pa=LT.FAN["p"], push_n=1.2 * v * v * math.pi / 4 * d ** 2, middle_all_fans=41 * back(.5), middle_one_dead=56 * 1 / (1 - .5 / 3),
+                dead_on_lid=100 * LT.plume(h, LT.KG / 4, 1.), dead_at_pump_below=100 * LT.plume(.87, LT.KG, 1.), pure=100 * GAS / LFL)
 
 
 # 6. funnel --------------------------------------------------------------------------------------------------------------
@@ -134,12 +166,13 @@ def weight(): return CHANGE["kg"], round(sum(CHANGE["kg"].values()), 2)
 if __name__ == "__main__":
     r = lambda d: {k: ([round(float(x), 2) for x in v] if isinstance(v, (list, tuple)) else round(float(v), 2) if isinstance(v, (int, float, np.floating)) else v) for k, v in d.items()}
     print("boxes", r(boxes())); print("tray's air, L/s", r(gap_loss())); print("foot", r(foot())); print("over the post", r(stack()))
-    for h in (12., 25.):
-        for k in ("drawn", "new", "new, plastic sleeve"):
-            for v in (0., .4, 1.): q = boot(k, -5., h, v); print(f"boot, {k}, {h:.0f} W/m2K, {v} m/s inside, -5 C: end {q['tip']:.1f}, coldest {q['coldest']:.1f}; bare {q['bare']}, unheated {q['unheated']}; 0 C held down to {boot_limit(k, h, v):.1f}")
+    for h, out in ((12., -5.), (25., -3.), (12., -8.4)):
+        for k in ("drawn", "first", "new"): print(f"upper tray's drain, {k}, {h:.0f} W/m2K, {out} C, tray at its spout {tray_at_spout(out, h):.1f}: " + "; ".join(f"{v:+.1f} m/s inside: lower end {q['lower']:.1f}, upper part {q['upper']:.1f} at z {q['upper_at']:.0f}" for v in DRAUGHTS for q in [boot(k, out, h, v)]))
+    for h in (12., 25.): print(f"0 C held down to, {h:.0f} W/m2K, worst draught:", {k: [round(boot_limit(k, h, p), 1) for p in ("lower", "upper")] for k in ("drawn", "first", "new")})
+    print("new, tail dead, -5 C, 12 W/m2K, coldest of the upper part:", [round(float(boot("new", -5., 12., v, tail=False)["upper"]), 1) for v in DRAUGHTS])
     print("air that rises in the pipe by itself, 5 and 15 K warmer:", round(chimney(5), 2), round(chimney(15), 2), "m/s")
     way = [tuple(p) for p in OUTDOOR["cord"]["lower"]]; new = [tuple(p) for p in CHANGE["cord_lower_start"]] + way[2:]
     for n, c, touch in (("page", TF.CABLE["lower"], 0), ("drawn", way, 0), ("new", new, 60)):
         for out, air in ((-5., 12.), (-3., 25.)): q = sump(c, out, air); print(f"sump, {n}, {out:.0f} C, {air:.0f}: edge {q['edge']:.1f}, bottom {sump_bottom(q['mean'], touch, out, air):.1f}, coldest floor {q['floor']:.1f}, {q['m']:.2f} m, {q['watts']:.0f} W")
     for u, p in pipes().items(): print("pipes", u, p)
-    print("funnel", funnel()); print("weight", weight())
+    print("feed tank's lid under a leak fan", r(lid())); print("funnel", funnel()); print("weight", weight())

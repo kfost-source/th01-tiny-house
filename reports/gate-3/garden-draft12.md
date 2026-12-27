@@ -1,6 +1,6 @@
 # Garden after house draft 12: feed tank, floor tray, spout, trays, floor
 
-2026-12-27, floor plan 5, on `gate3/climate-draft12` 5734a516 (house draft 12, newest plumbing, wiring, climate). Design stage: CALCULATED from mostly ASSUMED sizes and tried in the house's own 3D model; water, shaking and hands come next. `python garden/feed_tank.py` gives every number, `python garden/feed_tank_fit.py` repeats the try (needs build123d), `python garden/floor_points.py` the floor. Where it differs it counts before [the garden's open points](garden-open-points.md) and plumbing's proposal for the small tank. CAD files, plan and `params/th01.yaml` are as they were.
+2026-12-27, floor plan 5, on `gate3/climate-draft12` 5734a516 (house draft 12, newest plumbing, wiring, climate). Design stage: CALCULATED from mostly ASSUMED sizes and tried in the house's own 3D model; water, shaking and hands come next. `python garden/feed_tank.py` gives every number, `python garden/feed_tank_fit.py` repeats the try (needs build123d), `python garden/floor_points.py` the floor. Where it differs it counts before [the garden's open points](garden-open-points.md) and plumbing's proposal for the small tank. CAD files, plan and `params/th01.yaml` are as they were. **Climate has answered since ([its page](climate-draft12.md), section 6): yes to the tank under the fan, provisional, with conditions; the floor gap is closed, so the tray's front angle rises from 100 to 130; likely sum 5,669.1.**
 
 **Result:**
 

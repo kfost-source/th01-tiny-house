@@ -2,6 +2,18 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Climate after house draft 12, second state: joints, drain, garden's tank, floor gap (2026-12-27)
+
+- **Refrigerant joints: DEC-035 holds. Whatever can be unscrewed stays outdoors** ([the page](gate-3/climate-draft12.md), [DEC-075](../decisions/DEC-075.md)). Garden pair: screwed outdoors behind the wall. Rooms pair: pressed, permanent joint indoors over its leak tray. **Open until a certified technician and the units' maker agree.** Soft copper cut to length, bent by tool to 24 and 14 mm; the new ways clear 2,058 parts of the 3D model, 0 overlaps.
+- **Upper tray's drain near the rear steps:** as drawn its lower end freezes with the outdoor air, and this page's first state left its top cold (-2.6 °C). Now warm along its whole length: lower end to -13.1 °C, top to -9.7 (-5.7 in strong wind), longer than the trays themselves (-8.4, -3.0), CALCULATED. SAF-22 stays unmet until the cold test.
+- **Yes with conditions to the electric boxes over the rear door,** and provisionally to **the garden's 25 L tank 257 mm under a leak fan:** 47% of the burnable limit there in place of 41, 67% with one fan dead, about 250% on its lid with all dead (pump, lamp and valve are off then). The gas test decides, tank in place.
+- **No outdoor unit's gas valve is opened and no gas added before the test with a heavy, harmless gas has passed; SAF-25 stays unmet.**
+- **Garden's floor gap: closed along its whole length;** the tray's front angle rises to 130 mm.
+- **Units' feet:** low nut holds (12.8 kN against 9.4), glue and a split pin lock it; the clamping force is measured at PT-55.
+- **Rooms unit's funnel can be cleared from indoors beside a live frame, on paper:** unit off, gas fans running, flap at most 82 mm tall with 3 to spare; an electrician has to agree, a mock-up decides.
+- **Weight 0.68 kg less,** likely sum 5,669.1 of 5,670 before the entry steps; 5,669.5 with wiring's open 0.4 kg.
+- Two fresh readers so far; a third reads these mends. Next: wiring mends its points on this commit, then CAD draws `cad/route/climate_draft12.yaml`. Still to be copied to Kurt's computer.
+
 ## Garden after house draft 12: feed tank, floor tray, trays, weight (2026-12-27)
 
 - **Proposed: the 25 L feed tank leaves the stairs for the rear corner on the sun side,** above the water pumps, beside the dosing machine, on a stand of its own ([the page](gate-3/garden-draft12.md), [DEC-076](../decisions/DEC-076.md)). Mixer and coil get their place; 459 mm stay to the rear door's opening, 508 on the stairs; the leaf tank's fill limits hold. **Conditions:** climate agrees to the lid 257 mm under a leak fan, pump, lamp and valve go off with the machines that spark, a hand's reach is tried on a mock-up. SAF-25 stays unmet.
@@ -10,16 +22,6 @@
 - **Floor plates of 6, 6 and 4 mm carry every garden pull:** 5.5 kN of 6.3 at the hardest pair, 6.55 of 7.3 in a group.
 - **Weight even:** 3.86 kg in, 3.84 out (thinner plastic liners in the rack, now 96 kg), likely sum 5,668.9 of 5,670. About 2.3 kg more if the water list held two drains that leave.
 - Tried in the 3D model of draft 12: 0 overlaps. One fresh separate reader, 14 points worked in or named; the mends are read by their author only. Next: CAD draws section 6's list; filled trials of tank and tray. Still to be copied to Kurt's computer.
-
-## Climate after house draft 12: boxes, foot, boot, pipe bends, funnel (2026-12-27)
-
-- **Yes to the electric boxes over the rear door and to their cables, with conditions** ([the page](gate-3/climate-draft12.md), [DEC-075](../decisions/DEC-075.md)): the pipes' screwed joints stay about 400 mm from each box, cables run in one piece, boxes closed. **No unit is filled before a test with a heavy, harmless gas, read inside the boxes too; SAF-25 stays unmet.**
-- **Two faults of draft 12 on the frost side, mended on paper:** the boot's open end would freeze with the outdoor air; it now holds to about -13 °C, -12 in strong wind. The lower cord's start cost 1.3 °C. SAF-22 stays unmet until the cold test.
-- **Refrigerant pipes:** plain soft copper cut to length, bent by tool to 24 and 14 mm. Filled sets that ask for 100 mm have no room. So the unit's maker has to allow cut pipes.
-- **Units' feet:** low nut holds (12.8 kN against 9.4); glue and a split pin lock it. The clamping force has little to spare and gets measured at the shaker test PT-55.
-- **Rooms unit's funnel can be cleared from indoors beside a live frame,** unit off, gas fans running; an electrician has to agree and the reach has to be tried.
-- **Weight 0.96 kg less,** likely sum 5,668.9 of 5,670 before the entry steps; 5,669.3 with wiring's open 0.4 kg.
-- One fresh separate reader, twelve findings worked in; the mends are read by their author only. Next: CAD draws `cad/route/climate_draft12.yaml`. Still to be copied to Kurt's computer.
 
 ## Wiring: hot water waits for cold, boxes over the rear door (2026-12-27)
 

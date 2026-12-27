@@ -8,7 +8,7 @@ import climate_draft12 as C  # noqa: E402
 
 
 def test_joints_stand_away_from_the_boxes_and_over_their_trays():
-    b = C.boxes(); assert b["joint_to_box"] >= 395 and b["garden_joint_to_box"] >= 395 and b["box_behind_the_units_front"] > 0
+    b = C.boxes(); assert b["joint_to_box"] >= 395 and b["garden_joint_to_box"] >= 395 and b["garden_joint_to_door"] >= 500 and b["box_behind_the_units_front"] > 0
     j, t = C.CHANGE["joint"], C.BOX["house"]["trays_y"]; assert t["rooms"][0] < j["rooms_y_at_most"] < t["rooms"][1] and t["garden"][0] < j["garden_y"][0] < j["garden_y"][1] < t["garden"][1]
     g = C.gap_loss(); assert g["cables_and_box"] > 125 and C.BOX["cables"]["power"]["d"] <= 11
 
@@ -19,7 +19,8 @@ def test_foot():
 
 
 def test_boot_lasts_longer_than_the_trays():
-    for h, tray in ((12., -8.4), (25., -3.0)): assert max(C.boot_limit("new", h, v) for v in (0., .4, 1.)) < tray - 3 and C.boot_limit("drawn", h) > -.5
+    for h, tray in ((12., -8.4), (25., -3.0)): assert C.boot_limit("new", h, "lower") < tray - 3 and C.boot_limit("new", h, "upper") < tray - 1 and C.boot_limit("drawn", h, "lower") > -.5
+    assert C.boot_limit("first", 12., "upper") > -4      # the cold top a second reader found
     assert C.chimney(15) < 1
     b, d = C.CHANGE["boot"], C.OUTDOOR["boot"]; y = d["side"] / 2; T = C.OUTDOOR["tray"]; low = C.OUTDOOR["levels"][0]; rim = lambda q: low + T["rim"][0] + (T["rim"][1] - T["rim"][0]) * (T["y"][1] - q) / (T["y"][1] - T["y"][0])
     assert b["z"][0] - rim(T["spout"]["upper"][1] - y) >= 4 and b["z"][1] + d["sleeve"]["slide"] < C.OUTDOOR["levels"][1] and b["sleeve"]["from"] + d["sleeve"]["slide"] >= low + T["rim"][1]
@@ -33,8 +34,15 @@ def test_cord_round_the_sump():
 
 
 def test_bends():
-    for p in C.pipes().values(): assert max(p["bends"]) <= 90 and p["left"][24] > 40
-    assert all(abs(C.CHANGE["bend"][k] - v) < 1 for k, v in C.BENDER.items()) and C.pipes()["rooms"]["left"][100] < 0
+    q = C.pipes()
+    for w in ("rooms", "garden to coil", "garden from coil"): assert max(q[w]["bends"]) <= 90 and min(q[w]["gas"] + q[w]["liquid"]) >= 45
+    assert sum(q[w]["length"] for w in q if "garden" in w or w == "coil") + .4 > 3
+    assert all(abs(C.CHANGE["bend"][k] - v) < 1 for k, v in C.BENDER.items()) and q["with bends of 100, rooms as drawn"] < 0
 
 
-def test_no_heavier(): assert C.weight()[1] <= -.9
+def test_no_heavier(): assert C.weight()[1] <= -.6
+
+
+def test_garden_tank_under_a_leak_fan():
+    q = C.lid(); assert q["high_mm"] >= 250 and max(q["loss_pa"]) < .1 * q["fan_pa"] and q["middle_one_dead"] < 75
+    from yaml import safe_load; assert C.CHANGE["floor_gap"]["z"][1] == safe_load((C.ROOT / "cad/route/garden_front.yaml").read_text())["floor_cover"]["z"][1]
