@@ -7,7 +7,7 @@
   "network/gate.py": "fd0104bb9d72bf23",
   "network/messages.py": "328028b4e31dc4b6",
   "server/backup.py": "0101efd05979e782",
-  "server/bridge.py": "fce2759948aa0161",
+  "server/bridge.py": "5d0c5d5093a64675",
   "server/ha/blind.js": "ec8001a26454ce95",
   "server/ha/configuration.yaml": "fdab5da715c73d19",
   "server/ha/http.json": "7d32ed3746f0aa0a",
@@ -20,7 +20,7 @@
   "server/limits.py": "b73d620e79aa33c9",
   "server/link.py": "324861197bc09342",
   "server/make.py": "47f92e2e6f3b5594",
-  "server/may_we.py": "80cb9ac5c6d09f7a",
+  "server/may_we.py": "5680871845e95a9e",
   "server/setup_ha.py": "b3e7f1e56164ba9f",
   "server/signals.yaml": "121730aad04d003b",
   "server/system/90-th01.rules": "d714b940f5cbfd8f",
@@ -36,16 +36,16 @@
   "server/system/th01-offline.service": "0f0c1440dea60538",
   "server/system/th01-server": "699416a90ea14468",
   "server/system/th01-watch.service": "9f2a11017b009007",
-  "server/todo.py": "488757cb855f58d6"
+  "server/todo.py": "3ee2b4d8047cc118"
  },
  "seen": {
   "first start, seconds": [
    true,
-   13.3
+   3.1
   ],
   "all signals reach the screens, seconds": [
    true,
-   1.0
+   8.1
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -53,7 +53,7 @@
   ],
   "a resident asks for Energy saver, knob on AUTO": [
    true,
-   1.0
+   1.5
   ],
   "a second change within 15 minutes of house time has to wait": [
    true,
@@ -97,7 +97,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   12.5
+   20.5
   ],
   "they arrive, danger included": [
    true,
@@ -108,7 +108,7 @@
     "**SMOKE. Everyone out now** Follow the card. Go back in only",
     "ALARM in the house: smoke, gas, carbon monoxide, bad air or ",
     "Leak found. Water is shut off. 2 times.",
-    "Mode changed."
+    "Mode changed. It began 2 min ago; the message was held up."
    ]
   ],
   "all over: red is gone, seconds": [
@@ -168,7 +168,7 @@
   ],
   "Forget all answers: every box empty, seconds": [
    true,
-   1.0
+   0.5
   ],
   "with hours of five seconds: no reason found": [
    true,
@@ -176,7 +176,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   39.9
+   40.0
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -189,7 +189,7 @@
   "towing, all settled, weighed, ticked: no reason found, seconds": [
    true,
    [
-    1.0,
+    0.5,
     [
      "At most 55 mph. Bends at most 40 mph, and always at least 10 mph less than the yellow sign says; without a sign, at least 10 mph under the legal limit, tight ones slower still. Street corners at most 10 mph.",
      "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."
@@ -197,17 +197,17 @@
     "[]",
     [
      [],
-     40570.0
+     40505.0
     ]
    ]
   ],
   "the roof measures 31 mph, the forecast says 12: No, seconds": [
    true,
-   1.0
+   1.5
   ],
   "arrived: the answers for the trip are gone, seconds": [
    true,
-   1.5
+   1.0
   ],
   "and it did the same as its twin all the time, steps that differ": [
    true,
@@ -231,15 +231,15 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.6"
+   "2.5"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.2
+   0.28
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
-   168
+   169
   ],
   "the screens say unknown, not the last value": [
    true,
@@ -251,16 +251,16 @@
   ],
   "cable pulled: the screens call themselves blind, seconds": [
    true,
-   29.8
+   30.3
   ],
   "cable back, seconds": [
    true,
-   1.5
+   1.0
   ],
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    18.3,
+    18.5,
     "ha"
    ]
   ],
@@ -270,7 +270,7 @@
   ],
   "backup while running, tried at once": [
    true,
-   "backup: 83 files, tried, 2.1 MB"
+   "backup: 83 files, tried, 2.0 MB"
   ],
   "one changed bit is noticed": [
    true,
@@ -278,13 +278,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   14.2
+   15.2
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    3259,
-    3368
+    3010,
+    3119
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -296,7 +296,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1556"
+   "0 of 1558"
   ]
  }
 }

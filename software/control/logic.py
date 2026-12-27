@@ -498,7 +498,7 @@ class Climate(Controller):
         c = CFG["trays"]; n = self.nvm; bad = []; idle = hob_live(s) is True or n.get("hob_s", 0.0) > 0; fed_g = s["gu_ok"] is True and not rests["garden"] and self.held.get("garden_ask", (None, None, False))[2]; fed_r = s["ac_ok"] is True and not rests["rooms"] and not idle
         for k, name, fed in (("tray_low", "lower", fed_r or fed_g), ("tray_up", "upper", fed_g)):
             was = n.get(f"{k}_s", 0.0); n[f"{k}_shut"] = n.get(f"{k}_shut", 0.0) + n["gap"] if s[k] is True else 0.0      # a loose contact that closes for a moment ends no count
-            n[f"{k}_s"] = 0.0 if road or n[f"{k}_shut"] >= c["shut_s"] else max(0.0, was - n["gap"] / 4) if s[k] is True else min(2.0 * c["fed_s"], was + n["gap"]) if fed else max(0.0, was - n["gap"] / 4) if was < c["fed_s"] else was
+            n[f"{k}_s"] = 0.0 if road or n[f"{k}_shut"] >= c["shut_s"] else max(0.0, was - n["gap"] / 10) if s[k] is True else min(1.25 * c["fed_s"], was + n["gap"]) if fed else max(0.0, was - n["gap"] / 4) if was < c["fed_s"] else was
             if n[f"{k}_s"] >= c["fed_s"]: bad.append(name)
         if not bad or not home: return []
         which = f"the {' and the '.join(bad)} warm tray{'s' * (len(bad) > 1)} under the outdoor units"
@@ -610,8 +610,9 @@ class Climate(Controller):
         room_unit = s["ac_ok"] is True and not weak and not stands and not other_way and not slow_fan and not fans_dead; home = mode != "TRAVEL" and bus.get(now, "gone") is not True; idle_g = self.garden_stands(now, s, rests, heat, home and self.garden_power(s, shed_b, strict, False)); blind = self.hold("hob_blind", now, hob_live(s) is None, c["night_wire_s"]); g_ok = s["gu_ok"] is True and not fans_dead and not slow_g and not idle_g and not blind; units = room_unit + g_ok; lines = c["sleep_low_c"]; line = lines[("shore" if s["shore_ok"] is True else "battery") + str(units)] if room_unit else lines["none"]; hr = now / 3600 % 24
         T = CFG["trays"]      # in strong wind the warm trays under the outdoor units hold less frost than the units
         gusty = s["wind"] is not None and s["wind"] >= T["wind_m_s"]; self.nvm["tray_wind_s"] = T["wind_s"] if gusty else max(0.0, self.nvm.get("tray_wind_s", 0.0) - self.nvm["gap"])      # counted down, so a clock set back forgets no gust
-        unheard = self.hold("tray_word", now, s["wind"] is None or gust_told(s) is None, c["no_word_s"])      # a short silence of meter or server wakes nobody
-        if unheard or self.nvm["tray_wind_s"] > 0 or (self.forecast(s)[0] or 0.0) >= T["wind_m_s"]: line = max(line, T["wind_c"])
+        self.nvm["tray_word_s"] = min(1e6, self.nvm.get("tray_word_s", 0.0) + self.nvm["gap"]) if s["wind"] is None or gust_told(s) is None else 0.0      # a short silence of meter or server wakes nobody. Kept through a restart
+        said_gust = self.forecast(s)[0] or 0.0; self.nvm["tray_gust"] = said_gust if 9 <= hr < 10 else max(said_gust, self.nvm.get("tray_gust", 0.0))      # the strongest word for the night counts on until 9 h, also a typed one that has grown old
+        if self.nvm["tray_word_s"] >= c["no_word_s"] or self.nvm["tray_wind_s"] > 0 or self.nvm["tray_gust"] >= T["wind_m_s"]: line = max(line, T["wind_c"])
         # `home`: only the knob itself, at Away, says that nobody is here
         # for the sirens a unit that rests for its drain excuses its own absence and no other's: it comes back by itself when it gets cold. When no unit has power, nothing excuses
         alive = {"rooms": room_unit and not rests["rooms"], "garden": g_ok and not rests["garden"] and (room_unit and not rests["rooms"] or self.garden_power(s, shed_b, strict, True))}; there = (alive["rooms"] or rests["rooms"]) + (alive["garden"] or rests["garden"]) if any(alive.values()) else 0
@@ -1021,7 +1022,7 @@ class Panel(Trip):
         if gas: alarms.append("REFRIGERANT GAS, GET OUT: leave the entrance door open, no switch, no flame, keep the garden doors shut")
         live = self.hold("frame", now, True in (s["frame_live"], s["frame_live_2"]), 1)
         if live or set(em) - {"person"}: alarms = [WIND_DEAD if "WIND METER IS DEAD" in a else a for a in alarms]      # only wind that was measured outweighs a live frame, and in a fire or gas alarm there is one advice only
-        if live: alarms = [a.replace(": drain it outside now", ": leave it alone, the frame is live. Tell the site's operator").replace("plug in, or pack and leave", "pack and leave").replace(": plug in or start the truck", "") for a in alarms]      # nobody touches the cable now
+        if live: alarms = [a.replace(": drain it outside now", ": leave it alone, the frame is live. Tell the site's operator").replace("plug in, or pack and leave", "pack and leave").replace(": plug in or start the truck", "").replace(": get outside power, or leave with your pets before the heat", ": tell the site's operator") for a in alarms]; alarms = [re.sub(r"get outside power[^,]*, or ", "", a) for a in alarms]      # nobody touches the cable now
         if any(ALL_OUT.search(a) for a in alarms) or set(em) - {"person"}: alarms = ["THE HOB IS LIVE: tell the fire service" if "THE HOB IS LIVE" in a else a for a in alarms]      # whoever leaves goes to no breaker
         if any("STRONG WIND" in a and "IS COMING" not in a for a in alarms): alarms = [a.split(":")[0] + ": NO WINDOW in this wind, go outside by a door" if OPEN_WINDOW.search(a) else a for a in alarms]
         if live or set(em) - {"person"} or any(ALL_OUT.search(a) or "STRONG WIND" in a or "LEAVE NOW" in a for a in alarms): alarms = [a.split(":")[0] + ": hold the rail, step slowly" * ("ICE CAN FORM" in a and not live) if ERRAND.search(a) else a for a in alarms]      # nobody goes to steps, tanks or luggage beside a live frame or while everybody leaves

@@ -109,6 +109,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("NOBODY STARTS IT", SOON, "Leave that battery half off and stay out. A professional has to look at it.", FIRE),
     ("Then one try", SOON, "Wait outside for an hour. Is the cause known and gone, no smoke, smell, noise or alarm? Then one try. It trips again: leave it off.", FIRE),
     ("the reader of its flash code is silent", SOON, "Have the alarm board repaired. If that battery half trips, nobody starts it.", None),
+    ("Smoke outside: the windows stay shut", DANGER, "No fresh air reaches the bed. The windows stay shut. Look through the pane, push the door back until it holds, or get up and leave.", AIR),
     ("THE BED DOOR IS SHUT", DANGER, "No fresh air reaches the bed. Latch a bed window wide, look through the pane, push the door back until it holds. Nobody sleeps there until it does.", AIR),
     ("the bed door is shut", SOON, "No fresh air reaches the bed. Look through the pane, then push the door back until it holds.", AIR),
     ("STALE AIR AT THE BED", DANGER, "Get up and latch a bed window wide until the meter is under 1,500. Another alarm as well: everybody out.", AIR),
@@ -152,6 +153,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("START THE DIESEL HEATER BY HAND", SOON, "Only while everybody is awake. Nobody sleeps while it runs.", COLD),
     ("EVERYONE LEAVE NOW", DANGER, "Everyone and all pets out now, to a cool place.", HOT),
     ("COOLING LOST", DANGER, "A room as hot as the card's line: everyone leaves now. Cooler: children, older, ill or pregnant people and pets leave. The others: outside screens down, then follow the card.", HOT),
+    (": tell the site", SOON, "Stay inside and touch no cable. Tell the site's operator that the house will get hot.", HOT),
     ("NOT ENOUGH POWER TO COOL", SOON, "Plug in outside power, or leave with your pets before the heat.", HOT),
     ("NO HEAT", DANGER, "A cold night, or no climate unit heats: everybody up, dress, into the vehicle, leave now, also by day. Somebody must come.", COLD),
     ("freezing and battery low", DANGER, "Get outside power within hours, or drain the water and leave.", COLD),
@@ -206,7 +208,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
 ELSE = (SOON, "Read the panel by the door.", None)
 
 
-OUTDOORS = re.compile(r"[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook under the tank|[Dd]rain (the|them)|dirty tank|plug and battery|Read another thermometer|Look once whether")      # work on steps, tanks and luggage
+OUTDOORS = re.compile(r"[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook under the tank|[Dd]rain (the|them)|dirty tank|plug and battery|Read another thermometer|Look once whether|waste and grey tanks|garden tank|Refill the heater|weigh again")      # work on steps, tanks and luggage
 
 ALL_OUT = re.compile(r"(?i)every(one|body) (leaves?|goes outside) now|water and leave now|ready, leave|get out\b|wake up and leave|(?-i:STRONG WIND|LEAVE NOW)")      # the panel's ALL_OUT and strong wind; a test holds them equal
 
@@ -214,10 +216,24 @@ ALL_OUT = re.compile(r"(?i)every(one|body) (leaves?|goes outside) now|water and 
 
 def no_plug(do):
     """The same advice without the plug: beside a live frame nobody touches the cable."""
-    rest = re.sub(r"Plug in outside power(, or |\. ?)|, or plug into a 30 A post", "", do); return do if rest == do else "Leave plug and cable alone. " + ". ".join(x[:1].upper() + x[1:] for x in rest.split(". "))
+    rest = re.sub(r"(Plug in outside power|Plug into a 30 A post|Plug in|Get outside power[^,.]*|Plan outside power)(, or | or |\. ?)|, or (plug into a 30 A post|look for another post|bring outside power)", "", do); return do if rest == do else "Leave plug and cable alone. " + ". ".join(x[:1].upper() + x[1:] for x in rest.split(". "))
 
 
 def rule(alarm): return next(((lv, do, card) for words, lv, do, card in RULES if words in alarm), ELSE)
+
+
+def beside(v):
+    """(the frame is live, people are called to leave), by what the house says now. For every page that gives advice."""
+    words = " ".join(v.get("alarms") or []); return "THE FRAME IS LIVE" in words or "THE FRAME MAY BE LIVE" in words, bool(set(v.get("emergency") or ()) - {"person"}) or bool(ALL_OUT.search(words))
+
+
+def hold_back(do, live, go, lv=SOON, alarm=""):
+    """The advice as it may stand beside a live frame or a call to leave: errands and windows wait, as on the panel."""
+    if "away from the smoke" in do: return do      # the way for people whom the smoke holds inside
+    if (live or go) and do.startswith("Drain it outside"): return "This waits: first follow the other alarm."      # a leak of water is the smaller danger, at any level
+    if (live or go) and lv != DANGER and OUTDOORS.search(do): return "Hold the rail, step slowly." if "ICE CAN FORM" in alarm and not live else "This waits: first follow the other alarm."
+    if go and lv != DANGER and re.search(r"(?i)\b(open|latch) (a|the) (bed |rear )?window", do): return "This waits: first follow the other alarm."
+    return no_plug(do) if live else do
 
 
 def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=(), straps=False):
@@ -227,18 +243,17 @@ def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=(), straps=False):
     item = lambda lv, title, do="", card=None: {"level": lv, "title": title[:150], "do": do, "card": card or ""}
     if blind_s is None: return [item(SOON, "This server has just started and has not heard the house yet", "Believe the panel by the door, not the screens."), *(item(*o) for o in own)]
     if blind_s > 30: return [item(SOON, "This screen does not hear the house", "Believe the panel by the door, not the screens. Look at the cable between server and gateway."), *(item(*o) for o in own)]
-    words = " ".join(v.get("alarms") or []); live = "THE FRAME IS LIVE" in words or "THE FRAME MAY BE LIVE" in words; go = bool(set(v.get("emergency") or ()) - {"person"}) or bool(ALL_OUT.search(words))
+    live, away = beside(v)
     item = lambda lv, title, do="", card=None: {"level": lv, "title": title[:150], "do": no_plug(do) if live else do, "card": card or ""}      # a live cable
     out = [item(DANGER, *(lambda t, c: (t, "Follow the card. Go back in only when the fire service or a technician says so." if k != "person" else "Ask what is wrong. Call for help.", c))(*EMERGENCY.get(k, (f"EMERGENCY: {k}", FIRE)))) for k in v.get("emergency") or []]
     for a in v.get("alarms") or []:
-        lv, do, card = rule(a)
-        if (live or go) and lv != DANGER and OUTDOORS.search(do): do = "Hold the rail, step slowly." if "ICE CAN FORM" in a and not live else "This waits: first follow the other alarm."      # the panel cuts these errands as well
+        lv, do, card = rule(a); do = hold_back(do, live, away, lv, a)      # the panel cuts these errands as well
         out.append(item(lv, a.split(": ")[0] if len(a) > 90 else a, do, card))
     n = lambda k: v.get(k) if isinstance(v.get(k), (int, float)) else None; said = " ".join(v.get("alarms") or [])
     hint = lambda cond, title, do: out.append(item(HINT, title, do)) if cond else None
     soc = [n(k) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b") if n(k) is not None]
-    hint(n("level_fresh") is not None and n("level_fresh") < 35, "Drinking tank under a third", "Fill it soon." if not (live or go) else "This waits: first follow the alarms.")
-    hint(n("level_waste") is not None and 65 <= n("level_waste") <= 80, "Waste tank two thirds full", "Plan to empty it." if not (live or go) else "This waits: first follow the alarms.")
+    hint(n("level_fresh") is not None and n("level_fresh") < 35, "Drinking tank under a third", "Fill it soon." if not (live or away) else "This waits: first follow the alarms.")
+    hint(n("level_waste") is not None and 65 <= n("level_waste") <= 80, "Waste tank two thirds full", "Plan to empty it." if not (live or away) else "This waits: first follow the alarms.")
     shore = v.get("shore_ok") is True; line = (LIMITS or {}).get("both_c" if shore else "battery_c")      # card 4, read by limits.py
     if line is None: own = (*own, (SOON, "The limits from the handbook are missing on this server", "Use the printed cards."))
     out += [item(*o) for o in own]; cold = line is not None and n("t_out") is not None and n("t_out") < line
@@ -247,7 +262,7 @@ def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=(), straps=False):
     if wind is not None and wind >= min(soon, go): out.append(item(DANGER, "Dangerous wind", "Leave now for a solid building, by truck alone or on foot. Never open a strap or tow the house in this wind." + ("" if straps else " Counted as a house without straps: nobody has ticked them on the page Sleep here."), STORM) if wind >= go else item(SOON, "Strong wind", f"Read the forecast now. At {go:.0f} mph ({go * .44704:.0f} m/s) or a warning, leave early for a solid building.", STORM))
     hint(line is not None and n("t_out") is not None and line < n("t_out") < max(5, line + 5) and not 8 <= hour < 16, "Cold night ahead?", "The house does not know the forecast. Page Sleep here: type it in, and see what speaks against staying.")
     hint(n("t_out") is not None and n("t_out") >= 22 and v.get("screens_down") is False and "HOT DAY" not in said and 7 <= hour < 18, "Warm day", "Outside screens down now: they help only when they are down before the heat.")
-    hint(max((n(k) or 0 for k in ("co2_a", "co2_b"))) > 1200 and "air" not in said and "STRONG WIND" not in said, "Air is getting stale", "Open a bed window for ten minutes. Rear and bath window stay shut while the diesel heater runs.")
+    hint(max((n(k) or 0 for k in ("co2_a", "co2_b"))) > 1200 and "air" not in said and not (live or away), "Air is getting stale", "Open a bed window for ten minutes. Rear and bath window stay shut while the diesel heater runs.")
     hint(len(soc) == 4 and min(soc) >= 95 and (n("charge_w_a") or 0) + (n("charge_w_b") or 0) > 800 and v.get("mode") == "HOME", "Batteries full and the sun shines", "Good time to cook, wash or bake.")
     hint(v.get("mode") == "MAINT", "Maintenance", "Turn the knob back when the work is done.")
     hint(backup_days is None or backup_days > 2, "No fresh backup of this server", "Look at the page Server.")
