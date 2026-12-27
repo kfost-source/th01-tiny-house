@@ -37,7 +37,7 @@ Coldest pipe when the valve opens, 1 °C late (at 2 °C instead of 3):
 | Kitchen, sink cupboard packed and tight | 1.7 | 1.4 | **1.0** |
 | Water bay | 2.3 | 2.6 | 3.0 |
 
-- **Tried as well:** cabinet empty, air that turns over in the gaps, walls that lose a third more, both together, box open to the gap. Front never under 1.6 °C, kitchen 0.6 with the poor walls.
+- **Tried as well:** cabinet empty, air that turns over in the gaps, walls that lose a third more, both together, box open to the gap. Front 1.6 °C or more, kitchen 0.6 with the poor walls.
 - **Another room may be colder than the bath** by 3.1 °C (at -10) to 4.4 °C (at -37) before a pipe there reaches 0 °C; 2.4 with the metal loose.
 - **The strip's openings are now a comfort only.** Grilles and rails may go.
 
@@ -71,7 +71,7 @@ Outside x 43 to 138, y 43 to 128, z 130 to 370, as before.
 
 **The rooms unit keeps its own hole at 4,440/110.** Joined to the trays' way it would hang on the same tank as the garden unit: one full tank or one blocked pipe would stop both units' cooling (SAF-21). New is a dry flap in the stub, z 15 to 115, indoors where it stays warm: closed against cold air, insects and smell, opened by a few millimetres of water. The funnel's rim rises from 120 to 150 mm, 43 under the hose. Stuck shut, the flap fills the funnel and its contact stops this one unit. Candidate: a waterless trap for climate units, 3/4 in, $37 ([shop page](https://www.supplyhouse.com/DiversiTech-WTRAP-Asurity-3-4-Waterless-Trap)); whether it works upright under 35 mm of water has to be tried. Under 5 °C outdoors this unit still does no drying.
 
-**The trays' way is agreed as [meltwater.md](meltwater.md) draws it:** tee on the sink's drain at 4,340/1,635/105, behind the sink's own trap, with dry trap and backwater valve.
+**The trays' way stays as house draft 12 draws it:** through the wall, dry trap, backwater valve, branch on the sink's drain at 4,340/1,635, z 87 to 133, behind the sink's own trap. **The sink's drain bends 45 mm higher for it,** from 4,456/1,851/225 to 4,340/1,635/175 instead of 180 and 130: the branch now sits on straight pipe between bend (135) and cupboard floor (85). The kitchen's frost line joins at 4,398/1,743/200, still falling. Kitchen, trays' drain and plumbing files carry the new heights.
 
 | Rear dirty tank, 63 L to its stop | Lasts |
 | --- | --- |
@@ -87,7 +87,7 @@ Outside x 43 to 138, y 43 to 128, z 130 to 370, as before.
 
 ## 4. Switches, lamp, pressure tank
 
-**The house valve XV-102 stays ahead of the lamp.** Behind it, valve, air inlet and drain would need a second set, and a dead end would stand full of water that the lamp has never seen. Instead a stainless vessel of 0.16 L, AC-103, stands behind the lamp.
+**The house valve XV-102 stays ahead of the lamp.** Behind it, valve, air inlet and drain would need a second set, and a dead end would stand full of water that has yet to pass the lamp. Instead a stainless vessel of 0.16 L, AC-103, stands behind the lamp.
 
 | | Setting | What it does |
 | --- | --- | --- |
@@ -118,7 +118,7 @@ All five shut the water only; cooling goes on.
 
 ## 6. Places for CAD
 
-Tried against 1,661 parts of draft 11 (older drawings of the same pieces left out): **0 overlaps.** The sizes of pump, filter, valves and lamp are ASSUMED until products are chosen.
+Tried against the 1,896 parts of [house draft 12](../gate-2/house-draft-v12.md) (older drawings of the same pieces left out): **0 overlaps.** The sizes of pump, filter, valves and lamp are ASSUMED until products are chosen.
 
 **Water bay,** middle of the port, x/y/z:
 
@@ -136,7 +136,7 @@ Tried against 1,661 parts of draft 11 (older drawings of the same pieces left ou
 
 **Taps:** shower valve on the front wall at 20/440/1,100, fed from 20/420/320 and 20/460/365, head at z 2,050. Basin: cold 1,165/884/355, 1,155/850/420, 1,130/800/650; hot 1,147/873/390, 1,132/850/450, 1,106/800/650. Kitchen: both drops go up from z 470 to 640, over the wall rail, then to 4,440/2,082 and 4,440/2,056.
 
-**Traps:** kitchen line, lying trap y 2,005 to 1,885 and backwater valve y 1,865 to 1,800 as drawn; tee of the trays at 4,340/1,635/105.
+**Traps:** kitchen line, lying trap y 2,005 to 1,885 and backwater valve y 1,865 to 1,800 as drawn; branch of the trays at 4,340/1,635, z 87 to 133, on the raised bend.
 
 **Heater bay.** Pipes come through the stair wall at x 20, z 395 (cold) and 421 (hot), over the heater's box, whose top is at 380.
 
@@ -162,7 +162,7 @@ Tried against 1,661 parts of draft 11 (older drawings of the same pieces left ou
 
 ## For the others
 
-- **CAD:** section 6; metal, strip, sleeves and hood of the front box; tray and tapes of section 5; flap and higher funnel in the water bay; screwed plug D9; two openings of 100 cm² at the sink cupboard; the linen strip's grilles and rails out.
+- **CAD:** section 6; the sink drain's bend is already 45 mm higher in `kitchen.yaml`, `outdoor_units.yaml` and `ceiling_water.yaml`; metal, strip, sleeves and hood of the front box; tray and tapes of section 5; flap and higher funnel in the water bay; screwed plug D9; two openings of 100 cm² at the sink cupboard; the linen strip's grilles and rails out.
 - **Wiring:** PS-102 and FS-102 as told in lines 917 and 918; XV-102 stays where line 906 has it; five tapes instead of three in the chain, one of them behind the shower; a lead from TS-107 to the metal in the front corner.
 - **Control program:** the flow meter's rule for a house valve stuck open; frost alarm at a room of up to 19 °C at -37 °C outdoors; message at 75% of the rear tank under 3 °C.
 - **Shared numbers:** 1.2 kg; SAF-22's text (on paper 1.0 °C or more with everything covered, trial to come, slow hands and stuck valve stay); failure rows for a flap stuck shut, a vessel AC-103 that has lost its gas (lamp and valve come and go at each drip), metal come loose at the valves; test: spray on the box. Climate asked for a row on a backwater valve that leaks: FM-W38 has it.
@@ -172,5 +172,5 @@ Tried against 1,661 parts of draft 11 (older drawings of the same pieces left ou
 ## Checks
 
 - `empties.py`: every one of 9 sections empties, also with one planted fault caught at a time (`tests/test_plumbing.py`).
-- `ceiling_fit.py`: 1,661 parts, 108 new pieces, 0 overlaps.
+- `ceiling_fit.py`: 1,896 parts of draft 12, 108 new pieces, 0 overlaps.
 - **Older figures this page replaces:** the frost tables of [three plumbing points](plumbing-three-points.md); its sum took the box to be as cold as the corner, and the grid shows it was warmer.

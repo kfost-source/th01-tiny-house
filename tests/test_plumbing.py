@@ -126,6 +126,15 @@ def test_frost_water_of_kitchen_and_front_corner_drops_through_air():
     F = D["indoor_funnels"]; N = D["nodes"]; K = D["corner_drain"]; assert list(F) == ["kitchen"] and set(F["kitchen"]["valves"] + K["valves"]) == {"DV-108", "DV-109", "DV-110", "DV-111"} and F["kitchen"]["joins"] in {q["id"] for q in D["used"]}
     for k in (F["kitchen"], K): assert k["outlet_z"] - k["rim_z"] >= 40 and all(N[v]["z"] * 1000 - k["outlet_z"] >= 75 for v in k["valves"])      # open drop; 75: body of the valve, ASSUMED
     s = C.empties(D)[1]; assert s["cold"]["litres"] + s["hot"]["litres"] < C.used_litres(D)["rear, kitchen"] / .9 * .1      # even all of it fits above the tank's stop
+def test_the_trays_branch_sits_on_straight_pipe_of_the_sinks_drain():
+    """Same heights in all four files; branch between the bend's end and the cupboard's floor; the frost line falls to a point on the drain."""
+    from pathlib import Path
+    import math, yaml
+    R = Path(__file__).resolve().parent.parent / "cad" / "route"; f = lambda n: yaml.safe_load((R / n).read_text(encoding="utf-8")); k, t, c = f("kitchen.yaml"), f("outdoor_units.yaml")["tee"], f("ceiling_water.yaml")["sink_drain"]["way"]; w = next(q for q in D["used"] if q["id"] == "D3")["way"]
+    assert w[1:3] == c and [v[2] for v in c] == k["drain"]["bend_z"] == t["sink"][2:4] and t["at"] == c[1][:2]
+    a, b = c; run = ((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2) ** .5; assert (a[2] - b[2]) / run > .15
+    end = b[2] - t["sink"][4] * math.tan(math.atan2(run, a[2] - b[2]) / 2); assert 85 <= t["z"][0] < t["z"][1] <= end and D["places"]["tray_tee_on_D3"] == [*t["at"], sum(t["z"]) / 2]      # end of a bend of that radius
+    l = D["indoor_funnels"]["kitchen"]["line"]; assert all(p[2] > q[2] for p, q in zip(l, l[1:])); e = l[-1]; s = (e[0] - a[0]) / (b[0] - a[0]); assert abs(a[1] + s * (b[1] - a[1]) - e[1]) < 2 and abs(a[2] + s * (b[2] - a[2]) - e[2]) < 2
 def test_front_frost_valves_open_before_their_pipes_freeze():
     import frost_grid as X; r = X.main()["cases"]; old = r.pop("as drawn in house draft 11"); assert old["front"]["-37 C outdoors"]["coldest_pipe_c"] < -3      # the sum finds the fault it was made for
     for n, o in r.items():

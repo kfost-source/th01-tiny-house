@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Plumbing: frost, front valve box, drains, switches, places (2026-12-27)
+
+- **Frost cure on paper:** with the linen strip's openings covered every pipe that the front, kitchen and water bay valves empty is at 1.0 °C or more when they open at -37 °C outdoors. A finer heat sum shows that draft 11 as drawn would have reached -3.4 °C in the corner. Metal from the corner to both valves and pipes cut across the corner mend it. **SAF-22 stays unmet until a cold trial.** [The page](gate-3/plumbing-open-points.md).
+- **The price:** front valves open at a bath of 15.7 °C at -37 °C outdoors, the alarm sounds at 18.6; a packed sink cupboard needs two air openings of 100 cm².
+- **Front valve box** closed against the gap behind the shower's sheets, hood that comes off by hand. **Rooms unit's drain:** own way outdoors with a dry flap. **Rear dirty tank in frost: 1.3 to 1.6 days.**
+- **The house valve stays ahead of the water lamp;** vessel of 0.16 L, pressure switch and flow switch behind it. Five leak tapes, a tray under the water bay.
+- **Sink drain's bend 45 mm higher** for the trays' branch. 108 new pieces tried against house draft 12: 0 overlaps.
+- **Weight 1.2 kg more,** likely sum 5,667 of 5,670; shared numbers to enter.
+- **Open:** the 25 L tank under the stairs stands where mixer and coil go (garden, layout); the heater's frost drain needs a hole; vent of the rear dirty tank over z 310.
+
 ## Shared numbers, revision 27: raised outdoor units on uprights, warm trays, their wiring (2026-12-27)
 
 - **On paper the house is over its limit: 5,753 kg in the middle, 83 over 5,670.** The likely weights add up to 5,666, 4 under. 9 of 10 draws lie between 5,474 and 6,036; under with 31% odds, through the departure check with 14%. CALCULATED from mostly ASSUMED weights.

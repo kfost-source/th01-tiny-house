@@ -23,7 +23,7 @@ funnel: {t: 1.5, high: 40, fall: 0.031}
 tee: {wall: 2.5, arm: 14}
 valve: {side: [24, 36, 68], front: [34, 34, 75]}      # frost valve, kitchen and front corner
 kitchen_valves: {DV-108: [4392, 2065], DV-109: [4366, 2065], top: 443}      # beside each other over the funnel; the page has one place for both, 4,380/2,065
-sink_drain: {way: [[4456, 1851, 180], [4340, 1635, 130]], d: 48}      # plumbing.yaml D3 and kitchen.yaml
+sink_drain: {way: [[4456, 1851, 225], [4340, 1635, 175]], d: 48}      # plumbing.yaml D3 and kitchen.yaml
 lying_trap: {d: 50, y: [2005, 1885]}
 backwater_valve: {d: 50, y: [1865, 1800]}
 splash: {x: 4407.8, t: 1, y: [2046.6, 2083.4], z: [312, 392]}      # between the frost valves and the garden unit's hose; carried by the funnel's ends
