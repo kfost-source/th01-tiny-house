@@ -2,7 +2,7 @@
 
 2026-12-25, version for floor plan 5. Design stage: hand sums, FEM and trial still to come. `python garden/rack.py` gives every number, [garden/rack_parts.csv](../../garden/rack_parts.csv) is the parts list, `python garden/rack_drawing.py` makes the drawing.
 
-**Result: about 98 kg dry, without a mushroom box.** The longer rack of plan 4 had 114 kg by the same count, so 17 kg less. Range about 85 to 110 kg. Price about 4,500 USD. **SAF-08 is still to be shown,** so this list is for drawing and weighing; buying waits.
+**Result: about 96 kg dry, without a mushroom box** (98 with liners of 1.6 mm, until 2026-12-27). The longer rack of plan 4 had 114 kg by the same count, so 18 kg less. Range about 85 to 110 kg. Price about 4,500 USD. **SAF-08 is still to be shown,** so this list is for drawing and weighing; buying waits.
 
 ![The rack from the walkway](garden-rack.svg)
 
@@ -11,15 +11,15 @@
 | Part | Size and place, mm | kg |
 | --- | --- | --- |
 | Tray rack | x 1,600 to 3,130; front rail and back rail 1,530 long; feet at x 2,165 and 2,901 | |
-| Leaf tray | x 1,668 to 2,118, y 0 to 780, level, 0.35 m² | 3.2 |
-| **Root tray, one piece** | x 2,123 to 3,098, y 0 to 780, 0.76 m², tilted 4% both ways to its front corner on the walkway side ([why](garden-open-points.md)) | 6.0 |
+| Leaf tray | x 1,668 to 2,118, y 0 to 780, level, 0.35 m² | 2.9 |
+| **Root tray, one piece** | x 2,123 to 3,098, y 0 to 780, 0.76 m², tilted 4% both ways to its front corner on the walkway side ([why](garden-open-points.md)) | 5.4 |
 | End frames, z 543 to 2,425 | x 1,600 to 1,625 and 3,105 to 3,130 | 8.9 |
-| Rails, feet, gutter, outlets, packers, baskets, net | | 13.0 |
-| High shelf, **one** | x 3,206 to 4,203, pan at z 1,655, four loose trays | 8.4 |
-| Low shelves, three | as before | 15.4 |
+| Rails, feet, gutter, outlets, packers, baskets, net | | 12.9 |
+| High shelf, **one** | x 3,206 to 4,203, pan at z 1,655, four loose trays | 8.0 |
+| Low shelves, three | as before | 14.6 |
 | Lamps | 28 light strips at 28 V, four supplies | 17.3 |
-| Fixings, and 12% for what is still unlisted | | 26.1 |
-| **Together** | | **98 kg** |
+| Fixings, and 12% for what is still unlisted | | 25.8 |
+| **Together** | | **96 kg** |
 
 Wet clay and roots, mats, plants and water come on top, as before.
 
@@ -41,13 +41,13 @@ Wet clay and roots, mats, plants and water come on top, as before.
 
 | Insert | Force | Before |
 | --- | --- | --- |
-| Floor, under a front foot, pulled up | 1,136 N | 1,117 |
-| Back rail, up or down, six fixings | 678 N | 674 |
-| **Front end frame,** pulled out | 1,055 N | 1,042 |
-| **Rear end frame,** pulled out | 600 N | 1,042 |
-| High shelf, pulled out / up or down | 420 N / 203 N | 650 / 412 |
-| Low shelves, each wall nut | 871 N | 871 |
-| Back rail, pulled out when braking | 285 N | 284 |
+| Floor, under a front foot, pulled up | 1,124 N | 1,117 |
+| Back rail, up or down, six fixings | 670 N | 674 |
+| **Front end frame,** pulled out | 1,046 N | 1,042 |
+| **Rear end frame,** pulled out | 595 N | 1,042 |
+| High shelf, pulled out / up or down | 411 N / 199 N | 650 / 412 |
+| Low shelves, each wall nut | 853 N | 871 |
+| Back rail, pulled out when braking | 282 N | 284 |
 | Vine gutter | 155 N | 155 |
 | Vines' top rail, each end, on the end frames | 467 N | 365 |
 
@@ -98,7 +98,7 @@ Wet clay and roots, mats, plants and water come on top, as before.
 ## How it is built
 
 - **Pans:** folded aluminium 1.27 mm, 35 or 60 mm rim with a 15 mm lip on top against buckling, three thin ribs below (two in the low shelves). They carry themselves from end to end, so shelves need no beams. Without ribs the floor of a tray would sag 21 mm and hold a puddle; with them 0.2.
-- **Liner:** food-contact HDPE, 1.6 mm. **The plant food water is meant never to touch metal, and the liner lifts out for scrubbing.** How liner, gutter and outlet join is still to be drawn. Aluminium anodised, tube ends capped. Copper in the plant food eats bare aluminium, so a scratched pan has to be looked at.
+- **Liner:** food-contact HDPE, 1.0 mm (1.6 before), supplier still to be found; it lies on the pan and carries nothing by itself. **The plant food water is meant never to touch metal, and the liner lifts out for scrubbing.** How liner, gutter and outlet join is still to be drawn. Aluminium anodised, tube ends capped. Copper in the plant food eats bare aluminium, so a scratched pan has to be looked at.
 - **Gutters:** at both ends of each high shelf and at the front and back of each tray, an outlet of 25 mm in each corner. **Water enters in the middle of a shelf and runs both ways.**
 - **Frame:** tube of 1 inch, front rail and its feet 1 1/2 inch, wall 1/8 inch.
 - **What holds the plants down:** two cross bars over each pan, each with two fixings. Without them 3 g would throw liner and plants out, beside the walkway.

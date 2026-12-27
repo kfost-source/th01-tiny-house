@@ -8,7 +8,7 @@ HERE = Path(__file__).resolve().parent; G = 9.81; IN, LB, FT = 25.4, .45359, .30
 TUBE = {"1.5": dict(a=1.5 * IN, t=IN / 8, kg=.8004 * LB / FT, usd=40.02 / 6 / FT), "1": dict(a=IN, t=IN / 8, kg=.5088 * LB / FT, usd=27.68 / 6 / FT), "1 thin": dict(a=IN, t=IN / 16, kg=.30 * LB / FT, usd=20 / 6 / FT)}      # kg and usd per m. speedymetals.com 4678 and 4681; thin: weight metalsdepot.com T31116, price ASSUMED
 for v in TUBE.values(): i = v["a"] - 2 * v["t"]; v["I"] = (v["a"] ** 4 - i ** 4) / 12; v["Z"] = 2 * v["I"] / v["a"]; v["A"] = v["a"] ** 2 - i ** 2
 YIELD = dict(tube=110.0, sheet=159.0, bolt=450.0)                              # N/mm2: 6063-T52, 5052-H32, stainless A4-70 M6: usual handbook minimum values, to be read off the delivery's certificate
-SHEET, LINER = .6912 * LB / FT ** 2, 10.1 * LB / (32 * FT ** 2); T, LIP = 1.27, 15; E = 69000.0                          # kg/m2: 5052-H32 of 0.050 in (speedymetals.com 1938); HDPE of 1/16 in for food contact (usplastic.com 46010)
+SHEET, LINER = .6912 * LB / FT ** 2, 10.1 * LB / (32 * FT ** 2); THIN = 1.0 * .95; T, LIP = 1.27, 15; E = 69000.0                          # kg/m2: 5052-H32 of 0.050 in (speedymetals.com 1938); HDPE of 1/16 in for food contact (usplastic.com 46010); THIN: the lift-out liners and the gutter's, 1.0 mm of the same plastic, supplier still to be found (reports/gate-3/garden-draft12.md)
 USD = dict(sheet=12.10 / (2 * FT ** 2), liner=92.19 / (32 * FT ** 2))          # per m2; small cuts of sheet, a full sheet costs less
 LOAD = dict(up_down=3.0, forward=.8, sideways=.5); SF = 1.5                    # SAF-08, in g
 WET = dict(leaf_tray=26.0, root_tray=58.0, high=10.0, low=8.0, vine_gutter=10.0, vines=15.0)         # kg on the road without the pan: the root tray holds 35 kg of wet clay and roots, plants, water, and the 6 L that stand in it when both outlets are blocked, a shelf of wet mats and leaves with its lamps, the vines' gutter, vines with fruit. ASSUMED
@@ -23,7 +23,7 @@ LOOSE = (400, 275, 30, 4)                                                      #
 
 def pan(long, wide, rim, ribs, along=False):
     """Folded sheet with a lift-out liner; a 15 mm lip along the top edge, ribs of thin 1 in tube under it, across the short way. kg and usd."""
-    a = (long * wide + 2 * (long + wide) * (rim + LIP)) / 1e6; b = (long * wide + 2 * (long + wide) * rim) / 1e6; r = ribs * (long if along else wide) / 1000; return a * SHEET + r * TUBE["1 thin"]["kg"], b * LINER, a * (USD["sheet"] + USD["liner"]) * 1.25 + r * TUBE["1 thin"]["usd"] + 50      # 25% offcut; 25 usd for folding, 25 for welding the liner's corners, ASSUMED
+    a = (long * wide + 2 * (long + wide) * (rim + LIP)) / 1e6; b = (long * wide + 2 * (long + wide) * rim) / 1e6; r = ribs * (long if along else wide) / 1000; return a * SHEET + r * TUBE["1 thin"]["kg"], b * THIN, a * (USD["sheet"] + USD["liner"]) * 1.25 + r * TUBE["1 thin"]["usd"] + 50      # 25% offcut; 25 usd for folding, 25 for welding the liner's corners, ASSUMED
 
 
 def loose_tray(): l, w, rim, _ = LOOSE; return (l * w + 2 * (l + w) * rim) / 1e6 * LINER
@@ -36,11 +36,11 @@ def parts(high=PANS["high"][4], loose=True):
     S15, S1 = "6063-T52 square tube 1-1/2 x 1/8 in, speedymetals.com 4678", "6063-T52 square tube 1 x 1/8 in, speedymetals.com 4681"; PAN, LIN = "5052-H32 sheet 0.050 in, speedymetals.com 1938, folded; ribs thin 1 in tube", "HDPE sheet 1/16 in, food contact, usplastic.com 46010"
     for g, (l, w, rim, ribs, n) in PANS.items():
         n = high if g == "high" else n; m, li, u = pan(l, w, rim, ribs, g == "root"); name = {"leaf": ", leaf tray", "root": ", root tray in one piece, tilted"}.get(g, ""); q = g if g in ("high", "low") else "trays"
-        add(q, "Pan that carries itself" + name, n, m, u, "CALCULATED", PAN); add(q, "Lift-out liner" + name, n, li, 0, "CALCULATED", LIN + " (price in the pan)")
+        add(q, "Pan that carries itself" + name, n, m, u, "CALCULATED", PAN); add(q, "Lift-out liner" + name, n, li, 0, "CALCULATED", "HDPE sheet 1.0 mm, food contact, supplier still to be found (price in the pan)")
     post = TOP - FLOOR_AT; up = post - IN
     add("trays", "Front rail", 1, *t("1.5", RAIL), "CALCULATED", S15); add("trays", "Foot under the front rail", 2, *t("1.5", 505), "CALCULATED", S15); add("trays", "Back rail on the wall", 1, *t("1", RAIL), "CALCULATED", S1)
     add("trays", "End frame: front post, wall upright, 3 ties", 2, *t("1", 2 * post + 3 * (FRONT - 40 - 2 * IN)), "CALCULATED", S1); add("trays", "Lamp rail from end frame to end frame", 2, *t("1", RAIL - 2 * IN), "CALCULATED", S1)
-    add("trays", "Vine gutter, folded sheet with liner, 330 mm developed", 1, 1.474 * .33 * (SHEET + LINER), 40, "CALCULATED", PAN); add("trays", "Top rail for the vines' strings", 1, *t("1", RAIL), "CALCULATED", S1)
+    add("trays", "Vine gutter, folded sheet with liner, 330 mm developed", 1, 1.474 * .33 * (SHEET + THIN), 40, "CALCULATED", PAN); add("trays", "Top rail for the vines' strings", 1, *t("1", RAIL), "CALCULATED", S1)
     add("trays", "Outlet with strainer: four in the leaf tray, two in the root tray", 6, .08, 9, "ASSUMED", LIN); add("trays", "Packers under the root pan, 3 to 73 mm, screwed to both rails", 8, .10, 6, "ASSUMED", "solid HDPE block with an aluminium cheek on each side"); add("trays", "Flat bar under the root pan's front edge, 80 x 3 mm", 1, .975 * .08 * .003 * 2700, 8, "CALCULATED", "5052 strip")
     add("trays", "Basket for wet clay, lifts out, 480 x 380 mm", 4, .25, 12, "ASSUMED", "any plastic mesh basket for food"); add("trays", "Tie net and strings", 1, .3, 15, "ASSUMED", "any plastic trellis net")
     add("high", f"End frame: 2 uprights, {high + 1} rungs", 2, *t("1", 2 * HIGH_POST + (high + 1) * (600 - 2 * IN)), "CALCULATED", S1); add("high", "Gutter with two 25 mm outlets and strainers", 2 * high, .25, 18, "ASSUMED", LIN)
