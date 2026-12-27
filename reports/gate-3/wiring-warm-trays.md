@@ -103,7 +103,7 @@ CALCULATED in `three_days.py`. The older heating sum may already hold a part of 
 | 914 | `fill`, the program's contact at the city water inlet | let water in; a dead program leaves the valve shut |
 | 493 | `gu_c`, the garden unit's set temperature with its mode, by a sender as its remote does | a message, no contact; dead, the unit keeps its last setting |
 
-**For the control program:** two places in `logic.py` of its sixth round still read `btn_seen` as a lasting contact (`waking`, climate and panel), so a stuck button ends the waking at once. They have to count the press.
+**For the control program:** two places in `logic.py` of its sixth round still read `btn_seen` as a lasting contact (`waking`, climate and panel), so a stuck button ended the waking at once. **Mended in its seventh round:** the press counts, and a stuck or dead button is named.
 
 ## Weight and power
 

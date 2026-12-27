@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
-"""Roof panels on their glass-fibre strips with wires, outdoor units, wheels, all lamps and reflectors, number plate and the garden window's frame, in the plan's axes. Sizes: cad/route/outside.yaml.
+"""Roof panels on their glass-fibre strips with wires, wheels, all lamps and reflectors, number plate and the garden window's frame, in the plan's axes. Sizes: cad/route/outside.yaml.
 
 Wheels and window frame take the place of the outlines CHA-AXL-1002, CHA-AXL-1003 and SHL-WIN-2001.
 """
@@ -25,28 +25,6 @@ def roof(g, B, top):
     for num, d, xs in (("SOL-4006", w["d"], wide[1:-1]), ("SOL-4007", w["end"], [wide[0], wide[-1]])):
         r = d / 2; wire = pipe([(0, 0, 0), (0, e - 2, zt), (0, e + W + 2, zt), (0, 2 * e + W, 0)], d, 0, 6) + box(14, 16, 7, (-7, -10, -r - .1)) + box(14, 16, 7, (-7, 2 * e + W - 6, -r - .1))
         g.add(num, f"Steel wire of {d} mm over a roof panel, with its two ends", wire, [at(b, x, -e, low + s["t"] + r + .15) for b in wired for x in xs], "FIN-QO-STEEL", "stainless")
-
-
-def units(g, bs, trays):
-    q = D["unit"]; b = bs[0]; W, H = b[3] - b[2], b[5] - b[4]; T = q["deep"]; dx = b[1] - 4 - T; r = q["fan"]; cy, cz = r + 40, H / 2 + 8; at = lambda x, y, z: [(dx + x, u[2] + y, u[4] + z) for u in bs]; fz = q["foot"][0]
-    body = soft(box(T, W, H - fz), 14, lambda e: abs((e @ 1 - e @ 0).Z) > H * .8); body = soft(body, 4, at_z(H - fz)) - rod(r + 4, 120, (T - 119, cy, cz - fz), "x")
-    for i in range(16): body -= box(6, 170, 8, (T - 4, W - 200, 60 + i * 22))
-    g.add("HPM-4101", "Outdoor climate unit, housing", body, at(0, 0, fz), "FIN-QO-CERAMIC", kg=q["kg"] - 2, label="ASSUMED"); grid = rod(r + 3, 4, axis="x") - rod(r - 3, 6, (-1, 0, 0), "x") + rod(26, 4, axis="x")
-    for k in range(1, 9): R = 26 + (r - 26) * k / 9; grid += rod(R + 1.5, 3, axis="x") - rod(R - 1.5, 5, (-1, 0, 0), "x")
-    for k in range(8): grid += Rot(45 * k, 0, 0) * box(3, 4, r - 18, (0, -2, 18))
-    g.add("HPM-4102", "Outdoor climate unit, grille", grid, at(T - 4.2, cy, cz), "FIN-QO-PIPEDARK", kg=.4, label="ASSUMED", points={"middle": (0, 0, 0)}); fan = rod(38, 40, axis="x")
-    for k in range(3): fan += Rot(120 * k, 0, 0) * Pos(18, 0, 30) * Rot(0, 0, 32) * box(4, 120, r - 48, (-2, -60, 0))
-    g.add("HPM-4103", "Outdoor climate unit, fan", fan, at(T - 62, cy, cz), "FIN-QO-DARK", kg=.8, label="ASSUMED", points={"middle": (0, 0, 0)}); g.add("HPM-4104", "Outdoor climate unit, foot", box(T + 10, 42, fz - .2) - box(T + 12, 36, fz, (-1, 3, 4)), [p for y in (90, W - 132) for p in at(-5, y, 0)], "FIN-QO-ZINC", kg=.4, label="ASSUMED")
-    a, w, t = q["arm"]; wall = holes_x(); reach = dx + T - wall; arm = box(reach, w, a) - box(reach + 2, w - 2 * t, a - t, (t, t, -.01)) + box(5, w, q["plate"], (0, 0, a - q["plate"])); g.add("HPM-4105", "Wall arm under an outdoor unit", arm, [(wall, u[2] + y, u[4] - a - .1) for u in trays for y in (96, W - 126)], "FIN-QO-ZINC", "steel")
-    v = trays[0]; X, Y, s = v[1] - v[0], v[3] - v[2], q["tray"]
-    for i, (u, tr) in enumerate(zip(bs, trays)):
-        Z = tr[5] - tr[4]; k = q["melt"]["fall"]; wedge = extrude(make_face(Polyline((0, s + k * Y), (Y + 1, s - k), (Y + 1, Z + 1), (0, Z + 1), close=True)), X - 2 * s); hollow = box(X - 2 * s, Y - 2 * s, Z, (s, s, s)) if i else Pos(s, s, 0) * Rot(0, 0, 90) * Rot(90, 0, 0) * wedge      # the lower one falls to its open far end
-        g.add(f"HPM-411{i}", ("Sloping tray for the meltwater under the lower outdoor unit, open at its far end, provisional", "Drip tray of the upper outdoor unit")[i], box(X, Y, Z) - hollow, [(tr[0], tr[2], tr[4])], "FIN-QO-ZINC", kg=1, label="ASSUMED"); rows = [(y, u[4] - tr[4] - s - .2 - (0 if i else k * (tr[3] - u[2] - y))) for y in (93, W - 129)]
-        for n, own in ((f"HPM-412{i}", rows if i else rows[:1]), ("HPM-4122", [] if i else rows[1:])):      # on the sloping tray the far pair is taller
-            if own: h = own[0][1]; g.add(n, f"Rubber block under the {('lower', 'upper')[i]} outdoor unit" + (", far pair" if n.endswith("4122") else ""), box(40, 36, h), [(dx + x, u[2] + y, u[4] - .1 - h) for x in (10, T - 50) for y, _ in own], "FIN-QO-SEAL", "rubber")
-
-    m = q["melt"]; w, l, r = m["cable"]; far = v[3] - 12; low = v[4] + s + r + .3 + m["fall"] * (12 + l); way = [(0, 0, 0), (0, l, -m["fall"] * l), (w, l, -m["fall"] * l), (w, 0, 0)]
-    g.add("HPM-4131", "Heating cable in the meltwater tray, on only while a unit melts its frost, provisional", pipe(way, 2 * r, 0, 15), [((v[0] + v[1] - w) / 2, far - l, low)], "FIN-QO-BLACK", kg=.1, label="ASSUMED", points={"start": (0, 0, 0)}); u = bs[0]; g.add("HPM-4132", "Lip on the lower unit's lid, keeps water off the door side, provisional", box(T - 8, 1, m["lip"]), [(dx + 4, u[2] + 15, u[5] + .1)], "FIN-QO-ZINC", "steel")
 
 
 def holes_x():
@@ -107,5 +85,5 @@ def covers(g):
 
 def model(p):
     B, _ = places(D); H, body, _ = holes.openings(openings.D); floor = 845; sh = lambda k: p["shell"][k]["value"]; top = 2440 + sh("roof_core") + sh("roof_skin_outside" if "roof_skin_outside" in p["shell"] else "wall_skin_outside") + sh("roof_skin_inside" if "roof_skin_inside" in p["shell"] else "wall_skin_inside")
-    P, C, F, S = (Group(s) for s in ("PWR", "CLI", "CHA", "SHL")); roof(P, B, top); lights(F, B, body["length"]); units(C, [B["outdoor unit, rear"], B["outdoor unit, rear, upper"]], [B["drip tray, lower unit"], B["drip tray, upper unit"]]); covers(S); wheels(F, floor); rear(F, B); window(S, p)
-    return Model("outside", P.parts + C.parts + F.parts + S.parts, ("travel", "home"))
+    P, F, S = (Group(s) for s in ("PWR", "CHA", "SHL")); roof(P, B, top); lights(F, B, body["length"]); covers(S); wheels(F, floor); rear(F, B); window(S, p)
+    return Model("outside", P.parts + F.parts + S.parts, ("travel", "home"))

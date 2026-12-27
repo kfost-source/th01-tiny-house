@@ -40,6 +40,8 @@ def hardware_faults():
     yield "relay_khd", "stuck in", {"relay_khd": "stuck in"}
     for k, v in (("uv_lamp", "dead"), ("uv_sensor", "stuck on"), ("tap_switch", "dead"), ("tap_switch", "stuck on"), ("tap", "drips"), ("psu_a", "dead"), ("psu_b", "dead"), ("hob_timers", "dead"), ("hob_start", "jammed")): yield k, v, {k: v}
     yield "hood_motor", "dead", {"hood_motor": "dead"}
+    for k in ("cable_low", "cable_up", "mat_a", "mat_b"): yield k, "dead", {k: "dead"}
+    for k in ("start_contact_1", "contactor_garden"): yield k, "stuck in", {k: "stuck in"}
     for i in (1, 2): yield f"gas_contact_{i}", "wire broken", {f"gas_contact_{i}": "wire broken"}
     yield "alarm reset", "jammed", {"jam_alarm": True}
     for k in ("stream_in", "stream_out"): yield k, "blocked", {k: "blocked"}
@@ -240,6 +242,7 @@ DEMANDS = {
     "a cell at 54 C in a warm pack, two asleep": (900, 1, ev(cell_over=10.0), dict(hour=23.0, t_out=30, t_batt=44.0)),
     "strong wind at night, then the wind meter dies": (3 * 3600, 5, "gust, dead meter", dict(hour=23.0, obey=False)),
     "a damp garden day": (6 * 3600, 20, None, dict(hour=10.0, t_out=18, t_room=22.0, soc=1.0, sun_w=daily)),
+    "a frosty day at the post, the lower tray's cable is dead": (6 * 3600, 30, lambda h: (setattr(h, "obey", False), h.faults.update(cable_low="dead")), dict(hour=9.0, t_out=-8, soc=1.0, shore=1500.0)),
     "five mild days": (5 * 86400, 120, None, dict(t_out=mild, sun_w=daily)),
 }
 # one untrue condition for every line of the departure list

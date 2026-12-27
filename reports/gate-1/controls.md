@@ -615,20 +615,63 @@ Open from this round:
 - The home server needs a clean stop at the word `server_rests`; its own software has still to learn it.
 - Both hob contactors welded **and** the relay for a new press stuck: the hob is live and nobody says so. Three faults; no wire tells it from cooking.
 - The garden unit's current contact stuck on "runs": a dead garden unit stays unseen, as before.
-- A dead garden unit while the rooms unit is well is found only once it is asked for heat. A short trial every evening would close it.
+- A dead garden unit while the rooms unit is well is found only once it is asked for heat. The evening trial of the seventh round finds it the same day.
 - Off the grid the pumps and the main valve run on at night in the simulated house, where the wiring rests them.
 - A tank that leaks while the hose fills it shows by its falling level, or else once 15 L have come in or the hose is off. **A level sensor that is stuck, with a dry floor strip, hides a tank leak.** A second level sensor would close it.
-- **A controller that restarts again and again** is named by nobody as long as it speaks in between. A climate controller that does so every 5 to 10 minutes hides the dead garden unit (6 hours tried). FM-K27.
-- **The "seen" button is read as a lasting contact in two places of the wake-up rule** (`waking` in `logic.py`). It has to count the press: with a jammed button a wake-up call ends by itself when the night does, with its cause still there. Next round.
 - **Untreated water with three faults at once:** lamp dead, its sensor stuck on "lit", the switch "water is wanted" stuck on: 32 L in 2 hours and nobody says so.
 - A drip or a stuck switch is named only while nobody draws water in between: any real draw sets its count to zero.
 - An alarm that comes and goes every 10 minutes at night leaves the server usable for 14% of the time; it needs a least time on.
 - A main water meter that is dead or reads half gives a false "drinking tank may be leaking", as on the older program.
 - The city water inlet has no frost rule: it opens at -6 °C too.
 - Shore power lost in mild weather stays a chirp.
-- The heating cable at the outdoor units (line 458), starts one after the other after a blackout, and a leaf's contact that flaps are still ahead.
+- A leaf's contact that flaps is still ahead.
 - **Wires still to be drawn:** the program's contact in the inlet's line 914 (`fill`), the "seen" button to climate and garden controller (`btn_seen`), the garden unit's set temperature by its remote, and as before `garden_unit_cools` and `garden_fan_turns`.
 - The times and shares in `settings.yaml`, `leak`, `power` and `climate`, are ASSUMED where they say so.
+
+### Seventh round: a button's press, warm trays, nobody aboard at 3 °C
+
+2026-12-27, branch `gate3/controls-7`, from main `12ec8b1b` with the newest wiring, climate and shell pages (`gate3/tray-fit`). SIMULATED, away from people. `NIGHT_SWITCH`, `night_switch`, `TRAY_TESTED` and `cold_tested` stay off; the sleeping ban stands.
+
+| Point | Now |
+|---|---|
+| "Seen" button in the wake-up rule | Its **press** counts, in both places. A jammed or dead button keeps the wake-up call going and is named, as information without a chirp |
+| Warm trays under the outdoor units (lines 484 to 493, DEC-071) | The program counts the seconds in which a tray has power beside its unit and its warm contact is still open. **After 45 minutes: "ICE CAN FORM AT THE REAR STEPS", which tray, and what to do;** water falls 0.8 m from the rear door after 3 to 7 hours (climate). A contact that chatters or flickers changes little. The old heating cable (line 458) is gone |
+| Dirty tanks and their mats | Cold at the thermometer: "about to freeze, empty it now", a first mat that is dead, a thermometer that is silent. On the road these rest, and after it the mats get six hours |
+| **Nobody stays aboard at 3 °C or colder** (measured, or forecast before morning) | Said day and night with a chirp, until the trays' cold test has passed; the home server's page says no as well. When the server falls silent, the last low goes on counting |
+| Sleeping line in strong wind, once that test has passed | **-3 °C real (2 °C forecast) where -5 °C stood,** when a gust of 5 m/s or more was measured within the hour or is forecast (the strongest word counts until 9 h), or when either is unknown for 20 minutes. 5 m/s belongs to the 25 W/m²K of climate's sum, by a plate rule (CALCULATED) |
+| Evening trial of the garden unit | Between 19 and 22 h it runs once when the rooms allow it and the battery plan lets it. Stands it, or was no trial possible, the panel says so before people sleep |
+| Starts one after the other | After a loss of power: drinking pump 25 s, garden pump 40, water heater 55 |
+| Controllers that restart again and again | Four starts or more within an hour are named with the controller; several at once point to plug and battery. The minutes that count for the water are kept through a restart |
+| Errands beside a danger | Beside a live frame, fire, gas, strong wind or a call to leave, the panel and all pages of the home server (one shared filter) hold back what sends people to steps, tanks, plug or luggage. The ice hint shrinks to "hold the rail, step slowly" |
+| Smaller | A level sensor that stands still while 20 L are drawn; a hob request that is stuck; an outdoor thermometer or forecast that falls silent; READY takes 13% off the wind limit for the meter's error, and impossible truck loads count as unknown |
+
+**The simulated house** now has both trays with their cables, thaw water and ice, both dirty tanks with their mats, the hob's two requests, and four rules more (cold tray untold, 3 °C untold, dirty tank freezes untold, errand beside "stay inside" or "leave now").
+
+**Six fresh separate readers (Claude), each on the mends of the one before: 15, 12, 7, 6, 7 and 6 findings.** The worst of each: a resting garden unit behind a broken hob wire still counted for the night limit; the home server's screen sent people to the icy steps while the panel said leave; a forecast typed at the house was left out of the wind line; the server cut long alarms at 200 characters and lost "drain the water and leave now"; a new filter hid the advice for people whom smoke holds inside. All 53 are mended, with tests. **The mends of the last six, all in the home server's advice, are read by their author only.** After them 1,521 control and server tests pass.
+
+**Fault cases (SIMULATED): 25,960 of 172,703 run on the final program, `36486684`** (what this round touches, every older failure, a random 2% of the rest; the others stand as they were). Counted over demands that the healthy house meets in both rounds:
+
+| | Fail | Silent | Heard but misled |
+|---|---|---|---|
+| Sixth round | 266 | 24 | 94 |
+| **Now** | **263** | **17** | **97** |
+
+The sixth round's own table says 203 because it left out the five cold days, which the round before had failed.
+
+- **7 of the 24 silent cases are gone:** a climate controller that restarts every few seconds while people sleep in the cold; a wind meter that reads 12% low before departure (two); impossible truck loads (three); a forecast gust that reads zero at night, which is heard now and still ends in failure.
+- **3 cases fail anew.** Two by the new 3 °C rule: the only outdoor thermometer reads far too warm beside a mild forecast, and nobody is told that it is 3 °C or colder. The same fault breaks this rule as a further one in 11 cases that failed before. A second outdoor thermometer would close it. The third, a broken fan wire in the empty house at -20 °C (4.8 °C in the room), fails on main's program just the same; its selection had skipped it.
+- **The 17 silent ones left:** smoke sensor 1 dead inside (3), the gust forecast broken, stuck or zero while a storm is announced (4), the drinking tank's level sensor stuck or too high while the hose runs (2), the wind meter at zero before departure (2), truck load stuck (2), a cell thermometer 12% low, the fire board's battery (2) and the tilt switch stuck on "well". Each hides behind one sensor that looks healthy: a second sensor or the monthly test finds it.
+- After the fifth reader's mends the 9,852 cases around trays, wind, forecast and live frame were run again on `a3330171`: every count stays. The later mends touch the home server's advice only; its long test passes on them.
+- The healthy house fails the same two demands as before: Minneapolis' coldest day and two days in the strict saver at -10 °C.
+
+Open from this round:
+
+- **A second blackout of 2 to 28 seconds within ten minutes of the first starts pump and heater together.** Longer ones, and the first one, are kept apart. A controller that is up for 20 to 24 seconds and dark for 31 to 40, again and again, holds the water off.
+- A tray's contact that chatters beside a dead cable delays the warning: closed for half the time about 1.7 hours, for three quarters 4.3 to 4.6 hours (SIMULATED), while water falls after 3 to 7. Closed for more than nine tenths of the time it hides the cable.
+- Beside a live frame "empty the funnel" of the rooms unit is held back with the other errands. Whether that funnel can be reached from indoors is for climate to say.
+- "Freezing and battery low" switches the siren on and off many times in a cold flat house. Older.
+- Beyond the program, for the monthly test or a second sensor: a smoke sensor dead inside, `under_batt_ok` and `tilt_ok` stuck on "well", a truck load that is typed wrong, a wind meter at zero beside a calm forecast, a cell thermometer 12% low in an evenly warm pack by day, a forecast that stands still.
+- The cold night alarm box (ICD-13) has the 3 °C rule since shared numbers revision 28. Two switches, `cold_tested` and `TRAY_TESTED`, are held equal by a test.
 
 **Asked for, still to be programmed:**
 

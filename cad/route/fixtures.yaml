@@ -37,8 +37,8 @@ garden_fan:          # version 2 of reports/gate-3/garden-flap.md, PROVISIONAL: 
   seat: {y: [879, 880], windows_x: [1618, 2030], windows_z: [[2203, 2259], [2281, 2337]]}
   seal: {wide: 9, y: [880, 885], sheet: [1607, 2042, 2197, 2343]}      # 7 high, drawn pressed to 5, also with the leaves open
   leaf: {x: [1609, 2039], y: [885, 886], z: [[2194, 2268], [2272, 2346]], fold: 10, open_deg: 80}
-  axle: {d: 6, y: 889, z: [2266, 2344], x: [1607, 2050]}      # the page goes on to 2,060; there the lower axle stood in the way of the link's rod from 12 to 38 degrees
-  link: {arm: 28, arm_deg: -25, x: 2047, t: 3, rod: 2, wide: 8, drive_z: 2305}      # arms and rod chosen here, inside the page's room x 2,046 to 2,060, y 875 to 925. arm_deg: shut, from straight down toward the seat
+  axle: {d: 6, y: 889, z: [2266, 2344], x: [1607, 2049]}      # the page goes on to 2,060; the rod of the link passes the axles' ends from 12 to 38 degrees, 2 away
+  link: {arm: 28, arm_deg: -25, x: 2047, t: 3, rod: 2, gap: 1, wide: 8, drive_z: 2305}      # arms and rod chosen here, inside the page's room x 2,046 to 2,060, y 875 to 925. gap: a washer's thickness between arm and rod. arm_deg: shut, from straight down toward the seat
   drive: [2064, 2120, 850, 920, 2215, 2325]
   switch: [1606.2, 1608.7, 896, 920, 2208, 2222]      # flat contact at the end far from the drive, read by a magnet on the leaf: only 3 mm are free there. Place and size chosen here for the lower leaf; the upper one the same, 78 higher
   gland: {y: 868, z: 2204, d: 9}      # fan cables, through the wall, sealed; chosen here

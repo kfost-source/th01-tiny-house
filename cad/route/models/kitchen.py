@@ -6,6 +6,7 @@ Drawn shut, as on the road; state "home" is the same, state "open" shows the doo
 """
 from build123d import Location, Plane, Polyline, Pos, RectangleRounded, Rot, extrude, fillet, make_face
 from spec import Model, swing
+from models import outdoor_units
 from models.ceiling_water import worktop_hole
 from models.shapes import Group, at_z, box, front, group, pipe, places, rod, rounded, soft, tray, upright
 D = group("kitchen")
@@ -60,7 +61,7 @@ def model(p):
     # ---- cupboard under the sink: two ends, floor, rails, door, plinth, feet
     X0, X1, Y0, Y1 = c[:4]; foot = D["plinth"]["foot"]; under = top - w["lip"] - 4; Yb = Y1 - ang; dep = Yb - (Y0 + T + 2); H = top - t - w["core"]; Xr = X1 - t - .4      # the ends carry the worktop: up to its core, and inside its rear lip
     end = lambda hh, y=dep: soft(box(T, y, hh), 1, lambda e: upright(e) and abs((e @ 0).Y) < 1e-4)
-    notch = box(T + 2, 30, sh + 2, (-1, -1, H - foot - sh - 1)); board(4021, "End of the sink cupboard", end(H - foot) - notch, [(X0, Y0 + T + 2, foot), (Xr - T, Y0 + T + 2, foot)]); iw = Xr - X0 - 2 * T      # room for the lamp strip
+    notch = box(T + 2, 30, sh + 2, (-1, -1, H - foot - sh - 1)); board(4021, "End of the sink cupboard", end(H - foot) - notch, [(X0, Y0 + T + 2, foot)]); hy, hz = outdoor_units.D["end_board"]["at"]; board(4029, "End of the sink cupboard at the rear wall, with a hole for the warm trays' drain", end(H - foot) - notch - rod(outdoor_units.D["end_board"]["hole"] / 2, T + 2, (-1, hy - Y0 - T - 2, hz - foot), "x"), [(Xr - T, Y0 + T + 2, foot)]); iw = Xr - X0 - 2 * T      # room for the lamp strip
     dn = D["drain"]; board(4022, "Floor of the sink cupboard, on the feet, with a hole for the drain", box(iw, dep, T) - rod(dn["d"] / 2, T + 2, (dn["x"] - X0 - T, dn["y"] - Y0 - T - 2, -1)), [(X0 + T, Y0 + T + 2, foot)]); board(4023, "Rail at the wall, sink cupboard", box(iw, T, 90), [(X0 + T, Yb - T, z) for z in (300, 520)])
     lo = D["plinth"]["high"] + gap; lw = (X1 - X0 - 2 * gap) / 2; leaf = [(X0 + gap / 2 + i * (lw + gap), Y0, lo) for i in (0, 1)]; door = front(lw, under - lo, T, r, grip); board(4024, "Door under the sink, one of two leaves", door, leaf)      # two small leaves: one wide door would stand in front of the rear exit
     st["TH01-INT-KIT-4024-A"] = [swing(Location(leaf[0]), (X0 + gap / 2, Y0, 0), (0, 0, -1), D["door_open"], 1)[-1], swing(Location(leaf[1]), (X1 - gap / 2, Y0, 0), (0, 0, 1), D["door_open"], 1)[-1]]
