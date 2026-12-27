@@ -1,0 +1,186 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""The control program's seventh round: the seen button by its press, the warmed trays and the dirty tanks' mats, nobody aboard at 3 C, the garden unit's evening trial, starts one after the other, controllers that restart, words that cannot be true. All results SIMULATED."""
+import sys
+import pytest
+from test_controls_ready import H, L, C, R, press, says, words
+
+sys.path.insert(0, str(L.ROOT / "software/server"))
+SUN = lambda now: 1500.0
+def post(h): h.shore = True; h.sun_w = SUN; h.obey = False; return h
+def run(h, s, dt=10): return h.run(s, dt)
+def count(h, *w): return sum(any(x in a for x in w) for a in words(h))
+
+
+# 1. a press ends a waking, a jammed button ends nothing
+def cold_night(): return H.House(t_out=-9, hour=6.5, soc=1.0)
+@pytest.mark.parametrize("jammed", (True, False))
+def test_only_a_press_ends_the_cold_waking_by_day(jammed):
+    h = post(cold_night()); h.btn["seen"] = jammed; run(h, 1200); assert says(h, "TOO COLD OUTSIDE"); run(h, 1800); assert h.now / 3600 > 7 and says(h, "TOO COLD OUTSIDE") and h.act["danger"], words(h)
+    h.btn["seen"] = False; run(h, 20); press(h, "seen"); run(h, 120); assert not says(h, "TOO COLD OUTSIDE"), words(h)
+
+
+@pytest.mark.parametrize("jammed", (True, False))
+def test_only_a_press_ends_the_battery_waking_by_day(jammed):
+    h = H.House(t_out=4, hour=6.7, soc=.34); h.obey = False; h.btn["seen"] = jammed; run(h, 600); assert says(h, "HEAT WILL NOT LAST"); run(h, 1500); assert h.now / 3600 > 7 and says(h, "HEAT WILL NOT LAST"), words(h)
+    h.btn["seen"] = False; run(h, 20); press(h, "seen"); run(h, 60); assert not says(h, "HEAT WILL NOT LAST", "BATTERY NEARLY EMPTY")
+
+
+# 2. the warmed trays
+def frost(**k): return post(H.House(**{**dict(t_out=-3, hour=9.0, soc=1.0), **k}))
+
+
+def test_warm_trays_say_nothing_through_a_frosty_day_and_night():
+    h = frost(); run(h, 60); seen = []; h.run(24 * 3600, 30, lambda x: seen.append(count(x, "REAR STEPS", "water stands in"))); assert not any(seen) and h.trays_warm["low"]
+
+
+@pytest.mark.parametrize("cable, name", (("cable_low", "lower"), ("cable_up", "upper")))
+def test_a_dead_cable_is_said_long_before_water_falls_and_the_units_heat_on(cable, name):
+    h = frost(); run(h, 2 * 3600); h.faults = {cable: "dead"}; at = []; h.run(6 * 3600, 30, lambda x: at.append(x.now) if says(x, "ICE CAN FORM AT THE REAR STEPS") else None)
+    assert at and at[0] - h.start < 2 * 3600 + 3900, "within an hour or so, the earliest fall is after 2.9"; assert any(f"the {name} warm tray" in a for a in words(h)) and h.act["buzzer"] and not h.act["siren"]; assert h.hp == "heat" or h.g_heats or h.t_room > 18
+    h.faults = {}; run(h, 2400); assert not says(h, "REAR STEPS")
+
+
+@pytest.mark.parametrize("wire", (None, False))
+def test_a_broken_wire_counts_as_a_cold_tray(wire):
+    h = frost(); h.faults = {"tray_low": wire}; run(h, 2400); assert not says(h, "REAR STEPS"), "it may still be warming up"; run(h, 600); assert says(h, "ICE CAN FORM AT THE REAR STEPS")
+
+
+def test_a_tray_that_rests_beside_its_unit_is_silent():
+    h = frost(); h.faults = {"garden_unit": "dead"}; run(h, 4 * 3600); assert not h.trays_warm["up"] and not says(h, "REAR STEPS"), words(h)
+
+
+def test_trays_that_rest_for_the_hob_are_silent():
+    h = frost(hour=11.0); run(h, 3600); h.btn.update(hood=True, hob=True); h.win["desk"] = True; h.run(10, 2); h.btn.pop("hob"); assert h.act["hob"]; bad = []; h.run(2400, 10, lambda x: bad.append(count(x, "REAR STEPS"))); assert not any(bad)
+    h.hob_latched = False; h.run(3600, 10, lambda x: bad.append(count(x, "REAR STEPS"))); assert not any(bad), "20 minutes of pause, then 45 to warm up"
+
+
+def test_in_mild_weather_an_open_tray_contact_means_water():
+    h = post(H.House(t_out=14, hour=10, soc=1.0)); h.faults = {"tray_low": False}; run(h, 3600); assert says(h, "water stands in the lower warm tray") and not says(h, "REAR STEPS")
+
+
+def test_nobody_is_told_about_the_steps_in_an_empty_house():
+    h = post(H.House(t_out=-3, hour=9, knob="AWAY", people=0)); h.faults = {"cable_low": "dead"}; run(h, 4 * 3600); assert not says(h, "REAR STEPS") and not says(h, "NOBODY STAYS ABOARD")
+
+
+@pytest.mark.parametrize("tank, name", (("waste", "rear"), ("grey", "front")))
+def test_the_dirty_tanks_mats_are_watched(tank, name):
+    h = frost(); run(h, 3 * 3600); assert not says(h, "warming mat", "DIRTY TANK"); h.faults = {"mat_b": "dead"}; run(h, 40 * 3600, 60); assert says(h, f"the first warming mat of the {name} dirty tank is dead") and not says(h, "ABOUT TO FREEZE")
+    h.faults = {"mat_b": "dead", "mat_a": "dead"}; run(h, 30 * 3600, 60); assert says(h, f"THE {name.upper()} DIRTY TANK IS ABOUT TO FREEZE") and h.act["buzzer"]
+    h.faults = {f"t_{tank}": None}; run(h, 200); assert says(h, f"the thermometer of the {name} dirty tank is silent")
+
+
+# 3. nobody aboard at 3 C or colder
+@pytest.mark.parametrize("out, low, said", ((3, 8, True), (8, 3, True), (3.2, 3.2, False), (8, 4, False), (-10, 20, True), (None, 2, True), (8, None, False)))
+def test_nobody_stays_aboard_at_three_degrees(out, low, said):
+    h = post(H.House(t_out=8 if out is None else out, hour=12)); h.forecast_low = low; h.faults = {"t_out": None} if out is None else {}; run(h, 300); assert bool(says(h, "NOBODY STAYS ABOARD")) == said, words(h)
+    if said: assert h.act["buzzer"] and not h.act["danger"]; h.now = 18 * 3600.0; run(h, 60); assert says(h, "3 C or colder before the warm trays are tested")
+
+
+def test_the_word_of_three_degrees_does_not_flicker_and_ends_with_the_cold_test(monkeypatch):
+    out = [3.0]; h = post(H.House(t_out=lambda now: out[0], hour=12)); run(h, 60); assert says(h, "NOBODY STAYS"); out[0] = 3.8; run(h, 60); assert says(h, "NOBODY STAYS"); out[0] = 4.2; run(h, 60); assert not says(h, "NOBODY STAYS"); out[0] = 3.8; run(h, 60); assert not says(h, "NOBODY STAYS")
+    monkeypatch.setitem(L.CFG["trays"], "cold_tested", True); out[0] = 0.0; run(h, 60); assert not says(h, "NOBODY STAYS")
+
+
+def test_beside_a_live_frame_nobody_is_sent_to_pack():
+    h = frost(); h.frame_v = 230.0; run(h, 200); assert says(h, "THE FRAME IS LIVE") and not says(h, "NOBODY STAYS ABOARD"), words(h)
+
+
+@pytest.mark.parametrize("what", ({"smoke": True}, {"batt_gas": True}))
+def test_in_an_alarm_nobody_grits_steps_or_packs(what):
+    h = frost(); h.faults = {"cable_low": "dead"}; run(h, 2 * 3600 + 600); assert says(h, "grit them", "pack today")
+    for k, v in what.items(): setattr(h, k, v)
+    h.run(10); assert not says(h, "grit") and not says(h, "pack today"), words(h)
+
+
+def test_program_and_home_server_hold_the_same_switch():
+    import may_we as W
+    assert (W.TRAY_C, W.TRAY_TESTED) == (C["trays"]["stay_c"], C["trays"]["cold_tested"]) == (3, False)
+
+
+# 4. the garden unit's evening trial, and starts one after the other
+def evening(**k): h = post(H.House(**{**dict(t_out=12, hour=18.0, t_room=20, soc=1.0), **k})); h.forecast_low = 9.0; h.faults = {"rh_garden": .4}; return h
+
+
+def test_a_well_garden_unit_runs_once_in_the_evening_and_nothing_is_said():
+    h = evening(); run(h, 60); ran = []; h.run(6 * 3600, 10, lambda x: ran.append((x.now / 3600, x.g_runs, count(x, "garden unit")))); on = [t for t, g, _ in ran if g]; assert on and 19 <= on[0] < 19.2 and on[-1] < 19.6, on[:1] + on[-1:]; assert not any(n for *_, n in ran) and not h.harm and h.out["CLM"]["gu_c"] == C["climate"]["garden_unit_c"]
+
+
+def test_a_dead_garden_unit_behind_a_good_wire_is_known_before_bedtime():
+    h = evening(); h.faults.update(garden_unit="dead", gu_ok=True); run(h, 3000); assert not says(h, "stands, although"); run(h, 1800); assert h.now / 3600 < 19.5 and says(h, "the garden unit was asked for heat and stands", "a climate unit is out"), words(h)
+
+
+@pytest.mark.parametrize("why", ({"knob": "AWAY", "people": 0}, {"t_out": 30, "t_room": 26}))
+def test_no_trial_in_an_empty_house_or_in_the_heat(why):
+    h = evening(**why); run(h, 20); asked = []; h.run(3 * 3600, 10, lambda x: asked.append(x.out["CLM"]["gu_c"])); assert C["climate"]["garden_try_c"] not in asked
+
+
+def test_a_coil_that_stays_warm_while_the_unit_should_dry_is_said():
+    h = post(H.House(hour=12, t_out=15, t_room=22, soc=1.0)); h.rh = .62; h.faults = {"garden_unit_cools": False, "rh_room": .62, "rh_garden": .9}; run(h, 3600); assert h.g_cools and says(h, "its coil stays warm"), words(h)
+
+
+def test_after_a_blackout_the_big_machines_start_one_after_the_other():
+    h = H.House(hour=12, soc=1.0, t_out=15).run(300); h.obey = False; h.cut = True; h.tap["kitchen"] = True; h.t_hot = 40.0; h.on = {"a": False, "b": False}; run(h, 600); h.now = h.now - h.now % C["garden"]["flood_every_s"] + C["garden"]["flood_every_s"]; h.on = {"a": True, "b": True}; first = {}; t0 = h.now
+    def note(x):
+        for k, on in (("pump", x.out["WTR"].get("pump")), ("garden", x.out["GDN"].get("flood")), ("heater", x.out["PWR"].get("hot_water"))):
+            if on and x.now - t0 > 2: first.setdefault(k, x.now - t0)
+    h.run(120, 1, note); w = C["power"]["starts_s"]; assert [round(first[k]) in (w[k], w[k] + 1, w[k] + 2) for k in w] == [True] * 3, first
+
+
+def test_a_controller_that_restarts_without_a_blackout_gives_water_at_once():
+    h = H.House(hour=12, soc=1.0, t_out=15).run(2000, 5); h.ctl["WTR"] = L.Water(h.nvm["WTR"]); h.run(2); assert h.out["WTR"]["pump"]
+
+
+def test_the_dosing_machine_starts_no_batch_while_the_flush_pump_runs():
+    h = H.House(hour=12, soc=1.0, t_out=15).run(2000, 5); assert h.out["GDN"]["feed_permit"]; h.tap["toilet"] = True; h.run(20); assert not h.out["GDN"]["feed_permit"] and h.out["GDN"]["doser"]; h.tap["toilet"] = False; h.run(20); assert h.out["GDN"]["feed_permit"]
+
+
+# 5. the hob's two requests
+def test_a_stuck_start_contact_is_said():
+    h = post(H.House(hour=12, t_out=15, soc=1.0)); h.faults = {"start_contact_1": "stuck in"}; run(h, 60); assert says(h, "a START contact of the hob is stuck") and h.hp == "off"
+
+
+def test_a_hob_that_is_held_back_says_press_end():
+    h = post(H.House(hour=12, t_out=15, soc=1.0)); h.faults = {"contactor_garden": "stuck in"}; h.btn.update(hood=True, hob=True); h.win["desk"] = True; h.run(10, 2); h.btn.pop("hob"); run(h, 120); assert not h.act["hob"] and says(h, "the hob was asked for and stays off"); h.hob_latched = False; run(h, 30); assert not says(h, "press END")
+
+
+def test_cooking_as_usual_says_nothing_about_requests():
+    h = post(H.House(hour=12, t_out=15, soc=1.0)); h.btn.update(hood=True, hob=True); h.win["desk"] = True; h.run(10, 2); h.btn.pop("hob"); run(h, 300); assert h.act["hob"] and not count(h, "press END")
+
+
+# 6. controllers that restart, words that cannot be true
+@pytest.mark.parametrize("name", ("PWR", "WTR", "CLM", "GDN", "TRV", "PNL"))
+@pytest.mark.parametrize("every", (18, 420))
+def test_a_controller_that_restarts_again_and_again_is_named(name, every):
+    h = H.House(hour=12, t_out=15, soc=1.0); h.faults = {name: ("reboots", every - 3, 3)}; h.run(max(200, 5 * every), 1); assert says(h, f"controller {name} starts again and again") and h.act["buzzer"], words(h)
+    if name in ("CLM", "PWR"): assert h.act["text"], "people who are out hear of it"
+    h.faults = {}; run(h, 3900); assert not says(h, "again and again")
+
+
+def test_one_blackout_names_no_controller():
+    h = H.House(hour=12, t_out=15, soc=1.0).run(60); h.cut = True; h.on = {"a": False, "b": False}; run(h, 60); h.on = {"a": True, "b": True}; run(h, 60); assert not says(h, "again and again")
+
+
+@pytest.mark.parametrize("word", (None, 0.0))
+def test_a_missing_or_zero_forecast_of_wind_is_said_by_day(word):
+    h = H.House(hour=10, t_out=15, soc=1.0).run(300); h.forecast_wind = None; h.faults = {"forecast_gust": word}; run(h, 1300); assert says(h, "no forecast of wind and cold arrives") and h.act["buzzer"]; h.now = 17 * 3600.0; run(h, 60); assert says(h, "no forecast")
+
+
+def test_a_night_on_battery_with_a_resting_server_asks_for_no_forecast():
+    h = H.House(hour=21, t_out=15, soc=1.0); h.obey = False; h.forecast_wind = None; run(h, 60); bad = []; h.run(11 * 3600, 20, lambda x: bad.append(count(x, "no forecast of wind"))); assert not any(bad)
+
+
+def test_a_level_that_stands_still_while_water_is_drawn_is_said():
+    h = H.House(hour=12, t_out=15, soc=1.0).run(60); h.faults = {"lvl_fresh": "stuck"}; h.tap["kitchen"] = True; run(h, 240, 1); h.tap["kitchen"] = False; run(h, 120, 1); h.tap["kitchen"] = True; run(h, 240, 1); assert says(h, "its level stands still"), words(h)
+    h = H.House(hour=12, t_out=15, soc=1.0).run(60)
+    for _ in range(4): h.tap["kitchen"] = True; run(h, 240, 1); h.tap["kitchen"] = False; run(h, 120, 1)
+    assert not says(h, "its level stands still"), words(h)
+
+
+@pytest.mark.parametrize("wire, value, dark", (("truck_payload_kg", 9000.0, True), ("truck_people_kg", 0.0, True), ("truck_people_kg", 150.0, False)))
+def test_numbers_that_cannot_be_true_keep_ready_dark(wire, value, dark):
+    h = R.trip(); h.run(30); assert h.act["ready"]; h.faults = {wire: value}; h.run(5); assert h.act["ready"] != dark
+
+
+@pytest.mark.parametrize("wind, dark", ((8.0, False), (9.2, True)))
+def test_a_wind_meter_may_read_low(wind, dark):
+    h = R.trip(); h.run(30); h.wind = wind; h.forecast_wind = h.trip_gust = wind; h.run(5); assert h.act["ready"] != dark

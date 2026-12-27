@@ -6,6 +6,7 @@ import math
 import todo as T
 NO, NONE = "No", "No reason found against it"; HOUR = 3600
 WRONG_C, WRONG_MPH = 1.0, 5.0      # ASSUMED: so much colder, or windier, than the forecast says it can become, and the forecast is not believed
+TRAY_C, TRAY_TESTED = 3, False       # reports/gate-3/meltwater.md and tray-fit.md: True only once both trays have passed their cold test, together with `trays: cold_tested` in software/control/settings.yaml
 NIGHT_SWITCH = False       # the switch that puts water valves and water lamp off for a night on battery (SYS-006, DEC-068). True only once it is built and tried and card 4 says so
 WIND_MIN = 10              # ASSUMED: minutes within the last hour that the wind must have been watched
 # key: page, question, hours it counts (ASSUMED, but for the 14 hours of ICD-13), and for numbers the smallest, the largest, the unit
@@ -160,6 +161,7 @@ def sleep(v, said, now, L, measured=None):
     if high is not None and high > L["high_c"]: p.no(FIRM, f"Too hot: {deg(high)}, the line is {deg(L['high_c'])}", "Do not stay, today or on the day before.", T.HOT)
     if shore is None: p.no(UNKNOWN, "The house does not say whether outside power is there", "Read the panel by the door.")
     low = min([x for x, _ in told] + ([] if out is None else [out]), default=None)
+    if low is not None and low <= TRAY_C and not TRAY_TESTED: p.no(FIRM, f"Nobody stays aboard at {deg(TRAY_C)} or colder", f"Counted: {deg(low)}. The warm trays at the rear door still have to pass their cold test: thaw water could freeze on the steps. Sleep in a warm building.", T.COLD)
     if low is not None and low < L["battery_c"]:                             # a cold night, by card 4 and ICD-13
         have = lambda k: said.get(now, k); line = L["both_c"] if have("s_garden") else L["room_c"]
         if shore is not True: p.no(FIRM, f"On battery nobody sleeps here under {deg(L['battery_c'])}", f"Tonight: {deg(low)}. Plug into a 30 A post, or sleep elsewhere.", T.COLD)

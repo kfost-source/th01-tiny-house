@@ -44,6 +44,11 @@ leak:
   salt_max_us_cm: 1500   # conductivity behind the filter; nutrient water is well above, drinking water below
   second_opinion_s: 30   # the panel controller's own look at the main meter
   waste_evening: 0.75    # empty it before the evening: a night can bring 8 L from the garden unit's drain (DEC-067)
+  dirty_mat_c: 4.5       # a dirty tank colder than this for dirty_mat_s: its first mat (half B, holds 5 to 8 C) is dead. ASSUMED
+  dirty_mat_s: 1800
+  dirty_empty_c: 2       # and colder than this: the second mat (steps in under 3) as well, empty it at once. Wiring, line 489
+  level_judge_l: 20      # litres drawn without the hose, after which the level of the drinking tank must have fallen. ASSUMED
+  level_share: 0.3       # by at least this share of them. ASSUMED
   waste_warn: 0.80       # nothing can stop a gravity toilet being used, so warn early
   tank_full: 0.95        # grey water tank, DEC-023
   waste_full: 0.90       # N-41: here the water to toilet, shower and sink stops
@@ -53,6 +58,8 @@ power:                   # state of charge at which each stage of shedding start
   hob_test_s: 30
   hob_weld_s: 10         # a contactor that is in for this long though it has to be out. ASSUMED
   hob_wire_s: 60
+  hob_wait_s: 60         # both requests of the hob in and no hob for this long: a contactor holds it back (lines 490, 491)
+  starts_s: {pump: 25, garden: 40, heater: 55}   # after a blackout the big machines start one after the other, in seconds: contactors and refrigerator at once, doorway fan 15 by wire (line 142), then these. The dosing machine waits 30 minutes for supply A. ASSUMED
   hob_start_s: 300       # START not let go for this long: held or jammed (line 482). ASSUMED
   server_warn_s: 300     # home server and dish: this long between the word "you rest" and the cut, for a clean stop. ASSUMED
   shed: [0.45, 0.35, 0.25, 0.12]      # for each battery half by itself: they run apart
@@ -139,6 +146,7 @@ climate:
     night: 8             # highest FORECAST gust for sleeping here, and only with all six straps on. Not told counts as no straps: nobody sleeps
     leave: 12            # MEASURED gust with six straps: wakes everybody, and everybody leaves, whatever the forecast said
     leave_no_straps: 8   # the same with fewer than six straps, or when nobody has told
+    least_told: 0.3      # a forecast of the highest gust under this is a broken word. ASSUMED
     anchors: 12          # FORECAST gust before which all six straps have to be on (SAF-17)
     out_by: 15           # nobody may still be inside at this gust: a FORECAST of it sends everybody out at once (SAF-17)
     forecast_keep_s: 86400  # a strong forecast stands this long after server and entry have fallen silent. ASSUMED
@@ -183,6 +191,10 @@ climate:
   wind_blind_s: 60       # asleep and the wind meter dead for this long: people are woken and leave. ASSUMED
   garden_unit_c: 18      # the garden unit helps the rooms unit below this, and takes the rooms' own setting when that one rests or fails. ASSUMED
   garden_try_c: 28       # while the rooms unit rests for its drain, the garden unit is asked for this until its running current has been seen. ASSUMED
+  garden_trial_h: [19, 22]   # in a cool season the garden unit is asked for heat once in these hours, so that a dead one is known before anybody lies down. ASSUMED
+  garden_trial_s: 14400  # unless it has run within this time. ASSUMED
+  coil_s: 1200           # the garden unit runs to dry or cool for this long and its coil is still warm. ASSUMED
+  no_word_s: 1200        # home and no word about wind or cold for this long: said also by day. The server starts within 4 minutes in the simulated house. ASSUMED
   garden_warms_k: 0.5    # it grew this much warmer while the rooms unit rests: the garden unit heats, whatever its contact says. ASSUMED
   garden_soon_s: 3600    # and this soon when the room grew warmer meanwhile. ASSUMED
   garden_over_k: 3       # and only while the room is less than this over its wish. ASSUMED
@@ -257,6 +269,8 @@ travel:
   axle_max_kg: 3175      # provisional, two 7,000 lb axles
   wheel_max_kg: 1551     # SOURCED in DEC-018 for the load range E tyre
   hitch_kit_kg: 60
+  payload_most_kg: 3700  # no truck of this class carries more by its door sticker: a higher number is a typing error or a broken word. ASSUMED
+  people_least_kg: 40    # somebody drives: fewer kilograms of people than this is no answer. ASSUMED
   truck_cargo_kg: 455    # rides in the truck by the newest loading plan with ladders and without seats (weight study ec00d00e), provisional, was 350; comes off the door sticker on top of people and extras
   tank_l: {fresh: 8, grey: 3, waste: 3, garden: 25}   # most each probe may show on the road. Provisional: 8 L of drinking water, 5 and 3 L in the front and rear part of a waste tank; one probe a tank, so the stricter 3 counts here (SAF-48). Garden 25 L (DEC-040): pump down to 24 for the probe's error
   confirm_s: 7200        # what a person confirmed by hand counts for this long while parked
@@ -275,6 +289,7 @@ modes:                   # heat, cool: degC. air: share of 15 L/s. lamps: share 
   TRAVEL:    {heat: 0,  cool: 99, air: 0.0, lamps: 0.0,  taps: 0, garden_water: 0, garden_pump: 1, doser: 0, hood: 0, backup: 0}
 ready:                   # SAF-50, dangers that keep READY dark at once. The two steps of the hottest cell are cell_warn_c and cell_leave_today_c above
   gust_m_s: 10           # highest gust measured at the house in the last gust_window_s, and highest gust forecast for the whole trip
+  meter_error: 0.13      # the meter may read this much low, so READY goes dark this much earlier. ASSUMED
   gust_window_s: 1800    # ASSUMED in SAF-50. Counted in time really watched: after a stop, a restart or a silent meter it begins anew
   turns_m_s: 0.3         # from here on the cups turn. ASSUMED
   meter_still_s: 86400   # a meter that has not turned for a day is not believed
@@ -292,6 +307,16 @@ alarm_test:              # the planned test of an alarm, SAF-45 and DEC-064. All
   press_s: 20            # the button at the device is held this long at most. ASSUMED
   silent_s: 60           # the named alarm is silent this long after its button was let go
   listen_s: 600          # and then every alarm stays silent this long before a person may clear the test
+trays:                   # warmed trays for the thaw water under the outdoor units, reports/gate-3/wiring-warm-trays.md and tray-fit.md. PROVISIONAL, the cold test is planned
+  cold_tested: false     # true only once both trays have passed their cold test, wet and in wind, and a decision says so. Until then nobody stays aboard at stay_c or colder. The same switch stands in software/server/may_we.py
+  stay_c: 3              # measured or forecast before the next morning, reports/gate-3/meltwater.md
+  stay_off_k: 1          # and it ends this much warmer. ASSUMED
+  fed_s: 2700            # an open contact counts after this long beside power, line 484: a resting tray is cold by plan
+  say_s: 60              # ASSUMED
+  frost_c: 5             # colder than this, now or forecast, water at the rear door means ice. ASSUMED
+restarts:
+  within_s: 3600         # a controller that starts `most` times within this time is named by the panel, and people who are out get a message when it watches air, warmth or power. ASSUMED
+  most: 4
 gas_fans:                # fans in sloping trays under both climate units, reports/gate-3/gas-leak-fix.md (climate fa8c382). THE TRAY IS UNTESTED: nothing here shows that it catches a leak, SAF-25 stays not met
   proven_s: 30           # an air switch without air for this long, seconds of a fan that comes and goes added up (forgotten ten times more slowly): both climate units, hob, water heater, garden lamps, dosing machine, drinking pump and its ultraviolet lamp off by relay. ASSUMED
   own_battery_h: 0.25    # the fans' own battery, 15 minutes or more (wiring 0110818c)

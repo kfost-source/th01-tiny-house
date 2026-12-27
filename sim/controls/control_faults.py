@@ -40,6 +40,8 @@ def hardware_faults():
     yield "relay_khd", "stuck in", {"relay_khd": "stuck in"}
     for k, v in (("uv_lamp", "dead"), ("uv_sensor", "stuck on"), ("tap_switch", "dead"), ("tap_switch", "stuck on"), ("tap", "drips"), ("psu_a", "dead"), ("psu_b", "dead"), ("hob_timers", "dead"), ("hob_start", "jammed")): yield k, v, {k: v}
     yield "hood_motor", "dead", {"hood_motor": "dead"}
+    for k in ("cable_low", "cable_up", "mat_a", "mat_b"): yield k, "dead", {k: "dead"}
+    for k in ("start_contact_1", "contactor_garden"): yield k, "stuck in", {k: "stuck in"}
     for i in (1, 2): yield f"gas_contact_{i}", "wire broken", {f"gas_contact_{i}": "wire broken"}
     yield "alarm reset", "jammed", {"jam_alarm": True}
     for k in ("stream_in", "stream_out"): yield k, "blocked", {k: "blocked"}
