@@ -62,7 +62,7 @@ def test_today_both_answers_are_no_whatever_people_tick():
 def test_with_everything_settled_good_and_told(monkeypatch):
     monkeypatch.setattr(W, "TRAY_TESTED", True)      # the older cold lines by themselves, as they count once the warm trays have passed their cold test
     a, b = sleep(), tow(); assert (a["answer"], a["why"]) == (W.NONE, []) and (b["answer"], b["why"]) == (W.NONE, []) and "At most" in b["more"][0]; assert not re.search(r"\b(yes|safe)\b", json.dumps([a, b]), re.I)
-    c = sleep(t_out=L["both_c"] + 6, a={"s_low": L["both_c"]}); assert c["answer"] == W.NONE and "both climate units" not in text(c)
+    c = sleep(t_out=L["both_c"] + 6, a={"s_low": L["both_c"], "s_gust": 8}); assert c["answer"] == W.NONE and "both climate units" not in text(c)
 
 
 # --- a missing or old value counts as no
@@ -73,7 +73,7 @@ def test_house_value_missing_sleep(k): assert sleep(**{k: None})["answer"] == W.
 @pytest.mark.parametrize("k", ["soc_shunt_a", "soc_bms_b", "t_room2"])
 def test_house_value_missing_in_frost(k, monkeypatch):
     monkeypatch.setattr(W, "TRAY_TESTED", True)      # the older cold lines by themselves, as they count once the warm trays have passed their cold test
-    assert sleep(t_out=L["both_c"] + 6, a={"s_low": L["both_c"]})["answer"] == W.NONE and sleep(t_out=L["both_c"] + 6, a={"s_low": L["both_c"]}, **{k: None})["answer"] == W.NO
+    assert sleep(t_out=L["both_c"] + 6, a={"s_low": L["both_c"], "s_gust": 8})["answer"] == W.NONE and sleep(t_out=L["both_c"] + 6, a={"s_low": L["both_c"], "s_gust": 8}, **{k: None})["answer"] == W.NO
 
 
 @pytest.mark.parametrize("k", ["mode", "alarms", "emergency", "wind", "missing", "burner_on", "level_waste", "level_grey", "level_fresh"])
@@ -90,8 +90,9 @@ def test_each_answer_is_needed_and_grows_old(k):
 
 def test_a_cold_night_asks_more(monkeypatch):
     monkeypatch.setattr(W, "TRAY_TESTED", True)      # the older cold lines by themselves, as they count once the warm trays have passed their cold test
-    cold = {**HOUSE, "t_out": 6}; at = lambda low, base=NIGHT, **k: W.sleep({**cold, **k}, said({**base, "s_low": low}), TIME, SETTLED, (8, 60))["answer"]
+    cold = {**HOUSE, "t_out": 6}; at = lambda low, base=NIGHT, **k: W.sleep({**cold, **k}, said({**base, "s_gust": 8, "s_low": low}), TIME, SETTLED, (8, 60))["answer"]
     for k in ("s_room", "s_lamps", "s_post"): assert at(5, without(NIGHT, k)) == W.NO and W.sleep(HOUSE, said(without(NIGHT, k)), TIME, SETTLED, (8, 60))["answer"] == W.NONE      # 11 °C is no cold night
+    windy = lambda low: W.sleep(cold, said({**NIGHT, "s_gust": 13, "s_low": low}), TIME, SETTLED, (8, 60)); assert windy(W.TRAY_WIND_C)["answer"] == W.NONE and windy(W.TRAY_WIND_C - .2)["answer"] == W.NO and "in strong wind" in text(windy(W.TRAY_WIND_C - .2))      # the warm trays hold less frost than the units
     one = without(NIGHT, "s_garden"); assert at(L["room_c"], one) == W.NONE and at(L["room_c"] - .2, one) == W.NO and at(L["both_c"]) == W.NONE and at(L["both_c"] - .2) == W.NO
     assert at(5) == W.NONE and at(5, soc_bms_b=90) == W.NO and at(5, soc_bms_b=91) == W.NONE and at(5, t_room2=15) == W.NO; assert at(5, **dict.fromkeys(("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b"), 36)) == W.NO
 

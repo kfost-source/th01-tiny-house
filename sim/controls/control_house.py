@@ -587,7 +587,7 @@ class House:
         if self.burner and self.people and (self.asleep_hours() or self.night_switch): bad(29)
         self.hob_s = getattr(self, "hob_s", 0) + dt if act["hob"] and (self.smoke or self.batt_gas or refr) else 0
         if self.hob_s > max(10, dt): bad(30)
-        units = (self.hp_able() if self.t_out(self.now) < 25 else 1) + (self.gu_ok); line = C["climate"]["sleep_low_c"][("shore" if self.shore else "battery") + str(units) if units and self.hp_able() else "none"]; told = act["text"] or act["danger"] or any("WAKE UP" in a for k in ("clm_alarm", "pwr_alarm") for a in heard(k)); inside = self.people and self.asleep_hours() and self.knob not in ("AWAY", "TRAVEL")
+        units = (self.hp_able() if self.t_out(self.now) < 25 else 1) + (self.gu_ok); line = C["climate"]["sleep_low_c"][("shore" if self.shore else "battery") + str(units) if units and self.hp_able() else "none"]; line = max(line, C["trays"]["wind_c"]) if self.wind >= C["trays"]["wind_m_s"] else line; told = act["text"] or act["danger"] or any("WAKE UP" in a for k in ("clm_alarm", "pwr_alarm") for a in heard(k)); inside = self.people and self.asleep_hours() and self.knob not in ("AWAY", "TRAVEL")
         self.deep_s = getattr(self, "deep_s", 0) + dt if inside and self.t_out(self.now) < min(line, self.t_room - 5) and not told else 0
         self.flat_s = getattr(self, "flat_s", 0) + dt if inside and not self.shore and self.t_out(self.now) < C["power"]["night_cold_c"] and self.soc < C["power"]["night_wake"] - .02 and not told else 0
         self.eats_s = getattr(self, "eats_s", 0) + dt if self.people and self.night() and self.night_lock and not self.shore and (act["lamps"] or act["dehum"]) else 0

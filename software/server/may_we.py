@@ -6,6 +6,7 @@ import math
 import todo as T
 NO, NONE = "No", "No reason found against it"; HOUR = 3600
 WRONG_C, WRONG_MPH = 1.0, 5.0      # ASSUMED: so much colder, or windier, than the forecast says it can become, and the forecast is not believed
+TRAY_WIND_C, TRAY_WIND_MPH = 2, 11.2      # FORECAST line in strong wind after the cold test: wind_c (-3, real) and forecast_error_k (5) of software/control/settings.yaml, and wind_m_s
 TRAY_C, TRAY_TESTED = 3, False       # reports/gate-3/meltwater.md and tray-fit.md: True only once both trays have passed their cold test, together with `trays: cold_tested` in software/control/settings.yaml
 NIGHT_SWITCH = False       # the switch that puts water valves and water lamp off for a night on battery (SYS-006, DEC-068). True only once it is built and tried and card 4 says so
 WIND_MIN = 10              # ASSUMED: minutes within the last hour that the wind must have been watched
@@ -163,11 +164,11 @@ def sleep(v, said, now, L, measured=None):
     low = min([x for x, _ in told] + ([] if out is None else [out]), default=None)
     if low is not None and low <= TRAY_C and not TRAY_TESTED: p.no(FIRM, f"Nobody stays aboard at {deg(TRAY_C)} or colder", f"Counted: {deg(low)}. The warm trays at the rear door still have to pass their cold test: thaw water could freeze on the steps. Sleep in a warm building.", T.COLD)
     if low is not None and low < L["battery_c"]:                             # a cold night, by card 4 and ICD-13
-        have = lambda k: said.get(now, k); line = L["both_c"] if have("s_garden") else L["room_c"]
+        have = lambda k: said.get(now, k); line = L["both_c"] if have("s_garden") else L["room_c"]; windy = (top is None or top >= TRAY_WIND_MPH) and line < TRAY_WIND_C; line = TRAY_WIND_C if windy else line      # in strong wind the warm trays at the rear hold less frost
         if shore is not True: p.no(FIRM, f"On battery nobody sleeps here under {deg(L['battery_c'])}", f"Tonight: {deg(low)}. Plug into a 30 A post, or sleep elsewhere.", T.COLD)
         elif not have("s_post"): p.no(UNTOLD, "Cold night, and nobody has said that this is a 30 A post with a cleared road and a warm building near", "On a 20 or 15 A outlet nobody sleeps here.", "12-shore-power")
         if not have("s_room"): p.no(UNTOLD, "Cold night, and nobody has said that the room climate unit works", "Without it nobody sleeps here. The garden unit alone does not count.", T.COLD)
-        if low < line: p.no(FIRM, f"Too cold: {deg(low)}, the line is {deg(line)} with {'both climate units' if have('s_garden') else 'the room unit only'}", "Nobody stays here at all, by day either: leave now." if low < L["low_c"] else "Leave before the night.", T.COLD)
+        if low < line: p.no(FIRM, f"Too cold: {deg(low)}, the line is {deg(line)} with {'both climate units' if have('s_garden') else 'the room unit only'}{' in strong wind' * windy}", "Nobody stays here at all, by day either: leave now." if low < L["low_c"] else "Leave before the night.", T.COLD)
         soc = [num(v.get(k)) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b")]; bed = num(v.get("t_room2"))
         if None in soc: p.no(UNKNOWN, "Cold night, and a battery half does not report its charge", "It has to carry you if the outside power fails.", T.COLD)
         elif min(soc) - .5 < L["shore_pct"]: p.no(FIRM, f"Cold night, and a battery half is not full: {min(soc)}%", f"More than {L['shore_pct']:g}% in both. It has to carry you if the outside power fails.", T.COLD)

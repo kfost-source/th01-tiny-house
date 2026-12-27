@@ -64,8 +64,8 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("starts again and again", SOON, "Nobody sleeps here until this controller has been looked at.", None),
     ("a START contact of the hob", SOON, "Press END at the hob. One climate unit still stays off: have the button looked at.", None),
     ("the hob was asked for and stays off", SOON, "Press END at the hob, then both climate units run again. Have the contactors looked at.", None),
-    ("could not be tried this evening", SOON, "Count on the rooms unit alone tonight. In frost sleep elsewhere.", COLD),
-    ("hides whether the hob is on", SOON, "Have the wire of the hob's contactor mended. Count on the rooms unit alone until then.", COLD),
+    ("could not be tried this evening", SOON, "Count tonight only on the climate unit that the panel names. In frost sleep elsewhere.", COLD),
+    ("hides whether the hob is on", SOON, "Have the wire of the hob's contactor mended. Until then count only on the climate unit that the panel names.", COLD),
     ("the outdoor thermometer is silent", SOON, "Read another thermometer. At 3 °C or colder nobody stays aboard. Have this one mended.", COLD),
     ("the button for seen warnings is jammed", SOON, "Look whether something presses on it. Have button and wire looked at.", None),
     ("the power has gone several times", SOON, "Look at plug and battery. Nobody sleeps here until the power stays.", None),
@@ -206,7 +206,9 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
 ELSE = (SOON, "Read the panel by the door.", None)
 
 
-OUTDOORS = re.compile(r"[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook under the tank|[Dd]rain (the|them)|dirty tank|plug and battery|Read another thermometer")      # work on steps, tanks and luggage
+OUTDOORS = re.compile(r"[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook under the tank|[Dd]rain (the|them)|dirty tank|plug and battery|Read another thermometer|Look once whether")      # work on steps, tanks and luggage
+
+ALL_OUT = re.compile(r"(?i)every(one|body) (leaves?|goes outside) now|water and leave now|ready, leave|get out\b|wake up and leave|(?-i:STRONG WIND|LEAVE NOW)")      # the panel's ALL_OUT and strong wind; a test holds them equal
 
 
 def rule(alarm): return next(((lv, do, card) for words, lv, do, card in RULES if words in alarm), ELSE)
@@ -219,11 +221,12 @@ def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=(), straps=False):
     item = lambda lv, title, do="", card=None: {"level": lv, "title": title[:150], "do": do, "card": card or ""}
     if blind_s is None: return [item(SOON, "This server has just started and has not heard the house yet", "Believe the panel by the door, not the screens."), *(item(*o) for o in own)]
     if blind_s > 30: return [item(SOON, "This screen does not hear the house", "Believe the panel by the door, not the screens. Look at the cable between server and gateway."), *(item(*o) for o in own)]
+    words = " ".join(v.get("alarms") or []); live = "THE FRAME IS LIVE" in words or "THE FRAME MAY BE LIVE" in words; go = bool(set(v.get("emergency") or ()) - {"person"}) or bool(ALL_OUT.search(words))
+    item = lambda lv, title, do="", card=None: {"level": lv, "title": title[:150], "do": "Leave plug and cable alone: first follow the alarm about the frame." if live and re.search(r"[Pp]lug in", do) else do, "card": card or ""}      # a live cable
     out = [item(DANGER, *(lambda t, c: (t, "Follow the card. Go back in only when the fire service or a technician says so." if k != "person" else "Ask what is wrong. Call for help.", c))(*EMERGENCY.get(k, (f"EMERGENCY: {k}", FIRE)))) for k in v.get("emergency") or []]
-    words = " ".join(v.get("alarms") or []); live = "THE FRAME IS LIVE" in words or "THE FRAME MAY BE LIVE" in words; go = bool(set(v.get("emergency") or ()) - {"person"}) or bool(re.search(r"STRONG WIND|LEAVE NOW|GET OUT|(?i:every(one|body) leaves? now|wake up and leave)", words))
     for a in v.get("alarms") or []:
         lv, do, card = rule(a)
-        if (live or go) and lv != DANGER and OUTDOORS.search(do): do = "This waits: first follow the other alarm."      # the panel cuts these errands as well
+        if (live or go) and lv != DANGER and OUTDOORS.search(do): do = "Hold the rail, step slowly." if "ICE CAN FORM" in a and not live else "This waits: first follow the other alarm."      # the panel cuts these errands as well
         out.append(item(lv, a.split(": ")[0] if len(a) > 90 else a, do, card))
     n = lambda k: v.get(k) if isinstance(v.get(k), (int, float)) else None; said = " ".join(v.get("alarms") or [])
     hint = lambda cond, title, do: out.append(item(HINT, title, do)) if cond else None

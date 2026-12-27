@@ -316,6 +316,9 @@ trays:                   # warmed trays for the thaw water under the outdoor uni
   stay_off_k: 1          # and it ends this much warmer. ASSUMED
   fed_s: 2700            # an open contact counts after this long beside power, line 484: a resting tray is cold by plan
   shut_s: 300            # the contact has to stay closed for this long before a tray counts as warm again. ASSUMED
+  wind_c: -3             # after the cold test: nobody sleeps here below this in strong wind, because a wet tray holds the frost off only down to here, reports/gate-3/tray-fit.md section 3. CALCULATED
+  wind_m_s: 5            # a gust from here on, measured within `wind_s` or forecast, counts as strong wind for the trays: 25 W/m2K, about 5.7 + 3.8 x speed. CALCULATED from a plate rule. No word counts as strong wind
+  wind_s: 3600           # ASSUMED
   frost_c: 5             # colder than this, now or forecast, water at the rear door means ice. ASSUMED
 restarts:
   within_s: 3600         # a controller that starts `most` times within this time is named by the panel, and people who are out get a message when it watches air, warmth or power. ASSUMED
