@@ -36,7 +36,7 @@ outside finish,shell,11,20,29,"ASSUMED, 0.35 kg/m2",maker's sheet for gel coat o
 alarms and extinguishers,controls,19.7,24.7,34.7,ASSUMED,choose them
 roof panels and mounts,electrical,82,87,97,85 to 90 kg by gate2/roof-panel-mounts (3ab3d1c),choose the mount
 bed,interior,28,36,43,"slow-burning mattress 33 SOURCED, base ASSUMED",choose the mattress; draw the base
-garden floor plates,garden,17,25.4,31,"two aluminium plates of 6 mm and one of 4 with a strip of stronger foam, collars and filling, CALCULATED, a fresh reader's count (reports/gate-2/shell-rear-units.md); was 31 with 8 mm (reports/gate-3/floor-under-garden.md); the low end stands for what the line of hard points may already hold",shell's run of the plates
+garden floor plates,garden,18.5,26.9,32.5,"two aluminium plates of 6 mm and one of 4 with 37 bushes and a strip of stronger foam, as drawn in house draft 12 (reports/gate-2/house-draft-v12.md); shell counts 25.4 (reports/gate-2/shell-rear-units.md); was 31 with 8 mm (reports/gate-3/floor-under-garden.md); range ASSUMED",weigh the plates and a piece of the strip
 skylight glass,shell,50,58,64,"CALCULATED, the same glass",the same sheet
 "fire board behind the hob, food drawers",interior,12,18,26,"layout version 3, ASSUMED; the 12 for rear steps are in their own line",draw them
 "gas sensors, gas fans, garden fan, mixing fans, alarm boxes",climate,10.2,14.2,22.2,"flap on a rubber seat 0.2 more (reports/gate-3/garden-flap.md); gas fans with their trays at both units 5.3, garden fan in its flat box with flap 3.4 (reports/gate-3/drying-duct.md), fans under the ceiling 2, sensors and boxes 3.5; ASSUMED, no product chosen",makers' sheets

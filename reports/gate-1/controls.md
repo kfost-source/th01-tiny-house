@@ -671,8 +671,7 @@ Open from this round:
 - "Not enough power to cool, or leave with your pets" beside a live frame turns the frame's text into the one for leaving. Older; the plug is left out of the advice now.
 - "Freezing and battery low" switches the siren on and off many times in a cold flat house. Older.
 - Beyond the program, for the monthly test or a second sensor: a smoke sensor dead inside, `under_batt_ok` and `tilt_ok` stuck on "well", a truck load that is typed wrong, a wind meter at zero beside a calm forecast, a cell thermometer 12% low in an evenly warm pack by day, a forecast that stands still.
-- The cold night alarm box (ICD-13) still uses -5 and 0 °C and could show green at 1 °C. Two switches, `cold_tested` and `TRAY_TESTED`, are held equal by a test.
-- For the handbook: card 4 has still to get the 3 °C rule. For wiring: the text of line 488 says that a stuck button ends a wake-up call; that is over.
+- The cold night alarm box (ICD-13) has the 3 °C rule since shared numbers revision 28. Two switches, `cold_tested` and `TRAY_TESTED`, are held equal by a test.
 
 **Asked for, still to be programmed:**
 

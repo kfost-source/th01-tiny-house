@@ -6,7 +6,7 @@
 
 **Alarm: too cold, or the house says "no heat, someone must come".***
 
-**Guest, or unsure? Wake everybody, warm clothes on, go to a warm place now.** <!-- NO RULE, climate -->
+**Guest, or unsure? Wake everybody, dress warm, go to a warm place.** <!-- NO RULE, climate -->
 
 **Without a working wake-up alarm nobody sleeps here in frost.** None is designed yet.* <!-- climate -->
 
@@ -15,7 +15,9 @@
 3. **Under 50 °F (10 °C), and no climate unit heats: the same, also by day.*** <!-- climate, SAF-22, M-36 -->
 4. **By day, one unit still heats:** go before dark if the night falls below your line.* <!-- climate, M-36 -->
 5. **Snowstorm forecast: leave before it comes.** Road closed: call for help. Walk only all together, to a building you can see.* <!-- climate, SAF-43, NO RULE -->
-6. Heating with the hob or any flame is forbidden. <!-- NO RULE, SAF-23 -->
+6. **Heating with the hob, any flame or a loose electric heater is forbidden.** <!-- NO RULE, SAF-23, climate, SAF-10 -->
+
+**37 °F (3 °C) or colder, now or by morning: nobody stays here until the outdoor warm trays pass their cold test.*** <!-- climate, SAF-22 -->
 
 **Forecast low under your line: nobody sleeps here.*** No pet or helpless person alone. <!-- climate, SYS-006, M-36 -->
 
@@ -27,18 +29,16 @@
 
 **Alarm: a unit stops, at the bed 59 °F (15 °C) for 20 minutes or 55 °F (13 °C) at once, or on shore power battery at 80%: dress, go to the vehicle, then pack.*** <!-- climate, M-36 -->
 
-**No loose electric heater at any time.*** <!-- climate, SAF-10 -->
-
 **Too cold to sleep, still awake? Gone by 22:00.*** <!-- climate -->
 
 ## Before you leave, if nobody is in danger
 
 1. **Water heater's breaker off first.** Empty, it burns.† <!-- SAF-34, M-23 -->
-2. Everybody 2 m (7 ft) away, then [drain the water](../routines/11-water.md), about 8 minutes: one lever, nine knobs, the taps.† <!-- water, SAF-22, M-52 -->
+2. Everybody 2 m (7 ft) away, then [drain the water](../routines/11-water.md).† <!-- water, SAF-22, M-52 -->
 3. By hand: garden, both waste tanks.† <!-- water, M-52 -->
 4. Avoid drained water: ice. <!-- water, SAF-22 -->
 
-**Going back in:** when the cause is fixed, the rooms are warm and the alarms are silent.* After a carbon monoxide alarm: card 2. Water heater's breaker stays off until its tank is full.† <!-- M-41, M-23 -->
+**Going back in:** when the cause is fixed, the rooms are warm and the alarms are silent.* Water heater's breaker: only once its tank is full.† <!-- M-41, M-23 -->
 
 ---
 \* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-23, M-36 and M-52 in the [list](../../interfaces/mismatches.md).

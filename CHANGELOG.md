@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shared numbers, revision 28: garden floor plates as drawn in house draft 12, likely sum 5,668 kg of 5,670, middle 5,754, 84 over. Cold night alarm (ICD-13, `sim/controls/cold_night_alarm.py`) and card 4 carry the 3 °C rule.
 - Controls, version 3, seventh round (simulated): a dead cable in a warm tray is said after 45 minutes, cold dirty tanks and their mats are watched, nobody stays aboard at 3 °C or colder until the trays' cold test, a sleeping line of its own in strong wind after it, evening trial of the garden unit, starts one after the other, restarting controllers named, errands held back beside a danger on panel and screens (`reports/gate-1/controls.md`).
 - Whole house, draft 12 (`reports/gate-2/house-draft-v12.md`): outdoor units on uprights, warm trays with their drain, refrigerant pipes, harder garden floor, saddle for the roof leads, places for wiring's boxes and tank mats, draft 11's faults mended. 0 overlaps. Read twice by a separate reader.
 - Warm trays shaped round the uprights of the raised outdoor units, rim that spills away from the door up to 3% of lean, cable in four runs, ways of the refrigerant pipes, loads on the units' feet (`reports/gate-3/tray-fit.md`, `sim/moisture/tray_fit.py`, `sim/rear-units/unit_feet.py`).

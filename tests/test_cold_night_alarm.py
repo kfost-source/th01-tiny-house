@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""ICD-13 in the simulated house: every row of its section 7, and eight nights. All results SIMULATED."""
+"""ICD-13 in the simulated house: every row of its section 7, and eight nights. All results SIMULATED.
+The nights in frost are tried as they will be after the cold test of the warm trays; the box of today is tried by itself."""
 import sys
 from pathlib import Path
 import pytest
@@ -12,8 +13,13 @@ def cut(hour, **k): return lambda h, a: [setattr(h, n, v) for n, v in k.items()]
 def fails(hour, what): return lambda h, a: h.faults.update(what) if h.now / 3600 > 22 + hour else None
 
 
+
+@pytest.fixture(autouse=True)
+def trays_tested(monkeypatch): monkeypatch.setitem(A.T, "cold_tested", True)
+
+
 # name: outside, shore, charge, knob, what happens after some hours, both lamps green at bedtime, sounds within so many hours (None: never)
-NIGHTS = {"shore, both units, -4 C, nothing happens": (-4, True, 1.0, "shore, both", None, True, None),
+NIGHTS = {"shore, both units, -2 C, nothing happens": (-2, True, 1.0, "shore, both", None, True, None),
           "battery, both units, +6 C, nothing happens": (6, False, .95, "battery, both", None, True, None),
           "shore, one unit, +1 C, nothing happens": (1, True, 1.0, "shore, one", None, True, None),
           "battery, one unit, +6 C, nothing happens": (6, False, .95, "battery, one", None, True, None),
@@ -31,13 +37,21 @@ def test_eight_nights(name):
 
 
 def test_nobody_gets_green_lamps_below_the_line():
-    for knob, out, shore in (("shore, both", -6, True), ("battery, both", 4, False), ("shore, one", -1, True), ("battery, one", 4, False)): assert A.night(house(out, shore), knob, hours=.1)[1] == (False, False), knob
+    for knob, out, shore in (("shore, both", -3.5, True), ("battery, both", 4, False), ("shore, one", -1, True), ("battery, one", 4, False)): assert A.night(house(out, shore), knob, hours=.1)[1] == (False, False), knob
+
+
+@pytest.mark.parametrize("knob", ["shore, both", "shore, one"])
+def test_until_the_trays_cold_test_three_degrees_is_too_cold(knob, monkeypatch):
+    monkeypatch.setitem(A.T, "cold_tested", False)
+    for out, green in ((1, False), (3, False), (3.5, True)):
+        h = house(out); h.faults = {"garden_unit": "dead"} if knob.endswith("one") else {}; a, lamps, first = A.night(h, knob, hours=.2); assert lamps == (green, green) and (first is None) == green, (out, lamps, first)
+    a, lamps, first = A.night(house(5), knob, hours=1.5, each=cut(1, t_out=lambda now: 2.)); assert a.c[0].sound and a.c[1].sound and "outside" in a.c[0].lamps
 
 
 @pytest.mark.parametrize("watch", A.WATCHES)
 def test_a_broken_wire_sounds_at_once_and_a_welded_relay_is_found_in_the_evening(watch):
     a, _, first = A.night(house(-5), "shore, both", {f"wire_{watch}_1": "broken"}, hours=.1); assert first is not None and a.c[0].sound
-    a, green, _ = A.night(house(-5), "shore, both", {f"relay_{watch}_1": "welded"}, hours=.1); assert green == (False, True)
+    a, green, _ = A.night(house(-2), "shore, both", {f"relay_{watch}_1": "welded"}, hours=.1); assert green == (False, True)
 
 
 BAD = {"shore": cut(1, shore=False, sun_w=lambda now: 0.0), "unit_1": fails(1, {"heatpump": "dead"}), "unit_2": fails(1, {"garden_unit": "dead"}), "battery": cut(1, charge_of={"a": .38, "b": .9}), "outside": cut(1, t_out=lambda now: -12), "bed": cut(1, t_room=12.0)}

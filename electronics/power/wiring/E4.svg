@@ -1564,10 +1564,10 @@
 <text x="1460" y="8532" font-size="11.5" text-anchor="start" fill="#222">To the climate controller (btn_seen):</text>
 <text x="1460" y="8546" font-size="11.5" text-anchor="start" fill="#222">contact block of the SEEN button beside</text>
 <text x="1460" y="8560" font-size="11.5" text-anchor="start" fill="#222">the one to the panel. Closed only while</text>
-<text x="1460" y="8574" font-size="11.5" text-anchor="start" fill="#222">pressed; the program still reads the</text>
-<text x="1460" y="8588" font-size="11.5" text-anchor="start" fill="#222">lasting contact in two places where a</text>
-<text x="1460" y="8602" font-size="11.5" text-anchor="start" fill="#222">waking ends, so there a stuck button ends</text>
-<text x="1460" y="8616" font-size="11.5" text-anchor="start" fill="#222">it at once</text>
+<text x="1460" y="8574" font-size="11.5" text-anchor="start" fill="#222">pressed. The program counts the press, in</text>
+<text x="1460" y="8588" font-size="11.5" text-anchor="start" fill="#222">every place where a waking ends: a stuck</text>
+<text x="1460" y="8602" font-size="11.5" text-anchor="start" fill="#222">or dead button keeps the call going and</text>
+<text x="1460" y="8616" font-size="11.5" text-anchor="start" fill="#222">is named</text>
 <rect x="8" y="8592" width="1709" height="88" fill="#f6f7f9"/>
 <text x="14" y="8632" font-size="13" text-anchor="start" fill="#777" font-weight="bold">492</text>
 <text x="142" y="8620" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">SIU</text>

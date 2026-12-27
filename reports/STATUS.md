@@ -2,13 +2,23 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shared numbers, revision 28: house draft 12, cold night alarm at 3 °C (2026-12-27)
+
+- **On paper the house is over its limit: 5,754 kg in the middle, 84 over 5,670.** The likely weights add up to 5,668, 2 under. 9 of 10 draws lie between 5,476 and 6,038; under with 31% odds, through the departure check with 13%. CALCULATED from mostly ASSUMED weights. New: the garden's floor plates as drawn, 26.9 kg, 1.5 more than shell's count.
+- **The cold night alarm box and card 4 now carry the 3 °C rule** ([ICD-13](../interfaces/ICD-13-cold-night-alarm.md)): until the warm trays have passed their cold test the box counts 3 °C or colder as too cold, in both positions of its switch, and no green lamp lights. After the test its coldest mark is a real -3 °C on every night, because it has no wind meter. SIMULATED, one hand's work, a fresh reading is still due.
+- **Failure table:** FM-C36 and FM-K27 are heard now, by the seventh round of the control program. 130 rows as before.
+- **Open from draft 12, by danger:** the two electric boxes stand beside the way out, 36 mm from the rear door's opening, the upper one at head height, and near the leak fans' air (climate, wiring); the stud of the units' feet needs a lock and proof for 1.4 kN (climate, shell); the boot's heating cable ends 76 mm above its open end, a likely first place for ice (climate); cable tubes of 16 mm hold two cables at most (wiring); refrigerant pipes are drawn with bends of 30 mm where one maker asks for 100 (climate).
+- **Next:** plumbing and the entry steps come in the collection after this one.
+- **Next free numbers:** DEC-073, HZ-77, SAF-52, P-72, FM-P35, FM-C38, FM-W39, FM-K28, PT-57.
+- Still to be copied to Kurt's computer.
+
 ## Control program, seventh round (2026-12-27)
 
 - **A dead cable in a warm tray is now said after 45 minutes; the ice at the rear door comes after 3 to 7 hours.** Cold dirty tanks and their mats are watched as well. A simulation, away from people; [the page](gate-1/controls.md#seventh-round-a-buttons-press-warm-trays-nobody-aboard-at-3-c).
 - **Nobody stays aboard at 3 °C or colder,** measured or forecast before morning, until the trays' cold test has passed: panel and home server say so. After that test strong wind keeps a line of its own, -3 °C real where -5 stood.
 - **Also in:** the "seen" button counts by its press, an evening trial of the garden unit, starts one after the other after a loss of power, controllers that restart again and again are named, and beside a live frame or a call to leave nobody is sent to steps, tanks or plug.
 - **Four fresh readers, 40 findings, all mended with tests;** the mends of the last six are read by their author only. 25,960 of 172,703 fault cases run again: 263 fail (266 before), **17 silent (24 before)**, 97 heard but misled (94). 1,510 control and server tests and the home server's long test pass (SIMULATED).
-- **Open:** a second short blackout within ten minutes starts pump and heater together; the funnel of the rooms unit beside a live frame (climate); the cold night alarm box and card 4 have still to get the 3 °C rule; line 488's text (wiring). SAF-22 and SAF-25 stay unmet, the sleeping ban stands. Still to be copied to Kurt's computer.
+- **Open:** a second short blackout within ten minutes starts pump and heater together; the funnel of the rooms unit beside a live frame (climate). SAF-22 and SAF-25 stay unmet, the sleeping ban stands. Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 27: raised outdoor units on uprights, warm trays, their wiring (2026-12-27)
 

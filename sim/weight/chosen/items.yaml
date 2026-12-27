@@ -73,7 +73,7 @@ items:
   "rear dirty tank moved, mat, spare pump, drain handles": [water, 4, 8, 14, "ASSUMED", "drawing of the pipes"]
   "one lift-out wall in each garden tank": [garden, 0.6, 0.9, 1.4, "three polyethylene walls of 5 mm, CALCULATED (water/plumbing/garden_walls.py), provisional until a shaking trial", "weigh them"]
   "uprights, arms, posts and wall plates of the outdoor units": [shell, 7.5, 8.4, 10.0, "CALCULATED from sizes line by line, tubes of 3 mm, posts through the arms, larger wall plates for the storm; bolts, joints and welds ASSUMED (reports/gate-2/shell-rear-units.md); range ASSUMED", "draw them, weigh the first set"]
-  "garden floor plates": [garden, 17, 25.4, 31, "two aluminium plates of 6 mm and one of 4 with a strip of stronger foam, collars and filling, CALCULATED, a fresh reader's count (reports/gate-2/shell-rear-units.md); was 31 with 8 mm (reports/gate-3/floor-under-garden.md); the low end stands for what the line of hard points may already hold", "shell's run of the plates"]
+  "garden floor plates": [garden, 18.5, 26.9, 32.5, "two aluminium plates of 6 mm and one of 4 with 37 bushes and a strip of stronger foam, as drawn in house draft 12 (reports/gate-2/house-draft-v12.md); shell counts 25.4 (reports/gate-2/shell-rear-units.md); was 31 with 8 mm (reports/gate-3/floor-under-garden.md); range ASSUMED", "weigh the plates and a piece of the strip"]
 
 # The owner's plan, chosen 2026-12-25, and what costs nobody anything. kg: [most, likely, least] out of the house; truck: kg that ride there instead
 plan:
