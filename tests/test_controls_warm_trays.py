@@ -456,3 +456,22 @@ def test_a_contact_closed_three_quarters_of_the_time_hides_no_dead_cable():
     h = frost(t_out=-5); h.faults = {"cable_low": "dead"}; seen = []
     def loose(x): x.faults.update(tray_low=True) if int(x.now - x.start) % 40 < 30 else x.faults.pop("tray_low", None); seen.append(count(x, "REAR STEPS"))
     run(h, 60); h.run(int(4.8 * 3600), 5, loose); assert seen[-1]
+
+
+# 13. what the sixth fresh reader found in the home server's advice
+def test_people_whom_the_smoke_holds_inside_keep_their_advice():
+    import todo as T
+    a = ["SMOKE OUTSIDE: get ready, leave", "AIR GETS OLD. If you cannot leave safely yet: open the bed window on the side away from the smoke"]; assert any("side away from the smoke" in x["do"] for x in T.todo({"alarms": a}, most=99))
+    shut = "THE BED DOOR IS SHUT AND NO ALARM STANDS, WAKE UP: no fresh air reaches the bed. Smoke outside: the windows stay shut. Look through the pane"; lv, do, _ = T.rule(shut); assert lv == T.DANGER and "windows stay shut" in do and "Latch" not in do and "Smoke outside: the windows stay shut" in open(L.__file__, encoding="utf-8").read()
+
+
+@pytest.mark.parametrize("beside", ((True, False), (False, True)))
+def test_no_errand_on_tanks_or_loads_beside_fire_or_a_live_frame(beside):
+    import todo as T
+    for a in ("THE DRINKING TANK MAY BE LEAKING: drain it outside now", "garden tank low", "backup heater fuel low", "water stopped by the panel"): lv, do, _ = T.rule(a); assert T.hold_back(do, False, False, lv, a) == do and T.hold_back(do, *beside, lv, a).startswith("This waits"), a
+    assert T.hold_back("Take things out and weigh again.", *beside).startswith("This waits")
+
+
+def test_a_hot_house_with_a_live_frame_is_told_to_stay_inside_on_the_screens():
+    import todo as T
+    h = post(H.House(hour=17, t_out=36, soc=.4)); h.shore = False; h.sun_w = lambda now: 0.0; h.obey = False; run(h, 1800); h.frame_v = 230.0; run(h, 100); do = " ".join(x["do"] for x in screens(h)); assert "Leave with your pets" not in do and "Stay inside and touch no cable" in do, do

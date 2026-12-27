@@ -109,6 +109,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("NOBODY STARTS IT", SOON, "Leave that battery half off and stay out. A professional has to look at it.", FIRE),
     ("Then one try", SOON, "Wait outside for an hour. Is the cause known and gone, no smoke, smell, noise or alarm? Then one try. It trips again: leave it off.", FIRE),
     ("the reader of its flash code is silent", SOON, "Have the alarm board repaired. If that battery half trips, nobody starts it.", None),
+    ("Smoke outside: the windows stay shut", DANGER, "No fresh air reaches the bed. The windows stay shut. Look through the pane, push the door back until it holds, or get up and leave.", AIR),
     ("THE BED DOOR IS SHUT", DANGER, "No fresh air reaches the bed. Latch a bed window wide, look through the pane, push the door back until it holds. Nobody sleeps there until it does.", AIR),
     ("the bed door is shut", SOON, "No fresh air reaches the bed. Look through the pane, then push the door back until it holds.", AIR),
     ("STALE AIR AT THE BED", DANGER, "Get up and latch a bed window wide until the meter is under 1,500. Another alarm as well: everybody out.", AIR),
@@ -152,6 +153,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("START THE DIESEL HEATER BY HAND", SOON, "Only while everybody is awake. Nobody sleeps while it runs.", COLD),
     ("EVERYONE LEAVE NOW", DANGER, "Everyone and all pets out now, to a cool place.", HOT),
     ("COOLING LOST", DANGER, "A room as hot as the card's line: everyone leaves now. Cooler: children, older, ill or pregnant people and pets leave. The others: outside screens down, then follow the card.", HOT),
+    (": tell the site", SOON, "Stay inside and touch no cable. Tell the site's operator that the house will get hot.", HOT),
     ("NOT ENOUGH POWER TO COOL", SOON, "Plug in outside power, or leave with your pets before the heat.", HOT),
     ("NO HEAT", DANGER, "A cold night, or no climate unit heats: everybody up, dress, into the vehicle, leave now, also by day. Somebody must come.", COLD),
     ("freezing and battery low", DANGER, "Get outside power within hours, or drain the water and leave.", COLD),
@@ -206,7 +208,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
 ELSE = (SOON, "Read the panel by the door.", None)
 
 
-OUTDOORS = re.compile(r"[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook under the tank|[Dd]rain (the|them)|dirty tank|plug and battery|Read another thermometer|Look once whether")      # work on steps, tanks and luggage
+OUTDOORS = re.compile(r"[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook under the tank|[Dd]rain (the|them)|dirty tank|plug and battery|Read another thermometer|Look once whether|waste and grey tanks|garden tank|Refill the heater|weigh again")      # work on steps, tanks and luggage
 
 ALL_OUT = re.compile(r"(?i)every(one|body) (leaves?|goes outside) now|water and leave now|ready, leave|get out\b|wake up and leave|(?-i:STRONG WIND|LEAVE NOW)")      # the panel's ALL_OUT and strong wind; a test holds them equal
 
@@ -227,6 +229,8 @@ def beside(v):
 
 def hold_back(do, live, go, lv=SOON, alarm=""):
     """The advice as it may stand beside a live frame or a call to leave: errands and windows wait, as on the panel."""
+    if "away from the smoke" in do: return do      # the way for people whom the smoke holds inside
+    if (live or go) and do.startswith("Drain it outside"): return "This waits: first follow the other alarm."      # a leak of water is the smaller danger, at any level
     if (live or go) and lv != DANGER and OUTDOORS.search(do): return "Hold the rail, step slowly." if "ICE CAN FORM" in alarm and not live else "This waits: first follow the other alarm."
     if go and lv != DANGER and re.search(r"(?i)\b(open|latch) (a|the) (bed |rear )?window", do): return "This waits: first follow the other alarm."
     return no_plug(do) if live else do
