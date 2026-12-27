@@ -10,7 +10,7 @@
 4. **A dead cable gives less time: the lower tray spills after about 7 hours in the wettest hours of steady heating, 4 with both units flat out; with the house 1° off level after 4 and 3.** The older page says 5 to 21.
 5. **Refrigerant pipes get shorter with the higher units, by about 0.35 m each,** because the indoor units hang higher still. A way for both pairs is tried and fits.
 6. **The posts under the units:** a post standing on the arm has no way for its load. Cure in section 6: posts that pass through the arm, for shell to accept. The top wall bolts move under the struts, which shell's page already mends.
-7. **Weight: 0.25 kg less than booked.** +0.25 kg for the trays; revision 27 books 0.25 for longer pipes, which get shorter, and 0.25 for stronger posts, which are in shell's 5.8 kg already. **And the old wall arms, about 4.5 kg, are probably booked beside the uprights that replace them** (section 7).
+7. **Weight: about 0.1 kg less than booked.** +0.25 kg for the trays; revision 27 books 0.25 for longer pipes, which get shorter, and 0.25 for stronger posts, which are in shell's 5.8 kg already; the longer posts of section 6 add 0.15. **And the old wall arms, about 4.5 kg, are probably booked beside the uprights that replace them** (section 7).
 
 **The rule for use stays:** nobody stays aboard when 3 °C or colder is measured or forecast before the next morning, until the trays have passed their cold test, wet and in wind. After it, strong wind keeps a limit of its own. SAF-22 and SAF-25 stay unmet.
 
