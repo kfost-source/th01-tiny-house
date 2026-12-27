@@ -121,17 +121,24 @@
   "falls": true,
   "pipe_ends_from_the_door_m": 1.01
  },
+ "overflow_end": {
+  "open_down_to_c": -31
+ },
  "pressure_to_spare_bar": {
-  "rest_over_opens": 0.5,
-  "draw_over_release_if_the_house_valve_loses_0_55": 0.04
+  "at_rest_over_opening": 0.5,
+  "one_tap_of_6_l_min_over_opening": 0.04,
+  "the_same_if_the_house_valve_loses_0_55": -0.46,
+  "hot_stays_up_to_l_min": 6.3,
+  "pump_with_two_taps_bar": 0.47
  },
  "in_the_way_to_the_rooms_funnel": {
-  "flap and funnel, 50 wide, lifted by 27": [],
+  "funnel, 50 wide": [],
+  "flap, 50 wide": [],
   "tube or flat fingers, 70 wide and 38 high, to the rim": []
  },
  "clash": [],
  "weight": {
-  "added_kg": 1.71,
+  "added_kg": 1.81,
   "likely_sum_before_kg": 5668,
   "limit_kg": 5670,
   "could_come_out_kg": 1.3

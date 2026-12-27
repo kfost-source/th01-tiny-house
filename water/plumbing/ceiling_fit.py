@@ -11,7 +11,7 @@ from models import house_detail                                 # noqa: E402
 D = C.load(); W = D["ceiling_way"]; Q = D["caught_water"]; OFF = (2437, -1073, 845)      # plan's zero in the model
 # on purpose: through the worktop and its core (one long hole with a collar), through the cupboard's floor or its rail, and the old outlines that stand for plumbing itself
 MEANT = {"kitchen": ("INT-KIT-4001", "INT-KIT-4005"), "water bay": ("WAT-FRS-2003",), "tank wall": ("WAT-FRS-3501", "WAT-FRS-3502", "WAT-FRS-3503"), "tray under the exchanger": ("INT-STR-2002",), "bath wall low": ("INT-STR-4011", "INT-STR-4012", "INT-STR-4013", "INT-STR-4014"), "trap line kitchen 3": ("INT-KIT-4013",), "sheet": ("BTH-SHW-4003", "BTH-SHW-4004"), "hose of the rooms unit": ("WAT-FRS-2003",), "treatment": ("WAT-FRS-2003",), "basin": ("BTH-FIX",),
-         "overflow 1": ("SHL-FLR",), "overflow 4": ("SHL-FLR",), "tank vent 3": ("SHL-ROF", "PWR-SOL-400")}      # holes of the overflow in the floor and of the vent in the roof; roof panel 4 with its strips has to begin at y 110. Further: the linen cabinet gives 60 mm at its end; the shelf over the bath gives the tray its 12 mm; the trap line joins the sink's drain; two short pipes go through the shower's sheets into the corner box; the hose ends inside the water bay's outline
+         "overflow 1": ("SHL-FLR",), "overflow 4": ("SHL-FLR",), "tank vent 3": ("SHL-ROF", "PWR-SOL-400"), "suction": ("WAT-FRS-2003",)}      # holes of the overflow in the floor and of the vent in the roof; roof panel 4 with its strips has to begin at y 110. Further: the linen cabinet gives 60 mm at its end; the shelf over the bath gives the tray its 12 mm; the trap line joins the sink's drain; two short pipes go through the shower's sheets into the corner box; the hose ends inside the water bay's outline
 
 
 OWN = ("WAT-FRS-36", "WAT-WST-360", "CLI-HPM-366", "CLI-HPM-3678", "WAT-GRY-2002", "CLI-HPM-406", "CLI-HPM-407")      # drawn plumbing; the 25 L tank moves, see heater_bay
@@ -45,7 +45,7 @@ def new():
     for n in ("basin", "kitchen_tap"): o += [(f"tap pipe {n} {k} {i + 1}", rod(p, q, 6.35)) for k, w in P[n].items() for i, (p, q) in enumerate(zip(w, w[1:]))]
     o += [(f"treatment pipe {i + 1}", rod(p, q, 7.95)) for i, (p, q) in enumerate(zip(P["water_bay"]["AC-103"]["line"], P["water_bay"]["AC-103"]["line"][1:]))]
     x0, x1, y0, y1, z0, z1 = P["tray_in_the_water_bay"]; o.append(("treatment tray", block(x0, x1, y0, y1, z0, z0 + 1))); o += [(f"tape front corner {i + 1}", block(*b)) for i, b in enumerate(P["front_corner_tape"])]; k = H["vessel_AC_104"]; o.append(("heater bay vessel", Pos(*k["at"], k["z"][0]) * Cylinder(k["across"] / 2, k["z"][1] - k["z"][0], align=(Align.CENTER, Align.CENTER, Align.MIN))))
-    for n, w, r in (("overflow", D["rear_tank_overflow"]["way"], 16), ("tank vent", D["rear_tank_vent"]["way"], 16)): o += [(f"{n} {i + 1}", rod(p, q, r)) for i, (p, q) in enumerate(zip(w, w[1:]))]
+    for n, w, r in (("overflow", D["rear_tank_overflow"]["way"], 16), ("tank vent", D["rear_tank_vent"]["way"], 16), ("suction", P["suction_way"], 9.5)): o += [(f"{n} {i + 1}", rod(p, q, r)) for i, (p, q) in enumerate(zip(w, w[1:]))]
     return o
 
 

@@ -160,13 +160,14 @@ def test_a_full_rear_tank_runs_over_far_from_the_door_before_anything_else():
     """Second reader, 2026-12-27: crest lower than trays' notch and kitchen funnel, also one degree out of level; end where the frost drain's hose starts; coil relieved; pressures leave room; the flap can be drawn out."""
     import plumbing_points as X; r = X.main(); o, v = r["overflow"], D["rear_tank_overflow"]; z = v["runs_over_z"]; low = min(X.TRAY_NOTCH * 1000, D["indoor_funnels"]["kitchen"]["rim_z"]); assert z + v["bore_mm"] + 1450 * math.tan(math.radians(1)) < low and v["way"][3][2] - v["bore_mm"] / 2 >= z - 10 and o["falls"] and o["the_same_one_degree_out"] >= .3
     e, f = v["way"][-1], D["rear_corner_outlet"]["pipe"][-1]; assert math.dist(e[:2], f) <= 60 and math.dist(e[:2], f) > 16 + 25 and D["rear_tank_vent"]["top_z"] >= 1930 + 914      # both ends over one funnel, the vent 3 ft over the rear door
-    p = r["pressure_to_spare_bar"]; assert min(p.values()) > 0 and "round XV-105" in D["heater_bay"]["check_CV_104"]
+    p = r["pressure_to_spare_bar"]; assert min(p["at_rest_over_opening"], p["one_tap_of_6_l_min_over_opening"]) >= 0 > p["the_same_if_the_house_valve_loses_0_55"] and 5.5 < p["hot_stays_up_to_l_min"] < 7 and [g for g in D["guards"] if g["id"] == "PS-101"][0]["low_bar"] + .1 < p["pump_with_two_taps_bar"]
+    k = D["heater_bay"]["coil_relief"]; assert any(k["valve"] in q and "HC" in q for q in D["pipes"] if isinstance(q, list)) and D["behind_house_valve"]["pump_bar"][1] + .1 < k["opens_at_most_bar"] < k["parts_hold_bar"] and r["overflow_end"]["open_down_to_c"] <= -25
     assert all(w == [] for w in r["in_the_way_to_the_rooms_funnel"].values())
 def test_parts_list_buys_what_the_page_says():
     import csv; q = {k["tag"] if "tag" in k else next(iter(k.values())): " ".join(str(v) for v in k.values()) for k in csv.DictReader((ROOT / "water/plumbing/parts.csv").open(encoding="utf-8"))}; b = D["behind_house_valve"]
     for n in ("PS-102", "PS-103"): assert f"{b['PS-102']['shuts_falling_bar']} bar falling" in q[n] and f"{b['PS-102']['opens_rising_bar']} rising" in q[n]
     for n in ("AC-103", "AC-104"): assert f"{b[n]['gas_bar']}" in q[n] and "0.8" not in q[n].split("3.5 bar")[-1]
-    assert {"ZS-102", "FS-102", "CV-104", "overflow of the rear tank"} <= set(q)
+    assert {"ZS-102", "FS-102", "overflow of the rear tank"} <= set(q)
 def test_hot_water_waits_for_cold_water():
     import plumbing_points as X; a, b = X.hot_without_cold(), X.hot_without_cold(False); assert a == ["PS-102 stuck on 'cold water there', no water ahead of XV-102"] and "none, lamp still dark" in b      # the one left is cold water lost with the new guard dead: the two trips stand behind it, scald.py
     assert X.lasts(.16, .8, .9) < .2 < X.lasts(.16, .3, 1.1)      # the first setting was empty before the lamp was lit

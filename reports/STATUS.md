@@ -27,8 +27,8 @@
 - **The price:** the front frost alarm stops the water at a bath of 18.6 °C at -37 °C outdoors; the sink cupboard needs two air openings of 100 cm² and a free rear, or it stops at 21 °C in a frost of -20.
 - **Front valve box** closed against the gap behind the shower's sheets. **Rooms unit's drain:** own way outdoors with a dry flap. **Rear dirty tank in frost: 1.3 to 1.6 days;** a full tank runs over at z 181 into the frost drain's hose; its roof vent is proposed, SAF-46 stays unmet.
 - **House valve stays ahead of the water lamp;** two vessels of 0.16 L, three switches and an end switch behind it. Tray under the water bay, two more leak tapes.
-- **Sink drain's bend 70 mm higher** for the trays' branch. 110 new pieces tried against house draft 12: 0 overlaps.
-- **Weight 1.7 kg more,** likely sum 5,669.7 of 5,670 on draft 12: full. A 5 L vessel at the heater would bring 0.5 back.
+- **Sink drain's bend 70 mm higher** for the trays' branch. 120 new pieces tried against house draft 12: 0 overlaps.
+- **Weight 1.8 kg more,** likely sum 5,669.8 of 5,670 on draft 12: full. A 5 L vessel at the heater would bring 0.5 back.
 - **Open, blocks building:** the heater's frost drains need a hole in the floor, the heater stays empty until then; the 25 L tank under the stairs stands where mixer and coil go; reach in the water bay; the vent's way.
 - One fresh separate reader, 13 findings worked in; the mends are read by their author only. Still to be copied to Kurt's computer.
 

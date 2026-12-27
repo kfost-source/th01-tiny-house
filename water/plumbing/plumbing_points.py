@@ -58,9 +58,12 @@ def boxes():
 
 
 def reach():
-    """Rooms unit's funnel and flap from the front of the water bay: free way for a hand and for the flap itself, drawn forward after a lift of 27 mm. Names what stands in it."""
-    x, y = D["caught_water"]["own_hole"]["at"]; b = {k: v for k, v in boxes()["water bay"].items() if k != "rooms funnel"} | {n: [p[0] - 11, p[0] + 11, p[1] - 11, p[1] + 11, p[2] - 11, p[2] + 11] for n, p in D["places"]["water_bay"].items() if isinstance(p, list)}
-    ways = {"flap and funnel, 50 wide, lifted by 27": [x - 25, x + 25, y - 25, 235, 22, 177], "tube or flat fingers, 70 wide and 38 high, to the rim": [x - 48, x + 22, y, 235, 152, 190]}
+    """Rooms unit's funnel and flap from the front of the water bay, two pieces, each lifted over the suction pipe and drawn forward. Names what stands in the way."""
+    c = D["caught_water"]["own_hole"]; x, y = c["at"]; w = D["places"]["suction_way"]; r = 9.5; flap = c["trap"]["z"][1] - c["trap"]["z"][0]; tall = c["rim_z"] - c["trap"]["z"][1]
+    b = {k: v for k, v in boxes()["water bay"].items() if k != "rooms funnel"} | {n: [p[0] - 11, p[0] + 11, p[1] - 11, p[1] + 11, p[2] - 11, p[2] + 11] for n, p in D["places"]["water_bay"].items() if isinstance(p, list)}
+    b |= {f"suction pipe {i + 1}": [min(p[0], q[0]) - r, max(p[0], q[0]) + r, min(p[1], q[1]) - r, max(p[1], q[1]) + r, min(p[2], q[2]) - r, max(p[2], q[2]) + r] for i, (p, q) in enumerate(zip(w, w[1:]))}
+    top = max(v[5] for k, v in b.items() if k.startswith("suction") and v[0] < x + 25 and v[1] > x - 25) + 1; out = [x - 25, x + 25, y - 25, 320]
+    ways = {"funnel, 50 wide": [*out, top, top + tall], "flap, 50 wide": [*out, top, top + flap], "tube or flat fingers, 70 wide and 38 high, to the rim": [x - 48, x + 22, y, 320, 152, 190]}
     return {n: [k for k, v in b.items() if all(w[i] < v[i + 1] and v[i] < w[i + 1] for i in (0, 2, 4))] for n, w in ways.items()}
 
 
@@ -70,16 +73,26 @@ def overflow():
     h = TRAY_NOTCH - o["runs_over_z"] / 1000 - o["bore_mm"] / 1000; ends = w[-1]; door = D["ways_out"]["rear door"]; return dict(metres=round(m, 2), kg=round(m * math.pi * (o["outside_mm"] - 1.8) * 1.8e-3 * .91, 2), litres_a_second_before_the_notch=f(h), the_same_one_degree_out=f(h - tilt), falls=all(p[2] > q[2] for p, q in zip(w[1:], w[2:])), pipe_ends_from_the_door_m=round(math.dist(ends[:2], door[0]) / 1000, 2))
 
 
+def settled(q, more=0.0): return C.pump_bar(q) - more - sum(C.AT8.values()) * (q / 8) ** 2 - C.kv(q, 3.7) - C.loss(q, 1.5, 12.07, 12)      # bar at PS-102 while the pump runs and q L/min flow for long; more: extra loss of the house valve
+
+
 def hot_side():
-    """Lowest pressure at PS-102 in a draw of 6 L/min while the pump starts late, and what stays shut in between both hot valves when it warms by 10 K without the check CV-104."""
-    b = D["behind_house_valve"]; s = b["PS-102"]; low = b["pump_bar"][0] - .1; dyn = sum(C.AT8.values()) * (6 / 8) ** 2; return dict(rest_over_opens=round(low - s["opens_rising_bar"] - s["spread_bar"], 2), draw_over_release_if_the_house_valve_loses_0_55=round(low - .55 - dyn - s["shuts_falling_bar"] - s["spread_bar"], 2))
+    """Does PS-102 let hot water come, and stay, with the pump running? Worst spread of its marks."""
+    b = D["behind_house_valve"]; s = b["PS-102"]; up = s["opens_rising_bar"] + s["spread_bar"]; down = s["shuts_falling_bar"] + s["spread_bar"]; more = b["XV-102_loss_bar"]; q = 1.0
+    while settled(q + .05, more) > down: q += .05
+    return dict(at_rest_over_opening=round(b["pump_bar"][0] - .1 - up, 2), one_tap_of_6_l_min_over_opening=round(settled(6, more) - up, 2), the_same_if_the_house_valve_loses_0_55=round(settled(6, .55) - up, 2), hot_stays_up_to_l_min=round(q, 1), pump_with_two_taps_bar=round(C.pump_bar(9), 2))
+
+
+def tail():
+    """Coldest outdoor air at which the overflow's end stays over 0 °C, trickle's own warmth left out."""
+    t = D["rear_tank_overflow"]["warm_tail"]; r = D["rear_tank_overflow"]["outside_mm"] / 2; return dict(open_down_to_c=round(-t["heat_w"] * math.log((r + t["foam_mm"]) / r) / (2 * math.pi * .035 * t["metres"])))
 
 
 def clash(): return [f"{g}: {a} / {b}" for g, o in boxes().items() for (a, p), (b, q) in combinations(o.items(), 2) if all(p[i] < q[i + 1] and q[i] < p[i + 1] for i in (0, 2, 4))]
 def weight(): k = D["kg_open_points"]; return dict(added_kg=round(sum(k.values()), 2), likely_sum_before_kg=5668, limit_kg=5670, could_come_out_kg=round(sum(q["kg"] for q in D["could_come_out"]), 2))
 
 
-def main(): r = dict(behind_the_house_valve=house_valve(), hot_without_cold={"hot valves wait for the cold side": hot_without_cold(), "as wired today": hot_without_cold(False)}, rear_tank=rear_tank(), overflow=overflow(), pressure_to_spare_bar=hot_side(), in_the_way_to_the_rooms_funnel=reach(), clash=clash(), weight=weight()); (HERE / "plumbing_points.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
+def main(): r = dict(behind_the_house_valve=house_valve(), hot_without_cold={"hot valves wait for the cold side": hot_without_cold(), "as wired today": hot_without_cold(False)}, rear_tank=rear_tank(), overflow=overflow(), overflow_end=tail(), pressure_to_spare_bar=hot_side(), in_the_way_to_the_rooms_funnel=reach(), clash=clash(), weight=weight()); (HERE / "plumbing_points.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
 
 
 if __name__ == "__main__": print(json.dumps(main(), indent=1))

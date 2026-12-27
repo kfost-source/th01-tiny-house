@@ -58,7 +58,7 @@ heater:                     # IT-54
   limit_cutout: 90          # C, SAF-34
   stops:                    # ADDED. What takes the heat away, each with its own relay: which trouble does it see?
     too hot: {probe at 65 C: 65, own cut-out: 80, maker's cut-out: 95, temperature valve: 99}
-    empty, house valve open: {no water at the top (LS-103): 1, dry or too hot at the element (LS-104): 1, pressure low for 20 s (PS-101): 1}
+    empty, house valve open: {no water at the top (LS-103): 1, dry or too hot at the element (LS-104): 1, pressure low for 20 s (PS-101): 1}      # 30 s as wired since 2026-12-27
     empty, house valve shut: {no water at the top (LS-103): 1, dry or too hot at the element (LS-104): 1}     # PS-101 sits before that valve and still sees pressure. SECOND RUN: LS-104 is new, on the metal, with its own contact
   vessel_air: [8, 35, 65]   # C, the air in the vessel at the end: it hangs 0.1 m from the heater. ADDED after the review
   lost_charge: 0.0          # bar, a vessel nobody pumped up again. ADDED after the review
