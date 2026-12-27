@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Door steps, open points (DEC-073, `reports/gate-2/door-steps.md`): a handrail for the landing plate on a steel beam through both holders, stair rail 18 mm higher (869 over the treads' front edges), aluminium bars in the links for two people on one side, 52 mm of room for the folded steps. Rear guard and axle clamps by hand (`sim/gooseneck/guard_and_clamps.py`, `reports/gate-2/frame-v1-1.md`): the guard bar needs stronger steel and crush tubes that start to fold early, the axle hangers' long life falls short. Battery's cross tubes 8 mm lower in the frame's data.
 - Whole house, draft 12 (`reports/gate-2/house-draft-v12.md`): outdoor units on uprights, warm trays with their drain, refrigerant pipes, harder garden floor, saddle for the roof leads, places for wiring's boxes and tank mats, draft 11's faults mended. 0 overlaps. Read twice by a separate reader.
 - Warm trays shaped round the uprights of the raised outdoor units, rim that spills away from the door up to 3% of lean, cable in four runs, ways of the refrigerant pipes, loads on the units' feet (`reports/gate-3/tray-fit.md`, `sim/moisture/tray_fit.py`, `sim/rear-units/unit_feet.py`).
 - Shell for the raised outdoor units (`reports/gate-2/shell-rear-units.md`, `sim/rear-units/`): two aluminium uprights with 3 mm tubes and posts through the arms in place of four arms on short plates, 8.4 kg; garden floor plates of 6 mm with a strip of stronger foam, 5.6 kg less; garden post with tank ring and saddle for the roof leads checked.

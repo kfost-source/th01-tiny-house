@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Steps at both doors and frame: open points (2026-12-26)
+
+- **Done on paper (DEC-073):** the landing plate has a handrail of its own, 919 mm over the plate, on a steel beam through both holders; both sets ride in the truck. The stair's rail stands 869 mm over the treads' front edges, 864 to 965 asked in US houses. Two people squeezed onto one side of the lowest tread: 2.9 to breaking, 2.5 asked, with aluminium bars glued into the links. Folded steps get 52 mm of room once they lie 25 mm nearer to the low shelves. Battery's cross tubes sit 8 mm lower in the frame's data.
+- **FAILS by hand: long life of the axle hangers with their new clamps, 0.25 of what is asked,** at the notch over the axle tube. Strength holds. A plate model of two cures comes before hanger steel is cut.
+- **Rear guard, 350 kN:** the bar as drawn holds 0.67 of it. Same box in 700 steel with two crush tubes holds it by hand **on one condition: a tube starts to fold at 215 kN or less, a plain one may need 380.** Press test and crash simulation next.
+- **Weight, for the shared numbers:** steps in the house 3.2 kg more, clamps and guard 9.1 more: likely sum about 5,678 of 5,670, **8 over;** on draft 12's 5,668 about 5,680, 10 over. Truck 17.6 more.
+- **Open:** the door leaf's stay, a net below the landing's rail, pull test of the glued links, a second program's look at the landing's rail, everything that needs a real sample. **The rear door stays outside the count of ways out.** A fresh reader found 14 points and, at a second look, seven more; all mended or named, the last seven read by their author only.
+- **Files:** `reports/gate-2/door-steps.md`, `reports/gate-2/frame-v1-1.md`, `sim/door-steps/`, `sim/gooseneck/guard_and_clamps.*`, `chassis/frame-v1.yaml`. **Next:** CAD, shared numbers, owner's guides.
+
 ## Shared numbers, revision 27: raised outdoor units on uprights, warm trays, their wiring (2026-12-27)
 
 - **On paper the house is over its limit: 5,753 kg in the middle, 83 over 5,670.** The likely weights add up to 5,666, 4 under. 9 of 10 draws lie between 5,474 and 6,036; under with 31% odds, through the departure check with 14%. CALCULATED from mostly ASSUMED weights.
@@ -289,7 +298,7 @@
 
 - **Done:** one flight for both doors, treads level on hinged links; gives way for 288 mm when the house sinks, follows for 280 when it rises. The four faults of the second reading are mended, and what a fresh reader found after them. Every part calculated reaches its factor on paper in the twenty-three load cases run, the unmet ones below apart, twist, own weight and a house sliding sideways among them, lowest metal 1.55 of 1.5 (cheek of the handrail's cage). CalculiX (SIMULATED) and our own frame program (CALCULATED) agree within about 12% on stresses above 20 MPa, one small one apart. The reading before merging found sling notch and foot short, a fresh reader after it twist, drag and bolts; all mended, see the page's last tables.
 - **Weight, for the shared numbers:** rear steps with holders 63.2 kg instead of 30, frame 5.7 more, front steps in the truck 74.3 instead of 41. House about 5,765 kg in the middle, 95 over 5,670, on revision 19; revision 20 above takes 20 kg of belongings out.
-- **Mount of the handrail:** four bolts of 16 through the crossbars; they hold on paper when loose too. Glued plugs, clips, inserts and the post's foot wait for pull tests. Open: the landing plate has no handrail of its own yet; real parts for the bolts' lock and insert are to be named; two people squeezed onto one side of the lowest tread in the air: **2.2 to breaking, 2.5 asked.**
+- **Mount of the handrail:** four bolts of 16 through the crossbars; they hold on paper when loose too. Glued plugs, clips, inserts and the post's foot wait for pull tests. Open: real parts for the bolts' lock and insert are to be named. The landing plate's handrail and two people on one side of the lowest tread: see the newest section on the steps.
 - **Unmet today:** wet with salt 5,400 ohm to the first tread, 24,000 asked. A wheel caught fast still props up the house. The front steps are lost if the front falls off its legs. **The rear door stays outside the count of ways out until load test, wet test and trials are passed.**
 - **Files:** `reports/gate-2/door-steps.md`, `sim/door-steps/`, `tests/test_door_steps.py`, DEC-062. **Next:** CAD, shared numbers, loading plan and SAF-40 by the list on that page, then a first sample.
 

@@ -31,7 +31,7 @@
 ## Front
 
 - **Sleeves:** steel tube 75 x 75 x 6 on a base plate of 15, outer face of the rail's web, middles at x 3,650 and 4,210, height 547, the web's middle. Higher up the base plate had only 1.1 (reviewer). They end 259 inside the house's side.
-- **Arms:** 60 x 60 x 5, with plastic shims, locked by a pin of 16. About 9 kg each. **Arms, plate and flight ride in the truck,** as layout decided for the front steps, so that somebody can get in on arrival.
+- **Arms:** 60 x 60 x 6 (5 before 2026-12-26), with plastic shims, locked by a pin of 16. About 12 kg each with post and top. **Arms, plate and flight ride in the truck,** as layout decided for the front steps, so that somebody can get in on arrival.
 - The strap at 3,305 stands about 21 cm from the door, as before.
 
 ## Floor bolts
@@ -58,10 +58,38 @@ SIMULATED, frame alone and with the shell on stiff and soft joints: lowest on yi
 | Front sleeves | 17 |
 | Arm plates of the guard; up to 8 may be counted already | 17 |
 
+## Rear guard in a crash and axle clamps, hand sums (2026-12-26)
+
+`sim/gooseneck/guard_and_clamps.py`, results in `guard_and_clamps.txt`. CALCULATED, sections ASSUMED.
+
+| Rear guard, 350 kN spread over the bar | Times | Asked |
+| --- | --- | --- |
+| **Bar as drawn, steel of 345, all of it yielding** | **0.67** | 1.0 |
+| Same box in steel of 700; to first yield | 1.36; 1.14 | 1.0 |
+| Over an arm, beside a weld | 1.76 | 1.0 |
+| 50 kN in the middle; at 850 | 1.66; 3.5 | 1.0 |
+| Two crush tubes 80 x 80 x 3.5, folding: force; work in 63 mm, 24 of 20 kJ | 1.10; 1.21 | 1.0 |
+| **A plain crush tube starts to fold at up to 380 kN; the bar holds 238 a tube** | **0.62** | 1.0 |
+| First peak held to 215 kN a tube, ASKED: bar; four bolts M16; rail's web, aluminium, at a bolt; end plate | 1.11; 1.15; 1.19; 1.44 | 1.0 |
+
+- **Change:** the bar in 700 steel, same outside. Between each rail's end and the bar a crush tube 112 long takes the place of the 12 x 100 plate, with end plates 100 x 100, 20 thick at the rail and 10 at the bar. **3.9 kg more, 5 booked.** The steps' load on it: 2.2 to yield.
+- **The order is what counts: the tube has to fold before the bar bends or a bolt breaks.** So its first fold is pressed in when it is made, and a press has to show 215 kN or less at the start. **Until then the guard holds on paper under that condition only.** The folding force comes from a formula remembered, and speed raises it, perhaps by a fifth (ESTIMATED). The sums stand for the rule's slow test only.
+
+| Clamp of an axle tube, worst of six load cases | Times | Asked |
+| --- | --- | --- |
+| Hanger's leg beside the notch, twist of 7.8 kNm | 3.3 to yield | 1.5 |
+| Hanger bent across its plate | 3.2 to yield | 1.5 |
+| Strap bent by its studs; its end beyond the slot; tube's walls; tube sliding along | 1.75; 8.6; 3.7; 3.5 | 1.5 |
+| **Long life at 1 g: twist and bending across, in the notch's corner** | **0.25** | 1.0 |
+
+- **Idea:** the hanger's plate reaches down on both sides of the tube to z 212. Grooved aluminium shoes sit on top and at both sides, a strap with four M12 studs pulls the tube up from below. It is the same on both faces, so the plate is pulled in its middle, and the axle tube stays free of welds.
+- **The long life fails by hand.** The plate bends across where the notch narrows it. Two cures for the plate model: shoes that let the tube lean a little, or a rib across the notch. **Hanger steel is cut only after that.**
+- **Weight:** hangers with clamps 97 kg, 87 booked (range 70 to 112): 10 more.
+
 ## Open
 
-- **Clamp of axle tube to hanger:** still to be started. It needs a plate model of its own, before steel is cut.
-- The guard's crash load of 350 kN: a plain tube 100 x 72 x 6 is too weak for it.
+- **Clamp of axle tube to hanger:** hand sums done, above. Plate model of two cures comes before hanger steel is cut.
+- The guard's crash load: hand sums done, above. Press test of a crush tube first, then the crash simulation.
 - Slack: 1 mm of play in the front sleeves lets the lowest tread sink by about 7 mm; without the shims 2 cm.
 - Rubber skirts, door stay, handrail feet, a load test, and somebody hanging the steps up in the dark.
 - Neck brackets: the shell's model takes all brackets as stiff.

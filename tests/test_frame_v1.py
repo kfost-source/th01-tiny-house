@@ -48,3 +48,15 @@ def test_new_bolts_miss_sleeves_and_member_angles():
 def test_tube_behind_the_neck_fits_between_the_flanges():
     r = D["neck"]["cross_members"]["rear"]; dx, dz = r["x"] - 1545, r["z"] - 1464.7; m = math.hypot(dx, dz); out = 448.6 + (500 - 448.6) * (1 - math.degrees(math.atan2(dz, dx)) / 90)
     assert m - r["d"] / 2 - 258 > 25 and out - 8 - m - r["d"] / 2 > 25
+
+
+def test_battery_tubes_stand_where_the_battery_puts_them():
+    low = (R / "sim/floor-pack-road/lower_frame.yaml").read_text(encoding="utf-8"); z = D["battery_tubes"]["z"]; assert z == [550, 630] and D["axles"]["hangers"]["z"][0] < z[0] and z[1] < D["axles"]["hangers"]["z"][1] and "590" in low
+    assert all(str(sum(z) // 2) in (R / "sim/gooseneck" / n).read_text(encoding="utf-8") for n in ("neck_frame.py", "hanger_bolts.py"))
+
+
+def test_guard_and_clamps_show_what_holds_and_what_fails():
+    import guard_and_clamps as C
+    bad = [r[0] for r in C.guard() + C.clamp() if r[3] < r[4]]; assert len(bad) == 4 and bad[0].startswith("AS DRAWN") and bad[1].startswith("without a first fold") and all("1 g" in b for b in bad[2:])
+    assert (R / "sim/gooseneck/guard_and_clamps.txt").read_text(encoding="utf-8") == C.report(); b, x = C.G["bar"], D["rear_guard"]["bar"]["box"]; assert [x[1] - x[0], x[5] - x[4], x[3] - x[2]] == [b["along"], b["high"], b["length"]] and x[0] - 7230 - C.G["end_plates"]["at_rail"][2] - C.G["end_plates"]["at_bar"][2] == C.G["crush"]["long"]
+    assert "LONG LIFE FAILS" in " ".join(D["open"])

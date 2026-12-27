@@ -1,0 +1,29 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Rear guard in a crash and the clamp of an axle tube to its hanger, sizes and loads for guard_and_clamps.py. mm, kN, kNm. DESIGN STAGE: hand sums; a crash simulation, a plate model and tests come next.
+guard:
+  bar: {along: 72, high: 100, wall: 6, length: 2266, steel: "700 yield (S700MC sheet, bent and welded along two seams), was 345", yield: 700, seam: 0.8}      # same box as before, so the steps' holders stay. seam: what a weld leaves, ASSUMED
+  arms_at: 715                       # middles, from the house's middle
+  crush: {side: 80, wall: 3.5, steel: S355, yield: 355, flow: 430, long: 112, z: [545, 625], usable: 0.7, peak: 215, triggers: "first fold pressed in at the bar's end when the tube is made, so that the first peak stays at 215 kN or less a tube; without it about 380. ASKED, to be shown on a press"}      # square tube from the rail's end to the bar, in place of the 12 x 100 plate
+  end_plates: {at_rail: [100, 100, 20], at_bar: [100, 100, 10], steel: S355, how: "no ribs: the rail's web and the last cross-member's angle fill their places. The thick plate carries the tube's outer walls to the arm's plate of 12, welded to it all round"}
+  plate: {t: 12, high: 100, lap_bolts: {x: [7004, 7196], z: [456, 638], size: M16 class 8.8}, web: 7.4, web_breaks: 262}      # rail 6061-T6
+  asked: {spread_kN: 350, point_kN: 50, point_at: 850, work_kJ: 20, way: 125}      # 49 CFR 571.223, S5.2, as sim/safety/rear_crash.yaml G1; the point at 3/8 of the width from the middle
+  room: 63                           # sim/safety/rear_crash.yaml: way that is free in any case
+clamp:
+  tube: {x: 102, z: [230, 382], wall: 6.35, yield: 317}                # 6 x 4 x 1/4 in, ASTM A500 grade C (SOURCED by memory: 46 ksi)
+  hanger: {t: 12, wide: 450, yield: 700, z: [212, 684], was_z: [366, 684], notch: 122, root_z: 400, corner_r: 20, leg_low: 100}      # legs reach down on both sides of the tube; tapered from the notch's root to 100 at the lower end
+  shoes: {along_y: 140, t: 10, density: 2.7e-6, how: "aluminium blocks (6082-T6) with a groove for the hanger's edge, on the tube's top and both sides, without a weld; shimmed tight, tape between unlike metals"}
+  strap: {size: [390, 100, 12], studs: 4, stud: M12 class 8.8, steel: 700 yield, pull_each_kN: 20, stud_x: 72, legs_share: 0.5, how: "plate under the tube, z 217 to 229, pulled up by four studs to lugs on both faces of the legs. The legs' lower ends reach through two slots in it, shimmed, so that both legs share a push along the road"}
+  booked: {plates_kg: 53.9, line_kg: [70, 87, 112]}      # four plates of 450 x 12 x 318; line 'axle hangers and mounts for more load' of chassis/frame-v1.yaml
+  next: "The long-life row fails: the plate bends across over its notch, and the notch's corner. Two cures to compare in a plate model: a crowned top shoe and short side shoes, so that the tube may lean a little and leaves the plate straight (the frame model then needs the axle tubes pinned there), or a rib across the notch. Steel for the hangers is cut only after that"
+  friction: 0.15                     # greasy steel, ASSUMED
+  corner: 2.0                        # stress in the notch's rounded corner against the plain sum, ASSUMED
+  life_1g: 48                        # sim/gooseneck/hanger_bolts.txt, limit of the hanger at its bolts, MPa at 1 g
+  at_z: 547                          # height the forces below are given at; the rail's middle
+  # frame model of sim/gooseneck (22.5% on the hitch, battery tubes at 598; 8 lower changes them by about a tenth of a kN): force x, y, z in kN and moment x, y, z in kNm on the rail, worst hangers of each case
+  loads:
+    one g: [[-0.0, 0.6, 11.4, -0.08, -0.83, -0.02], [0.0, -0.7, 9.0, 0.06, -1.70, -0.02]]
+    shock 3 g: [[-0.1, 1.9, 34.1, -0.24, -2.48, -0.05], [0.1, -2.1, 26.9, 0.17, -5.09, -0.05]]
+    braking 0.8 g: [[11.9, -0.2, 8.2, -0.20, -6.32, 0.17], [9.1, 0.6, 5.6, 0.15, -6.85, -0.19]]
+    side 0.5 g: [[0.6, -3.7, 20.6, -0.82, 3.62, -0.10], [-0.8, -6.9, 1.9, -0.13, -4.77, -0.04]]
+    side 0.5 g and braking 0.4 g: [[12.4, -3.3, 18.8, -0.74, -0.31, 0.03], [-2.2, -3.6, -2.6, -0.34, -7.28, -0.09]]
+    one wheel 100 mm up: [[0.1, 0.9, 18.7, 0.51, -4.17, -0.07]]
