@@ -8,9 +8,9 @@ from pathlib import Path
 HERE = Path(__file__).parent; sys.path.insert(0, str(HERE))
 import control_faults as R  # noqa: E402
 LAST = HERE / "rerun_after_mends.csv"
-# what this round has touched: garden unit, water lamp and taps, 24 V supplies, hob timers, home server at night, city water, and the demands that are new
-CHANGED = ("CLM", "PWR", "WTR", "GDN", "garden_unit", "remote_garden", "garden_unit_runs", "gu_ok", "btn_seen", "btn_water", "uv_ok", "uv_lamp", "uv_sensor", "water_wanted", "tap_switch", "tap", "supply_a", "supply_b", "psu_a", "psu_b", "hob_on", "hob_shared", "hob_may", "hob_pause", "hob_button", "hob_timers", "hob_start", "relay_hob", "relay_hob_2", "relay_khd", "night", "forecast_high", "forecast_gust", "shore_ok", "flow_fill", "flow_main", "lvl_fresh", "can_cut")
-DEMANDS = ("the rooms unit rests, the garden unit is dead behind a wire that says fine", "a hose at the inlet, the tank a third full", "a gust of 16 m/s is forecast at night", "smoke at night while a gust of 16 m/s is forecast")
+# what this round has touched: warm trays, dirty tanks, hob requests, the "seen" button, controllers that restart, forecasts, the tank level, the numbers of the truck, and the demand that is new
+CHANGED = ("CLM", "PWR", "WTR", "GDN", "TRV", "PNL", "cable_low", "cable_up", "mat_a", "mat_b", "start_contact_1", "contactor_garden", "tray_low", "tray_up", "t_waste", "t_grey", "hob_ask1", "hob_ask2", "hob_on", "btn_seen", "garden_unit", "garden_unit_runs", "garden_unit_cools", "t_out", "forecast_low", "forecast_gust", "wind", "lvl_fresh", "supply_a", "psu_a", "truck_payload_kg", "truck_people_kg")
+DEMANDS = ("a frosty day at the post, the lower tray's cable is dead",)
 
 
 def broken(row): return set(row["broken_rule"].split("; ")) - {""}

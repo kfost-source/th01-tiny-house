@@ -242,6 +242,7 @@ DEMANDS = {
     "a cell at 54 C in a warm pack, two asleep": (900, 1, ev(cell_over=10.0), dict(hour=23.0, t_out=30, t_batt=44.0)),
     "strong wind at night, then the wind meter dies": (3 * 3600, 5, "gust, dead meter", dict(hour=23.0, obey=False)),
     "a damp garden day": (6 * 3600, 20, None, dict(hour=10.0, t_out=18, t_room=22.0, soc=1.0, sun_w=daily)),
+    "a frosty day at the post, the lower tray's cable is dead": (6 * 3600, 30, lambda h: (setattr(h, "obey", False), h.faults.update(cable_low="dead")), dict(hour=9.0, t_out=-8, soc=1.0, shore=1500.0)),
     "five mild days": (5 * 86400, 120, None, dict(t_out=mild, sun_w=daily)),
 }
 # one untrue condition for every line of the departure list

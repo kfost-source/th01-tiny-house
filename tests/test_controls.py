@@ -523,8 +523,9 @@ def test_every_rule_can_fire():
     h = H.House(hour=12, t_out=5, soc=1.0); h.faults = {"CLM": {"out": R.ON["CLM"]}, "leaf_1": "stuck shut", "leaf_wire": "bridged"}; go(h, 120)
     h = H.House(hour=12); h.faults = {"uv_lamp": "dead", "uv_sensor": "stuck on", "WTR": "unplugged"}; h.tap["kitchen"] = True; go(h, 300)
     h = H.House(hour=12); h.shore_water = True; h.level["fresh"] = .05; go(h, 5)
-    quiet = {"CLM": {"say": {"clm_alarm": []}, "out": {"danger": False, "tell_out": False}}, "WTR": {"say": {"wtr_alarm": []}, "out": {"danger": False}}, "PNL": {"say": {"alarms": []}, "out": {"danger": False, "buzzer": False, "tell_out": False}}}
+    quiet = {"CLM": {"say": {"clm_alarm": []}, "out": {"danger": False, "tell_out": False}}, "WTR": {"say": {"wtr_alarm": []}, "out": {"danger": False}}, "PNL": {"say": {"alarms": []}, "out": {"danger": False, "buzzer": False, "tell_out": False, "warn_out": False}}}
     h = H.House(hour=20, t_out=-12, soc=1.0, sun_w=lambda now: 1500.0); h.obey = False; h.shore = True; h.t_dirty["waste"] = .5; h.faults = {**quiet, "cable_low": "dead", "cable_up": "dead", "mat_a": "dead", "mat_b": "dead"}; go(h, 14 * 3600, 30)
+    h = H.House(); h.faults = {"PNL": {"say": {"alarms": ["THE FRAME IS LIVE: stay inside", "look at the rear steps and grit them"]}}}; go(h, 30)
     assert seen == set(H.House.RULES), set(H.House.RULES) - seen
 
 

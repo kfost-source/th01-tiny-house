@@ -46,6 +46,7 @@ leak:
   waste_evening: 0.75    # empty it before the evening: a night can bring 8 L from the garden unit's drain (DEC-067)
   dirty_mat_c: 4.5       # a dirty tank colder than this for dirty_mat_s: its first mat (half B, holds 5 to 8 C) is dead. ASSUMED
   dirty_mat_s: 1800
+  dirty_dry: 0.05        # a dirty tank under this share reads empty. ASSUMED
   dirty_empty_c: 2       # and colder than this: the second mat (steps in under 3) as well, empty it at once. Wiring, line 489
   level_judge_l: 20      # litres drawn without the hose, after which the level of the drinking tank must have fallen. ASSUMED
   level_share: 0.3       # by at least this share of them. ASSUMED
@@ -194,6 +195,7 @@ climate:
   garden_trial_h: [19, 22]   # in a cool season the garden unit is asked for heat once in these hours, so that a dead one is known before anybody lies down. ASSUMED
   garden_trial_s: 14400  # unless it has run within this time. ASSUMED
   coil_s: 1200           # the garden unit runs to dry or cool for this long and its coil is still warm. ASSUMED
+  seen_jam_s: 300        # the "seen" button held or its wire silent for this long. ASSUMED
   no_word_s: 1200        # home and no word about wind or cold for this long: said also by day. The server starts within 4 minutes in the simulated house. ASSUMED
   garden_warms_k: 0.5    # it grew this much warmer while the rooms unit rests: the garden unit heats, whatever its contact says. ASSUMED
   garden_soon_s: 3600    # and this soon when the room grew warmer meanwhile. ASSUMED
@@ -312,11 +314,11 @@ trays:                   # warmed trays for the thaw water under the outdoor uni
   stay_c: 3              # measured or forecast before the next morning, reports/gate-3/meltwater.md
   stay_off_k: 1          # and it ends this much warmer. ASSUMED
   fed_s: 2700            # an open contact counts after this long beside power, line 484: a resting tray is cold by plan
-  say_s: 60              # ASSUMED
   frost_c: 5             # colder than this, now or forecast, water at the rear door means ice. ASSUMED
 restarts:
   within_s: 3600         # a controller that starts `most` times within this time is named by the panel, and people who are out get a message when it watches air, warmth or power. ASSUMED
   most: 4
+  back_again_s: 600      # a start this long after the last blackout counts as a new one. ASSUMED
 gas_fans:                # fans in sloping trays under both climate units, reports/gate-3/gas-leak-fix.md (climate fa8c382). THE TRAY IS UNTESTED: nothing here shows that it catches a leak, SAF-25 stays not met
   proven_s: 30           # an air switch without air for this long, seconds of a fan that comes and goes added up (forgotten ten times more slowly): both climate units, hob, water heater, garden lamps, dosing machine, drinking pump and its ultraviolet lamp off by relay. ASSUMED
   own_battery_h: 0.25    # the fans' own battery, 15 minutes or more (wiring 0110818c)
