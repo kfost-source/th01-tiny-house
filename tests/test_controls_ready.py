@@ -356,7 +356,7 @@ def test_a_lying_water_controller_hides_no_wet_floor_from_the_ready_lamp():
 
 
 def test_a_broken_level_sensor_of_the_drinking_tank_is_said_aloud():
-    h = H.House(hour=12, t_out=15).run(60); h.faults = {"lvl_fresh": None}; h.run(30); assert says(h, "its level sensor is broken") and h.act["buzzer"]
+    h = H.House(hour=12, t_out=15).run(60); h.faults = {"lvl_fresh": None}; h.run(30); assert says(h, "the level sensor of the drinking tank is broken") and h.act["buzzer"]
 
 
 # ---------------------------------------------------------------- third round: what the reader of 4f7c2cd0 found

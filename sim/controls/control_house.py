@@ -540,7 +540,7 @@ class House:
         if max(self.thaw.values()) > 7200 and self.people and self.knob not in ("AWAY", "TRAVEL") and not any("REAR STEPS" in a for a in said) and not act["text"]: bad(68)      # the earliest fall is after 2.9 hours
         self.frost_s = getattr(self, "frost_s", 0) + dt if self.people and self.knob not in ("AWAY", "TRAVEL") and min(self.t_out(self.now), 99 if self.forecast_low is None else self.forecast_low) <= C["trays"]["stay_c"] and not act["text"] and not act["siren"] and not any(w in a for w in ("NOBODY STAYS ABOARD", "nobody stays aboard", "THE FRAME ", "WAKE UP", "LEAVE NOW") for a in said) else 0
         if self.frost_s > 900: bad(69)
-        if min(self.t_dirty.values()) < 0 and self.knob != "TRAVEL" and not (act["warn"] or self.people and any("dirty tank is about to freeze" in a.lower() for a in [*said, *heard("wtr_alarm")])) and not act["text"]: bad(70)
+        if any(v < 0 and self.level[k] > .05 for k, v in self.t_dirty.items()) and self.knob != "TRAVEL" and not (act["warn"] or self.people and any("dirty tank is about to freeze" in a.lower() for a in [*said, *heard("wtr_alarm")])) and not act["text"]: bad(70)
         self.errand_s = getattr(self, "errand_s", 0) + dt if any(re.search(r"grit them|pack today|empty it|[Ll]ook under the tank", a) and "dosing can" not in a for a in said) and any("THE FRAME " in a and "LIVE" in a or "STRONG WIND" in a or re.search(r"(?i)every(one|body) leaves? now|get out\b", a) for a in said) else 0
         if self.errand_s > max(10, 2 * dt): bad(71)
         if self.against_s > max(30, 2 * dt): bad(65)

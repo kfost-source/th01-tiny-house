@@ -46,6 +46,7 @@ leak:
   waste_evening: 0.75    # empty it before the evening: a night can bring 8 L from the garden unit's drain (DEC-067)
   dirty_mat_c: 4.5       # a dirty tank colder than this for dirty_mat_s: its first mat (half B, holds 5 to 8 C) is dead. ASSUMED
   dirty_mat_s: 1800
+  dirty_road_s: 21600    # after the road the mats get this long to warm a tank. ASSUMED
   dirty_dry: 0.05        # a dirty tank under this share reads empty. ASSUMED
   dirty_empty_c: 2       # and colder than this: the second mat (steps in under 3) as well, empty it at once. Wiring, line 489
   level_judge_l: 20      # litres drawn without the hose, after which the level of the drinking tank must have fallen. ASSUMED
@@ -314,11 +315,14 @@ trays:                   # warmed trays for the thaw water under the outdoor uni
   stay_c: 3              # measured or forecast before the next morning, reports/gate-3/meltwater.md
   stay_off_k: 1          # and it ends this much warmer. ASSUMED
   fed_s: 2700            # an open contact counts after this long beside power, line 484: a resting tray is cold by plan
+  shut_s: 300            # the contact has to stay closed for this long before a tray counts as warm again. ASSUMED
   frost_c: 5             # colder than this, now or forecast, water at the rear door means ice. ASSUMED
 restarts:
   within_s: 3600         # a controller that starts `most` times within this time is named by the panel, and people who are out get a message when it watches air, warmth or power. ASSUMED
   most: 4
-  back_again_s: 600      # a start this long after the last blackout counts as a new one. ASSUMED
+  dark_s: 30             # a controller that was away for this long had no power. ASSUMED
+  blink_s: 5             # away for less than this: a restart and no blackout. ASSUMED
+  back_again_s: 600      # between the two it counts as a blackout once in this time. ASSUMED
 gas_fans:                # fans in sloping trays under both climate units, reports/gate-3/gas-leak-fix.md (climate fa8c382). THE TRAY IS UNTESTED: nothing here shows that it catches a leak, SAF-25 stays not met
   proven_s: 30           # an air switch without air for this long, seconds of a fan that comes and goes added up (forgotten ten times more slowly): both climate units, hob, water heater, garden lamps, dosing machine, drinking pump and its ultraviolet lamp off by relay. ASSUMED
   own_battery_h: 0.25    # the fans' own battery, 15 minutes or more (wiring 0110818c)

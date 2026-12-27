@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """What to do now: turns the alarms of the controllers, and a few readings, into a short list for the screens. It only advises. The panel by the door says the
 alarms without it, danger sounds without it, and the emergency cards hang on the wall. Words follow handbook/cards; card names are files there."""
+import re
 import limits
 DANGER, SOON, HINT = 3, 2, 1; LIMITS = limits.load()
 FIRE, CO, HOT, COLD, DARK, GAS, WATER, STORM, AIR = "1-smoke-or-fire", "2-carbon-monoxide", "3-cooling-lost", "4-heating-lost", "5-no-power-at-night", "6-refrigerant-leak", "7-unsafe-water", "8-storm-warning", "9-stale-air-alarm"
@@ -205,6 +206,9 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
 ELSE = (SOON, "Read the panel by the door.", None)
 
 
+OUTDOORS = re.compile(r"[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook under the tank|[Dd]rain (the|them)|dirty tank|plug and battery|Read another thermometer")      # work on steps, tanks and luggage
+
+
 def rule(alarm): return next(((lv, do, card) for words, lv, do, card in RULES if words in alarm), ELSE)
 
 
@@ -216,7 +220,11 @@ def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=(), straps=False):
     if blind_s is None: return [item(SOON, "This server has just started and has not heard the house yet", "Believe the panel by the door, not the screens."), *(item(*o) for o in own)]
     if blind_s > 30: return [item(SOON, "This screen does not hear the house", "Believe the panel by the door, not the screens. Look at the cable between server and gateway."), *(item(*o) for o in own)]
     out = [item(DANGER, *(lambda t, c: (t, "Follow the card. Go back in only when the fire service or a technician says so." if k != "person" else "Ask what is wrong. Call for help.", c))(*EMERGENCY.get(k, (f"EMERGENCY: {k}", FIRE)))) for k in v.get("emergency") or []]
-    for a in v.get("alarms") or []: lv, do, card = rule(a); out.append(item(lv, a.split(": ")[0] if len(a) > 90 else a, do, card))
+    words = " ".join(v.get("alarms") or []); live = "THE FRAME IS LIVE" in words or "THE FRAME MAY BE LIVE" in words; go = bool(set(v.get("emergency") or ()) - {"person"}) or bool(re.search(r"STRONG WIND|LEAVE NOW|GET OUT|(?i:every(one|body) leaves? now|wake up and leave)", words))
+    for a in v.get("alarms") or []:
+        lv, do, card = rule(a)
+        if (live or go) and lv != DANGER and OUTDOORS.search(do): do = "This waits: first follow the other alarm."      # the panel cuts these errands as well
+        out.append(item(lv, a.split(": ")[0] if len(a) > 90 else a, do, card))
     n = lambda k: v.get(k) if isinstance(v.get(k), (int, float)) else None; said = " ".join(v.get("alarms") or [])
     hint = lambda cond, title, do: out.append(item(HINT, title, do)) if cond else None
     soc = [n(k) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b") if n(k) is not None]
