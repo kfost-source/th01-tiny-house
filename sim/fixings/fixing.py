@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 import numpy as np
-CCX = shutil.which("ccx"); ENV = dict(os.environ, OMP_NUM_THREADS="2", PATH=str(Path(CCX).parent.parent / "mingw-w64" / "bin") + ";" + os.environ["PATH"])        # the loader leaves that folder out
+CCX = shutil.which("ccx"); ENV = dict(os.environ, OMP_NUM_THREADS="2", PATH=str(Path(CCX or "ccx").parent.parent / "mingw-w64" / "bin") + ";" + os.environ["PATH"])        # the loader leaves that folder out
 FOAM = {"xps": (9.6, .2, .30, .20), "pvc": (45., .35, .50, .46)}      # E, Poisson ASSUMED, crush = pull ASSUMED, shear, MPa: sim/wall-core/README.md
 PANEL = {"wall, from inside": (.8, 135, 1.2, "xps"), "wall, from outside": (1.2, 135, .8, "xps"), "floor, from above": (3., 135, 1.2, "xps"), "roof, from inside": (.8, 120, 1.2, "pvc")}
 

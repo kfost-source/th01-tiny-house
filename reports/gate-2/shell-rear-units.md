@@ -1,57 +1,90 @@
 # Shell: raised outdoor units, garden post, roof leads
 
-2026-12-27, design stage, loads by hand and by simulation; pull tests are planned. House draft 11, meltwater's third design and wiring's DEC-071 (e6b33e06). An engineer checks all of it before a build. Kurt's computer still needs a copy.
+2026-12-27, third version, design stage, loads by hand and by simulation; pull tests are planned. House draft 11, climate's [tray page](../gate-3/tray-fit.md) (792268ac). An engineer checks all of it before a build. Kurt's computer still needs a copy.
 
 **In short**
 
-- **The wall arms as drawn fail with the units 35 cm higher:** 6.2 kN on one bolt at 3 g with another bolt open, 2.6 allowed. In the 45 m/s storm 2.9. **Two light aluminium uprights with three bolts each cure it: 0.84 kN a bolt.** 5.6 kg. They pass through the wall side of the lower warm tray, which needs two notches.
+- **The wall arms as drawn in draft 11 fail with the units 35 cm higher:** 6.7 kN on one bolt at 3 g with another bolt open, 2.6 allowed. **Two aluminium uprights with three bolts each cure it:** 0.91 kN a bolt on the road, 1.16 in the 45 m/s storm. **There the wall's foam stands at to slightly over our own limit, about 62% of its strength.**
+- **New in this version:** the top bolt sits under the strut at **z 760,** where a spanner reaches it. **The posts pass through the arms,** as climate proposed, and a bolt M8 across holds each of them. **All square tubes have walls of 3 mm:** with 2 mm the wall bends to its yield round the holes, and the welds' long life gets shorter still.
 - **The garden front's post with the tank ring holds as it is.** 5.6 kN use 0.56 of what we allow. The limit of 5.3 came from a smaller plate.
 - **Wiring's saddle for the roof leads holds,** with its hole and box 20 mm lower.
-- **Weight: 5.6 kg in, 5.8 kg out, so the likely sum stays at 5,669.7 of 5,670 kg.** The saving is thinner garden floor plates, 6 mm in place of 8, with a strip of stronger foam beside the rail. **The two changes belong together:** the uprights alone put the house at 5,675.5, over the limit.
+- **Weight: 8.4 kg for the whole mount in, about 4.5 out for the old arms (ASSUMED), 5.6 out in the garden floor.** The 3 mm walls are 1.2 of it.
+- **Still open, and a condition before the house travels with units on it: the long life of the welds.** **By hand a bump of 1 g up and down goes over their limit,** the everyday 0.3 g stays under it. A trial on a shaker has to show it.
 
 ## 1. Outdoor units on the rear wall
 
-`sim/rear-units/unit_arms.py` (frame of bars, CALCULATED), `wall.py` (solid model of the wall, SIMULATED, 30 mm mesh). Unit 26 kg, tray 3 kg (ASSUMED but for the unit's 24.8, SOURCED). Loads: the list of SAF-08 with gravity (4 g down in all, 2 g up, 0.8 forward, 0.5 back and sideways, all at 60%), times 1.5, any one bolt open. Storm 45 m/s once, wind factors 1.9 sideways and 1.5 up (ASSUMED).
+`sim/rear-units/unit_arms.py` (frame of bars, CALCULATED), `wall.py` (solid model of the wall, SIMULATED, 30 mm mesh). Unit 26 kg, tray 3, arms, posts and joints 2 a unit (ASSUMED but for the unit's 24.8, SOURCED). Loads: the list of SAF-08 with gravity (4 g down in all, 2 g up, 0.8 forward, 0.5 back and sideways, all at 60%), times 1.5, any one bolt open. Storm 45 m/s once from four sides, on unit and tray, wind factors 1.9 sideways and 1.5 up (ASSUMED), **each with the lift and without:** the lift helps the top bolts when the wind pulls the unit off the wall.
 
 | Way | Hardest pull on a bolt, road / storm, kN | Highest stress, MPa | Unit moves, mm | |
 | --- | --- | --- | --- | --- |
-| Four steel arms, plate 100 high, bolts 60 apart, as in draft 11 | **6.2** / 2.9 | 925 | 113 | **fails** |
-| Four aluminium arms, plate 200 high | 2.3 / 1.4 | 168 | 24 | at the limit of 2.4 to 2.6 |
-| **Two uprights, three bolts each** | **0.80 / 0.84** | 126 in the steel posts, 69 in the aluminium | 8 | **chosen** |
-| Two uprights, four bolts each | 0.76 / 0.81 | 114 | 7 | little gained |
-| Two uprights, two bolts each | 1.05 / 0.96, 2.0 along the wall | 209 | 13 | posts over their limit |
+| Four steel arms, plate 100 high, bolts 60 apart, as in draft 11 | **6.7** / 3.7 | 989 | 121 | **fails** |
+| Four aluminium arms, plate 200 high | 2.5 / 1.7 | 177 | 26 | at the limit of 2.4 to 2.6 |
+| **Two uprights, bolts at z 60, 480, 760, tubes 40 x 40 x 3** | **0.91 / 1.16** | 133 in the steel posts, 59 in the aluminium | 8 | **chosen** |
+| The same, tubes of 2 mm | 0.90 / 1.19 | 146, 81 | 10 | holes and welds at their limit |
+| Tubes of 2, four bolts each | 0.84 / 1.14 | 121, 78 | 9 | little gained |
+| Tubes of 2, two bolts each | 1.25 / 1.31, 2.1 along the wall | 231, 110 | 17 | posts over their limit |
 
 The earlier 1.1 kN an arm left out the factor 1.5, the open bolt and the higher posts.
 
-**With one post under a unit open** and all wall bolts in place: posts 173 MPa on the road, 217 in the storm, where stainless tube yields at about 205 (ASSUMED grade 304). **So a storm with an open post bends the posts a little; the pull on the wall is then 0.96 kN.** That pair is more than SAF-08 asks. The posts' bolts belong on the check before every drive.
+**Rubber under the units:** stiff as metal or free to tilt, both ends were run. Soft rubber: 0.90 / 1.16 kN on the wall, 129 MPa in the posts, 63 in the aluminium.
 
-**Aluminium: alloy 6061-T6 or 6082-T6 with filler 5356.** Beside a weld it yields at about 105 MPa (ASSUMED, from memory of the US aluminium manual, sheet still to be read), 69 are used with the 1.5 in it. The common alloy 6063 has only about 55 there and is out.
+**One post open** (its bolt lost, any of the upper four), all wall bolts in place: posts 175 MPa on the road, 235 in the storm, where stainless tube yields at about 205 (ASSUMED grade 304); 1.28 kN on a wall bolt, 1.33 with soft rubber. **So a storm with an open post bends the posts a little.** That pair is more than SAF-08 asks. The cross bolts belong on the check before every drive; **a bent post is replaced after a storm.**
 
-**Feet of the two outer posts of each unit.** They stand 44 mm beside the arm's middle. Foot: a stub of the same 40 x 40 x 2 tube, 45 long, welded on the arm's side; the post stands on it with a through bolt M8, sleeve inside, plastic washers between steel and aluminium. By hand: 47 Nm on the road, 25 MPa in the stub (CALCULATED).
+**Aluminium: alloy 6061-T6 or 6082-T6 with filler 5356.** Beside a weld it yields at about 105 MPa (ASSUMED, from memory of the US aluminium manual, sheet still to be read), 63 are used with the 1.5 in it. 25 mm or more from a weld it is about 240. The common alloy 6063 has only about 55 beside a weld and is out.
+
+**Long life of the welds: open.** A bump of 1 g up and the same down swings the stress by 17 MPa in the uprights and 12 in arms and struts, 21 and 17 with a wall bolt open. Such welds last at a swing of about 10 to 15 (from memory, still to be read). Trailers feel 1 g seldom and 0.3 g all the time. **So 1 g goes over the welds' limit by hand, 0.3 g (5 to 6) stays under it. A trial on a shaker comes before the house travels with units on it.** At the holes' edges the swing is 57 MPa in the arm, away from welds, and 34 in the stub, near one; both belong to the same trial, and so do the upright's bolt hole at z 760 (about 60 with a wall bolt open) and the post at its ring's weld (about 44). With 2 mm walls it would be 23 in the uprights. Look at the welds, also those of the rings, before every drive.
+
+**Upright at its bolt hole, z 760** (by hand): 63 MPa across the section less the holes, about 150 at the hole's edge, 240 is yield; the nearest weld is 30 away.
+
+### Posts through the arms
+
+`sim/rear-units/unit_posts.py`: loads from the frame, thin walls round the holes SIMULATED as shell elements, straight-line material. Climate's way is accepted with two changes: walls of 3 mm, and the bolt goes across in place of the one from below.
+
+- **Post:** stainless tube 20 x 2, from 40 below the arm's upper face to 90 above it, through holes of 20.5 in both walls of the arm (y 1,671) or stub (y 2,169). It bends the arm by pushing the two holes' edges opposite ways: 1.1 kN on the road, 1.4 in the storm, 2.7 with a post open.
+- **Cross bolt M8,** stainless, class 70, locking nut, through both side walls and the post, 30 below the arm's upper face: along y in the arm, along x in the stubs. Holes 8.5. By hand, with the whole 1.36 kN on it: 14 MPa across; bending between arm wall and post wall, 9.5 apart, 6.5 Nm: 130 MPa in the shank, 210 if the thread lies there, 450 is yield; 29 MPa at the aluminium's holes, 43 at the post's. The post has 55 MPa beside that hole on the road, 130 in the storm with a post open. (An M6 would reach its yield in the thread.)
+- **Play and salt:** posts, bolts and holes are set in a polyurethane sealant that stays soft, which fills the 0.25 mm of play and keeps steel off the aluminium. Plastic washers under heads, nuts and ring.
+- **Ring 25 across, 3 thick, welded on the post, rests on the arm.** If the cross bolt is lost, the ring still carries the push; for the pull the post then counts as open, as above.
+
+| Highest local stress at the holes, MPa | Arm, 240 is yield | Stub, hole 14 mm from its weld, 105 is yield there |
+| --- | --- | --- |
+| **Road, any wall bolt open** | 172 | 101 |
+| **Storm** | 142 | 136, a small spot bends |
+| Road, cross bolt lost, push on the ring alone | 172 | 151, a small spot bends |
+| One post open: road / storm, the storm more than SAF-08 asks | 158 / 222 | 155 / 240, a small spot bends |
+| For comparison, 2 mm walls: road, cross bolt / ring alone | 244 / 253 | 143 / 313 |
+
+These are peaks at one edge of a hole. Averaged over the whole cross section the stub has under 40 MPa (by hand), so a peak over 105 bends a spot and then hands its load on.
+
+**Stub:** tube 40 x 40 x 3, 45 long, y 2,145 to 2,190, welded all round on the arm's side, a plastic cap in its open end, **no weld there.** About 50 Nm at its weld on the road, 19 MPa.
 
 **The wall:** share of what we allow (half of the foam's strength; the check plate reads 0.89 where 1.0 is right, so times 1.12).
 
 | Six plates behind the outer skin | kg | Road, one bolt open | Storm | Storm and one bolt open, more than SAF-08 asks |
 | --- | --- | --- | --- | --- |
-| **80 wide x 120 high x 4, chosen** | 0.62 | 0.77 | 0.85 | 1.24: 62% of the foam's strength |
-| 120 x 120 x 5, run with the top bolts at z 900, a tenth less load | 1.17 | 0.63 | 0.67 | 1.05 |
+| **Chosen, 5 thick:** 80 wide x 120 high; 120 x 120 at the corner's foot; top 120 x 160, top at the corner 120 x 200 | 1.17 | **0.82,** finer 0.90 | **0.91,** finer **0.99** | 1.32, finer 1.44: 72% of the foam's strength |
+| The same plates, 4 thick | 0.93 | 0.93 | 1.06 | 1.50 |
 
-Outer skin at most 0.16. The house's own load comes on top: skin at most 27 MPa of 75; core shear at most 0.026 MPa of 0.10, at the wall's foot beside the door, away from the hardest bolt. In the storm the foam then stands at 0.89 (pull and shear square to each other), 1.11 if both peaks simply added up in one spot: over our half-strength limit, 56% of the strength. The hole of 75 mm for the meltwater: skin within 150 mm of it at most 18 MPa, about 56 at its edge (three times and a little), of 75.
+**"Finer":** a separate reader ran the corner plate on cells of 30, 20 and 15 mm and got 0.81, 0.88 and 0.97, still rising a little, so our 30 mm reads too low there; the load on one point exaggerates somewhat the other way. The finer values count.
+
+The plates beside the corner reach only 19 past their bolts, so they push unevenly on the foam; that is why they are larger. Outer skin at most 0.20. The house's own load comes on top: skin at most 27 MPa of 75; core shear at most 0.026 MPa of 0.10, at the wall's foot beside the door, away from the hardest bolt. With it the foam stands at **1.02** in the storm (pull and shear square to each other), 1.25 if both peaks simply added up in one spot, 62% of the strength; on the road at most 0.94 and 1.16. **So the storm goes slightly over our own limit of half the strength.** We leave it there: 45 m/s is the empty house's storm, and the pull test of a corner plate has to show 2.4 kN. The hole of 75 mm for the meltwater: skin within 150 mm of it at most 18 MPa, about 56 at its edge (three times and a little), of 75.
 
 **Parts and weight (CALCULATED from the sizes, bolts and welds ASSUMED)**
 
 | Part | kg |
 | --- | --- |
-| Two uprights 40 x 40 x 2, aluminium, z 35 to 905 | 1.44 |
-| Four arms 40 x 40 x 2, 375 long | 1.23 |
-| Four short struts under the arms, 40 x 20 x 2, 95 by 95 | 0.33 |
-| Eight posts, stainless tube 20 x 2 | 0.86 |
-| Six plates in the wall | 0.62 |
-| Four stubs with caps | 0.2 |
-| Bolts, sleeves, washers, rubbers, pads, caps, welds | 1.1 |
-| **All; meltwater counts 0.2 of the posts already** | **5.8, so 5.6 more** |
+| Two uprights 40 x 40 x 3, aluminium, z 35 to 905 | 2.09 |
+| Four arms 40 x 40 x 3, 335 long | 1.61 |
+| Four struts under the arms, 40 x 20 x 2, 121 between the middle lines | 0.29 |
+| Four stubs 40 x 40 x 3, 45 long, plastic caps | 0.24 |
+| Eight posts, stainless tube 20 x 2, 130 long, rings | 0.99 |
+| Six plates in the wall | 1.17 |
+| Six wall bolts with bushes, sleeves, washers | 0.45 |
+| Eight cross bolts M8 | 0.27 |
+| Eight foot joints (washer, plate, plug, bolt, two rubbers) | 1.05 |
+| Pads, caps, sealant, weld metal | 0.25 |
+| **All** | **8.4** |
 
-The steel arms drawn in draft 11 weigh about 4.5 kg. The weight list holds mounts only inside the climate line of ducts and fans, without a number of their own, so all 5.6 are counted here.
+Climate's 0.15 kg for longer posts and the 0.25 kg "stronger posts" in the list are inside this sum. The old steel arms, about 4.5 kg, stand in the 10 kg "mounts of the climate units, second mount and pipes" (`sim/air-exchanger/air-parts.csv`) and come out. **That share is a guess (ASSUMED):** nobody ever split the 10 kg by part.
 
 ## 2. Garden front's post with the tank ring
 
@@ -79,55 +112,59 @@ Wiring's way 4 at x 3,200, 154 mm behind the hatch in the power bay. `sim/deck-s
 
 | Part | Saves, kg | Result, share of what we allow | Take it? |
 | --- | --- | --- | --- |
-| **Garden floor: plates 1 and 2 of 6 mm, plate 3 under the dosing machine's rear of 4 mm, strip of PVC foam of 80 kg/m³ over the rail** | **5.8** | at the plates 0.89, strip 0.79, plate 3 0.65 | **yes** |
+| **Garden floor: plates 1 and 2 of 6 mm, plate 3 under the dosing machine's rear of 4 mm, strip of PVC foam of 80 kg/m³ over the rail** | **5.6** | at the plates 0.89, strip 0.79, plate 3 0.65 | **yes** |
 | Same with the lighter roof foam of 48 kg/m³ | 6.9 | beside the rail 1.01 | no |
 | Same with plain floor foam | 7.9 | beside the rail 1.07 | no |
 | Plates 5 mm | 11 | 1.04 at the plates | no |
 | Strengthened corners of the power bay | 2.9 | margin in the storm falls from 2.05 to 1.72, on a finer mesh 1.41; our aim is 2.0 | no |
 | Strengthened corners of the garden window | 4.3 | margin 1.50 | no |
 
-- **The strip cures an old weak spot too.** Today's floor uses 1.03 beside the rail, about 1.17 with the house's own loads (110% was read before). With the strip 0.79, and about 0.9 with the house's loads added straight (by hand).
+- **The strip cures an old weak spot too.** Today's floor uses 1.03 beside the rail, about 1.17 with the house's own loads (110% was read before). With the strip 0.79 on a 30 mm mesh, before any correction for the mesh; with that and the house's loads added straight **about 1.0 of our half-strength limit** (by hand).
 - Strip: x 1,430 to 3,400, y 252 to 420, full depth of the foam, 2.1 kg more than plain foam. Its strength (1.0 MPa pull, 0.9 shear) is ASSUMED, a little under what such foam is sold with; sheet and sample first.
 - Mesh 30 mm for the strip, 45 for the rest; near plates times 1.22 at 8 mm, 1.25 at 6, 1.30 at 4 (reader's check).
-- The bushes need 6 mm of thread or a collar; the pull of one bush in 6 mm goes into the pull test.
+- **Bushes with a fixed collar in all three plates:** plate 3 of 4 mm holds only three turns of M8, and the machine's feet come off at every stop. The 5.6 kg count collars and foam filling. The pull of one bush goes into the pull test.
 - Outside the shell: the leads of the loose ground panels, about 5 kg (wiring's own proposal).
 
 ## 5. Open
 
-- Shaking for thousands of miles: welds of the arms, rubber under the units. A road test or a shaker is planned; no number yet.
+- Shaking for thousands of miles: welds (section 1), rubber under the units. Shaker or road test planned.
 - The unit's own feet and shell at 3 g: the maker's sheet is silent.
 - Wind factors are ASSUMED. The example unit's feet decide the posts' places.
-- Refrigerant pipes of the raised units are still to be drawn.
 
 ## 6. Lists
 
-**CAD**
+**CAD, final list for draft 12** (trays, boot, cords, pipes, foot joints: section 6 of the [tray page](../gate-3/tray-fit.md), items 1 to 8, with the changes in 4 and 5 here)
 
-1. Rear wall: uprights at y 1,671 and 2,125, z 35 to 905; M8 at z 60, 480 and **842** (between arm and strut, so the head stays free). Plates 80 wide x 120 high x 4 behind the **outer** skin: at y 1,671 middle on the bolt, at y 2,125 from **y 2,064 to 2,144**, because the corner's inner angle follows. Bolts end in the plate, foam stays whole behind it.
-2. Uprights stand in the gap behind the units (96 to 104 mm) and **cross the lower warm tray's wall edge** (tray from x 4,823, z 240 to 295): two notches, x to 4,860, y 1,648 to 1,694 and 2,102 to 2,148, each with a rim as high as the tray's. Upper tray: stands on the arms, uprights end under it. 2 mm pad where they lie on the skin beside the rear edge angle.
-3. Arms' upper faces stay at z 240 and 905. Strut from the arm, 95 out, to the upright, 95 below.
-4. Posts 20 x 2 at x 4,949 and 5,159, y 1,671 and 2,169; tray collars grow from 10 to 20 mm. The posts at y 2,169 stand 44 mm beside the arm, on a stub of the arm's tube (section 1).
-5. 7 mm are left between the upright at y 2,125 and the drain's boot at y 2,098.
-6. Floor plates 1 and 2 of 6 mm, plate 3 of 4 mm, upper faces where they are; foam strip x 1,430 to 3,400, y 252 to 420. Saddle box and gland lower.
+1. **Uprights:** two, 40 x 40 x 3, on the wall's outer face (x 4,815 to 4,855), middle at y 1,671 and 2,125, z 35 to 905. M8 at z **60, 480 and 760,** hole 9 through both walls, a sleeve in the tube. **The skin is at x 4,813, the edge angle's leg stands 2.2 proud of it: 2 mm plastic pads, 40 x 60, at every wall bolt that stands on bare skin** (all three at y 1,671), so both uprights stand straight. Bolt M8 x 55, sleeve 12 outside and 34 long.
+2. **Wall plates,** 5 thick, behind the **outer** skin, foam stays whole behind them; each with a threaded bush M8, 10 long with a collar, in place of a bare thread:
 
-**Climate**
+| | z 60 | z 480 | z 760 |
+| --- | --- | --- | --- |
+| y 1,671 | y 1,631 to 1,711, z 0 to 120 | y 1,631 to 1,711, z 420 to 540 | y 1,611 to 1,731, z 680 to 840 |
+| y 2,125 | y 2,024 to 2,144, z 0 to 120 | y 2,064 to 2,144, z 420 to 540 | **y 2,024 to 2,144, z 660 to 860** |
 
-1. **Lower tray: two notches with rims at the wall edge,** on the side the water runs to; 4 mm stay to the drain's boot. Check spill at 3% tilt, freezing at the rims and the cable's path again. The upper tray stays whole.
-2. Uprights cover 80 of 720 mm behind each unit: count it in the air it draws. Collars 20 mm in the trays; every post leads heat out of the tray.
-3. Each unit foot: M8 with a rubber that cannot pull off; 0.66 kN pull, 1.1 with a neighbour open.
-4. Draw the pipes for the higher units.
+   The corner's inner angle follows at y 2,146.
+3. **Arms:** four, 40 x 40 x 3, x 4,855 to 5,190, upper faces at z 240 and 905, y as the uprights. **Struts** 40 wide x 20 x 2, middle line from **x 4,910, z 220** to **x 4,835, z 125** (lower) and from **x 4,910, z 885** to **x 4,835, z 790** (upper), cut at the faces of arm and upright. **Stubs** at the arms of y 2,125: y 2,145 to 2,190, x 4,929 to 4,969 and 5,139 to 5,179, same heights, plastic cap.
+4. **Posts:** eight, 20 x 2, at x 4,949 and 5,159, y 1,671 and 2,169, z 200 to 330 and 865 to 995; ring 25 x 3 on the arm (z 240 to 243 and 905 to 908); top by the tray page's foot joint. Holes 20.5 through upper and lower wall of arm or stub. The struts' welds end at x 4,911, 28 before the first hole.
+5. **Cross bolts:** eight M8 x 60, middle at z 210 and 875, holes 8.5, along y at y 1,671, along x in the stubs. They replace the tray page's bolt M8 with washer from below.
+6. **Spanner room, tried in draft 11** (`sim/moisture/meltwater_fit.py`): 46 straight out from every wall bolt, 20 beside every cross bolt's head and nut, free of house and trays; 31 to the lower unit's top (by hand). Wall bolts are reached with the units off.
+7. **Metal and joints:** uprights, arms, struts, stubs of 6061-T6 or 6082-T6, filler 5356; posts, rings and bolts stainless. Welds all round at arm to upright and stub to arm, throat 3; strut at both ends all round, throat 2; ring to post all round. Holes drilled after welding. Upright and arm ends closed with plastic caps. Plastic washers under heads, nuts and rings; soft polyurethane sealant in the post and bolt holes.
+8. **Garden floor:** plates 1 and 2 of 6 mm, plate 3 of 4 mm, upper faces where they are, bushes with collars; foam strip of 80 kg/m³ at x 1,430 to 3,400, y 252 to 420.
+9. **Roof leads:** gland centre at z 2,370 or lower, box z 2,324 to 2,423.
+
+**Climate:** posts accepted, with the two changes above; the trays stay as on your page. Where the two pages differ on top bolts, post bolts or foot loads, this one wins. Pull at one unit foot 0.7 kN, 1.1 with a post open. **Push down 1.36 kN with a wall bolt open on the road,** 1.2 with a post open: the foot has to show 1.4 down, your table says 1.1.
 
 **Wiring:** gland z 2,370 or lower, box z 2,324 to 2,423. **Garden and interfaces:** own limit for post and ring, 6.3 kN on 6 mm; `garden/floor_points.py` still says 8 mm and 5.3.
 
 **Shared numbers**
 
-1. Outdoor units' frame and wall plates: **+5.6 kg** at x about 4,950.
-2. Garden floor plates 31 to 25.2 kg with their foam strip: **-5.8 kg.**
-3. **Take both or none.** Together -0.2: likely sum 5,669.9 to 5,669.7. The weight line of the plates runs 20 to 36, so its spread moves along.
+1. Outdoor units' mount, all parts: **8.4 kg** at x about 4,950. Out: old wall arms about 4.5 (ASSUMED), "stronger posts" 0.25; climate's +0.15 for longer posts is inside.
+2. Garden floor plates 31 to 25.4 kg with foam strip and collars: **-5.6 kg.**
+3. **Take all of it together.** The weight line of the plates runs 20 to 36, so its spread moves along.
 4. SAF-08: uprights calculated, test planned; state unchanged.
 
 All runs for these points were made in the cloud; Kurt's computer has nothing to run for them.
 
-## 7. What the separate reader changed
+## 7. Readers
 
-A fresh reader refused the first version. Eleven points, all worked in: the uprights cross the lower tray; the top bolts sat behind the welded arms; the lighter foam strip was at its limit; no alloy was named; the outer posts had no foot; the small parts were too light (0.5 kg); the shifted plates; three rounded numbers. **The mends (bolts at 842, stronger foam, stubs) are read by their author only.**
+First version: refused with 11 points. Second reading, by the thread that keeps the shared numbers: "not yet", the top bolt behind the strut, the posts without a way for their load, the old arms counted twice, and six smaller points. Third, a fresh reader of the second version: refused, 11 points, first the storm without lift and the wind on the trays. Fourth, a fresh reader after the last calculation: **accepted with eight corrections,** all in the text above (finer mesh, wording on the welds, pads, weld and bolt details). The corrections are read by their author only.
