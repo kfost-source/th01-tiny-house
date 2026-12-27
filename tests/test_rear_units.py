@@ -20,12 +20,12 @@ def test_bolts_carry_the_whole_load():
 
 def test_chosen_frame_holds_three_g_with_any_bolt_open_and_the_storm():
     s = RU.build(**RU.CHOSEN)
-    for kind, L in (("road", RU.CASES.values()), ("wind", ("away", "against", "to the door side", "to the sun side"))):
+    for kind, L in (("road", RU.CASES.values()), ("wind", RU.WINDS)):
         for v in L:
             RU.push(s, kind, v)
             for o in (None, *range(6)) if kind == "road" else (None,):
                 _, stress, bolts = s.solve(o)
-                assert max(b[0] for b in bolts) < 900                      # N; wall.py passed the plates at 840
+                assert max(b[0] for b in bolts) < (950 if kind == "road" else 1200)          # N; wall.py passed the plates at 910 and 1,160
                 assert max(stress["arm"], stress["upright"], stress["haunch"]) < 110 and stress["post"] < 205
 
 
@@ -33,3 +33,21 @@ def test_drawn_arms_fail_with_the_raised_units():
     s = RU.build(alone=True, bolts=(20., 80.), haunch=0, y=RU.FEET_Y, arm=dict(RU.tube(30, 40, 3), E=RU.ST), upright=dict(RU.tube(30, 10, 2), E=RU.ST))
     RU.push(s, "road", (0, 0, -4))
     assert max(max(b[0] for b in s.solve(o)[2]) for o in range(8)) > 2600
+
+
+def test_holes_for_the_posts_stay_under_yield():
+    import unit_posts as UP
+    R = {k: UP.solve(k, 6) for k in UP.PIECES}
+    s = RU.build(**RU.CHOSEN); who = UP.feet(s); top = {}
+    for kind, case, o, f in UP.loads(s, wall_bolts=False):
+        for u in (0, 1):
+            a = [next(q for q, w in zip(f, who) if w == (u, 0, k)) for k in (0, 1)]
+            for piece, c in [("arm", np.concatenate([UP.share(q) for q in a]))] + [("stub", UP.share(UP.TURN @ q)) for q, w in zip(f, who) if w[:2] == (u, 1)]:
+                S, P = R[piece]; m = UP.mises(np.tensordot(c, S, 1)).max(1)[P[:, 0] > 5].max(); top[piece] = max(top.get(piece, 0), m)
+    assert top["arm"] < 180 and top["stub"] < 140          # MPa at one edge of a hole, coarse mesh; 240 is yield away from a weld
+
+
+def test_unit_step_at_the_cross_bolt_bends_the_arm_as_a_cantilever():
+    import unit_posts as UP
+    S, P = UP.solve("arm", 6); near = (abs(P[:, 0] - 12) < 7) & (P[:, 2] > UP.B / 2 - 1e-6)          # 1 kN up at 244 from the clamp
+    assert abs(S[7][near][:, :, :].mean(1)[:, :3]).max() < 1.35 * 1000 * 232 / (RU.tube(40, 40, 3)["Iy"] / 20)

@@ -8,18 +8,18 @@
 - **Two mistakes of the older page mended:** its even rim spilled toward the rear door at 1° of lean; and its cable left cold spots. Now the notch runs first up to 3% of lean, and the wet floor holds to about -8 °C, -3 in strong wind (CALCULATED; -16 and -8 stood there). **The -5 °C of the units fails in strong wind.**
 - **A dead cable gives 3 to 7 hours.** SAF-22 stays unmet. **Nobody stays aboard at 3 °C or colder until the cold test has passed.**
 - **Refrigerant pipes get about 0.35 m shorter,** a way for both pairs fits. Open: number of bends, joints away from the rear door (SAF-25), side of the valves.
-- **The posts under the units have no way for their load as drawn.** Proposed: posts that pass through the arms; shell has to accept it before CAD draws. The top wall bolts move under the struts.
-- **The units' own feet at 3 g stay open:** 1.1 kN up or down and 0.7 sideways at one foot; the makers' public manuals say nothing about vehicles. List of what the data must show, and our own trial.
+- **The posts under the units have no way for their load as drawn.** Posts that pass through the arms are accepted by shell, with 3 mm tubes and a bolt M8 across; the top wall bolts sit under the struts at z 760.
+- **The units' own feet at 3 g stay open:** 1.1 kN up, 1.4 down and 0.7 sideways at one foot; the makers' public manuals say nothing about vehicles. List of what the data must show, and our own trial.
 - **Weight:** trays +0.25 kg, against the shared numbers about -0.1. **The old wall arms, about 4.5 kg, are probably still booked beside the uprights that replace them;** shared numbers decides. `params/th01.yaml` is unchanged. Two fresh readers; the last corrections are read by their author only. Still to be copied to Kurt's computer.
 
 ## Shell: raised outdoor units, garden post, roof leads (2026-12-27)
 
-- **The wall arms as drawn in draft 11 fail with the outdoor units 35 cm higher** (6.2 kN on a bolt, 2.6 allowed). Two light aluminium uprights with three bolts each hold: 0.84 kN, on the road at 3 g with a bolt open and in a storm of 45 m/s. 5.6 kg. [The page](gate-2/shell-rear-units.md).
+- **The wall arms as drawn in draft 11 fail with the outdoor units 35 cm higher** (6.7 kN on a bolt, 2.6 allowed). Two aluminium uprights with three bolts each hold: 0.91 kN on the road at 3 g with a bolt open, 1.16 in a storm of 45 m/s, where the wall's foam stands slightly over our own limit, at about 62% of its strength. Tubes of 3 mm, posts through the arms with a bolt across, 8.4 kg; the old arms of about 4.5 come out (ASSUMED). [The page](gate-2/shell-rear-units.md).
 - **The garden front's post with the tank ring holds as it is,** 0.56 of what we allow on its large plate. Wiring's saddle for the roof leads holds with hole and box 20 mm lower.
-- **Garden floor plates of 6 mm with a strip of stronger foam over the rail save 5.8 kg** and cure the weak spot beside the rail. Both changes together leave the likely sum at 5,669.7 of 5,670 kg; the uprights alone break the limit.
-- **Open:** shaking on the road, the units' own feet at 3 g, sheets for the stronger foam and the welded aluminium, two notches in the lower warm tray, refrigerant pipes.
-- **Next:** CAD (uprights, plates, posts), climate (tray notches), shared numbers (+5.6 and -5.8 kg together), garden (own limit for post and ring), wiring (gland height).
-- A fresh separate reader refused the first version with 11 points; the mends are read by their author only. Still to be copied to Kurt's computer.
+- **Garden floor plates of 6 mm with a strip of stronger foam over the rail save 5.6 kg** and bring the weak spot beside the rail back to about our limit.
+- **Open: the welds' long life; by hand 1 g up and down goes over it, the everyday 0.3 g stays under; a shaker trial comes before the house travels with units on it.** Also the units' own feet at 3 g, sheets for the stronger foam and the welded aluminium, long life of the welds.
+- **Next:** CAD (final list in section 6 of the page), shared numbers (weights), garden (own limit for post and ring), wiring (gland height).
+- Two more fresh readers: the first stopped the second version (storm without lift), the last accepted it with eight corrections, which are read by their author only. Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 27: warm trays, their wiring, mats at the dirty tanks (2026-12-27)
 

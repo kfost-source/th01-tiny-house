@@ -34,10 +34,10 @@ for n,y in (("door",1671),("corner",2125)):
     new["upright "+n]=block(F,F+40,y-20,y+20,35,905)
     for u,z in (("lower",240),("upper",905)):
         new[f"{u} arm {n}"]=block(F+40,F+375,y-20,y+20,z-40,z); p=[(F+20-7.8,z-115+6.2),(F+20+7.8,z-115-6.2),(F+95+7.8,z-20-6.2),(F+95-7.8,z-20+6.2)]; strut=Plane.XZ.offset(-y)*make_face(Polyline(*p,close=True)); new[f"{u} strut {n}"]=extrude(strut,10,both=True)
-    for z in (60,480,750): new[f"bolt {n} {z}"]=cyl((F+40,y,z),(F+49,y,z),20); new[f"tool {n} {z}"]=cyl((F+49,y,z),(F+95,y,z),19)
+    for z in (60,480,760): new[f"bolt {n} {z}"]=cyl((F+40,y,z),(F+49,y,z),20); new[f"tool {n} {z}"]=cyl((F+49,y,z),(F+95,y,z),19)
 for u,z in (("lower",240),("upper",905)):
     for x,y in TF.COLLAR["at"]:
-        new[f"{u} post {x} {y}"]=cyl((x,y,z-40),(x,y,z+90),20)+cyl((x,y,z),(x,y,z+3),25)+cyl((x,y,z-44),(x,y,z-40),30)
+        new[f"{u} post {x} {y}"]=cyl((x,y,z-40),(x,y,z+90),20)+cyl((x,y,z),(x,y,z+3),25); D=(0,1,0) if y<2000 else (1,0,0); at=lambda t: tuple(i+t*j for i,j in zip((x,y,z-30),D)); new[f"{u} pin {x} {y}"]=cyl(at(-28),at(-20),15)+cyl(at(20),at(28),15); new[f"{u} spanner {x} {y}"]=cyl(at(-50),at(-28),19)+cyl(at(28),at(50),19)          # shell's cross bolt M8
         if y>2000: new[f"{u} stub {x}"]=block(x-20,x+20,2145,2190,z-40,z)
     new[u+" unit"]=block(4919,5189,1560,2280,z+100,z+595)
 for k,(n,p) in enumerate(TF.ROUTES.items()):
@@ -56,7 +56,7 @@ for k,s in new.items():
 print("tried against", len(parts), "pieces")
 
 for (a,s),(b,t) in itertools.combinations(new.items(),2):
-    if all(k.startswith(("pipe","dry","back","tee")) for k in (a,b)) or a.split()[0]==b.split()[0] in ("garden","rooms") or {"stub","post"}<={*a.split(),*b.split()} or {"post","arm"}<={*a.split(),*b.split()} or {"strut","arm"}<={*a.split(),*b.split()} or {"tool","bolt"}<={*a.split(),*b.split()} or {"strut","upright"}<={*a.split(),*b.split()}: continue          # one line of pipe, or welded together
+    if all(k.startswith(("pipe","dry","back","tee")) for k in (a,b)) or a.split()[0]==b.split()[0] in ("garden","rooms") or {"stub","post"}<={*a.split(),*b.split()} or {"post","arm"}<={*a.split(),*b.split()} or {"strut","arm"}<={*a.split(),*b.split()} or {"tool","bolt"}<={*a.split(),*b.split()} or {"strut","upright"}<={*a.split(),*b.split()} or {"pin","spanner"}<={*a.split(),*b.split()} or {"pin","arm"}<={*a.split(),*b.split()} or {"pin","stub"}<={*a.split(),*b.split()} or {"spanner"}<={*a.split()}|{*b.split()} and "unit" in a.split()+b.split(): continue          # one line of pipe, or welded together
     p,q=s.bounding_box(),t.bounding_box()
     if any(getattr(p.max,i)<getattr(q.min,i)-4 or getattr(q.max,i)<getattr(p.min,i)-4 for i in "XYZ"): continue
     d=s.distance_to(t)

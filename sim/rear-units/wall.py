@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The rear wall between glass door and corner under the two outdoor units: solid elements, plates behind the outer skin, every bolt load of unit_arms.py (road with 1.5 and one bolt open; storm of 45 m/s once). SIMULATED with CalculiX, straight-line material, everything glued.
 Wall: 1.2 mm outer skin, 135 XPS, 0.8 inner. The piece runs from the door's bare edge (y 1,460, no frame counted) to the outer face of the side wall (y 2,281, held), from the floor's underside (held) to the ceiling (held).
-Allowed: half of the foam's strength in pull (0.30) and shear (0.20 MPa) together, skins 75, plates 160 MPa.   Run: python sim/rear-units/wall.py [mesh in mm] [check] [120] ["80 x 120"] [80]     about 5 minutes for each size of plate"""
+Allowed: half of the foam's strength in pull (0.30) and shear (0.20 MPa) together, skins 75, plates 160 MPa.   Run: python sim/rear-units/wall.py [mesh in mm] [check] [120] ["80 x 120"] [chosen] ["chosen, 4 thick"] [80]     about 5 minutes for each size of plate"""
 import subprocess
 import sys
 import tempfile
@@ -66,7 +66,8 @@ def judge(name, plates, h=25., tp=5., frame=None):
 def pads(w, hgt, bolts=A.CHOSEN["bolts"], y=(1671., 2125.), corner=2144.): return [(max(q - w / 2, 0) if q + w / 2 < corner else corner - w, min(q + w / 2, corner), z - hgt / 2, z + hgt / 2) for q in y for z in bolts]
 
 
-WAYS = {"120": lambda h: judge("plates 120 x 120", pads(120, 120), h), "80 x 120": lambda h: judge("plates 80 x 120", pads(80, 120), h, 4.), "80": lambda h: judge("plates 80 x 80", pads(80, 80), h, 4.)}
+CHOSEN = [(1631., 1711., 0., 120.), (1631., 1711., 420., 540.), (1611., 1731., 680., 840.), (2024., 2144., 0., 120.), (2064., 2144., 420., 540.), (2024., 2144., 660., 860.)]          # y0, y1, z0, z1; those beside the corner end at its inner angle
+WAYS = {"120": lambda h: judge("plates 120 x 120", pads(120, 120), h), "80 x 120": lambda h: judge("plates 80 x 120", pads(80, 120), h, 4.), "chosen": lambda h: judge("plates as chosen", CHOSEN, h, 5.), "chosen, 4 thick": lambda h: judge("plates as chosen, 4 thick", CHOSEN, h, 4.), "80": lambda h: judge("plates 80 x 80", pads(80, 80), h, 4.)}
 
 
 def check(h): S, kind, P = solve([(1750., 900.)], [(1690., 1810., 840., 960.)], h); print(f"check: one 120 x 120 x 5 plate away from edges, 2.6 kN out (edge.py allows 2.6 to 2.8), mesh {h:g}: share {shares(S, kind, [[2.6, 0, 0]])[kind == 'FOAM'].max():.2f}", flush=True)
