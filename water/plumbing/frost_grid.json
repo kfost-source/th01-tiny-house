@@ -1,0 +1,726 @@
+{
+ "opens_c": 3.0,
+ "late_c": 1.0,
+ "cases": {
+  "as designed, linen cabinet packed, strip covered": {
+   "front": {
+    "shares": {
+     "front wall behind the shower": 0.081,
+     "corner, both pipes": 0.244,
+     "corner, pipe enters from the sun wall": 0.223,
+     "corner, pipe enters from the front wall": 0.18,
+     "sun wall behind the shower": 0.08,
+     "sun wall behind the linen": 0.213,
+     "linen strip, cold pipe": 0.109,
+     "linen strip, hot pipe": 0.098,
+     "linen strip, half way": 0.087,
+     "old foot in the very corner": 0.251,
+     "heater bay, pipes enter": 0.131,
+     "heater bay, check valve CV-101": 0.152,
+     "heater bay, checks at the mixer CV-102": 0.141,
+     "heater bay, garden valve XV-104": 0.086,
+     "heater bay, second hot valve XV-106": 0.086,
+     "heater bay, worst corner, kept free of pipes": 0.251,
+     "DV-110": 0.242,
+     "DV-111": 0.244,
+     "sensor": 0.245
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.0,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 7.1,
+     "room_at_the_alarm_c": 9.9,
+     "other_places_may_be_colder_than_the_bath_by_k": 3.1
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 10.3,
+     "room_at_the_alarm_c": 13.1,
+     "other_places_may_be_colder_than_the_bath_by_k": 3.6
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 15.7,
+     "room_at_the_alarm_c": 18.6,
+     "other_places_may_be_colder_than_the_bath_by_k": 4.4
+    }
+   },
+   "kitchen": {
+    "shares": {
+     "kitchen, cold drop": 0.36,
+     "kitchen, hot drop": 0.338,
+     "DV-108": 0.36,
+     "DV-109": 0.342
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 1.7,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 9.8
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 1.4,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 15.0
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.0,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 23.8
+    }
+   },
+   "water bay": {
+    "shares": {
+     "water bay, riser": 0.099,
+     "DV-102": 0.122
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.3,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 4.8
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 2.6,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 6.2
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 3.0,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 8.5
+    }
+   }
+  },
+  "linen cabinet empty": {
+   "front": {
+    "shares": {
+     "front wall behind the shower": 0.081,
+     "corner, both pipes": 0.244,
+     "corner, pipe enters from the sun wall": 0.223,
+     "corner, pipe enters from the front wall": 0.18,
+     "sun wall behind the shower": 0.08,
+     "sun wall behind the linen": 0.105,
+     "linen strip, cold pipe": 0.097,
+     "linen strip, hot pipe": 0.086,
+     "linen strip, half way": 0.062,
+     "old foot in the very corner": 0.251,
+     "heater bay, pipes enter": 0.131,
+     "heater bay, check valve CV-101": 0.152,
+     "heater bay, checks at the mixer CV-102": 0.141,
+     "heater bay, garden valve XV-104": 0.086,
+     "heater bay, second hot valve XV-106": 0.086,
+     "heater bay, worst corner, kept free of pipes": 0.251,
+     "DV-110": 0.242,
+     "DV-111": 0.244,
+     "sensor": 0.245
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.0,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 7.1,
+     "room_at_the_alarm_c": 9.9,
+     "other_places_may_be_colder_than_the_bath_by_k": 4.0
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 10.3,
+     "room_at_the_alarm_c": 13.1,
+     "other_places_may_be_colder_than_the_bath_by_k": 5.4
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 15.7,
+     "room_at_the_alarm_c": 18.6,
+     "other_places_may_be_colder_than_the_bath_by_k": 7.8
+    }
+   },
+   "kitchen": {
+    "shares": {
+     "kitchen, cold drop": 0.36,
+     "kitchen, hot drop": 0.338,
+     "DV-108": 0.36,
+     "DV-109": 0.342
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 1.7,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 9.8
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 1.4,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 15.0
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.0,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 23.8
+    }
+   },
+   "water bay": {
+    "shares": {
+     "water bay, riser": 0.099,
+     "DV-102": 0.122
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.3,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 4.8
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 2.6,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 6.2
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 3.0,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 8.5
+    }
+   }
+  },
+  "air turns over in the gaps": {
+   "front": {
+    "shares": {
+     "front wall behind the shower": 0.069,
+     "corner, both pipes": 0.209,
+     "corner, pipe enters from the sun wall": 0.195,
+     "corner, pipe enters from the front wall": 0.151,
+     "sun wall behind the shower": 0.069,
+     "sun wall behind the linen": 0.151,
+     "linen strip, cold pipe": 0.078,
+     "linen strip, hot pipe": 0.075,
+     "linen strip, half way": 0.065,
+     "old foot in the very corner": 0.215,
+     "heater bay, pipes enter": 0.107,
+     "heater bay, check valve CV-101": 0.113,
+     "heater bay, checks at the mixer CV-102": 0.109,
+     "heater bay, garden valve XV-104": 0.088,
+     "heater bay, second hot valve XV-106": 0.087,
+     "heater bay, worst corner, kept free of pipes": 0.151,
+     "DV-110": 0.207,
+     "DV-111": 0.209,
+     "sensor": 0.21
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.0,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 6.4,
+     "room_at_the_alarm_c": 9.0,
+     "other_places_may_be_colder_than_the_bath_by_k": 3.4
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 2.0,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 9.0,
+     "room_at_the_alarm_c": 11.6,
+     "other_places_may_be_colder_than_the_bath_by_k": 4.2
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 13.5,
+     "room_at_the_alarm_c": 16.1,
+     "other_places_may_be_colder_than_the_bath_by_k": 5.6
+    }
+   },
+   "kitchen": {
+    "shares": {
+     "kitchen, cold drop": 0.238,
+     "kitchen, hot drop": 0.225,
+     "DV-108": 0.242,
+     "DV-109": 0.234
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 7.0
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 10.0
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.8,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 15.2
+    }
+   },
+   "water bay": {
+    "shares": {
+     "water bay, riser": 0.092,
+     "DV-102": 0.1
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.1,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 4.4
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 2.2,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 5.6
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 2.4,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 7.4
+    }
+   }
+  },
+  "walls lose a third more": {
+   "front": {
+    "shares": {
+     "front wall behind the shower": 0.105,
+     "corner, both pipes": 0.3,
+     "corner, pipe enters from the sun wall": 0.275,
+     "corner, pipe enters from the front wall": 0.224,
+     "sun wall behind the shower": 0.104,
+     "sun wall behind the linen": 0.255,
+     "linen strip, cold pipe": 0.134,
+     "linen strip, hot pipe": 0.121,
+     "linen strip, half way": 0.099,
+     "old foot in the very corner": 0.309,
+     "heater bay, pipes enter": 0.165,
+     "heater bay, check valve CV-101": 0.192,
+     "heater bay, checks at the mixer CV-102": 0.178,
+     "heater bay, garden valve XV-104": 0.109,
+     "heater bay, second hot valve XV-106": 0.109,
+     "heater bay, worst corner, kept free of pipes": 0.314,
+     "DV-110": 0.298,
+     "DV-111": 0.301,
+     "sensor": 0.301
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.0,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 8.5,
+     "room_at_the_alarm_c": 11.5,
+     "other_places_may_be_colder_than_the_bath_by_k": 3.7
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 12.7,
+     "room_at_the_alarm_c": 15.8,
+     "other_places_may_be_colder_than_the_bath_by_k": 4.5
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 19.9,
+     "room_at_the_alarm_c": 23.1,
+     "other_places_may_be_colder_than_the_bath_by_k": 5.9
+    }
+   },
+   "kitchen": {
+    "shares": {
+     "kitchen, cold drop": 0.416,
+     "kitchen, hot drop": 0.391,
+     "DV-108": 0.414,
+     "DV-109": 0.394
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 1.6,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 11.5
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 1.2,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 18.0
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 0.6,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 29.0
+    }
+   },
+   "water bay": {
+    "shares": {
+     "water bay, riser": 0.124,
+     "DV-102": 0.153
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.4,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 5.3
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 2.7,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 7.1
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 3.3,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 10.2
+    }
+   }
+  },
+  "walls lose a third more, air turns over": {
+   "front": {
+    "shares": {
+     "front wall behind the shower": 0.09,
+     "corner, both pipes": 0.26,
+     "corner, pipe enters from the sun wall": 0.243,
+     "corner, pipe enters from the front wall": 0.191,
+     "sun wall behind the shower": 0.09,
+     "sun wall behind the linen": 0.185,
+     "linen strip, cold pipe": 0.096,
+     "linen strip, hot pipe": 0.092,
+     "linen strip, half way": 0.075,
+     "old foot in the very corner": 0.268,
+     "heater bay, pipes enter": 0.138,
+     "heater bay, check valve CV-101": 0.146,
+     "heater bay, checks at the mixer CV-102": 0.141,
+     "heater bay, garden valve XV-104": 0.114,
+     "heater bay, second hot valve XV-106": 0.112,
+     "heater bay, worst corner, kept free of pipes": 0.194,
+     "DV-110": 0.258,
+     "DV-111": 0.26,
+     "sensor": 0.261
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.0,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 7.5,
+     "room_at_the_alarm_c": 10.3,
+     "other_places_may_be_colder_than_the_bath_by_k": 3.9
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 2.0,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 11.0,
+     "room_at_the_alarm_c": 13.8,
+     "other_places_may_be_colder_than_the_bath_by_k": 5.1
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 16.9,
+     "room_at_the_alarm_c": 19.8,
+     "other_places_may_be_colder_than_the_bath_by_k": 7.2
+    }
+   },
+   "kitchen": {
+    "shares": {
+     "kitchen, cold drop": 0.284,
+     "kitchen, hot drop": 0.269,
+     "DV-108": 0.289,
+     "DV-109": 0.279
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 8.0
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 1.8,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 11.9
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.7,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 18.4
+    }
+   },
+   "water bay": {
+    "shares": {
+     "water bay, riser": 0.117,
+     "DV-102": 0.127
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.1,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 4.9
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 2.3,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 6.3
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 2.5,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 8.8
+    }
+   }
+  },
+  "metal at the valves come loose": {
+   "front": {
+    "shares": {
+     "front wall behind the shower": 0.081,
+     "corner, both pipes": 0.218,
+     "corner, pipe enters from the sun wall": 0.217,
+     "corner, pipe enters from the front wall": 0.177,
+     "sun wall behind the shower": 0.08,
+     "sun wall behind the linen": 0.213,
+     "linen strip, cold pipe": 0.109,
+     "linen strip, hot pipe": 0.098,
+     "linen strip, half way": 0.087,
+     "old foot in the very corner": 0.322,
+     "heater bay, pipes enter": 0.131,
+     "heater bay, check valve CV-101": 0.152,
+     "heater bay, checks at the mixer CV-102": 0.141,
+     "heater bay, garden valve XV-104": 0.086,
+     "heater bay, second hot valve XV-106": 0.086,
+     "heater bay, worst corner, kept free of pipes": 0.251,
+     "DV-110": 0.21,
+     "DV-111": 0.217,
+     "sensor": 0.229
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 6.5,
+     "room_at_the_alarm_c": 9.5,
+     "other_places_may_be_colder_than_the_bath_by_k": 2.5
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 1.8,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 9.1,
+     "room_at_the_alarm_c": 12.4,
+     "other_places_may_be_colder_than_the_bath_by_k": 2.4
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.6,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 13.6,
+     "room_at_the_alarm_c": 17.5,
+     "other_places_may_be_colder_than_the_bath_by_k": 2.4
+    }
+   },
+   "kitchen": {
+    "shares": {
+     "kitchen, cold drop": 0.36,
+     "kitchen, hot drop": 0.338,
+     "DV-108": 0.36,
+     "DV-109": 0.342
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 1.7,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 9.8
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 1.4,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 15.0
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.0,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 23.8
+    }
+   },
+   "water bay": {
+    "shares": {
+     "water bay, riser": 0.099,
+     "DV-102": 0.122
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.3,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 4.8
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 2.6,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 6.2
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 3.0,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 8.5
+    }
+   }
+  },
+  "box open to the gap": {
+   "front": {
+    "shares": {
+     "front wall behind the shower": 0.081,
+     "corner, both pipes": 0.217,
+     "corner, pipe enters from the sun wall": 0.192,
+     "corner, pipe enters from the front wall": 0.18,
+     "sun wall behind the shower": 0.08,
+     "sun wall behind the linen": 0.213,
+     "linen strip, cold pipe": 0.109,
+     "linen strip, hot pipe": 0.098,
+     "linen strip, half way": 0.087,
+     "old foot in the very corner": 0.224,
+     "heater bay, pipes enter": 0.131,
+     "heater bay, check valve CV-101": 0.152,
+     "heater bay, checks at the mixer CV-102": 0.141,
+     "heater bay, garden valve XV-104": 0.086,
+     "heater bay, second hot valve XV-106": 0.086,
+     "heater bay, worst corner, kept free of pipes": 0.251,
+     "DV-110": 0.215,
+     "DV-111": 0.218,
+     "sensor": 0.218
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.0,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 6.6,
+     "room_at_the_alarm_c": 9.2,
+     "other_places_may_be_colder_than_the_bath_by_k": 2.6
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 9.3,
+     "room_at_the_alarm_c": 12.0,
+     "other_places_may_be_colder_than_the_bath_by_k": 2.6
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.9,
+     "where": "corner, both pipes",
+     "room_when_it_opens_on_time_c": 14.0,
+     "room_at_the_alarm_c": 16.7,
+     "other_places_may_be_colder_than_the_bath_by_k": 2.7
+    }
+   },
+   "kitchen": {
+    "shares": {
+     "kitchen, cold drop": 0.36,
+     "kitchen, hot drop": 0.338,
+     "DV-108": 0.36,
+     "DV-109": 0.342
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 1.7,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 9.8
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 1.4,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 15.0
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.0,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 23.8
+    }
+   },
+   "water bay": {
+    "shares": {
+     "water bay, riser": 0.099,
+     "DV-102": 0.122
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.3,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 4.8
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 2.6,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 6.2
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 3.0,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 8.5
+    }
+   }
+  },
+  "as drawn in house draft 11": {
+   "front": {
+    "shares": {
+     "front wall behind the shower": 0.081,
+     "corner, both pipes": 0.179,
+     "corner, pipe enters from the sun wall": 0.176,
+     "corner, pipe enters from the front wall": 0.168,
+     "sun wall behind the shower": 0.08,
+     "sun wall behind the linen": 0.213,
+     "linen strip, cold pipe": 0.109,
+     "linen strip, hot pipe": 0.098,
+     "linen strip, half way": 0.087,
+     "old foot in the very corner": 0.287,
+     "heater bay, pipes enter": 0.131,
+     "heater bay, check valve CV-101": 0.152,
+     "heater bay, checks at the mixer CV-102": 0.141,
+     "heater bay, garden valve XV-104": 0.086,
+     "heater bay, second hot valve XV-106": 0.086,
+     "heater bay, worst corner, kept free of pipes": 0.251,
+     "DV-110": 0.172,
+     "DV-111": 0.178,
+     "sensor": 0.19
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 0.3,
+     "where": "old foot in the very corner",
+     "room_when_it_opens_on_time_c": 5.7,
+     "room_at_the_alarm_c": 8.5,
+     "other_places_may_be_colder_than_the_bath_by_k": 1.8
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": -1.1,
+     "where": "old foot in the very corner",
+     "room_when_it_opens_on_time_c": 7.8,
+     "room_at_the_alarm_c": 10.9,
+     "other_places_may_be_colder_than_the_bath_by_k": 1.1
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": -3.4,
+     "where": "old foot in the very corner",
+     "room_when_it_opens_on_time_c": 11.3,
+     "room_at_the_alarm_c": 14.9,
+     "other_places_may_be_colder_than_the_bath_by_k": 0.1
+    }
+   },
+   "kitchen": {
+    "shares": {
+     "kitchen, cold drop": 0.36,
+     "kitchen, hot drop": 0.338,
+     "DV-108": 0.36,
+     "DV-109": 0.342
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 1.7,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 9.8
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 1.4,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 15.0
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 1.0,
+     "where": "kitchen, cold drop",
+     "room_when_it_opens_on_time_c": 23.8
+    }
+   },
+   "water bay": {
+    "shares": {
+     "water bay, riser": 0.099,
+     "DV-102": 0.122
+    },
+    "-10 C outdoors": {
+     "coldest_pipe_c": 2.3,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 4.8
+    },
+    "-20 C outdoors": {
+     "coldest_pipe_c": 2.6,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 6.2
+    },
+    "-37 C outdoors": {
+     "coldest_pipe_c": 3.0,
+     "where": "water bay, riser",
+     "room_when_it_opens_on_time_c": 8.5
+    }
+   }
+  }
+ }
+}

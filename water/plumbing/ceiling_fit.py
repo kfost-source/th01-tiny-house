@@ -1,16 +1,19 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Tries the new pipes, covers, hoses, can and tank walls of plumbing.yaml in the CAD route's own 3D model of the whole house, in memory only.   TH01_PLAN=cad/route/plans/gooseneck-7400.yaml python water/plumbing/ceiling_fit.py
-Needs build123d, about 2 minutes. It leaves out the guard under the batteries: cad/route/models/floor_battery.py reads version 3 of its sizes with the drawing of version 2 and stops (KeyError 'rear'). The guard lies under the floor, far from these pipes."""
+Needs build123d, about 2 minutes. The drawing holds an older state of the same pieces since house draft 10; those (OWN) are left out, so that the new state meets the house alone."""
 import json, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent; sys.path[:0] = [str(ROOT / "water/plumbing"), str(ROOT / "cad/route")]
-import empties as C, garden_walls as GW                                         # noqa: E402
+import empties as C, garden_walls as GW, open_points as OP                                         # noqa: E402
 import spec                                                                    # noqa: E402
 from build123d import Align, Box, Cylinder, Plane, Pos, Vector                  # noqa: E402
-from models import floor_battery, house_detail                                 # noqa: E402
+from models import house_detail                                 # noqa: E402
 D = C.load(); W = D["ceiling_way"]; Q = D["caught_water"]; OFF = (2437, -1073, 845)      # plan's zero in the model
 # on purpose: through the worktop and its core (one long hole with a collar), through the cupboard's floor or its rail, and the old outlines that stand for plumbing itself
-MEANT = {"kitchen": ("INT-KIT-4001", "INT-KIT-4005"), "water bay": ("WAT-FRS-2003",), "tank wall": ("WAT-FRS-3501", "WAT-FRS-3502", "WAT-FRS-3503"), "tray under the exchanger": ("INT-STR-2002",), "bath wall low": ("INT-STR-4011", "INT-STR-4012", "INT-STR-4013", "INT-STR-4014"), "trap line kitchen 3": ("INT-KIT-4013",), "sheet": ("BTH-SHW-4003", "BTH-SHW-4004"), "hose of the rooms unit": ("WAT-FRS-2003",)}      # the linen cabinet gives 60 mm at its end; the shelf over the bath gives the tray its 12 mm; the trap line joins the sink's drain; two short pipes go through the shower's sheets into the corner box; the hose ends inside the water bay's outline
+MEANT = {"kitchen": ("INT-KIT-4001", "INT-KIT-4005"), "water bay": ("WAT-FRS-2003",), "tank wall": ("WAT-FRS-3501", "WAT-FRS-3502", "WAT-FRS-3503"), "tray under the exchanger": ("INT-STR-2002",), "bath wall low": ("INT-STR-4011", "INT-STR-4012", "INT-STR-4013", "INT-STR-4014"), "trap line kitchen 3": ("INT-KIT-4013",), "sheet": ("BTH-SHW-4003", "BTH-SHW-4004"), "hose of the rooms unit": ("WAT-FRS-2003",), "treatment": ("WAT-FRS-2003",), "basin": ("BTH-FIX",)}      # the linen cabinet gives 60 mm at its end; the shelf over the bath gives the tray its 12 mm; the trap line joins the sink's drain; two short pipes go through the shower's sheets into the corner box; the hose ends inside the water bay's outline
+
+
+OWN = ("WAT-FRS-36", "WAT-WST-360", "CLI-HPM-366", "CLI-HPM-3678", "WAT-GRY-2002", "CLI-HPM-406", "CLI-HPM-407")      # drawn plumbing; the 25 L tank moves, see heater_bay
 
 
 def rod(a, b, r): v = Vector(*b) - Vector(*a); return Plane(origin=a, z_dir=v) * Cylinder(r, v.length, align=(Align.CENTER, Align.CENTER, Align.MIN))
@@ -25,7 +28,7 @@ def new():
     for n, big in (("cold", W["outside_mm"]["h"] / 2 + f), ("cold_kitchen", W["outside_mm"]["t"] / 2 + f), ("hot", W["outside_mm"]["t"] / 2)):      # hot: foam over the aisle only
         for i, (a, b) in enumerate(zip(W[n], W[n][1:])): o.append((f"{n} {i + 1}" + (" water bay" if n == "cold" and i == 0 else "") + (" kitchen" if n != "cold" and b[2] == 470 else "") + (" bath wall low" if max(a[2], b[2]) < 400 and max(a[0], b[0]) < 1200 else ""), rod(a, b, big + (f if n == "hot" and min(a[2], b[2]) > 2200 and min(a[1], b[1]) >= 960 else 0))))
     for n, p in Q["hoses"].items(): o += [(f"hose of the {n} {i + 1} kitchen", rod(a, b, 7)) for i, (a, b) in enumerate(zip(p, p[1:]))]
-    k = D["corner_drain"]; o += [("tray under the exchanger", block(*Q["exchanger_tray"]["box"])), ("box of the corner drain", block(*k["box"])), ("outlets of the corner drain", block(70, 110, 65, 105, k["outlet_z"], k["box"][4]))] + [(f"stub {v} through the sheet", rod((20, 20, z), (60, 60, z - 20), r)) for v, z, r in (("DV-110", 300, 7.95), ("DV-111", 335, 6.35))]
+    k = D["corner_drain"]; o += [("tray under the exchanger", block(*Q["exchanger_tray"]["box"])), ("box of the corner drain", block(*k["box"])), ("outlets of the corner drain", block(70, 118, 72, 112, k["outlet_z"], k["box"][4]))] + [(f"stub {v} through the sheet", rod(a, b, r)) for v, r in (("DV-110", 7.95), ("DV-111", 6.35)) for a, b in zip(k["ways"][v], k["ways"][v][1:])]
     for n, k in D["indoor_funnels"].items(): z = k["rim_z"]; o.append((f"funnel {n}", block(*k["box"], z - 40, z)))
     o += [(f"cover {n}", block(*b)) for n, b in W["covers"].items()]; c = W["channel"]; o += [(f"channel end {n}", block(*b)) for n, b in c["ends"].items()] + [("channel cap", block(*c["cap"]))]
     for i, (a, b) in enumerate(c["lines"]):                                     # in six steps, as it slopes
@@ -35,6 +38,12 @@ def new():
     for n, k in D["indoor_funnels"].items(): x, y = k["at"]; o.append((f"frost valves {n}", block(x - 20, x + 20, y - 20, y + 20, k["outlet_z"], k["outlet_z"] + 75))); o += [(f"trap line {n} {i + 1}", rod(a, b, 20)) for i, (a, b) in enumerate(zip(k["line"], k["line"][1:]))]
     p = Q["hoses"]["rooms unit"]; o += [(f"gutter {i + 1}", block(4395, 4415.5, min(a[1], b[1]), max(a[1], b[1]), min(a[2], b[2]) - 9, max(a[2], b[2]) + 7)) for i, (a, b) in enumerate(zip(p[1:3], p[2:3]))]
     for n in GW.BOXES: x0, x1, y0, y1 = GW.BOXES[n][0] + 6, GW.BOXES[n][3] - 6, GW.inside(n)[3] - 2.5, GW.inside(n)[3] + 2.5; o.append((f"tank wall {n}", block(x0, x1, y0, y1, GW.inside(n)[2], GW.WALL["top"])))
+    P = D["places"]; K = D["corner_drain"]; H = D["heater_bay"]; b = OP.boxes()
+    o += [(f"treatment {n}", block(*q)) for n, q in b["water bay"].items() if not n.startswith(("rooms hose", "AC-101"))] + [("treatment AC-101", Pos(4547, 113, 560) * Cylinder(103, 335, align=(Align.CENTER, Align.CENTER, Align.MIN)))]
+    o += [(f"stairs {n}", block(*b["heater bay"][n])) for n in ("tank 25 L", "coil", "mixer group")] + [("collar sun wall sheet", block(118, 138, .1, 39, 130, 370)), ("collar front wall sheet", block(.1, 39, 108, 128, 130, 370))]
+    for n in ("basin", "kitchen_tap"): o += [(f"tap pipe {n} {k} {i + 1}", rod(p, q, 6.35)) for k, w in P[n].items() for i, (p, q) in enumerate(zip(w, w[1:]))]
+    o += [(f"treatment pipe {i + 1}", rod(p, q, 7.95)) for i, (p, q) in enumerate(zip(P["water_bay"]["AC-103"]["line"], P["water_bay"]["AC-103"]["line"][1:]))]
+    x0, x1, y0, y1, z0, z1 = P["tray_in_the_water_bay"]; o.append(("treatment tray", block(x0, x1, y0, y1, z0, z0 + 1))); x0, x1, y0, y1, z0, z1 = P["front_corner_tape"]; o.append(("tape front corner", block(x0, x1, y0, y1, z0, z1)))
     return o
 
 
@@ -43,10 +52,10 @@ def shared(a, b): r = a.intersect(b); r = [] if r is None else r if isinstance(r
 
 
 def main():
-    floor_battery.guard = lambda *a, **k: Box(1, 1, 1); parts = []
+    parts = []
     for q in house_detail.model(spec.load()).parts:
         for i, at in enumerate(q.at or []):
-            if at is not None: s = Pos(-OFF[0], -OFF[1], -OFF[2]) * (at * q.shape); parts.append((q.number[5:17] + " " + q.description, s, s.bounding_box()))
+            if at is not None and not q.number[5:].startswith(OWN): s = Pos(-OFF[0], -OFF[1], -OFF[2]) * (at * q.shape); parts.append((q.number[5:17] + " " + q.description, s, s.bounding_box()))
     parts += [(n, block(*b), block(*b).bounding_box()) for n, b in FAN.items()]; N = [(n, s, s.bounding_box()) for n, s in new()]; hits, meant = [], []
     for n, s, b in N:
         for m, t, c in parts:

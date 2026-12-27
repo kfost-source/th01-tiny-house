@@ -31,11 +31,11 @@ contact: [8, 8, 14]      # level contact, high in its funnel
 corner_box:          # plumbing.yaml corner_drain gives the outer box, outlets, foam and the sensor's place
   sheet: 1.5
   opening: {x: [42, 120], y: [42, 110], z: [146, 354]}      # in both sheets of the shower, inside the box's outline: the box is open to the gap behind them
-  ways: {DV-110: [[20, 20, 300], [50, 50, 292], [100, 64, 286], [100, 64, 278]], DV-111: [[20, 20, 335], [50, 50, 325], [62, 92, 316], [62, 92, 308]]}
-  outlets: {DV-110: [[100, 64, 202.9], [100, 64, 192], [108, 88, 165], [108, 88, 110]], DV-111: [[62, 92, 232.9], [62, 92, 215], [92, 100, 185], [92, 100, 110]]}      # led inward, so that both end over the tray's well (from x 76, y 76) and clear of its rim
-  knobs: {DV-110: {z: 240, axis: y}, DV-111: {z: 270, axis: x}, d: 28, out: 16}
+  ways: {DV-110: [[70, 70, 300], [99, 64, 284], [99, 64, 262]], DV-111: [[70, 70, 335], [86, 86, 328], [86, 86, 284], [62, 89, 276], [62, 89, 262]]}      # plumbing.yaml corner_drain, 2026-12-27
+  outlets: {DV-110: [[99, 64, 186.9], [99, 64, 178], [108, 88, 155], [108, 88, 110]], DV-111: [[62, 89, 186.9], [62, 89, 178], [92, 100, 160], [92, 100, 110]]}      # led inward, so that both end over the tray's well (from x 76, y 76) and clear of its rim
+  knobs: {DV-110: {z: 210, axis: y}, DV-111: {z: 240, axis: x}, d: 28, out: 16}
   shield: [70, 124, 72, 110, 100, 129.9]
-  sensor: [60, 60, 340]
+  sensor: [60, 60, 240]
 rooms_funnel: {side: 50, high: 35, stub: 24.8, hole: 25}      # rim, place and stub's end from plumbing.yaml caught_water own_hole
 pressure_tank: {at: [4547, 113], d: 206, z: [560, 895], strap_z: [650, 800]}      # AC-101, 206 x 335 SOURCED (water/plumbing/parts.csv, an example); its place in the water bay chosen here
 tapes:               # a small dish under each foot, with the leak tape in it, so that the first water meets it: x, y, z of the dish; chosen here inside plumbing.yaml's three places

@@ -1,99 +1,124 @@
 {
- "parts": 1596,
- "new": 72,
+ "parts": 1639,
+ "new": 108,
  "meant": [
   [
    "cold 1 water bay",
    "WAT-FRS-2003 water treatment",
-   519390
-  ],
-  [
-   "cold 8 bath wall low",
-   "INT-STR-4011 End of the linen cabinet",
-   171734
-  ],
-  [
-   "cold 8 bath wall low",
-   "INT-STR-4014 Door of the linen cabinet",
-   8371
-  ],
-  [
-   "cold_kitchen 4 kitchen",
-   "INT-KIT-4001 Worktop, one brushed steel sheet with turned-down lip",
-   575
-  ],
-  [
-   "cold_kitchen 4 kitchen",
-   "INT-KIT-4005 Core of the worktop at the sink, light board, not chosen",
-   11979
-  ],
-  [
-   "hot 2 bath wall low",
-   "INT-STR-4014 Door of the linen cabinet",
-   1901
-  ],
-  [
-   "hot 11 kitchen",
-   "INT-KIT-4001 Worktop, one brushed steel sheet with turned-down lip",
-   152
-  ],
-  [
-   "hot 11 kitchen",
-   "INT-KIT-4005 Core of the worktop at the sink, light board, not chosen",
-   3167
+   124235
   ],
   [
    "hose of the rooms unit 3 kitchen",
    "WAT-FRS-2003 water treatment",
-   115454
-  ],
-  [
-   "hose of the rooms unit 4 kitchen",
-   "WAT-FRS-2003 water treatment",
-   11884
-  ],
-  [
-   "hose of the garden unit 2 kitchen",
-   "INT-KIT-4001 Worktop, one brushed steel sheet with turned-down lip",
-   185
-  ],
-  [
-   "hose of the garden unit 2 kitchen",
-   "INT-KIT-4005 Core of the worktop at the sink, light board, not chosen",
-   3848
-  ],
-  [
-   "tray under the exchanger",
-   "INT-STR-2002 shelf over the bath",
-   8888500
-  ],
-  [
-   "stub DV-110 through the sheet",
-   "BTH-SHW-4003 Wall sheet, sun side",
-   361
-  ],
-  [
-   "stub DV-110 through the sheet",
-   "BTH-SHW-4004 Wall sheet, step side",
-   361
-  ],
-  [
-   "stub DV-111 through the sheet",
-   "BTH-SHW-4003 Wall sheet, sun side",
-   217
-  ],
-  [
-   "stub DV-111 through the sheet",
-   "BTH-SHW-4004 Wall sheet, step side",
-   217
+   58949
   ],
   [
    "trap line kitchen 3",
    "INT-KIT-4013 Drain pipe of the sink with upright dry trap, to the hole",
    4390
+  ],
+  [
+   "treatment P-101",
+   "WAT-FRS-2003 water treatment",
+   2156000
+  ],
+  [
+   "treatment F-101",
+   "WAT-FRS-2003 water treatment",
+   4664540
+  ],
+  [
+   "treatment XV-102",
+   "WAT-FRS-2003 water treatment",
+   441000
+  ],
+  [
+   "treatment UV-101",
+   "WAT-FRS-2003 water treatment",
+   648000
+  ],
+  [
+   "treatment AC-103",
+   "WAT-FRS-2003 water treatment",
+   563255
+  ],
+  [
+   "treatment rooms funnel",
+   "WAT-FRS-2003 water treatment",
+   73635
+  ],
+  [
+   "treatment cold riser with foam",
+   "WAT-FRS-2003 water treatment",
+   220920
+  ],
+  [
+   "treatment AC-101",
+   "WAT-FRS-2003 water treatment",
+   405875
+  ],
+  [
+   "collar sun wall sheet",
+   "BTH-SHW-4003 Wall sheet, sun side",
+   877
+  ],
+  [
+   "collar front wall sheet",
+   "BTH-SHW-4004 Wall sheet, step side",
+   877
+  ],
+  [
+   "tap pipe basin cold 3",
+   "BTH-FIX-4001 Basin, housing on the wall",
+   887
+  ],
+  [
+   "tap pipe basin cold 3",
+   "BTH-FIX-4002 Basin that folds down, shut",
+   507
+  ],
+  [
+   "tap pipe basin hot 3",
+   "BTH-FIX-4001 Basin, housing on the wall",
+   887
+  ],
+  [
+   "tap pipe basin hot 3",
+   "BTH-FIX-4002 Basin that folds down, shut",
+   507
+  ],
+  [
+   "treatment pipe 1",
+   "WAT-FRS-2003 water treatment",
+   10921
+  ],
+  [
+   "treatment pipe 2",
+   "WAT-FRS-2003 water treatment",
+   15907
+  ],
+  [
+   "treatment pipe 3",
+   "WAT-FRS-2003 water treatment",
+   14410
+  ],
+  [
+   "treatment tray",
+   "WAT-FRS-2003 water treatment",
+   49156
   ]
  ],
  "among_themselves": [
+  [
+   "cold 1 water bay",
+   "treatment cold riser with foam",
+   559396
+  ],
+  [
+   "cold 1 water bay",
+   "treatment pipe 3",
+   2702
+  ],
   [
    "cold 3",
    "cold_kitchen 1",
@@ -116,28 +141,118 @@
   ],
   [
    "cold 7",
-   "hot 4",
+   "hot 5",
    63
   ],
   [
+   "cold 7",
+   "tap pipe basin cold 1",
+   3500
+  ],
+  [
+   "cold 8 bath wall low",
+   "tap pipe basin cold 1",
+   1554
+  ],
+  [
    "cold 9 bath wall low",
+   "collar sun wall sheet",
+   12183
+  ],
+  [
+   "cold 10 bath wall low",
+   "box of the corner drain",
+   22892
+  ],
+  [
+   "cold 10 bath wall low",
    "stub DV-110 through the sheet",
-   3137
+   3442
+  ],
+  [
+   "cold 10 bath wall low",
+   "collar sun wall sheet",
+   1884
+  ],
+  [
+   "cold_kitchen 4 kitchen",
+   "tap pipe kitchen_tap cold 1",
+   21535
+  ],
+  [
+   "cold_kitchen 4 kitchen",
+   "tap pipe kitchen_tap cold 2",
+   1511
+  ],
+  [
+   "hot 1 bath wall low",
+   "box of the corner drain",
+   4743
   ],
   [
    "hot 1 bath wall low",
    "stub DV-111 through the sheet",
-   751
+   332
+  ],
+  [
+   "hot 1 bath wall low",
+   "collar sun wall sheet",
+   178
+  ],
+  [
+   "hot 2 bath wall low",
+   "collar sun wall sheet",
+   2530
+  ],
+  [
+   "hot 3 bath wall low",
+   "tap pipe basin hot 1",
+   477
+  ],
+  [
+   "hot 4",
+   "tap pipe basin hot 1",
+   1566
+  ],
+  [
+   "hot 12 kitchen",
+   "tap pipe kitchen_tap hot 1",
+   21535
+  ],
+  [
+   "hot 12 kitchen",
+   "tap pipe kitchen_tap hot 2",
+   683
   ],
   [
    "box of the corner drain",
    "stub DV-110 through the sheet",
-   4353
+   6683
+  ],
+  [
+   "box of the corner drain",
+   "stub DV-110 through the sheet",
+   4368
   ],
   [
    "box of the corner drain",
    "stub DV-111 through the sheet",
-   2868
+   3000
+  ],
+  [
+   "box of the corner drain",
+   "stub DV-111 through the sheet",
+   5574
+  ],
+  [
+   "box of the corner drain",
+   "stub DV-111 through the sheet",
+   3227
+  ],
+  [
+   "box of the corner drain",
+   "stub DV-111 through the sheet",
+   1773
   ],
   [
    "funnel kitchen",

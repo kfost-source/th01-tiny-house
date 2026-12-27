@@ -24,7 +24,7 @@
    "minutes": 0.2
   },
   "cold": {
-   "litres": 2.06,
+   "litres": 2.17,
    "pushed_out_by_vessel": 0,
    "top_m": 2.355,
    "bottom_m": 0.04,
@@ -36,7 +36,7 @@
     "VB-KT",
     "VB-T"
    ],
-   "metres": 20.31,
+   "metres": 20.59,
    "minutes": 0.3
   },
   "heater": {
@@ -63,30 +63,30 @@
     "VB-HT",
     "VB-HX"
    ],
-   "metres": 14.68,
+   "metres": 14.69,
    "minutes": 0.1
   },
   "kitchen tail": {
    "litres": 0.03,
    "pushed_out_by_vessel": 0,
    "top_m": 1.1,
-   "bottom_m": 0.6,
+   "bottom_m": 0.64,
    "drain": "TMV-3",
    "air": [],
    "metres": 0.5,
    "minutes": 0.0
   },
   "pump": {
-   "litres": 0.71,
+   "litres": 0.77,
    "pushed_out_by_vessel": 1.6,
-   "top_m": 0.45,
+   "top_m": 0.53,
    "bottom_m": 0.04,
    "drain": "DV-104",
    "air": [
     "VB-104"
    ],
-   "metres": 1.0,
-   "minutes": 0.6
+   "metres": 1.52,
+   "minutes": 0.5
   },
   "shower tail": {
    "litres": 0.07,
@@ -101,7 +101,7 @@
   "suction": {
    "litres": 0.48,
    "pushed_out_by_vessel": 0,
-   "top_m": 0.185,
+   "top_m": 0.22,
    "bottom_m": 0.04,
    "drain": "DV-106",
    "air": [
@@ -119,7 +119,7 @@
   "each": {
    "tank": 3.0,
    "suction": 1.4,
-   "pump": 1.9,
+   "pump": 1.8,
    "cold": 1.6,
    "heater": 6.0,
    "coil": 1.9,
@@ -168,10 +168,10 @@
  },
  "pipe_m": {
   "q": 2.2,
-  "h": 25.2,
+  "h": 26.0,
   "t": 21.8
  },
- "pipe_kg": 4.02,
+ "pipe_kg": 4.08,
  "used_tanks_l": {
   "front, toilet": 33,
   "front, grey": 89,

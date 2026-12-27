@@ -66,7 +66,7 @@ def test_water_falls_to_every_drain():
 def test_leak_tapes_lie_under_the_feet():
     """Water that runs down each drop lands in the dish with the tape."""
     W = Y["ceiling_way"]
-    for n, feet in (("FRS-3661", [W["cold"][0]]), ("FRS-3662", [W["hot"][-1], W["cold_kitchen"][-1]]), ("FRS-3663", [W["cold"][7], W["hot"][2]])):
+    for n, feet in (("FRS-3661", [W["cold"][0]]), ("FRS-3662", [W["hot"][-1], W["cold_kitchen"][-1]]), ("FRS-3663", [W["cold"][7], W["hot"][-10]])):
         b, tape = box(M[n]), box(M[n.replace("366", "364")[:-1] + str(int(n[-1]) + 5)]); assert all(b[0] < x < b[1] and b[2] < y < b[3] for x, y, _ in feet), n; assert all(b[k] < tape[k] and tape[k + 1] < b[k + 1] for k in (0, 2)) and tape[5] < b[5]
 
 
