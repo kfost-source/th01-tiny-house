@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shell for the raised outdoor units (`reports/gate-2/shell-rear-units.md`, `sim/rear-units/`): two aluminium uprights in place of four arms on short plates, 5.6 kg; garden floor plates of 6 mm with a strip of stronger foam, 5.8 kg less; garden post with tank ring and saddle for the roof leads checked.
 - Wiring (DEC-071, `reports/gate-3/wiring-warm-trays.md`): two warm trays under the outdoor units from the units' own lines, two mats at each dirty tank, hob requests that read the alarms themselves, own cold alarm for each tray, five wires for the control program. 229 relays and contactors, 163.2 kg, 2.0 kg more.
 - Meltwater of the outdoor units, third design: units 35 cm higher, warm trays, water through the wall into the dirty tank, no hose (`reports/gate-3/meltwater.md`, `sim/moisture/meltwater.py`, `meltwater_fit.py`).
 - Shared numbers, revision 26 (DEC-070): house draft 11 and the battery guard's last simulations in, two closing sheets 0.8 kg, likely sum 5,665 kg of 5,670, middle 5,749, 79 over. Press test PT-54 for the guard's sheet. The warmed hose for the outdoor units' meltwater is sent back.

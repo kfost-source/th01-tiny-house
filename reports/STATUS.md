@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shell: raised outdoor units, garden post, roof leads (2026-12-27)
+
+- **The wall arms as drawn in draft 11 fail with the outdoor units 35 cm higher** (6.2 kN on a bolt, 2.6 allowed). Two light aluminium uprights with three bolts each hold: 0.84 kN, on the road at 3 g with a bolt open and in a storm of 45 m/s. 5.6 kg. [The page](gate-2/shell-rear-units.md).
+- **The garden front's post with the tank ring holds as it is,** 0.56 of what we allow on its large plate. Wiring's saddle for the roof leads holds with hole and box 20 mm lower.
+- **Garden floor plates of 6 mm with a strip of stronger foam over the rail save 5.8 kg** and cure the weak spot beside the rail. Both changes together leave the likely sum at 5,669.7 of 5,670 kg; the uprights alone break the limit.
+- **Open:** shaking on the road, the units' own feet at 3 g, sheets for the stronger foam and the welded aluminium, two notches in the lower warm tray, refrigerant pipes.
+- **Next:** CAD (uprights, plates, posts), climate (tray notches), shared numbers (+5.6 and -5.8 kg together), garden (own limit for post and ring), wiring (gland height).
+- A fresh separate reader refused the first version with 11 points; the mends are read by their author only. Still to be copied to Kurt's computer.
+
 ## Wiring: warm trays, mats at the dirty tanks, the hob after an alarm (2026-12-26)
 
 - **Both warm trays under the outdoor units are drawn;** the lower one is live whenever either climate unit runs, from battery A, B or the post ([DEC-071](../decisions/DEC-071.md), [the page](gate-3/wiring-warm-trays.md)). A wet cable leaves the heating.

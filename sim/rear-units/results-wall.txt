@@ -1,0 +1,28 @@
+plates 80 x 120, plates 4 mm, 0.62 kg, mesh 30:
+   road                  foam        0.69 of what is allowed, at y 2134 z 857, 127 from the inside; road +0 +0 -4 g, compressor side +1, open bolt 2
+   road                  outer skin  0.11 of what is allowed, at y 2158 z 495, 136 from the inside; road +0 +0 -4 g, compressor side +1, open bolt 3
+   road                  plate       0.05 of what is allowed, at y 2134 z 495, 134 from the inside; road +0 +0 -4 g, compressor side +1, open bolt 3
+   road                  inner skin  0.03 of what is allowed, at y 2267 z 857, 0 from the inside; road +0.3 +0.3 -2.8 g, compressor side -1, open bolt 3
+   storm                 foam        0.76 of what is allowed, at y 2134 z 827, 127 from the inside; wind against, compressor side +1, open bolt None
+   storm                 outer skin  0.11 of what is allowed, at y 2134 z 827, 136 from the inside; wind against, compressor side +1, open bolt None
+   storm                 plate       0.04 of what is allowed, at y 2134 z 857, 134 from the inside; wind against, compressor side +1, open bolt None
+   storm                 inner skin  0.04 of what is allowed, at y 2267 z 857, 0 from the inside; wind against, compressor side +1, open bolt None
+   storm, one bolt open  foam        1.11 of what is allowed, at y 2134 z 465, 127 from the inside; wind against, compressor side +1, open bolt 5
+   storm, one bolt open  outer skin  0.16 of what is allowed, at y 2134 z 827, 136 from the inside; wind against, compressor side +1, open bolt 2
+   storm, one bolt open  plate       0.06 of what is allowed, at y 2134 z 857, 134 from the inside; wind against, compressor side +1, open bolt 2
+   storm, one bolt open  inner skin  0.05 of what is allowed, at y 2267 z 435, 0 from the inside; wind against, compressor side +1, open bolt 5
+
+Below: top bolts still at z 900 (first version)
+plates 120 x 120, plates 5 mm, 1.17 kg, mesh 30:
+   road                  foam        0.56 of what is allowed, at y 2134 z 495, 126 from the inside; road +0.3 -0.3 -2.8 g, compressor side +1, open bolt 5
+   road                  outer skin  0.10 of what is allowed, at y 2158 z 495, 136 from the inside; road +0 +0 -4 g, compressor side +1, open bolt 3
+   road                  plate       0.03 of what is allowed, at y 2134 z 495, 133 from the inside; road +0 +0 -4 g, compressor side +1, open bolt 3
+   road                  inner skin  0.03 of what is allowed, at y 2267 z 945, 0 from the inside; road +0.3 +0.3 -2.8 g, compressor side -1, open bolt 3
+   storm                 foam        0.60 of what is allowed, at y 2158 z 885, 133 from the inside; wind against, compressor side +1, open bolt None
+   storm                 outer skin  0.08 of what is allowed, at y 2134 z 885, 136 from the inside; wind against, compressor side +1, open bolt None
+   storm                 plate       0.03 of what is allowed, at y 2134 z 915, 133 from the inside; wind against, compressor side +1, open bolt None
+   storm                 inner skin  0.04 of what is allowed, at y 2267 z 915, 0 from the inside; wind against, compressor side +1, open bolt None
+   storm, one bolt open  foam        0.94 of what is allowed, at y 2134 z 465, 126 from the inside; wind against, compressor side +1, open bolt 5
+   storm, one bolt open  outer skin  0.12 of what is allowed, at y 2134 z 465, 136 from the inside; wind against, compressor side +1, open bolt 5
+   storm, one bolt open  plate       0.04 of what is allowed, at y 2134 z 915, 133 from the inside; wind against, compressor side +1, open bolt 2
+   storm, one bolt open  inner skin  0.04 of what is allowed, at y 2267 z 435, 0 from the inside; wind against, compressor side +1, open bolt 5

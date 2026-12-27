@@ -1,0 +1,40 @@
+
+As CAD draws it, now with posts of 100: four steel arms, each on a plate 100 high, two bolts 60 apart
+  road: hardest pull 6.23 kN at y 2169 z 220 ((0, 0, -4), open 0); along the wall 1.03 kN; unit moves 112.8 mm; back plate 925 MPa, arm 92 MPa, post 187 MPa, post pulls, N 819
+  wind: hardest pull 2.92 kN at y 2169 z 220 (away, open None); along the wall 0.31 kN; unit moves 52.7 mm; back plate 413 MPa, arm 42 MPa, post 203 MPa, post pulls, N 652
+
+Four aluminium arms, each on a plate 200 high, two bolts 160 apart
+  road: hardest pull 2.34 kN at y 1671 z 220 ((0, 0, -4), open 4); along the wall 1.00 kN; unit moves 23.9 mm; back plate 108 MPa, arm 102 MPa, post 168 MPa, post pulls, N 755
+  wind: hardest pull 1.36 kN at y 2169 z 220 (away, open None); along the wall 0.24 kN; unit moves 11.5 mm; back plate 46 MPa, arm 47 MPa, post 107 MPa, post pulls, N 616
+
+Chosen, the upper unit's post at the door side, near the wall, open, all wall bolts in place
+  road: hardest pull 0.65 kN at y 1671 z 842 ((0, 0, -4), open None); along the wall 1.00 kN; unit moves 3.9 mm; upright 63 MPa, arm 54 MPa, haunch 40 MPa, post 173 MPa, post pulls, N 458
+  wind: hardest pull 0.96 kN at y 2125 z 842 (away, open None); along the wall 0.52 kN; unit moves 6.5 mm; upright 65 MPa, arm 71 MPa, haunch 42 MPa, post 200 MPa, post pulls, N 991
+
+Chosen, the upper unit's post at the door side, outside, open, all wall bolts in place
+  road: hardest pull 0.66 kN at y 2125 z 842 ((0, 0, -4), open None); along the wall 1.06 kN; unit moves 5.0 mm; upright 69 MPa, arm 55 MPa, haunch 41 MPa, post 134 MPa, post pulls, N 509
+  wind: hardest pull 0.96 kN at y 2125 z 842 (away, open None); along the wall 0.48 kN; unit moves 6.5 mm; upright 63 MPa, arm 70 MPa, haunch 38 MPa, post 217 MPa, post pulls, N 885
+
+Chosen, the upper unit's post at the corner side, near the wall, open, all wall bolts in place
+  road: hardest pull 0.67 kN at y 2125 z 842 ((0, 0, -4), open None); along the wall 1.04 kN; unit moves 3.8 mm; upright 71 MPa, arm 59 MPa, haunch 44 MPa, post 151 MPa, post pulls, N 484
+  wind: hardest pull 0.89 kN at y 1671 z 842 (away, open None); along the wall 0.54 kN; unit moves 6.2 mm; upright 65 MPa, arm 72 MPa, haunch 44 MPa, post 188 MPa, post pulls, N 1061
+
+Chosen, the upper unit's post at the corner side, outside, open, all wall bolts in place
+  road: hardest pull 0.66 kN at y 1671 z 842 ((0, 0, -4), open None); along the wall 1.02 kN; unit moves 4.9 mm; upright 62 MPa, arm 52 MPa, haunch 40 MPa, post 144 MPa, post pulls, N 536
+  wind: hardest pull 0.90 kN at y 1671 z 842 (away, open None); along the wall 0.50 kN; unit moves 6.2 mm; upright 63 MPa, arm 71 MPa, haunch 39 MPa, post 211 MPa, post pulls, N 947
+
+Two aluminium uprights, bolts at z (60.0, 480.0, 842.0), tubes 40 x 40 x 2
+  road: hardest pull 0.80 kN at y 2125 z 842 ((0, 0, -4), open 2); along the wall 1.22 kN; unit moves 7.6 mm; upright 69 MPa, arm 67 MPa, haunch 47 MPa, post 126 MPa, post pulls, N 562
+  wind: hardest pull 0.84 kN at y 2125 z 842 (away, open None); along the wall 0.35 kN; unit moves 5.1 mm; upright 45 MPa, arm 50 MPa, haunch 29 MPa, post 111 MPa, post pulls, N 662
+
+Two aluminium uprights, bolts at z (60.0, 320.0, 580.0, 842.0), tubes 40 x 40 x 2
+  road: hardest pull 0.76 kN at y 2125 z 842 ((0, 0, -4), open 3); along the wall 0.97 kN; unit moves 6.6 mm; upright 66 MPa, arm 60 MPa, haunch 43 MPa, post 114 MPa, post pulls, N 496
+  wind: hardest pull 0.81 kN at y 2125 z 842 (away, open None); along the wall 0.40 kN; unit moves 5.2 mm; upright 45 MPa, arm 50 MPa, haunch 29 MPa, post 112 MPa, post pulls, N 664
+
+Two aluminium uprights, bolts at z (60.0, 842.0), tubes 40 x 40 x 2
+  road: hardest pull 1.05 kN at y 2125 z 842 ((0.3, -0.3, -2.8), open 0); along the wall 1.98 kN; unit moves 12.9 mm; upright 88 MPa, arm 99 MPa, haunch 65 MPa, post 209 MPa, post pulls, N 867
+  wind: hardest pull 0.96 kN at y 2125 z 842 (away, open None); along the wall 0.33 kN; unit moves 4.8 mm; upright 46 MPa, arm 50 MPa, haunch 30 MPa, post 111 MPa, post pulls, N 670
+
+Two aluminium uprights, bolts at z (60.0, 480.0, 842.0), tubes 40 x 30 x 2
+  road: hardest pull 0.83 kN at y 2125 z 842 ((0, 0, -4), open 2); along the wall 1.41 kN; unit moves 11.3 mm; upright 98 MPa, arm 97 MPa, haunch 66 MPa, post 163 MPa, post pulls, N 549
+  wind: hardest pull 0.86 kN at y 2125 z 842 (away, open None); along the wall 0.63 kN; unit moves 7.4 mm; upright 65 MPa, arm 71 MPa, haunch 43 MPa, post 148 MPa, post pulls, N 634
