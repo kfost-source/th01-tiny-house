@@ -42,7 +42,7 @@ Outer skin at most 0.16. The house's own load comes on top: skin at most 27 MPa 
 
 | Part | kg |
 | --- | --- |
-| Two uprights 40 x 40 x 2, aluminium, z 35 to 915 | 1.44 |
+| Two uprights 40 x 40 x 2, aluminium, z 35 to 905 | 1.44 |
 | Four arms 40 x 40 x 2, 375 long | 1.23 |
 | Four short struts under the arms, 40 x 20 x 2, 95 by 95 | 0.33 |
 | Eight posts, stainless tube 20 x 2 | 0.86 |
