@@ -70,13 +70,18 @@ def boot(kind, out=-5., h=25., draught=0., tail=True):
     if kind == "drawn": warm, foam, metal, collar = (s["up_to"] + s["slide"] + 2, top), (z > b["z"][0]) & ((z < b["z"][1]) | (z > OUTDOOR["levels"][1])), 0, top - b["collar"]
     else: warm, foam, metal, collar = (c["cable"]["z"] if kind == "new" else [c["cable"]["z"][0], 870]), z > c["z"][0], c["sleeve"]["to"], c["collar_to"] if kind == "new" else top - b["collar"]
     low = z < (metal or s["up_to"]); r = np.where(low, 18., 16.); kA = .4 * math.pi * 28.5e-3 * 3.5e-3 * np.ones(N)
-    if metal: kA = kA + np.where(z < metal, 160 * math.pi * 34e-3 * c["sleeve"]["wall"] / 1000, 0); r = np.where(z < metal, 17.5, r)
+    if metal: r = np.where(z < metal, 17.5, r)
     kA = kA + np.where(z > collar, 160 * math.pi * 24.6e-3 * .6e-3, 0)
     loss = np.where(foam, 1 / (np.log(half / r) / (2 * math.pi * .035) + 1 / (h * 2 * math.pi * half / 1000)), h * 2 * math.pi * r / 1000); q = np.where((z > warm[0]) & (z < warm[1]), TF.TAIL_W, 0.)
     if kind != "drawn": a, b_ = c["turns"]["z"]; on = (z > a) & (z < b_); q = q + on * TF.TAIL_W * c["turns"]["n"] * 2 * math.pi * c["cable_middle"] / 1000 / (on.sum() / 1000)
     if kind == "new": q = np.where((z > c["slot"]["z"][0]) & (z < c["slot"]["z"][1]), 0., q)
-    q = q * tail; dz = 1e-3; A = np.zeros((N, N)); g = 2 * kA[:-1] * kA[1:] / (kA[:-1] + kA[1:]) / dz; i = np.arange(N - 1); A[i, i + 1] = A[i + 1, i] = -g; d = loss * dz; d[:-1] += g; d[1:] += g; d[0] += h * (math.pi * (r[0] ** 2 - 12.5 ** 2)) * 1e-6
+    q = q * tail; dz = 1e-3; n_s = int((z < metal).sum()); loss_s, q_s = loss[:n_s].copy(), q[:n_s].copy()      # the loose sleeve is a body of its own: cable and foam touch it, a ring of still air parts it from the pipe
+    if n_s: loss, q = np.where(z < metal, 0., loss), np.where(z < metal, 0., q)
+    A = np.zeros((N, N)); g = 2 * kA[:-1] * kA[1:] / (kA[:-1] + kA[1:]) / dz; i = np.arange(N - 1); A[i, i + 1] = A[i + 1, i] = -g; d = loss * dz; d[:-1] += g; d[1:] += g; d[0] += h * (math.pi * (r[0] ** 2 - 12.5 ** 2)) * 1e-6
     rhs = q * dz; end = 2 * kA[-1] / dz; d[-1] += end; rhs[-1] += end * (tray_at_spout(out, h) - out)
+    if n_s:
+        s_ = c["sleeve"]; G = 2 * math.pi * .024 / math.log(s_["inside"] / 32) * dz; S = np.diag(loss_s * dz + G); ks = 160 * math.pi * (s_["inside"] + s_["wall"]) / 1000 * s_["wall"] / 1000 / dz; j = np.arange(n_s - 1)
+        S[j, j] += ks; S[j + 1, j + 1] += ks; S[j, j + 1] -= ks; S[j + 1, j] -= ks; back = np.linalg.inv(S); A[:n_s, :n_s] -= G * G * back; d[:n_s] += G; rhs[:n_s] += G * back @ (q_s * dz)
     if draught:
         D = .025; k_air, nu, v = .024, 1.33e-5, abs(draught); order = np.arange(N) if draught > 0 else np.arange(N)[::-1]; x = (np.arange(N) + .5) / 1000; Nu = np.maximum(3.66, 1.08 * (D / x * v * D / nu * .71) ** (1 / 3)); hb = np.minimum(Nu, 60) * k_air / D * math.pi * D * dz; cap = 1.32 * 1005 * v * math.pi / 4 * D ** 2      # W/K of each cell; W/K the air carries
         e = 1 - np.exp(-hb / cap); d[order] += cap * e; keep = np.concatenate([[1.], np.cumprod(1 - e)])      # air arrives at a cell with what the cells before gave it
@@ -139,7 +144,7 @@ def legs(way, n):
 def pipes():
     out = {}
     for w, q in CHANGE["ways"].items():
-        if w == "coil": out[w] = dict(length=q["turns"] * 2 * math.pi * q["radius"] / 1000); continue
+        if w == "coil": out[w] = dict(length=(1.5 * math.pi * q["radius"] + 2 * q["straight"]) / 1000, to_door=q["middle"][0] - q["straight"] - q["radius"] - 14 - 9.52 / 2 - 9 - BOX["house"]["door_y"][1]); continue
         p = q["points"]; out[w] = dict(bends=[round(a) for a in turns(p)], liquid=[round(v) for v in legs(w, -1)], gas=[round(v) for v in legs(w, 1)], length=sum(math.dist(a, b) for a, b in zip(p, p[1:])) / 1000)
     p = [tuple(q) for q in OUTDOOR["pipes"]["rooms"]]; a = turns(p); out["with bends of 100, rooms as drawn"] = min(math.dist(p[i + 1], p[i + 2]) - 100 * (math.tan(math.radians(a[i]) / 2) + math.tan(math.radians(a[i + 1]) / 2)) for i in range(len(a) - 1))
     return out

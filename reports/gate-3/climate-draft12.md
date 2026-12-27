@@ -4,7 +4,7 @@
 
 | Asked | Answer |
 | --- | --- |
-| Boxes over the rear door, 240 mm from the rooms unit's pipe hole | **Yes to drawing and building them there.** The hole itself leaks nothing; a joint can, and each stays about 400 from the boxes. **No outdoor unit's gas valve is opened and no gas added before the test with a heavy, harmless gas has passed,** boxes in place |
+| Boxes over the rear door, 240 mm from the rooms unit's pipe hole | **Yes to drawing and building them there.** The hole itself leaks nothing; a joint can, and each stays about 400 from the boxes. **The gas valves stay shut and no gas is added until every condition of step C5 is met: heavy-gas test passed, SAF-25 accepted in writing (today unmet), second high-voltage test, every alarm and protection tried, gas fans running.** The heavy-gas test runs with boxes in place |
 | Cables beside and under the units | **Yes,** in one piece, without any joint between box and outdoors |
 | Lock of the foot's nut | The bent washer drawn has nothing to hold on to. **Glue in the thread and a split pin over the nut** |
 | Low nut's strength | Holds: 12.8 kN by its class, at most 9.4 kN on it |
@@ -15,7 +15,7 @@
 | Rooms unit's funnel beside a live frame | **It is indoors and can be cleared from indoors,** with a tube and a syringe, rooms unit off and gas fans running |
 | Garden's 25 L tank under a leak fan | **Yes, provisional;** the gas test decides, with the tank in place |
 | Garden's floor gap | **Closed along its whole length** |
-| Weight | **0.7 kg less** than before |
+| Weight | **0.8 kg less** than before |
 
 ## 1. Electric boxes and cables
 
@@ -73,11 +73,11 @@ The pipe from the upper tray into the lower one is the upper tray's only drain. 
 | 0 °C held down to, worst way of the air | Lower end, moving air / strong wind | Top, z 850 to 924 |
 | --- | --- | --- |
 | **As drawn** | **0 / 0 °C: first ice here** | -6.7 / -3.9 °C |
-| This page's first state (cable cold above z 870) | -13.1 / -12.3 °C | **-2.6 / -1.8 °C: a plug of ice there spills the tray near the steps.** Found by the second reader |
-| **New** | **-13.1 / -12.3 °C** | **-9.7 / -5.7 °C** |
+| This page's first state (cable cold above z 870) | -11.4 / -8.0 °C | **-2.6 / -1.8 °C: a plug of ice there spills the tray near the steps.** Found by the second reader |
+| **New** | **-11.4 / -8.0 °C** | **-9.7 / -5.7 °C** |
 | Trays' own limit, for comparison | -8.4 / -3.0 °C | the same |
 
-So on paper the drain outlasts the trays. **The cold test puts one thermometer on the lower end and one at z 850.** With the cable dead the pipe freezes at any frost; the upper tray then holds water for 4 to 12 hours, and the contact 5 under its notch calls.
+The sleeve counts as a loose body with 0.5 of still air to the pipe. So on paper the drain outlasts the trays. **The cold test puts one thermometer on the lower end and one at z 850.** With the cable dead the pipe freezes at any frost; the upper tray then holds water for 4 to 12 hours, and the contact 5 under its notch calls.
 
 **New:** boot, sleeve and cable slide up 20 as one piece on the pipe, both clips opened, when the lower tray comes out.
 
@@ -94,7 +94,7 @@ It clears the lower tray's rim and foam (304 to 306 there) by 4. The sleeve is m
 
 **Lower tray's cord.** The draft starts it at y 1,880, beside the sump. The coldest spot of the floor then stands at 1.8 °C instead of 3.1 at -5 °C, and at -0.6 at -3 °C in strong wind, where the page promised no ice. **New start: (4,869 / 1,831), (4,869 / 1,875), (4,843 / 1,875), then (4,843 / 2,078) as before.** It touches two sides of the sump: 3.1 and 0.2 °C again, sump itself 5 or more. 3.34 m, 90 W; both trays with tails at most 185 W, wiring drew 186. Its two new corners have a radius of 13 at most: the cord's maker has to allow that.
 
-## 4. Refrigerant pipes: joints, bends, the garden pair's coil
+## 4. Refrigerant pipes: joints, bends, the garden pair's loop
 
 **Which rule holds.** [DEC-035](../../decisions/DEC-035.md) puts pipe joints outdoors, and build guide and plan allow only permanent joints indoors. This page's first state asked for flared, screwed joints indoors and named neither: that was wrong. **DEC-035 and the guide stand. Whatever can be unscrewed stays outdoors.**
 
@@ -105,7 +105,7 @@ It clears the lower tray's rim and foam (304 to 306 there) by 4. The sleeve is m
 | **Pressed, permanent, indoors over the leak tray** ([RLS](https://s3.amazonaws.com/s3.supplyhouse.com/product_files/RLS-RPCP025-Brochure.pdf): 1/4 and 3/8 in, soft copper, R-454B, UL 207 and ISO 14903, "permanent"; SOURCED) | possible, caught by the tray | far | **rooms pair** |
 | Brazed, indoors | possible | far | second choice: a flame on a finished wall |
 
-- **OPEN until a certified technician and the units' maker agree, and marked so on every drawing.** To press, the unit's flared end is cut off, and that may end its guarantee. The unit's own pipe ends have to reach about 300 beyond the wall's inner face at the garden's hole; if they are shorter, that pair is pressed indoors as well.
+- **OPEN until a certified technician and the units' maker agree, and marked so on every drawing.** To press, the unit's flared end is cut off, and that may end its guarantee. **The garden unit's own pipe ends** go out through the hole and turn down once, 90°, about 80 outside the wall; the technician bends them there with the same bender, if the maker allows it. They have to reach about 300 to 360 beyond the wall's inner face for a joint at z 1,990 to 1,930. If they are shorter, that pair is pressed indoors as well.
 - **A leak at the outdoor joint falls on the outdoor units and their trays,** whose drain runs through the kitchen to the dirty tank in a closed pipe. Same open question as in [meltwater.md](meltwater.md), for the technician.
 - **Another open point: the wall itself.** DEC-035 asks for one glued tube and a two-half seal for each pipe; draft 12 draws one hole of 80 x 80 filled with foam. The two still have to be brought together (CAD, shell, technician).
 
@@ -119,10 +119,10 @@ It clears the lower tray's rim and foam (304 to 306 there) by 4. The sleeve is m
 | Filled set, other holes | new holes in a glued wall; still no room indoors | out |
 
 - **Bender's own radius:** 24 mm for 3/8 in ([15/16 in](https://factorysupplyoutlet.com/imperial-stride-tool-364-fha-lever-type-tube-benders-3-8-in-o-d)) and 14 for 1/4 in ([9/16 in, annealed copper](https://www.pelicansalessupply.com/products/imperial-stride-tool-364-fha-lever-type-tube-bender-9-16-in-radius-1-4-in-od)), SOURCED. Such a tool makes its own radius only. The 100 is a rule for bending by hand, with foam on, a pipe that already holds gas.
-- **Straight pipe between two bends, each pipe by itself:** draft 12's rooms pair kept 34 on its first outdoor leg. The corner moves to (4,838 / 650 / 2,012): **now 47 at least;** the garden pair 72. The tool's shortest leg is still to be read from its sheet (25 to 35 ASSUMED).
-- **The garden's coil lay off its own pipe's way.** New way, in front of the rooms pair: out of the hole to x 4,894, straight down at y 2,020 (the joint sits there, z 1,850 to 1,990), **one and three quarter turns of 111 radius round 1,909 / 1,780,** out at its top to y 2,249, down to the valves as before. Five bends and the coil, 2.9 m as drawn, 3.3 with the loose loop; a sister unit's maker asks for 3. The rooms pair has six bends outdoors and one indoors.
-- **Tried in the house's 3D model** (`sim/moisture/climate_draft12_fit.py`, pipes in their foam with sharp corners): 2,000 parts of the house and 58 new ones of the garden, **0 overlaps** but for those on purpose (pipe ends inside the valves' cover, the ring on its pipe).
-- **Order:** bends outdoors on the bench, bare; foam on, the last 300 at the indoor end left bare; pair through the hole from outside; rooms pair: last bend indoors in place, unit off the wall, then pressed; garden pair: unit's own ends out through the hole, screwed there; nitrogen test, vacuum. **STOP. The gas valves stay shut and no gas is added until the heavy-gas test has passed (guide, steps C2 and C5).** All of it by the certified technician.
+- **Straight pipe between two bends, each pipe by itself:** draft 12's rooms pair kept 34 on its first outdoor leg. The corner moves to (4,838 / 650 / 2,012): **now 50 at least;** the garden pair 60 on its last leg, 70 and more before it. The tool's shortest leg is still to be read from its sheet (25 to 35 ASSUMED).
+- **The garden's coil becomes one long loop.** Draft 12's coil lay off its own pipe's way, and a round coil of 1.75 turns, this page's second state, ran through its own pipe at the joint (found by the third reader). New: out of the hole to x 4,894, down at y 2,020, a quarter turn of 111 radius, 230 straight toward the door, a half turn that comes 28 nearer to the unit, back over the top to y 2,249 and down to the valves as before. It crosses its own way in once, 28 in front of it. Its foam ends 77 beside the rear door's opening, one piece there. 2.66 m as drawn, 3.06 with the loose loop; a sister unit's maker asks for 3. The rooms pair has six bends outdoors and one indoors.
+- **Tried in the house's 3D model** (`sim/moisture/climate_draft12_fit.py`, pipes in their foam with sharp corners): 2,000 parts of the house and 58 new ones of the garden, and each pair against itself: **0 overlaps** but for those on purpose (pipe ends inside the valves' cover, the ring on its pipe).
+- **Order:** bends outdoors on the bench, bare; foam on, the last 300 at the indoor end left bare; pair through the hole from outside; rooms pair: last bend indoors in place, unit off the wall, then pressed; garden pair: unit's own ends out through the hole, bent down once, screwed there; nitrogen test, vacuum. **STOP.** **The gas valves stay shut and no gas is added until every condition of step C5 is met: heavy-gas test passed, SAF-25 accepted in writing (today unmet), second high-voltage test, every alarm and protection tried, gas fans running.** All of it by the certified technician.
 - **Behind the rooms unit** the bend needs about 60 of depth with thin foam, and the press tool room of its own: the first thing to measure on the real unit, and to try with a dummy wall.
 - **Buying rule:** a unit whose maker allows cut pipes, bends made with a tool and pressed joints. **The example so far belongs to a family with filled sets,** so its maker has to say yes or another model takes its place. Recorded in [DEC-075](../../decisions/DEC-075.md).
 
@@ -146,10 +146,10 @@ It clears the lower tray's rim and foam (304 to 306 there) by 4. The sleeve is m
 | --- | --- |
 | Air of that fan | the ring between fan and lid is 7 times the fan's own opening; loss 0.4 to 1.2 Pa of the 20 it can press (CALCULATED, 0.1 to 0.3 velocity heads ASSUMED): within 6% of one fan |
 | Leak, fans running | the stream turns sideways over the lid, at the height of a face, instead of falling to the floor. If half of it went straight back into the tray: **47% of the burnable limit in the middle instead of 41; 67 with one fan dead instead of 56** |
-| All fans dead | the gas falls 257 instead of 870 before it meets something: **about 2.5 times the burnable limit on the lid.** Pump P-501, lamp and valve are dead then, because their contacts want proven air (KGA1, KGA2) |
+| All fans dead | the gas falls 257 instead of 870 before it meets something: **about 2.5 times the burnable limit on the lid.** **Pump P-501, lamp and valve will be off then only once they are wired** to KSPK1 and KSPK2, which want proven air. Today they are unwired |
 | Person at the screen | the rule stays: a service place only, unit off, gas fans seen running |
 
-Conditions: P-501, UV-501 and XV-104 on KSPK1 and KSPK2 as the garden asks; the gas test reads on the lid, at P-501, at XV-104 and at a face in front of the machine, tank in place, also with all fans dead; the space between fan and lid stays empty; that fan's own air contact is tried with the tank there. **Over 75% anywhere with the fans running, and the tank goes under the stairs** or gets a sloping lid that turns the stream to the wall. After any leak the tank is emptied and rinsed. SAF-25 stays unmet.
+Conditions: P-501, UV-501 and XV-104 wired to KSPK1 and KSPK2 and tried before the gas test; the gas test reads on the lid, at P-501, at XV-104 and at a face in front of the machine, tank in place, also with all fans dead; the space between fan and lid stays empty; that fan's own air contact is tried with the tank there. **Over 75% anywhere with the fans running, and the tank goes under the stairs** or gets a sloping lid that turns the stream to the wall. **That 75% decides the tank's place only; it is no pass for SAF-25, whose limit is 25% with every fan off.** After any leak the tank is emptied and rinsed. SAF-25 stays unmet.
 
 **Floor gap: closed, along the whole front.** All sums of climate's count it as closed, and the [garden front's page](../gate-2/garden-front.md) closed it; the drawing left it open ahead of x 2,600. The garden's tray closes 100 of its 130 mm there; 30 stayed open over 0.94 m, about 280 cm². Heavy gas from the rooms runs along the floor, so **the tray's front angle rises from 100 to 130, x 1,656 to 2,600, and meets the covers with a soft strip.** The air the garden needs comes through the slot at z 612 (727 cm² free, 430 are the least). The price stays: gas that does get in has no low way out; the sensor at the garden's floor is there for that.
 
@@ -163,7 +163,7 @@ Conditions: P-501, UV-501 and XV-104 on KSPK1 and KSPK2 as the garden asks; the 
 
 | Against the weight list and draft 12 | kg |
 | --- | --- |
-| Copper cut to length, 7.4 m (garden 2.9, rooms 3.45, two loose loops of 0.4, 0.2 indoors), in place of two filled sets, 9.8 m (0.39 kg/m, CALCULATED) | -0.93 |
+| Copper cut to length, 7.1 m (garden 2.65, rooms 3.45, two loose loops of 0.4, 0.2 indoors), in place of two filled sets, 9.8 m (0.39 kg/m, CALCULATED) | -1.03 |
 | Two pressed couplings | +0.05 |
 | Eight bent washers out | -0.02 |
 | Eight split pins, longer studs | +0.02 |
@@ -173,22 +173,22 @@ Conditions: P-501, UV-501 and XV-104 on KSPK1 and KSPK2 as the garden asks; the 
 | Lower cord 0.07 m longer | +0.01 |
 | Tube and syringe | +0.08 |
 | Garden tray's front angle 30 higher over 0.94 m, with strip | +0.07 |
-| **Together** | **-0.68** |
+| **Together** | **-0.78** |
 
-The list's line of 6 kg for pipes was a guess that covered both filled sets ([tray-fit.md](tray-fit.md), section 7), so 0.93 of it is a saving against a guess. **Likely sum, before the entry steps: 5,669.8 with plumbing's newest state, -0.68 here, +0.02 garden: 5,669.1 of 5,670.** Wiring's open 0.4 kg of cables to the trays would make it 5,669.5. Up to 3.5 kg more are probably booked twice; they stay in until the parts are weighed.
+The list's line of 6 kg for pipes was a guess that covered both filled sets ([tray-fit.md](tray-fit.md), section 7), so 1.03 of it is a saving against a guess. **Likely sum, before the entry steps: 5,669.8 with plumbing's newest state, -0.78 here, +0.02 garden: 5,669.1 of 5,670.** Wiring's open 0.4 kg of cables to the trays would make it 5,669.5. Up to 3.5 kg more are probably booked twice; they stay in until the parts are weighed.
 
 ## 9. For the others
 
-- **CAD:** `climate_draft12.yaml`: boot with slot, sleeve, ring, collar, cable, cord's start; ways of both pipe pairs with the coil; joints, marked open; foot joint (sleeve 2 shorter, pin, longer stud, bent washer out, unit 1 lower); fan box's strip; floor gap; tube and syringe.
-- **Wiring:** yes to `rear_boxes.yaml` with the conditions of section 1; no splice over the trays; cables in one piece. The tail is warm up to the tray's sheet; both trays together at most 185 W, 186 drawn.
+- **CAD:** `climate_draft12.yaml`: boot with slot, sleeve, ring, collar, cable, cord's start; ways of both pipe pairs with the garden's loop; joints, marked open; foot joint (sleeve 2 shorter, pin, longer stud, bent washer out, unit 1 lower); fan box's strip; floor gap; tube and syringe.
+- **Wiring:** yes to `rear_boxes.yaml` with the conditions of section 1; no splice over the trays; cables in one piece. P-501, UV-501 and XV-104 go on KSPK1 and KSPK2. The tail is warm up to the tray's sheet; both trays together at most 185 W, 186 drawn.
 - **Garden:** yes to the tank with the conditions of section 6; front angle 130 high.
 - **Control program:** the text in section 5.
 - **Plumbing:** the reach and a flap of 82 at most, by mock-up.
 - **Shell:** stud glued in the plug; washer and sleeve as in section 2; wall holes against DEC-035.
 - **Build guide and plan (steps C6, C2, C5):** they stand. To add: the garden's joint outdoors at y 2,020, the rooms' pressed joint at y 480 or less, both open; smoke and gas also at the coil's end; the tank in place for the gas test.
-- **Shared numbers:** -0.68 kg; buying rule for units that may be cut and pressed.
+- **Shared numbers:** -0.78 kg; buying rule for units that may be cut and pressed.
 - **Technician and maker:** joints, cut pipes, bends of 24 and 14, depth behind the unit, length of the unit's own pipe ends, wall holes.
 
 ## 10. Readers
 
-First fresh reader (Claude): twelve findings, worked in. Second: "not yet", seven findings; the worst were the screwed joints indoors against DEC-035 and the cold top of the upper tray's drain.
+First fresh reader (Claude): twelve findings, worked in. Second: "not yet", seven findings; the worst were the screwed joints indoors against DEC-035 and the cold top of the upper tray's drain. Third, on those mends: "not yet", seven findings, worked in; the worst were a stop before the gas valves that named only one of step C5's conditions, and a coil that ran through its own pipe.

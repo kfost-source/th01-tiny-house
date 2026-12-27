@@ -21,9 +21,9 @@ def pieces():
     for w, q in y.items():
         for n, kind in ((-1, "liquid"), (1, "gas")):
             if w == "coil":
-                (cy, cz), x = q["middle"], q["x"]; R = q["radius"] + 14 * n; k = 12
-                for lay, turn in ((x[0], range(0, k)), (x[1], range(k, int(k * q["turns"])))):
-                    for i in turn: a, c = (-2 * math.pi * j / k for j in (i, i + 1)); out.append((f"coil {kind} {lay}-{i}", C.rod((lay, cy + R * math.cos(a), cz + R * math.sin(a)), (lay, cy + R * math.cos(c), cz + R * math.sin(c)), r[n])))
+                (cy, cz), x = q["middle"], q["x"]; R = q["radius"] + 14 * n; far = cy - q["straight"]; k = 4; turn = lambda i: (math.cos(-math.pi / 2 * i / k), math.sin(-math.pi / 2 * i / k))
+                p = [(x[0], cy + R * a, cz + R * b_) for a, b_ in map(turn, range(k + 1))] + [(x[0] + (x[1] - x[0]) * i / k / 2, far + R * a, cz + R * b_) for i in range(2 * k + 1) for a, b_ in [turn(i + k)]] + [(x[1], cy, cz + R)]
+                out += [(f"coil {kind} {i}", C.rod(s, t, r[n])) for i, (s, t) in enumerate(zip(p, p[1:]))]
                 continue
             p = [(px, py + n * 14 * v, pz + n * 14 * u) for (px, py, pz), (v, u) in zip(q["points"], q["beside"])]
             out += [(f"{w} {kind} {i}", C.rod(s, t, r[n])) for i, (s, t) in enumerate(zip(p, p[1:]))]
@@ -33,9 +33,22 @@ def pieces():
     return out
 
 
+def itself(own):
+    """Each pair against itself: every two pieces that are no neighbours on the same pipe."""
+    order = [n for n, _ in own]; bad = []
+    for pair, ways in (("rooms", ("rooms",)), ("garden", ("garden to coil", "coil", "garden from coil"))):
+        line = {k: [i for w in ways for i, n in enumerate(order) if n.startswith(f"{w} {k}")] for k in ("liquid", "gas")}; at = [(k, j, i) for k, v in line.items() for j, i in enumerate(v)]
+        for a, (k, j, i) in enumerate(at):
+            for m, l, o in at[a + 1:]:
+                if k == m and abs(j - l) < 2: continue
+                v = C.shared(own[i][1], own[o][1]) if C.near(own[i][1].bounding_box(optimal=False), own[o][1].bounding_box(optimal=False)) else 0
+                if v > 1: bad.append((order[i], order[o], round(v)))
+    return bad
+
+
 def main():
     house = [(f"{q.number[5:17]} {q.description}", C.Pos(-C.OFF[0], -C.OFF[1], -C.OFF[2]) * (at * q.shape)) for q in C.house_detail.model(C.spec.load()).parts for at in q.at or [] if at is not None and not q.number[5:17].startswith(OUT)]
-    own = pieces(); garden = [(n, s) for n, s in G.pieces() if not n.startswith(("rim front", "floor tray, rim front"))]; box = {}; B = lambda s: box.setdefault(id(s), s.bounding_box(optimal=False)); hits, meant = [], []
+    own = pieces(); garden = [(n, s) for n, s in G.pieces() if not n.startswith(("rim front", "floor tray, rim front"))]; box = {}; B = lambda s: box.setdefault(id(s), s.bounding_box(optimal=False)); hits, meant = itself(own), []; print("each pair of pipes against itself:", len(hits), "overlaps", flush=True)
     pipe = lambda n: n.startswith(("rooms", "garden", "coil")); group = lambda n: "rooms" if n.startswith("rooms") else "garden"
     pairs = [(a, z) for a in own for z in house + garden] + [(a, z) for i, a in enumerate(own) for z in own[i + 1:] if pipe(a[0]) != pipe(z[0]) or pipe(a[0]) and group(a[0]) != group(z[0])]
     todo = [((n, s), (m, t)) for (n, s), (m, t) in pairs if C.near(B(s), B(t))]; print(len(todo), "pairs near each other", flush=True)

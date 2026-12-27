@@ -67,7 +67,7 @@ Behind all of it stand both scald trips at 46 °C. They share nothing with the n
 
 - **Air:** the fans blow down from z 1,871; the boxes start at 1,936. The units blow forward from z 2,007 and draw from above: 120 at the sides stay free.
 - **Leaking gas:** it is heavier than air and falls into the trays, whose ends lie 70 beside the boxes. The boxes stand over no tray and hold back no gas. They were under the garden unit's tray before, beside its fans.
-- **Sparks:** 5 mA switches, KYR and handles may spark. So: boxes closed with a soft seal, no vent holes. The garden unit's pipe hole is 750 away, the rooms unit's 240 to its edge; its screwed joint sits on the far side of that hole. **Climate has to say yes to the 240 mm and to the cables, which cross the free 120 and pass over the trays along the wall,** and the smoke test runs with both boxes in place.
+- **Sparks:** 5 mA switches, KYR and handles may spark. So: boxes closed with a soft seal, no vent holes. The garden unit's pipe hole is 750 away, the rooms unit's 240 to its edge; its joint sits on the far side of that hole (pressed and permanent; a screwed one is forbidden indoors, [climate-draft12.md](climate-draft12.md), section 4). **Climate has to say yes to the 240 mm and to the cables, which cross the free 120 and pass over the trays along the wall,** and the smoke test runs with both boxes in place.
 - **Water:** no drain and no pipe joint above them.
 - **A fire in a box** sits over the door. The rear door is the way out from a hob fire: smoke alarm and breakers as before, and an electrician and a fire engineer have to agree.
 

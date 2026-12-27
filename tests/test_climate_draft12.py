@@ -36,7 +36,7 @@ def test_cord_round_the_sump():
 def test_bends():
     q = C.pipes()
     for w in ("rooms", "garden to coil", "garden from coil"): assert max(q[w]["bends"]) <= 90 and min(q[w]["gas"] + q[w]["liquid"]) >= 45
-    assert sum(q[w]["length"] for w in q if "garden" in w or w == "coil") + .4 > 3
+    assert sum(q[w]["length"] for w in q if "garden" in w or w == "coil") + .4 > 3 and q["coil"]["to_door"] > 50
     assert all(abs(C.CHANGE["bend"][k] - v) < 1 for k, v in C.BENDER.items()) and q["with bends of 100, rooms as drawn"] < 0
 
 

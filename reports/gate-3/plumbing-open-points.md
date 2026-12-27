@@ -14,7 +14,7 @@
 6. **Leak tapes: two dishes confirmed, one replaced by a tray under the whole water bay, two places added,** drip rings on the pipes.
 7. **CAD has places for every part named below. Two things block building:** the 25 L tank under the stairs stands where the mixer and its coil have to go (proposed: upright against the front wall); **and the heater's frost drains, 16 L of up to 65 °C, end above a closed floor. The heater stays empty until that hole is agreed.**
 
-**Weight: 1.8 kg more (ASSUMED), 0.1 less than this page's earlier state. On draft 12's 5,668 kg the likely sum becomes 5,669.8 of 5,670:** full. Climate's later 0.68 kg less, garden's 0.02 and wiring's 0.4 kg more bring it to 5,669.5. The entry steps need more to come out, see [Weight](#weight).
+**Weight: 1.8 kg more (ASSUMED), 0.1 less than this page's earlier state. On draft 12's 5,668 kg the likely sum becomes 5,669.8 of 5,670:** full. Climate's later 0.78 kg less, garden's 0.02 and wiring's 0.4 kg more bring it to 5,669.5. The entry steps need more to come out, see [Weight](#weight).
 
 Numbers in `water/plumbing/plumbing.yaml`; sums in `frost_grid.py`, `plumbing_points.py`, `empties.py`, `ceiling_fit.py`. x from the front wall, y from the sun wall, z over the lower floor, mm.
 
@@ -209,7 +209,7 @@ Tried against the 1,896 parts of [house draft 12](../gate-2/house-draft-v12.md) 
 | Empty conduit for a later shower loop goes | -0.15 |
 | **Together** (ASSUMED but the named) | **1.8** |
 
-**Against this page's earlier 1.89:** the mends add 0.41 and take out 0.39 (old vent 0.20, funnel, openings). The switches weigh 0.10 more than counted, and 0.20 goes because two of them stood in DEC-069 as well. Now 1.81. With climate's 0.68 less, garden's 0.02 and wiring's 0.4 of cables the likely sum is **5,669.5**. Strap-on boss, quick couplings and the pressure tank's strap have no line yet. The roof vent lies in the 7.2 m of vent pipe that `supports.py` holds already.
+**Against this page's earlier 1.89:** the mends add 0.41 and take out 0.39 (old vent 0.20, funnel, openings). The switches weigh 0.10 more than counted, and 0.20 goes because two of them stood in DEC-069 as well. Now 1.81. With climate's 0.78 less, garden's 0.02 and wiring's 0.4 of cables the likely sum is **5,669.5**. Strap-on boss, quick couplings and the pressure tank's strap have no line yet. The roof vent lies in the 7.2 m of vent pipe that `supports.py` holds already.
 
 Against main 0f908f56 this is plumbing's whole difference; every other piece is a change of place. In the middle of the estimates it adds the same.
 
