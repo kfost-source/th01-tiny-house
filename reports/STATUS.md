@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Warm trays round the uprights, refrigerant pipes, units' feet (2026-12-27)
+
+- **Both warm trays fit round shell's uprights,** ends set back, one tongue to the wall. [The page](gate-3/tray-fit.md) holds the final list for CAD's draft 12.
+- **Two mistakes of the older page mended:** its even rim spilled toward the rear door at 1° of lean; and its cable left cold spots. Now the notch runs first up to 3% of lean, and the wet floor holds to about -8 °C, -3 in strong wind (CALCULATED; -16 and -8 stood there). **The -5 °C of the units fails in strong wind.**
+- **A dead cable gives 3 to 7 hours.** SAF-22 stays unmet. **Nobody stays aboard at 3 °C or colder until the cold test has passed.**
+- **Refrigerant pipes get about 0.35 m shorter,** a way for both pairs fits. Open: number of bends, joints away from the rear door (SAF-25), side of the valves.
+- **The posts under the units have no way for their load as drawn.** Proposed: posts that pass through the arms; shell has to accept it before CAD draws. The top wall bolts move under the struts.
+- **The units' own feet at 3 g stay open:** 1.1 kN up or down and 0.7 sideways at one foot; the makers' public manuals say nothing about vehicles. List of what the data must show, and our own trial.
+- **Weight:** trays +0.25 kg, against the shared numbers about -0.1. **The old wall arms, about 4.5 kg, are probably still booked beside the uprights that replace them;** shared numbers decides. `params/th01.yaml` is unchanged. Two fresh readers; the last corrections are read by their author only. Still to be copied to Kurt's computer.
+
 ## Shell: raised outdoor units, garden post, roof leads (2026-12-27)
 
 - **The wall arms as drawn in draft 11 fail with the outdoor units 35 cm higher** (6.2 kN on a bolt, 2.6 allowed). Two light aluminium uprights with three bolts each hold: 0.84 kN, on the road at 3 g with a bolt open and in a storm of 45 m/s. 5.6 kg. [The page](gate-2/shell-rear-units.md).
@@ -26,7 +36,7 @@
 ## Meltwater of the outdoor units: third design, no hose (2026-12-26)
 
 - **Both outdoor units hang about 35 cm higher on the rear wall; two warm trays drain by themselves through the wall into the sink's drain and the rear dirty tank.** Provisional, on paper; by design no meltwater falls outdoors while the trays are warm. [The page](gate-3/meltwater.md) compares six ways.
-- **One dead cable brings the water back to 0.8 m from the rear door, after 5 to 21 hours;** its alarm comes within the hour. SAF-22 stays unmet.
+- **One dead cable brings the water back to 0.8 m from the rear door, after 3 to 7 hours (section above);** its alarm comes within the hour. SAF-22 stays unmet.
 - **Cold limit that follows: nobody stays aboard when 3 °C or colder is measured or forecast before morning, until the trays have passed a cold test.**
 - **For wiring:** two lines at 115 V, upper tray 102 W with the garden unit, lower tray 84 W whenever either unit runs; line 458 goes. **Found: the rear dirty tank has no warmer in the wiring sheets,** the frost sums take one for granted.
 - **Weight: 3.0 kg, likely sum about 5,668 of 5,670; the middle about 5,752, 82 over.** `params/th01.yaml` is unchanged. A second separate reader said no because of one point (the lower tray's power); its cure and nine smaller ones are worked in and read by their author only. Still to be copied to Kurt's computer.
