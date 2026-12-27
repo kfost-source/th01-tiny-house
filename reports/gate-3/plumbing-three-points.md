@@ -1,6 +1,6 @@
 # Three plumbing points: kitchen water, walls in the garden tanks, water from the air
 
-2026-12-26, version 3, floor plan 5, shared numbers revision 22. Design stage: CALCULATED on paper and tried in the 3D model of the house, trial with water still to come. Decision: [DEC-066](../../decisions/DEC-066.md). **Newer: [six open points](plumbing-open-points.md) (2026-12-27) counts before this page on frost, front valve box, leak tapes, drains and places; the frost figures here (0.9, -2.1, -0.6 °C) are replaced there.** Where it differs, this page counts before [plumbing in floor plan 5](../gate-2/plumbing-plan-5.md), [quick frost drain](../gate-2/quick-frost-drain.md) and [water off-grid](../gate-2/water-off-grid.md).
+2026-12-26, version 3, floor plan 5, shared numbers revision 22. Design stage: CALCULATED on paper and tried in the 3D model of the house, trial with water still to come. Decision: [DEC-066](../../decisions/DEC-066.md). **Newer: [open points](plumbing-open-points.md) (2026-12-27) counts before this page on frost, front valve box, leak tapes, drains and places; the frost figures here (0.9, -2.1, -0.6 °C) are replaced there.** Where it differs, this page counts before [plumbing in floor plan 5](../gate-2/plumbing-plan-5.md), [quick frost drain](../gate-2/quick-frost-drain.md) and [water off-grid](../gate-2/water-off-grid.md).
 
 **Result:**
 

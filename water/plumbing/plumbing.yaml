@@ -35,6 +35,7 @@ nodes:
   FT-101: {z: 0.40}
   UV-101: {z: 0.30}
   FS-102: {z: 0.42}       # flow switch, contact by wire: water runs behind XV-102 (2026-12-27)
+  AC-104: {z: 0.545, litres: 0.08}      # the same on the hot main, with PS-103: a hot tap calls the lamp too, and gives lukewarm water until both hot valves open
   AC-103: {z: 0.265, litres: 0.08}      # small vessel 0.16 L BEHIND the lamp, with PS-102 on the same tee: first water of every tap has passed the lit lamp, warming finds room, a drip calls the lamp seldom
   CW:     {z: 0.07}
   DV-102: {z: 0.04, drain: true}
@@ -121,6 +122,7 @@ pipes:
   - [UV-101, CW, c, h, 0.31]
   - [CW, DV-102, c, h, 0.20]
   - [AC-103, CW, c, h, 0.21]
+  - [AC-104, XV-106, m, t, 0.12]      # small vessel on the hot main, upright over the second hot valve
   - [CB, CF, c, h, 0.85]      # on the bath wall from the sun wall to the drop
   - [CN, DV-110, c, h, 0.06]
   - [CE, CF, c, h, 2.00]
@@ -206,7 +208,7 @@ used:                        # fixture: where the water leaves the fixture (cent
   - {id: D1, a: "Shower pan, dry trap", fixture: [430, 470], at: [430, 470], into: "front, grey", size: "1 1/2 in", m: 0.3}
   - {id: D2, thin: true, a: "Basin, dry trap", fixture: [1125, 685], at: [670, 870], into: "front, grey", size: "1 1/4 in", m: 1.0}
   - {id: D4, a: "Toilet, straight down", fixture: [300, 1227], at: [300, 1227], into: "front, toilet", size: "3 in", m: 0.3}
-  - {id: D3, thin: true, a: "Kitchen sink, dry trap standing upright under the waste, no U-bend", fixture: [4456, 1851], at: [4340, 1635], into: "rear, kitchen", size: "1 1/2 in", m: 0.6, way: [[4456, 1851, 717], [4456, 1851, 225], [4340, 1635, 175], [4340, 1635, -140]]}      # middle of the pipe; sink from cad/route/kitchen.yaml (gate2/parts-library)
+  - {id: D3, thin: true, a: "Kitchen sink, dry trap standing upright under the waste, no U-bend", fixture: [4456, 1851], at: [4340, 1635], into: "rear, kitchen", size: "1 1/2 in", m: 0.6, way: [[4456, 1851, 717], [4456, 1851, 250], [4340, 1635, 200], [4340, 1635, -140]]}      # middle of the pipe; sink from cad/route/kitchen.yaml (gate2/parts-library)
   - {id: D5, a: "Garden tray, hand valve kept shut (a dry trap alone does not hold back refrigerant), backwater valve; hole through the garden wall sealed gas-tight; clear of the dosing machine's wheels, feet and can. Leaves the sealed garden floor at floor height, passes under the drinking tank's leak tray (top of pipe 0.08, tray's underside 0.12), along the strip y 255 to 305 under the dosing machine; valve and trap ahead of its can", fixture: [3150, 600], at: [4192, 546], into: "rear, kitchen", size: "1 1/4 in", m: 1.7}
   - {id: D9, thin: true, a: "Capped funnel for the dosing machine's can (DEC-057, provisional): poured out by hand, only at pH 7 or more. Cap gas-tight, flush with the floor", fixture: [4352, 590], at: [4352, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.2}
   - {id: D8, thin: true, a: "PROPOSED: garden's feed tank under the stairs. Hand valve HV-106 with a switch, open drop of 40 mm into a funnel, backwater valve, dry trap, own hole in the floor", fixture: [440, 1667], at: [440, 1667], into: "front, grey", size: "1 1/4 in", m: 0.3}      # only if the front tank's level mark, readable without power, shows 25 L free; tank box x 10-470 (the third step's front stands at x 473 to 488), y 1650-2140, z 440-610 above the heater, layout d357b2d; the pipe goes down through the wool of the heater's box
@@ -235,7 +237,7 @@ rear_corner_outlet:          # about 5 L from the hole at 4,560/110. Fixed pipe 
   {pipe: [[4560, 110], [4560, -100], [4150, -100]], bore_mm: 40, fall: 0.05, hose_end: [3450, -900], gap_mm: 40, kg: 0.9}      # gap: the pipe ends in open air over the hose's funnel, so ice in the hose cannot block the drain. kg ASSUMED
 indoor_funnels:              # NEW 2026-12-26: frost water of the kitchen stays in the house and goes to the dirty tank under it. Open drop of 40 mm or more, so dirty water has no way back into a drinking pipe
   # rim: top of the funnel, z mm. Behind it a lying dry trap and a backwater valve in one line of 32 mm; it joins the fixture's drain BEHIND that fixture's own trap. A leak tape on each rim. line: middle of that pipe, for CAD to fit
-  kitchen: {valves: [DV-108, DV-109], places: {DV-108: [4392, 2065], DV-109: [4366, 2065]}, at: [4380, 2065], box: [4355, 4440, 2045, 2085], outlet_z: 375, rim_z: 310, joins: D3, line: [[4380, 2065, 265], [4300, 2040, 257], [4300, 1790, 230], [4398, 1743, 200]]}
+  kitchen: {valves: [DV-108, DV-109], places: {DV-108: [4392, 2065], DV-109: [4366, 2065]}, at: [4380, 2065], box: [4355, 4440, 2045, 2085], outlet_z: 375, rim_z: 310, joins: D3, line: [[4380, 2065, 265], [4300, 2040, 257], [4300, 1790, 230], [4398, 1743, 225]]}
 corner_drain:                # both front frost valves in the corner of front and sun wall, in a tight box over the shower tray (2026-12-26). CHANGED 2026-12-27, reports/gate-3/plumbing-open-points.md: closed against the gap behind the sheets, metal from the walls' corner to both valves, pipes cut across the corner; so that the valves are as cold as the coldest pipe (frost_grid.py)
   valves: [DV-110, DV-111]
   box: [43, 138, 43, 128, 130, 370]
@@ -259,6 +261,7 @@ corner_drain:                # both front frost valves in the corner of front an
 heater_bay:                  # places for the parts between heater and pipes, middle x, y; heights as in nodes. The corner of front and far wall stays free of pipes. PROPOSED 2026-12-27: the 25 L tank stands today on the only place these heights allow (x 10 to 470, z 440 to 610), so it moves up against the front wall
   tank_25_l: {box: [10, 223, 1650, 2140, 440, 735], was: [10, 470, 1650, 2140, 440, 610], litres: 28, owner: "garden and layout to agree"}
   parts_space: [235, 468, 1650, 2085, 385, 665]      # reached by lifting the third tread
+  vessel_AC_104: {at: [350, 1775], z: [545, 645], across: 77}      # upright inside the coil, over XV-106, port down so it runs empty; PS-103 on the same tee
   coil: {middle: [350, 1775], across: 225, turns: 11, z: [387, 583]}      # 7.2 m of 1/2 in pipe, falling all the way
   entry: {cold: [20, 1640, 395], hot: [20, 1640, 421], then: "through the stair wall in two holes of 25, 60 past it to x 235"}
   cold_and_hot: {check valve CV-101: [290, 2050], checks at the mixer CV-102: [330, 2050], garden valve XV-104: [440, 1920], second hot valve XV-106: [350, 1775]}      # XV-106 stands inside the coil
@@ -302,27 +305,37 @@ lighter:                     # kg that come OUT of the plumbing, 2026-12-26, aga
   - {what: "flush pump of 2.2 kg instead of 3.6", kg: 1.4, label: SOURCED, why: "Shurflo 2088-474-144, 4.9 lb by its sheet, on at 1.7, off at 3.1 bar, slower: the 8 L tank gives the flush, the pump refills it in about half a minute"}
   - {what: "capped parts for a later shower loop: second pan outlet and return pipe", kg: 0.45, label: ASSUMED, why: "fitting the loop later means opening the shower's wall; the empty conduit stays"}
 kg_open_points:              # kg that the points of 2026-12-27 add to the shared numbers of revision 27; ASSUMED but the vessel (maker's sheet) and the metal (CALCULATED)
-  {metal from the corner to both valves: 0.20, collar flange and rubber ring of the box: 0.15, thicker foam in the box: 0.05, tray in the water bay: 0.10, two more leak tapes with four drip rings and lip: 0.15, dry flap of the rooms unit: 0.05, vessel behind the lamp: 0.20, pressure switch flow switch and tee: 0.35, pipe: 0.07, grilles and rails of the linen strip go: -0.10}
+  {metal from the corner to both valves: 0.20, the same in water bay and sink cupboard: 0.29, second vessel switch and end switch for the hot side: 0.45, collar flange and rubber ring of the box: 0.15, thicker foam in the box: 0.05, tray in the water bay: 0.10, two more leak tapes with four drip rings and lip: 0.15, dry flap of the rooms unit: 0.05, vessel behind the lamp: 0.20, pressure switch flow switch and tee: 0.35, pipe: 0.07, grilles and rails of the linen strip go: -0.10}
 could_come_out:              # kg, none of it taken yet
   - {what: "spare air inlet VB-BH with its tee", kg: 0.15, why: "the sums can do without; kept until the board trial has shown the 0.30 m rule"}
   - {what: "5 L vessels in place of both 8 L ones", kg: 1.0, why: "5 L are enough by the sums (3.1 bar at the heater); no flow-through one of that size found that names its weight"}
   - {what: "flow switch FS-102", kg: 0.15, why: "then a slow tap pulses about once a minute"}
+rear_tank_relief:            # 2026-12-27: with every pipe shut a sink full of water would press on the lid of the full rear tank from z 717
+  top_z: 350                 # crest of the tank's vent, which is its overflow too: over the trays' notch (285) and the kitchen funnel's danger, far under the sink. Upside-down U in the water bay, then down and out through the floor beside the rooms unit's hole, a hole of 3 mm at its crest so that it stops by itself. Hole and way: PROPOSED, with CAD and frame
+  bore_mm: 25
+frost_metal:                 # aluminium 2 mm, 70 high, clamped round the valves' bodies
+  water_bay: "z 40 to 110: from the outer corner along the sun wall to x 4,540 and out to DV-102; along the rear wall to y 170, out to DV-104 at y 145 and DV-106 at y 165"
+  sink_cupboard: "z 385 to 455: on the far wall x 4,337 to 4,407 behind both drops, out to DV-108 and DV-109"
 behind_house_valve:          # 2026-12-27, for the wiring of DEC-069 (lines 905 to 919). XV-102 STAYS AHEAD of the lamp: there its drain, its air inlet and its short dead end are solved. The vessel behind the lamp gives the first water of each tap, so the metres before the lamp stand still in the second before it is lit
-  PS-102: {at: "tee of AC-103", kind: "pressure switch with a dry changeover contact for milliamps, touching drinking water only through listed parts", shuts_falling_bar: 0.9, opens_rising_bar: 1.2, spread_bar: 0.1, example: "SUCO 0340-45703-1-003, 0.3 to 1.5 bar, G 1/4, IP67; its own gap between shutting and opening and its drinking water listing still to be found"}
+  PS-102: {at: "tee of AC-103", kind: "pressure switch with a dry changeover contact for milliamps, touching drinking water only through listed parts", shuts_falling_bar: 1.2, opens_rising_bar: 1.5, spread_bar: 0.1, example: "SUCO 0340-45703-1-003, 0.3 to 1.5 bar, G 1/4, IP67, 1.5 is the end of its range; its own gap between shutting and opening and its drinking water listing still to be found"}
+  PS-103: {at: "tee of AC-104 on the hot main, behind XV-106", kind: "the same switch, same settings", why: "a cooled mixer holds its cold port shut, so a hot tap may never lower the cold side; this one calls the lamp"}
+  hot_valves: "XV-105 and XV-106 (lines 907, 908) get power only while water is wanted, the lamp is lit AND PS-102 reads its upper pressure: cold water stands at the mixer before hot water comes. They let go 5 s before XV-102. Every other condition of theirs stays. PS-101 stands ahead of XV-102 and cannot see the mixer's cold side"
+  ZS-102: "end switch 'shut' on XV-102. The lamp is lit whenever 'shut' is missing, by wire, ALSO while the water chain is latched: a valve stuck open then passes its water by a lit lamp"
   FS-102: {between: [VB-102, FT-101], kind: "piston with reed contact, flow downward", shuts_l_min: 0.57, spread: 0.2, example: "Gems FS-380, setting 0.15 gal/min, 0.4 A at most; the setting is told for flow upward, so it is set again on the bench"}
-  AC-103: {litres: 0.16, gas_bar: 0.8, kg: 0.204, across: 77, high: 95, example: "Altecnic PV016E, G 1/2, stainless, 15 bar, 100 °C, comes with 3.5 bar of gas; drinking water listing still to be found"}
-  pump_bar: [1.4, 2.7]       # starts, stops; frost valves allow 2.8
-  AC-101: {gas_bar: 1.2}     # 0.2 under the pump's start, set with the pipes empty, once a year
-  stuck_open: "FT-101 counts more than 0.2 L while XV-102 has no power: alarm, shut XV-101 and pump by the chain. Asked of controls and wiring"
+  AC-103: {litres: 0.16, gas_bar: 0.3, kg: 0.204, across: 77, high: 95, example: "Altecnic PV016E, G 1/2, stainless, 15 bar, 100 °C, comes with 3.5 bar of gas; drinking water listing still to be found"}
+  AC-104: {litres: 0.16, gas_bar: 0.3, kg: 0.204, example: "as AC-103"}
+  pump_bar: [1.7, 2.7]       # starts, stops, each within 0.1 (1.4 until the reader of 2026-12-27); frost valves allow 2.8
+  AC-101: {gas_bar: 1.5}     # 0.2 under the pump's start, set with the pipes empty, once a year
+  stuck_open: "ZS-102 missing, or FT-101 counts more than 0.05 L, while XV-102 has no power: lamp ON, XV-101 and pump off, message 'use the canister', until AC-101 is empty and a person has looked. Asked of controls and wiring"
 leak_drip: "a rubber ring round each pipe 60 mm over the elbow at the foot of the bath cover, cut slanting, low side toward y 899: water that runs down the pipe drops into the dish there. Water that starts farther along the bath pipes runs to the valves' box or drops to the tape in the front corner"
 places:                      # for CAD, 2026-12-27: middle of each part, mm; heights as in nodes. ASSUMED sizes where no product is chosen. body: outline x0, x1, y0, y1, z0, z1
   water_bay:
     SJ: [4500, 180, 85]
     P-101: {port: [4475, 168, 220], body: [4425, 4525, 118, 216, 220, 440]}
     PO: [4475, 140, 200]
-    DV-106: [4600, 150, 40]
-    DV-104: [4560, 170, 40]
-    DV-102: [4520, 110, 40]
+    DV-106: [4560, 170, 40]
+    DV-104: [4600, 150, 40]
+    DV-102: [4540, 90, 40]
     AC-101: {port: [4547, 113, 530], body: [4444, 4650, 10, 216, 560, 895], strap_z: [650, 800], strap_to: "two inserts in the sun wall, x 4,440 and 4,654, at each height"}
     F-101: {port: [4590, 150, 420], body: [4531, 4649, 95, 213, 120, 455]}
     VB-104: [4590, 45, 450]
@@ -335,10 +348,10 @@ places:                      # for CAD, 2026-12-27: middle of each part, mm; hei
     AC-103: {port: [4457, 45, 265], body: [4419, 4496, 7, 84, 265, 360], line: [[4530, 45, 200], [4530, 45, 145], [4457, 45, 112], [4400, 20, 70]]}      # line: from the lamp past the tee of vessel and pressure switch to the foot of the riser
   tray_in_the_water_bay: [4380, 4634, 3, 218, 2.2, 20]      # replaces the small dish: one tray under all parts, collars 20 high round both holes; the tape lies along it
   sink_cupboard_floor: "a lip of 10 mm all round and round the drain's hole, front feet 3 mm higher, a tape along its rear edge: it holds about 1.5 L, so the 0.3 L that a stopped unit still drips stays there. The dish at the wall under the two drops stays [4340, 4418, 2102, 2142, 2.2, 20]"
-  sink_cupboard_air: "two openings of 100 cm2, plinth and under the worktop, so that room air climbs along the wall: packed and tight, the cupboard drains and sounds the frost alarm in a warm room"
+  sink_cupboard_air: "two openings of 100 cm2, plinth and under the worktop, AND a rail that keeps goods 60 mm off the rear of the cupboard, so that room air climbs along the wall. REQUIRED: packed and tight, the cupboard drains and sounds the frost alarm in a warm room"
   foot_of_the_bath_cover: [1124, 1178, 858, 904, 0.2, 18]
-  front_corner_tape: [3, 38, 44, 150, 2.2, 20]
-  tray_tee_on_D3: [4340, 1635, 110]      # branch z 87 to 133 as in house draft 12; the sink drain's bend rises by 45, so it sits on straight pipe
+  front_corner_tape: [[3, 38, 44, 150, 2.2, 5], [3, 870, 3, 38, 2.2, 5]]      # bare tape without a rim, in both gaps behind the shower's sheets
+  tray_tee_on_D3: [4340, 1635, 110]      # branch z 87 to 133 as in house draft 12; the sink drain's bend rises by 70, so 74 mm of straight pipe stand over the cupboard's floor for a strap-on boss
   shower: {CS: [20, 420, 320], HS: [20, 460, 365], HV-1: [20, 440, 1100], SH-1: [20, 440, 2050]}
   basin: {cold: [[1165, 884, 355], [1155, 850, 420], [1130, 800, 650], [1130, 800, 1000]], hot: [[1147, 873, 390], [1132, 850, 450], [1106, 800, 650], [1106, 800, 1000]]}
   kitchen_tap: {cold: [[4378, 2123, 470], [4378, 2123, 640], [4378, 2082, 640], [4440, 2082, 640]], hot: [[4354, 2123, 470], [4354, 2123, 640], [4354, 2056, 640], [4440, 2056, 640]]}      # over the rail at the wall (z 520 to 610), clear of the garden unit's hose
@@ -377,7 +390,7 @@ guards:                      # wired, without software, each with its own relay;
   - {id: XV-107, on: "city water inlet, outside, ahead of the air gap into the drinking tank", does: "Shut without current. Held open only while leak tapes and tank floats are dry; NOT on 'tank low', or an empty tank could not be filled (climate, gate2/cold-nights 73e3597, provisional). The pipe before it stays under pressure, so it is outdoors only"}
   - {id: chain, on: "P-101, XV-101, XV-102", does: "Power for all three through one chain of closed contacts (leak tapes, floats, low pressure, frost), reset by hand. A cut tape counts as wet"}
   - {id: LS-105, on: "leak tray of the drinking tank, one sensor at each end", does: "Wet: XV-101 and pump off, alarm"}
-  - {id: TS-107, on: "water bay, heater bay, the kitchen pipes in the sink cupboard at the outer wall, and the box of the front corner's drains (x 60, y 60, z 340)", does: "Any of four sensors at 5 °C, before the frost valves open at 3 °C: heater, pump and XV-101 off and stay off until a person resets them with all drain knobs shut; alarm"}
+  - {id: TS-107, on: "water bay, heater bay, the kitchen pipes in the sink cupboard at the outer wall, and the box of the front corner's drains (x 60, y 60, z 240)", does: "Any of four sensors at 5 °C, before the frost valves open at 3 °C: heater, pump and XV-101 off and stay off until a person resets them with all drain knobs shut; alarm"}
   - {id: TS-108, on: "heater", does: "Two probes, one at the lowest water under the element and one at the top; the colder one counts. Under 55 °C for 2 h: hot valves shut, by wire. They open only when BOTH have read 60 °C or more for 60 min without a break (SAF-12). A lost probe counts as cold. Own cut-out at 80 °C, reset by hand"}
 loop_shower:                 # left out of the first version (coordinator, 2026-12-25, provisional); parts from water/parts.yaml on gate1/dark-days
   parts_kg: {"screen and pump": 2.5, "fine filter": 2.0, "two UV lamps": 0.6, "loop heater": 2.5, "dump valve, sensors, pipes": 2.0}

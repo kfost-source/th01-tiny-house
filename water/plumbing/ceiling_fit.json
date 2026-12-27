@@ -1,6 +1,6 @@
 {
  "parts": 1896,
- "new": 108,
+ "new": 110,
  "meant": [
   [
    "cold 1 water bay",
@@ -15,7 +15,7 @@
   [
    "trap line kitchen 3",
    "INT-KIT-4013 Drain pipe of the sink with upright dry trap, to the hole",
-   4361
+   4374
   ],
   [
    "treatment P-101",
@@ -258,6 +258,11 @@
    "funnel kitchen",
    "trap line kitchen 1",
    9259
+  ],
+  [
+   "stairs coil",
+   "heater bay vessel",
+   176952
   ]
  ],
  "overlaps": []

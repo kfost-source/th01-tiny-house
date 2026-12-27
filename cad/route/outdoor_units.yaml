@@ -41,7 +41,7 @@ boot: {side: 55, z: [325, 885], pipe: [32, 25], to: 298, sleeve: {d: 36, pipe_to
 wall_pipe: {way: [[4833.7, 1851, 250], [4676, 1851, 245], [4612, 1851, 242], [4612, 1672, 236], [4425, 1672, 229], [4425, 1645, 150], [4362, 1636, 112]], d: 32, bore: 25, bend: 18, ring: [38, 4], sleeve: 74.8, cap: 10}      # reports/gate-3/meltwater.md; bend, ring and cap chosen
 dry_trap: {d: 50, x: 4612, y: [1828, 1704]}
 backwater: {d: 50, y: 1672, x: [4590, 4520]}
-tee: {at: [4340, 1635], sink: [4456, 1851, 225, 175, 50], z: [87, 133], d: 56, drain: 48}      # round the sink's drain pipe D3 as kitchen.py draws it: sink: middle of the sink, heights and radius of its bend. The bend ends at z 135 since plumbing raised it by 45 (2026-12-27), so the branch sits on straight pipe; the page has 50, 56 leaves 4 of wall
+tee: {at: [4340, 1635], sink: [4456, 1851, 250, 200, 50], z: [87, 133], d: 56, drain: 48}      # round the sink's drain pipe D3 as kitchen.py draws it: sink: middle of the sink, heights and radius of its bend. The bend ends at z 159 since plumbing raised it by 70 (2026-12-27), so the branch sits on straight pipe; the page has 50, 56 leaves 4 of wall
 end_board: {hole: 40, at: [1851, 243.9]}      # in the sink cupboard's end board, y and z
 pipes:               # refrigerant, trays section 4: middle of each pair; both ends for the valves led level, chosen
   sizes: {gas: 9.52, liquid: 6.35, wall: 0.8, wrap: 9, apart: 14, bend: 30}      # bend chosen: the maker's 100 has no room at hole and door, see the draft's page

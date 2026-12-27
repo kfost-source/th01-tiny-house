@@ -137,10 +137,11 @@ def test_the_trays_branch_sits_on_straight_pipe_of_the_sinks_drain():
     l = D["indoor_funnels"]["kitchen"]["line"]; assert all(p[2] > q[2] for p, q in zip(l, l[1:])); e = l[-1]; s = (e[0] - a[0]) / (b[0] - a[0]); assert abs(a[1] + s * (b[1] - a[1]) - e[1]) < 2 and abs(a[2] + s * (b[2] - a[2]) - e[2]) < 2
 def test_front_frost_valves_open_before_their_pipes_freeze():
     import frost_grid as X; r = X.main()["cases"]; old = r.pop("as drawn in house draft 11"); assert old["front"]["-37 C outdoors"]["coldest_pipe_c"] < -3      # the sum finds the fault it was made for
-    for n, o in r.items():
-        for g, x in o.items(): assert all(v["coldest_pipe_c"] > .5 for k, v in x.items() if "outdoors" in k), (n, g)
-        f = o["front"]; assert all(f[k]["coldest_pipe_c"] >= 1.6 and f[k]["other_places_may_be_colder_than_the_bath_by_k"] >= 2.4 for k in f if "outdoors" in k), n
-    f = r["as designed, linen cabinet packed, strip covered"]["front"]; assert f["-37 C outdoors"]["room_when_it_opens_on_time_c"] < 16 and f["shares"]["sensor"] >= max(f["shares"][v] for v in ("DV-110", "DV-111")) - .003      # the alarm feels what the valves feel
+    low = lambda o: min(v["coldest_pipe_c"] for x in o.values() for k, v in x.items() if "outdoors" in k); two = {n: low(r.pop(n)) for n in X.FAULTS_IN_PAIRS}; assert min(two.values()) == pytest.approx(-.4, abs=.05)      # two things wrong at once: told on the page
+    for n, o in r.items(): f = o["front"]; assert set(o) == {"front", "kitchen, cold", "kitchen, hot", "water bay, pump", "water bay, suction", "water bay, cold"} and low(o) >= .8 and all(f[k]["other_places_may_be_colder_than_the_bath_by_k"] >= 2.4 for k in f if "outdoors" in k), n
+    n = "as designed, all packed, openings covered"; assert low(r[n]) >= 1.5; k = r["openings of the sink cupboard free"]["kitchen, cold"]["-20 C outdoors"]; assert k["room_at_the_alarm_c"] <= 12 < 20 < r[n]["kitchen, cold"]["-20 C outdoors"]["room_at_the_alarm_c"]      # why the openings are required
+    assert X.kitchen(plate=0, packed=True, body=X.WOOD)["kitchen, cold"][0]["cold drop"] > .39      # the 60 mm of air behind the goods count as 60, not as a whole cupboard
+    f = r[n]["front"]; assert f["-37 C outdoors"]["room_when_it_opens_on_time_c"] < 16 and f["shares"]["sensor"] >= max(f["shares"][v] for v in ("DV-110", "DV-111")) - .003      # the alarm feels what the valves feel
 def test_the_heat_sum_by_hand():
     import numpy as np, frost_grid as X; c = X.Cut(1000, 1000); c.sx[:] = c.sy[:] = 0; f = c.solve(); assert f((800, -5)) == pytest.approx(.30 * .13 + .30 * .0025 / (.135 / (1 / .30 - .17)), rel=.02)      # a bare wall far from the corner: U times the inner film
     assert X.room_when(3, .25, -37) == pytest.approx((3 + .25 * 37) / .75) and X.place(X.room_when(2, .2, -37), .2, -37) == pytest.approx(2)
@@ -152,9 +153,12 @@ def test_the_front_box_and_its_ways():
     (x, y, _), (u, w, _) = (K["ways"][v][-1] for v in K["valves"]); assert abs(x - u) >= 34 and K["plate_z"][1] < N["CN"]["z"] * 1000 - 10
     y = json.loads(json.dumps(__import__("yaml").safe_load((ROOT / "cad/route/ceiling_water.yaml").read_text(encoding="utf-8"))["corner_box"])); assert y["ways"] == K["ways"] and y["sensor"] == K["sensor"]
 def test_pressure_behind_the_house_valve():
-    import open_points as X; r = X.main(); h = r["behind_the_house_valve"]; assert h["switch_order_ok"] and h["warmed_from_10_to_30_c_bar"] < 3.6 and h["cooled_from_20_to_10_c_bar"] > D["behind_house_valve"]["PS-102"]["opens_rising_bar"] and h["first_water_ml"][0] >= 30 and h["heater_from_8_to_65_c_bar"] < 3.6
-    assert r["clash"] == [] and r["rear_tank"]["lid_mpa"] < 20 / 1.5 and 1 < min(r["rear_tank"]["days"].values()) and X.pressure(1.0, 0, 0, .5) == pytest.approx(X.ATM) and r["weight"]["likely_sum_before_kg"] + r["weight"]["added_kg"] < r["weight"]["limit_kg"]
+    import open_points as X; r = X.main(); h = r["behind_the_house_valve"]; at = D["behind_house_valve"]["PS-102"]; assert h["switch_order_ok"] and h["warmed_from_10_to_30_c_bar"] < 3.6 and min(h["cooled_from_20_to_10_c_bar"], h["hot_main_cooled_from_43_to_20_c_bar"]) > at["shuts_falling_bar"] + at["spread_bar"] and h["water_after_the_call_ml"][0] >= 60 and h["lasts_s_after_the_call"][0] >= 1.2 and h["heater_from_8_to_65_c_bar"] < 3.6
+    assert r["clash"] == [] and r["rear_tank"]["water_to_z"]["crest of the new vent"]["lid_mpa"] < 20 / 1.5 < 20 < r["rear_tank"]["water_to_z"]["sink's waste, without that vent"]["lid_mpa"] and 1 < min(r["rear_tank"]["days"].values()) and X.pressure(1.0, 0, 0, .5) == pytest.approx(X.ATM) and r["weight"]["likely_sum_before_kg"] + r["weight"]["added_kg"] < r["weight"]["limit_kg"]
     assert D["nodes"]["XV-102"]["z"] > D["nodes"]["UV-101"]["z"] > D["nodes"]["CW"]["z"] and D["caught_water"]["own_hole"]["trap"]["z"][1] <= D["caught_water"]["own_hole"]["rim_z"] - 35 and D["caught_water"]["hoses"]["rooms unit"][-1][2] - 7 - D["caught_water"]["own_hole"]["rim_z"] >= 40
+def test_hot_water_waits_for_cold_water():
+    import open_points as X; a, b = X.hot_without_cold(), X.hot_without_cold(False); assert a == ["PS-102 stuck on 'cold water there', no water ahead of XV-102"] and "none, lamp still dark" in b      # the one left is cold water lost with the new guard dead: the two trips stand behind it, scald.py
+    assert X.lasts(.16, .8, .9) < .2 < X.lasts(.16, .3, 1.1)      # the first setting was empty before the lamp was lit
 def test_places_for_cad_agree_with_the_pipe_list():
     N, W = D["nodes"], D["places"]; B = W["water_bay"]
     for n, p in B.items(): assert (p["port"] if isinstance(p, dict) else p)[2] == pytest.approx(N[n]["z"] * 1000, abs=1), n

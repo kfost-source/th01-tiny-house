@@ -43,7 +43,7 @@ def new():
     o += [(f"stairs {n}", block(*b["heater bay"][n])) for n in ("tank 25 L", "coil", "mixer group")] + [("collar sun wall sheet", block(118, 138, .1, 39, 130, 370)), ("collar front wall sheet", block(.1, 39, 108, 128, 130, 370))]
     for n in ("basin", "kitchen_tap"): o += [(f"tap pipe {n} {k} {i + 1}", rod(p, q, 6.35)) for k, w in P[n].items() for i, (p, q) in enumerate(zip(w, w[1:]))]
     o += [(f"treatment pipe {i + 1}", rod(p, q, 7.95)) for i, (p, q) in enumerate(zip(P["water_bay"]["AC-103"]["line"], P["water_bay"]["AC-103"]["line"][1:]))]
-    x0, x1, y0, y1, z0, z1 = P["tray_in_the_water_bay"]; o.append(("treatment tray", block(x0, x1, y0, y1, z0, z0 + 1))); x0, x1, y0, y1, z0, z1 = P["front_corner_tape"]; o.append(("tape front corner", block(x0, x1, y0, y1, z0, z1)))
+    x0, x1, y0, y1, z0, z1 = P["tray_in_the_water_bay"]; o.append(("treatment tray", block(x0, x1, y0, y1, z0, z0 + 1))); o += [(f"tape front corner {i + 1}", block(*b)) for i, b in enumerate(P["front_corner_tape"])]; k = H["vessel_AC_104"]; o.append(("heater bay vessel", Pos(*k["at"], k["z"][0]) * Cylinder(k["across"] / 2, k["z"][1] - k["z"][0], align=(Align.CENTER, Align.CENTER, Align.MIN))))
     return o
 
 

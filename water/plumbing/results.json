@@ -52,7 +52,7 @@
    "minutes": 4.2
   },
   "hot": {
-   "litres": 0.91,
+   "litres": 1.0,
    "pushed_out_by_vessel": 0,
    "top_m": 2.355,
    "bottom_m": 0.45,
@@ -63,7 +63,7 @@
     "VB-HT",
     "VB-HX"
    ],
-   "metres": 14.69,
+   "metres": 14.81,
    "minutes": 0.1
   },
   "kitchen tail": {
@@ -169,9 +169,9 @@
  "pipe_m": {
   "q": 2.2,
   "h": 26.0,
-  "t": 21.8
+  "t": 21.9
  },
- "pipe_kg": 4.08,
+ "pipe_kg": 4.09,
  "used_tanks_l": {
   "front, toilet": 33,
   "front, grey": 89,

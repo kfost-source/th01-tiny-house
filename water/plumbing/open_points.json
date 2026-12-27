@@ -1,25 +1,74 @@
 {
  "behind_the_house_valve": {
-  "first_water_ml": [
-   31,
-   74
+  "water_before_the_call_ml": [
+   17,
+   38
   ],
-  "lasts_s_at_6_l_min": [
-   0.3,
-   0.7
+  "water_after_the_call_ml": [
+   61,
+   65
+  ],
+  "lasts_s_after_the_call": [
+   1.2,
+   1.2
   ],
   "drip_of_1_ml_a_minute_calls_every_min": [
-   31,
-   74
+   17,
+   38
   ],
-  "warmed_from_10_to_30_c_bar": 3.2,
-  "cooled_from_20_to_10_c_bar": 1.34,
+  "warmed_from_10_to_30_c_bar": 3.4,
+  "cooled_from_20_to_10_c_bar": 1.59,
+  "hot_main_cooled_from_43_to_20_c_bar": 1.47,
   "relief_opens_bar": 4.0,
   "heater_from_8_to_65_c_bar": 3.1,
   "switch_order_ok": true,
   "night_from_the_tank_l": [
-   0.7,
-   3.2
+   0.6,
+   2.6
+  ]
+ },
+ "hot_without_cold": {
+  "hot valves wait for the cold side": [
+   "PS-102 stuck on 'cold water there', no water ahead of XV-102"
+  ],
+  "as wired today": [
+   "none, lamp still dark",
+   "none, no water ahead of XV-102, lamp still dark",
+   "none, no water ahead of XV-102",
+   "PS-102 stuck on 'cold water there', lamp still dark",
+   "PS-102 stuck on 'cold water there', no water ahead of XV-102, lamp still dark",
+   "PS-102 stuck on 'cold water there', no water ahead of XV-102",
+   "PS-102 stuck on 'wanted', lamp still dark",
+   "PS-102 stuck on 'wanted', no water ahead of XV-102, lamp still dark",
+   "PS-102 stuck on 'wanted', no water ahead of XV-102",
+   "PS-103 stuck on 'wanted', lamp still dark",
+   "PS-103 stuck on 'wanted', no water ahead of XV-102, lamp still dark",
+   "PS-103 stuck on 'wanted', no water ahead of XV-102",
+   "PS-103 dead, lamp still dark",
+   "PS-103 dead",
+   "PS-103 dead, no water ahead of XV-102, lamp still dark",
+   "PS-103 dead, no water ahead of XV-102",
+   "XV-102 stuck shut, lamp still dark",
+   "XV-102 stuck shut",
+   "XV-102 stuck shut, no water ahead of XV-102, lamp still dark",
+   "XV-102 stuck shut, no water ahead of XV-102",
+   "XV-102 stuck open, no water ahead of XV-102, lamp still dark",
+   "XV-102 stuck open, no water ahead of XV-102",
+   "lamp dead, lamp still dark",
+   "lamp dead",
+   "lamp dead, no water ahead of XV-102, lamp still dark",
+   "lamp dead, no water ahead of XV-102",
+   "light sensor stuck on 'lit', no water ahead of XV-102, lamp still dark",
+   "light sensor stuck on 'lit', no water ahead of XV-102",
+   "relay 'wanted' stuck in, lamp still dark",
+   "relay 'wanted' stuck in, no water ahead of XV-102, lamp still dark",
+   "relay 'wanted' stuck in, no water ahead of XV-102",
+   "XV-105 stuck open, lamp still dark",
+   "XV-105 stuck open, no water ahead of XV-102, lamp still dark",
+   "XV-105 stuck open, no water ahead of XV-102",
+   "XV-106 stuck open, lamp still dark",
+   "XV-106 stuck open, no water ahead of XV-102, lamp still dark",
+   "XV-106 stuck open, no water ahead of XV-102"
   ]
  },
  "rear_tank": {
@@ -39,17 +88,34 @@
    "Atlanta, frost: trays at their most and the garden unit dries alone": 1.3
   },
   "room_over_the_stop_l": 7.0,
-  "hours_of_meltwater_over_the_stop": 10.0,
-  "water_can_stand_to_z_mm": 285.0,
-  "push_on_the_capped_funnel_n": 3.9,
+  "hours_to_full_after_the_stop": {
+   "trays alone": 10.0,
+   "trays and sink": 4.4
+  },
   "widest_cell_mm": 280,
-  "lid_mpa": 10.2,
+  "water_to_z": {
+   "trays' notch": {
+    "z_mm": 285,
+    "lid_mpa": 10.2,
+    "push_on_the_capped_funnel_n": 3.9
+   },
+   "crest of the new vent": {
+    "z_mm": 350,
+    "lid_mpa": 11.8,
+    "push_on_the_capped_funnel_n": 4.8
+   },
+   "sink's waste, without that vent": {
+    "z_mm": 717,
+    "lid_mpa": 20.6,
+    "push_on_the_capped_funnel_n": 9.7
+   }
+  },
   "meltwater_warmed_from_1_to_5_c_w": 2.9,
   "one_mat_holds_5_c_down_to_c": -27
  },
  "clash": [],
  "weight": {
-  "added_kg": 1.22,
+  "added_kg": 1.96,
   "likely_sum_before_kg": 5666,
   "limit_kg": 5670,
   "could_come_out_kg": 1.3

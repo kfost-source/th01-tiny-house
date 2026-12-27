@@ -4,9 +4,9 @@
   "pump": 2.37,
   "cold": 2.17,
   "coil": 0.95,
-  "hot": 0.91
+  "hot": 1.0
  },
- "pipes_kept_full_kg": 6.9,
+ "pipes_kept_full_kg": 7.0,
  "peroxide_3_percent_l": 1.65,
  "oxygen_l_per_l": 0.106,
  "oxygen_in_the_heater_l": 1.6,

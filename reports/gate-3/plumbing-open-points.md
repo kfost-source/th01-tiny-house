@@ -1,17 +1,18 @@
-# Plumbing: six open points
+# Plumbing: open points
 
 2026-12-27, floor plan 5, shared numbers revision 27. Design stage: CALCULATED on paper, tried against the 3D model; trials with water and frost come next. It follows [DEC-066](../../decisions/DEC-066.md) and counts before [three plumbing points](plumbing-three-points.md) where the two differ.
 
 **Result:**
 
-1. **Frost: on paper every pipe that the front, kitchen and water bay valves empty is still at 1.0 °C or more when they open, at -37 °C outdoors, with the linen cabinet packed and both openings of its strip covered.** The new heat sum also shows that the older page was too kind: **as drawn until now the lowest bend, in the very corner, would have been at -3.4 °C.** Three changes cure it: pipes cut across the corner, metal from the corner to both valves, thicker foam. **SAF-22 stays unmet** until a trial in real cold.
-2. **The front valve box is closed against the gap behind the shower's sheets,** has a hood that comes off by hand and a rubber ring, and its floor leads leaks into the shower.
-3. **The rooms unit's drain gets a dry flap indoors** and keeps its own way outdoors, so that a full dirty tank still leaves one unit cooling (SAF-21). The trays' tee, the capped floor funnel and the tank's room are checked: **in frost the rear tank lasts 1.3 to 1.6 days.**
-4. **The house valve stays ahead of the water lamp. A vessel of 0.16 L behind the lamp** gives the first water of each tap; pressure switch and flow switch have places and settings.
-5. **Leak tapes: two dishes confirmed, one replaced by a tray under the whole water bay, two tapes added,** drip rings on the pipes.
-6. **CAD has places for every part named below. One clash found: the 25 L tank under the stairs stands where the mixer and its coil have to go.** Proposed: the tank stands upright against the front wall.
+1. **Frost: on paper every pipe that the front, kitchen and water bay valves empty is still at 1.5 °C or more when they open 1 °C late at -37 °C outdoors, with everything packed and every opening covered.** With one thing wrong it is 0.8 °C or more; **with two at once it can be -0.4 °C.** Draft 11 as drawn would have reached -3.4 °C in the very corner. The cure: metal from the walls to all seven valves, pipes cut across the corner, three valves moved. **SAF-22 stays unmet** until a trial in real cold.
+2. **Scald, found by the reader of this page: hot water must wait for cold.** The house valve rests shut between draws, the hot valves stand open. So each hot tap would run about 1.3 s on hot water alone, with the two trips as the only guard. **New: both hot valves open only when a pressure switch on the cold side says "there". Until that is wired and tried, hot water stays forbidden** (SAF-18).
+3. **The front valve box is closed against the gap behind the shower's sheets,** has a hood that comes off by hand and a rubber ring, and its floor leads leaks into the shower.
+4. **The rooms unit's drain gets a dry flap indoors** and keeps its own way outdoors, so that a full dirty tank still leaves one unit cooling (SAF-21). **In frost the rear tank lasts 1.3 to 1.6 days.** Its vent has to end at z 350 and serve as overflow, or a pot poured away could break the full tank's lid.
+5. **The house valve stays ahead of the water lamp.** Two vessels of 0.16 L give the first water of cold and hot taps; switches have places and settings.
+6. **Leak tapes: two dishes confirmed, one replaced by a tray under the whole water bay, two places added,** drip rings on the pipes.
+7. **CAD has places for every part named below. Two things block building:** the 25 L tank under the stairs stands where the mixer and its coil have to go (proposed: upright against the front wall); **and the heater's frost drains, 16 L of up to 65 °C, end above a closed floor. The heater stays empty until that hole is agreed.**
 
-**Weight: 1.2 kg more (ASSUMED). The likely sum becomes 5,667 kg of 5,670;** the middle of the estimates rises as much, to about 5,754, 84 over.
+**Weight: 2.0 kg more (ASSUMED). The likely sum becomes 5,668 kg of 5,670;** the middle of the estimates rises as much, to about 5,755, 85 over.
 
 Numbers in `water/plumbing/plumbing.yaml`; sums in `frost_grid.py`, `open_points.py`, `empties.py`, `ceiling_fit.py`. x from the front wall, y from the sun wall, z over the lower floor, mm.
 
@@ -19,40 +20,52 @@ Numbers in `water/plumbing/plumbing.yaml`; sums in `frost_grid.py`, `open_points
 
 `frost_grid.py` cuts the house level and lets heat flow through walls, foam, sheets and gaps on a grid of 5 mm. Each place gets a share: 0 is as warm as the room, 1 as cold as outdoors. A valve protects a pipe as long as its own share is about as large as the pipe's.
 
-| Share, linen cabinet packed, strip covered | Draft 11 | **Now** |
+| Share, everything packed, openings covered | Pipe | **Its valve** |
 | --- | --- | --- |
-| **Lowest bend of both pipes** | 0.287, in the corner at 20/20 | **0.244, at 70/70** |
-| Pipe behind the packed linen cabinet | 0.213 | 0.213 |
-| Linen cabinet's strip | 0.087 to 0.109 | the same |
+| Front, as drawn in draft 11: lowest bend in the corner at 20/20 | 0.287 | 0.172, 0.178 |
+| **Front, now:** lowest bend at 70/70 | **0.244** | **0.242, 0.244** |
+| Behind the packed linen cabinet; its strip | 0.213; 0.087 to 0.109 | the same |
 | Heater bay, places for the pipes | 0.086 to 0.152 | the same; its cold corner (0.251) stays free of pipes |
-| **Frost valves DV-110, DV-111** | 0.172, 0.178 | **0.242, 0.244** |
+| **Kitchen,** cold drop; hot drop | 0.396; 0.381 | 0.396; 0.395 |
+| **Water bay,** house valve and pressure tank | 0.130 | 0.120 (DV-104) |
+| Water bay, behind the house valve; suction | 0.128; 0.094 | 0.122 (DV-102); 0.114 (DV-106) |
 
 Coldest pipe when the valve opens, 1 °C late (at 2 °C instead of 3):
 
-| | -10 °C outdoors | -20 °C | -37 °C |
+| °C, at outdoors | Front | Kitchen | Water bay |
 | --- | --- | --- | --- |
-| Draft 11 | 0.3 | -1.1 | **-3.4** |
-| **Front, now** | 2.0 | 1.9 | **1.9** |
-| Front, metal at the valves come loose | 1.9 | 1.8 | 1.6 |
-| Kitchen, sink cupboard packed and tight | 1.7 | 1.4 | **1.0** |
-| Water bay | 2.3 | 2.6 | 3.0 |
+| **As designed,** -10 / -20 / -37 | 2.0 / 1.9 / **1.9** | 2.0 / 2.0 / **2.0** | 1.9 / 1.7 / **1.5** |
+| Air stands still in the gaps, half the heat, -37 | 1.9 | 1.9 | 1.4 |
+| Walls lose a third more, -37 | 1.9 | 2.0 | 1.4 |
+| Valve bodies all of plastic, -37 | 1.3 | 2.0 | 1.3 |
+| Metal comes loose, -37 | 1.6 | 1.3 | **0.8** |
+| **Two at once:** metal loose and plastic bodies, -37 | 0.9 | 1.7 | 0.6 |
+| **Two at once:** metal loose and air stands still, -37 | **-0.4** | 0.1 | -0.3 |
+| Draft 11 as drawn, -10 / -20 / -37 | 0.3 / -1.1 / **-3.4** | 1.8 / 1.6 / 1.3 | 1.6 / 1.3 / 0.8 |
 
-- **Tried as well:** cabinet empty, air that turns over in the gaps, walls that lose a third more, both together, box open to the gap. Front 1.6 °C or more, kitchen 0.6 with the poor walls.
+- **Tried as well:** cupboards empty, air that turns over, box open to the gap: 1.5 °C or more.
 - **Another room may be colder than the bath** by 3.1 °C (at -10) to 4.4 °C (at -37) before a pipe there reaches 0 °C; 2.4 with the metal loose.
-- **The strip's openings are now a comfort only.** Grilles and rails may go.
+- **The linen strip's openings are now a comfort only.** Grilles and rails may go.
 
-**What changes in the corner:** the pipes leave the sun wall at x 118 and run slanting to 70/70, then to the front wall at 20/118. Aluminium of 2 mm, 70 high, z 190 to 260, lies on both walls from their corner and ends in a clamp round each valve body, under the pipes; the alarm sensor is screwed to it. Foam on the shower's side 20 mm instead of 15.
+**Metal,** aluminium of 2 mm, 70 high, flat on the walls and clamped round each valve's body, near its feeler:
 
-**The price: the valves open and the alarm sounds in a warmer room.**
+- **Front corner:** the pipes leave the sun wall at x 118 and run slanting to 70/70, then to the front wall at 20/118. Metal on both walls, z 190 to 260, under the pipes; the alarm sensor is screwed to it. Foam on the shower's side 20 mm instead of 15.
+- **Water bay:** z 40 to 110 from the outer corner along both walls, out to all three drains. DV-104 and DV-106 change places, DV-102 moves 20 mm.
+- **Sink cupboard:** z 385 to 455 on the far wall behind both drops, out to DV-108 and 109.
 
-| Outdoors | Front valves open at a room of | Frost alarm at a room of (18 °C in draft 11's page at -37) |
-| --- | --- | --- |
-| -10 °C | 7.1 °C | 9.9 °C |
-| -20 °C | 10.3 °C | 13.1 °C |
-| -37 °C | 15.7 °C | **18.6 °C** |
+**The price: valves open and the alarm sounds in a warmer room,** and a person can shut a frost valve again only when it is over 7 °C itself:
 
-- **The sink cupboard, packed and tight, would open its valves in a room of 15 °C at -20 °C, and of 24 °C at -37.** Two openings of 100 cm², in the plinth and under the worktop, bring that to 10 and 15 °C if air then climbs along the wall. Without them the fault is on the safe side: about 1 L runs into the dirty tank and the alarm sounds.
-- **Outside this sum:** draughts, sun, wet foam, screws, and heat that flows up or down. **Trial (VT-13): thermometers on the lowest bend, behind the packed cabinet, in the strip, at the check valve in the heater bay, on both valves; the pipes empty, the heating off on a cold night.** Passed when no pipe is colder than its valve by more than 1 °C.
+| Room, °C, at -10 / -20 / -37 outdoors | Alarm stops the water | Valve opens | Valve can be shut again |
+| --- | --- | --- | --- |
+| Front | 9.9 / 13.1 / **18.6** | 7.1 / 10.3 / 15.7 | 12.5 / 15.7 / 21.3 |
+| Sink cupboard, openings free | 9.2 / 12.0 / 16.7 | 6.6 / 9.4 / 14.2 | 11.8 / 14.5 / 19.3 |
+| **Sink cupboard, packed and covered** | 14.8 / **21.4 / 32.5** | 11.5 / 18.0 / 29.1 | 18.1 / 24.7 / 35.8 |
+| Water bay | 7.1 / 8.5 / 10.8 | 4.8 / 6.2 / 8.5 | 9.4 / 10.7 / 13.1 |
+
+- **So the sink cupboard's openings are required:** two of 100 cm², in the plinth and under the worktop, and a rail that keeps goods 60 mm off the rear. Covered, the house would lose its water in a room of 21 °C at -20 °C, and people would learn to defeat the alarm. The sum counts a fifth of the 1.5 L/s of air that a hand estimate gives.
+- **Bath and kitchen stay at 20 °C or more when it is colder than -20 °C outdoors.** To shut the front valves again at -37 °C the bath needs 22 °C.
+- **If the kitchen's sensor fails too,** an open valve is fed by the pump until "pressure low" stops it.
+- **Outside this sum:** the way up and down (metal is counted as tall as the room), the suction pipe under the dosing machine, pipes above the cabinets, draughts, sun, wet foam, screws, and heat that flows up or down. **Trial (VT-13): thermometers on the lowest bend, behind the packed cabinet, in the strip, at the check valve in the heater bay, on both valves; the pipes empty, the heating off on a cold night.** Passed when every pipe stays within 1 °C of its own valve.
 - A stuck valve still leaves about 1 L in the front pipes, and slow hands still need 11.9 of 10 minutes to drain.
 
 **Other cures looked at:** thicker foam alone (opens in a room of 19 °C at -37 and leaves the corner bend colder than the valve); a third valve in the linen strip (its water has no way out there); metal lining in the strip and behind the cabinet (helps, but the packed cabinet already passes without it).
@@ -63,7 +76,7 @@ Outside x 43 to 138, y 43 to 128, z 130 to 370, as before.
 
 - **Closed behind:** a strip of foam 20 mm between sheets and walls round the opening, at x 118 to 138 and y 108 to 128, with a floor and a top, glued to walls and sheets. Water from the box has no way behind the sheets.
 - **Pipes come in through sleeves** of 25 mm that fall inward and start 30 mm ahead of the strip: water that runs along a pipe ends in the box.
-- **Hood in one piece with its foam:** pull off two knobs, undo two captive thumb screws, lift it off. Flange of 12 mm on both sheets with a soft rubber ring of 4 mm; the shafts pass rubber bushes. Then 103 mm across and 208 high are free, enough for one hand and a valve with pushed joints.
+- **Hood in one piece with its foam:** pull off two knobs, undo two captive thumb screws, lift it off. Flange of 12 mm on both sheets with a soft rubber ring of 4 mm; the shafts pass rubber bushes. Then 103 mm across the corner and 208 high are free: tight, for one hand and a valve with pushed joints; a mock-up decides.
 - **Floor:** falls to the shield round both outlets. A leaking joint drips into the shower, where it is seen. A leak of 0.5 L/min there has no tape: it runs down the drain until somebody looks or the flow meter's rule for leaks shuts the water.
 - **Test:** shower spray on the box for 10 minutes, then 0.5 L poured into it: dry behind the sheets both times.
 
@@ -71,7 +84,7 @@ Outside x 43 to 138, y 43 to 128, z 130 to 370, as before.
 
 **The rooms unit keeps its own hole at 4,440/110.** Joined to the trays' way it would hang on the same tank as the garden unit: one full tank or one blocked pipe would stop both units' cooling (SAF-21). New is a dry flap in the stub, z 15 to 115, indoors where it stays warm: closed against cold air, insects and smell, opened by a few millimetres of water. The funnel's rim rises from 120 to 150 mm, 43 under the hose. Stuck shut, the flap fills the funnel and its contact stops this one unit. Candidate: a waterless trap for climate units, 3/4 in, $37 ([shop page](https://www.supplyhouse.com/DiversiTech-WTRAP-Asurity-3-4-Waterless-Trap)); whether it works upright under 35 mm of water has to be tried. Under 5 °C outdoors this unit still does no drying.
 
-**The trays' way stays as house draft 12 draws it:** through the wall, dry trap, backwater valve, branch on the sink's drain at 4,340/1,635, z 87 to 133, behind the sink's own trap. **The sink's drain bends 45 mm higher for it,** from 4,456/1,851/225 to 4,340/1,635/175 instead of 180 and 130: the branch now sits on straight pipe between bend (135) and cupboard floor (85). The kitchen's frost line joins at 4,398/1,743/200, still falling. Kitchen, trays' drain and plumbing files carry the new heights.
+**The trays' way stays as house draft 12 draws it:** through the wall, dry trap, backwater valve, branch on the sink's drain at 4,340/1,635, z 87 to 133, behind the sink's own trap. **The sink's drain bends 70 mm higher for it,** from 4,456/1,851/250 to 4,340/1,635/200 instead of 180 and 130: 74 mm of straight pipe now stand between bend (159) and cupboard floor (85). A bought tee needs about 100 (from memory), so this is a **strap-on boss** clamped round the pipe. The kitchen's frost line joins at 4,398/1,743/225, still falling. Kitchen, trays' drain and plumbing files carry the new heights.
 
 | Rear dirty tank, 63 L to its stop | Lasts |
 | --- | --- |
@@ -80,29 +93,44 @@ Outside x 43 to 138, y 43 to 128, z 130 to 370, as before.
 | Warm season, garden unit takes half the caught water | 2.4 to 2.8 days |
 | **Frost: trays at their most and the garden unit dries alone** | **1.3 days (Atlanta) to 1.6 (Denver)** |
 
-- **After the stop** 7 L are left, 10 hours of meltwater. The stop rests the garden unit's cooling and drying; the trays run on. So the message at 75% under 3 °C stays needed.
-- **If nobody empties it,** water rises in the pipes to the trays' notch at z 285. **The capped floor funnel D9 becomes a screwed plug with a rubber ring,** tight to 0.1 bar; the water pushes on it with only 4 N. The tank's lid then carries about 10 N/mm² where its walls stand farthest apart, 280 mm; polyethylene gives way at about 20 (from memory). Hours, no weeks.
+- **After the stop** 7 L are left: 10 hours of trays alone, 4.4 with everyday sink use. The stop rests the garden unit's cooling and drying; the trays run on. So the message at 75% under 3 °C stays needed. "Tank full" sits in the water chain too (line 903): then every tap rests until somebody empties it.
+- **If nobody empties it,** water rises in the pipes. How high decides whether the lid holds, at its widest cell of 280 mm; polyethylene gives way at about 20 N/mm² (from memory):
+
+| Water stands to | Lid, N/mm² | Push on the floor plug D9, N |
+| --- | --- | --- |
+| The trays' notch, z 285 | 10 | 4 |
+| **Crest of the new vent, z 350** | **12** | 5 |
+| The sink's waste, z 717, without that vent: 0.7 L more are enough | **21, breaks** | 10 |
+
+- **New: the tank's vent is its overflow,** an upside-down U in the water bay with its crest at z 350 and a hole of 3 mm there, down and out through the floor beside the rooms unit's hole. Hole and way are PROPOSED, for CAD and frame.
+- **The capped floor funnel D9 becomes a screwed plug with a rubber ring,** tight to 0.1 bar.
 - **Warmth:** 15 L of meltwater a day cost 3 W to bring from 1 to 5 °C. One mat of 60 W then holds 5 °C down to -27 °C in still air instead of -28.
-- **Still open:** the tank's vent has to end higher than z 310, or the full tank runs out there.
 
-## 4. Switches, lamp, pressure tank
+## 4. Switches, lamp, pressure tanks
 
-**The house valve XV-102 stays ahead of the lamp.** Behind it, valve, air inlet and drain would need a second set, and a dead end would stand full of water that has yet to pass the lamp. Instead a stainless vessel of 0.16 L, AC-103, stands behind the lamp.
+**The house valve XV-102 stays ahead of the lamp.** Behind it, valve, air inlet and drain would need a second set, and a dead end would stand full of water that has yet to pass the lamp. Instead two stainless vessels of 0.16 L stand behind the lamp: AC-103 on the cold side, AC-104 on the hot main behind the second hot valve.
 
 | | Setting | What it does |
 | --- | --- | --- |
-| Pump | 1.4 to 2.7 bar | as before |
-| Pressure tank AC-101, 8 L, at 4,547/113 | gas 1.2 bar | 0.7 to 3.2 L for the night, by the pressure at bedtime |
-| **Vessel AC-103,** behind the lamp | gas 0.8 bar | **31 to 74 mL at once, past the lamp earlier; at 6 L/min that covers 0.3 to 0.7 s** of the second in which the lamp lights |
-| **Pressure switch PS-102,** same tee | shuts at 0.9 bar falling, opens at 1.2 rising, each within 0.1 | "water is wanted"; both under the pump's start |
+| Pump | **1.7** to 2.7 bar, each within 0.1 (start was 1.4) | room for the switches below it |
+| Pressure tank AC-101, 8 L, at 4,547/113 | gas 1.5 bar | 0.6 to 2.6 L for the night, by the pressure at bedtime |
+| **Vessels AC-103, AC-104** | gas 0.3 bar | **61 mL are left when the switch calls: 1.2 s of a slowing tap,** while lamp (1 s) and valve (0.3 s) come |
+| **Pressure switches PS-102, PS-103,** one at each vessel | shut at 1.2 bar falling, open at 1.5 rising, each within 0.1 | "water is wanted" |
+| **PS-102, upper contact** | 1.5 bar | **"cold water is there"** |
 | **Flow switch FS-102,** between XV-102 and the flow meter | 0.57 L/min within 20% | holds the lamp on while a slow tap runs |
+| **End switch ZS-102** on the house valve | "shut" | lamp is lit whenever "shut" is missing |
 
-- **Water in the pipes ahead of the lamp stands still until the valve opens,** because the vessel serves the tap first. Under 1 mL may creep past the dark lamp (ASSUMED).
-- **Pipes shut in by the valve:** warmed from 10 to 30 °C they rise to 3.2 bar, under the relief valve's 4; without the vessel about 9. Cooled by 10 °C they stay at 1.3 bar, over the switch, so a cool night calls no lamp.
-- **A tap that drips 1 mL a minute** calls lamp and valve every 31 to 74 minutes. A thin stream under 0.57 L/min still makes them come and go about once a minute.
-- **Heater with the house valve shut:** its water grows into its own vessel AC-102, 3.1 bar from 8 to 65 °C. The check valve before it holds that apart in every state, so the night changes nothing.
-- **A house valve stuck open can be found:** the flow meter FT-101 stands behind it. **It counts more than 0.2 L while XV-102 has no power: alarm, main valve and pump off.** Asked of the control program.
-- **To find before buying:** gap of the pressure switch, contacts for milliamps, US drinking water listing of all three, setting of the flow switch for water that runs downward, and whether it empties.
+**Order of a draw:** pressure falls on either side; lamp; house valve; cold side over 1.5 bar; both hot valves. At the end the hot valves shut first, 5 s before the house valve.
+
+- **Why the hot valves wait.** With them open at rest, as lines 907 and 908 stand today, a hot tap finds hot water pushed by the heater's vessel and next to no cold, and a mixer is counted on for nothing without cold water (`scald.py`). `open_points.py` goes through eleven dead parts, with and without water ahead of the house valve, before and after the lamp: today's wiring lets hot water in without cold **in the ordinary draw already.** With the wait one case is left: PS-102 stuck on "there" **and** the pump's water gone. Behind it stand the two trips at 46 °C as before, 49 °C at the tap or less on paper.
+- **Why a second switch:** a cooled mixer holds its cold port shut, so a hot tap may leave the cold side's pressure where it is.
+- **What people feel:** a cold tap runs through; a hot tap gives lukewarm water for a second, may pause for about half a second, then runs warm. Air inlets may hiss. To try on a board.
+- **A house valve stuck open:** missing "shut" lights the lamp and keeps it lit, by wire, also while the water chain is latched. So water passes a lit lamp until the pressure tank is empty. The flow meter is the second watch: more than 0.05 L while XV-102 has no power. **Then: lamp on, main valve and pump off, message "use the canister".** Shutting everything through the chain, as an earlier state of this page asked, would have put the lamp out with 0.6 to 2.6 L still under pressure.
+- **Water in the pipes ahead of the lamp stands still until the valve opens,** because the vessels serve the taps first. Under 1 mL may creep past the dark lamp (ASSUMED).
+- **Pipes shut in by the valve:** warmed from 10 to 30 °C they rise to 3.4 bar, under the relief valve's 4. Cooled by 10 °C the cold side stays at 1.6 bar, the hot main cooled from 43 to 20 °C at 1.47, both over the switch's 1.2: a cooling pipe calls no lamp.
+- **A tap that drips 1 mL a minute** calls lamp and valve every 17 to 38 minutes. A thin stream under 0.57 L/min makes them come and go about once a minute. **With two taps open and the pump about to start, the cold side may dip under 1.2 bar: then the hot valves shut for a moment.** That is the safe side; the board trial shows whether it disturbs.
+- **Heater with the house valve shut:** its water grows into its own vessel AC-102, 3.1 bar from 8 to 65 °C.
+- **To find before buying:** gap and range of the pressure switches (1.5 is the end of the example's range), contacts for milliamps, US drinking water listing of all of them, setting of the flow switch for water that runs downward, whether it empties, a house valve with an end switch.
 
 ## 5. Leak tapes
 
@@ -112,7 +140,7 @@ Outside x 43 to 138, y 43 to 128, z 130 to 370, as before.
 | Behind the sink cupboard, dish 4,340 to 4,418, 2,102 to 2,142 | **Confirmed** |
 | Water bay floor, dish 4,380 to 4,424, 3 to 84 | **Replaced:** it caught the riser only. Now a tray 4,380 to 4,634, 3 to 218, rim 20, under pump, filter, tank and lamp, collars round both holes |
 | **New: floor of the sink cupboard** | Lip of 10 mm, front feet 3 mm higher, tape along the rear edge. It holds about 1.5 L; the 0.3 L that a stopped garden unit still drips stays there |
-| **New: floor behind the shower's sheets,** 3 to 38, 44 to 150 | For a leak along the pipes behind the sheets |
+| **New: floor behind the shower's sheets,** both gaps: 3 to 38, 44 to 150 and 3 to 870, 3 to 38 | Bare tape without a rim, for a leak along the pipes behind the sheets |
 
 All five shut the water only; cooling goes on.
 
@@ -130,7 +158,7 @@ Tried against the 1,896 parts of [house draft 12](../gate-2/house-draft-v12.md) 
 | House valve XV-102, air inlet VB-102 | 4,590/45/450, 4,530/45/450 | valve 4,555 to 4,625, 15 to 85, 420 to 510 |
 | Flow switch FS-102, flow meter FT-101, lamp UV-101 | 4,530/45, z 420, 400, 300 | lamp 4,500 to 4,560, 15 to 75, 200 to 380 |
 | Vessel AC-103 with PS-102 | 4,457/45/265 | 4,419 to 4,496, 7 to 84, 265 to 360 |
-| Drains DV-106, 104, 102, lying | 4,600/150, 4,560/170, 4,520/110, z 40 | outlets over the hole at 4,560/110 |
+| Drains DV-104, 106, 102, lying | 4,600/150, 4,560/170, 4,540/90, z 40 | outlets over the hole at 4,560/110 |
 
 **Front corner:** DV-110 from 70/70/300 by 99/64/284 to 99/64/262; DV-111 from 70/70/335 by 86/86/328, 86/86/284, 62/89/276 to 62/89/262; bodies 75 high; outlets in `corner_drain`. The model's pipes and valves there follow already; metal, strip, sleeves and hood are still to be drawn.
 
@@ -142,35 +170,43 @@ Tried against the 1,896 parts of [house draft 12](../gate-2/house-draft-v12.md) 
 
 - **The clash:** mixer, both hot valves and the coil of 7.2 m need heights of 385 to 665. The 25 L tank (x 10 to 470, z 440 to 610) fills them.
 - **Proposed: the tank stands upright, x 10 to 223, y 1,650 to 2,140, z 440 to 735,** the same 28 L. Its legs change with it. **Garden and layout have to agree.**
-- Coil: middle 350/1,775, 225 across, 11 turns, z 387 to 583, falling all the way. Second hot valve XV-106 inside it. Mixer 350/1,990, first hot valve 420/2,010, check valve CV-101 290/2,050, garden valve XV-104 440/1,920.
-- **Still without a place:** the outlet of the heater's frost drains DV-103 and 107, 16 L of up to 65 °C. The front dirty tank has 13 L free over its stop, too little, so it needs a hole in the floor that layout and frame agree on.
+- Coil: middle 350/1,775, 225 across, 11 turns, z 387 to 583, falling all the way. Second hot valve XV-106 inside it, vessel AC-104 with PS-103 upright over it, z 545 to 645. Mixer 350/1,990, first hot valve 420/2,010, check valve CV-101 290/2,050, garden valve XV-104 440/1,920.
+- **Still without a place:** the outlet of the heater's frost drains DV-103 and 107, 16 L of up to 65 °C. The front dirty tank has 13 L free over its stop, too little, so it needs a hole in the floor that layout and frame agree on. **Until then the heater stays empty.**
+
+**Reaching the parts in the water bay is still to be shown:** pump and filter stand 6 mm apart in front of house valve, meter and lamp, and the rooms unit's hose passes 1 mm beside the pump. Asked: quick couplings on both, so the front row comes out in a minute for the lamp trial twice a year, or a wider spread; a cardboard mock-up decides.
+
+**Basin:** the tap's pipes end inside the basin's housing, and touch the drawn bowl that folds down (507 mm³ each). CAD and interior check that it still folds.
 
 ## Weight
 
 | | kg |
 | --- | --- |
-| Metal from the corner to both valves (CALCULATED) | 0.20 |
+| Metal in the front corner (CALCULATED) | 0.20 |
+| Metal in water bay and sink cupboard (CALCULATED) | 0.29 |
 | Strip, flange, rubber ring 0.15; thicker foam 0.05 | 0.20 |
 | Tray in the water bay 0.10; tapes, rings, lip 0.15 | 0.25 |
 | Dry flap | 0.05 |
-| Vessel behind the lamp ([maker's sheet](https://www.altecnic.co.uk/wp/wp-content/uploads/2025/01/PV016E-St-Expansion-Vessel-Data-Sheet.pdf), 0.204) | 0.20 |
-| Pressure switch, flow switch, tee 0.35; pipe 0.07 | 0.42 |
+| Cold side: vessel ([maker's sheet](https://www.altecnic.co.uk/wp/wp-content/uploads/2025/01/PV016E-St-Expansion-Vessel-Data-Sheet.pdf), 0.204), pressure switch, flow switch, tee, pipe | 0.62 |
+| Hot side: vessel, switch, tee; end switch of the house valve | 0.45 |
 | Grilles and rails of the linen strip go | -0.10 |
-| **Together** (ASSUMED but the two named) | **1.2** |
+| **Together** (ASSUMED but the named) | **2.0** |
+
+The new vent's pipe, about 0.2 kg, comes on top once its way is agreed.
 
 **Could come out, none taken:** 5 L vessels in place of both 8 L ones, about 1.0 (enough by the sums, no product found yet); a spare air inlet at the basin 0.15; the flow switch 0.15, for a pulsing slow tap.
 
 ## For the others
 
-- **CAD:** section 6; the sink drain's bend is already 45 mm higher in `kitchen.yaml`, `outdoor_units.yaml` and `ceiling_water.yaml`; metal, strip, sleeves and hood of the front box; tray and tapes of section 5; flap and higher funnel in the water bay; screwed plug D9; two openings of 100 cm² at the sink cupboard; the linen strip's grilles and rails out.
-- **Wiring:** PS-102 and FS-102 as told in lines 917 and 918; XV-102 stays where line 906 has it; five tapes instead of three in the chain, one of them behind the shower; a lead from TS-107 to the metal in the front corner.
-- **Control program:** the flow meter's rule for a house valve stuck open; frost alarm at a room of up to 19 °C at -37 °C outdoors; message at 75% of the rear tank under 3 °C.
-- **Shared numbers:** 1.2 kg; SAF-22's text (on paper 1.0 °C or more with everything covered, trial to come, slow hands and stuck valve stay); failure rows for a flap stuck shut, a vessel AC-103 that has lost its gas (lamp and valve come and go at each drip), metal come loose at the valves; test: spray on the box. Climate asked for a row on a backwater valve that leaks: FM-W38 has it.
-- **Garden and layout:** the 25 L tank upright; the heater's drain hole.
-- **Interior:** nothing may stand on the sink cupboard's openings.
+- **CAD:** section 6; the sink drain's bend is already 70 mm higher in `kitchen.yaml`, `outdoor_units.yaml` and `ceiling_water.yaml`; metal at all seven valves (`frost_metal`, `corner_drain`), strip, sleeves and hood of the front box; tray and tapes of section 5; flap and higher funnel; vent with its crest at z 350; screwed plug D9; strap-on boss; two openings and the rail at the sink cupboard; the linen strip's grilles and rails out.
+- **Wiring, before any hot water:** lines 907 and 908 get "water wanted, lamp lit, PS-102 over 1.5 bar" and let go 5 s before XV-102; PS-103 beside PS-102 in line 917; ZS-102 lights the lamp by itself, also with the chain latched. Then five places of tape instead of three; a lead from TS-107 to the metal in the front corner. The hot valves' coils then rest between draws.
+- **Control program:** the rule for a house valve stuck open (section 4); PS-102 "there" for minutes while XV-102 is shut and water flows: stuck switch, hot valves off; frost alarm by sensor, table of section 1; message at 75% of the rear tank under 3 °C.
+- **Shared numbers:** 2.0 kg; pump 1.7 to 2.7 bar; SAF-22's text (on paper 1.5 °C or more as designed, 0.8 with one thing wrong, -0.4 with two; trial to come, slow hands and stuck valve stay); SAF-18 waits for the new wiring; bath and kitchen at 20 °C under -20 °C outdoors; failure rows for PS-102 stuck on "there", a flap stuck shut, a vessel that has lost its gas, metal come loose, a blocked tank vent; test: spray on the box, a hot draw from rest with a thermometer at the tap. Climate asked for a row on a backwater valve that leaks: FM-W38 has it.
+- **Garden, layout and frame:** the 25 L tank upright; the heater's drain hole; the vent's way through the floor.
+- **Interior:** the sink cupboard's openings and the 60 mm at its rear stay free.
 
 ## Checks
 
 - `empties.py`: every one of 9 sections empties, also with one planted fault caught at a time (`tests/test_plumbing.py`).
-- `ceiling_fit.py`: 1,896 parts of draft 12, 108 new pieces, 0 overlaps.
+- `ceiling_fit.py`: 1,896 parts of draft 12, 110 new pieces, 0 overlaps.
 - **Older figures this page replaces:** the frost tables of [three plumbing points](plumbing-three-points.md); its sum took the box to be as cold as the corner, and the grid shows it was warmer.
+- **Fresh separate reader, 13 findings, all worked in here or named as open.** It repeated the front corner with a grid of its own and agreed. It found the hot draw without cold water, a lamp that went out while a stuck valve still passed water, vessels that were empty too early, the coldest pipes of the water bay left out of the frost sum, the kitchen's gap counted too kindly, and the lid under a full sink. The mends are tried by programs and tests (`tests/test_plumbing.py`) and read by their author only.
