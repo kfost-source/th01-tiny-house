@@ -1,6 +1,7 @@
 # Meltwater of the outdoor units: through the warm wall into the dirty tank, no hose
 
 > **The trays have a new shape round shell's uprights, 2026-12-27: [tray-fit.md](tray-fit.md) wins** on tray, rim, cable, times and refrigerant pipes. Corrected there: the even rim below spills toward the door at 1° of lean; the wet floor holds to about -8 °C and to -3 in strong wind, where this page says -16 and -8; a dead cable gives 3 to 7 hours; the cut-out stands at 60 °C, where this page says 5 to 21 and 40 °C.
+> **Read by a third fresh reader (Claude) before it joined the main design, 2026-12-27: it may join as provisional, and the 3 °C rule has to stay.** Three points were mended in the text below by the person who collected it, and these mends are read by nobody else yet: the cut-out's 40 °C would have tripped in summer; a full tank in warm weather rests the garden unit; an empty house needs a cap on the lower spout. Found right: falls, dry trap, backwater valve, smoke and cold air through the pipe, heights over the road, 1.6 days for the tank. **At -20 °C and below the trays freeze:** 93 W asked a tray, 75 there, 116 at -25. The city weather files were missing for the reader, so the 15 L a day is checked by hand sum only (12 L at 0 °C and 90% humidity).
 
 > **Wiring has drawn it, 2026-12-26: [wiring-warm-trays.md](wiring-warm-trays.md) wins on everything electric here.** What differs from the text below: the lower tray takes the garden unit's line first, then the rooms unit's; both trays are tapped at the rear wall ahead of the units' 5 mA switches, also on the post direct; with half A gone a hand turns the rooms unit over to B, and until then the garden unit keeps the lower tray warm; a resting tray is cold by plan and calls nobody. Both dirty tanks have warmers now. Energy with the thermostat's 3 to 6 °C: 2.3 kWh a day at -5 °C, 3.5 at -10. **For the failure table: a backwater valve that leaks or sticks open.** With the drain blocked, sink water could then reach the notch at 285 and spill 0.8 m from the rear door: one more reason to let no water into the sink while "tray full" stands. A fresh reader found the lower tray's supply sound as drawn, and weight, levels and cold rule in line with each other.
 
@@ -10,7 +11,7 @@
 - **Two warm trays, 186 W in all, on the post and on the battery:** the upper one live whenever the garden unit is, **the lower one whenever either unit is, because both units' water passes through it.** At best they hold to -16 °C in moving air and to -8 in strong wind (CALCULATED, evenly warm floor, no snow). Today's limit for living aboard is a real -5 °C.
 - **When a tray's heat dies, water spills 0.8 m from the rear door after 5 to 21 hours: one night at worst.** The alarm comes within the hour. **So the design aims at the 2 m of SAF-22 with every part working, and one dead cable breaks it within a night.** SAF-22 stays unmet, for this and its other reasons.
 - **Cold limit that follows: until the trays have passed a cold test, nobody stays aboard when 3 °C or colder is measured or forecast before the next morning.**
-- **Weight: +3.0 kg with the wiring, likely sum 5,668 of 5,670; the middle stays over, 5,752.**
+- **Weight: +3.5 kg, longer pipes and posts counted; the sum stands in [the weight report](../gate-1/gooseneck-weight.md).**
 
 CALCULATED by hand from ASSUMED inputs (`sim/moisture/meltwater.py`), distances from house draft 11. Design stage, nothing built or measured. **Two separate readers. The second found (a) power, (b) pipe, (c) cupboard and (d) backflow mended on paper, and said no because of one point: the lower tray could be cold while the other unit melted into it. That and the reader's nine smaller points are worked in here; these last mends are read by their author only.** mm; x from the front, y from the sun side, z from the floor; the ground lies at z -845.
 
@@ -44,7 +45,7 @@ CALCULATED by hand from ASSUMED inputs (`sim/moisture/meltwater.py`), distances 
 | Along behind the doors, with a **backwater valve** (x 4,590 to 4,520) | 4,612 to 4,425 | 1,672 | 236 to 229 |
 | Down and into the sink's drain by a tee, **below the sink's trap and the funnel's branch** | 4,425 to 4,340 | 1,672 to 1,635 | 229 to about 105 |
 
-- **One closed pipe, no funnel indoors, and one highest level:** whatever is full or blocked, meltwater backs up to the lower tray's notch at 285 and spills outdoors. The boot ends in open air over that tray, so the upper tray is out of it. The kitchen funnel's rim is at 310, the sink's waste at 717: the cupboard stays dry.
+- **One closed pipe, no funnel indoors, and one highest level:** whatever is full or blocked, meltwater backs up to the lower tray's notch at 285 and spills outdoors. The boot ends in open air over that tray, so the upper tray is out of it. The kitchen funnel's rim is at 310, the sink's waste at 717: the cupboard stays dry, **as long as the capped floor funnel D9 holds the water of a full tank, up to 285 mm. That is still to be shown:** plumbing turned down a like state because "it floods" ([plumbing-three-points.md](plumbing-three-points.md)). Open point 6.
 - **The backwater valve keeps sink water in:** with the drain blocked it rises in the sink, as in every kitchen, and stays away from the trays. The dry trap keeps the tank's air out.
 - **Tried against the solids of draft 11** (`sim/moisture/meltwater_fit.py`, 927 pieces): two contacts, both wanted: the hole in the end board and the tee. Nearest neighbours: cupboard floor 5 below the tee, door 9 beside it. Sizes of trap, valve and tee ASSUMED. **Outdoors the refrigerant pipes, their loop and valves are still to be drawn** and need the same gap of 96 beside the boot.
 - **Steps:** the handrail keeps its 51 to the units. The highest point is 2,345 over the road, 360 more than before, far under the roof. The house's middle of weight rises 3 mm.
@@ -52,9 +53,9 @@ CALCULATED by hand from ASSUMED inputs (`sim/moisture/meltwater.py`), distances 
 
 ## The heat
 
-- **The whole floor of each tray is meant to stay above 0 °C,** with foam below, so that no ice builds up beside a channel. One tray loses 32 W at -5 °C, 56 at -10, 79 at -15 with its floor at +2 all over. Between the cable's runs the thin sheet is about 1 K colder, and air leaving the unit is colder than the outdoor air: both eat into the limit, the cold test decides.
+- **The whole floor of each tray is meant to stay above 0 °C,** with foam below, so that no ice builds up beside a channel. One tray loses 32 W at -5 °C, 56 at -10, 79 at -15 with its floor at +2 all over. Between the cable's runs the thin sheet is colder by 14% of its distance to the air in calm, 25% in wind (reader's sum): 1.6 K at -10 °C, more in wind, and air leaving the unit is colder than the outdoor air: both eat into the limit, the cold test decides.
 - **Cable:** self-regulating, 30 W/m at 0 °C, glued flat under the sheet: 2.5 m in each tray, and on through the lower spout (2.8 m, 84 W) and the boot (3.4 m, 102 W).
-- **Each tray has what SAF-02 asks of a pipe warmer:** a thermostat on its sheet (on under +3 °C, off over +6), a second switch that cuts at 40 °C and is reset by hand, and a heat fuse of about 70 °C. Nobody has to tell it that a unit melts its frost.
+- **Each tray has what SAF-02 asks of a pipe warmer:** a thermostat on its sheet (on under +3 °C, off over +6), a second switch that cuts at **60 °C** and is reset by hand, and a heat fuse of about **80 °C** (both ASSUMED, the makers' sheets of cable, foam and glue decide). At first it stood at 40 °C: the tray lies beside a hot outdoor unit, 50 °C is this design's summer, so it would have tripped unseen, and the first frost would have met cold trays. **Before frost: press both resets and see both trays get warm.** Nobody has to tell it that a unit melts its frost.
 - **Each tray has three eyes of its own:** a thermometer at the spout, a second at the far notch where wind freezes it first ("under 0 °C for 30 minutes") and a water contact 5 under the notch ("spout blocked"). So a blocked upper spout shows as well.
 - **Energy:** about 1.7 kWh a day at -5 °C, 2.9 at -10 for both, **also from the battery when the post is gone.** That shortens a cold wait on battery and has to be counted there (SAF-22, SYS-006).
 
@@ -70,9 +71,9 @@ CALCULATED by hand from ASSUMED inputs (`sim/moisture/meltwater.py`), distances 
 | Boot blocked | upper tray fills, spills at 950 | upper water contact | the same as a dead cable |
 | Wall pipe, trap or valve blocked | lower tray fills, spills at 285 | lower water contact | the same |
 | **Sink's drain blocked, or inlet of the dirty tank frozen** | sink water stays in the sink, meltwater spills at 285 | lower water contact | the same; no water into the sink |
-| **Rear dirty tank full** | the same | 90% mark: 7 L left, about 10 hours if nobody uses the sink | empty the tank. **In frost already at 75%, and always before the night** |
+| **Rear dirty tank full** | the same | 90% mark: 7 L left, about 10 hours if nobody uses the sink | empty the tank. **In frost already at 75%, and always before the night.** Over 10 °C a full tank also rests the garden unit (DEC-067, line 525), and rain through the trays fills the tank all year: so **rain can take half the cooling** until somebody empties it |
 | Strong wind under -8 °C | ice at the tray's edges | the thermometer at the notch, to be shown | look at the steps every morning, grit; under -8 °C with strong wind forecast: leave before |
-| House empty | an empty house is drained before frost and its units are off | | with units left on, the tank is full after about 4 days: **leaving them on without people is forbidden in frost** |
+| House empty | an empty house is drained before frost and its units are off | | with units left on, the tank is full after about 4 days: **leaving them on without people is forbidden in frost.** The pipe stays open to rain and thaw water, which could freeze in trap, valve and drained tank: **a cap on the lower spout for storage and for the road,** on the checklist, off again before a unit starts |
 
 **The tank:** 63 L to its stop. With 21 L of other water a day and 3 of drying (ASSUMED): 1.6 days on the wettest day. Meltwater is clean, the tank gets fuller and colder. **The rear dirty tank hangs outdoors and needs its own warmer;** the frost sums take one for granted, and the wiring sheets have none yet. Without it sink and trays freeze together.
 
@@ -92,7 +93,7 @@ CALCULATED by hand from ASSUMED inputs (`sim/moisture/meltwater.py`), distances 
 | Out: the tray, lip and cable already booked | -1.2 |
 | **Together** | **+3.0** |
 
-**Likely sum 5,668 of 5,670; the middle of the weight report goes from 5,749 to 5,752, which is 82 over.** Still uncounted: longer refrigerant pipes, stronger posts, a warmer for the rear tank. The hitch changes by about 1 kg.
+**In the shared numbers (revision 27) it stands with 3.5 kg:** longer refrigerant pipes 0.25 and stronger posts 0.25 are in (ASSUMED). Shell is still checking the arms, which may add more. The hitch changes by about 1 kg.
 
 ## Lists
 
@@ -118,7 +119,7 @@ CALCULATED by hand from ASSUMED inputs (`sim/moisture/meltwater.py`), distances 
 ## Still open
 
 1. The cold test. Wind at the trays is the largest unknown.
-2. The maker's yes to a tray under the feet and to 170 between the units; where the unit's floor lets its water out. **Buying rule: a unit whose own floor is heated.** Else ice grows inside the unit, above any tray.
+2. **Buying rule: the rooms unit stands 495 high at most.** The example in `cad/route/equipment.yaml` is 556: from 340 it would reach 896, and the upper arms begin at 865. The upper arms hang about 1.71 m over the ground, head height, so their ends need a soft cover. The maker's yes to a tray under the feet and to 170 between the units; where the unit's floor lets its water out. **Buying rule: a unit whose own floor is heated.** Else ice grows inside the unit, above any tray.
 3. Refrigerant that leaks outdoors now starts 34 cm above the door's sill instead of level with it. In both places it can reach an open door; climate's older note on that stays.
 4. **A leak at an outdoor unit is caught by the trays, too.** Heavy gas could run with the water to the dirty tank and out by its vent; the pipe is closed on its way through the kitchen. For the technician, with SAF-25.
 5. **Rain and snow fall into the trays all year.** About 0.07 m² of the upper tray lies open beside its unit: 50 mm of rain gives about 3.5 L, wind-driven rain and water running down the wall come on top, and all of it goes into the 63 L tank. The drip cap keeps the wall's share out; snow has to be tried.

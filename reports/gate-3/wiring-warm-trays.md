@@ -2,6 +2,8 @@
 
 2026-12-26, on `gate3/meltwater-2`. Draws what [meltwater.md](meltwater.md) asks for and closes points left from [wiring-night-water.md](wiring-night-water.md); wins over both on the wiring where they differ. Sheets E2 to E5 and E8 in `electronics/power/wiring/`, made from `electronics/power/wiring.yaml`. **Design stage: logic SIMULATED on the plan as written, watts CALCULATED or ASSUMED, trial on real parts still to come.**
 
+**Read by a third fresh reader (Claude) before it joined the main design, 2026-12-27: it may join as provisional, building waits.** With all relays, 5 mA switches, breakers and wet cables the reader found no single fault that takes both units, with one exception: **the box at the rear wall itself.** The post and an inverter never meet; 492 and 914 are sound; the hob stays off after five more kinds of alarm. The mends below are made by the person who collected it and read by nobody else yet.
+
 **Result:**
 
 1. **Both warm trays are drawn.** The lower one is live whenever either climate unit runs, from battery A, battery B or the post. A wet cable costs its tray and leaves the heating.
@@ -10,7 +12,7 @@
 4. **26 alarm wires still take both climate units, on purpose.** Sharing them out would cost about 3 kg, and there is no room.
 5. **The converters' draw at rest is still open:** the maker's sheet leaves it out. The night on battery fits as long as converter and battery box together lose 32 W or less.
 6. **All five wires the control program asks for are drawn.**
-7. **Weight: 2.0 kg more** (ASSUMED). **The likely sum is then 5,669.9 kg of 5,670. The room is used up.**
+7. **Weight: 3.0 kg more** (ASSUMED), 1.0 of it from the third reader: metal round both feeds, four switches and a wet-proof box. The sum stands in [the weight report](../gate-1/gooseneck-weight.md).
 
 SAF-21, SAF-22 and SYS-006 stay unmet. The bans on sleeping aboard and on starting a battery half stay, and so does climate's rule: nobody stays aboard when 3 °C or colder is measured or forecast before the next morning, until the trays have passed a cold test.
 
@@ -21,10 +23,11 @@ SAF-21, SAF-22 and SYS-006 stay unmet. The bans on sleeping aboard and on starti
 | 546 | Upper tray with its boot, live with the garden unit | 102 |
 | 542 to 545 | Lower tray with the spout through the wall: from the garden unit's line, else from the rooms unit's line | 84 |
 
-- **All of it sits in one closed box at the rear wall.** The two units' own lines come there anyway. So no new cable runs through the house, and gas, smoke, road and hob stop the trays with the units.
+- **All of it sits in one place at the rear wall, in two closed boxes or one with a full wall between its halves, each half with its own cable glands.** Both units' feeds end there ahead of their 5 mA switches, so **one box burnt or full of water would take both units and both trays;** the single faults of `wiring.py` try wires and parts, the box is missing among them. KYR sits in the garden unit's half, and one short cable leads across to the rooms unit's. **Until that is drawn, this is one single part both units hang on (SAF-21, SAF-22).** The two units' own lines come there anyway. So no new cable runs through the house, and gas, smoke, road and hob stop the trays with the units.
 - **The units' 5 mA switches move into that box** (540, 541). Both trays are tapped ahead of them, each behind a 5 A fuse, and each has a 5 mA switch of its own. That holds on the post direct as well.
+- **Danger for whoever works there: a tray stays live with its unit's service switch off,** and the lower one can be fed by the other unit's line. So the place gets a switch that opens both feeds with all poles and can be locked, and a label: "Trays and units have two feeds. Open the rear switch, lock it, then test." Both still to be drawn.
 - **One relay, KYR, picks the source.** It has two change-over poles, live and neutral, so the two batteries stay apart. **Buying requirement: a true change-over whose poles are linked mechanically,** or one welded contact could join both inverters. The garden unit's line comes first, because half A is the short one at night.
-- **What parts have to do:** 5 mA switches that stay in when their power goes away, for they sit behind contactors; a feed to the box in earthed metal; all of it for -35 °C if the box hangs outdoors. An electrician still has to judge the move. The box's place is for CAD.
+- **What parts have to do:** 5 mA switches that stay in when their power goes away, for they sit behind contactors; a feed to the box in earthed metal (**an inverter gives about 46 A into a short, reader's sum, which may trip a 20 A breaker slowly: ask the electrician about a delayed earth-fault switch at the panel**); all of it for -35 °C if the box hangs outdoors. An electrician still has to judge the move. The box's place is for CAD.
 - **While the hob cooks and for 20 minutes after, both trays rest.** The units melt nothing then. A film of water may freeze and thaws again, ASSUMED harmless.
 - **With half A dead, turning the knob to B is a hand's work:** the garden unit has to be off first. Until then the garden unit keeps the lower tray warm.
 
@@ -37,7 +40,7 @@ SAF-21, SAF-22 and SYS-006 stay unmet. The bans on sleeping aboard and on starti
 - **Checked:** the sheets warmed the battery only. The cable list named "frost heaters", and no line led to a tank.
 - **Now** (316 to 319): rear tank 2 x 60 W, front tank 2 x 80 W, on the 48 V of each half. The rear tank loses 1.8 W for each degree, the front one 2.4 (CALCULATED, `water/plumbing/freeze.py`). **One mat alone holds 5 °C down to -28 °C in still air.** Wind, hangers and valve are left out, so a trial decides.
 - **Half B's mats hold 5 to 8 °C, half A's step in under 3,** because half A has nothing to spare at night. So a tank between 2 and 5 °C says that the first mat is dead. The second is tried by hand before winter.
-- Each mat has a thermostat, a cut-out at 45 °C reset by hand and a heat fuse of its own. Battery gas cuts them. **With a flat battery that the post may charge they run; without a post they rest.** Two gaps: cells too cold to charge and flat as well leave the mats off beside a live post; and a post contactor that is in while the charger is dead lets 140 W run on from the flat half until its box opens. The tank alarm calls in the first case.
+- Each mat has a thermostat, a cut-out at 60 °C reset by hand (45 before: a hot summer could have tripped it unseen) and a heat fuse of its own of about 80 °C, both ASSUMED. Battery gas cuts them. **With a flat battery that the post may charge they run; without a post they rest.** Two gaps: cells too cold to charge and flat as well leave the mats off beside a live post; and a post contactor that is in while the charger is dead lets 140 W run on from the flat half until its box opens. The tank alarm calls in the first case.
 - **Both batteries off:** at -5 °C a full rear tank reaches 0 °C after 13 hours, a third full after 4, starting at 2 °C. A contact at 2 °C in each tank calls over board 1: "empty the dirty tanks" (818). A press quiets it.
 
 ## 3. The hob after an alarm
@@ -74,8 +77,8 @@ Each belongs to the watch for smoke, gas, fire outside, parking or air at the ga
 
 | Average January day | Trays and tanks, kWh a day | Aged battery with heating lasts |
 | --- | --- | --- |
-| Denver, -1 °C | 2.1 | 25 h, was 29 |
-| Minneapolis, -9 °C | 4.8 | 17 h, was 21 |
+| Denver, -1 °C | 2.1 | 24 h, was 29 |
+| Minneapolis, -9 °C | 4.8 | 16 h, was 21 |
 
 CALCULATED in `three_days.py`. The older heating sum may already hold a part of the tanks' share. Trays held at 3 to 6 °C need more than the +2 °C that climate's page counts: 2.3 kWh a day at -5 instead of 1.7.
 
@@ -110,17 +113,18 @@ CALCULATED in `three_days.py`. The older heating sum may already hold a part of 
 | Box at the rear wall, two 5 mA switches, fuses, short wires: 0.95, less the 0.35 climate has booked | 0.6 |
 | Tank wires 0.5, thermostats, cut-outs, fuses, contacts 0.2 | 0.7 |
 | Signal and alarm wires | 0.15 |
-| **Together** | **2.0** |
+| Third reader: earthed metal round both feeds 0.5, the four switches and a wet-proof box 0.5 | 1.0 |
+| **Together** | **3.0** |
 
 The mats themselves belong to the 12 kg of "heated covers of both dirty tanks" that the weight list holds already (`water/plumbing/tank_sizes.py`).
 
-**5,664.9 + 3.0 for climate + 2.0 here = 5,669.9 kg. The middle of the weight report, with what is still unknown, goes to about 5,754: 84 over the limit.** One more part puts it over. **What could come out first: the leads of the loose ground panels, about 6 kg** (W08, two of 15 m). Those panels may be connected nowhere for now, so the leads can wait off the house. The owner's plan already moves 8 kg of cord and leads to the truck, so the true gain is about 5; shared numbers checks it.
+**Shared numbers books 3.0 here and 3.5 for climate (revision 27, [DEC-072](../../decisions/DEC-072.md)).** The leads of the loose ground panels bring almost nothing: cord 7.5 and leads about 6 stand in the list, and the owner's plan already takes 5 off by shorter runs and 8 into the truck.
 
-229 relays and contactors (221). Power equipment 163.2 kg (162.7). Relays 73 W off the grid, as before.
+229 relays and contactors (221). Power equipment 163.2 kg (162.7). Relays off the grid 73 W; the third reader's count of all coils finds 2.7 W more than before, about 0.07 kWh a day.
 
 ## For the others
 
-- **Shared numbers:** 2.0 kg, sum 5,669.9; bedtime 94.4%; [DEC-071](../../decisions/DEC-071.md); FM-W22 has its mats now, FM-C36 its two trays.
+- **Shared numbers:** done, revision 27; bedtime 94.4%; [DEC-071](../../decisions/DEC-071.md); FM-W22 has its mats now, FM-C36 its two trays.
 - **Climate:** the tray supply as drawn here; energy with the thermostat's 3 to 6 °C; **a backwater valve that leaks or sticks open is missing in the failure table:** with the drain blocked, sink water could then reach the notch at 285 and spill at the rear door.
 - **CAD:** box at the rear wall; mats and thermostats at both tanks.
 - **Control program:** lines 484 to 493; a cold tray counts only after 45 minutes of its unit's power; `btn_seen` by the press; both hob requests in without a hob: "press END"; line 458 and ASK.THAW are gone.

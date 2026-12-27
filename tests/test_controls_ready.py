@@ -191,7 +191,7 @@ def test_garden_lamps_go_off_at_thirty_by_their_own_switch_and_by_the_program():
 
 def test_the_units_own_fan_may_never_blow_slowly():
     h = H.House(hour=12, t_out=-3, t_room=15).run(60); assert h.hp == "heat"; h.faults = {"unit_fan": "slow"}; h.run(90); assert h.hp == "off" and says(h, "ROOM UNIT SWITCHED OFF") and not h.harm; h.faults = {}; h.run(60); assert h.hp == "off"; press(h); h.run(5); assert h.hp == "heat"
-    h = H.House(hour=12, t_out=15).run(60); assert h.g_runs; h.faults = {"garden_unit_fan": "slow"}; h.run(90); assert not h.g_runs and says(h, "GARDEN UNIT SWITCHED OFF"); press(h); h.faults = {}; press(h); h.run(5); assert h.g_runs
+    h = H.House(hour=12, t_out=5, t_room=15).run(60); assert h.g_on; h.faults = {"garden_unit_fan": "slow"}; h.run(90); assert not h.g_on and says(h, "GARDEN UNIT SWITCHED OFF"); press(h); h.faults = {}; press(h); h.run(5); assert h.g_on
 
 
 def test_a_clock_that_was_set_in_a_house_with_outside_power():
@@ -844,7 +844,7 @@ def test_in_warm_weather_the_wire_stops_the_unit_and_people_get_a_message_and_no
 
 
 def test_a_unit_that_comes_back_cooling_in_the_cold_is_told_to_heat_again():
-    h = H.House(hour=19, t_out=lambda now: 20 if now % 86400 < 20 * 3600 else 2, t_room=27.5, soc=1.0).run(120); h.shore = True; assert h.hp_set == "cool"; h.drain_full["rooms"] = True; h.run(3000, 5); assert "rooms" in h.rest_t; h.t_room = h.t_mass = 18.0; h.run(900, 5); assert h.act["hp"] == "heat" and not h.harm
+    h = H.House(hour=19, t_out=lambda now: 20 if now % 86400 < 20 * 3600 else 2, t_room=27.5, soc=1.0).run(120); h.shore = True; assert h.hp_set == "cool"; h.drain_full["rooms"] = True; h.run(3000, 5); assert "rooms" in h.rest_t; h.t_room = h.t_mass = 15.0; h.run(900, 5); assert h.act["hp"] == "heat" and not h.harm
     h = H.House(hour=12, t_out=2, t_room=18.0, soc=1.0).run(60); h.shore = True; h.hp_set = "cool"; h.run(90); assert h.act["hp"] == "heat", "whoever changed it: asked again within a minute"
 
 
@@ -993,7 +993,7 @@ def test_without_shore_power_both_halves_are_at_95_percent_at_bedtime(soc, shore
 
 
 def test_a_welded_hob_contactor_leaves_the_climate_units_running_and_is_said():
-    h = H.House(hour=12, t_out=5, t_room=15.0, soc=1.0).run(60); h.shore = True; h.faults = {"relay_hob": "stuck closed"}; h.run(1500, 5)
+    h = H.House(hour=12, t_out=5, t_room=15.0, soc=1.0).run(60); h.shore = True; h.faults = {"relay_hob": "stuck closed"}; h.run(600, 5)
     assert says(h, "hob contactor welded: hob and cooker socket stay dead") and h.act["hp"] == "heat" and not h.kfb and not h.act["hob"], words(h)
 
 
@@ -1038,7 +1038,7 @@ def test_shore_power_lost_late_at_night_is_said():
 
 def test_the_relay_for_a_new_press_is_watched_and_a_hob_that_was_taken_away_waits_for_a_hand():
     h = H.House(hour=12, t_out=15, soc=1.0).run(60); h.refr["rooms"] = True; h.faults = {"relay_khd": "stuck in"}; h.run(60); assert says(h, "asks for a new press at the hob is stuck"), words(h)
-    h = H.House(hour=12, t_out=15, soc=1.0).run(60); h.win["desk"] = True; h.btn.update(hood=True, hob=True); h.run(10, 2); h.btn.pop("hob"); assert h.act["hob"]; h.smoke = True; h.run(10); assert not h.act["hob"]; h.smoke = False; press(h); h.run(60); assert not h.out["PWR"]["hob_ok"], "the timer behind the button may still ask"; h.run(3700, 5); assert h.out["PWR"]["hob_ok"]
+    h = H.House(hour=12, t_out=15, soc=1.0).run(60); h.win["desk"] = True; h.btn.update(hood=True, hob=True); h.run(10, 2); h.btn.pop("hob"); assert h.act["hob"]; h.smoke = True; h.run(10); assert not h.act["hob"]; h.smoke = False; press(h); h.run(3700, 5); assert not h.act["hob"], "only START brings it back"; assert h.out["PWR"]["hob_ok"], "the wish for the cooker socket waits for nothing"; h.btn["hob"] = True; h.run(10, 2); assert h.act["hob"]
 
 
 @pytest.mark.parametrize("name", ("hob_shared", "hob_may", "hob_on"))

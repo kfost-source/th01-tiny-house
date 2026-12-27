@@ -113,7 +113,7 @@ water_on,bus,WTR,PNL,yes/no,,1,tap contacts are not judged
 strict,bus,PWR,CLM GDN server,yes/no,,1,counts as no
 hours_left,bus,PWR,PNL server,hours,,10,screen says unknown
 levels,bus,WTR,server,0-1 each,0..1,10,screen says unknown
-uv_ok,sensor,light sensor of the ultraviolet unit,WTR,yes/no,,1,water off
+uv_ok,sensor,"light sensor of the ultraviolet unit says lit (line 483). It rests dark while no water is wanted",WTR,yes/no,,1,water off
 salt_us_cm,sensor,conductivity behind the filter,WTR,uS/cm,0..5000,10,water off until a person resets
 btn_strict,button,switch for the strict saver,PWR,on/off,,1,starts by itself when the battery needs it
 hp_hard,bus,CLM,PWR,yes/no,,1,counts as no; the inverter protects itself
@@ -159,7 +159,7 @@ tell_out,contact,CLM and PNL one each,separate heat alarm,open/closed,,,open: pe
 hot_tank_t,sensor,thermometer in the water heater (sensor and heater belong to the electrical design),PWR,degC,0..90,60,counts as not clean
 hot_clean,actuator,PWR,green lamp at the shower,on/off,,,dark: do not shower until the tank has been heated through
 heat_alarm_ok,sensor,health contact of the separate heat alarm,PNL,yes/no,,1,counts as dead: chirp and a message through the server
-btn_seen,button,"""seen"": stops the chirp of what is on the list now; unlocks the garden flap after somebody has looked at it","PNL PWR CLM",pressed,,1,only the moment of pressing counts; danger cannot be silenced
+btn_seen,button,"""seen"": stops the chirp of what is on the list now; unlocks the garden flap after somebody has looked at it","PNL PWR CLM GDN",pressed,,1,only the moment of pressing counts; danger cannot be silenced
 warn_out,contact,PNL,separate heat alarm second input,open/closed,,,open: a warning for people who are out
 danger,actuator,PNL PWR WTR CLM one contact each,loud sounder,on/off,,,sounds
 draw_soon,actuator,WTR,lamp at the taps,on/off,,,dark
@@ -167,7 +167,7 @@ screen_garden,actuator,CLM,outside screen of the garden window,down/in,,,stays a
 unit_needed,bus,CLM,PWR,yes/no,,1,counts as no
 feed_permit,contact,GDN,unit between the loop level sensors and the dosing machine (food design),yes/no,,1,"no feeding: the unit says ""loops full"" and raises an alarm"
 unit_on_b,sensor,changeover of the room unit,PWR,yes/no,,1,counts as on half B
-hob_ok,relay,PWR,hob contactor,yes/no,,,hob off
+hob_ok,relay,PWR,"wish for the cooker socket (ASK.B, line 502); it pauses once a day to try the shared contactor. The hob has its own button and timers",yes/no,,,cooker socket off
 resting,bus,WTR,PNL,list of zones,,10,no zone rests
 batt_wet_a,monitor,water in the case of battery half A,PNL PWR siren TRV,yes/no,,1,"counts as wet: siren, everybody out"
 batt_wet_b,monitor,water in the case of battery half B,PNL PWR siren TRV,yes/no,,1,"counts as wet: siren, everybody out"
@@ -258,3 +258,12 @@ test_open,switch,"test mode at the house: the one device that is tested (SAF-45,
 test_press,button,"the person beside the device confirms the press of its button, on a handset of the test switch. Still to be drawn",TRV PNL,pressed,,1,unconfirmed: a real alarm
 first_alarm,sensor,"alarm board: the device that sounded first since all were silent, and SEVERAL as soon as a second one senses something by itself. Every device needs a wire of its own for this. Still to be drawn",TRV PNL,name,,1,nobody knows which one: a real alarm
 test_clear,out,TRV PNL,"both alarm boxes: a planned test has passed and may be cleared. Counts only when both controllers say the same alarm",name,,1,nothing is cleared
+supply_a,sensor,"24 V supply A is well (line 478)",WTR GDN,yes/no,,1,"warning; nothing else changes"
+supply_b,sensor,"24 V supply B is well (line 479)",WTR,yes/no,,1,"warning"
+water_wanted,sensor,"water is wanted: a tap is open or water flows (line 480)",WTR,yes/no,,1,"warning; the lamp is judged no more, the wire still holds water back from a dark lamp"
+hob_pause,sensor,"both pause timers of the hob are in (line 481)",PWR,yes/no,,1,warning
+hob_button,sensor,"the hob's START button has been let go (line 482)",PWR,yes/no,,1,warning
+taps,out,WTR,"the taps may run (TAPS, lines 906 and 911)",yes/no,,,"taps run: the contact stays closed"
+gu_c,out,CLM,"garden unit: set temperature, sent together with ""gu_mode""",degC,,,"the unit keeps its own last setting"
+server_rests,bus,PWR,CLM PNL server,yes/no,,1,"counts as no: a silent forecast is a missing one"
+calm_night,bus,CLM,PWR,yes/no,,1,"counts as no: server and dish stay on"

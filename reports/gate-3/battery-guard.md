@@ -335,7 +335,7 @@ Only the four front sleeves sit tight now. 15 kN along the road bends them to 33
 
 ## The 40 kN for the stone
 
-Kept as asked. It is our own number: nearly the whole 45 kN of a misplaced jack on one 30 mm point.
+Kept as asked, and since 2026-12-26 the limit of SAF-51. It is our own number, ASSUMED: nearly the whole 45 kN of a misplaced jack on one 30 mm point.
 
 ## A separate reader's ten findings
 

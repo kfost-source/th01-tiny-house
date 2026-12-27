@@ -8,6 +8,7 @@
 
 - [ ] A battery that is flat **and** frozen: **charging it below 37 °F (3 °C) in its cells is forbidden.** Leave warming it to others: call an electrician.† <!-- SAF-02, M-37, guides -->
 - [ ] Try both bed windows, screens shut. <!-- SAF-40 -->
+- [ ] Trays under the outdoor units: press both resets, feel both get warm. Try the second mats of the dirty tanks.* <!-- climate, electrical, SAF-02 -->
 - [ ] Practise draining the water once, in daylight. **After it: bottled water only,** [page 15](15-water-after-a-move.md).† <!-- SAF-22, NO RULE, M-52 -->
 - [ ] Knob to Winter: a quarter of the lamps, less food.* <!-- controls -->
 
@@ -21,7 +22,7 @@
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
 - [ ] **Forecast low under your line on [card 4](../cards/4-heating-lost.md): nobody sleeps here. Both battery halves full at bedtime, bed door open, bed fan running, climate units on high all night, a thermometer at the bed.** A warm vehicle at hand. **Post fails on such a night: everybody up at once, into the vehicle, leave.** [Shore power](12-shore-power.md).* <!-- climate, electrical, M-36, SAF-43 -->
 - [ ] **No night in the raised bed, at any temperature, until the door that closes itself at an alarm is fitted and has been tried.*** <!-- climate, SAF-10 -->
-- [ ] **Forecast low under 23 °F (-5 °C): nobody stays here, by day either.*** <!-- climate, electrical -->
+- [ ] **37 °F (3 °C) or colder, measured or forecast before morning: nobody stays here.** The steps can ice over. That ends when the warm trays outdoors have passed a cold test; then the line is 23 °F (-5 °C), by day too.* <!-- climate, electrical, SAF-22 -->
 - [ ] Anybody who needs help to leave, and every pet, always has company.* <!-- SYS-006 -->
 
 **After snow**
