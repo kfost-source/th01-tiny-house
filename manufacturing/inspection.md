@@ -119,7 +119,7 @@ Rain from outside, pipes inside, and what happens when a tank breaks.
 
 ## Gas-tight sleeves and pipes for the refrigerant
 
-**The sleeves are drawn on paper (DEC-035, branch gate2/refrigerant-sleeves), still to be built, and SAF-25 is unmet.** The certified technician decides every figure here. The gas valves stay shut until step C5, when gas fans and alarm work.
+**The sleeves are drawn on paper (DEC-035, branch gate2/refrigerant-sleeves), still to be built, and SAF-25 is unmet.** The certified technician decides every figure here. The gas valves stay shut until every condition of step C5 is met.
 
 | Step | What is measured | Tool | How many | Limit | Source of the limit | Who signs | If it fails |
 | --- | --- | --- | --- | --- | --- | --- | --- |

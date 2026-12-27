@@ -2,7 +2,7 @@
 # What climate asks the next house draft to change at the two outdoor units and beside the indoor units (reports/gate-3/climate-draft12.md). mm, plan axes. Read by sim/moisture/climate_draft12.py. PROVISIONAL; sizes ASSUMED until products are chosen.
 joint:               # refrigerant joints. DEC-035 holds: whatever can be unscrewed stands outdoors; indoors only permanent joints. OPEN until a technician and the units' maker have agreed
   rooms_y_at_most: 480      # indoors, pressed, behind the rooms unit over its leak tray, on the sun side of the hole: outdoors its hole lies beside the rear door
-  garden_outdoors: {y: 2020, z: [1930, 1990]}      # the unit's own pipe ends reach through the wall; screwed joint on the straight leg outdoors, over the place where the loop's way out passes in front, in foam that opens
+  garden_outdoors: {y: 2020, z: [1930, 1990]}      # the unit's own pipe ends reach through the wall; screwed joint on the straight leg outdoors, over the place where the loop's way out passes behind, in foam that opens
   garden_y: [1670, 1900]    # only if those ends are too short: pressed, indoors, behind the garden unit over its leak tray
 foot:                # in place of the bent locking washer
   squeeze: 1         # each rubber ring, set by a sleeve 2 shorter
@@ -26,7 +26,7 @@ bend: {gas: 24, liquid: 14}      # middle line: what lever benders for 3/8 and 1
 ways:                # middle of each pair and how its two pipes stand beside each other (y, z in units of 14, as in models/outdoor_units.py); both ends 40 longer inside the valve cover
   rooms: {points: [[4676, 600, 2100], [4838, 600, 2090], [4838, 650, 2012], [4838, 2179, 1996], [4838, 2179, 665], [4866, 2312, 575], [4915, 2312, 500], [4989, 2312, 500]], beside: [[1, 0.3], [1, 0.3], [1, 1], [1, 1], [1, 0.53], [1, 0.53], [1, 0], [1, 0]]}
   garden to coil: {points: [[4676, 2020, 2070], [4894, 2020, 2060], [4894, 2020, 1780]], beside: [[1, 0], [1, 0], [1, 0]]}
-  coil: {middle: [1909, 1780], radius: 111, straight: 230, x: [4894, 4866]}      # one long loop lying over the upper unit, both pipes, one inside the other: a quarter turn, straight toward the door, a half turn that comes 28 nearer to the unit, straight back; its way out crosses the way in once, 28 in front of it. A round coil of 1.75 turns would run through its own pipe
+  coil: {middle: [1909, 1780], radius: 111, straight: 230, x: [4894, 4866]}      # one long loop lying over the upper unit, both pipes, one inside the other: a quarter turn, straight toward the door, a half turn that comes 28 nearer to the wall, straight back; its way out crosses the way in once, 28 behind it, foam to foam 0.5: clip or spacer there and beside the rooms pair. A round coil of 1.75 turns would run through its own pipe
   garden from coil: {points: [[4866, 1909, 1891], [4866, 2249, 1891], [4866, 2249, 1330], [4866, 2312, 1240], [4915, 2312, 1165], [4989, 2312, 1165]], beside: [[0, 1], [1, 1], [1, 0.53], [1, 0.53], [1, 0], [1, 0]]}
 floor_gap: {x: [1656, 2600], y: [845.2, 846], z: [0, 130], t: 0.8}      # closed: the garden tray's front angle rises from 100 to 130 and meets the covers' lower edge with a soft strip
 funnel: {bore: 25, stub: 53, cup_l: 0.06, push_mbar: 20, tube: {d: 8, long: 900}, syringe_ml: 100}      # stub between flap (82 tall, plumbing.yaml) and rim; cup ASSUMED

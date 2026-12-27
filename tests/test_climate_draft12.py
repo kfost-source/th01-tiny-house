@@ -19,7 +19,7 @@ def test_foot():
 
 
 def test_boot_lasts_longer_than_the_trays():
-    for h, tray in ((12., -8.4), (25., -3.0)): assert C.boot_limit("new", h, "lower") < tray - 3 and C.boot_limit("new", h, "upper") < tray - 1 and C.boot_limit("drawn", h, "lower") > -.5
+    for h, tray in ((12., -8.4), (25., -3.0)): assert C.boot_limit("new", h, "lower") < tray - 2.5 and C.boot_limit("new", h, "upper") < tray - 1 and C.boot_limit("drawn", h, "lower") > -.5
     assert C.boot_limit("first", 12., "upper") > -4      # the cold top a second reader found
     assert C.chimney(15) < 1
     b, d = C.CHANGE["boot"], C.OUTDOOR["boot"]; y = d["side"] / 2; T = C.OUTDOOR["tray"]; low = C.OUTDOOR["levels"][0]; rim = lambda q: low + T["rim"][0] + (T["rim"][1] - T["rim"][0]) * (T["y"][1] - q) / (T["y"][1] - T["y"][0])

@@ -7,12 +7,12 @@
 - **Refrigerant joints: DEC-035 holds. Whatever can be unscrewed stays outdoors** ([the page](gate-3/climate-draft12.md), [DEC-075](../decisions/DEC-075.md)). Garden pair: screwed outdoors behind the wall. Rooms pair: pressed, permanent joint indoors over its leak tray. **Open until a certified technician and the units' maker agree.** Soft copper cut to length, bent by tool to 24 and 14 mm, the garden's coil becomes one long loop; the new ways clear 2,058 parts of the 3D model, 0 overlaps.
 - **Upper tray's drain near the rear steps:** as drawn its lower end freezes with the outdoor air, and this page's first state left its top cold (-2.6 °C). Now warm along its whole length: lower end to -11.4 °C (-8.0 in strong wind), top to -9.7 (-5.7 in strong wind), longer than the trays themselves (-8.4, -3.0), CALCULATED. SAF-22 stays unmet until the cold test.
 - **Yes with conditions to the electric boxes over the rear door,** and provisionally to **the garden's 25 L tank 257 mm under a leak fan:** 47% of the burnable limit there in place of 41, 67% with one fan dead, about 250% on its lid with all dead (pump, lamp and valve are off then only once wired to the machines-that-spark contacts; today unwired). The gas test decides, tank in place.
-- **The gas valves stay shut and no gas is added until every condition of step C5 is met: heavy-gas test passed, SAF-25 accepted in writing (today unmet), second high-voltage test, every alarm and protection tried, gas fans running.** SAF-25 stays unmet.
+- **The gas valves stay shut and no gas is added until every condition of step C5 is met: heavy-gas test passed, SAF-25 accepted in writing (today unmet), second high-voltage test, every alarm and protection tried, gas fans at both units running with the space round them free, wired alarm working.** SAF-25 stays unmet.
 - **Garden's floor gap: closed along its whole length;** the tray's front angle rises to 130 mm.
 - **Units' feet:** low nut holds (12.8 kN against 9.4), glue and a split pin lock it; the clamping force is measured at PT-55.
 - **Rooms unit's funnel can be cleared from indoors beside a live frame, on paper:** unit off, gas fans running, flap at most 82 mm tall with 3 to spare; an electrician has to agree, a mock-up decides.
 - **Weight 0.78 kg less,** likely sum 5,669.1 of 5,670 before the entry steps; 5,669.5 with wiring's open 0.4 kg.
-- Three fresh readers; the third found seven points, all worked in. Next: wiring mends its points on this commit, then CAD draws `cad/route/climate_draft12.yaml`. Still to be copied to Kurt's computer.
+- Four fresh readers; the last found geometry, sums and weight right and three texts to mend, mended since. Next: wiring mends its points on this commit, then CAD draws `cad/route/climate_draft12.yaml`. Still to be copied to Kurt's computer.
 
 ## Garden after house draft 12: feed tank, floor tray, trays, weight (2026-12-27)
 
