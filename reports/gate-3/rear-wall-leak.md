@@ -76,15 +76,21 @@ It holds on paper, 1.71 times to yield. What is left is a wall plate for rail B 
 
 ## 5. Tank vents and our air
 
-The hole called "bed air intake" (far wall, x 120 to 340) is meant to feed the fresh-air exchanger: the flat duct over the stairs starts there ([quiet-air.md](../gate-2/quiet-air.md)). **The piece from its end (y 1,612) to the exchanger (y 853) is undrawn,** and "fresh air intake" would be the better name. The second hole that draws air in is the hood's flap (x 360 to 860).
+The hole called "bed air intake" (far wall, x 120 to 340) is meant to feed the fresh-air exchanger: the flat duct over the stairs starts there ([quiet-air.md](../gate-2/quiet-air.md)). The piece from its end to the exchanger is drawn on interior's branch, with the exchanger's ports ASSUMED; "fresh air intake" would be the better name. The second hole that draws air in is the hood's flap (x 360 to 860).
 
 | Level distance, m | Fresh air intake | Hood's flap | Asked |
 | --- | --- | --- | --- |
 | Rear tank's vent, 4,376 / 104 (plumbing's newest way) | 4.59 | 4.14 | 3.05: **fits** |
-| Our own used air, exchanger's outlet on the other long side | 2.49 | 2.42 | 3 (SAF-14, [order sheet](../../manufacturing/order-sheets/06-air.md)): **misses.** Over the roof the way is about 2.95. The outlet has to go rearward, x 2,113 or more for 3 m level from the intake, or the maker's sheet allows less: layout |
+| Our own used air, exchanger's outlet on the other long side, x 1,000 to 1,140 ([interior's new place](../gate-2/plan-5-places.md), branch gate2/plan-5-places) | 2.51 level (interior prints 2.53), **3.06 as a string over the roof** | 3.05 as a string | 3, **by the string: fits on paper, 6 cm to spare** |
 | Hood's outlet | 3.59 | 3.07 | 3: fits |
 
 - **Front dirty tank's vent: no place found in plan or plumbing file.** The tank lies right under the intake. To keep 3.05 m level from both holes the vent has to leave the roof **at x 2,946 or more at the sun side's edge (y 60), 3,658 in the middle, 3,902 at the door side.** For plumbing.
+- **The string counts, for our own used air.** The 3 m come from the [order sheet](../../manufacturing/order-sheets/06-air.md); SAF-14's text names 3 m for the battery vent only, so it needs a line of its own for used air. [ASHRAE 62.1, appendix B](https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_1_2022_ag_20240430.pdf) measures from outlet to intake along the shortest "stretched string", nearest point to nearest point. The standard for homes, [62.2, addendum f](https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_2_2022_f_20240221.pdf), asks 3 m and names no way of measuring there; its exceptions use the string, one of them 1.5 m between an inlet and an outlet of the same home (SOURCED, both read through a page reader).
+- **Result: 3.06 m, on paper, only with caps that open downward.** Facing outward it is 2.88 and misses. Tape on the finished house; the exchanger's own sheet may ask for more. **Tank vents and battery vent stay measured level,** stricter on purpose.
+- **Bath window open: the exchanger runs on.** Some used air comes back through the window. Most of it should leave again, because the exchanger draws from the bath (ASSUMED; wind can push it into the rooms). The sleepers' fresh air enters on the other wall. **A pause would take that air away, and a stuck window contact would do it unseen.** Only the higher step for damp (45 L/s) may rest while a window is open. In humid summer weather the window stays shut while the house dries.
+- **The alarms' order stays:** smoke, battery gas, unknown gas or carbon monoxide stop the exchanger; at refrigerant alone it runs on. If its fan dies, the spare fan takes over.
+- **OPEN: the outlet's place over an escape window, SAF-40 unmet there.** It ends 170 over the opening; [a guide for homes](https://sws.nrel.gov/spec/603031) asks 0.9 m from a window that opens (62.2 frees windows from this for the outlets of baths and kitchens, which may leave a whole-house exchanger out). The downward cap that wins the 3 m blows damp air at that window. In frost, ice can hold the leaf, its latch, the ladder's post at x 1,200 or the ladder. **Proposal to interior and shell:** a flat insulated duct outdoors, at the outlet's height, leads the air rearward past the post to x 1,450 or more, opening downward there. The string to the intake gets longer with it. For the guide's 0.9 m it would have to reach about x 2,045, over the garden window. Width on the road, weight and wind on it are still to be worked out.
+- **Trials:** smoke at the outlet, window open, in wind, at 15 and at 45 L/s; and a night at -20 °C, after which window, latch, post and ladder all work by hand.
 - **Battery gas mouth, 1.33 m from the tank vent:** with the fire review. Climate's fans stop at battery gas; both intakes then draw nothing.
 
 ## 6. Damp air in Minneapolis
@@ -111,7 +117,8 @@ Trials PT-47 (plywood copy) and PT-20 (finished house), before any gas valve is 
 - **Guides:** the daily routine asks for the unit off and a quiet sensor; both units off and "gas fans seen running" are missing there. Card 6 lets the rooms unit's own fan run on in a leak: it has to stop, the gas fans run on. "Keep off the rear steps" at the tray alarm. Sign on the glass door.
 - **Plumbing:** the front tank's vent.
 - **Wiring and control program:** the units' own fans stop with their compressors at refrigerant; ICD-07 left that to climate.
-- **Layout:** exchanger's outlet and the undrawn piece of its duct.
+- **Layout, interior:** the outlet stands over an escape window: lead it past the ladder's post (section 5). Caps open downward.
+- **Shared numbers, SAF-14:** a line for the house's own used air, "3 m to every fresh air intake, measured as a stretched string from nearest edge to nearest edge"; level for tank and battery vents.
 - **Fire:** order of the fans, places of the smoke alarms.
 - **Buying:** ask first for a unit whose maker allows shut-off valves outdoors.
 - **Weight:** 0 now; about 2 kg if the valves come.
@@ -119,3 +126,5 @@ Trials PT-47 (plywood copy) and PT-20 (finished house), before any gas valve is 
 ## 9. Reader
 
 One fresh separate reader (Claude): "not yet", twelve findings, worked in above. The worst: the reason for stopping the fans claimed that all sparks are off by then; pumping down lacked a stop for a leaking unit; the joint at head height was left out of the landing's sum; "no engine within 3 m" would have allowed one at 4. **These mends are read by their author only.**
+
+A second fresh reader read the points on the exchanger's outlet in section 5: verdict "not yet", seven findings, the worst of them ice at the escape window. All are worked in or named open; these mends are read by their author only.
