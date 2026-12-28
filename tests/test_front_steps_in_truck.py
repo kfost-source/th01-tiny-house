@@ -10,9 +10,9 @@ import front_steps as F  # noqa: E402
 
 def test_fits_and_page():
     r = F.study(); page = (ROOT / "reports/gate-2/plan-5-places.md").read_text(encoding="utf-8")
-    assert not r["faults"] and min(r["spare_mm"].values()) >= 0
+    assert not r["faults"] and min(r["spare_mm"].values()) >= 0 and r["rack_kg"] <= F.RACK_LIMIT
     assert all(f"{v} mm" in page for v in sorted(r["spare_mm"].values())[:2])
 
 
 def test_the_check_sees_an_overlap():
-    b = F.boxes(); b["stool 1, flat"][0] = [-1300, -982]; assert F.L.truck_faults(b)
+    b = F.boxes(); b["table, folded, on edge"][0] = [-1300, -1234]; assert F.L.truck_faults(b)
