@@ -1,6 +1,6 @@
 {
  "parts": 1896,
- "new": 120,
+ "new": 127,
  "meant": [
   [
    "cold 1 water bay",
@@ -148,39 +148,84 @@
    2413
   ],
   [
+   "tank vent 2",
+   "WAT-FRS-2003 water treatment",
+   9618
+  ],
+  [
    "tank vent 3",
+   "WAT-FRS-2003 water treatment",
+   383364
+  ],
+  [
+   "tank vent 5",
    "SHL-ROF-1001 Roof outside skin",
    965
   ],
   [
-   "tank vent 3",
+   "tank vent 5",
    "SHL-ROF-1002 Roof firm foam",
    96510
   ],
   [
-   "tank vent 3",
+   "tank vent 5",
    "SHL-ROF-1003 Roof inside skin",
    643
   ],
   [
-   "tank vent 3",
+   "tank vent 5",
    "PWR-SOL-4001 Roof panel 430 W, thin and flexible",
    2413
   ],
   [
-   "tank vent 3",
+   "tank vent 5",
    "PWR-SOL-4003 Glass-fibre strip under a roof panel, part of the roof",
-   1541
+   1424
   ],
   [
-   "tank vent 3",
+   "tank vent 5",
    "PWR-SOL-4004 Glue line under a roof panel",
-   1725
+   227
   ],
   [
    "suction 2",
    "WAT-FRS-2003 water treatment",
    16049
+  ],
+  [
+   "heater outlet 1",
+   "SHL-FLR-1001 Floor outside skin",
+   1508
+  ],
+  [
+   "heater outlet 1",
+   "SHL-FLR-1002 Floor foam",
+   144513
+  ],
+  [
+   "heater outlet 1",
+   "SHL-FLR-1003 Floor firm top foam",
+   25133
+  ],
+  [
+   "heater outlet 1",
+   "SHL-FLR-1004 Floor top skin",
+   3770
+  ],
+  [
+   "heater valve DV-103",
+   "WAT-HOT-2001 water heater",
+   81681
+  ],
+  [
+   "heater valve DV-107",
+   "WAT-HOT-2001 water heater",
+   81681
+  ],
+  [
+   "PS-101",
+   "WAT-FRS-2003 water treatment",
+   97200
   ]
  ],
  "among_themselves": [

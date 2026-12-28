@@ -12,7 +12,7 @@
    "minutes": 0.0
   },
   "coil": {
-   "litres": 0.95,
+   "litres": 0.98,
    "pushed_out_by_vessel": 0,
    "top_m": 0.61,
    "bottom_m": 0.04,
@@ -20,11 +20,11 @@
    "air": [
     "VB-M"
    ],
-   "metres": 8.34,
+   "metres": 8.58,
    "minutes": 0.2
   },
   "cold": {
-   "litres": 2.17,
+   "litres": 2.16,
    "pushed_out_by_vessel": 0,
    "top_m": 2.355,
    "bottom_m": 0.04,
@@ -36,11 +36,11 @@
     "VB-KT",
     "VB-T"
    ],
-   "metres": 20.59,
+   "metres": 20.54,
    "minutes": 0.3
   },
   "heater": {
-   "litres": 15.07,
+   "litres": 15.1,
    "pushed_out_by_vessel": 3.3,
    "top_m": 0.55,
    "bottom_m": 0.04,
@@ -48,7 +48,7 @@
    "air": [
     "VB-103"
    ],
-   "metres": 0.65,
+   "metres": 0.88,
    "minutes": 4.2
   },
   "hot": {
@@ -113,9 +113,9 @@
  },
  "tank_minutes": 1.8,
  "steps": {
-  "hands_done_min": 8.0,
-  "last_section_empty_min": 6.0,
-  "hands_only_min": 8.0,
+  "hands_done_min": 8.7,
+  "last_section_empty_min": 6.7,
+  "hands_only_min": 8.7,
   "each": {
    "tank": 3.0,
    "suction": 1.4,
@@ -123,7 +123,8 @@
    "cold": 1.6,
    "heater": 6.0,
    "coil": 1.9,
-   "hot": 3.1
+   "hot": 3.1,
+   "garden tank": 6.7
   }
  },
  "tank_minutes_frost_valve": 41,
@@ -168,10 +169,10 @@
  },
  "pipe_m": {
   "q": 2.2,
-  "h": 26.0,
+  "h": 26.4,
   "t": 21.9
  },
- "pipe_kg": 4.09,
+ "pipe_kg": 4.13,
  "used_tanks_l": {
   "front, toilet": 33,
   "front, grey": 89,

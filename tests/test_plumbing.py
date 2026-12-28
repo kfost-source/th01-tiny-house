@@ -2,7 +2,7 @@
 """Plumbing: every section empties, planted faults are caught, no single fault scalds, results on file are current."""
 import copy, csv, json, math, sys
 from pathlib import Path
-import pytest
+import pytest, yaml
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "water/plumbing"))
 pytest.importorskip("networkx")
 import empties as C  # noqa: E402
@@ -66,7 +66,7 @@ def test_no_drain_pipe_runs_under_the_floor():
     for q in D["used"]:
         x0, x1, y0, y1, *_ = D["used_tanks"][q["into"].split(",")[0]]["box"]; x, y = q["at"]; run = abs(q["fixture"][0] - x) + abs(q["fixture"][1] - y)
         t = D["used_tanks"][q["into"].split(",")[0]]; r = {"1 1/4 in": 21, "1 1/2 in": 24, "3 in": 44.5}[q["size"]] + 25; w = 30 + t["wall_mm"]      # the pipe with 25 mm for its flange, not only its middle
-        assert x0 + w + r <= x <= x1 - w - r and y0 + w + r <= y <= y1 - w - r and run * .02 + 48 < 137 and run < (1800 if q["id"] == "D5" else 900), q["id"]      # above the floor, under the cabinets, with 2% of fall
+        assert x0 + w + r <= x <= x1 - w - r and y0 + w + r <= y <= y1 - w - r and run * .02 + 48 < 137 and run < 900, q["id"]      # above the floor, under the cabinets, with 2% of fall
         assert all(abs(y - v) >= r + t["wall_mm"] / 2 for v in t["walls_y"]), q["id"]
 def test_a_leaning_house_leaves_little_in_the_dirty_tanks(): assert max(C.held_back(D).values()) < 5
 def test_by_pass_needs_its_checks():
@@ -101,7 +101,7 @@ def test_peroxide_dose():
     import disinfect as X; r = X.main(); assert r["peroxide_3_percent_l"] * 30 / D["water_tanks"]["drinking"]["litres"] == pytest.approx(.3, abs=.002) and r["left_mg_l"]["with_one_rinse_of_20_l"] < .5 and X.STRENGTH <= 30      # never more than 3%
     t = (C.HERE.parent.parent / "reports/gate-2/water-after-a-move.md").read_text(encoding="utf-8"); assert f"About {r['hands_min']['day_1']} minutes of work on the first day and {r['hands_min']['day_2']} on the second" in t
 def test_quick_drain():
-    import drain_time as X; r = X.main(); w = r["linked handles, heater drain 12.07 mm"]; assert w == [5.0, 8.9, 11.9] and r["linked handles, heater drain 6 mm"][1] > 10      # the report's numbers
+    import drain_time as X; r = X.main(); w = r["linked handles, heater drain 12.07 mm"]; assert w == [5.5, 9.8, 13.1] and r["linked handles, heater drain 6 mm"][1] > 10      # the report's numbers
     assert X.job(2, 6, False, 1) > sum(s[2] for s in X.STEPS) + X.LOOK      # the look waits for the slowest outlet
 def test_tanks_run_dry():
     import run_dry as X; r = X.main(); assert max(v["1 deg"] for v in r["stays_l"].values()) < 2 and max(v["2 deg"] for v in r["stays_l"].values()) < 5      # the departure check trusts "empty" under 5 L
@@ -109,7 +109,7 @@ def test_tanks_run_dry():
     assert X.stepped_hz(100, 266, 754) == pytest.approx(X.hz(.488, .1495), rel=.03) and all(sum(c) > 1100 for v in r["cells_mm"].values() for c in [list(v.values())[0]] if len(c) == 3)      # over the level part of the floor the step does not matter
     assert sum("EVERY cell" in s for s in D["level_reading"]) == 1 and r["behind_a_blocked_hole_l"]["front, grey, far side"] > 30      # a probe at the lowest point alone would call this empty
     assert X.hz(.69, .075) == pytest.approx((9.81 * .075) ** .5 / 2 / .69, rel=.03)      # shallow water: a wave there and back
-    assert D["water_tanks"]["drinking"]["fall"] == .03 and [q["into"] for q in D["used"] if q["id"] == "D8"] == ["front, grey"]
+    assert D["water_tanks"]["drinking"]["fall"] == .03 and not {"D5", "D8"} & {q["id"] for q in D["used"]}      # gone with DEC-076
 def test_water_off_grid():
     import offgrid_water as X; r = X.main(); w = r["ways"]; assert w["today"]["lasts"] == 2.3 and w["today"]["ends_first"] == "drinking" and r["today_with_two_canisters_days"] == 2.7      # floor plan 5: 165 L; two carried canisters of 15 L
     assert r["week"]["today"]["dirty_l"] == pytest.approx(7 * r["carried_away_for_one_more_day_l"], abs=1) and r["week"]["today"]["one_bag_is_enough"]; assert w["shorter showers, less at the taps"]["lasts"] == 2.8 and w["the same, shorter flushes, 6 L"]["lasts"] == 2.9 and all(sum(X.USE[k] for k in X.INTO if X.INTO[k] == c) == pytest.approx(D["used_l_day"][n], abs=.15) for c, n in (("grey", "front, grey"), ("kitchen", "rear, kitchen")))
@@ -163,6 +163,17 @@ def test_a_full_rear_tank_runs_over_far_from_the_door_before_anything_else():
     p = r["pressure_to_spare_bar"]; assert min(p["at_rest_over_opening"], p["one_tap_of_6_l_min_over_opening"]) >= 0 > p["the_same_if_the_house_valve_loses_0_55"] and 5.5 < p["hot_stays_up_to_l_min"] < 7 and [g for g in D["guards"] if g["id"] == "PS-101"][0]["low_bar"] + .1 < p["pump_with_two_taps_bar"]
     k = D["heater_bay"]["coil_relief"]; assert any(k["valve"] in q and "HC" in q for q in D["pipes"] if isinstance(q, list)) and D["behind_house_valve"]["pump_bar"][1] + .1 < k["opens_at_most_bar"] < k["parts_hold_bar"] and r["overflow_end"]["open_down_to_c"] <= -25
     assert all(w == [] for w in r["in_the_way_to_the_rooms_funnel"].values())
+def test_roof_vent_keeps_its_distance_and_misses_one_hatch():
+    import plumbing_points as X; v = X.vent(); assert {n for n, q in v.items() if not q["ok"]} == {"bay hatch"} and v["rear glass door"]["over_its_top_m"] >= .92 and all(v[n]["m"] >= 3 for n in ("hood air flap", "bed air intake"))
+    way = D["rear_tank_vent"]["way"]; assert way[-1][:2] == D["rear_tank_vent"]["roof_hole"] and way[-1][2] == D["rear_tank_vent"]["top_z"] and all(a[2] <= b[2] for a, b in zip(way, way[1:]))      # always rising, so its own water runs back
+    sys.path.insert(0, str(ROOT / "garden")); import feed_tank as T; r = D["rear_tank_vent"]["outside_mm"] / 2; near = lambda b: min(math.hypot(max(b[0] - x, 0, x - b[1]), max(b[2] - y, 0, y - b[3])) - r for x, y, z in way[2:] if True)
+    assert all(near(b) > 0 for n, b in T.FEED.items()) and near(T.PAN) > 0 and near(T.TANK["box"]) > 0
+def test_heater_drains_over_the_frames_hole():
+    h, f = D["heater_outlet"], yaml.safe_load((ROOT / "chassis/frame-v1.yaml").read_text(encoding="utf-8"))["floor_holes"]["heater_drain"]; x, y, z = h["pipe"][-1]; assert [x, y] == f["house_at"] == D["floor_drains"]["heater: DV-103, 107"]["at"] and h["outside_mm"] < f["hole"] and z + 845 <= 440
+    a = h["funnel"]; assert all(a[0] < v[0] < a[1] and a[2] < v[1] < a[3] and v[2] > a[5] and v[2] == D["nodes"][n]["z"] * 1000 for n, v in h["valves"].items()) and h["hose_end"] == D["collected_outlet"]["hose_end"]
+def test_dark_lamp_states_are_all_named():
+    page = (ROOT / "reports/gate-3/plumbing-open-points.md").read_text(encoding="utf-8"); assert len(D["dark_lamp"]) == 9 and all(w in page for w in ("alarm at 3%", "one gas fan", "smoke", "carbon monoxide", "battery gas", "fire outside", '"Travel"', "both halves off", "supply A dead"))
+def test_garden_tank_is_in_the_drain_list(): s = next(q for q in D["steps"] if "HV-106" in q["what"]); assert "garden tank" in s["run"] and next(q for q in D["steps"] if q.get("wait"))["after"] == [9] and D["nodes"]["XV-104"]["z"] > D["nodes"]["CG"]["z"]
 def test_parts_list_buys_what_the_page_says():
     import csv; q = {k["tag"] if "tag" in k else next(iter(k.values())): " ".join(str(v) for v in k.values()) for k in csv.DictReader((ROOT / "water/plumbing/parts.csv").open(encoding="utf-8"))}; b = D["behind_house_valve"]
     for n in ("PS-102", "PS-103"): assert f"{b['PS-102']['shuts_falling_bar']} bar falling" in q[n] and f"{b['PS-102']['opens_rising_bar']} rising" in q[n]
@@ -187,6 +198,7 @@ def test_ceiling_way_is_the_one_in_the_pipe_list():
     for line, pts in (("cold", {0: "CW", 1: "CR", 3: "CU", 6: "CE", 7: "CF", 8: "CB", 10: "CN"}), ("cold_kitchen", {0: "CU", 3: "CX", 4: "CK"}), ("hot", {0: "HN", 2: "HB", 3: "HF", 4: "HE", 8: "HU", 11: "HX", 12: "HK"})):
         for i, n in pts.items(): assert n is None or W[line][i][2] == pytest.approx(z(n), abs=1), (line, n)
     m = {(q["a"], q["b"]): q["m"] for q in C.pipes(D)}; run = lambda l, a, b: sum(math.dist(p, q) for p, q in zip(W[l][a:b], W[l][a + 1:b + 1])) / 1000
+    m["CR", "CW"] = m["CR", "CG"] + m["CG", "CW"]      # the garden's top-up leaves the riser between them
     for k, l, a, b in ((("CR", "CW"), "cold", 0, 1), (("CU", "CR"), "cold", 1, 3), (("CU", "CE"), "cold", 3, 6), (("CE", "CF"), "cold", 6, 7), (("CU", "CX"), "cold_kitchen", 0, 3), (("CX", "CK"), "cold_kitchen", 3, 4), (("HE", "HF"), "hot", 3, 4), (("HU", "HE"), "hot", 4, 8), (("HU", "HX"), "hot", 8, 11), (("HX", "HK"), "hot", 11, 12), (("CB", "CN"), "cold", 8, 10), (("HB", "HN"), "hot", 0, 2)): assert run(l, a, b) <= m[k] < run(l, a, b) + .16, k
     assert json.loads((ROOT / "water/plumbing/ceiling_fit.json").read_text(encoding="utf-8"))["overlaps"] == []
 def test_one_wall_in_each_garden_tank():
