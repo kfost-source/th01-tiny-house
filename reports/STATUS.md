@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shell: open points closed on paper (2026-12-28)
+
+- **Five pipe holes hold with a glued sleeve each (DEC-083):** heater's drain (67/1,690, cut 50), both holes of the rear tank's overflow (cut 42), frost drains, the tank's vent through the roof (4,376/104). Roof panel 4 may begin at y 160. The trailer's yes to 4,330/180 is still due. SIMULATED on cells of 100 mm, holes by hand.
+- **Outdoor units:** posts with walls of 3 mm stay under yield in the 45 m/s storm with one post open (199 of about 205 MPa; edges of the arms' holes still bend in small spots there). Stronger foam behind the hardest wall bolt: about 0.8 of our limit, 1.02 before. Studs welded into the posts. **The units' own feet are still unproven; two straps over each unit keep it on its arms if they tear.**
+- **Plates** for the garden's tank on the walls, the bar of the rinse bag, rail B with the rack; FP-14 holds 40 kg; load rings for the folded steps at x 2,440 and 3,884, y 1,090 and 1,420.
+- **Weight: 3.1 kg in,** line by line in [the page](gate-3/shell-open-points.md); the garden floor's 26.9 kg are booked already.
+- **Next:** CAD, fixing list, shared numbers; climate's yes to the straps. Pull test PT-56 with the foam block, shaker PT-55. SAF-08 stays unmet until then. Still to be copied to Kurt's computer.
+
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
 
 - **WAITING FOR A REDESIGN, so nobody draws or builds from them:** the **axle hangers** (DEC-074), the **stand and filter of the garden's 25 L feed tank** (DEC-076) and the **roof vent of the rear dirty tank** (SAF-46). What fails:

@@ -1,0 +1,15 @@
+foot, all posts, road: up 391 N, side 303 N: nut_share 0.42, stud_pull_mpa 147.31, opens_at_nmm 10032.11, bending_nmm 4244.21, stud_alone_mpa 170.31, stud_share 0.38
+foot, all posts, storm: up 653 N, side 581 N: nut_share 0.44, stud_pull_mpa 154.46, opens_at_nmm 9461.78, bending_nmm 8133.45, stud_alone_mpa 323.74, stud_share 0.72
+foot, one post open, road: up 570 N, side 366 N: nut_share 0.43, stud_pull_mpa 152.18, opens_at_nmm 9643.74, bending_nmm 5124.46, stud_alone_mpa 208.29, stud_share 0.46
+foot, one post open, storm: up 1021 N, side 696 N: nut_share 0.47, stud_pull_mpa 164.50, opens_at_nmm 8662.36, bending_nmm 9740.49, stud_alone_mpa 394.21, stud_share 0.88
+foot as asked, 1.1 kN up and 0.7 sideways: nut_share 0.48, stud_pull_mpa 166.67, opens_at_nmm 8489.59, bending_nmm 9800.00, stud_alone_mpa 398.62, stud_share 0.89
+half pad: pressure_mpa 4.68, one_half_alone_mpa 10.33, lost_height_mm 0.00, pull_left_n 9095.00
+strap leg, all feet torn: 475 N in wind away
+garden tank, N on one bolt: ledge, 4 bolts 275.76, front rail, 2 bolts 194.44, front rail with the tie gone, parked 366.08, tie, 2 bolts 300.00, strap, 6 bolts 72.99
+hole, heater's drain: skin_share 0.53, foam_share_bare 0.83, stiffness_against_foam 103.89
+hole, overflow up: skin_share 0.56, foam_share_bare 0.66, stiffness_against_foam 122.18
+hole, overflow down: skin_share 0.84, foam_share_bare 0.51, stiffness_against_foam 122.18
+hole, frost drains: skin_share 0.59, foam_share_bare 0.41, stiffness_against_foam 87.50
+hole, tank's vent, roof: skin_share 0.23, foam_share_bare 0.09, stiffness_against_foam 27.31
+rinse bag's bar, N on one bolt: full 398, trial with 100 kg 1238, on the road 425
+rings for the folded steps: stiff_body_n 3888.33, strap_lost_n 1517.69, stop_ahead_n 1177.20

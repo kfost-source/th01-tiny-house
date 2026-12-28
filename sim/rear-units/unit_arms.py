@@ -107,7 +107,7 @@ def worst(s, name="", bolts_too=True):
     return rows
 
 
-CHOSEN = dict(bolts=(60., 480., 760.), post=pipe(20, 2), arm=tube(40, 40, 3), upright=tube(40, 40, 3))
+CHOSEN = dict(bolts=(60., 480., 760.), post=pipe(20, 3), arm=tube(40, 40, 3), upright=tube(40, 40, 3))
 
 
 def cases(s):

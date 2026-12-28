@@ -25,10 +25,10 @@ def grid(a, b, h, marks): out = [a]; [out.extend(np.linspace(p, q, max(1, int(np
 
 
 def run(loads, box, plates, h=30., cover=COVER, hole=None, rail=RAIL, tp=TP, foam="xps", top=3., clamp=False, firm=None, core="pvc"):
-    """loads: [((x, y), kN up)]. firm: a rectangle of firm foam of the kind core instead, x0, x1, y0, y1. Returns per bolt neighbourhood and overall the used share of what is allowed."""
-    x0, x1, y0, y1 = box; ins = lambda v, a, b: sorted({p for p in v if a + 5 < p < b - 5}); X = grid(x0, x1, h, ins([p for q in plates for p in q[:2]] + ([*cover[:2]] if cover else []) + ([*hole[:2]] if hole else []) + ([*firm[:2]] if firm else []), x0, x1)); Y = grid(y0, y1, h, ins([p for q in plates for p in q[2:]] + ([*rail] if rail else []) + ([cover[2]] if cover else []) + ([*hole[2:]] if hole else []) + ([*firm[2:]] if firm else []), y0, y1))
+    """loads: [((x, y), kN up)]. firm: a rectangle of firm foam of the kind core instead, x0, x1, y0, y1. hole: one rectangle x0, x1, y0, y1, or a list of them. Returns per bolt neighbourhood and overall the used share of what is allowed."""
+    holes = [] if not hole else hole if isinstance(hole, list) else [hole]; x0, x1, y0, y1 = box; ins = lambda v, a, b: sorted({p for p in v if a + 5 < p < b - 5}); X = grid(x0, x1, h, ins([p for q in plates for p in q[:2]] + ([*cover[:2]] if cover else []) + [p for q in holes for p in q[:2]] + ([*firm[:2]] if firm else []), x0, x1)); Y = grid(y0, y1, h, ins([p for q in plates for p in q[2:]] + ([*rail] if rail else []) + ([cover[2]] if cover else []) + [p for q in holes for p in q[2:]] + ([*firm[2:]] if firm else []), y0, y1))
     zt = 1.2 + 135; Z = np.array([0, 1.2, 35, 70, 100, zt - tp - 9 if tp else 118, zt - tp if tp else 127, zt, zt + top]); m2 = lambda v: np.unique(np.concatenate([v, (v[1:] + v[:-1]) / 2])); XX, YY, ZZ = m2(X), m2(Y), m2(Z); ny, nz = len(YY), len(ZZ); N = lambda i, j, k: 1 + (i * ny + j) * nz + k
-    out = lambda a, b: cover and cover[0] < a < cover[1] and b < cover[2] or hole and hole[0] < a < hole[1] and hole[2] < b < hole[3]; inp = lambda a, b: any(p[0] < a < p[1] and p[2] < b < p[3] for p in plates)
+    out = lambda a, b: cover and cover[0] < a < cover[1] and b < cover[2] or any(q[0] < a < q[1] and q[2] < b < q[3] for q in holes); inp = lambda a, b: any(p[0] < a < p[1] and p[2] < b < p[3] for p in plates)
     E = {"PLATE": [], "FOAM": [], "TOP": [], "BOT": [], "FIRM": []}; pos = {}; used = set(); e = 0; S = ((0, 0, 0), (2, 0, 0), (2, 2, 0), (0, 2, 0), (0, 0, 2), (2, 0, 2), (2, 2, 2), (0, 2, 2), (1, 0, 0), (2, 1, 0), (1, 2, 0), (0, 1, 0), (1, 0, 2), (2, 1, 2), (1, 2, 2), (0, 1, 2), (0, 0, 1), (2, 0, 1), (2, 2, 1), (0, 2, 1))
     for i in range(len(X) - 1):
         for j in range(len(Y) - 1):
