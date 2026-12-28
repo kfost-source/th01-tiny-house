@@ -21,6 +21,7 @@ STRAPS = (1020, 1160, 1350)                                                     
 DOWN = [(4452, 36, 922), (4452, 36, 885), (4431, 50, 862), (4431, 101, 845), (4431, 101, 548), (4470, 101, 536), (4470, 101, 446), (4515, 101, 400), (4515, 101, 210), (4515, 122, 180), (4515, 122, 112), (4556, 122, 88), (4556, 122, -60)]      # down pipe 22 outside, 19 inside, for overflow, spill pan and both drain valves: through the frost drains' hole of 60 at 4,560/110, ends under every frost valve's mouth
 FLAP = (4448, 4492, 79, 123, 450, 530)                                          # dry flap in it, as in the rooms unit's drain: keeps cold air and insects out, opens under a few mm of water
 OVER = [(4452, 36, 1547), (4452, 36, 924)]                                      # standpipe of the overflow in the corner at the sun wall, 22 outside, in two pieces with a push coupling; beside the pressure tank's round, straight into the down pipe; basket of mesh round its top
+HIGH = (4492, 36, 1552)                                                         # x, y, z at which the high float LS502 opens: 5 over the overflow's edge, close beside the standpipe, so that a lean moves it by less than 1
 COLLAR = 20                                                                     # radius of the sealed collars at both holes in the floor of tank and pan
 HOLES = [(4452, 36), (4452, 202)]                                               # overflow; drain
 FROST = [(4540, 90), (4600, 150), (4560, 170)]                                # DV-102, 104, 106 of plumbing: bodies 24 round, z 40 to 90, ASSUMED
@@ -59,6 +60,7 @@ def pipe_flow(head, d=19): return .6 * pi * d * d / 4 * sqrt(2 * G * 1000 * head
 def overflow(): mesh = pi * 40 * 25 * .5; return dict(basket_times_the_pipe=round(mesh / (pi * 19 ** 2 / 4), 1), comes_l_min=6.7, head_mm=round((6.7 / (pipe_flow(1))) ** 2, 1), to_rim_mm=TANK["box"][5] - tank()["z_edge"], empties_min=round(sum(1 / pipe_flow(h * 23.1 + 60, 12) for h in range(0, 26)), 1))      # 23.1 mm a litre
 
 
+def weir(l_min): return round(1000 * (l_min / 60000 / (1.84 * pi * .019)) ** (2 / 3), 1)      # mm of water over the free edge of the standpipe, the basket's own loss left out
 def hitch(kg=7.5, a=(240, 0), b=4470, pin=-2437, axle=3193): return round(kg * (a[0] - b) / (axle - pin), 1)      # kg less on the hitch; 7.5 kg: tank, pump, filter, lamp in water/parts.yaml
 
 
@@ -121,6 +123,6 @@ def weight():
 
 
 if __name__ == "__main__":
-    print("feed tank", tank(), overflow()); print("suction", prime()); print("hitch", hitch(), "kg"); print("floor tray", tray()); print("root tray, room at both ends", room(), film()); print("catch tray", catch()); W = weight()
+    print("feed tank", tank(), overflow()); print("over the edge, mm: valve open", weir(6.7), "drip of 36 L a day", weir(.025), "L/min that lift LS502", round(6.7 * ((HIGH[2] - OVER[0][2]) / weir(6.7)) ** 1.5, 1)); print("suction", prime()); print("hitch", hitch(), "kg"); print("floor tray", tray()); print("root tray, room at both ends", room(), film()); print("catch tray", catch()); W = weight()
     for n, q in zip(("in", "out for certain", "out likely", "out if the list ever held it"), W): print(n, round(sum(q.values()), 2)); [print(f"   {v:5.2f}  {k}") for k, v in q.items()]
     a, b, c, _ = (sum(q.values()) for q in W); print("difference, kg: certain", round(a - b, 2), "likely", round(a - b - c, 2))

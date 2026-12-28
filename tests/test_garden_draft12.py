@@ -59,3 +59,7 @@ def test_floor_uses_the_thinner_plates():
     import yaml
     assert F.THICK == yaml.safe_load((ROOT / "cad/route/shell_points.yaml").read_text(encoding="utf-8"))["floor"]["thick"] and F.misses() == ([], [], []) and max(g[1] + sum(h[1] for h in F.near(g)) for g in F.G) == pytest.approx(6.55)
     assert re.search(r"6\.55 \| 7\.3", PAGE)
+
+
+def test_the_high_float_sees_an_open_valve_and_ignores_a_drip():
+    over = T.HIGH[2] - T.tank()["z_edge"]; assert 5 * T.weir(.025) < over <= T.weir(6.7) / 2 and "z 1,552" in PAGE and hypot(T.HIGH[0] - T.OVER[0][0], T.HIGH[1] - T.OVER[0][1]) <= 40
