@@ -9,6 +9,7 @@
 - **Do not expect much from the correction where it is darkest.** With the same solid front our model loses 15% on average, but almost nothing in the darkest quarter: a pale wall sends skylight back.
 - **Newer: the garden is now closed up to the ceiling, which costs about 13% again** (`garden-front.md`), counted for the longer garden of floor plan 4. It is not in the numbers below.
 - **With every surface paler it is 32%, with the 2.00 m² skylight as well 46%.**
+- **Newest, 2026-12-28: layout ran floor plan 5 with these paints:** 86% of the daytime hours in Seattle, 89 in Denver ([plan-5.md](plan-5.md)). SIMULATED.
 - **Opening or removing cupboards gives nothing one can measure.** Keep the storage closed. Only a frosted bath door shows, 7% in the middle.
 - **Version 4 is as bright as version 3 without the climate boxes.** The boxes had cost 15%.
 - **My "about 5%" for the smaller skylight was too low.** 2.00 instead of 1.74 m² gives 6 to 8% more at the darkest places, 11 on average and 23 in the middle of the room.
@@ -37,7 +38,7 @@
 
 | Change | Light | Why not |
 | --- | --- | --- |
-| Shelf over the rear door out | 0 | loses storage |
+| Shelf over the rear door out | 0 | loses storage. **Out since floor plan 5,** its things moved to the entrance cupboard (DEC-084) |
 | Cleaning cupboard only 1,300 high | 0 | loses storage |
 | Bath door frosted, 0.7 let through | +1%, 7 in the middle | a real but small gain at the entrance; less private, weight and fire of the pane open. In reserve |
 | Bath wall frosted above 1,100 | 0 | |
