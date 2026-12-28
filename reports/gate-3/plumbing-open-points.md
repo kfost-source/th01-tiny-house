@@ -158,7 +158,7 @@ Outside x 43 to 138, y 43 to 128, z 130 to 370, as before.
 - **To find before buying:** gap and range of the pressure switches (a gap of 0.3 bar), contacts for milliamps, US drinking water listing of all of them, setting of the flow switch for water that runs downward, whether it empties, a house valve with an end switch.
 
 - **Each vessel's gas can be read and filled from the front,** once a year with its water side empty: AC-101 and AC-103 by thin lines to a plate at 4,500 to 4,560, 222 to 232, z 700 to 730; AC-102 by one to 440/1,660/450 and AC-104 at its own valve, both under the third tread. Plate marked "AC-101 1.8 bar" and "AC-103 0.3 bar". A line that leaks empties its vessel: tight for a week before use, to be tried.
-- **PS-104, a second cold switch like PS-102,** 4,480 to 4,516, 57 to 132, z 115 to 151, straight off the line to the riser; PS-102 above it, z 159 to 195. Stubs rise 3 mm so they empty, both plugs face the front. **Twice a year:** pull one cold switch's plug, open a cold tap, it runs while hot rests; then the other plug. Its 0.2 kg stand on wiring's page, branch `gate3/wiring-last-points`, still to reach main.
+- **PS-104, a second cold switch like PS-102,** 4,466 to 4,502, 57 to 132, z 115 to 151, off the line to the riser; PS-102 above it, z 159 to 195. Stubs rise 3 to 9 mm so they empty, both plugs face the front. **Twice a year:** pull one cold switch's plug, open a cold tap, it runs while hot rests; then the other plug. Its 0.2 kg stand on wiring's page, branch `gate3/wiring-last-points`, still to reach main.
 
 ## 5. Leak tapes
 
