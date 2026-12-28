@@ -3,7 +3,7 @@
 
 2026-12-28. **FIRST LIST, on paper only. Plates are glued in while the panels are made, so nothing on this list can be added later.** Loads CALCULATED by hand sums or taken from the owners' pages; plates from the shell thread, CALCULATED, not reviewed, never pulled. Places from their owners or set here, **checked one by one against floor plan 5. What later decisions withdrew or moved is corrected; the full check against house draft 12 is still to come.**
 
-**85 things, 253 points, about 82 kg of plates. 8 things have no place at all, 13 ask more than their plate may carry, 20 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
+**84 things, 251 points, about 81 kg of plates. 7 things have no place at all, 13 ask more than their plate may carry, 22 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
 
 x runs from the inside of the front wall to the rear, y from the sun wall to the door wall, z up from the house floor, mm. Load: kN on one point, 1.5 counted in, one neighbour open. Allowed: shell's table with a factor of 2 inside, less near a hole, and less near another plate by how hard that one is pulled.
 
@@ -35,7 +35,6 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | FP-21 | Gas sensor and relay at each climate unit | Climate | 4 | 0.04 | not chosen, not weighed (05:33 UTC). **Each unit also needs a gas fan of 110 L/s that always runs (SAF-25); plan 5 has none and its weight is not in here**; kg ASSUMED |
 | FP-55 | Extinguisher at the rear glass door | Layout | 2 | 0.18 | fire asks: side away from the gas pipes, z 800 and 1,050, reachable from the threshold, not over the hob, not behind the open door. Only 126 mm of wall lie there between door hole and kitchen block |
 | FP-71 | Spare fan with two dampers | Air | 2 | 0.32 | weight assumed, count is a guess; needs an intake of its own |
-| FP-80 | Eye and skin rinse | Interior | 2 | 1.59 | new in plan 4: 27 kg full, empty on the road, over the garden trays at x 3,240 to 3,560, y 250 to 550, z 1,700 to 2,100. In front of the window, so nothing there to screw it to |
 | FP-82 | Alarm panel by the entrance door | Controls | 2 | 0.18 | not in the cabinet: a person going out has to see it (network thread, 06:08 UTC). Weight and count ASSUMED, already in the 35 kg of the cabinet |
 | FP-91 | Long garden tanks, wall side | Plumbing | 2 | 2.90 | how their back edge is held down is not solved |
 | FP-96 | Bed door, post and hinges | Windows | 2 | 0.35 | plan 5 has the post at x -30 to 0, y 2,106 to 2,146; the bed wall's last points are at y 1,520 |
@@ -48,6 +47,8 @@ Under 20 mm to a hole is listed: there a plate loses up to a fifth of its value,
 | --- | --- | --- |
 | Dosing machine, two wall shoes | sun, 3,776/238 | behind the wheel cover |
 | Power bay, feet of its frame | floor, 2,205/1,640 | plate lies 19 mm in the hole of the battery lead A plus |
+| Water heater under the stairs | floor, 160/1,750 | plate ends 8 mm from the hole of the heater's drain |
+| Stair wall | floor, 100/1,623 | plate lies 18 mm in the hole of the heater's drain |
 | Bed ladder door side, four plates of two bolts | door, -1,700/1,270 and -1,450/1,270 and -1,200/1,270 and -950/1,270 | plate ends 0 mm from the hole of the bed window door side |
 | Bed ladder sun side, four plates of two bolts | sun, -1,950/1,270 and -1,700/1,270 and -1,450/1,270 and -1,200/1,270 | plate ends 0 mm from the hole of the bed window sun side |
 | Bath ladder, two bars of four bolts | sun, 830/810 | plate ends 0 mm from the hole of the bath window |
@@ -103,7 +104,7 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-29 | Long garden tanks, front rings | Plumbing | floor | 1,700, 1,900 | 775 | 0 | 2 | 2.90 | shared 1 | set | one of two straps lost (gate3/garden-safe-food 6a13fd25), Plumbing has to say yes |
 | FP-30 | Water treatment vessels | Plumbing | floor | 3,414 | 355, 680 | 0 | 2 | 2.93 | shared 2 | set | Garden's places, Plumbing has to say yes |
 | FP-31 | Water treatment vessels, back | Plumbing | sun | 3,310, 3,550 | 0 | 370 | 2 | 2.93 | wall 200, 3.05 | drawn | the same; two plates of 200 x 200 instead of three points |
-| FP-32 | Water heater under the stairs | Plumbing | floor | 160, 625 | 1,750, 2,080 | 0 | 4 | 0.70 | floor, 1.89 | set | 10.4 kg and its water, rounded up, ASSUMED. The plate at 160/1,750 is cut beside the heater's drain hole at 67/1,690 (DEC-083) |
+| FP-32 | Water heater under the stairs | Plumbing | floor | 160, 625 | 1,750, 2,080 | 0 | 4 | 0.70 | floor, 1.67 | set | 10.4 kg and its water, rounded up, ASSUMED. The plate at 160/1,750 is cut beside the heater's drain hole at 67/1,690 (DEC-083) |
 | FP-34 | Toilet | Plumbing | floor | 140, 460 | 1,070, 1,390 | 0 | 4 | 1.50 | floor, 3.27 | set | a person who sways, ASSUMED |
 | FP-35 | Grab bar in the shower | Interior | sun | 80, 360 | 0 | 950 | 2 | 1.67 | wall 160, 2.00 | set | 1,112 N with 1.5, level |
 | FP-36 | Level grab bar under the bath window | Anchors | sun | 880, 1,080 | 0 | 680 | 2 | 1.35 | wall, 1.38 | drawn | 0.9 kN with 1.5. Ladder page e84be5b1: clear of the ladder's upper bar; whether a hand reaches it over the sill is assumed, to be tried |
@@ -113,7 +114,7 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-41 | Side wall 1 beside the dosing machine | Garden | sun | 3,621 | 0 | 800, 1,180 | 2 | 0.17 | wall, 1.44 | set | Garden's place, plan 4 draws the wall at x 3,623 to 3,653. Bolts sealed, gas-tight to 1,250 mm; weight ASSUMED |
 | FP-42 | Bath wall | Interior | floor | 1,195 | 250, 780 | 0 | 2 | 0.90 | floor, 2.34 | set | the grab bar on it, 0.9 at its lower and upper hold; basin 14 kg hangs on it too |
 | FP-43 | Bath wall, head | Interior | ceiling | 1,195 | 250, 780 | 2,440 | 2 | 0.90 | roof, 1.05 | set | as its foot. The wall is 2,100 high, two square tubes of 25 mm go on to the ceiling |
-| FP-44 | Stair wall | Interior | floor | 100, 1,100 | 1,623 | 0 | 2 | 0.90 | floor, 2.28 | set | somebody leans on it. The plate at x 100 is cut beside the heater's drain hole (DEC-083) |
+| FP-44 | Stair wall | Interior | floor | 100, 1,100 | 1,623 | 0 | 2 | 0.90 | floor, 1.82 | set | somebody leans on it. The plate at x 100 is cut beside the heater's drain hole (DEC-083) |
 | FP-45 | Stairs with drawers | Interior | floor | 810, 940 | 1,720, 2,070 | 0 | 4 | 1.30 | floor, 1.94 | set | 26 kg and 60 of contents, low steps full; the middle is a guess |
 | FP-46 | Stairs, top | Interior | front | ? | 1,720, 2,070 | 950 | 2 | 1.30 | wall, 2.40 | set | the same body, held at the step of the house |
 | FP-47 | Handrail at the stairs | Interior | door | 930, 550, 150 | 2,146 | 1,194, 1,544, 1,912 | 3 | 1.35 | wall, 2.40 | set | 0.9 kN with 1.5; x and z, 900 over the line of the steps. A second rail bolts through the stair wall |
@@ -145,7 +146,6 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-77 | Side wall 1, floor | Garden | floor | 3,621 | 355, 450 | 0 | 2 | 0.17 | shared 2 | set | the same body |
 | FP-78 | Climate unit at the sun side of the rear wall | Climate | rear | 4,676 | 130, 659 | 2,070, 2,230 | 4 | 0.43 | wall, 1.56 | set | box y 30 to 759, the same heights; as the other one |
 | FP-79 | Pots pull-out | Interior | door | 2,330, 2,550 | 2,146 | 300, 780 | 4 | 1.74 | wall, 1.94 | set | new in plan 4: 14 kg and 30 of contents, x 2,216 to 2,616 |
-| FP-80 | Eye and skin rinse | Interior | open | ? | ? | ? | 2 | 1.59 | wall, if it is one, 2.40 | open | new in plan 4: 27 kg full, empty on the road, over the garden trays at x 3,240 to 3,560, y 250 to 550, z 1,700 to 2,100. In front of the window, so nothing there to screw it to |
 | FP-82 | Alarm panel by the entrance door | Controls | open | ? | ? | ? | 2 | 0.18 | wall, if it is one, 2.40 | open | not in the cabinet: a person going out has to see it (network thread, 06:08 UTC). Weight and count ASSUMED, already in the 35 kg of the cabinet |
 | FP-91 | Long garden tanks, wall side | Plumbing | open | ? | ? | ? | 2 | 2.90 | wall, if it is one, 2.40 | open | how their back edge is held down is not solved |
 | FP-92 | Narrow garden tank, rings | Plumbing | floor | 2,020, 2,062 | 235, 775 | 0 | 4 | 1.13 | shared 1 | set | gate3/garden-safe-food 6a13fd25; stops at both ends, their bolts are not drawn yet |
@@ -159,7 +159,7 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-100 | Feed tank T-501, second strap strip | Garden, Shell | sun | 4,610 | 0 | 1,185 | 1 | 0.07 | tank strap, 1.20 | drawn | DEC-083, x 4,610, same heights |
 | FP-101 | Bar of the rinse bag, over the garden window | Interior, Shell | sun | 2,950 | 0 | 2,350 | 1 | 1.24 | rinse bar, 2.60 | drawn | DEC-083 and DEC-084: two M6 at x 2,900 and 3,000, z 2,345; 0.43 on the road, 1.24 in the trial with 100 kg. Only with the block of stronger foam x 2,850 to 3,300, z 2,300 to 2,440; bar at most 50 off the wall |
 | FP-102 | Rail B over the garden, one plate with the rack's upper bolt | Garden, Shell | sun | 3,170 | 0 | 2,365 | 1 | 1.40 | rail and rack, 2.50 | drawn | DEC-083: rail B x 3,129 and 3,209, z 2,394; rack x 3,145, z 2,335. With the same foam block. If the rack's bracket pries, 2.3 and 0.90 of the allowed: garden draws it so that it does not |
-| FP-103 | Load rings behind the folded steps, crates | Layout | floor | 4,550 | 1,090, 1,420 | 0 | 2 | 2.50 | floor 160, 4.39 | drawn | rings at x 4,575, 25 off the middle of their plates (DEC-083, section 4b), flush: 50 kg of crates, holders, plate and beam give 0.98 upward, 1.5 are left for tightening, 0.7 a strap at most. A stop against sliding and the cross strap's points are still to be drawn |
+| FP-103 | Load rings behind the folded steps, crates | Layout | floor | 4,550 | 1,090, 1,420 | 0 | 2 | 2.50 | crate ring, 2.50 | drawn | rings at x 4,575, 25 off the middle of their plates (DEC-083, section 4b), flush: 50 kg of crates, holders, plate and beam give 0.98 upward, 1.5 are left for tightening, 0.7 a strap at most. A stop against sliding and the cross strap's points are still to be drawn |
 
 ## Outside: no plate and no value yet
 

@@ -14,7 +14,7 @@ Axes as in the plan: x from the front wall of the lower room to the rear, y from
 | Plate of the rear door | 3,960 to 4,207 | 860 to 1,520 | 470 to 495 | road only, on crates and tub |
 | Two plate holders, flat | 3,968 to 4,333 | 865 to 1,137, 1,145 to 1,417 | 495 to 545 | road only, on the plate |
 | Beam of the rear landing's rail, on edge | 3,860 to 4,630 | 1,430 to 1,480 | 495 to 655 | road only; the truck has no place for it |
-| **Two crates, on the floor behind the steps** | 3,950 to 4,544 | 900 to 1,500 | 0 to 400 | road only. Behind the steps, because their treads lie tilted when folded |
+| **Two crates, on the floor behind the steps** | 3,945 to 4,539 | 900 to 1,500 | 0 to 400 | road only. Behind the steps, because their treads lie tilted when folded |
 | Table and stools in the aisle | out | | | they ride in the truck |
 | Linen cabinet | 875 to 1,120 | 0 to 500 | 0 to 450 | as `bath.yaml` has it |
 | Closed strip for both pipes | 1,120 to 1,180 | 0 to 500 | 0 to 450 | as `ceiling_water.yaml` has it: two openings of 60 cm², each with a rail 20 ahead. The plan now agrees |
@@ -23,15 +23,15 @@ Axes as in the plan: x from the front wall of the lower room to the rear, y from
 | **Rinse tub, folded, at home** | 1,480 to 1,550 | 440 to 740 | 12 to 612 | on edge in the entrance cupboard, right behind its rolling front. On the road flat on the crates |
 | Rinse tub, in use | 2,740 to 3,340 | 860 to 1,160 | 0 to 200 | under the rinse's head |
 | **Two folding cans for the caught water** | 1,410 to 1,478 | 440 to 740 | 12 to 312 | about 19 L each, folded, beside the tub, on the road too |
-| **Exchanger's outlet** | 50 to 190 | sun wall | 2,055 to 2,135 | was 860 to 1,010. A slot flush with the wall |
-| **Air intake** | 90 to 310 | far wall | 2,300 to 2,350 | 50 lower and 30 forward; also flush |
+| **Exchanger's outlet** | 50 to 190 | sun wall | 1,980 to 2,110 | 140 x 130, shell's final cut. A slot flush with the wall |
+| **Air intake** | 90 to 310 | far wall | 2,215 to 2,325 | 220 x 110, shell's final cut; also flush |
 | Used-air duct to the outlet | 710 to 850, then 50 to 850 | 250 to 145, then 145 to 5 | 2,110 to 2,250 | from the exchanger's sun side forward along the wall, then down inside the wall to the slot |
 | Fresh air from the exchanger to the bed's silencer | 855 to 995, then 5 to 995 | the same | 2,255 to 2,395 | right above the used-air duct |
 | Silencer to the bed | 5 to 185 | 160 to 1,160 | 2,258 to 2,438 | 148 higher, 160 farther to the door side |
 | Used-air silencer, and its duct to the exchanger | 375 to 555, then to 705 | 290 to 1,290, then 290 to 150 | 2,110 to 2,290 | 40 farther to the door side |
 | Preheater, straight duct after it | 114 to 406, 187 to 373 | 1,300 to 1,592, 1,002 to 1,300 | 2,223 to 2,426, 2,250 to 2,400 | taper of 16 to the flat duct over the stairs |
 | Cold duct to the exchanger | 187 to 373, then to 565 | 1,002 to 870, then 870 to 600 | 2,292 to 2,432 | between and over the silencers |
-| Load rings, middles | 2,440 and 3,884; two more at 4,610 | 1,090 and 1,420 | flush | four by shell; **the last two, with plates, are new, for the crates** |
+| Load rings, middles | 2,440 and 3,884; two more at 4,575 | 1,090 and 1,420 | flush | four by shell; **the last two, with plates, are new, for the crates** |
 | **Stop bar, front** | 2,470 to 2,490 | 894 to 1,511 | 0 to 60 | road only; corner angles up to z 95, feet round the rings |
 | **Stop bar, rear** | 3,834 to 3,854 | 864 to 1,541 | 0 to 60 | road only; steel corners up to z 165 |
 | **Bath curtain** | 1,181 to 1,209 | 900 to 1,608 | 20 to 2,050 | in the wall's opening, drawn open toward y 1,608, away from the main switch |
@@ -100,9 +100,9 @@ The garden pumps the caught water into two cans that go to a collection point. *
 
 ## Fresh air: the outlet leaves the bath window's side
 
-**Newer than the figures below: shell's final cuts ([shell-open-points.md](../gate-3/shell-open-points.md), section 4b, DEC-083).** Outlet slot z 1,980 to 2,110, 140 x 130; intake slot z 2,215 to 2,325, 220 x 110; string 3.105 m. The flat duct to the intake comes in at z 2,299 to 2,395, x 90 to 310. The new load rings stand at x 4,575, the crates at x 3,945 to 4,539, and each strap is tightened by hand to 0.7 kN at most. CAD draws these.
+**Newer than the figures in this section: shell's final cuts ([shell-open-points.md](../gate-3/shell-open-points.md), section 4b, DEC-083).** Outlet slot z 1,980 to 2,110, 140 x 130; intake slot z 2,215 to 2,325, 220 x 110; string 3.105 m. The flat duct to the intake comes in at z 2,299 to 2,395, x 90 to 310. The new load rings stand at x 4,575, the crates at x 3,945 to 4,539, and each strap is tightened by hand to 0.7 kN at most. The table "What CAD draws" above holds them; where a sum below was made with the older places, it says so.
 
-**Climate's reader found a danger:** the exchanger's used air is damp. In frost it could ice up the bath window, its latches, the ladder's post at x 1,200 and the ladder: a way out (SAF-40). The outlet at x 1,000 to 1,140 ended 170 above that window. **It moves to the front end of the same wall: a slot at x 50 to 190, z 2,055 to 2,135.**
+**Climate's reader found a danger:** the exchanger's used air is damp. In frost it could ice up the bath window, its latches, the ladder's post at x 1,200 and the ladder: a way out (SAF-40). The outlet at x 1,000 to 1,140 ended 170 above that window. **It moves to the front end of the same wall: a slot at x 50 to 190, first at z 2,055 to 2,135, by shell's final cut z 1,980 to 2,110.**
 
 | | Before, x 1,000 | **Now, x 50 to 190** | Climate's duct outdoors, mouth at x 1,450 |
 | --- | --- | --- | --- |
@@ -119,7 +119,7 @@ CALCULATED: outer faces y -137 and 2,283, roof's top at 2,560. The string counts
 - **Why slots:** lamps and reflectors already use the whole width, so a cap might stand out 9 mm. Both ducts turn down inside the wall, 137 thick, and end in a slot flush with it: outlet 140 x 80, 1.3 m/s at 15 L/s and 4 at 45. The air leaves straight outward, away from wall and windows. Rain runs out over a sloped sill. **Grilles sit inside the slots:** the drawing has them 12 proud of the wall, which would be too wide on both sides (CAD). **5 cm to spare on 3 m: a tape on the finished house decides.**
 - **0.31 m is less than the 0.9 m a guide for homes asks from a window that opens. SAF-40 stays unmet there until the frost trial has passed.** Hinges and the open leaf are now the nearest parts, latches and ladder are far. **Trial:** a night at -20 °C with 15 L/s; then bath window, the bed window on this wall, their hinges, latches and both ladders all work by hand. And smoke in wind with each window open.
 - **Ice under the slot:** the low power box stands 2.2 m below, x 100 to 1,100, and somebody may stand there. The sill gets a drip edge; whoever goes there in frost looks up first. Electrical looks at plug and lid.
-- **Shell has to say yes** to the cut x 50 to 190, z 2,055 to 2,250 in the sun wall and to the intake's, x 90 to 340, z 2,300 to 2,440 in the far wall: foam is gone there, near the corner where the raised part begins. Nothing is cut before that run.
+- **Shell has said yes to other heights** (section 4b there). Asked were x 50 to 190, z 2,055 to 2,250 in the sun wall and x 90 to 340, z 2,300 to 2,440 in the far wall: foam is gone there, near the corner where the raised part begins. Nothing is cut before that run.
 - **Looked at as well:** a duct indoors to the rear (the control cabinet fills the wall up to the ceiling from x 1,215); through the roof (solar panels to x 1,602); under the floor (2.4 m of duct through the bath, damp air under the tanks); through the underside of the raised part (a duct through the bed space, ice over hitch and cables).
 - **All four ducts of the exchanger now have a way as blocks of 140,** insulation inside them. The exchanger's ports are ASSUMED on its sun side: **the maker's drawing decides whether it fits.** Weight stays inside climate's duct line.
 - **Bath window open:** the exchanger runs on, says climate.
@@ -150,7 +150,7 @@ CALCULATED: outer faces y -137 and 2,283, roof's top at 2,560. The string counts
 | On the road | About, kg | Held by |
 | --- | --- | --- |
 | Folded steps with posts and rail | 60 | two straps lengthwise between the rings at x 2,440 and 3,884, and the stops below |
-| Crates 24.5, two chairs 6, plate and holders 14, beam 3.5, tub and cans 2 | 50 | two straps lengthwise from x 3,884 to 4,610, one strap across. **At most 30 kg in the crates** (50 before) |
+| Crates 24.5, two chairs 6, plate and holders 14, beam 3.5, tub and cans 2 | 50 | two straps lengthwise from x 3,884 to 4,575, hand-tight to 0.7 kN at most, one strap across. **At most 30 kg in the crates** (50 before) |
 
 **Stops of the steps** (`sim/loading/step_stops.py`, by hand, CALCULATED: 60 kg, 0.8 g forward, 0.5 rearward and sideways, times 1.5, one foot doing all of it):
 
@@ -203,7 +203,7 @@ Weights ASSUMED unless marked.
 
 | Who | What |
 | --- | --- |
-| Shell | cuts for outlet and intake; stops' pull on the rings' plates; two more rings at x 4,610 |
+| Shell | cuts for outlet and intake; stops' pull on the rings' plates; two more rings, by shell at x 4,575 |
 | Garden, front | **yes to the shoe, 1.66 times to yield;** anything more on that rail needs a new run |
 | Chemicals | tub, its width and thinned acid |
 | Fire | does a curtain do for the bath, and in which class; laptops in a steel box in the entrance cupboard |

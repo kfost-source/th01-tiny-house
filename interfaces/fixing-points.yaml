@@ -27,6 +27,7 @@ plates:      # shell's table of 06:04 UTC, passed on by the coordinator: allowed
   tank strap: {size: [40, 370], thick: 3, kg: .12, kn: 1.2, holds: 3, edge: true}
   rinse bar: {size: [180, 90], thick: 4, kg: .17, kn: 2.6, holds: 2, edge: true}      # 0.47 of the allowed in the trial, SIMULATED with the foam block
   rail and rack: {size: [130, 120], thick: 5, kg: .21, kn: 2.5, holds: 3, edge: true}      # 0.55 of the allowed, the same run
+  crate ring: {size: [160, 160], thick: 8, kg: .55, kn: 2.5, holds: 1, edge: true}      # DEC-083, section 4b: 2.5 with the neighbouring ring loaded, 3.2 alone; the ring stands 25 off the middle
 near:        # share of the value that is left, by free distance in mm; between them straight lines, the last one of each ASSUMED
   hole:  [[0, .8], [20, 1]]
   plate: [[0, .5], [40, .65], [80, .75], [130, .9], [163, 1]]
@@ -51,6 +52,14 @@ holes:       # finished holes, same plan; kitchen drain by plumbing.md. [wall, a
   - [floor, 2410, 2470, 630, 690, drain at 2440/660]
   - [floor, 2416, 2464, 456, 504, drain at 2440/480]
   - [floor, 3770, 3830, 370, 430, drain at 3800/400]
+  - [floor, 42, 92, 1665, 1715, "heater's drain"]
+  - [floor, 419, 461, 1646, 1688, "heater's second way, D7"]
+  - [floor, 519, 611, 1569, 1611, "front tank's two vents"]
+  - [floor, 4309, 4351, 479, 521, "overflow, up"]
+  - [floor, 4309, 4351, 159, 201, "overflow, down"]
+  - [floor, 4422.5, 4457.5, 92.5, 127.5, "rooms unit's drain"]
+  - [floor, 4530, 4590, 80, 140, "frost drains"]
+  - [ceiling, 4355, 4397, 83, 125, tank vent]
   - [door, 3866, 3986, 2270, 2390, hood outlet]
   - [ceiling, 1714, 3538, 89, 1030, skylight]
   - [floor, 2246, 2278, 1674, 1706, battery lead A plus]
@@ -139,7 +148,7 @@ items:
   - {n: "Side wall 1, floor", by: Garden, body: sidewall, wall: floor, x: [3621], y: [355, 450], stands: 2, place: set, why: "the same body"}
   - {n: "Climate unit at the sun side of the rear wall", by: Climate, wall: rear, y: [130, 659], z: [2070, 2230], kg: 10.8, at: [4576, 394, 2144], place: set, why: "box y 30 to 759, the same heights; as the other one"}
   - {n: "Pots pull-out", by: Interior, wall: door, x: [2330, 2550], z: [300, 780], kg: 44, at: [2416, 1865, 575], place: set, why: "new in plan 4: 14 kg and 30 of contents, x 2,216 to 2,616"}
-  - {n: "Eye and skin rinse", by: Interior, wall: any, count: 2, kg: 27, place: open, why: "new in plan 4: 27 kg full, empty on the road, over the garden trays at x 3,240 to 3,560, y 250 to 550, z 1,700 to 2,100. In front of the window, so nothing there to screw it to"}
+  - {n: "Eye and skin rinse", by: Interior, wall: any, place: gone, why: "the bag now hangs from the bar over the garden window, line \"Bar of the rinse bag\" (DEC-084)"}
   - {n: "Catch tank under the stairs, side", by: Plumbing, wall: any, place: gone, why: "the same tank"}
   - {n: "Alarm panel by the entrance door", by: Controls, wall: any, count: 2, kg: 3, place: open, why: "not in the cabinet: a person going out has to see it (network thread, 06:08 UTC). Weight and count ASSUMED, already in the 35 kg of the cabinet"}
   # shared floor plates, Garden's drawing garden/floor_points.py. A thing with "stands" stands on these and has no plate of its own
@@ -163,7 +172,7 @@ items:
   - {n: "Feed tank T-501, second strap strip", by: "Garden, Shell", wall: sun, plate: tank strap, x: [4610], z: [1185], kn: .07, place: drawn, why: "DEC-083, x 4,610, same heights"}
   - {n: "Bar of the rinse bag, over the garden window", by: "Interior, Shell", wall: sun, plate: rinse bar, x: [2950], z: [2350], kn: 1.24, place: drawn, why: "DEC-083 and DEC-084: two M6 at x 2,900 and 3,000, z 2,345; 0.43 on the road, 1.24 in the trial with 100 kg. Only with the block of stronger foam x 2,850 to 3,300, z 2,300 to 2,440; bar at most 50 off the wall"}
   - {n: "Rail B over the garden, one plate with the rack's upper bolt", by: "Garden, Shell", wall: sun, plate: rail and rack, x: [3170], z: [2365], kn: 1.4, place: drawn, why: "DEC-083: rail B x 3,129 and 3,209, z 2,394; rack x 3,145, z 2,335. With the same foam block. If the rack's bracket pries, 2.3 and 0.90 of the allowed: garden draws it so that it does not"}
-  - {n: "Load rings behind the folded steps, crates", by: Layout, wall: floor, plate: floor 160, x: [4550], y: [1090, 1420], kn: 2.5, place: drawn, why: "rings at x 4,575, 25 off the middle of their plates (DEC-083, section 4b), flush: 50 kg of crates, holders, plate and beam give 0.98 upward, 1.5 are left for tightening, 0.7 a strap at most. A stop against sliding and the cross strap's points are still to be drawn"}
+  - {n: "Load rings behind the folded steps, crates", by: Layout, wall: floor, plate: crate ring, x: [4550], y: [1090, 1420], kn: 2.5, place: drawn, why: "rings at x 4,575, 25 off the middle of their plates (DEC-083, section 4b), flush: 50 kg of crates, holders, plate and beam give 0.98 upward, 1.5 are left for tightening, 0.7 a strap at most. A stop against sliding and the cross strap's points are still to be drawn"}
 outside:     # shell's plates are for the inside; nobody has a value for the outer skin
   - ["Two outdoor climate units, one over the other", "Shell, Climate", "on two uprights at the rear wall, six wall bolts with plates and bushes behind the skin (shell-rear-units.md, house draft 12). The house travels with them only after the shaker test PT-55; pull test PT-56"]
   - ["Two battery gas pipes, never joined: clamps every 0.5 m, folding joint at the roof edge, a catch for the folded top", "Gas, Pack, Build", "sun-side rear corner, x 4,960 and 5,095, to 1.5 m over the roof panels. Raised, one pipe: 57 N and 43 Nm in a 22 m/s gust, 241 N and 180 Nm at 45 (floor-battery-duct.md). Road shake not counted"]

@@ -47,7 +47,7 @@
 | **At the front wall, and over the truck on bed deck or shelf** | **nothing** |
 
 - [ ] **Only these.** Hitch too heavy: empty the stairs first.* <!-- sway, SAF-38 -->
-- [ ] **Rear steps folded in the aisle, nothing on them, stop bars, blocks, straps: [page 23](23-taking-the-steps-off.md).** Straps still open: crates, chairs stay at home. <!-- SAF-40, SAF-08, guides -->
+- [ ] **Driving with steps or crates in the aisle is forbidden until their straps are tried; crates, chairs stay at home.** Then: [page 23](23-taking-the-steps-off.md). <!-- SAF-40, SAF-08, guides -->
 - [ ] Every latch shut. Nothing loose. <!-- SAF-05, SAF-08 -->
 - [ ] At most 295 lb (134 kg) in the last metre at the rear wall.* <!-- SAF-38, guides -->
 
