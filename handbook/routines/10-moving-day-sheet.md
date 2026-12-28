@@ -31,7 +31,7 @@
 | 07:30-07:36 | B | 07:52-07:58 | Garden lids, plugs, pump pulses; sink washed |
 | 07:36-08:14 | A | 07:58-08:36 | Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) |
 | 08:14-08:24 | B | 08:36-08:46 | Climate units, hob off; latches, windows; 12 L to cab. **All out but one** |
-| 08:24-08:50 | both | 08:46-09:12 **helper** | Red switch, roof solar off, one minute, measure; [steps up](19-steps-at-the-doors.md) |
+| 08:24-08:50 | both | 08:46-09:12 **helper** | Red switch, roof solar off, one minute, measure; [steps up](23-taking-the-steps-off.md) |
 | 08:50-09:03 | A | 09:12-09:25 | Both waste tanks empty |
 | 09:03-09:18 | both | 09:25-09:40 **helper** | Window ladders onto the rack, tied |
 | 09:18-09:22 | A | 09:40-09:44 | House straps off. Somebody stays here now |

@@ -4,7 +4,7 @@
 >
 > **NOBODY RELIES ON THESE STEPS YET.** Design on paper; load test, wet test and trials with people come first. <!-- SAF-40 -->
 
-**In danger: out at once, the nearest way without smoke or fire.** Hanging and taking off: [page 19](19-steps-at-the-doors.md). <!-- SAF-40 -->
+**In danger: out at once, the nearest way without smoke or fire.** Hanging: [page 19](19-steps-at-the-doors.md); taking off: [page 23](23-taking-the-steps-off.md). <!-- SAF-40 -->
 
 **One person at a time on a flight. Whoever needs help on steps sleeps elsewhere.*** <!-- SAF-40 -->
 

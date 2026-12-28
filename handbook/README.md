@@ -51,7 +51,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | Trailer brake lever | In the truck's cab: brakes only the house |
 | Anti-lock lamp | In the cab. Comes on when the house brakes have a fault |
 | READY lamp | In the cab. Dark: stay parked. It must stay dark in gusts over 22 mph (10 m/s) measured or forecast, with a strap or step still on, a dead fire-alarm board, a battery cell at 108 °F (42 °C) or any alarm. Lit proves nothing yet: the program still has to learn all this. The lamp in a START button is another one and only means "now press BOX" |
-| Both doors' steps | Insulated steps that hang on the house at the front door and at the rear glass door, each with a landing rail. Drawn on paper, load test still ahead: [steps](routines/19-steps-at-the-doors.md) |
+| Both doors' steps | Insulated steps that hang on the house at the front door and at the rear glass door, each with a landing rail. Drawn on paper, load test still ahead: [steps](routines/19-steps-at-the-doors.md), [taking them off](routines/23-taking-the-steps-off.md) |
 | Fire-alarm board | The part that listens for a fire under or beside the house (planned) |
 | Fire floor, two guards | The fire barrier between battery and rooms. One guard is the steel plate under the battery, between the wheels, with one painted spot for a jack. The other, behind the rear wheels, shields the gas pipes: no jack there |
 | Chocks | Wedges in front of and behind the wheels |
