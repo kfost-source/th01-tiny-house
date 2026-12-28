@@ -2,6 +2,17 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Control program, eighth round (2026-12-28)
+
+- **What it is:** the program that runs water, power, climate and garden, tried in a simulated house. **A simulation only, away from people.** Page: [controls.md, eighth round](gate-1/controls.md), decision DEC-081.
+- **New:** it watches the water lock (lines 494 to 499, 930), counts the rinse after a scald trip, feeds the garden from 24 L, calls a garden tank that leaks or overfills, starts pump and heater one after the other after every blackout, and says when dry taps wait for the water reset.
+- **Stricter, as the pages ask:** 90% in both battery halves at bedtime on every night with shore power; everybody out at 28 °C without cooling, and at 40% of one half on battery in the cold; nobody who needs help alone from 25 °C; hot water lamp after an hour at 60 °C; taps rest at 75% of the front grey tank; road water 4, 3 and 2 L; alarm test for 19 devices.
+- **Fault cases (SIMULATED):** @@STATUS@@
+- **Five separate readers, 48 findings,** mended with tests or in the open list. **The mends of the last ten are read by their author only.**
+- **Unproven or unmet:** no trial on real parts; hot water stays forbidden (SAF-18), sleeping aboard too. The program has no wire that shuts the main valve for a leak it finds alone, and sees neither relay of the water chain.
+- **Next:** wiring draws the wires asked for; round 9: shorter alarm round (SAF-45), more real switches in the simulated house.
+- Still to be copied to Kurt's computer.
+
 ## Home server: clean stop, forecast to the controllers, sleep and tow pages (2026-12-28)
 
 - **Clean stop (DEC-086):** at the control program's word `server_rests` the phones get a message and Home Assistant ends by itself, 19 s of the 300 in simulation, history whole. When the word goes away the screens come back by themselves (27 s). SIMULATED with the real Home Assistant.
@@ -15,7 +26,7 @@
 
 - **In:** small places of floor plan 5 (DEC-084), legal page, 74 real tests brought up to date, plumbing (DEC-080), wiring (DEC-082), the leak at the rear wall (DEC-088), connection sheets, the garden tank's second stand (DEC-079), owner's guides. Each has its section below. **All of it is on paper, nobody sleeps aboard or tows yet.**
 - **Weight: 5,727 kg in the middle, 57 over 5,670; the likely weights add up to 5,638, 32 under.** 9 of 10 draws lie between 5,465 and 5,993; 36% under the limit, 16% through the departure check. Table and stools ride in the truck, which pays for everything that came in ([line by line](gate-1/gooseneck-weight.md)). Hitch 1,178 kg at 5,670. Truck 1,945 kg, 97 to spare, its rear axle about 4,050 lb of our 4,100. CALCULATED from mostly ASSUMED weights.
-- **Two disagreements settled at the stricter value:** on the road at most 4 L stay in the drinking tank, 3 in the front and 2 in the rear dirty tank (SAF-05, SAF-48); drains leave 7.7, 4.7 and 2.6 today, so it is unmet. With cooling lost and any room at 28 °C or more everybody leaves at once (SAF-21), because 30 °C comes about 15 minutes later. The control program still has the older values in both.
+- **Two disagreements settled at the stricter value:** on the road at most 4 L stay in the drinking tank, 3 in the front and 2 in the rear dirty tank (SAF-05, SAF-48); drains leave 7.7, 4.7 and 2.6 today, so it is unmet. With cooling lost and any room at 28 °C or more everybody leaves at once (SAF-21), because 30 °C comes about 15 minutes later. The control program follows both since its eighth round.
 - **Failure table: 146 rows, 80 can alone hurt somebody or stop something needed; 11 of them only stop the tap water.** Newest: the garden tank's top-up valve and high float (FM-W51, W52); a stuck flap in the heater's drain counts as able to hurt alone (W48). **74 protections, 48 without a part.** SYS-006 stays unmet.
 - **Alarm tests after a move take almost 4 hours:** nineteen devices, of which the test program knows sixteen. The strict rule stays, every device before the first night. A shorter round with one shared listening time stands in SAF-45 with nine conditions, out of force until they are drawn, programmed and judged by a fire engineer.
 - **Read by a fresh separate reader:** weights added up again and right; 19 findings, all worked in or named. The worst: an owner's yearly test that would have opened boxes with live wires (P-76, now an electrician's work); 40% battery left only 25 to 75 minutes where the rule allowed 2 hours (SAF-22, now "at once"); three different figures for one gas leak side by side; the acid can 0.32 m from a floor battery (SAF-39). These mends are read by their author only.
