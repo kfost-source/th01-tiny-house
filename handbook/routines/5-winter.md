@@ -9,6 +9,7 @@
 - [ ] A battery that is flat **and** frozen: **charging it below 37 °F (3 °C) in its cells is forbidden.** Leave warming it to others: call an electrician.† <!-- SAF-02, M-37, guides -->
 - [ ] Try both bed windows, screens shut. <!-- SAF-40 -->
 - [ ] Trays under the outdoor units: press both resets, feel both get warm. Try the second mats of the dirty tanks.* <!-- climate, electrical, SAF-02 -->
+- [ ] The water heater's drain box (still to be built), also at every set-up: two cups of water, 7 fl oz (0.2 L) each. The first, into its door side, has to arrive outdoors; after the second, into the relief funnel, nothing arrives outdoors. Else the heater stays empty.* <!-- water, SAF-34 -->
 - [ ] Practise draining the water once, in daylight. **After it: bottled water only,** [page 15](15-water-after-a-move.md).† <!-- SAF-22, NO RULE, M-52 -->
 - [ ] Knob to Winter: a quarter of the lamps, less food.* <!-- controls -->
 
