@@ -166,9 +166,9 @@
    "ok": false
   },
   "bed air intake": {
-   "m": 4.61,
-   "level_m": 4.59,
-   "over_its_top_m": 0.5,
+   "m": 4.65,
+   "level_m": 4.61,
+   "over_its_top_m": 0.55,
    "ok": true
   },
   "hood air flap": {
