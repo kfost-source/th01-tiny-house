@@ -102,9 +102,9 @@ Asked by the garden: one float alone could send up to 165 L of drinking water ou
 | **Drain valves HV-106 and HV-107** | two end switches in a row on HV6: one of them open, no filling and no feed pump |
 
 - **SIMULATED: with both floats up, each single electrical fault leaves the water stopped,** apart from the high float itself stuck.
-- **Its height is the garden's to settle.** Asked for at 25.6 L, it lies under the overflow at 26: water from the drying coils, up to 36 L a day, would trip it in ordinary use. **Proposed: about 10 mm over the overflow's edge.** The coils' trickle leaves below it, a wide open valve stands about 22 mm over the edge (ASSUMED).
+- **Its height, settled by the garden (CALCULATED there, branch `gate3/garden-tank-stand`): it opens at z 1,552, 5 mm over the overflow's edge.** First asked for at 25.6 L, under the overflow at 26, water from the drying coils (up to 36 L a day) would have tripped it in ordinary use; that trickle stands 0.2 mm over the edge. A wide open valve, 6.7 L a minute, stands about 10 mm over it. The float has to repeat within 3 mm: a trial with a filled tank is planned. **A leak under 2.3 L a minute passes below it.**
 - **The price:** an overfull garden tank shuts all taps until a person has looked. **A broken high float or its wire keeps them dry until repaired: canister.** A long shower during a filling can use up the five minutes: reset. On the road the high float can swing open: reset after parking, as the drain knobs ask anyway.
-- **Left:** a valve that sticks open together with a stuck high float; a jammed reset button or a stuck contact in line 928, which starts the five minutes anew each time, with both floats still behind it; a slow leak from the garden's tank, refilled in short pieces: the program calls after two fillings without a delivery.
+- **Left:** a valve that sticks open together with a stuck high float; a valve that leaks less than 2.3 L a minute, which runs off by the overflow outdoors; a jammed reset button or a stuck contact in line 928, which starts the five minutes anew each time, with both floats still behind it; a slow leak from the garden's tank, refilled in short pieces: the program calls after two fillings without a delivery.
 - Relay KFE holds 0.36 W on half A by night: 5 Wh of the 77 to spare.
 - Lamp UV-501 at its new place under the filter: line 440 stays. It and both switches hang under water parts, so tight against water (IP67).
 
@@ -133,7 +133,7 @@ Likely sum: 5,639 + 1.9 = **5,640.9 of 5,670 kg; the middle 5,727.9, 58 over.**
 - **Plumbing** (has answered on `gate3/plumbing-draft13`: PS-104, button box and PS-101 placed; its new leak tape at the funnel under the heater's drains is in the chain of the leak tapes, and has a battery and buzzer of its own for the hours without power): a second switch PS-104 like PS-102 on the tee of AC-103; PS-101 with two change-over contacts; agree to the button box beside HV-102.
 - **Shared numbers:** 1.9 kg; failure rows for PS-102 and for the forgotten switch by section 5; [DEC-082](../../decisions/DEC-082.md); buying condition for the battery box; two readings before a night on battery.
 - **Control program:** once the readings are there, 95 or 97%; line 495 has turned round (IN_HOT_SHUT), 498, 499 and 930 are new (IN_PUMP_LOW, IN_FEED_OK, IN_GARDEN_LEVEL_OK); call when IN_HOUSE_SHUT stays while water flows.
-- **Garden:** height of float LS502 over the overflow, two contacts; end switch on HV-107; a message "garden drain open" while HV6 is open.
+- **Garden:** float LS502 is placed; trial with a filled tank; end switch on HV-107; a message "garden drain open" while HV6 is open.
 - **Handbook:** lift each garden float twice a year; yearly test of the twin wires, the two plugs twice a year, bar and own lock at the rear wall; the electrician does it.
 - **Battery:** ask for the two contacts once makers may be asked.
 
