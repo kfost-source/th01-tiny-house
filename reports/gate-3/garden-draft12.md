@@ -10,9 +10,9 @@
 2. **The garden's floor gets its tray:** one welded sheet with a rim of 100 mm. It holds 60 L with the house 1° out of level and 46 L at 3%; 45 are asked. A leak tape in it stops pumps and valves.
 3. **The root tray's spout** gets a lip folded straight down, and the floor tray reaches 45 mm further than the spout. **The catch tray** ends 12 mm past the rinse bag. **The root tray** moves 3 mm to the rear: 4.4 mm of room at both ends in place of 1.4 at one.
 4. **The floor holds with the thinner plates:** 5.5 kN at the hardest pair, 6.3 allowed.
-5. **Weight: 0.25 kg less** than before the garden's round: 3.59 kg in, 3.84 out for certain. Against the shared list of revision 29 (3.86 for this line) it is 0.27 less; shell's plates inside the walls come on top. About 2.3 kg more go out if the weight list held the two drains that leave.
+5. **Weight: 0.16 kg less** than before the garden's round, if the thinner liners can be bought: 3.68 kg in, 3.84 out. Against the shared list of revision 29 (3.86 for this line) it is 0.18 less; shell's plates inside the walls come on top. About 2.3 kg more go out if the weight list held the two drains that leave.
 
-**Conditions:** climate agrees to the tank's lid 255 mm under one of its four leak fans (smoke and gas test with the tank in place), a shutdown by gas is wired for its pump, lamp and valve, and the reach in that corner is tried with a cardboard mock-up.
+**Conditions:** climate agrees to the tank's lid 287 mm under one of its four leak fans (smoke and gas test with the tank in place), a shutdown by gas is wired for its pump, lamp and valve, and the reach in that corner is tried with a cardboard mock-up.
 
 Measure: x from the front wall, y from the sun wall, z over the lower floor, mm.
 
@@ -32,42 +32,44 @@ It is the garden's feed tank, T-501: drinking water falls into it through open a
 
 | Part | Place, mm |
 | --- | --- |
-| **Tank,** polyethylene 5 mm, opaque, warm white, loose lid of 3 | x 4,423 to 4,633, y 6 to 226, z 955 to 1,612; 3.1 kg empty |
-| Spill pan, aluminium 1 mm, rim 30 | x 4,419 to 4,635, y 5 to 227, z 922 to 954 |
-| **Stand:** ledge on the sun wall, angle 25 x 13 x 3, four bolts | x 4,419 to 4,635, y 1 to 14, z 897 to 922 |
-| Front rail, square tube 20 x 1.5, welded to a plate 40 x 80 x 3 on the rear wall | x 4,419 to 4,673, y 221 to 241, z 902 to 922; plate y 211 to 251, z 872 to 952, bolts at y 231, z 887 and 937 |
+| **Tank,** polyethylene 5 mm, opaque, warm white, loose lid of 3 in two halves, split at the suction line | x 4,423 to 4,633, y 10 to 230, z 923 to 1,580, flat on its pan; 3.1 kg empty |
+| Spill pan, aluminium 1 mm, rim 30, clipped to the frame | x 4,419 to 4,635, y 9 to 231, z 922 to 954 |
+| **Stand, one welded frame:** ledge on the sun wall, angle 25 x 13 x 3, four bolts | x 4,419 to 4,635, y 1 to 14, z 897 to 922 |
+| Two square tubes 15 x 1.5 under the pan, from ledge to rail | x 4,490 to 4,505 and 4,565 to 4,580, y 14 to 221, z 907 to 922 |
+| Front rail, square tube 20 x 1.5, welded to a plate 40 x 80 x 3 on the rear wall, slots in it take up the building's error | x 4,419 to 4,673, y 221 to 241, z 902 to 922; plate y 211 to 251, z 872 to 952, bolts at y 231, z 887 and 937 |
 | Flat tie 20 x 2 on edge from the rail's free end up to the sun wall, with a tab there | (4,417, 231, 912) to (4,417, 6, 1,250); tab x 4,417 to 4,437, z 1,210 to 1,290, bolts at x 4,427, z 1,225 and 1,275 |
 | Flat strut 20 x 3 from the ledge's end to the rail's end, takes the tie's push | x 4,416 to 4,419, y 1 to 241, z 902 to 922 |
 | Three straps, screwed to the sun wall behind the tank with flat heads, buckle in front | z 1,020, 1,160, 1,350; screws at x 4,445 and 4,610 |
-| Overflow: standpipe 22 outside, 19 inside, at 4,440/101, insect screen at its top | edge at z 1,579, down through sealed collars in tank and pan |
-| Down pipe, 22 outside | (4,431, 101, 922), (4,431, 101, 548), (4,470, 101, 536), dry flap, (4,470, 101, 446), (4,515, 101, 400), (4,515, 101, 210), (4,515, 122, 180), (4,515, 122, 112), (4,556, 122, 88), (4,556, 122, -60): through the frost drains' hole of 60, ends below their mouths; plumbing finds the hole large enough |
+| Overflow: standpipe 22 outside, 19 inside, in two pieces, at 4,452/36; basket of mesh round its top, 40 across, 25 high | edge at z 1,547, down through sealed collars of 40 in tank and pan |
+| Down pipe, 22 outside | (4,452, 36, 922), (4,452, 36, 885), (4,431, 50, 862), (4,431, 101, 845), (4,431, 101, 548), (4,470, 101, 536), dry flap, (4,470, 101, 446), (4,515, 101, 400), (4,515, 101, 210), (4,515, 122, 180), (4,515, 122, 112), (4,556, 122, 88), (4,556, 122, -60): through the frost drains' hole of 60, ends below their mouths; plumbing finds the hole large enough |
 | Dry flap in it, against cold air and insects | x 4,448 to 4,492, y 79 to 123, z 450 to 530 |
-| Hand valve HV-106, 12 bore, empties the tank | under a collar at 4,431/150, z 834 to 876; joins the down pipe at z 795, as does the pan's own outlet of 12 |
-| Hand valve HV-107, empties feed line, filter and lamp | x 4,330 to 4,356, y 85 to 111, z 845 to 887; from the feed line at z 915, on by (4,343, 98, 832) and (4,343, 150, 826) to HV-106's tail at (4,431, 150, 812) |
-| End switch in front of each valve, both in series on wire HV6, "shut" only with the handle fully shut | x 4,420 to 4,442, y 166 to 188, z 840 to 870; x 4,332 to 4,354, y 114 to 134, z 852 to 882 |
-| Top-up branch, 13 outside, falls 8 mm back to the cold riser | (4,400, 20, 1,684), (4,540, 20, 1,692), (4,540, 80, 1,692), mouth at z 1,640, **28 above the rim** |
-| On it: hand valve HV-105, then valve XV-104 | x 4,422 to 4,457, y 4 to 36, z 1,670 to 1,720; x 4,462 to 4,517, y 4 to 44, z 1,665 to 1,725 |
-| Suction line, 13 outside, flat strainer 8 above the tank's floor | (4,520, 180) up through the lid to z 1,650, then level: (4,306, 180), (4,306, 106) |
+| Hand valve HV-106, 12 bore, empties the tank, handle toward the aisle | from a second collar at 4,452/202 by (4,452, 202, 908) and (4,431, 195, 896); valve x 4,418 to 4,444, y 182 to 208, z 834 to 876; joins the down pipe at z 790, as does the pan's own outlet of 12 |
+| Hand valve HV-107, empties feed line, filter and lamp | from the feed line at z 897; valve x 4,330 to 4,356, y 85 to 111, z 838 to 880; on by (4,343, 98, 828) and (4,343, 150, 823) to HV-106's tail at (4,431, 150, 806) |
+| End switch of each valve, both in series on wire HV6, "shut" only with the handle fully shut | behind HV-106: x 4,420 to 4,442, y 160 to 181, z 840 to 870; beside HV-107: x 4,307 to 4,329, y 87 to 109, z 844 to 874 |
+| Top-up branch, 13 outside, falls 6 mm back to the cold riser, coupling before the mouth | (4,400, 20, 1,684), (4,500, 20, 1,690), (4,500, 70, 1,690), mouth at z 1,640, **60 above the rim** |
+| On it: hand valve HV-105, then valve XV-104 | x 4,418 to 4,453, y 4 to 36, z 1,670 to 1,720; x 4,456 to 4,511, y 4 to 44, z 1,665 to 1,725 |
+| Suction line, 13 outside, flat strainer 8 above the tank's floor, coupling over the lid | (4,500, 180) up through the lid to z 1,636, then rising 10 toward the pump: (4,306, 180, 1,646), (4,306, 106, 1,650) |
 | Pump P-501 | x 4,225 to 4,305, y 5 to 105, z 1,580 to 1,760: **over the water** |
 | Air inlet valve VB-501 at the top of the feed line | x 4,320 to 4,370, y 15 to 65, z 1,710 to 1,770 |
 | Filter F-501; lamp UV-501 straight under it | x 4,308 to 4,378, y 5 to 80, z 1,290 to 1,490; x 4,313 to 4,373, y 5 to 65, z 1,040 to 1,220 |
 | Feed line, 16 outside, falls all the way from VB-501 | pump (4,306, 40, 1,700), (4,343, 40, 1,700), filter, lamp, (4,343, 40, 881), the machine's shut-off valve |
 
-- **What carries it:** 29.1 kg full, half on the ledge, half on the front rail. At 3 g with factor 1.5: rail 32 MPa, tie 386 N and 15 MPa, strut 214 N of the 532 at which it buckles, 321 N on each of the ledge's bolts with two of four working, 321 N on the plate at the rear wall; the pan 74 MPa by a rough formula. **The inner skin holds no insert by itself: shell sizes a plate behind the skin at each place (DEC-083).** Straps only hold it against tipping. It rides empty.
-- **With the tie gone** and the tank parked and full, rail and rear plate would have to carry 18 Nm alone; shell checks that. Pan and ledge help, uncounted.
-- **What stays free for hands and parts,** checked in the 3D try (`FREE` in `feed_tank.py`): the way to the rooms unit's funnel; drinking pump, drinking water filter and pressure tank come out forward; a hand to HV-106 and HV-107; filter F-501 comes out forward; plumbing's tank vent at 4,394/104.
-- **Levels:** a batch may begin at 24 L (z 1,531), top-up stops at 25 (z 1,555), overflow at 26 (z 1,579), rim 27.4. The gap between 24 and 25 L is 24 mm of height, so both floats need to repeat within 5 mm.
+- **What carries it:** 29.1 kg full. The tank stands flat on the pan, the pan on two tubes, ledge and rail; half goes to the sun wall, half to the front rail. At 3 g with factor 1.5: tubes 40 MPa (0.4 of all on each, ASSUMED), rail 32, tie 386 N and 15 MPa, strut 214 N of the 532 at which it buckles, 321 N on each of the ledge's bolts with two of four working, 321 N on the plate at the rear wall. **The inner skin holds no insert by itself: shell sizes a plate behind the skin at each place (DEC-083).** Straps only hold it against tipping. It rides empty.
+- **With the tie gone** and the tank parked and full, rail and rear plate would have to carry 21 Nm alone; shell checks that. Pan and ledge help, uncounted.
+- **What stays free, in the 3D model** (`FREE` in `feed_tank.py`): against the garden's own parts the way to the rooms unit's funnel, drinking pump, drinking water filter, pressure tank, filter F-501 and plumbing's tank vent; against everything a hand of 90 x 100 from the aisle to each of HV-106 and HV-107. Real hands decide at the mock-up.
+- **In and out:** frame, straps and down pipe first, then pan, then the tank, tilted in from the aisle; standpipe last, its upper piece through the open tank. Out the other way: lift the lid's front half, undo both couplings, draw suction line and standpipe, lift the tank 35 over the pan's rim; 57 are free under the top-up mouth. **For cleaning a hand reaches in from the top: 287 to the fan, tried at the mock-up.**
+- **Levels:** a batch may begin at 24 L (z 1,499), top-up stops at 25 (z 1,523), overflow at 26 (z 1,547), rim 27.4. The gap between 24 and 25 L is 24 mm of height, so both floats need to repeat within 5 mm.
 - **The leaf tank's fill limits hold.** The feed tank keeps its 25 L, a delivery stays at 20: leaves are filled from 18.9 to 38.9 L with their pump at rest, second float 39.9, overflow 41.3. Sun wall 40 and roots 30.5 L stay too.
-- **Top-up valve stuck open:** 6.7 L a minute come, the overflow carries them with 22 mm of water over its edge, 33 are free.
+- **Top-up valve stuck open:** 6.7 L a minute come, the overflow carries them with 22 mm of water over its edge, 33 are free; the basket's mesh is 5.5 times the pipe, half of it open (ASSUMED), so slime has to be brushed off at each cleaning. **Then up to 165 L of drinking water run outdoors in about 25 minutes, and today nothing stops that:** line 910 knows one float and no time. **Asked of wiring:** a second, higher float at 25.6 L in series, and a timer that ends a top-up after 5 minutes (the limit of M-11; 25 L take 3.7) and calls.
 - **A torn hose loses only what the pump sends,** 5 L a minute until the tape stops it. The pump stands over the water, the suction line only climbs, and the air inlet valve breaks the siphon behind the pump.
-- **The pump lifts the water 0.7 m** and the machine waits 8 s for flow. The suction line holds 0.08 L; a diaphragm pump at half its flow on air fills it in about 2 s (ASSUMED). So the foot valve is out, and the line empties itself once the pump's plug lets air in. **A bench trial shows that the pump primes in time after days of rest;** if it misses, a foot valve with a lifting cord comes back.
+- **The pump lifts the water 0.7 m** and the machine waits 8 s for flow. The suction line holds 0.08 L; a diaphragm pump at half its flow on air fills it in about 2 s (ASSUMED). So the foot valve is out, and the line empties itself once the pump's plug lets air in. **After a frost drain filter, lamp and line are empty too, 0.6 to 0.9 L: 7 to 11 s more, so the first delivery stops with "no flow" and a person starts it a second time.** A bench trial shows both cases; if the pump misses after days of rest, a foot valve with a lifting cord comes back.
 - **A split tank** leaks into its pan and on down the pipe outdoors. The house then loses drinking water unseen: the control program calls when the top-up runs twice without a delivery.
-- **Frost, one stop for one person, about 0.65 minutes** (plumbing's count): open HV-106, open HV-107, undo the plug of P-501. The tank empties in about 3 minutes through the hole in the floor; filter, lamp and feed line fall empty with air from VB-501. **The dry flap keeps cold air out; a flap stuck shut fills the down pipe, then the pan, and shows on the water bay's leak tape.** Top-up branch and HV-105 are in plumbing's list.
-- **Walls:** the 210 mm wide sides bulge about 2 mm at first and 4 after years if the straps carry half (ASSUMED); without that twice as much, and 5 mm are free toward the tie, 3 toward the inside corner angle. **A filled trial decides.**
+- **Frost, one stop for one person, about 0.65 minutes** (plumbing's count): open HV-106, open HV-107, undo the plug of P-501. The tank empties in about 3 minutes through the hole in the floor; filter, lamp and feed line fall empty with air from VB-501; 16 mm of pipe over the machine's shut-off valve stay full and have room to rise. **The cold trial shows that pump, lamp and that valve are empty enough.** A valve left open rests pump and top-up by wire; the control program says "garden drain open". **The dry flap keeps cold air out; a flap stuck shut fills the down pipe, then the pan, and shows on the water bay's leak tape.** Top-up branch and HV-105 are in plumbing's list.
+- **Walls:** the 210 mm wide sides bulge about 2 mm at first and 4 after years if the straps carry half (ASSUMED); without that twice as much, and 5 mm are free toward the tie, 3 toward the inside corner angle and the bolt heads at the sun wall. **A filled trial decides.**
 - **Ways out:** 459 mm from the stand to the rear door's opening. Under the stairs nothing of the garden is left. The climb from the bed keeps its 508 mm.
 - **Person at the machine's screen:** the stand is 21 mm deeper than the cabinet beside it. Pump and filter hang above the machine's top (z 1,255), at most 105 deep; the lamp hangs behind its rear end, 65 deep.
-- **Climate has the last word.** The lid lies 255 mm (257 when climate said its provisional yes) below the first of the rooms unit's four leak fans and covers most of its stream. That air then turns sideways over the lid instead of falling to the floor. Says climate no, the tank goes under the stairs as plumbing proposed, and the line over the aisle has to be designed.
-- **Refrigerant, to be wired:** P-501, UV-501 and XV-104 go through KSPK1 and KSPK2, the contacts that switch off machines that spark. The switch of HV-106 and the floats carry signal current only. Parts are sealed and without brushes, joints stay clear of the pan. **The gas test reads at P-501, at XV-104 and at a face in front of the machine, also with all leak fans dead.** SAF-25 stays unmet.
+- **Climate has the last word.** The lid lies 287 mm (257 when climate said its provisional yes) below the first of the rooms unit's four leak fans and covers most of its stream. That air then turns sideways over the lid instead of falling to the floor. Says climate no, the tank goes under the stairs as plumbing proposed, and the line over the aisle has to be designed. **All of climate's conditions count** ([section 6](climate-draft12.md)): gas test with readings on the lid too, over 75% anywhere with the fans running means another place, after any leak the tank is emptied and rinsed, the space between fan and lid stays empty. For that last one top-up mouth, valve and suction line now keep to x 4,511 at most, ahead of the fan box at x 4,516; climate still has to accept them beside the stream.
+- **Refrigerant, to be wired:** P-501, UV-501 and XV-104 go through KSPK1 and KSPK2, the contacts that switch off machines that spark. The switches of HV-106 and HV-107 and the floats carry signal current only. Parts are sealed and without brushes, joints stay clear of the pan. **The gas test reads at P-501, at XV-104 and at a face in front of the machine, also with all leak fans dead.** SAF-25 stays unmet.
 - **Line 910 and P-501's wire pass the water bay's leak tape and the garden's.**
 
 ## 2. Floor tray with leak tape
@@ -102,15 +104,15 @@ It is the garden's feed tank, T-501: drinking water falls into it through open a
 - **The way is free past our parts in the model:** the vines' top rail lies 7 above the bar, the lift-out panel's channel 5 ahead of its end. Strings and the lamps' rods keep clear of x 2,900 to 3,000.
 - Until the front has been weighed, 1.66 is a figure on paper: a front 6 kg heavier on its rail would use up the rest.
 
-**Where the caught rinse water goes.** It may hold the whole bottle: 1 L of 1 N acid, 1 mole. The folding tub of 36 L catches the 22.5 L. It follows the same rule as the [can for rejected plant food](dosing-rejects.md): **only at pH 7 or more, by hand, into the rear dirty tank.**
+**Where the caught rinse water goes: into closed cans, and with them to a collection point for chemicals** (water's decision, 2026-12-28, SAF-46). The folding tub of 36 L catches the 22.5 L; no pipe leads from it anywhere. The rear dirty tank stays closed to it: a splash can come from any bottle, and 22.5 L are a third of that tank. The way of the [can for rejected plant food](dosing-rejects.md) holds for the machine's own water only.
 
 1. **The person comes first:** rinse for 15 minutes, get medical help. The tub can wait. Everybody else stays off, window open or fan on.
-2. Goggles and gloves on. **120 g of baking soda, dissolved in half a litre of water, slowly into the tub.** The whole bottle needs 84 g. Up to 24 L of carbon dioxide come out: face away, air moving.
-3. Stir, wait an hour, stir, dip a clear cup, test with a strip. **Under 7: once more 120 g and an hour. Under 7 again: it stays in the tub, lid of the bottle shut, and nobody pours it anywhere;** then it goes into closed cans for a collection point for chemicals.
-4. **7 or more:** read the rear dirty tank, 25 L have to be free. Pump it with the hand pump of section 2 through the capped funnel beside the dosing machine, 1.4 m away. Close the cap. Rinse tub and pump with clean water, the same way.
-5. While the tub stands full, the bottle stays shut and the machine off.
+2. Goggles and gloves on. If the bottle was our acid of 1 N: **strew 120 g of dry baking soda in slowly, a spoon at a time, and stir,** face away. The whole bottle needs 84 g; up to 24 L of carbon dioxide come out. Any other bottle: nothing is added.
+3. Wait an hour, until nothing foams, or the closed can could swell. Then pump it with the hand pump of section 2 into two cans of 15 L, filled to three quarters, caps a quarter turn loose for a day. Rinse tub and pump with 2 L of clean water, into the cans too.
+4. Write on the cans: what bottle, date, "rinse water". They stand upright outdoors in the shade, away from the doors, until somebody drives them there.
+5. While the tub stands full, the bottle stays shut and the machine off. The tub leaves 386 mm of the aisle: nobody sleeps aboard with it full.
 
-The soda goes in after the rinse, so nobody rinses in soda water. **Still to be tried: bar, tub, blind walk, 15 minutes of water from a 22.5 L bag (1.5 L a minute), and these steps with thinned acid. Until then acid aboard is forbidden (SAF-46).**
+**Open: two empty cans of 15 L (about 1.5 kg, ASSUMED, in no weight list) need a place** in the truck or in the house; the drinking canisters are forbidden for this. **Still to be tried: bar, tub, blind walk, 15 minutes of water from a 22.5 L bag (1.5 L a minute), and these steps with thinned acid. Until then acid aboard is forbidden (SAF-46).**
 
 ## 4. Floor under the garden
 
@@ -132,22 +134,22 @@ Plate 3 needs its drain hole no longer; a plate already drawn with it holds as w
 | Its front angle | 0.23 |
 | Seals at the bolts, two sleeves | 0.35 |
 | Hand pump with flat foot and hose | 0.50 |
-| Feed tank's stand: rail, plate, ledge, strut, tie, seven bolts | 0.40 |
+| Feed tank's stand: rail, plate, ledge, two tubes, strut, tie, seven bolts | 0.49 |
 | Three straps, six screws | 0.22 |
 | Down pipe, overflow, collars | 0.25 |
 | Dry flap, insect screen | 0.08 |
 | Suction and feed line, air inlet valve, HV-107, plug | 0.42 |
 | Root tray's lip, four pads | 0.04 |
-| **Together** | **3.59** |
+| **Together** | **3.68** |
 
-| Out for certain, from lines the garden summed itself | kg |
+| Out, from lines the garden summed itself | kg |
 | --- | --- |
 | Rack: the trays' and gutter's plastic liners 1.0 mm instead of 1.6, with the list's 12% ([rack](garden-rack.md), 98.45 before) | 2.63 |
 | Covers before the garden tanks 0.6 mm instead of 1 | 0.69 |
 | Catch tray with hose, summed, in place of "about 1" | 0.52 |
 | **Together** | **3.84** |
 
-**Difference -0.25 kg;** the first stand gave +0.02. Metal and sheet CALCULATED, small parts ASSUMED. The liners lie in metal pans and carry nothing by themselves; a supplier of food-contact sheet of 1.0 mm still has to be found.
+**Difference -0.16 kg;** the first stand gave +0.02. **2.63 of it hangs on the thinner liners: if nobody sells them, the round adds 2.5 kg.** Metal and sheet CALCULATED, small parts ASSUMED. The liners lie in metal pans and carry nothing by themselves; a supplier of food-contact sheet of 1.0 mm still has to be found.
 
 **Likely out as well, 2.31 kg:** the garden drain D5 (1.7 m of heavy pipe 1.11; valve, trap and backwater valve 0.70) and the small tank's drain D8 (0.50). The water list has one line of 11 kg for all drains and traps, and what stands behind it is unnamed. Likewise 1.40 for two posts under the small tank. Shared numbers decides; until then they count as zero.
 
@@ -158,15 +160,15 @@ Plate 3 needs its drain hole no longer; a plate already drawn with it holds as w
 ## 6. For the drawing and the others
 
 - **CAD:** all places of sections 1 to 3; rack liners 1.0 mm; covers before the garden tanks 0.6 mm. Out: the block "catch tank" under the stairs, D5 with its passage, D8 and its floor hole at 440/1,667, plate 3's hole. The plan's block "water treatment" ends at z 1,000 as before, tank and pump come above it.
-- **Drawn in the trial as plain blocks or left out:** straps, collars, elbows, the strainer, wires, the seals at the bolts; frost valves DV-102, 104 and 106 as rods 24 round.
+- **Drawn in the trial as plain blocks or left out:** straps in front, elbows, the strainer, wires, the seals at the bolts; frost valves DV-102, 104 and 106 as rods 24 round.
 - **Plumbing** has taken over (DEC-080): vent of the rear tank clear of filter and tie, top-up branch, D5 and D8 out, frost steps, `empties.py`. The heater's bay is free (x 10 to 470, z 385 to 665), so is the hole at 440/1,667.
 - **Climate:** the fan over the lid; the gas test's points; the floor gap ahead of x 2,600: drawn open, while the [gas page](gas-leak-fix.md) says closed. The tray's rim leaves 30 mm of it open.
-- **Wiring:** line 910 and P-501 to the rear corner, P-501, UV-501 and XV-104 on KSPK1 and KSPK2, tape in the common wire, the switches of HV-106 and HV-107 in series on wire HV6.
+- **Wiring:** line 910 and P-501 to the rear corner, P-501, UV-501 and XV-104 on KSPK1 and KSPK2, tape in the common wire, the switches of HV-106 and HV-107 in series on wire HV6; second float and 5 minute timer in line 910.
 - **Control program:** a delivery begins at 24 L instead of 23; top-up twice without a delivery: call.
 - **Shell:** plates with threaded bushes behind the inner skin for ledge, rear plate, tie and straps, sizes in DEC-083. The floor needs no spreader any more.
 - **Interior:** yes to the shoe on the upper rail, section 3. The rinse tub needs a line on the acid card.
-- **Layout and interior:** a white column 220 wide, 235 deep up to z 1,615 beside the glass door, on top of the water cabinet; reach by mock-up.
-- **Shared numbers:** line "garden floor tray, feed tank's stand, hand pump" 3.59 instead of 3.86 kg, and whether the list held D5, D8 and the two posts; rack 95.8 kg; feed tank at x 4,526, y 116, z 1,280; floor tray 60 L at 1°; `tank_catch` is a feed tank for drinking water until a laboratory clears the water from the air.
+- **Layout and interior:** a white column 220 wide, 235 deep up to z 1,583 beside the glass door, on top of the water cabinet; reach by mock-up.
+- **Shared numbers:** line "garden floor tray, feed tank's stand, hand pump" 3.68 instead of 3.86 kg, and whether the list held D5, D8 and the two posts; rack 95.8 kg; feed tank at x 4,526, y 116, z 1,280; floor tray 60 L at 1°; `tank_catch` is a feed tank for drinking water until a laboratory clears the water from the air.
 - **Trials to come:** tank filled for a week, tray filled for 24 hours, pump priming, one litre a minute over the lip, reach.
 
-**Second look:** first version one fresh separate reader, 14 points; the joined design another, findings 4 to 6; @@READER@@
+**Second look:** first version one fresh separate reader, 14 points; the joined design another, findings 4 to 6; for the second version a third one, 15 points. The largest: drain and overflow stood in the tank's own side wall, nothing filled 32 mm between tank and pan, baking soda was given too little water. All worked in or named; these mends are read by their author only.
