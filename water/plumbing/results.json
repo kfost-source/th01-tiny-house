@@ -175,12 +175,12 @@
  "pipe_kg": 4.14,
  "used_tanks_l": {
   "front, toilet": 33,
-  "front, grey": 89,
+  "front, grey": 74,
   "rear, kitchen": 63
  },
  "used_tanks_days": {
   "front, toilet": 2.8,
-  "front, grey": 2.8,
+  "front, grey": 2.3,
   "rear, kitchen": 3.0
  },
  "used_tanks_held_back_l_one_degree": {

@@ -1,21 +1,21 @@
 {
  "loads": {
   "front tank": {
-   "full_kg": 138,
+   "full_kg": 123,
    "rest": {
-    "skin_mpa": 5.1,
-    "foam_shear_mpa": 0.016,
+    "skin_mpa": 4.6,
+    "foam_shear_mpa": 0.014,
     "sag_mm": 0.5
    },
    "at_3g": {
-    "skin_mpa": 15.4,
-    "foam_shear_mpa": 0.048,
-    "sag_mm": 1.6
+    "skin_mpa": 13.8,
+    "foam_shear_mpa": 0.043,
+    "sag_mm": 1.4
    },
-   "edge_mpa": 32,
-   "hanger_n": 508,
-   "stop_n": 1084,
-   "side_n": 677,
+   "edge_mpa": 29,
+   "hanger_n": 453,
+   "stop_n": 966,
+   "side_n": 604,
    "kg": 6.5
   },
   "rear tank": {

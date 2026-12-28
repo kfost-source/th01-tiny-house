@@ -13,9 +13,9 @@
 5. **The house valve stays ahead of the water lamp.** Two vessels of 0.16 L give the first water of cold and hot taps; switches have places and settings.
 6. **Leak tapes: two dishes confirmed, one replaced by a tray under the whole water bay, two places added,** drip rings on the pipes.
 7. **CAD has places for every part named below. The heater's drain has two ways out since 2026-12-28:** outdoors, or over a weir into the front dirty tank if the flap outdoors sticks. The relief valves end in the same sump. **The heater stays empty until sump, both flaps and hose are built and tried.**
-8. **Draining: 8.5 minutes in gloves with linked handles, 11.2 with slow hands,** 10 asked, all by hand sums. Single knobs 10.6 and 14.1; shower pan and pump carried out as well, single knobs: 14.2 in gloves. Two changes brought it down from 10.4: one lever for both heater drains, and a clip that holds the flush open while hands go on. **SAF-22 stays unmet** until a trial, and for slow hands.
+8. **Draining: 8.5 minutes in gloves with linked handles, 11.2 with slow hands,** 10 asked, all by hand sums. Single knobs 10.6 and 14.1; shower pan and pump carried out as well, single knobs: 14.2 in gloves. Two changes brought it down from 10.4: one lever for both heater drains, and a clip on the flush, so that cup and pressure tank run empty (1 minute, ASSUMED) while hands do the garden's tank. **SAF-22 stays unmet** until a trial, and for slow hands.
 
-**Weight: 1.8 kg more (ASSUMED), 0.1 less than this page's earlier state. On draft 12's 5,668 kg the likely sum becomes 5,669.8 of 5,670:** full. **Since then, 2026-12-28: 2.3 kg more** for the roof vent's real length, the heater's drain, front tank's vent, cleaning cap and gauge lines, on the joined list's 5,639: about **5,641 of 5,670.** Climate's later 0.78 kg less, garden's 0.02 and wiring's 0.4 kg more bring it to 5,669.5. The entry steps need more to come out, see [Weight](#weight).
+**Weight: 1.8 kg more (ASSUMED), 0.1 less than this page's earlier state. On draft 12's 5,668 kg the likely sum becomes 5,669.8 of 5,670:** full. **Since then, 2026-12-28: 2.3 kg more** for the roof vent's real length, the heater's drain, front tank's vent, cleaning cap and gauge lines, on the joined list's 5,639: about **5,641 of 5,670.** On draft 12's older list, climate's 0.78 kg less, garden's 0.02 and wiring's 0.4 kg more made 5,669.5. The entry steps need more to come out, see [Weight](#weight).
 
 Numbers in `water/plumbing/plumbing.yaml`; sums in `frost_grid.py`, `plumbing_points.py`, `empties.py`, `ceiling_fit.py`. x from the front wall, y from the sun wall, z over the lower floor, mm.
 
@@ -121,7 +121,7 @@ Outside x 43 to 138, y 43 to 128, z 130 to 370, as before.
 | Hatch of the power bay | 2.61 | 0.55 | **misses** as an opening like any other |
 | Mouth of the battery's gas pipes | 1.33 at home, 0.53 on the road | | **misses** the 2.3 m kept round a possible flame |
 
-- **The front tank breathes through the same hole in the roof.** Climate's page asks 3.05 m level from both holes that draw air in ([rear-wall-leak](https://github.com/kfost-source/th01-tiny-house/blob/gate3/climate-leak-paper/reports/gate-3/rear-wall-leak.md), section 5). Three ways were compared: a roof hole of its own over the front (misses, 3.05 m begins at x 2,946), under the floor to the rear (past battery and guard, freezes), **along the ceiling to the rear tank's vent: taken.** 32 mm pipe: 590/1,590 up from the tank's grey side in the bath's corner to z 2,340, 1,190/1,475/2,350, along the aisle's ceiling beside the pipe channel to 4,376/1,475/2,398, across to **4,376/104/2,420,** where it joins. The toilet chamber's own pipe at 540/1,590 joins it at z 1,130. Always rising, at least 1.5% along the aisle, so its water runs back. A thin cover in the bath, 518 to 622, 1,568 to 1,608; the coat hooks start at x 666. One roof vent for two tanks: a licensed plumber judges it.
+- **The front tank breathes through the same hole in the roof.** Climate's page asks 3.05 m level from both holes that draw air in ([rear-wall-leak](https://github.com/kfost-source/th01-tiny-house/blob/gate3/climate-leak-paper/reports/gate-3/rear-wall-leak.md), section 5). Three ways were compared: a roof hole of its own over the front (misses, 3.05 m begins at x 2,946), under the floor to the rear (past battery and guard, freezes), **along the ceiling to the rear tank's vent: taken.** 32 mm pipe: 590/1,590 up from the tank's grey side in the bath's corner to z 2,320, 1,190/1,475/2,332, along the aisle's ceiling beside the pipe channel to 4,376/1,475/2,396, across to **4,376/104/2,423,** where it joins. The toilet chamber's own pipe at 540/1,590 joins it at z 1,130. Always rising 2%, so its water runs back with the house 1° out of level too. **It carries sewer gas through bath, aisle and closed garden: joints glued and tested with pressure, none pushed, a seal where it leaves the bath.** A thin cover in the bath, 518 to 618, 1,568 to 1,608. For a licensed plumber: one roof pipe for two tanks, which one plug of frost closes for both; and its bore of 28 mm over 9 m when the 3 in valve dumps the toilet chamber, which can pull on flaps and toilet seal.
 
   **A battery's gas can burn at its mouth, and the vent leads to a tank full of air and sewer gas.** Its end over the roof is aluminium; battery and fire thread have to judge the distance.
 
@@ -201,12 +201,16 @@ Tried against the 1,896 parts of [house draft 12](../gate-2/house-draft-v12.md) 
 - **The place is free:** the garden's 25 L tank has left the stairs for the rear corner ([DEC-076](../../decisions/DEC-076.md)). Mixer, both hot valves and the coil of 7.2 m keep heights of 385 to 665.
 - **Buttons FILL, RINSE 1, RINSE 2** in one hand-held box on 1.5 m of cable (wiring, 2026-12-28), parked at 402 to 460, 1,652 to 1,740, z 610 to 650 under the third tread. It is taken out to be pressed, because the coil 27 mm below can scald after a trip. **Switches:** one at the handle of HV-102, two contacts at the knob of DV-107. PS-101 with two contacts sits over the filter, 4,572 to 4,608, 136 to 172, z 460 to 535.
 - Coil: middle 350/1,775, 225 across, 11 turns, z 387 to 583, falling all the way. Second hot valve XV-106 inside it, vessel AC-104 with PS-103 upright over it, z 545 to 645. Mixer 350/1,990, first hot valve 420/2,010, check valve CV-101 290/2,050. The garden's top-up now leaves the riser in the rear corner at 4,400/20/1,684 and climbs 8 mm to XV-104.
-- **The heater's drain: one sump, two ways out.** A tray of 108 x 72 mm, x 14 to 122, y 1,646 to 1,718, z 3 to 48, stands in the corner that the wool box leaves free (10 to 125, 1,642 to 1,735). A weir at y 1,668, z 22, parts it.
+- **The heater's drain: one closed box, two ways out.** 108 x 72 mm, x 14 to 122, y 1,646 to 1,718, z 3 to 170, in the corner that the wool box leaves free (10 to 125, 1,642 to 1,735). A weir at y 1,668, z 34, parts it; a lid in two halves closes round both rods.
   - **Door side:** DV-103 at 54/1,690 and DV-107 at 96/1,690, outlets at z 40, over the 40 mm pipe through the frame's hole at **65/1,690** to z -410; dry flap at z -60 to -10, then an open drop of 40 mm into the hose of 4.6 m to 3,100/-900.
-  - **Sun side:** the relief valves' pipe comes down here from its funnel over the wool (95 to 155, 1,644 to 1,680, z 385 to 425). **From here a 32 mm pipe runs in the 50 mm slot under the wool box to 440/1,667 and down into the front dirty tank (D7),** dry flap upright in the floor. The hole there was the garden tank's; the one at 600/1,667 goes.
-  - **Flap outdoors stuck, nobody there:** the water stands 10 mm over the weir and runs into the front tank. Highest water z 34 with the house leaning 1° the wrong way, rim z 48 (CALCULATED, `stuck_flap()`). **All 22.5 L of heater, coil and pipes need room: 9.9 L are free over today's 90% stop, 24.8 over a stop at 75%.** So under 5 °C outdoors taps and shower rest at 75%; grey water then lasts 2.3 days in place of 2.8. A tape with its own battery and buzzer in the sun side tells of a stuck flap or a relief valve that lets go.
-  - **Left over:** both flaps stuck at once, or the frost stop dead with a full tank, still put water on the heater bay's floor.
-  - One lever at z 450 on two rods turns both drains, reached through the lifted third tread; pipes from the stair wall run at y 1,760. The feeds into the corner are still to be drawn. A cup of water at every set-up and each autumn has to arrive below.
+  - **Sun side:** the relief valves' pipe comes down here from its funnel over the wool (95 to 155, 1,644 to 1,680, z 385 to 425). **From here a 32 mm pipe runs in the 50 mm slot under the wool box to 440/1,667 and down into the front dirty tank (D7).** A soft duckbill in its mouth keeps smell out and comes out by a cord into the box. The hole at 440/1,667 was the garden tank's; the one at 600/1,667 goes.
+  - **Flap outdoors stuck, nobody there** (CALCULATED, `stuck_flap()`): the heater's vessel first presses out a jet, and the water climbs to z 142 for a moment, lid at 170. Then it settles at z 44 and runs into the front tank.
+  - **It finds room there, all year:** 22.5 L of heater, coil and pipes come; over today's 90% stop 9.9 L are free, over a stop at 75% 24.8. **So taps and shower rest at 75% of the grey side from now on.** Price: grey water lasts 2.3 days in place of 2.8, as long as the drinking tank; two carried canisters then bring no extra day unless grey water leaves too.
+  - **Two cups at every set-up and each autumn,** 0.2 L each: through a tube into the door side, it has to arrive outdoors; then through the relief funnel into the sun side, nothing may arrive outdoors, or the way to the tank is shut.
+  - **A tape in the sun side** has its own battery and buzzer, and also shuts pump, tank valve and house valve: with a dead frost sensor the pump would empty the tank into the open drains.
+  - **Left over:** both ways blocked at once; the front tank or its tubes frozen, after about a day at -20 °C with its warming mats dead; blocked tubes between the grey chambers (then 11 L find room). Then hot water reaches the heater bay's floor.
+  - **For a plumber:** both outlets hang inside the box, so weir and second way stand in for an air gap. After a day with both ways blocked, peroxide goes through the pipes before anyone drinks.
+  - One lever at z 450 on two rods turns both drains, reached through the lifted third tread; pipes from the stair wall run at y 1,760. The feeds into the corner are still to be drawn.
   - **With the hose shut by ice, up to 65 °C hot water falls 1.1 m from the front door: everybody stands 2 m away first, as before.**
 - **The heater stays empty** until this pipe, flap and hose are built and tried, and hot water stays forbidden until the hot-lock trial.
 
@@ -252,16 +256,16 @@ Against main 0f908f56 this is plumbing's whole difference; every other piece is 
 | Gauge lines of three vessels, plate | 0.10 |
 | Two rods with levers at the heater's drains | 0.10 |
 | Tape with battery and buzzer at the drain funnel | 0.05 |
-| Front tank's vent to the rear one, 9.3 m where 5.5 stood (CALCULATED) | 0.58 |
+| Front tank's vent to the rear one, 9.0 m where 5.5 stood (CALCULATED) | 0.54 |
 | Its clips and cover in the bath | 0.25 |
-| Sump with weir in place of the funnel | 0.05 |
+| Closed sump with weir in place of the funnel | 0.10 |
 | Relief pipe and second way with dry trap, where 0.8 m of D7 stood | -0.05 |
-| Level contact at 75% | 0.03 |
+| Flush clip | 0.01 |
 | Heater's drain: pipe 0.10, funnel and dry flap 0.13 | 0.23 |
 | Its hose, 4.6 m, laid on arrival | 0.55 |
 | Longer pipes in the heater bay, 0.59 m | 0.07 |
 | Garden's top-up branch, 0.05 m shorter | -0.01 |
-| **Together** (ASSUMED but the named) | **2.30** |
+| **Together** (ASSUMED but the named) | **2.29** |
 
 Likely sum: 5,639 of [revision 29](../../params/th01.yaml) + 2.3 = **5,641 of 5,670.** The middle of the estimates stays over the limit as before. Out of `supports.py`, and left out of this sum until shared numbers say that the list held them: shelf and posts under the small tank 1.40, garden drain D5 with its two valves 1.5, drain D8 0.06. The garden page names the same pieces, so they count once.
 
@@ -275,8 +279,8 @@ Likely sum: 5,639 of [revision 29](../../params/th01.yaml) + 2.3 = **5,641 of 5,
 - **Garden:** the tank hangs on the walls now; its down pipe ends in the frost drains' hole of 60 at 4,560/110. That hole is large enough: the pipe takes 380 of about 2,400 mm², all three frost valves together need about 150 (CALCULATED). Still asked: a dry flap in its overflow, which is an open way for cold air from outdoors to the tank's lid; HV-107 drains its feed line.
 - **Frame and shell:** the overflow's hole at 4,330/180; the vent's at 4,376/104 in the roof.
 - **Battery and fire:** the vent's end 1.33 m from the mouth of the battery's gas pipes, 0.53 on the road.
-- **Shared numbers:** failure rows for the heater's drain flap stuck (now into the front tank), both flaps stuck, the frost stop at 75% dead, a vent closed by frost, a gauge line that leaks; whether a service hatch counts as an opening.
-- **Wiring and control program:** a level contact at 75% in the front tank's grey side; under 5 °C outdoors it rests taps and shower like the 90% stop, a dead contact or sensor counts as full.
+- **Shared numbers:** failure rows for the heater's drain flap stuck (now into the front tank), both ways blocked, the front tank frozen, a vent closed by frost, a gauge line that leaks; whether a service hatch counts as an opening.
+- **Wiring and control program:** the level contact of the front tank's grey side moves from 90 to 75%, in the door-side chamber (y 1,510 to 1,763); a dead contact counts as full. The sump's tape joins the chain of the leak tapes.
 - **Shell and trailer:** floor holes of 38 at 590/1,590 and 540/1,590 over the front tank; D7 through the garden tank's old hole at 440/1,667; the hole at 600/1,667 goes; one roof hole at 4,376/104 for both tanks.
 - **Handbook card 7:** fire outside, "Travel", supply A dead and one gas fan without air are missing among the states with a dark lamp.
 - **Handbook and build guide:** drain list with the garden's tank (lever HV-106, drain of the feed line, plug of P-501), rule for the dark lamp, `water.md` without the tank under the stairs.
@@ -285,8 +289,9 @@ Likely sum: 5,639 of [revision 29](../../params/th01.yaml) + 2.3 = **5,641 of 5,
 ## Checks
 
 - `empties.py`: every one of 9 sections empties, also with one planted fault caught at a time (`tests/test_plumbing.py`).
-- `ceiling_fit.py`: 1,896 parts of draft 12, 147 new pieces, 0 overlaps besides the holes meant for them; the roof vent counts on roof panel 4 moving by 114 mm, and vent, PS-101 and suction pipe stand in the old reserved block of the water bay.
+- `ceiling_fit.py`: 1,896 parts of draft 12, 148 new pieces, 0 overlaps besides the holes meant for them; the roof vent counts on roof panel 4 moving by 114 mm, and vent, PS-101 and suction pipe stand in the old reserved block of the water bay.
 - **Fourth reader, 2026-12-28,** on vent, heater's drain and places: eight points, among them knobs out of reach, the flap that could flood the stairs and the battery's gas mouth. Mended or named above. **Fifth reader, on those mends:** eight more, worst the stuck flap that nobody could see, both cold switches turned the wrong way, and the relief funnel D7: **its old line along y 1,750 ran through the wool box. Solved the same evening by the sump of section 6, with the flap.** These last mends read by the author only. Frost shares of DV-103 and 107 at their new place are still to be summed.
+- **Sixth reader, on the sump, the front tank's vent and the draining times:** eight points, worst the jet from the heater's vessel and a front tank already full when the cold comes. Mended above, read by the author only.
 - **Second fresh reader, 2026-12-27:** the vent's crest at z 350 stood over the trays' notch, the parts list bought PS-102 with old marks and left out three parts, the coil had no relief. Mended above. **Third reader on these mends:** eight more points, among them the freezing end, two taps at once and the suction pipe in the funnel's way. Worked in here and tried by programs; read by the author only.
 - **Older figures this page replaces:** the frost tables of [three plumbing points](plumbing-three-points.md); its sum took the box to be as cold as the corner, and the grid shows it was warmer.
 - **Fresh separate reader, 13 findings, all worked in here or named as open.** It repeated the front corner with a grid of its own and agreed. It found the hot draw without cold water, a lamp that went out while a stuck valve still passed water, vessels that were empty too early, the coldest pipes of the water bay left out of the frost sum, the kitchen's gap counted too kindly, and the lid under a full sink. The mends are tried by programs and tests (`tests/test_plumbing.py`) and read by their author only.
