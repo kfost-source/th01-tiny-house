@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Home server: clean stop, forecast to the controllers, sleep and tow pages (2026-12-28)
+
+- **Clean stop (DEC-086):** at the control program's word `server_rests` the phones get a message and Home Assistant ends by itself, 19 s of the 300 in simulation, history whole. When the word goes away the screens come back by themselves (27 s). SIMULATED with the real Home Assistant.
+- **The forecast people type now reaches the controllers** through the gateway: three numbers inside fixed ranges. Before, no night could count as calm and the server would have run all night.
+- **"May we sleep here tonight?"** asks for the steps at both doors, voltage, children in the high bed, engines near by, last night's low; it refuses with the knob on Away, Arrival or Maintenance, on a hot day, and drops the forecast at 9 in the morning. **"May we tow today?"** checks the least hitch weight. As delivered both still say No, for 18 unsettled points of the handbook.
+- **Two separate readers, 26 findings,** worked in; the last mends are read by their author only.
+- **Unproven:** a real server computer, its real time to stop, phones, people using 17 to 21 boxes in the evening, a heavy house weighed without its hitch.
+- **Files:** `software/server/`, `software/network/gate.py`, `sim/server/`, `reports/gate-5/home-server.md`, `may-we.md`. **Next:** join the control program's round 8 (new alarm texts), then one more long run; people try the pages.
+
 ## Nine branches joined, shared numbers revision 30 (2026-12-28)
 
 - **In:** small places of floor plan 5 (DEC-084), legal page, 74 real tests brought up to date, plumbing (DEC-080), wiring (DEC-082), the leak at the rear wall (DEC-088), connection sheets, the garden tank's second stand (DEC-079), owner's guides. Each has its section below. **All of it is on paper, nobody sleeps aboard or tows yet.**
@@ -37,6 +46,7 @@
 - **Next free numbers:** see the first section.
 - Still to be copied to Kurt's computer.
 
+
 ## Owner's handbook follows everything merged by 2026-12-27 (2026-12-28)
 
 - **Four new pages, 43 in all:** hanging and taking off the steps at both doors, living with them, testing an alarm, the water of an eye rinse. Hot water is forbidden on every page that names it, until the trial at the tap. No tap while the water lamp is kept dark, until the reset. One climate unit out has its own lines on card 3.
@@ -56,6 +66,7 @@
 - **Daylight, SIMULATED for plan 5:** 86% of daytime hours with 300 lux on three quarters of the room in Seattle, 89% in Denver.
 - **Acid stays forbidden aboard (SAF-46)** until rinse, bar and tub have been tried and the chemicals owner has said where the caught water goes.
 - **Next:** CAD draws the page's first table; shell, garden, chemicals, fire and trailer answer its last one; the loading plan's drawing and the owners' packing page follow the new load.
+
 
 ## Real tests and expert reviews brought up to date (2026-12-28)
 

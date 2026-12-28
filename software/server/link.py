@@ -35,15 +35,16 @@ class Lines:
 
 
 class Door:
-    """The gateway's side. Reads what the server sends, passes one of three words at most, and never waits for the server: what does not fit in the wire's buffer is dropped."""
-    def __init__(self, gate, words): self.gate, self.words, self.lines, self.dropped, self.wish = gate, words, Lines(FROM_SERVER), 0, False
+    """The gateway's side. Reads what the server sends, passes one of three words and the forecast at most, and never waits for the server: what does not fit in the wire's buffer is dropped."""
+    def __init__(self, gate, words, weather=lambda now, m: False): self.gate, self.words, self.weather, self.lines, self.dropped, self.wish = gate, words, weather, Lines(FROM_SERVER), 0, False
     def heard(self, now, data, knob):
         """What to put on the bus, or None. `knob` is what the panel reports; not known counts as not AUTO. A wish that comes while the knob is not on AUTO is thrown away: kept, it would change the house days later, when somebody turns the knob back."""
         got = None
         if knob not in ("AUTO", None) and self.wish: self.gate.last = "HOME"; got = "HOME"          # a hand on the knob ends an old wish too: back on AUTO the house starts at Home
         for line in self.lines.feed(data):
             m = unpack(line)
-            if m is not None and knob == "AUTO": got = self.gate(now, m) or got; self.wish |= got is not None
+            if m is None or self.weather(now, m): continue                         # a forecast counts with the knob on any mode; `weather.words(now)` has it for the bus
+            if knob == "AUTO": got = self.gate(now, m) or got; self.wish |= got is not None
         return {"server_ask": got} if got in self.words else None
     def tell(self, fd, status):
         line = pack(status)

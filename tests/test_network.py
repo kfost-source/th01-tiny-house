@@ -51,6 +51,15 @@ def test_gate_is_slow_on_purpose():
     g(5, {"server_ask": "HOME"}); assert g(5 + G.GAP_S, {"server_ask": "WINTER"}) == "WINTER", "a clock set back must not lock the gate"
 
 
+def test_forecast_gets_through_as_numbers_that_grow_old():
+    w = G.Weather(); assert w(0, {"forecast_low": 8}) and w(0, {"forecast_high": 21.5}) and w(0, {"forecast_gust": 3.6}); assert w.words(600) == {"forecast_low": 8, "forecast_high": 21.5, "forecast_gust": 3.6, "forecast_gust_age_s": 600}
+    assert w.words(G.OLD_S + 1) == {"forecast_gust_age_s": G.OLD_S + 1}
+    for m in (None, [], {}, {"forecast_low": 8, "forecast_high": 9}, {"forecast_low": True}, {"forecast_low": "8"}, {"forecast_low": float("nan")}, {"forecast_low": -61}, {"forecast_gust": -1}, {"forecast_gust_age_s": 0}, {"t_out": 5}, {"server_ask": "HOME"}): assert not G.Weather()(0, m), m
+    w = G.Weather(); assert w(0, {"forecast_gust": 1e300}) and w.words(0)["forecast_gust"] == 90; assert not w(1, {"forecast_gust": -5}) and w.words(1) == {}      # nonsense does not leave the older, nicer number standing
+    w = G.Weather(); w(0, {"forecast_low": 8}); assert w(1, {"forecast_low": None}) and w.words(1) == {}                        # taken back
+    w = G.Weather(); w(10000, {"forecast_gust": 3}); assert w.words(500)["forecast_gust_age_s"] == 0 and w.words(500 + G.OLD_S + 1) == {"forecast_gust_age_s": G.OLD_S + 1}      # the clock was set back
+
+
 # --- messages
 def test_messages_wait_for_the_internet_and_go_out_in_order():
     b = M.Outbox(); b.put(0, "mode"); b.put(60, "leak"); b.put(120, "heat"); b.put(180, "leak"); sent = []

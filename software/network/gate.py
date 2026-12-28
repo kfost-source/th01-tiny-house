@@ -18,3 +18,28 @@ class Gate:
             if self.times and (now - self.times[-1] < GAP_S or len(self.times) >= PER_DAY): return self.last
             self.times.append(now); self.last = w
         return w
+
+
+FORECAST = {"forecast_low": (-60, 50), "forecast_high": (-60, 60), "forecast_gust": (0, 90)}      # °C and m/s, the same as in software/control/logic.py
+OLD_S = 900                              # the server says it again every 15 s; after a quarter of an hour of silence the forecast counts as untold. The controllers count the same time
+
+
+class Weather:
+    """The forecast that a person has typed in, or a weather service has told, on its way to the controllers. It is information. A high one warns people or calls them out, a low one ends no call that stands.
+    The gateway counts the age of the gust by its own clock, so that a server which has stopped cannot make an old word look young."""
+    def __init__(self): self.d = {}
+    def __call__(self, now, message):
+        """True when it was a forecast and has been kept."""
+        if not isinstance(message, dict) or len(message) != 1: return False
+        (k, x), = message.items()
+        if k in FORECAST and x is None: self.d.pop(k, None); return True    # the answer was taken back
+        if k not in FORECAST or type(x) not in (int, float): return False
+        lo, hi = FORECAST[k]
+        if k == "forecast_gust" and x > hi: x = hi                          # too high to be true counts as strong
+        if not lo <= x <= hi: self.d.pop(k, None); return False             # nonsense must not leave the older, nicer number standing
+        self.d[k] = (float(x), now); return True
+    def words(self, now):
+        """What belongs on the bus now: the numbers that are young enough, and the age of the gust as long as one is known."""
+        self.d = {k: (x, min(t, now)) for k, (x, t) in self.d.items()}      # the clock was set back
+        out = {k: x for k, (x, t) in self.d.items() if now - t <= OLD_S}
+        return {**out, **({"forecast_gust_age_s": now - self.d["forecast_gust"][1]} if "forecast_gust" in self.d else {})}

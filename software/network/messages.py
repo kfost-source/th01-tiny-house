@@ -5,7 +5,8 @@ People's safety does not hang on this. The separate heat alarm has its own batte
 TEXT = {      # key: (level, words). 3 danger, 2 needs somebody, 1 for information
     "emergency": (3, "ALARM in the house: smoke, gas, carbon monoxide, bad air or a battery fault. Do not go in."), "person": (3, "Somebody pressed the emergency button in the house. Go and look, and call for help."), "heat": (3, "Cooling lost or rooms too warm. Get people and pets out."), "cold": (3, "No heat. Somebody must come. In deep frost everybody leaves within 2 hours."), "storm": (3, "Dangerous wind at the house. Go to a solid building."),
     "leak": (2, "Leak found. Water is shut off."), "water": (2, "Do not drink from the taps. Use the sealed bottles."), "battery": (2, "Battery low. Outside power needed."), "waste": (2, "Waste tank nearly full."), "dry": (2, "Plants without water."), "silent": (2, "A controller does not answer."), "bus": (2, "The server cannot hear the controllers."),
-    "mode": (1, "Mode changed."), "update": (1, "An update is ready. It is only put in by hand."), "login": (2, "A new device has signed in."), "quiet": (1, "Internet goes off as planned."), "back": (1, "Internet is back.")}
+    "mode": (1, "Mode changed."), "update": (1, "An update is ready. It is only put in by hand."), "login": (2, "A new device has signed in."), "quiet": (1, "Internet goes off as planned."), "back": (1, "Internet is back."),
+    "rest": (1, "The home server and the dish rest until morning to save the battery. Until then no warning reaches your phone, and calls need a phone with its own signal. Alarm boxes and panel stay awake; an alarm that calls people out starts the server again.")}
 KEEP = 200               # messages kept while there is no internet; the oldest unimportant ones go first
 BEAT_S, MISSED_S, FRESH_S = 300, 1200, 10
 
