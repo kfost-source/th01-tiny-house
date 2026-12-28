@@ -1,5 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Road loads of SAF-08 on the drawn holder of the dosing machine, by hand, one tongue missing.      python sim/dosing-hold/loads.py          writes loads.csv
+"""SUPERSEDED by frame.py (DEC-089): this is the holder drawn before 2026-12-28.
+
+Road loads of SAF-08 on the drawn holder of the dosing machine, by hand, one tongue missing.      python sim/dosing-hold/loads.py          writes loads.csv
 
 SAF-08 as handed over on 2026-12-25: 3 g bump, 0.8 g forward, 0.5 g sideways, 0.5 g rearward, each alone at its full value with gravity, and all together at 60%; factor 1.5 with one fixing open. The bump is read two ways, because the older study took 3 g as already net of gravity.
 """

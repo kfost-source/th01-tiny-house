@@ -24,6 +24,17 @@
 - **Settled:** card 4 and ICD-13 name the same marks (N-49); 29 mm between battery and guard are accepted, to be measured with the batteries hung (ICD-14, CALCULATED).
 - **Review:** one separate reader, 20 findings, worked in, corrections still to be read again; battery gas left out.
 - **Unproven:** everything here is on paper. 30 of 59 loads have a gap. The fixing points are still to be read against house draft 12. Left out: branches that were unmerged on 2026-12-28.
+## The dosing machine is held to floor and wall (2026-12-28)
+
+- **Found by the owner in the web demo:** the parked machine hung 175 mm over the floor. Its platform was a line in the weight list and never drawn; the clash check cannot see a part that touches nothing.
+- **New holder that stays on, road and parked (DEC-089):** four arms under the wheels' plates, eight tongues in the machine's base tubes, two bars, two wall shoes, two legs, every screw, plate and bush. 109 pieces, 17.6 kg with a leak tray not yet drawn, 20 in the weight list. The machine is unchanged; screen, stop and door stay free.
+- **Loads of SAF-08 with any one fixing open, factor 1.5:** every part under its limit, the hardest at 88% (leg's plate at a knee screw). SIMULATED with book values, nothing built.
+- **New check:** `cad/route/dosing_hold_fit.py` follows the pieces from the machine to floor and wall and stops when one hangs in the air. No overlaps in a copy of draft 12.
+- **Read twice by a separate reader:** nine faults, then smaller ones, all worked in or named in the report. The mends after the second look are read by their author only.
+- **Unproven:** the machine's own frame on the road, long life and shaking, the shell's plates for these forces. SAF-08 stays unmet.
+- **Next:** the next whole-house drawing takes in `models/dosing_hold.py` and calls `dosing_hold.work` after `shell_points.work`; shell confirms wall plate (1.5 kN a screw) and feet (3.1 kN, 2.51 in the floor drawing); the web demo follows the drawing.
+- **Files:** `reports/gate-3/dosing-hold.md`, `cad/route/dosing_hold.yaml`, `sim/dosing-hold/`. DEC-089 is taken.
+- Still to be copied to the main folder on Kurt's computer.
 
 ## Ten failure rows for hot water, drains and the rear boxes (2026-12-28)
 

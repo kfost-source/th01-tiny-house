@@ -1,0 +1,37 @@
+what,"most, factor 1.5 in it",limit,used,load,open or lost,foot,wall's stiffness
+"a wheel moves down, mm",0.6,3.0,20%,bump down,"('knee hinge', 1)",pinned,0.33
+"arm, N/mm2",121.0,235,51%,"bump up, gravity once","('sheet corner', 3)",pinned,0.33
+"arm, bending at the bar Nm",128.0,,,"bump up, gravity once","('sheet corner', 3)",pinned,0.33
+"arm, press",3733.0,,,bump down,"('tongue', (1, 2))",pinned,3
+"bar end, press or lift at the wall",1175.0,,,"together forward, wall, down","('rod', 1)",pinned,3
+"block of a tongue, N/mm2",31.0,235,13%,"bump up, gravity once","('tongue', (1, 0))",pinned,0.33
+"end bar, N/mm2",180.0,235,77%,forward,"('tongue', (0, 0))",pinned,3
+"floor bolt, one of four open: pull",2474.0,,,"together forward, walkway, down",all in place and bolt 2,fixed,0.33
+"floor bolt, one of four open: pull with shear",2482.0,,,"together forward, walkway, down",all in place and bolt 2,fixed,0.33
+"floor bolt, one open, plate presses",2016.0,,,"bump up, gravity once",all in place and bolt 3,fixed,0.33
+"foot, press",3233.0,,,bump down,"('arm', (0, 0))",fixed,0.33
+"foot, pull up",2005.0,,,"bump up, gravity once","('arm', (0, 1))",pinned,3
+"foot, pull with shear",2054.0,5300,39%,"bump up, gravity once","('tongue', (1, 0))",fixed,3
+"foot, sum of its bolts' pulls, all in",2649.0,,,"together forward, walkway, up, gravity once","('rod', 1)",fixed,0.33
+"foot, sum of its bolts' pulls, one open",3054.0,,,"bump up, gravity once",all in place and bolt 4,fixed,0.33
+"knee bolt, one of four open",4186.0,9882.0,42%,bump down,all in place and bolt 2,fixed,0.33
+"knee, a sleeve presses the bar's walls",87.0,235,37%,bump down,all in place,fixed,0.33
+"knee, plate bends at a bolt N/mm2",207.0,235,88%,"bump up, gravity once",all in place and bolt 1,fixed,0.33
+"leg, N/mm2",195.0,235,83%,"bump up, gravity once","('arm', (0, 1))",fixed,3
+"rod, let go by the load",553.0,,,"together rearward, wall, down","('rod', 0)",pinned,0.33
+"rod, pull",553.0,16470.0,3%,"together rearward, wall, down","('rod', 0)",pinned,0.33
+"sheet, shear N/mm2",2.5,55,5%,"together forward, wall, down","('rod', 0)",pinned,0.33
+"tongue's plates, N/mm2",240.0,355,68%,forward,"('tongue', (0, 0))",pinned,3
+"tongue, bending at the bar Nm",120.0,,,"bump up, gravity once","('tongue', (1, 0))",pinned,0.33
+"tongue, sideways",1084.0,,,forward,"('tongue', (0, 0))",pinned,3
+"tongue, up or down",2317.0,,,"bump up, gravity once","('tongue', (1, 0))",pinned,0.33
+"wall bolt, one of four open",1455.0,2400,61%,"together forward, wall, down",all in place and bolt 4,pinned,3
+"wall bolt, one of four open: pull",922.0,,,forward,all in place and bolt 3,pinned,3
+"wall shoe, all forces",2879.0,,,bump down,"('knee hinge', 1)",fixed,3
+"weld, arm's head to bar",163.0,235,69%,"bump up, gravity once","('sheet corner', 3)",pinned,0.33
+"weld, block to a tongue's plates",54.0,235,23%,forward,"('tongue', (0, 0))",pinned,3
+"weld, cap to its bar",57.0,235,24%,"rod tightened to 5 kN, ASSUMED",all in place,,
+"weld, leg to its foot",88.0,235,37%,"together forward, walkway, up, gravity once","('rod', 1)",fixed,3
+"weld, leg's rib to its plate",72.0,235,31%,bump down,all in place,fixed,0.33
+"weld, shoe's ring to its plate",136.0,235,58%,forward,"('sheet corner', 3)",pinned,3
+"weld, tongue to bar",103.0,235,44%,"bump up, gravity once","('tongue', (1, 0))",pinned,0.33

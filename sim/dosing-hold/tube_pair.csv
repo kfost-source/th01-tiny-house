@@ -1,0 +1,13 @@
+element mm,caster sleeves,case,stress N/mm2,of yield,with the rims of the holes,load,open or lost
+1.0,welded in,everything in place,107,52%,107,"bump up, gravity once",all in place
+1.0,welded in,worst,149,72%,149,"bump up, gravity once","('tongue', (1, 0))"
+1.0,welded in,worst with the rims,149,72%,149,"bump up, gravity once","('tongue', (1, 0))"
+1.5,left out,everything in place,109,53%,109,"bump up, gravity once",all in place
+1.5,left out,worst,155,76%,155,"bump up, gravity once","('tongue', (1, 0))"
+1.5,left out,worst with the rims,144,70%,156,bump down,"('arm', (1, 1))"
+1.5,welded in,everything in place,107,52%,107,"bump up, gravity once",all in place
+1.5,welded in,worst,150,73%,150,"bump up, gravity once","('tongue', (1, 0))"
+1.5,welded in,worst with the rims,150,73%,150,"bump up, gravity once","('tongue', (1, 0))"
+2.5,welded in,everything in place,110,54%,110,"bump up, gravity once",all in place
+2.5,welded in,worst,153,75%,153,"bump up, gravity once","('tongue', (1, 0))"
+2.5,welded in,worst with the rims,153,75%,153,"bump up, gravity once","('tongue', (1, 0))"

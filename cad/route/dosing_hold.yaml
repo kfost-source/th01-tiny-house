@@ -1,31 +1,44 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# Road holder of the dosing machine: idea and loads of reports/gate-3/garden-dosing-base.md and garden/dosing_base.py (gate3/garden-lamps 214ad29), in the plan's axes, mm.
-# Shapes and sizes are chosen here unless said otherwise. Nothing is built. The strength of the tubes' ends: sim/dosing-hold/tube_end.py
+# Holder of the dosing machine, on the road and parked, DEC-089. In the plan's axes, mm. Read by models/dosing_hold.py (drawing) and sim/dosing-hold/frame.py (strength), so the two cannot differ.
+# Sizes are chosen here unless said otherwise. Nothing is built. How the machine is taken without a change, by its open base tubes: reports/gate-3/garden-dosing-base.md
+# u: along the house, from the end of the machine's tubes outward. y: from the sun-side wall. z: from the lower floor.
 plan: gooseneck-7400
-blocks: {dosing machine: [3206, 4203, 50, 660, 175, 1255]}      # floor plan 5, dfbff87c; the one place of the machine and of this holder
-parts_of: {}         # the holder stands around the machine on purpose; there is no block of its own yet
-machine:             # SOURCED: the machine's own model, layout3_parts.json; its x runs along the plan's x backwards, because its doors face the walkway
+blocks: {dosing machine: [3206, 4203, 50, 660, 175, 1255]}      # floor plan 5; the one place of the machine and of this holder
+parts_of: {}
+machine:             # SOURCED: the machine's own model, layout3_parts.json and layout3_results.json; its x runs along the plan's x backwards, because its doors face the walkway
   reach: {x: 972.8, y: 582.3}      # its highest x and y, which stand at the block's low corner
   tube_ends: [20, 910]
   tubes: {y: [0, 60, 475, 535], wide: 25, high: 40, z: 168}
-  plate_past_end: 3.2              # its wheel plates stand this far past the tubes
-raised: 8            # from the study: play of the ramp, on the road the wheels carry nothing
-gap: 7               # from the tubes' ends to the bar: room for the shoe's cheek beside the wheel plate
-bar: {t: 10, high: 40, y: [6, 705], pin: 10.5}
-tongue: {in: 20, high: 33, plate: 4, across: 20, pad: [25, 36]}      # two upright plates that press right beside the tube's side walls; the pad meets the tube's end
-leg: {y: 671, top: 402}             # middle at y 690, between the bolts of the foot
-foot: {size: [100, 80, 8], x: [55, 961], bolts: [60, 40], hole: 9}      # x: middle from the start of the machine's block. Each leg stands on a foot of its own that comes off when parked; bolts as in garden/dosing_base.py (gate3/garden-safe-food d75e38f5). The diagonal it asks for between the legs is not drawn: nobody has placed it
-shoe: {t: 3, back: 4, grip: 48, ramp: 48, play: 0.3, plate: [84, 100], hole: 9, edge: 12}      # four countersunk screws, also behind the machine
-tube: {big: [38.1, 3.175], small: [25.4, 3.175]}
+  center: [437, 274, 512]
+  kg: 167.5                        # empty 162.5 and 5 of parts chosen in December
+  wheels: {x: [112.1, 897.3], y: [22.5, 537.5]}      # middle of the tread
+raised: 0            # the machine stands at one height always, on the road and parked: house_detail reads this
+gap: 4.5             # from the tubes' ends to the bar: its wheel plates stand 3.2 past them
+bar: {wide: 20, high: 60, wall: 2, y: [4.5, 716], cap: 4}            # hollow, 60 x 20 x 2; the cap closes the walkway end and takes the rod's nut
+tongue: {in: 120, free: 40, high: 35, plate: 2.5, across: 20, chamfer: 1, liner: 0.5, side: 8, block: 22, pad: [25, 36]}      # two upright plates, one on each side of the caster screws' sleeves (14 wide, in the tube's 21; SOURCED: the machine's model file), welded into both walls of the bar; a block between them reaches 22 mm in, up to the first sleeve, so that sideways pushes meet a solid piece. Up and down they touch from 40 mm on, behind the first sleeve, because the tube is weakest at its open end; sideways from 4 mm on, by strips 8 high at the plates' upper and lower edge. Plastic strips of 0.5 at the sides; above and below steel shims, chosen on the real machine so that no more than 0.1 stays open
+arm: {y: [[67.7, 83.7], [476.3, 492.3]], under: 158, high: 20, to: 80, head: 60}      # y and height in the machine's axes. A T cut from one plate: its stem lies under the free inner strip of each wheel's 10 mm steel plate (18 wide beside the rubber pad; SOURCED: the machine's model file) and carries everything that pushes down, its head lies under the bar, 60 along it, welded along both edges. to: how far in
+leg: {flange: [660, 720, 5], web: [688, 692, 26], top: 396, web_top: 396}      # T of two plates. flange: y from, y to, t; web: y from, y to, reach outward. The web stands between the foot's bolts and between the knee's
+knee: {bolt: 8, at: [[672, 344], [704, 344], [672, 382], [704, 382]], sleeve: 12}         # y, z: four bolts; sleeves welded into both walls of the bar, so both walls carry
+foot: {size: [100, 80, 8], x: [55, 961], y: 690, bolts: [60, 40], sink: [16.4, 4.4]}      # x: middle from the start of the machine's block; bolts where garden/floor_points.py has them; screws sit flush, because the can slides over them
+shoe: {t: 3, back: 4, grip: 40, play: 0.3, lead: [2, 10], plate: [[-33, 21], [-57, 20], 14, 13], thread: 8}      # plate: places of the bolts from the bar's middle, inward and outward (clear of the pipes' comb), below and above the tubes' middle (low, because a drain passes over the shoe), edge beside, edge above and below
+# lead of the shoe: its mouth opens 2 all round over the first 10 mm, so that a bar which comes 1.5 mm low slides in
+rod: {d: 8, boss: [14, 20]}                                         # inside the bar, from its cap to a boss on the shoe; put in and tightened from the walkway
+apron: {t: 2, y: 712, z: [185, 333], lip: 14, side: 32, bolt: 6, at: [203, 259, 315], bolt_y: 676}       # sheet between the legs: brace and kick plate
+wall_plate: {size: [250, 370, 5], bush: {d: 13, long: 14, collar: [20, 2]}}      # size: shell's (reports/gate-2/shell-version-1.md); its middle moved to the shoe's. Bush chosen
+screw: {M8: {head: [14, 4.6], nut: [15, 6.5]}, M6: {head: [10.5, 3.5], nut: [11.5, 5]}, wall: 20, floor: 20}      # button heads and nuts as round blocks; length under the head of the screws into wall and floor
 hand_total: 19.0
-hand:
-  - [Two end bars, 4.52, [GRW-DOS-2101]]
-  - [Eight tongues, 0.88, [GRW-DOS-2102, GRW-DOS-2103]]
-  - [Two legs, 2.06, [GRW-DOS-2111]]
+hand:                # the study's list of reports/gate-3/garden-dosing-base.md; 0 where it had nothing
+  - [Two end bars, 4.52, [GRW-DOS-2101, GRW-DOS-2106, GRW-DOS-2105]]
+  - [Eight tongues, 0.88, [GRW-DOS-2102, GRW-DOS-2103, GRW-DOS-2107]]
+  - [Four arms under the wheel plates, 0, [GRW-DOS-2104]]
+  - [Two legs, 2.06, [GRW-DOS-2111, GRW-DOS-2112]]
   - [Two foot plates, 1.20, [GRW-DOS-2114]]
-  - [Shoes on the wall; the study has an angle 1 m long, 1.04, [GRW-DOS-2121, GRW-DOS-2122]]
-undrawn:             # from the study's list; its 12% on top is left to the difference
-  - [Screw drive of the bars, 0.60, ASSUMED, [GRW-DOS-2101]]
-  - [Inserts with plates, 0.72, ASSUMED, [GRW-DOS-2114]]
+  - [Shoes on the wall, 1.04, [GRW-DOS-2121, GRW-DOS-2122]]
+  - [Plates and bushes in the wall; those in the floor are the shell's, 0.72, [SHL-WLL-423, SHL-WLL-424]]
+  - [Screw drive of the bars; now two rods, 0.60, [GRW-DOS-2131]]
+  - [Diagonal between the legs; now a sheet, 1.00, [GRW-DOS-2132]]
+  - [Platform under the wheels; left out, 4.99, []]
+  - ["Screws, nuts and sleeves", 0, [GRW-DOS-214]]
+undrawn:
   - [Leak tray, 1.20, ASSUMED, [GRW-DOS-2114]]
-  - [Platform under the wheels, 4.99, ASSUMED, [GRW-DOS-2114]]
+  - [Strips and shims on the tongues, 0.05, ASSUMED, [GRW-DOS-2103]]
