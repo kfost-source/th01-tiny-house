@@ -203,7 +203,29 @@ Plate 3 needs its drain hole no longer; a plate already drawn with it holds as w
 
 **To be shown:** pull test of the insert, shaking, reach. **A separate fresh reader** found the up and down load missing in the first state, the lower plate over the gutter's, and rail B's hidden bolt; the mends, block, slots and larger plate, are read by their author only.
 
-## 7. For the drawing and the others
+## 7. Does the dosing machine's finished mount suit the garden?
+
+Looked at `gate3/machine-hold` a5ed6229 ([DEC-089](https://github.com/kfost-source/th01-tiny-house/blob/gate3/machine-hold/reports/gate-3/dosing-hold.md)) in the 3D model, mm. **Yes for side wall 1, combs and can. Two things are missing: a support for the drain's valve and hose, and a place for the leak tray. One pipe is too close.**
+
+| What | In the model | Verdict |
+| --- | --- | --- |
+| Side wall 1, x 3,173 to 3,203 | foot 8 away, shoe and turned wheel 16 | fits; its removable end at y 620 to 760 leaves foot and leg within reach |
+| Combs | the rear one 0.5 from the shoe, 0.4 from the head of a wall screw | fits; it covers that screw |
+| **Return pipe 3532** | **1.0 over the top front corner of the front shoe** (6.8 to the old one) | **too close for the road.** Cut that outer corner 3 x 3 at 45°: about 2.2, and a 1 mm sleeve of polyethylene round the pipe |
+| Can, x 3,640 to 4,165, z 10 to 130 | slides out under the sheet (from z 185); 18 to the rear leg; over the rear foot 2 high | fits, if its runners stay ahead of x 4,117 |
+| **Drain valve 3553 and the hose** | stood on the platform, which is gone: **it hangs in the air at z 178** | needs a bracket on the sheet between the legs, about 0.1 kg (ASSUMED) |
+| **Leak tray, 1.2 kg** | free room above the can: x 3,300 to 4,130, y 75 to 650, z 133 to 173 | 830 x 575 x 40, holds about 18 L level with the rim 2 under the top. **Two rails have to carry it,** still to be designed. Tilted 1° along the house it holds about 14 L: enough for the acid bottle, 4.5 L |
+
+**By hand, on paper:**
+
+- **Can:** from the walkway, kneeling, under the sheet: open the coupling (100 x 100 clear), lift off drip cup and funnel, pull. Two hands.
+- **Leak tray:** comes out the same way after coupling and funnel. Its short hose goes down a slot of 38 between machine and sheet: feed it from above, catch it from below.
+- **Drain valve:** from below, behind the sheet.
+- **Pipes behind the machine: only with the machine rolled out,** as before. The front shoe's outer screws lie behind comb and pipes. Order: shoe and screws, paint marks, comb, pipes, then the machine. A yearly look at those marks needs a mirror; tightening needs machine and comb out.
+
+Reach comes from the model, a mock-up still has to show it.
+
+## 8. For the drawing and the others
 
 - **CAD:** all places of sections 1 to 3; rack liners 1.0 mm; covers before the garden tanks 0.6 mm. Out: the block "catch tank" under the stairs, D5 with its passage, D8 and its floor hole at 440/1,667, plate 3's hole. The plan's block "water treatment" ends at z 1,000 as before, tank and pump come above it.
 - **Drawn in the trial as plain blocks or left out:** straps in front, elbows, the strainer, wires, the seals at the bolts; frost valves DV-102, 104 and 106 as rods 24 round.
