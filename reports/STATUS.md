@@ -2,6 +2,17 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Wiring: last open points (2026-12-28)
+
+- **The 26 alarm wires that each stop both climate units become twin wires** ([the page](gate-3/wiring-last-points.md), [DEC-082](../decisions/DEC-082.md)): one loose wire in them changes nothing, a dead fuse or coil still stops both. SAF-21 and SAF-22 stay unmet.
+- **Converter and battery box at rest: 28 W on a careful count, 32 is the most.** 95% at bedtime stays on paper; two readings before the first night on battery, over 32 W it becomes 97%.
+- **Starting a battery half stays forbidden.** No way to prove the box open was found without the maker's own contact; two helper contacts on the box's contactor become a condition for buying it.
+- **Every device has a place** (`electronics/power/bay.yaml`); the power bay is full. The second outdoor thermostat moves under the raised front part.
+- **A second cold pressure switch, PS-104:** one stuck switch leaves the cold taps running by day and opens no hot valve without cold. Hot water stays forbidden.
+- **One bar over both lockable switches at the rear wall,** for work on units and trays (mock-up planned); inside the boxes the feeds stay live; a stuck KHW, KZS or PS-101 shows by lights.
+- **Weight +1.6 kg,** likely sum 5,640.6 of 5,670, middle 5,727.6. The tray cables stand in revision 29 already.
+- Still to be copied to Kurt's computer.
+
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
 
 - **WAITING FOR A REDESIGN, so nobody draws or builds from them:** the **axle hangers** (DEC-074), the **stand and filter of the garden's 25 L feed tank** (DEC-076) and the **roof vent of the rear dirty tank** (SAF-46). What fails:
