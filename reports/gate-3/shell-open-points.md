@@ -33,7 +33,7 @@
 - Room beside them: the heater's hole begins 2 from the inside corner angle (x 40) and ends 28 before the front dirty tank (x 120). **Two floor plates have to make room for it:** the stair wall's (FP-44, x 100, y 1,623) is cut to y 1,563 to 1,655, 92 in place of 120, for 0.9 kN about 1.7 allowed (by share of its area); the water heater's (FP-32, x 160, y 1,750) begins at x 112 in place of 100, for 0.7 kN. The overflow's first hole begins 7 from floor plate 3 (x 4,302); its second ends 49 before the rail's flange (y 250). At least 70 of whole floor stay between any two holes.
 - **Dosing machine's rear foot, plate 3 of 4 mm, all pulls at once:** foam 0.53 with and without the overflow's holes on the 30 mm mesh, about 0.7 with the 1.30 that thin plates ask on a coarser one. The old drain's hole in plate 3 stays closed, because drain D5 is gone.
 - **Roof panel 4 may begin at y 160.** It ends at 2,214, 9 before the roof's edge angle. Its glued strips move with it. The vent's flange, 80 across, lies on bare roof skin, y 64 to 144, 16 before the panel.
-- **Trailer still has to say yes to the overflow's second hole:** the shell is content with it.
+- **The trailer agrees to the floor holes (2026-12-28), by the frame's file, geometry only.** 67/1,690 with a cut of 50 ends 48 before the nearest bolt heads; 4,330/500 is free. **Condition at 4,330/180, because the rear leg stands beside it: below the floor's underside only x 4,312 to 4,348, y 162 to 198 may be used.** So the sleeve of 42 ends flush with the underside, and only the 32 mm pipe goes on.
 
 ## 2. Outdoor units: posts and studs
 
