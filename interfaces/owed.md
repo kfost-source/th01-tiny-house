@@ -62,7 +62,7 @@ Each needs one answer or one edit, no new study.
 | Climate, Layout | Controls | **Nobody sleeps in the raised bed before this is done:** bed door, flap and sounder built, cracks measured; air at the pillow with one fan stopped; the way from outlet to intake | N-01, N-02, M-59 |
 | Climate | Controls | Real products in the list of machines | N-21 |
 | Climate, Garden | Trailer, Guides | What holds the garden at 25 to 30 °C on a sunny drive | M-60 |
-| Garden, Interior | Guides | **Acid rinse:** bar and tub have a place on paper (DEC-084); 15 minutes tried without power, and a place for the two 15 L cans, are open. Until then acid aboard is forbidden | M-55 |
+| Garden, Layout | Guides | **Acid rinse:** bar and tub have a place on paper (DEC-084); 15 minutes tried without power, and a place for the two 15 L cans, are open. Until then acid aboard is forbidden | M-55 |
 | Garden | Controls | Sensors for the dosing machine's level unit, chosen; plants on a quarter of the pump time; who holds the nutrient water at 18 to 22 °C; a change of hardness | M-07, M-10, M-18 |
 | Shell, Garden | Trailer | The feed tank's stand is redrawn on two walls with 0 overlaps (DEC-079). Open: plates in both walls (DEC-083), a mock-up, its overflow holes through the floor | ICD-02 |
 | Controls | Guides | Outside screens tried in wind over 10 m/s | N-33 |
