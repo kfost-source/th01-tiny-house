@@ -48,3 +48,10 @@ def test_less_light_and_less_power_never_give_more_food():      # 2 g: the crop 
     r = pd.read_csv(ROOT / "garden/plan5_food.csv").set_index(["case", "outside_power", "site"]).grams; a = "no dryer, lamps 60%"
     for (p, s), v in r["plan 5"].items():      # without extra power the drying from 50% can save more than the dryer does, so that choice is left out
         if p != "none": assert r[a, p, s] <= r.get((a + ", climate on top", p, s), v) + 2 and r.get((a + ", climate on top", p, s), v) <= v + .6
+
+
+def test_the_closing_check_starts_from_the_same_count_and_the_page_shows_it():
+    r = pd.read_csv(ROOT / "garden/still_true.csv"); f = pd.read_csv(ROOT / "garden/plan5_food.csv").set_index(["case", "outside_power", "site"]).grams; first = r[r.change == "as counted on 25 December"]
+    assert len(r) == 150 and all(abs(x.grams - f["shared drying" + (", on top" if x.reading == "on top" else ""), x.outside_power, x.site]) < .2 for x in first.itertuples())
+    m = r[r.change == "all four"].groupby(["reading", "outside_power"]).grams.mean(); a, b = "up to 12 kWh a day", "up to 4 kWh a day"; line = next(x for x in (ROOT / "reports/gate-2/plan-5-food.md").read_text(encoding="utf-8").splitlines() if x.startswith("| **All four**"))
+    assert [int(x.strip(" *")) for x in line.split("|")[2:7]] == [int(m[k] + .5) for k in (("on top", a), ("on top", b), ("inside", a), ("inside", b), ("inside", "none"))]

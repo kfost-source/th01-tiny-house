@@ -230,14 +230,14 @@ garden:
     roots:          {value: 0.77, unit: m2, owner: crop, label: CALCULATED, basis: "root trays"}
   lamps_vines:      {value: 400, unit: W, owner: crop, label: CALCULATED, basis: "twenty strips at 28 V over root trays and vines, 20 W each; was six 120 V bars of 420 W together. 28 V because the lower ones hang below the eye rinse; damp test still to come"}
   food:                             # reports/gate-2/plan-5-food.md: floor plan 5 with the shared drying, mean of five cities over a year. "hookup" = at most 12 kWh a day extra, "saver" = at most 4, "own" = none
-    hookup:         {value: 343, unit: g/day, owner: crop, label: CALCULATED, basis: "yields ASSUMED; lamps full, the drying's extra power comes on top of the 12 kWh; was 412 for the older plan. 309 in Minneapolis to 369 in Phoenix; its humidity goal is missed in Minneapolis"}
-    hookup_inside:  {value: 316, unit: g/day, owner: crop, label: CALCULATED, basis: "as hookup, the drying's power inside the 12 kWh; an independent check is still to come; 299 if the climate units catch only 1.3 L a kWh"}
-    saver:          {value: 205, unit: g/day, owner: crop, label: CALCULATED, basis: "yields ASSUMED; drying's power on top; 198 inside the limit; was 208"}
-    own:            {value: 32, unit: g/day, owner: crop, label: CALCULATED, basis: "yields ASSUMED; was 31; 20 in Seattle"}
+    hookup:         {value: 343, unit: g/day, owner: crop, label: CALCULATED, basis: "yields ASSUMED; holds only if the hookup carries ALL extra power, the house's own 94 W more included (checked again 2026-12-28, 340 with every change); lamps full, the drying's extra power comes on top of the 12 kWh; was 412 for the older plan. 309 in Minneapolis to 369 in Phoenix; its humidity goal is missed in Minneapolis"}
+    hookup_inside:  {value: 282, unit: g/day, owner: crop, label: CALCULATED, basis: "at most, an upper value: checked again 2026-12-28 with the house drawing 94 W more (safety relays, climate standby), garden/still_true.py; the household list in the model is still the older house's; as hookup, the drying's power inside the 12 kWh; was 316, and then 299 if the climate units catch only 1.3 L a kWh"}
+    saver:          {value: 205, unit: g/day, owner: crop, label: CALCULATED, basis: "yields ASSUMED; holds only if the hookup carries ALL extra power, the house's own included (203 with every change); at most 173 inside the limit, was 198"}
+    own:            {value: 12, unit: g/day, owner: crop, label: CALCULATED, basis: "yields ASSUMED; at most, an upper value: checked again 2026-12-28 with the house drawing 94 W more (safety relays, climate standby), garden/still_true.py; Denver 30, Phoenix 26, Seattle 5, Minneapolis 1, Atlanta under 1; was 32"}
     lamps_hookup:   {value: 5.8, unit: kWh/day, owner: crop, label: CALCULATED, basis: "garden's lamps, hookup, on top; was 7.3. energy_full still carries the older house's 10.1 until the energy studies are run again"}
-    outside_hookup: {value: 5040, unit: kWh/yr, owner: crop, label: CALCULATED, basis: "power from outside, house and garden, hookup, on top; 4,330 inside the limit; was about 4,740"}
-    outside_saver:  {value: 2400, unit: kWh/yr, owner: crop, label: CALCULATED, basis: "the same, saver; 2,290 inside the limit"}
-    outside_own:    {value: 980, unit: kWh/yr, owner: crop, label: CALCULATED, basis: "the same, own; was about 1,020"}
+    outside_hookup: {value: 6190, unit: kWh/yr, owner: crop, label: CALCULATED, basis: "power from outside, house and garden, hookup, on top; 4,720 inside the limit; was 5,040"}
+    outside_saver:  {value: 3360, unit: kWh/yr, owner: crop, label: CALCULATED, basis: "the same, saver; 2,840 inside the limit; was 2,400"}
+    outside_own:    {value: 1630, unit: kWh/yr, owner: crop, label: CALCULATED, basis: "the same, own; was 980"}
     lamps_damp:     {value: 0.80, unit: "-", owner: crop, label: SIMULATED, basis: "share of full light in Minneapolis if the humidity goal has to hold, 18 g a day less; full elsewhere"}
 
 mass_budget:
