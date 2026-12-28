@@ -152,7 +152,7 @@ The front steps are no longer on this list: with their plate, arms and both land
 
 ## Largest open items
 
-1. **Frame,** version 1.1, 1,693 kg likely, 1,550 to 1,880; the middle is taken as 1,708. Its weakest figure is the axles, 291 kg without a maker's sheet.
+1. **Frame,** version 1.1, 1,659 kg likely, 1,550 to 1,812; the middle is taken as 1,674. Its hangers miss their long life on paper and may grow again. Its weakest figure is the axles, 291 kg without a maker's sheet.
 2. **Battery,** 530 kg with guard version 3, whose simulations are still to come; hand sums. It rose with every reading. Its cross tubes are not in the frame's list any more (frame-v1).
 3. **Entry steps, ladder parts, smoke door, capacitors, bars:** about 90 kg that were in no list or too light until 2026-12-25. More of that kind may turn up.
 4. **Skins and foam,** 645 kg, counted by area: weigh one square metre of finished panel. Skins of 1.5 mm everywhere would add about 108.
@@ -167,9 +167,9 @@ The front steps are no longer on this list: with their plate, arms and both land
 - **Small doubt:** the third mushroom box, 10 kg, may have been taken out twice.
 - **The odds are probably a little hopeful.** Almost every round of corrections made the house heavier.
 
-## Why the trailer study says 5,630 and this page 5,754
+## Why the trailer study said 5,630 and this page 5,754 (state of 2026-12-26)
 
-**Both added right; they answer different questions, and for "may it drive" 5,754 is the one to use.**
+**Both added right; they answer different questions. For "may it drive" the middle at the top of this page is the one to use, 5,726 since revision 29.**
 
 | | kg |
 | --- | --- |

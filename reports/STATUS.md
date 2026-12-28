@@ -4,11 +4,13 @@
 
 ## Ten failure rows for hot water, drains and the rear boxes (2026-12-28)
 
-- **Failure table: 140 rows, 76 of them can alone hurt somebody or stop something needed; SYS-006 stays unmet** (`reports/gate-3/failure-analysis.md`). New: hot water that waits for cold (FM-W39 to W42), the rooms unit's drain flap (W43), the rear tank's overflow and vent (W44, W47), vessels without gas (W45), loose metal at the frost valves (W46).
+- **Failure table: 140 rows, 77 of them can alone hurt somebody or stop something needed; SYS-006 stays unmet** (`reports/gate-3/failure-analysis.md`). New: hot water that waits for cold (FM-W39 to W42), the rooms unit's drain flap (W43), the rear tank's overflow and vent (W44, W47), vessels without gas (W45), loose metal at the frost valves (W46).
 - **The one that can hurt alone (FM-P35):** each box over the rear door has a lockable switch. Lock one, forget the other, and the lower tray and the relay KYR stay live; KYR has only a fuse ahead of it. Labels and "lock both, then test" are the measure on paper; an electrician judges it.
+- **PS-102 (FM-W39) has one change-over contact:** stuck on "cold is there" it leaves the cold taps dry too. Wiring is asked for a second contact, and for relays with forcibly guided contacts (KHW, KZS).
 - **Five protections with a test:** P-72 to P-76. The list holds 72, 46 without a part; its monthly round grows to about 101 minutes, ASSUMED, still far over the goal of 15.
 - **Water board PT-08** now holds the hot draw from rest with the faults bridged one at a time, and the spray on the front frost box. Hot water stays forbidden until it has passed (SAF-18).
-- **Next:** wiring looks at KYR's place ahead of the 5 mA switches; vent of the rear tank waits for its redesign.
+- **Next:** wiring looks at KYR's place ahead of the 5 mA switches; plumbing draws a cleaning cap for the overflow's flap, which can be neither reached nor flushed as drawn; the vent of the rear tank waits for its redesign.
+- **Read by a fresh separate reader:** 15 findings on these rows and on the mends after pull request 121, worked in or named here; the weights of revision 29 add up. The new mends are read by their author only.
 - **Next free numbers:** DEC-088 (079 garden, 080 plumbing, 081 controls, 082 wiring, 083 shell, 084 interior, 085 legal, 086 network and 087 guides are given out), HZ-77, SAF-52, P-77, FM-P36, FM-C38, FM-W48, FM-K28, PT-57.
 - Still to be copied to Kurt's computer.
 

@@ -71,6 +71,7 @@ All CALCULATED from ASSUMED sizes; `sim/loading/` has the turn sums.
 | Ram 3500, gas | 4,094 | 405 | 210 |
 | Ram 3500, diesel | 4,007 | 318 | 91 |
 
+- **Without the entry steps and rails.** With them the load on the axle is about 3,850 lb with each thing in its place, up to 4,050 if all of it counts there: the diesel Ram then keeps about 155 lb, is about 70 short if its published weight leaves out the fuel, and fails at 4,050. CALCULATED by hand.
 - **Fuel:** US rules count [a full tank in the curb weight](https://www.govinfo.gov/content/pkg/CFR-2022-title49-vol6/pdf/CFR-2022-title49-vol6-sec571-3.pdf). That the published axle weights follow this is still to be shown, so the last column takes a full 48 gallons off again.
 - **Not in the sums:** options (a bed liner, a toolbox, a richer trim), the push of a hard stop, a load that is not even left and right. Any 200 lb over the axle use up most of the Ram's reserve.
 - **Rating and empty weights** are SOURCED in `truck-and-licence.md` (pull request 50), partly from car listing sites. Ford's small tyres fail there.
