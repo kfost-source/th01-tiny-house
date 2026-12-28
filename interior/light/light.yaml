@@ -66,6 +66,7 @@ boxes:                       # mm, from the plan file; surface
   shelf frame low: [[3661, 4611, 604, 642, 1300, 1325], dark]
   shelf frame: [[3636, 3661, 604, 642, 1300, 2440], dark]
 vines: [1605, 3575, 180, 1300, 2360]      # one curtain of leaves behind the garden window
+# The shelf over the rear door and the cleaning cupboard's old size belong to plan 3, on which the changes were ranked. Plan 5 has neither that shelf nor the climate boxes (DEC-084); its hours of light come from interior/short/finalists.py
 changes:                     # set: a surface gets another share; drop: box goes; add/box: new size; window: another hole; pass: a box that lets this share of light through, scattered
   1.74 m2 skylight to 2.00:          {window: {skylight: [zH, 1575, 3562, 89, 1096]}}      # the hole only; panels and roof beams not checked
   ceiling .85 to .90:                {set: {ceiling: .90, box: .90}}
