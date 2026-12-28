@@ -7,7 +7,7 @@
 - **Rear dirty tank's roof vent (DEC-080):** new way up at x 4,394, y 104, clear of the garden's filter; ends at z 2,900, 0.97 m over the rear door and 3 m or more from every other door, window and air intake. **SAF-46 stays unmet:** the battery's gas mouth is 1.33 m away (2.3 asked round a flame), the power bay's hatch 2.6, and a 32 mm vent can close with frost.
 - **Heater's drain:** pipe on paper to the frame's hole at x 65, y 1,690, then a hose to 2 m from every way out. **The heater stays empty until it is built and tried.**
 - **Garden's 25 L tank taken over:** top-up branch at the rear corner, drains D5 and D8 out, frost steps in the drain list. **Draining takes 10.2 minutes in gloves with linked handles, 13.6 with slow hands, 10 asked: SAF-22 unmet.**
-- **Places:** PS-101 with two contacts, switches at HV-102 and DV-107, buttons FILL, RINSE 1, RINSE 2 under the third tread. All nine states with a dark water lamp are listed.
+- **Places:** PS-101 with two contacts, a second cold pressure switch PS-104 beside PS-102, switches at HV-102 and DV-107, a hand-held box with FILL, RINSE 1, RINSE 2 under the third tread. All nine states with a dark water lamp are listed.
 - **Asked by the shared numbers' reader:** a cleaning cap over the overflow's flap, gauge valves of all four vessels within reach. A separate reader found eight points, all mended or named; these mends read by the author only.
 - **Weight:** 1.39 kg more, likely sum about 5,640 of 5,670.
 - **Files:** `reports/gate-3/plumbing-open-points.md`, `water/plumbing/`. **Next:** CAD, garden's stand joined in the 3D check, shell looks at the roof hole. Still to be copied to Kurt's computer.

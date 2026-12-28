@@ -164,7 +164,7 @@ def test_a_full_rear_tank_runs_over_far_from_the_door_before_anything_else():
     k = D["heater_bay"]["coil_relief"]; assert any(k["valve"] in q and "HC" in q for q in D["pipes"] if isinstance(q, list)) and D["behind_house_valve"]["pump_bar"][1] + .1 < k["opens_at_most_bar"] < k["parts_hold_bar"] and r["overflow_end"]["open_down_to_c"] <= -25
     assert all(w == [] for w in r["in_the_way_to_the_rooms_funnel"].values())
 def test_roof_vent_keeps_its_distance_and_misses_one_hatch():
-    import plumbing_points as X; v = X.vent(); assert {n for n, q in v.items() if not q["ok"]} == {"bay hatch", "battery gas mouth"} and v["rear glass door"]["over_its_top_m"] >= .92 and all(v[n]["m"] >= 3 for n in ("hood air flap", "bed air intake"))
+    import plumbing_points as X; v = X.vent(); assert {n for n, q in v.items() if not q["ok"]} == {"bay hatch", "battery gas mouth"} and v["rear glass door"]["over_its_top_m"] >= .92 and all(v[n]["level_m"] >= 3.048 for n in ("hood air flap", "bed air intake")) and D["rear_tank_vent"]["top_z"] >= 2900
     way = D["rear_tank_vent"]["way"]; assert way[-1][:2] == D["rear_tank_vent"]["roof_hole"] and way[-1][2] == D["rear_tank_vent"]["top_z"] and all(a[2] <= b[2] for a, b in zip(way, way[1:]))      # always rising, so its own water runs back
     sys.path.insert(0, str(ROOT / "garden")); import feed_tank as T; r = D["rear_tank_vent"]["outside_mm"] / 2; near = lambda b: min(math.hypot(max(b[0] - x, 0, x - b[1]), max(b[2] - y, 0, y - b[3])) - r for x, y, z in way[2:] if True)
     assert all(near(b) > 0 for n, b in T.FEED.items()) and near(T.PAN) > 0 and near(T.TANK["box"]) > 0
@@ -179,11 +179,11 @@ def test_dark_lamp_states_are_all_named():
 def test_garden_tank_is_in_the_drain_list(): s = next(q for q in D["steps"] if "HV-106" in q["what"]); assert "garden tank" in s["run"] and next(q for q in D["steps"] if q.get("wait"))["after"] == [9] and D["nodes"]["XV-104"]["z"] > D["nodes"]["CG"]["z"]
 def test_parts_list_buys_what_the_page_says():
     import csv; q = {k["tag"] if "tag" in k else next(iter(k.values())): " ".join(str(v) for v in k.values()) for k in csv.DictReader((ROOT / "water/plumbing/parts.csv").open(encoding="utf-8"))}; b = D["behind_house_valve"]
-    for n in ("PS-102", "PS-103"): assert f"{b['PS-102']['shuts_falling_bar']} bar falling" in q[n] and f"{b['PS-102']['opens_rising_bar']} rising" in q[n]
+    for n in ("PS-102", "PS-103", "PS-104"): assert f"{b['PS-102']['shuts_falling_bar']} bar falling" in q[n] and f"{b['PS-102']['opens_rising_bar']} rising" in q[n]
     for n in ("AC-103", "AC-104"): assert f"{b[n]['gas_bar']}" in q[n] and "0.8" not in q[n].split("3.5 bar")[-1]
     assert {"ZS-102", "FS-102", "overflow of the rear tank"} <= set(q)
 def test_hot_water_waits_for_cold_water():
-    import plumbing_points as X; a, b = X.hot_without_cold(), X.hot_without_cold(False); assert a == ["PS-102 stuck on 'cold water there', no water ahead of XV-102"] and "none, lamp still dark" in b      # the one left is cold water lost with the new guard dead: the two trips stand behind it, scald.py
+    import plumbing_points as X; a, b = X.hot_without_cold(pair=False), X.hot_without_cold(False); assert X.hot_without_cold() == [] and a == ["PS-102 stuck on 'cold water there', no water ahead of XV-102"] and "none, lamp still dark" in b      # the one left with a single cold switch is cold water lost with that guard dead, PS-104 closes it (DEC-082): the two trips stand behind it, scald.py
     assert X.lasts(.16, .8, .9) < .2 < X.lasts(.16, .3, 1.1)      # the first setting was empty before the lamp was lit
 def test_places_for_cad_agree_with_the_pipe_list():
     N, W = D["nodes"], D["places"]; B = W["water_bay"]

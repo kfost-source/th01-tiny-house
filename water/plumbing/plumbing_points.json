@@ -28,9 +28,7 @@
   ]
  },
  "hot_without_cold": {
-  "hot valves wait for the cold side": [
-   "PS-102 stuck on 'cold water there', no water ahead of XV-102"
-  ],
+  "hot valves wait for the cold side": [],
   "as wired today": [
    "none, lamp still dark",
    "none, no water ahead of XV-102, lamp still dark",
@@ -41,6 +39,12 @@
    "PS-102 stuck on 'wanted', lamp still dark",
    "PS-102 stuck on 'wanted', no water ahead of XV-102, lamp still dark",
    "PS-102 stuck on 'wanted', no water ahead of XV-102",
+   "PS-104 stuck on 'cold water there', lamp still dark",
+   "PS-104 stuck on 'cold water there', no water ahead of XV-102, lamp still dark",
+   "PS-104 stuck on 'cold water there', no water ahead of XV-102",
+   "PS-104 stuck on 'wanted', lamp still dark",
+   "PS-104 stuck on 'wanted', no water ahead of XV-102, lamp still dark",
+   "PS-104 stuck on 'wanted', no water ahead of XV-102",
    "PS-103 stuck on 'wanted', lamp still dark",
    "PS-103 stuck on 'wanted', no water ahead of XV-102, lamp still dark",
    "PS-103 stuck on 'wanted', no water ahead of XV-102",
@@ -127,41 +131,49 @@
  "vent": {
   "bath window": {
    "m": 3.34,
+   "level_m": 3.23,
    "over_its_top_m": 0.88,
    "ok": true
   },
   "bed window sun side": {
    "m": 5.53,
+   "level_m": 5.48,
    "over_its_top_m": 0.71,
    "ok": true
   },
   "rear glass door": {
    "m": 1.22,
+   "level_m": 0.74,
    "over_its_top_m": 0.97,
    "ok": true
   },
   "bed window door side": {
    "m": 5.71,
+   "level_m": 5.66,
    "over_its_top_m": 0.71,
    "ok": true
   },
   "front door": {
    "m": 3.37,
+   "level_m": 3.26,
    "over_its_top_m": 0.85,
    "ok": true
   },
   "bay hatch": {
    "m": 2.61,
+   "level_m": 2.55,
    "over_its_top_m": 0.55,
    "ok": false
   },
   "bed air intake": {
    "m": 4.61,
+   "level_m": 4.59,
    "over_its_top_m": 0.5,
    "ok": true
   },
   "hood air flap": {
    "m": 4.18,
+   "level_m": 4.14,
    "over_its_top_m": 0.6,
    "ok": true
   },

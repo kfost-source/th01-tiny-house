@@ -262,7 +262,7 @@ corner_drain:                # both front frost valves in the corner of front an
   rim_z: 60
   into: "shower tray, open drop of 50 mm, then the shower's own dry trap D1"
 heater_bay:                  # places for the parts between heater and pipes, middle x, y; heights as in nodes. The corner of front and far wall stays free of pipes. PROPOSED 2026-12-27: the 25 L tank stands today on the only place these heights allow (x 10 to 470, z 440 to 610), so it moves up against the front wall
-  buttons: {FILL: [391, 1662, 628], RINSE 1: [421, 1662, 628], RINSE 2: [451, 1662, 628], plate: [375, 468, 1645, 1680, 600, 655]}      # on the stair wall's inner side under the third tread, over the pipes, 0.35 m from HV-102: whoever holds the by-pass open reaches them with the other hand. The lifted tread keeps them from being pressed by chance. IP67
+  buttons: {holds: [FILL, RINSE 1, RINSE 2], box: [402, 460, 1652, 1740, 610, 650], cable_m: 1.5}      # wiring's hand-held box (DEC-082), parked under the third tread, taken out to be pressed: the coil 27 mm below can scald after a trip. The lifted tread keeps it from being pressed by chance. IP67
   switches: {HV-102: "switch at the handle of the by-pass, closed only while it is let go", DV-107: "two contacts at the knob: shut, and open"}
   parts_space: [235, 468, 1650, 2085, 385, 665]      # reached by lifting the third tread
   vessel_AC_104: {at: [350, 1775], z: [545, 645], across: 77}      # upright inside the coil, over XV-106, port down so it runs empty; PS-103 on the same tee
@@ -353,8 +353,9 @@ gauge_valves:                # asked 2026-12-28: the gas of each vessel is read 
   AC-104: {at: [350, 1775, 645]}      # its own valve, under the third tread; an angled filler
 behind_house_valve:          # 2026-12-27, for the wiring of DEC-069 (lines 905 to 919). XV-102 STAYS AHEAD of the lamp: there its drain, its air inlet and its short dead end are solved. The vessel behind the lamp gives the first water of each tap, so the metres before the lamp stand still in the second before it is lit
   PS-102: {at: "tee of AC-103", kind: "pressure switch with a dry changeover contact for milliamps, touching drinking water only through listed parts", shuts_falling_bar: 1.0, opens_rising_bar: 1.3, spread_bar: 0.1, example: "SUCO 0340-45703-1-003, 0.3 to 1.5 bar, G 1/4, IP67; its own gap between shutting and opening and its drinking water listing still to be found"}
+  PS-104: {at: "tee of its own at 4,408/25/76 on the line to the riser's foot, stub level", kind: "the same switch, same settings", why: "a second one beside PS-102, each with one change-over contact and its own cable (DEC-082): either one calls for water, both have to say that cold is there"}
   PS-103: {at: "tee of AC-104 on the hot main, behind XV-106", kind: "the same switch, same settings", why: "a cooled mixer holds its cold port shut, so a hot tap may never lower the cold side; this one calls the lamp"}
-  hot_valves: "XV-105 and XV-106 (lines 907, 908) get power only while water is wanted, the lamp is lit, PS-101 has pressure behind the pump AND PS-102 reads its upper pressure: cold water stands at the mixer before hot water comes. They let go 5 s before XV-102. Every other condition of theirs stays. PS-101 stands ahead of XV-102 and cannot see the mixer's cold side"
+  hot_valves: "XV-105 and XV-106 (lines 907, 908) get power only while water is wanted, the lamp is lit, PS-101 has pressure behind the pump AND PS-102 and PS-104 both read their upper pressure: cold water stands at the mixer before hot water comes. They let go 5 s before XV-102. Every other condition of theirs stays. PS-101 stands ahead of XV-102 and cannot see the mixer's cold side"
   XV-102_loss_bar: 0.05      # most that the house valve may take at 6 L/min beyond the sums, a BUYING CONDITION: 0.55 as in the example's sheet, if a loss, would keep hot water from ever opening
   ZS-102: "end switch 'shut' on XV-102. The lamp is lit whenever 'shut' is missing, by wire, ALSO while the water chain is latched: a valve stuck open then passes its water by a lit lamp"
   FS-102: {between: [VB-102, FT-101], kind: "piston with reed contact, flow downward", shuts_l_min: 0.57, spread: 0.2, example: "Gems FS-380, setting 0.15 gal/min, 0.4 A at most; the setting is told for flow upward, so it is set again on the bench"}
@@ -383,6 +384,9 @@ places:                      # for CAD, 2026-12-27: middle of each part, mm; hei
     UV-101: {port: [4530, 45, 300], body: [4500, 4560, 15, 75, 200, 380]}
     CW: [4400, 20, 70]
     AC-103: {port: [4457, 45, 265], body: [4419, 4496, 7, 84, 265, 360], line: [[4530, 45, 200], [4530, 45, 145], [4457, 45, 112], [4400, 20, 70]]}      # line: from the lamp past the tee of vessel and pressure switch to the foot of the riser
+  cold_switches:             # port and body of both, stubs level so they empty
+    PS-102: {port: [4468, 45, 174], body: [4468, 4504, 4, 79, 156, 192]}      # on the riser to AC-103
+    PS-104: {port: [4452, 25, 76], body: [4452, 4488, 4, 79, 58, 94]}      # behind and below the line, clear of the hand's way to the rooms unit's funnel
   tray_in_the_water_bay: [4380, 4634, 3, 218, 2.2, 20]      # replaces the small dish: one tray under all parts, collars 20 high round both holes; the tape lies along it
   sink_cupboard_floor: "a lip of 10 mm all round and round the drain's hole, front feet 3 mm higher, a tape along its rear edge: it holds about 1.5 L, so the 0.3 L that a stopped unit still drips stays there. The dish at the wall under the two drops stays [4340, 4418, 2102, 2142, 2.2, 20]"
   sink_cupboard_air: "two openings of 100 cm2, plinth and under the worktop, AND a rail that keeps goods 60 mm off the rear of the cupboard, so that room air climbs along the wall. REQUIRED: packed and tight, the cupboard drains and sounds the frost alarm in a warm room"
