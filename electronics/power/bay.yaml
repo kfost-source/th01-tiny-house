@@ -39,5 +39,9 @@ devices:                   # places round the house
   kitchen_frost_sensor:    {box: [4635, 4656, 2088, 2096, 81, 89], from: drawn, why: "lowest cold corner of the sink cupboard"}
   outdoor_thermostat_1:    {box: [4560, 4600, 700, 730, -199.3, -139.3], from: drawn, why: "shade under the house, 300 from the tank overflow's 4 W cord"}
   outdoor_thermostat_2:    {box: [-1500, -1460, 1990, 2020, 1021, 1081], from: new, why: "shade under the raised front part, between two brackets, 1 m over the ground. Leaves the side wall: there it stood 30 proud and in the sun"}
+  room_heat_1: {box: [1210, 1235, 800, 870, 1740, 1810], from: new, why: "living room, board 1: on the bath wall over the main switch, 25 thick, away from hob, sun side and the rooms unit's air"}
+  room_heat_2: {box: [1210, 1235, 800, 870, 1830, 1900], from: new, why: "living room, board 2: over it"}
+  bed_heat_1: {box: [-570, -500, 2121, 2146, 1900, 1970], from: new, why: "at the bed, board 1: on the shaded side wall beside alarm box 2, inside the smoke door"}
+  bed_heat_2: {box: [-650, -580, 2121, 2146, 1900, 1970], from: new, why: "at the bed, board 2: beside it"}
   fill_and_rinse_buttons:  {box: [402, 460, 1652, 1740, 610, 650], from: new, why: "parked in a clip in the valve space under the stairs, reached like the valves by the lifted third tread. A hand-held box on 1.5 m of cable, taken out to be pressed: the coil under it can scald after a trip, so nobody presses in there. One hand holds the by-pass handle HV-102, the other the box. Tight against water (IP67), 58 x 88 x 40 with its button heads (ASSUMED)"}
   alarm_wires: "field leads of the lines in wiring.yaml, twin"

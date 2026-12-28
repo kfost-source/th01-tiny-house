@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Wiring: a hot room says "leave now" (2026-12-28)
+
+- **Both sirens call at 30 °C in any room, and at 28 °C when cooling is lost** ([the page](gate-3/wiring-heat-alarm.md), [DEC-090](../decisions/DEC-090.md)). With cooling running, 28 °C gives the warning tone only.
+- It runs from the two alarm batteries, without the program. "Cooling lost" is the rooms unit's coil, warm for 8 minutes; the program reads it on line 823, `IN_ROOMS_COOLS`.
+- **SAF-21 stays unmet:** nothing here keeps a room cool. **SAF-44 stays open** until the program speaks the same words.
+- **Control program next:** cooling starts at 26.5 °C at the latest while people are aboard; today some modes wait for 27.3.
+- **Weight +1.5 kg.** No thermostat is chosen; trials on real parts come next.
+- Still to be copied to Kurt's computer.
+
 ## Home server: clean stop, forecast to the controllers, sleep and tow pages (2026-12-28)
 
 - **Clean stop (DEC-086):** at the control program's word `server_rests` the phones get a message and Home Assistant ends by itself, 19 s of the 300 in simulation, history whole. When the word goes away the screens come back by themselves (27 s). SIMULATED with the real Home Assistant.

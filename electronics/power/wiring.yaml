@@ -147,6 +147,9 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   WIND: "Wind meter under 12 m/s"
   BDOOR: "Bed door stands open"
   BEDC: "Bed warmer than 15 °C"
+  RH28: "Rooms under 28 °C: two thermostats in a row, living room and bed, set to 27.8, each within 0.2. Opens warm, and without supply"
+  RH30: "Rooms under 30 °C: two more in a row, sensors of their own, set to 29.8"
+  RCC: "Rooms unit's indoor coil is colder than 18 °C: it cools. One plain thermostat for each board, a third for the program (P)"
   FLOOR: "Leak tapes dry and whole"
   RUNT: "Pump has not run 15 minutes on end"
   LOWP: "PS-101 again: opens after 30 s of low pressure with the pump running"
@@ -397,6 +400,7 @@ sheets:
       - {n: 484, from: [SIR], row: [YWL.1, YTL.1], to: ["=IN_TRAY_LOW"], does: "To the program: lower warm tray, spout and notch over 0 °C, no water 5 under the notch. Open: ice or water beside the rear door within hours. The unit goes on heating. It counts only while a unit has had power for 45 minutes: a resting tray is cold by plan"}
       - {n: 485, from: [SIU], row: [YWU.1, YTU.1], to: ["=IN_TRAY_UP"], does: "The same for the upper tray"}
       - {n: 486, from: [SIU], row: [GCC], to: ["=IN_GARDEN_COOLS"], does: "To the program (garden_unit_cools): own thermometer on the garden unit's indoor coil, closed while the coil is 5 K colder than the garden's air. A broken wire reads 'heats': so the program compares it with the unit's own report"}
+      - {n: 823, from: [SIR], row: [RCC.P], to: ["=IN_ROOMS_COOLS"], does: "COOLING LOST, for the program: closed while the rooms unit's coil is under 18 °C. Open for 8 min while cooling is asked for and the hob's pause is over: lost. A broken wire reads 'lost'"}
       - {n: 487, from: [SIG], row: [GFT.1, GFT.2, GFT.3], to: ["=IN_GARDEN_FAN"], does: "To the program (garden_fan_turns): speed signal of all three garden fans. One standing still or a broken wire reads 'stands'"}
       - {n: 488, from: [SIG], row: [SEEN.1], to: ["=IN_SEEN_CLM"], does: "To the climate controller (btn_seen): contact block of the SEEN button beside the one to the panel. Closed only while pressed. The program counts the press, in every place where a waking ends: a stuck or dead button keeps the call going and is named"}
       - {n: 492, from: [SIU], row: [SEEN.2], to: ["=IN_SEEN_GDN"], does: "The same to the garden controller, block and fuse of its own"}
@@ -515,13 +519,21 @@ sheets:
       - "Order of sounds: out at once, then leave now, then lamps. Smoke and CO alarms are bought, linked, and sound by themselves."
       - "Exit lights have a battery each and come on with any call to leave, before anything is cut."
       - "FIRE OUTSIDE (SAF-49) works by relay, not by program: siren, bed door, every fan that moves room air. Which window lights up is the board's work; not drawn. More places than wheels and floor: safety decides."
+      - "ROOMS TOO HOT (lines 820 to 826, DEC-090): works without the program and without the house's 24 V. Four small boxes, one for each board in the living room and at the bed, each with a 28 and a 30 °C thermostat of its own and the board's 12 V: 5 mA each at most. Without 12 V they open, so a dead box sounds. To buy: marks within 0.2 °C, back 0.5 °C under the mark. TWICE A YEAR, or before the hot season: hold a warm hand on each box, one at a time: first the warning, at 30 LEAVE; then with the rooms unit off for 9 minutes LEAVE already at 28."
+      - "The separate bought heat alarm with its phone link (DEC-025) stays: it tells people who are out. This circuit wakes and sends out who is in."
       - "Smoke and CO have their own alarms and voices. Not drawn: exit lights (no product), chargers of the three alarm batteries (from V24E, each over its own isolated converter)."
       - "The frame watch opens shore (E2) and has a sounder of its own: stay inside, call the operator. A low reading is never 'safe'."
     boards: true
     lines:
       - {n: 801, from: [ALM$b], row: [F1, KBG$b, WET.$b, KFO$b, H53.A$b, H53.B$b], to: [KO$b1], does: "OUT AT ONCE: gas, water, heat at the batteries, fire outside"}
       - {n: 802, from: [ALM$b], row: [F1, [[DROP.A$b], [MUTE.A$b], [KMUA$b, /NLslp.6$b]], [[DROP.B$b], [MUTE.B$b], [KMUB$b, /NLslp.7$b]], KRG$b, [[WIND.$b], [KRO$b]]], to: [KO$b2], does: "OUT AT ONCE: a half gone, refrigerant, wind at 12 m/s"}
-      - {n: 803, from: [ALM$b], row: [F1, H45.A$b, H45.B$b, [[STRAP.$b], [KRO$b]]], to: [KL$bD], does: "LEAVE: battery 45 °C, a strap"}
+      - {n: 820, from: [ALM$b], row: [F1, [[RCC.$b], [KPT1, KPT2]]], to: [KCL$b], does: "ROOMS UNIT COOLS, or the hob holds it off (both pause timers in). Holds 8 min longer, for a compressor's pause and the coil's way back to cold. Out = COOLING LOST: also without power, broken, switched off, stopped by an alarm, or a cut wire"}
+      - {n: 824, from: [ALM$b], row: [F1, [[KRH$b, /NLslp.8$b], [RH30.$b]]], to: [">HT30$b"], does: "Every room under 30 °C. Open: LEAVE NOW, whatever the cooling does, and through the frame watch too, like OUT AT ONCE: a broken frame wire may keep nobody in a hot house"}
+      - {n: 821, from: [HT30$b], row: [[[KRH$b, /NLslp.9$b], [RH28.$b], [KCL$b], [KOC1, KOC2]]], to: [">HTQ$b", "=ROOMSCOOL$b"], does: "ROOMS WELL. Open, and so LEAVE NOW over 803: any room at 28 °C with cooling lost. It waits in the cold (both outdoor thermostats under 10 °C). This and the 30 rest on the road and 60 min after it (line 826). The second end tells the board which words to say"}
+      - {n: 826, from: [ALM$b], row: [F1, KRO$b], to: [KRH$b], does: "ON THE ROAD, or both halves off on purpose, nobody asleep, and 60 min longer: time to air and cool a hot house after parking or after a start. The sleep position ends it at once"}
+      - {n: 825, from: [ALM$b], row: [F1, KFV1, KFV2], to: ["=FRAMEWELL$b"], does: "To the board: frame well. Open: with every call to leave it adds the words for a live frame: insulated steps, hand on their rail only, touch nothing else. While 'stay inside' sounds it says no word of leaving"}
+      - {n: 822, from: [ALM$b], row: [F1, RH28.$b], to: ["=ROOMSUNDER28$b"], does: "To the board: open while 821 is well: the WARNING tone, first heat alarm, none of the five sounds. A room at 28 °C with the cooling running"}
+      - {n: 803, from: [HTQ$b], row: [H45.A$b, H45.B$b, [[STRAP.$b], [KRO$b]]], to: [KL$bD], does: "LEAVE: battery 45 °C, a strap, rooms too hot"}
       - {n: 804, from: [ALM$b], row: [F1, [[AIR.$b], [KRO$b]], [[KW$b], [NLnop.$b]], [[BEDC.$b], [KRO$b]], [[BDOOR.$b], [/NLslp.4$b]], [[KGR$b], [/NLslp.3$b]], KAP$b], to: [KC$b], does: "Fans locked off, reset needed (day too). NIGHT: air, shore, cold at the bed, bed door fallen shut, green lamp lost"}
       - {n: 814, from: [ALM1], row: [F1, YWL.2, YTL.2], to: ["=TRAYLOWWELL"], once: true, does: "To board 1: lower warm tray over 0 °C at spout and notch, no water at its notch. A loop of its own for each tray"}
       - {n: 815, from: [ALM1], row: [F1, YWU.2, YTU.2], to: ["=TRAYUPWELL"], once: true, does: "To board 1: the same for the upper tray"}
@@ -533,9 +545,9 @@ sheets:
       - {n: 812, from: [V12G$b], row: [F1, [[/RED.MB$b], [/MAIN.MB$b], [KMUB$b, /KBOB$b, [[/KADB, /KACB], [/KSB]]]]], to: [KMUB$b], does: "The same for half B"}
       - {n: 813, from: [ALM$b], row: [F1, /NLslp.5$b, [[/PARK.M$b], [KMUA$b, KMUB$b]]], to: [KRO$b], does: "On the road, or both halves off on purpose, nobody asleep: strap, wind, bed cold and fresh air stay silent"}
       - {n: 805, from: [ALM$b], row: [F1, "[rod 2 m away, wire tested]", FV.$b], to: [KFV$b], does: "Frame against soil. Opens shore, sheet E2"}
-      - {n: 806, from: [ALM$b], row: [F1, KO$b1, KO$b2, [[KL$bD, KC$b], [/KFV1], [/KFV2]]], to: [KSR$b], does: "ALL QUIET on this board. While the frame may be live only OUT AT ONCE may sound the siren"}
+      - {n: 806, from: [HT30$b], row: [KO$b1, KO$b2, [[KL$bD, KC$b], [/KFV1], [/KFV2]]], to: [KSR$b], does: "ALL QUIET on this board. While the frame may be live only OUT AT ONCE and a room at 30 °C may sound the siren"}
       - {n: 807, from: [ALM$b], row: [F5, [[/KSR$b], [/KSR$o]]], to: ["=SIREN$b"], does: "Siren: OUT or LEAVE. Either board sounds both sirens, a dead board sounds the other one. Which call, the board says by tone and light"}
-      - {n: 810, from: [ALM$b], row: [F1, /KFV$b, KO$b1, KO$b2], to: ["=STAYIN$b"], does: "STAY INSIDE, frame may be live: a sounder of its own, a spoken text. Silent as soon as OUT AT ONCE sounds"}
+      - {n: 810, from: [HT30$b], row: [/KFV$b, KO$b1, KO$b2, KSR$o], to: ["=STAYIN$b"], does: "STAY INSIDE, frame may be live: a sounder of its own, a spoken text. Silent as soon as either board sounds the siren, so that nobody hears both"}
       - {n: 808, from: [MAGB], row: [F2, SM.3, SM.4, KFO1, KFO2, "[button at the door]"], to: [KMAG, "=DOORMAGNET"], once: true, does: "Holds the bed's smoke door open. Any break: it shuts, bed fan off"}
       - {n: 809, from: [V12G$b], row: [F1, "WHEEL.$b", H60.A$b, H60.B$b], to: [KFO$b], does: "NO FIRE OUTSIDE: wheels and under the house. Stops every room fan by wire, sheet E4, and shuts the bed door"}
   - id: E9
@@ -590,7 +602,7 @@ parts:
   pair: {name: "Half of a mechanically locked pair of the same make (weight and 0.9 W: A)", kg: 0.56, w: 0.9, coils: [KRA, KRB, KRN, KRD]}
   dc: {name: "Sealed contactor Gigavac GV200, 48 V, about 2 W held (S), with own contact", kg: 0.38, w: 2.0, coils: [K1A, K1B, KV1A, KV1B, KV2A, KV2B, KWMA, KWMB, KWNA, KWNB, KTR1, KTR2]}
   box: {name: "Contactor inside the maker's box: counted with the battery", kg: 0, w: 0, coils: [KBXA, KBXB]}
-  timer: {name: "Real off-delay timer, 0.3, 0.5, 1.5, 5, 10 or 55 s, 1 or 20 min, lets go late without power (A, none chosen). KRX has to pull in within 20 ms", kg: 0.08, w: 0.6, coils: [KSTA, KSTB, KSUA, KSUB, KGD1, KGD2, KRXA1, KRXA2, KRXB1, KRXB2, KDL, KDT, KDH, KLB, KPT1, KPT2]}
+  timer: {name: "Real off-delay timer, 0.3, 0.5, 1.5, 5, 10 or 55 s, 1, 8, 20 or 60 min, lets go late without power (A, none chosen). KRX has to pull in within 20 ms", kg: 0.08, w: 0.6, coils: [KSTA, KSTB, KSUA, KSUB, KGD1, KGD2, KRXA1, KRXA2, KRXB1, KRXB2, KDL, KDT, KDH, KLB, KPT1, KPT2, KCL1, KCL2, KRH1, KRH2]}
   watch: {name: "Voltage watch relay for 24 V, lets go under 23.6 V on A, 22.8 on B, 21 at KHD; KVA pulls in 30 min late, KVB 1 min (A, none chosen; KHD needs 7 contacts, so with a helper relay)", kg: 0.08, w: 0.6, coils: [KVA, KVB, KHD]}
   slow: {name: "Timer that pulls in 30 min late and lets go at once, 24 V, 3 make + 2 break or with a helper relay (A, none chosen)", kg: 0.14, w: 1.0, coils: [KDRR, KDRG]}
   tray: {name: "Relay with a 120 V coil and two mechanically linked change-over poles of 10 A, for the lower warm tray (A, none chosen)", kg: 0.1, w: 1.2, coils: [KYR]}
