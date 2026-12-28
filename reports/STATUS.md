@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Household list renewed, off-grid days counted again (2026-12-28)
+
+- **Replaces the off-grid table of 25 December for quoting** (`reports/gate-2/household-power.md`, `electronics/household/`). SIMULATED from a list that is mostly ASSUMED.
+- **Without a garden, no hookup, 23.6 kWh, six roof panels:** outside power needed on 187 days a year in Denver, 272 Minneapolis, 252 Seattle, 250 Phoenix, 269 Atlanta (was 129, 197, 203, 174, 187). With the garden's pumps, dosing machine and fan 208 to 293.
+- **Why:** relays 74 W day and night where the table had 12, then the converters' draw at rest and a fuller list.
+- **4 kWh a day from outside:** 118, 165, 163, 86, 109 days still short. **Hookup:** 2,800 to 4,550 kWh a year from the post without a garden.
+- **Wins most without new panels:** relays at half their draw 21 to 40 days, shorter showers 15 to 31, converters that rest at 5 W 6 to 19. Eight ground boards 98 to 206, forbidden for now.
+- **Next:** food model runs once on the new list; wiring looks at relay coils and reads one converter at rest; shared numbers take the list.
+- Separate reader: twelve findings, worked in; mends read by the author only. Still to be copied to Kurt's computer.
+
 ## Ten failure rows for hot water, drains and the rear boxes (2026-12-28)
 
 - **Failure table: 140 rows, 77 of them can alone hurt somebody or stop something needed; SYS-006 stays unmet** (`reports/gate-3/failure-analysis.md`). New: hot water that waits for cold (FM-W39 to W42), the rooms unit's drain flap (W43), the rear tank's overflow and vent (W44, W47), vessels without gas (W45), loose metal at the frost valves (W46).

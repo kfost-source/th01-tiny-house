@@ -1,181 +1,301 @@
 case,city,month,normal,saving,short,outside_kwh_day,use_kwh_day
-no hookup,Denver,1,0.0,0.0,1.0,13.83,19.1
-no hookup,Denver,2,0.0,0.0,1.0,7.51,16.4
-no hookup,Denver,3,0.0,0.22,0.78,3.65,15.0
-no hookup,Denver,4,0.22,0.5,0.28,0.93,13.6
-no hookup,Denver,5,0.59,0.26,0.15,0.2,12.8
-no hookup,Denver,6,0.51,0.41,0.08,0.11,14.3
-no hookup,Denver,7,0.33,0.63,0.03,0.02,15.2
-no hookup,Denver,8,0.04,0.81,0.15,0.19,14.6
-no hookup,Denver,9,0.02,0.78,0.2,0.23,13.4
-no hookup,Denver,10,0.0,0.19,0.81,2.16,13.0
-no hookup,Denver,11,0.0,0.0,1.0,6.65,14.7
-no hookup,Denver,12,0.01,0.0,0.99,8.54,15.2
-4 kWh a day from outside,Denver,1,0.0,0.01,0.99,13.8,19.1
-4 kWh a day from outside,Denver,2,0.01,0.35,0.64,7.81,16.4
-4 kWh a day from outside,Denver,3,0.29,0.43,0.28,4.94,15.0
-4 kWh a day from outside,Denver,4,0.72,0.21,0.07,3.66,13.6
-4 kWh a day from outside,Denver,5,0.97,0.03,0.0,2.91,12.8
-4 kWh a day from outside,Denver,6,0.98,0.02,0.0,3.24,14.3
-4 kWh a day from outside,Denver,7,0.98,0.02,0.0,3.44,15.2
-4 kWh a day from outside,Denver,8,0.92,0.08,0.0,3.77,14.6
-4 kWh a day from outside,Denver,9,0.98,0.02,0.0,3.76,13.4
-4 kWh a day from outside,Denver,10,0.62,0.32,0.05,4.29,13.0
-4 kWh a day from outside,Denver,11,0.0,0.33,0.67,6.6,14.7
-4 kWh a day from outside,Denver,12,0.01,0.0,0.99,8.56,15.2
-hookup,Denver,1,0.0,0.0,1.0,18.57,21.0
-hookup,Denver,2,0.0,0.0,1.0,12.69,18.6
-hookup,Denver,3,0.0,0.0,1.0,8.72,17.3
-hookup,Denver,4,0.01,0.0,0.99,4.73,16.2
-hookup,Denver,5,0.12,0.0,0.88,2.77,15.6
-hookup,Denver,6,0.03,0.0,0.97,3.52,17.2
-hookup,Denver,7,0.02,0.0,0.98,4.17,18.2
-hookup,Denver,8,0.0,0.0,1.0,5.23,17.5
-hookup,Denver,9,0.0,0.0,1.0,5.37,16.3
-hookup,Denver,10,0.0,0.0,1.0,7.52,15.8
-hookup,Denver,11,0.0,0.0,1.0,11.66,17.0
-hookup,Denver,12,0.01,0.0,0.99,13.3,17.3
-no hookup,Minneapolis,1,0.0,0.0,1.0,21.14,24.6
-no hookup,Minneapolis,2,0.0,0.0,1.0,16.56,21.5
-no hookup,Minneapolis,3,0.0,0.01,0.99,7.99,16.4
-no hookup,Minneapolis,4,0.0,0.31,0.69,2.47,13.7
-no hookup,Minneapolis,5,0.31,0.4,0.29,0.56,13.3
-no hookup,Minneapolis,6,0.08,0.5,0.42,0.95,15.1
-no hookup,Minneapolis,7,0.01,0.51,0.48,0.74,16.0
-no hookup,Minneapolis,8,0.0,0.3,0.7,1.71,15.4
-no hookup,Minneapolis,9,0.0,0.17,0.83,2.19,14.4
-no hookup,Minneapolis,10,0.0,0.0,1.0,4.62,13.2
-no hookup,Minneapolis,11,0.0,0.0,1.0,10.05,15.7
-no hookup,Minneapolis,12,0.01,0.0,0.99,17.72,21.2
-4 kWh a day from outside,Minneapolis,1,0.0,0.0,1.0,21.1,24.6
-4 kWh a day from outside,Minneapolis,2,0.0,0.01,0.99,16.57,21.5
-4 kWh a day from outside,Minneapolis,3,0.04,0.3,0.66,8.26,16.4
-4 kWh a day from outside,Minneapolis,4,0.49,0.32,0.19,4.52,13.7
-4 kWh a day from outside,Minneapolis,5,0.82,0.18,0.0,3.43,13.3
-4 kWh a day from outside,Minneapolis,6,0.63,0.34,0.02,3.83,15.1
-4 kWh a day from outside,Minneapolis,7,0.63,0.37,0.0,3.92,16.0
-4 kWh a day from outside,Minneapolis,8,0.43,0.52,0.05,4.0,15.4
-4 kWh a day from outside,Minneapolis,9,0.39,0.49,0.12,4.09,14.4
-4 kWh a day from outside,Minneapolis,10,0.06,0.53,0.41,4.91,13.2
-4 kWh a day from outside,Minneapolis,11,0.0,0.0,1.0,10.04,15.7
-4 kWh a day from outside,Minneapolis,12,0.01,0.0,0.99,17.76,21.2
-hookup,Minneapolis,1,0.0,0.0,1.0,25.66,26.4
-hookup,Minneapolis,2,0.0,0.0,1.0,21.28,23.4
-hookup,Minneapolis,3,0.0,0.0,1.0,12.93,18.5
-hookup,Minneapolis,4,0.0,0.0,1.0,7.13,16.0
-hookup,Minneapolis,5,0.04,0.0,0.96,4.26,15.9
-hookup,Minneapolis,6,0.02,0.0,0.98,6.57,17.7
-hookup,Minneapolis,7,0.0,0.0,1.0,6.71,18.7
-hookup,Minneapolis,8,0.0,0.0,1.0,7.91,18.0
-hookup,Minneapolis,9,0.0,0.0,1.0,8.44,17.0
-hookup,Minneapolis,10,0.0,0.0,1.0,9.86,15.7
-hookup,Minneapolis,11,0.0,0.0,1.0,14.74,17.7
-hookup,Minneapolis,12,0.01,0.0,0.99,22.13,23.0
-no hookup,Seattle,1,0.0,0.0,1.0,9.82,14.6
-no hookup,Seattle,2,0.0,0.0,1.0,8.08,14.0
-no hookup,Seattle,3,0.0,0.01,0.99,4.85,13.1
-no hookup,Seattle,4,0.08,0.31,0.61,2.07,12.8
-no hookup,Seattle,5,0.24,0.46,0.3,0.52,13.3
-no hookup,Seattle,6,0.42,0.37,0.21,0.28,13.6
-no hookup,Seattle,7,0.62,0.33,0.04,0.04,14.3
-no hookup,Seattle,8,0.05,0.51,0.44,0.9,14.4
-no hookup,Seattle,9,0.0,0.09,0.91,2.34,13.8
-no hookup,Seattle,10,0.0,0.0,1.0,5.31,13.4
-no hookup,Seattle,11,0.0,0.0,1.0,7.98,13.4
-no hookup,Seattle,12,0.01,0.0,0.99,9.54,13.7
-4 kWh a day from outside,Seattle,1,0.0,0.01,0.99,9.8,14.6
-4 kWh a day from outside,Seattle,2,0.0,0.0,1.0,8.09,14.0
-4 kWh a day from outside,Seattle,3,0.04,0.38,0.58,5.25,13.1
-4 kWh a day from outside,Seattle,4,0.43,0.51,0.06,3.78,12.8
-4 kWh a day from outside,Seattle,5,0.8,0.2,0.0,3.55,13.3
-4 kWh a day from outside,Seattle,6,0.86,0.14,0.0,3.39,13.6
-4 kWh a day from outside,Seattle,7,0.97,0.03,0.0,3.33,14.3
-4 kWh a day from outside,Seattle,8,0.61,0.35,0.03,4.0,14.4
-4 kWh a day from outside,Seattle,9,0.2,0.73,0.07,4.09,13.8
-4 kWh a day from outside,Seattle,10,0.0,0.37,0.63,5.34,13.4
-4 kWh a day from outside,Seattle,11,0.0,0.0,1.0,7.97,13.4
-4 kWh a day from outside,Seattle,12,0.01,0.0,0.99,9.58,13.7
-hookup,Seattle,1,0.0,0.0,1.0,14.34,16.6
-hookup,Seattle,2,0.0,0.0,1.0,12.72,16.1
-hookup,Seattle,3,0.0,0.0,1.0,9.59,15.3
-hookup,Seattle,4,0.0,0.0,1.0,6.33,15.2
-hookup,Seattle,5,0.0,0.0,1.0,4.38,15.8
-hookup,Seattle,6,0.12,0.0,0.88,3.57,16.0
-hookup,Seattle,7,0.11,0.0,0.89,2.67,16.8
-hookup,Seattle,8,0.0,0.0,1.0,6.54,16.8
-hookup,Seattle,9,0.0,0.0,1.0,8.47,16.2
-hookup,Seattle,10,0.0,0.0,1.0,10.82,15.6
-hookup,Seattle,11,0.0,0.0,1.0,12.97,15.5
-hookup,Seattle,12,0.01,0.0,0.99,13.97,15.7
-no hookup,Phoenix,1,0.0,0.0,1.0,3.35,12.6
-no hookup,Phoenix,2,0.0,0.21,0.79,1.5,12.7
-no hookup,Phoenix,3,0.1,0.69,0.22,0.34,12.9
-no hookup,Phoenix,4,0.69,0.29,0.02,0.02,14.6
-no hookup,Phoenix,5,0.45,0.51,0.04,0.04,16.9
-no hookup,Phoenix,6,0.07,0.39,0.54,3.38,20.4
-no hookup,Phoenix,7,0.0,0.0,1.0,11.13,22.5
-no hookup,Phoenix,8,0.0,0.0,1.0,9.23,21.6
-no hookup,Phoenix,9,0.0,0.01,0.99,4.65,19.0
-no hookup,Phoenix,10,0.0,0.02,0.98,2.79,16.0
-no hookup,Phoenix,11,0.0,0.0,1.0,2.8,13.1
-no hookup,Phoenix,12,0.01,0.0,0.99,3.68,12.4
-4 kWh a day from outside,Phoenix,1,0.02,0.83,0.15,4.13,12.6
-4 kWh a day from outside,Phoenix,2,0.68,0.29,0.02,3.94,12.7
-4 kWh a day from outside,Phoenix,3,0.98,0.02,0.0,3.54,12.9
-4 kWh a day from outside,Phoenix,4,1.0,0.0,0.0,3.06,14.6
-4 kWh a day from outside,Phoenix,5,0.99,0.01,0.0,3.59,16.9
-4 kWh a day from outside,Phoenix,6,0.48,0.24,0.28,5.33,20.4
-4 kWh a day from outside,Phoenix,7,0.0,0.11,0.89,11.16,22.5
-4 kWh a day from outside,Phoenix,8,0.0,0.05,0.95,9.28,21.6
-4 kWh a day from outside,Phoenix,9,0.07,0.44,0.49,5.37,19.0
-4 kWh a day from outside,Phoenix,10,0.24,0.58,0.18,4.38,16.0
-4 kWh a day from outside,Phoenix,11,0.21,0.73,0.06,4.06,13.1
-4 kWh a day from outside,Phoenix,12,0.01,0.9,0.09,4.07,12.4
-hookup,Phoenix,1,0.0,0.0,1.0,8.42,15.3
-hookup,Phoenix,2,0.0,0.0,1.0,6.64,15.5
-hookup,Phoenix,3,0.0,0.0,1.0,4.82,15.7
-hookup,Phoenix,4,0.02,0.0,0.98,3.03,17.6
-hookup,Phoenix,5,0.01,0.0,0.99,4.01,20.0
-hookup,Phoenix,6,0.0,0.0,1.0,9.19,23.5
-hookup,Phoenix,7,0.0,0.0,1.0,17.35,25.7
-hookup,Phoenix,8,0.0,0.0,1.0,15.51,24.9
-hookup,Phoenix,9,0.0,0.0,1.0,11.0,22.2
-hookup,Phoenix,10,0.0,0.0,1.0,8.99,19.1
-hookup,Phoenix,11,0.0,0.0,1.0,8.42,16.0
-hookup,Phoenix,12,0.01,0.0,0.99,8.8,15.2
-no hookup,Atlanta,1,0.0,0.01,0.99,6.63,14.7
-no hookup,Atlanta,2,0.0,0.02,0.98,4.03,13.8
-no hookup,Atlanta,3,0.0,0.44,0.56,1.67,13.6
-no hookup,Atlanta,4,0.19,0.39,0.42,0.9,14.2
-no hookup,Atlanta,5,0.06,0.35,0.58,1.51,15.5
-no hookup,Atlanta,6,0.0,0.32,0.68,1.53,17.3
-no hookup,Atlanta,7,0.0,0.03,0.97,3.78,18.9
-no hookup,Atlanta,8,0.0,0.17,0.83,3.38,17.8
-no hookup,Atlanta,9,0.0,0.19,0.81,2.69,16.0
-no hookup,Atlanta,10,0.0,0.29,0.71,1.99,13.9
-no hookup,Atlanta,11,0.0,0.0,1.0,4.11,13.5
-no hookup,Atlanta,12,0.01,0.0,0.99,5.95,13.9
-4 kWh a day from outside,Atlanta,1,0.01,0.1,0.89,6.67,14.7
-4 kWh a day from outside,Atlanta,2,0.05,0.58,0.38,4.62,13.8
-4 kWh a day from outside,Atlanta,3,0.52,0.35,0.13,4.22,13.6
-4 kWh a day from outside,Atlanta,4,0.58,0.41,0.01,3.84,14.2
-4 kWh a day from outside,Atlanta,5,0.42,0.53,0.05,3.97,15.5
-4 kWh a day from outside,Atlanta,6,0.36,0.6,0.04,4.04,17.3
-4 kWh a day from outside,Atlanta,7,0.05,0.67,0.28,4.41,18.9
-4 kWh a day from outside,Atlanta,8,0.13,0.53,0.34,4.52,17.8
-4 kWh a day from outside,Atlanta,9,0.2,0.62,0.18,4.3,16.0
-4 kWh a day from outside,Atlanta,10,0.39,0.48,0.13,4.15,13.9
-4 kWh a day from outside,Atlanta,11,0.06,0.57,0.38,4.53,13.5
-4 kWh a day from outside,Atlanta,12,0.01,0.07,0.91,5.93,13.9
-hookup,Atlanta,1,0.0,0.0,1.0,11.8,16.9
-hookup,Atlanta,2,0.0,0.0,1.0,9.55,16.1
-hookup,Atlanta,3,0.0,0.0,1.0,6.95,16.0
-hookup,Atlanta,4,0.02,0.0,0.98,5.91,16.7
-hookup,Atlanta,5,0.03,0.0,0.97,7.31,18.0
-hookup,Atlanta,6,0.0,0.0,1.0,7.95,20.2
-hookup,Atlanta,7,0.0,0.0,1.0,10.03,21.8
-hookup,Atlanta,8,0.0,0.0,1.0,9.64,20.7
-hookup,Atlanta,9,0.0,0.0,1.0,9.36,18.7
-hookup,Atlanta,10,0.0,0.0,1.0,7.96,16.5
-hookup,Atlanta,11,0.0,0.0,1.0,9.79,16.0
-hookup,Atlanta,12,0.01,0.0,0.99,11.17,16.1
+no hookup,Denver,1,0.0,0.0,1.0,14.73,19.9
+no hookup,Denver,2,0.0,0.0,1.0,8.07,17.0
+no hookup,Denver,3,0.0,0.24,0.76,4.0,15.5
+no hookup,Denver,4,0.27,0.44,0.29,1.08,13.6
+no hookup,Denver,5,0.65,0.22,0.14,0.18,12.5
+no hookup,Denver,6,0.66,0.27,0.08,0.08,13.8
+no hookup,Denver,7,0.44,0.56,0.0,0.0,14.6
+no hookup,Denver,8,0.19,0.74,0.06,0.1,14.0
+no hookup,Denver,9,0.1,0.78,0.12,0.15,12.8
+no hookup,Denver,10,0.0,0.28,0.72,1.98,12.7
+no hookup,Denver,11,0.0,0.0,1.0,6.97,15.1
+no hookup,Denver,12,0.01,0.0,0.99,9.11,15.9
+4 kWh a day from outside,Denver,1,0.0,0.0,1.0,14.99,19.9
+4 kWh a day from outside,Denver,2,0.0,0.26,0.74,8.57,17.0
+4 kWh a day from outside,Denver,3,0.23,0.47,0.3,5.39,15.5
+4 kWh a day from outside,Denver,4,0.71,0.19,0.1,3.78,13.6
+4 kWh a day from outside,Denver,5,0.94,0.06,0.0,2.9,12.5
+4 kWh a day from outside,Denver,6,0.96,0.04,0.0,3.03,13.8
+4 kWh a day from outside,Denver,7,0.99,0.01,0.0,3.24,14.6
+4 kWh a day from outside,Denver,8,0.92,0.08,0.0,3.56,14.0
+4 kWh a day from outside,Denver,9,0.99,0.01,0.0,3.57,12.8
+4 kWh a day from outside,Denver,10,0.72,0.22,0.06,4.32,12.7
+4 kWh a day from outside,Denver,11,0.0,0.3,0.7,7.2,15.1
+4 kWh a day from outside,Denver,12,0.01,0.0,0.99,9.41,15.9
+hookup,Denver,1,0.0,0.0,1.0,19.37,21.8
+hookup,Denver,2,0.0,0.0,1.0,13.13,19.1
+hookup,Denver,3,0.0,0.0,1.0,8.98,17.6
+hookup,Denver,4,0.02,0.0,0.98,4.51,15.9
+hookup,Denver,5,0.34,0.0,0.66,2.12,14.9
+hookup,Denver,6,0.13,0.0,0.87,2.55,16.3
+hookup,Denver,7,0.11,0.0,0.89,3.09,17.1
+hookup,Denver,8,0.0,0.0,1.0,4.26,16.5
+hookup,Denver,9,0.0,0.0,1.0,4.43,15.3
+hookup,Denver,10,0.0,0.0,1.0,6.9,15.2
+hookup,Denver,11,0.0,0.0,1.0,11.9,17.2
+hookup,Denver,12,0.01,0.0,0.99,13.83,17.9
+"no hookup, with the garden's pumps, dosing machine and fan",Denver,1,0.0,0.0,1.0,15.39,22.3
+"no hookup, with the garden's pumps, dosing machine and fan",Denver,2,0.0,0.0,1.0,8.67,19.4
+"no hookup, with the garden's pumps, dosing machine and fan",Denver,3,0.0,0.17,0.83,4.6,17.8
+"no hookup, with the garden's pumps, dosing machine and fan",Denver,4,0.02,0.62,0.36,1.46,16.0
+"no hookup, with the garden's pumps, dosing machine and fan",Denver,5,0.3,0.48,0.22,0.38,14.8
+"no hookup, with the garden's pumps, dosing machine and fan",Denver,6,0.19,0.69,0.12,0.18,16.2
+"no hookup, with the garden's pumps, dosing machine and fan",Denver,7,0.15,0.81,0.04,0.02,16.9
+"no hookup, with the garden's pumps, dosing machine and fan",Denver,8,0.01,0.8,0.19,0.27,16.4
+"no hookup, with the garden's pumps, dosing machine and fan",Denver,9,0.0,0.77,0.23,0.34,15.1
+"no hookup, with the garden's pumps, dosing machine and fan",Denver,10,0.0,0.14,0.86,2.65,15.1
+"no hookup, with the garden's pumps, dosing machine and fan",Denver,11,0.0,0.0,1.0,7.62,17.5
+"no hookup, with the garden's pumps, dosing machine and fan",Denver,12,0.01,0.0,0.99,9.75,18.2
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Denver,1,0.0,0.0,1.0,15.64,22.3
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Denver,2,0.0,0.2,0.8,9.11,19.4
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Denver,3,0.05,0.6,0.34,5.76,17.8
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Denver,4,0.57,0.33,0.1,4.37,16.0
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Denver,5,0.8,0.2,0.0,3.82,14.8
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Denver,6,0.88,0.12,0.0,3.94,16.2
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Denver,7,0.77,0.23,0.0,3.96,16.9
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Denver,8,0.66,0.34,0.0,4.0,16.4
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Denver,9,0.62,0.38,0.0,4.0,15.1
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Denver,10,0.09,0.84,0.08,4.39,15.1
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Denver,11,0.0,0.11,0.89,7.87,17.5
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Denver,12,0.01,0.0,0.99,10.04,18.2
+no hookup,Minneapolis,1,0.0,0.0,1.0,22.21,25.6
+no hookup,Minneapolis,2,0.0,0.0,1.0,17.5,22.4
+no hookup,Minneapolis,3,0.0,0.02,0.98,8.63,17.0
+no hookup,Minneapolis,4,0.01,0.29,0.7,2.66,14.0
+no hookup,Minneapolis,5,0.31,0.42,0.27,0.51,13.3
+no hookup,Minneapolis,6,0.09,0.57,0.34,0.8,15.0
+no hookup,Minneapolis,7,0.02,0.68,0.3,0.37,15.8
+no hookup,Minneapolis,8,0.01,0.41,0.58,1.37,15.3
+no hookup,Minneapolis,9,0.0,0.21,0.79,1.94,14.3
+no hookup,Minneapolis,10,0.0,0.0,1.0,4.59,13.3
+no hookup,Minneapolis,11,0.0,0.0,1.0,10.76,16.4
+no hookup,Minneapolis,12,0.01,0.0,0.99,18.78,22.2
+4 kWh a day from outside,Minneapolis,1,0.0,0.0,1.0,22.45,25.6
+4 kWh a day from outside,Minneapolis,2,0.0,0.0,1.0,17.77,22.4
+4 kWh a day from outside,Minneapolis,3,0.02,0.28,0.7,9.08,17.0
+4 kWh a day from outside,Minneapolis,4,0.4,0.37,0.23,4.77,14.0
+4 kWh a day from outside,Minneapolis,5,0.78,0.22,0.0,3.51,13.3
+4 kWh a day from outside,Minneapolis,6,0.62,0.37,0.01,3.84,15.0
+4 kWh a day from outside,Minneapolis,7,0.7,0.3,0.0,3.92,15.8
+4 kWh a day from outside,Minneapolis,8,0.46,0.49,0.04,4.0,15.3
+4 kWh a day from outside,Minneapolis,9,0.33,0.58,0.09,4.1,14.3
+4 kWh a day from outside,Minneapolis,10,0.11,0.51,0.39,5.18,13.3
+4 kWh a day from outside,Minneapolis,11,0.0,0.01,0.99,11.03,16.4
+4 kWh a day from outside,Minneapolis,12,0.01,0.0,0.99,19.1,22.2
+hookup,Minneapolis,1,0.0,0.0,1.0,26.75,27.4
+hookup,Minneapolis,2,0.0,0.0,1.0,22.15,24.3
+hookup,Minneapolis,3,0.0,0.0,1.0,13.5,19.0
+hookup,Minneapolis,4,0.0,0.0,1.0,7.28,16.2
+hookup,Minneapolis,5,0.09,0.0,0.91,3.95,15.6
+hookup,Minneapolis,6,0.03,0.0,0.97,6.11,17.3
+hookup,Minneapolis,7,0.0,0.0,1.0,6.03,18.1
+hookup,Minneapolis,8,0.0,0.0,1.0,7.41,17.5
+hookup,Minneapolis,9,0.0,0.0,1.0,8.1,16.6
+hookup,Minneapolis,10,0.0,0.0,1.0,9.81,15.6
+hookup,Minneapolis,11,0.0,0.0,1.0,15.43,18.4
+hookup,Minneapolis,12,0.01,0.0,0.99,23.16,24.0
+"no hookup, with the garden's pumps, dosing machine and fan",Minneapolis,1,0.0,0.0,1.0,22.85,28.0
+"no hookup, with the garden's pumps, dosing machine and fan",Minneapolis,2,0.0,0.0,1.0,18.14,24.8
+"no hookup, with the garden's pumps, dosing machine and fan",Minneapolis,3,0.0,0.01,0.99,9.27,19.4
+"no hookup, with the garden's pumps, dosing machine and fan",Minneapolis,4,0.0,0.24,0.76,3.21,16.3
+"no hookup, with the garden's pumps, dosing machine and fan",Minneapolis,5,0.12,0.58,0.3,0.67,15.7
+"no hookup, with the garden's pumps, dosing machine and fan",Minneapolis,6,0.04,0.46,0.5,1.15,17.4
+"no hookup, with the garden's pumps, dosing machine and fan",Minneapolis,7,0.0,0.55,0.45,0.73,18.1
+"no hookup, with the garden's pumps, dosing machine and fan",Minneapolis,8,0.0,0.31,0.69,1.85,17.6
+"no hookup, with the garden's pumps, dosing machine and fan",Minneapolis,9,0.0,0.17,0.83,2.49,16.7
+"no hookup, with the garden's pumps, dosing machine and fan",Minneapolis,10,0.0,0.0,1.0,5.27,15.7
+"no hookup, with the garden's pumps, dosing machine and fan",Minneapolis,11,0.0,0.0,1.0,11.4,18.7
+"no hookup, with the garden's pumps, dosing machine and fan",Minneapolis,12,0.01,0.0,0.99,19.41,24.5
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Minneapolis,1,0.0,0.0,1.0,23.1,28.0
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Minneapolis,2,0.0,0.0,1.0,18.42,24.8
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Minneapolis,3,0.0,0.26,0.74,9.63,19.4
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Minneapolis,4,0.17,0.54,0.29,5.08,16.3
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Minneapolis,5,0.58,0.39,0.03,3.94,15.7
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Minneapolis,6,0.3,0.62,0.08,4.08,17.4
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Minneapolis,7,0.26,0.74,0.0,4.0,18.1
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Minneapolis,8,0.16,0.75,0.09,4.07,17.6
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Minneapolis,9,0.11,0.74,0.14,4.22,16.7
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Minneapolis,10,0.0,0.42,0.58,5.64,15.7
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Minneapolis,11,0.0,0.0,1.0,11.67,18.7
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Minneapolis,12,0.01,0.0,0.99,19.73,24.5
+no hookup,Seattle,1,0.0,0.0,1.0,10.73,15.4
+no hookup,Seattle,2,0.0,0.0,1.0,8.78,14.7
+no hookup,Seattle,3,0.0,0.03,0.97,5.11,13.6
+no hookup,Seattle,4,0.08,0.32,0.6,2.01,13.0
+no hookup,Seattle,5,0.25,0.48,0.27,0.44,13.4
+no hookup,Seattle,6,0.39,0.43,0.18,0.25,13.7
+no hookup,Seattle,7,0.59,0.39,0.02,0.03,14.3
+no hookup,Seattle,8,0.05,0.54,0.41,0.82,14.5
+no hookup,Seattle,9,0.0,0.13,0.87,2.11,14.1
+no hookup,Seattle,10,0.0,0.0,1.0,5.55,13.7
+no hookup,Seattle,11,0.0,0.0,1.0,9.21,14.0
+no hookup,Seattle,12,0.01,0.0,0.99,10.49,14.4
+4 kWh a day from outside,Seattle,1,0.0,0.01,0.99,10.99,15.4
+4 kWh a day from outside,Seattle,2,0.0,0.01,0.99,9.08,14.7
+4 kWh a day from outside,Seattle,3,0.03,0.39,0.58,5.74,13.6
+4 kWh a day from outside,Seattle,4,0.44,0.44,0.11,4.01,13.0
+4 kWh a day from outside,Seattle,5,0.78,0.22,0.0,3.72,13.4
+4 kWh a day from outside,Seattle,6,0.84,0.16,0.0,3.66,13.7
+4 kWh a day from outside,Seattle,7,0.96,0.04,0.0,3.58,14.3
+4 kWh a day from outside,Seattle,8,0.59,0.38,0.03,4.02,14.5
+4 kWh a day from outside,Seattle,9,0.14,0.79,0.07,4.09,14.1
+4 kWh a day from outside,Seattle,10,0.0,0.37,0.63,5.85,13.7
+4 kWh a day from outside,Seattle,11,0.0,0.0,1.0,9.49,14.0
+4 kWh a day from outside,Seattle,12,0.01,0.0,0.99,10.81,14.4
+hookup,Seattle,1,0.0,0.0,1.0,15.18,17.4
+hookup,Seattle,2,0.0,0.0,1.0,13.49,16.8
+hookup,Seattle,3,0.0,0.0,1.0,10.09,15.8
+hookup,Seattle,4,0.0,0.0,1.0,6.48,15.3
+hookup,Seattle,5,0.01,0.0,0.99,4.35,15.7
+hookup,Seattle,6,0.16,0.0,0.84,3.52,16.0
+hookup,Seattle,7,0.17,0.0,0.83,2.38,16.6
+hookup,Seattle,8,0.0,0.0,1.0,6.41,16.7
+hookup,Seattle,9,0.0,0.0,1.0,8.56,16.3
+hookup,Seattle,10,0.0,0.0,1.0,11.2,16.0
+hookup,Seattle,11,0.0,0.0,1.0,13.63,16.2
+hookup,Seattle,12,0.01,0.0,0.99,14.79,16.5
+"no hookup, with the garden's pumps, dosing machine and fan",Seattle,1,0.0,0.0,1.0,11.38,17.7
+"no hookup, with the garden's pumps, dosing machine and fan",Seattle,2,0.0,0.0,1.0,9.41,17.1
+"no hookup, with the garden's pumps, dosing machine and fan",Seattle,3,0.0,0.0,1.0,5.76,16.0
+"no hookup, with the garden's pumps, dosing machine and fan",Seattle,4,0.0,0.32,0.68,2.45,15.4
+"no hookup, with the garden's pumps, dosing machine and fan",Seattle,5,0.01,0.67,0.32,0.73,15.8
+"no hookup, with the garden's pumps, dosing machine and fan",Seattle,6,0.17,0.59,0.24,0.42,16.1
+"no hookup, with the garden's pumps, dosing machine and fan",Seattle,7,0.15,0.81,0.04,0.07,16.7
+"no hookup, with the garden's pumps, dosing machine and fan",Seattle,8,0.0,0.47,0.53,1.25,16.9
+"no hookup, with the garden's pumps, dosing machine and fan",Seattle,9,0.0,0.08,0.92,2.76,16.5
+"no hookup, with the garden's pumps, dosing machine and fan",Seattle,10,0.0,0.0,1.0,6.2,16.1
+"no hookup, with the garden's pumps, dosing machine and fan",Seattle,11,0.0,0.0,1.0,9.85,16.4
+"no hookup, with the garden's pumps, dosing machine and fan",Seattle,12,0.01,0.0,0.99,11.13,16.7
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Seattle,1,0.0,0.01,0.99,11.66,17.7
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Seattle,2,0.0,0.0,1.0,9.7,17.1
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Seattle,3,0.0,0.24,0.76,6.24,16.0
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Seattle,4,0.28,0.48,0.24,4.37,15.4
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Seattle,5,0.61,0.37,0.02,4.0,15.8
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Seattle,6,0.68,0.32,0.0,3.97,16.1
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Seattle,7,0.88,0.12,0.0,3.98,16.7
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Seattle,8,0.35,0.58,0.06,4.09,16.9
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Seattle,9,0.02,0.88,0.1,4.16,16.5
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Seattle,10,0.0,0.26,0.74,6.43,16.1
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Seattle,11,0.0,0.0,1.0,10.13,16.4
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Seattle,12,0.01,0.0,0.99,11.44,16.7
+no hookup,Phoenix,1,0.0,0.0,1.0,3.13,12.5
+no hookup,Phoenix,2,0.0,0.28,0.72,1.27,12.3
+no hookup,Phoenix,3,0.17,0.63,0.19,0.25,12.4
+no hookup,Phoenix,4,0.84,0.14,0.01,0.0,13.9
+no hookup,Phoenix,5,0.68,0.31,0.01,0.0,16.0
+no hookup,Phoenix,6,0.18,0.32,0.5,2.75,19.3
+no hookup,Phoenix,7,0.0,0.01,0.99,10.03,21.3
+no hookup,Phoenix,8,0.0,0.0,1.0,8.13,20.5
+no hookup,Phoenix,9,0.0,0.08,0.92,3.74,18.0
+no hookup,Phoenix,10,0.0,0.13,0.87,2.11,15.2
+no hookup,Phoenix,11,0.0,0.0,1.0,2.43,12.6
+no hookup,Phoenix,12,0.01,0.0,0.99,3.41,11.9
+4 kWh a day from outside,Phoenix,1,0.03,0.81,0.16,4.14,12.5
+4 kWh a day from outside,Phoenix,2,0.76,0.22,0.01,3.85,12.3
+4 kWh a day from outside,Phoenix,3,0.97,0.03,0.0,3.41,12.4
+4 kWh a day from outside,Phoenix,4,1.0,0.0,0.0,2.79,13.9
+4 kWh a day from outside,Phoenix,5,1.0,0.0,0.0,3.3,16.0
+4 kWh a day from outside,Phoenix,6,0.48,0.27,0.26,5.03,19.3
+4 kWh a day from outside,Phoenix,7,0.0,0.15,0.85,10.42,21.3
+4 kWh a day from outside,Phoenix,8,0.0,0.15,0.85,8.44,20.5
+4 kWh a day from outside,Phoenix,9,0.16,0.46,0.39,5.02,18.0
+4 kWh a day from outside,Phoenix,10,0.42,0.42,0.16,4.28,15.2
+4 kWh a day from outside,Phoenix,11,0.41,0.54,0.04,4.05,12.6
+4 kWh a day from outside,Phoenix,12,0.02,0.89,0.09,4.07,11.9
+hookup,Phoenix,1,0.0,0.0,1.0,7.97,14.9
+hookup,Phoenix,2,0.0,0.0,1.0,5.93,14.8
+hookup,Phoenix,3,0.0,0.0,1.0,4.08,14.9
+hookup,Phoenix,4,0.1,0.0,0.9,1.87,16.4
+hookup,Phoenix,5,0.1,0.0,0.9,2.56,18.5
+hookup,Phoenix,6,0.0,0.0,1.0,7.52,21.9
+hookup,Phoenix,7,0.0,0.0,1.0,15.51,23.9
+hookup,Phoenix,8,0.0,0.0,1.0,13.72,23.1
+hookup,Phoenix,9,0.0,0.0,1.0,9.36,20.6
+hookup,Phoenix,10,0.0,0.0,1.0,7.65,17.7
+hookup,Phoenix,11,0.0,0.0,1.0,7.55,15.1
+hookup,Phoenix,12,0.01,0.0,0.99,8.04,14.4
+"no hookup, with the garden's pumps, dosing machine and fan",Phoenix,1,0.0,0.0,1.0,3.77,14.9
+"no hookup, with the garden's pumps, dosing machine and fan",Phoenix,2,0.0,0.11,0.89,1.8,14.7
+"no hookup, with the garden's pumps, dosing machine and fan",Phoenix,3,0.02,0.65,0.33,0.52,14.8
+"no hookup, with the garden's pumps, dosing machine and fan",Phoenix,4,0.3,0.69,0.01,0.02,16.2
+"no hookup, with the garden's pumps, dosing machine and fan",Phoenix,5,0.22,0.75,0.03,0.02,18.4
+"no hookup, with the garden's pumps, dosing machine and fan",Phoenix,6,0.01,0.47,0.52,3.13,21.7
+"no hookup, with the garden's pumps, dosing machine and fan",Phoenix,7,0.0,0.01,0.99,10.65,23.6
+"no hookup, with the garden's pumps, dosing machine and fan",Phoenix,8,0.0,0.0,1.0,8.79,22.8
+"no hookup, with the garden's pumps, dosing machine and fan",Phoenix,9,0.0,0.02,0.98,4.35,20.4
+"no hookup, with the garden's pumps, dosing machine and fan",Phoenix,10,0.0,0.02,0.98,2.77,17.5
+"no hookup, with the garden's pumps, dosing machine and fan",Phoenix,11,0.0,0.0,1.0,3.1,14.9
+"no hookup, with the garden's pumps, dosing machine and fan",Phoenix,12,0.01,0.0,0.99,4.03,14.3
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Phoenix,1,0.0,0.7,0.3,4.41,14.9
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Phoenix,2,0.19,0.75,0.06,4.03,14.7
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Phoenix,3,0.7,0.3,0.0,4.0,14.8
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Phoenix,4,0.97,0.03,0.0,3.96,16.2
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Phoenix,5,0.9,0.1,0.0,3.98,18.4
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Phoenix,6,0.37,0.36,0.28,5.29,21.7
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Phoenix,7,0.0,0.12,0.88,11.01,23.6
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Phoenix,8,0.0,0.05,0.95,9.1,22.8
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Phoenix,9,0.01,0.51,0.48,5.32,20.4
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Phoenix,10,0.03,0.76,0.2,4.38,17.5
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Phoenix,11,0.0,0.9,0.1,4.15,14.9
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Phoenix,12,0.01,0.71,0.28,4.3,14.3
+no hookup,Atlanta,1,0.0,0.01,0.99,7.27,15.2
+no hookup,Atlanta,2,0.0,0.05,0.95,4.31,14.1
+no hookup,Atlanta,3,0.0,0.48,0.52,1.63,13.8
+no hookup,Atlanta,4,0.17,0.43,0.4,0.84,14.3
+no hookup,Atlanta,5,0.05,0.42,0.53,1.31,15.5
+no hookup,Atlanta,6,0.0,0.51,0.49,1.02,17.1
+no hookup,Atlanta,7,0.0,0.11,0.89,2.83,18.4
+no hookup,Atlanta,8,0.0,0.26,0.74,2.69,17.5
+no hookup,Atlanta,9,0.0,0.32,0.68,2.24,15.8
+no hookup,Atlanta,10,0.0,0.33,0.67,1.73,13.8
+no hookup,Atlanta,11,0.0,0.0,1.0,3.99,13.7
+no hookup,Atlanta,12,0.01,0.0,0.99,6.44,14.3
+4 kWh a day from outside,Atlanta,1,0.0,0.11,0.89,7.6,15.2
+4 kWh a day from outside,Atlanta,2,0.05,0.51,0.45,5.06,14.1
+4 kWh a day from outside,Atlanta,3,0.44,0.42,0.14,4.32,13.8
+4 kWh a day from outside,Atlanta,4,0.53,0.43,0.03,3.93,14.3
+4 kWh a day from outside,Atlanta,5,0.42,0.54,0.04,4.01,15.5
+4 kWh a day from outside,Atlanta,6,0.49,0.5,0.01,4.0,17.1
+4 kWh a day from outside,Atlanta,7,0.12,0.73,0.15,4.16,18.4
+4 kWh a day from outside,Atlanta,8,0.22,0.56,0.23,4.26,17.5
+4 kWh a day from outside,Atlanta,9,0.31,0.53,0.16,4.24,15.8
+4 kWh a day from outside,Atlanta,10,0.42,0.44,0.14,4.17,13.8
+4 kWh a day from outside,Atlanta,11,0.07,0.54,0.39,4.65,13.7
+4 kWh a day from outside,Atlanta,12,0.01,0.05,0.94,6.7,14.3
+hookup,Atlanta,1,0.0,0.0,1.0,12.25,17.3
+hookup,Atlanta,2,0.0,0.0,1.0,9.78,16.3
+hookup,Atlanta,3,0.0,0.0,1.0,6.97,16.1
+hookup,Atlanta,4,0.02,0.0,0.98,5.74,16.6
+hookup,Atlanta,5,0.03,0.0,0.97,7.03,17.7
+hookup,Atlanta,6,0.0,0.0,1.0,7.14,19.4
+hookup,Atlanta,7,0.0,0.0,1.0,8.94,20.8
+hookup,Atlanta,8,0.0,0.0,1.0,8.75,19.8
+hookup,Atlanta,9,0.0,0.0,1.0,8.69,18.1
+hookup,Atlanta,10,0.0,0.0,1.0,7.65,16.1
+hookup,Atlanta,11,0.0,0.0,1.0,9.74,15.9
+hookup,Atlanta,12,0.01,0.0,0.99,11.53,16.5
+"no hookup, with the garden's pumps, dosing machine and fan",Atlanta,1,0.0,0.01,0.99,7.94,17.6
+"no hookup, with the garden's pumps, dosing machine and fan",Atlanta,2,0.0,0.01,0.99,4.92,16.5
+"no hookup, with the garden's pumps, dosing machine and fan",Atlanta,3,0.0,0.39,0.61,2.12,16.2
+"no hookup, with the garden's pumps, dosing machine and fan",Atlanta,4,0.03,0.5,0.47,1.27,16.7
+"no hookup, with the garden's pumps, dosing machine and fan",Atlanta,5,0.01,0.32,0.67,1.76,17.9
+"no hookup, with the garden's pumps, dosing machine and fan",Atlanta,6,0.0,0.37,0.63,1.5,19.4
+"no hookup, with the garden's pumps, dosing machine and fan",Atlanta,7,0.0,0.06,0.94,3.49,20.8
+"no hookup, with the garden's pumps, dosing machine and fan",Atlanta,8,0.0,0.2,0.8,3.22,19.9
+"no hookup, with the garden's pumps, dosing machine and fan",Atlanta,9,0.0,0.26,0.74,2.78,18.2
+"no hookup, with the garden's pumps, dosing machine and fan",Atlanta,10,0.0,0.2,0.8,2.33,16.2
+"no hookup, with the garden's pumps, dosing machine and fan",Atlanta,11,0.0,0.0,1.0,4.66,16.1
+"no hookup, with the garden's pumps, dosing machine and fan",Atlanta,12,0.01,0.0,0.99,7.04,16.7
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Atlanta,1,0.0,0.06,0.94,8.25,17.6
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Atlanta,2,0.0,0.4,0.6,5.49,16.5
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Atlanta,3,0.22,0.59,0.19,4.46,16.2
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Atlanta,4,0.36,0.57,0.08,4.05,16.7
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Atlanta,5,0.2,0.71,0.09,4.07,17.9
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Atlanta,6,0.08,0.87,0.06,4.06,19.4
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Atlanta,7,0.0,0.76,0.24,4.36,20.8
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Atlanta,8,0.05,0.57,0.38,4.55,19.9
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Atlanta,9,0.03,0.78,0.19,4.41,18.2
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Atlanta,10,0.08,0.73,0.19,4.34,16.2
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Atlanta,11,0.0,0.44,0.56,5.04,16.1
+"4 kWh a day, with the garden's pumps, dosing machine and fan",Atlanta,12,0.01,0.01,0.98,7.36,16.7

@@ -2,7 +2,7 @@
 """The renewed household list (loads.yaml), and what it means off the grid with 23.6 kWh of battery (DEC-055) and six roof panels, no garden.
     python electronics/household/household.py          (about 6 minutes; needs _scratch/weather, see sim/twin)
 writes list.csv, days.csv, levers.csv, steps.csv, months.csv
-Three cases: no hookup; 4 kWh a day from outside; hookup. Climate loads come from the house of floor plan 5 (sim/moisture/air_dryer.py: two climate units and the exchanger, "none" = no plants), hour by hour for 2023 to 2025 in five cities.
+Three cases: no hookup; 4 kWh a day at the plug, 93% of it reaches the battery; hookup. Climate loads come from the house of floor plan 5 (sim/moisture/air_dryer.py: two climate units and the exchanger, "none" = no plants), hour by hour for 2023 to 2025 in five cities.
 The battery's books, temperatures and limits are the twin's (sim/twin/final_table.py). SIMULATED from ASSUMED inputs, nothing measured."""
 import sys
 from pathlib import Path
@@ -10,9 +10,10 @@ import numpy as np, pandas as pd, yaml
 HERE = Path(__file__).resolve().parent; ROOT = HERE.parents[1]
 sys.argv = sys.argv[:1]; sys.path[:0] = [str(ROOT / p) for p in ("sim/twin", "sim/moisture", "electronics/power")]
 D = yaml.safe_load((HERE / "loads.yaml").read_text(encoding="utf-8")); LINES, BUS, LOSS = D["lines"], {k: v["eff"] for k, v in D["bus"].items()}, 1 - D["wire_loss"]
+B_REST = 11.      # W, S
 MODES = ("normal", "saving", "hookup")
 SAVE = dict(cool_from=28.0, heat_set=17.0, rset=.65, warm=0.0, start=.65)      # the twin's saving mode, on this house; the exchanger's fast step waits for 65% too
-POST_KW, TOP = 1.0, .80                                             # 4 kWh case: 1 kW into the emptier half while it is under 80%, A
+CHARGER = .93; POST_KW, TOP = 1.0, .80                                             # 4 kWh case: 1 kW into the emptier half while it is under 80%, A
 
 
 def parts(lever): return [D["levers"][k] for k in D["sets"][lever]] if lever in D["sets"] else [D["levers"][lever]] if lever else []
@@ -35,8 +36,8 @@ def total(mode, garden=False, battery=False, L=LINES):
     return sum(x[mode] / (BUS[x["bus"]] * LOSS if battery else 1) for x in L.values() if garden or not x.get("garden"))
 
 
-def halves(mode, L=LINES):
-    k = {n: x[mode] / BUS[x["bus"]] / 24 / LOSS for n, x in L.items() if not x.get("garden")}; return np.array([[sum(v * L[n]["a"] for n, v in k.items())], [sum(v * (1 - L[n]["a"]) for n, v in k.items())]])
+def halves(mode, L=LINES, garden=False):
+    k = {n: x[mode] / BUS[x["bus"]] / 24 / LOSS for n, x in L.items() if garden or not x.get("garden")}; return np.array([[sum(v * L[n]["a"] for n, v in k.items())], [sum(v * (1 - L[n]["a"]) for n, v in k.items())]])
 
 
 def warmth(mode, L=LINES): return sum(x[mode] * x["warm"] for x in L.values() if not x.get("garden")) * 1000 / 24
@@ -69,6 +70,7 @@ def load(site, mode, lever=None):
     if mode == "saving": house = SAVE | {k: v for k, v in house.items() if k != "heat_set"}
     r = air(site, warmth(mode, L), **house); x = halves(mode, L) + frost(r.temp_air.values)
     for c in D["climate"].values(): x = x + np.array([[c["a"]], [1 - c["a"]]]) * r[c["column"]].values / 1000 / BUS[c["bus"]] / LOSS
+    if mode != "hookup": x[1] += B_REST / 1000 / LOSS * ((r.dry_w.values > 1) | (r.cool_w.values > 1) | (r.temp_air.values < D["frost"]["trays"]["only_under_c"]))      # inverter B is on whenever a unit or a tray hangs on it
     return (np.vstack([x.mean(0)] * 2) if any(v.get("even") for v in parts(lever)) else x), r
 
 
@@ -117,11 +119,12 @@ def main():
     for s in F.O.Z.house()[0].SITES:
         p, m = place(s); y = len(m) / 365.25; N, r = load(s, "normal"); V, rs = load(s, "saving"); K, rh = load(s, "hookup"); q0 = None
         for aged in (False, True):
-            for name, a, b, feed in (("no hookup", N, V, 0.), ("4 kWh a day from outside", N, V, 4.), ("hookup", K, V, None)):
-                st, short, fed = count(p, a, b, aged, feed); out = short + fed; month = pd.Series(out).groupby([m, np.arange(len(m)) // 366]).mean().groupby(level=0).mean()
-                rows.append(dict(case=name, worn=aged, city=s, **(days(st) if feed is not None else dict(normal_days=365, saving_days=0, short_days="")), outside_kwh_year=round(out.sum() / y), outside_kwh_worst_day=round(out.max(), 1), outside_kwh_day_worst_month=round(month.max(), 1), short_kwh_year=round(short.sum() / y) if feed is not None else "", use_kwh_day=round(a.sum() / len(m), 1), saving_use_kwh_day=round(b.sum() / len(m), 1)))
+            gn, gs = (halves(q, garden=True) - halves(q) for q in ("normal", "saving"))
+            for name, a, b, feed in (("no hookup", N, V, 0.), ("4 kWh a day from outside", N, V, 4. * CHARGER), ("hookup", K, V, None), ("no hookup, with the garden's pumps, dosing machine and fan", N + gn, V + gs, 0.), ("4 kWh a day, with the garden's pumps, dosing machine and fan", N + gn, V + gs, 4. * CHARGER)):
+                st, short, fed = count(p, a, b, aged, feed); out = short + fed / (CHARGER if feed else 1); month = pd.Series(out).groupby([m, np.arange(len(m)) // 366]).mean().groupby(level=0).mean()
+                rows.append(dict(case=name, worn=aged, city=s, **(days(st) if feed is not None else dict(normal_days=365, saving_days=0, short_days="")), outside_kwh_year=round(out.sum() / y), outside_kwh_worst_day=round(out.max(), 1), outside_kwh_day_worst_month=round(month.max(), 1), short_kwh_year=round(short.sum() / y) if feed is not None else "", days_with_frost_under_3c=round((pd.Series(p["t"]).groupby(p["day"]).min() <= 3).sum() / y), use_kwh_day=round(a.sum() / len(m), 1), saving_use_kwh_day=round(b.sum() / len(m), 1)))
                 if not aged: mon += [dict(case=name, city=s, month=k, normal=round((st[m == k] == 0).mean(), 2), saving=round((st[m == k] == 1).mean(), 2), short=round((st[m == k] == 2).mean(), 2), outside_kwh_day=round(out[m == k].mean(), 2), use_kwh_day=round(a.sum(0)[np.isin(p["day"], np.flatnonzero(m == k))].sum() / (m == k).sum(), 1)) for k in range(1, 13)]
-                if not aged and feed == 0.: q0 = rows[-1]
+                if not aged and name == "no hookup": q0 = rows[-1]
         print(s, rows[-6:], "rooms", [round(float(z), 2) for q in (r, rs) for z in (q.t_room.min(), (q.rh_room > .6).mean(), (q.rh_room > .7).mean())], flush=True)
         for n in list(D["levers"]) + list(D["sets"]):
             a, x = load(s, "normal", n); b, _ = load(s, "saving", n); kw = sum(v.get("boards", 0) for v in parts(n)); st, short, fed = count(p, a, b, boards=kw * .93 * F.O.tilted(s) / 1000 if kw else None); z = days(st); lev.append(dict(change=n, city=s, use_kwh_day_less=round((N - a).sum() / len(m), 2), **z, normal_won=z["normal_days"] - q0["normal_days"], short_won=q0["short_days"] - z["short_days"], rooms_over_60pct_h_year=round((x.rh_room > .6).sum() / 3)))

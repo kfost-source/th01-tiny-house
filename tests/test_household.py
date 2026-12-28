@@ -26,6 +26,11 @@ def test_days_and_levers_in_the_report():
     for n in list(D["levers"]) + list(D["sets"]): q = {r["city"]: r for r in rows("levers.csv") if r["change"] == n}; assert f"| {n} | " + " | ".join(q[c]["short_won"] for c in CITIES) + " |" in REP, n
 
 
+def test_days_won_are_against_the_house_without_garden():
+    base = {r["city"]: float(r["short_days"]) for r in rows("days.csv") if r["case"] == "no hookup" and r["worn"] == "False"}
+    for r in rows("levers.csv"): assert float(r["short_won"]) == base[r["city"]] - float(r["short_days"]), r["change"]
+
+
 def test_books_are_the_twins():
     argv, path = sys.argv, list(sys.path); sys.argv = sys.argv[:1]; sys.path.insert(0, str(HERE))
     try:

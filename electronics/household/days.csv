@@ -1,31 +1,51 @@
-case,worn,city,normal_days,saving_days,short_days,outside_kwh_year,outside_kwh_worst_day,outside_kwh_day_worst_month,short_kwh_year,use_kwh_day,saving_use_kwh_day
-no hookup,False,Denver,53,116,196,1338,29.4,13.8,1338,14.8,12.0
-4 kWh a day from outside,False,Denver,198,55,112,2033,29.4,13.8,675,14.8,12.0
-hookup,False,Denver,365,0,,2988,33.9,18.6,,17.3,12.0
-no hookup,True,Denver,15,90,260,1528,29.4,14.1,1528,14.8,12.0
-4 kWh a day from outside,True,Denver,147,93,125,2193,29.4,14.1,741,14.8,12.0
-hookup,True,Denver,365,0,,3323,33.9,18.8,,17.3,12.0
-no hookup,False,Minneapolis,13,67,286,2630,34.8,21.1,2630,16.7,13.6
-4 kWh a day from outside,False,Minneapolis,107,94,164,3111,34.8,21.1,1679,16.7,13.6
-hookup,False,Minneapolis,365,0,,4485,39.4,25.7,,19.0,13.6
-no hookup,True,Minneapolis,5,42,319,2823,34.8,21.2,2823,16.7,13.6
-4 kWh a day from outside,True,Minneapolis,56,120,190,3202,34.8,21.2,1746,16.7,13.6
-hookup,True,Minneapolis,365,0,,4731,39.4,25.8,,19.0,13.6
-no hookup,False,Seattle,44,64,258,1571,24.5,9.8,1571,13.7,10.6
-4 kWh a day from outside,False,Seattle,120,83,162,2074,24.5,9.8,675,13.7,10.6
-hookup,False,Seattle,365,0,,3233,29.0,14.3,,16.0,10.6
-no hookup,True,Seattle,11,72,282,1719,24.5,10.1,1719,13.7,10.6
-4 kWh a day from outside,True,Seattle,97,87,182,2198,24.5,10.0,742,13.7,10.6
-hookup,True,Seattle,365,0,,3494,29.0,14.6,,16.0,10.6
-no hookup,False,Phoenix,40,64,261,1315,21.9,11.1,1315,16.3,13.4
-4 kWh a day from outside,False,Phoenix,141,129,95,1890,21.9,11.2,487,16.3,13.4
-hookup,False,Phoenix,365,0,,3241,28.3,17.3,,19.2,13.4
-no hookup,True,Phoenix,8,60,298,1584,21.9,12.0,1584,16.3,13.4
-4 kWh a day from outside,True,Phoenix,102,135,129,2073,21.9,12.1,612,16.3,13.4
-hookup,True,Phoenix,365,0,,3620,28.3,18.2,,19.2,13.4
-no hookup,False,Atlanta,8,68,289,1164,17.0,6.6,1164,15.3,11.8
-4 kWh a day from outside,False,Atlanta,84,167,114,1682,17.0,6.7,229,15.3,11.8
-hookup,False,Atlanta,365,0,,3272,21.9,11.8,,17.8,11.8
-no hookup,True,Atlanta,1,32,332,1452,17.1,7.1,1452,15.3,11.8
-4 kWh a day from outside,True,Atlanta,42,155,168,1816,17.1,7.2,355,15.3,11.8
-hookup,True,Atlanta,365,0,,3596,21.9,12.3,,17.8,11.8
+case,worn,city,normal_days,saving_days,short_days,outside_kwh_year,outside_kwh_worst_day,outside_kwh_day_worst_month,short_kwh_year,days_with_frost_under_3c,use_kwh_day,saving_use_kwh_day
+no hookup,False,Denver,71,108,187,1412,30.6,14.7,1412,188,14.8,12.0
+4 kWh a day from outside,False,Denver,197,50,118,2129,30.9,15.0,797,188,14.8,12.0
+hookup,False,Denver,365,0,,2890,35.2,19.4,,188,17.1,12.0
+"no hookup, with the garden's pumps, dosing machine and fan",False,Denver,21,137,208,1560,31.3,15.4,1560,188,17.1,12.6
+"4 kWh a day, with the garden's pumps, dosing machine and fan",False,Denver,136,103,127,2340,31.5,15.6,888,188,17.1,12.6
+no hookup,True,Denver,27,97,242,1573,30.6,15.0,1573,188,14.8,12.0
+4 kWh a day from outside,True,Denver,161,72,132,2313,30.9,15.2,866,188,14.8,12.0
+hookup,True,Denver,365,0,,3225,35.2,19.6,,188,17.1,12.0
+"no hookup, with the garden's pumps, dosing machine and fan",True,Denver,3,98,265,1756,31.3,15.6,1756,188,17.1,12.6
+"4 kWh a day, with the garden's pumps, dosing machine and fan",True,Denver,78,141,146,2428,31.5,15.9,967,188,17.1,12.6
+no hookup,False,Minneapolis,14,79,272,2734,35.8,22.2,2734,178,17.0,13.8
+4 kWh a day from outside,False,Minneapolis,105,95,165,3303,36.1,22.4,1868,178,17.0,13.8
+hookup,False,Minneapolis,365,0,,4547,40.5,26.7,,178,19.2,13.8
+"no hookup, with the garden's pumps, dosing machine and fan",False,Minneapolis,5,71,289,2926,36.5,22.9,2926,178,19.4,14.4
+"4 kWh a day, with the garden's pumps, dosing machine and fan",False,Minneapolis,49,137,180,3449,36.8,23.1,1991,178,19.4,14.4
+no hookup,True,Minneapolis,4,48,314,2917,35.8,22.3,2917,178,17.0,13.8
+4 kWh a day from outside,True,Minneapolis,59,119,188,3389,36.1,22.5,1933,178,17.0,13.8
+hookup,True,Minneapolis,365,0,,4793,40.5,26.8,,178,19.2,13.8
+"no hookup, with the garden's pumps, dosing machine and fan",True,Minneapolis,0,41,325,3126,36.5,22.9,3126,178,19.4,14.4
+"4 kWh a day, with the garden's pumps, dosing machine and fan",True,Minneapolis,26,130,210,3533,36.8,23.2,2072,178,19.4,14.4
+no hookup,False,Seattle,42,71,252,1686,25.6,10.7,1686,83,14.1,10.8
+4 kWh a day from outside,False,Seattle,117,85,163,2282,25.9,11.0,858,83,14.1,10.8
+hookup,False,Seattle,365,0,,3345,30.2,15.2,,83,16.3,10.8
+"no hookup, with the garden's pumps, dosing machine and fan",False,Seattle,10,90,265,1865,26.2,11.4,1865,83,16.4,11.5
+"4 kWh a day, with the garden's pumps, dosing machine and fan",False,Seattle,87,99,179,2438,26.5,11.7,979,83,16.4,11.5
+no hookup,True,Seattle,11,77,277,1831,25.6,11.0,1831,83,14.1,10.8
+4 kWh a day from outside,True,Seattle,92,92,181,2382,25.9,11.2,924,83,14.1,10.8
+hookup,True,Seattle,365,0,,3606,30.2,15.4,,83,16.3,10.8
+"no hookup, with the garden's pumps, dosing machine and fan",True,Seattle,1,78,286,2022,26.2,11.6,2022,83,16.4,11.5
+"4 kWh a day, with the garden's pumps, dosing machine and fan",True,Seattle,59,101,205,2520,26.5,11.9,1059,83,16.4,11.5
+no hookup,False,Phoenix,57,58,250,1143,20.6,10.0,1143,15,15.5,12.7
+4 kWh a day from outside,False,Phoenix,158,121,86,1795,20.9,10.4,416,15,15.5,12.7
+hookup,False,Phoenix,365,0,,2802,26.3,15.5,,15,18.0,12.7
+"no hookup, with the garden's pumps, dosing machine and fan",False,Phoenix,17,83,266,1316,21.3,10.7,1316,15,17.9,13.4
+"4 kWh a day, with the garden's pumps, dosing machine and fan",False,Phoenix,97,160,108,1952,21.6,11.0,493,15,17.9,13.4
+no hookup,True,Phoenix,18,63,284,1396,20.6,10.9,1396,15,15.5,12.7
+4 kWh a day from outside,True,Phoenix,113,134,119,1992,20.9,11.2,532,15,15.5,12.7
+hookup,True,Phoenix,365,0,,3181,26.3,16.4,,15,18.0,12.7
+"no hookup, with the garden's pumps, dosing machine and fan",True,Phoenix,1,68,296,1583,21.3,11.5,1583,15,17.9,13.4
+"4 kWh a day, with the garden's pumps, dosing machine and fan",True,Phoenix,60,146,160,2098,21.6,11.9,637,15,17.9,13.4
+no hookup,False,Atlanta,7,89,269,1106,18.3,7.3,1106,75,15.3,11.6
+4 kWh a day from outside,False,Atlanta,94,163,109,1740,18.6,7.6,283,75,15.3,11.6
+hookup,False,Atlanta,365,0,,3173,23.0,12.2,,75,17.6,11.6
+"no hookup, with the garden's pumps, dosing machine and fan",False,Atlanta,2,71,293,1311,18.9,7.9,1311,75,17.7,12.2
+"4 kWh a day, with the garden's pumps, dosing machine and fan",False,Atlanta,31,197,137,1842,19.2,8.2,381,75,17.7,12.2
+no hookup,True,Atlanta,1,41,323,1380,18.3,7.8,1380,75,15.3,11.6
+4 kWh a day from outside,True,Atlanta,52,158,155,1856,18.6,8.1,395,75,15.3,11.6
+hookup,True,Atlanta,365,0,,3498,23.1,12.8,,75,17.6,11.6
+"no hookup, with the garden's pumps, dosing machine and fan",True,Atlanta,0,31,335,1603,19.0,8.4,1603,75,17.7,12.2
+"4 kWh a day, with the garden's pumps, dosing machine and fan",True,Atlanta,16,162,187,1983,19.2,8.7,522,75,17.7,12.2

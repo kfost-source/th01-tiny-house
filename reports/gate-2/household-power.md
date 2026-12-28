@@ -4,38 +4,46 @@
 
 ## In short
 
-1. **The house needs a hookup on far more days than Kurt was told:** 196 days a year in Denver where the older table said 129, and 258 to 289 in the other four cities (174 to 203).
-2. **The main cause is the relays.** They draw 74 W day and night; the older count held 12. That alone is 2.0 kWh a day from the battery, a fifth of what six roof panels bring in Denver (9.7).
-3. **The household list was too small by 3.3 kWh a day on a hookup, 1.7 off the grid,** both with a garden, next to relays and climate standby, which had been found already. The food check's guess was 2 to 4.
-4. **4 kWh a day from outside** brings Denver from 53 to 198 normal days; 112 days still fall short. In winter the house lacks more than 4 kWh a day: 14 in Denver's worst month.
-5. **What wins most without new panels:** less draw in the relays and in the two 24 V converters, and shorter showers. All seven measures together win 42 to 85 days.
-6. **What would win more than all of them:** the eight ground boards, 108 to 229 days. They stay forbidden until the ground protection is solved.
+All days below are for the house **without a garden**, unless a line says otherwise.
+
+1. **The house needs a hookup on far more days than the older table said:** 187 days a year in Denver instead of 129, and 250 to 272 in the other four cities (174 to 203).
+2. **The main cause is the relays.** They draw 74 W day and night; the older count held 12. That is 1.9 kWh a day from the battery, a fifth of what six roof panels bring in Denver (9.7).
+3. **With the garden's pumps, dosing machine and fan** it is 208 days in Denver and 265 to 293 elsewhere. Lamps and drying come on top of that.
+4. **4 kWh a day from outside** brings Denver from 71 to 197 normal days; 118 days still fall short, most of them from November to March.
+5. **What wins most without new panels:** less draw in the relays, shorter showers, and 24 V converters that rest at less. Three changes in the wiring and three habits together win 37 to 81 days.
+6. **What would win more than all of them:** the eight ground boards, 98 to 206 days. They stay forbidden until the ground protection is solved.
+7. **The household list the food model used is too small** by 4.8 kWh a day on a post and 2.4 off the grid, with a garden (last section but one).
 
 ## The days
 
-Normal days / days in the saving mode / **days on which the battery runs out and outside power is needed**. "Worn": battery at 80%, a tenth less sun.
+House without a garden, except in the two lines that say so. Normal days / days in the saving mode / **days on which the battery runs out and outside power is needed**. "Worn": battery at 80%, a tenth less sun.
 
 | | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
 | --- | --- | --- | --- | --- | --- |
-| No hookup, new | 53 / 116 / **196** | 13 / 67 / **286** | 44 / 64 / **258** | 40 / 64 / **261** | 8 / 68 / **289** |
-| 4 kWh a day from outside, new | 198 / 55 / **112** | 107 / 94 / **164** | 120 / 83 / **162** | 141 / 129 / **95** | 84 / 167 / **114** |
-| No hookup, worn | 15 / 90 / **260** | 5 / 42 / **319** | 11 / 72 / **282** | 8 / 60 / **298** | 1 / 32 / **332** |
-| 4 kWh a day from outside, worn | 147 / 93 / **125** | 56 / 120 / **190** | 97 / 87 / **182** | 102 / 135 / **129** | 42 / 155 / **168** |
+| No hookup, new | 71 / 108 / **187** | 14 / 79 / **272** | 42 / 71 / **252** | 57 / 58 / **250** | 7 / 89 / **269** |
+| 4 kWh a day from outside, new | 197 / 50 / **118** | 105 / 95 / **165** | 117 / 85 / **163** | 158 / 121 / **86** | 94 / 163 / **109** |
+| No hookup, with the garden's pumps, dosing machine and fan, new | 21 / 137 / **208** | 5 / 71 / **289** | 10 / 90 / **265** | 17 / 83 / **266** | 2 / 71 / **293** |
+| 4 kWh a day, with the garden's pumps, dosing machine and fan, new | 136 / 103 / **127** | 49 / 137 / **180** | 87 / 99 / **179** | 97 / 160 / **108** | 31 / 197 / **137** |
+| No hookup, worn | 27 / 97 / **242** | 4 / 48 / **314** | 11 / 77 / **277** | 18 / 63 / **284** | 1 / 41 / **323** |
+| 4 kWh a day from outside, worn | 161 / 72 / **132** | 59 / 119 / **188** | 92 / 92 / **181** | 113 / 134 / **119** | 52 / 158 / **155** |
+| Days a year with 3 °C or colder | 188 | 178 | 83 | 15 | 75 |
 
-- **4 kWh a day:** it comes at 1 kW into the emptier half while that half is under 80%. The bold numbers are days on which even that is too little.
+- **4 kWh a day at the plug,** 3.7 at the battery: it comes at 1 kW into the emptier half while that half is under 80%. The bold numbers are days on which even that is too little.
 - A day counts as its worst hour. In December and January practically every day needs outside power, in all five cities.
+- **The last line counts days on which the rules send people away today:** until the cold test nobody stays aboard at 3 °C or colder. The table counts those days as lived in, with cooking, showers and warm trays.
+- The two garden lines leave out the warmth of pumps and dosing machine in the rooms.
 - Whether anybody may sleep over this battery is a separate question; nobody does until a fire engineer has judged it.
 
 On a hookup, living without saving and without a garden, power from the post:
 
 | | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
 | --- | --- | --- | --- | --- | --- |
-| kWh a year, new | 2,988 | 4,485 | 3,233 | 3,241 | 3,272 |
-| kWh a day, average of the worst month, new | 19 | 26 | 14 | 17 | 12 |
-| kWh on the worst day, new | 34 | 39 | 29 | 28 | 22 |
-| kWh a year, worn | 3,323 | 4,731 | 3,494 | 3,620 | 3,596 |
-| kWh a day, average of the worst month, worn | 19 | 26 | 15 | 18 | 12 |
-| kWh on the worst day, worn | 34 | 39 | 29 | 28 | 22 |
+| kWh a year, new | 2,890 | 4,547 | 3,345 | 2,802 | 3,173 |
+| kWh a day, average of the worst month, new | 19 | 27 | 15 | 16 | 12 |
+| kWh on the worst day, new | 35 | 40 | 30 | 26 | 23 |
+| kWh a year, worn | 3,225 | 4,793 | 3,606 | 3,181 | 3,498 |
+| kWh a day, average of the worst month, worn | 20 | 27 | 15 | 16 | 13 |
+| kWh on the worst day, worn | 35 | 40 | 30 | 26 | 23 |
 
 The post carries this easily: 30 A at 120 V give up to 69 kWh a day at 80%.
 
@@ -72,80 +80,88 @@ The post carries this easily: 30 A at 120 V give up to 69 kWh a day at 80%.
 | dosing machine (garden) | 0.86 | 0.22 | 0.86 | SOURCED |
 | garden fan with its flap (garden) | 0.10 | 0.07 | 0.10 | SOURCED |
 | **Sum without garden, at the machines** | 10.5 | 9.3 | 12.9 | |
-| Sum without garden, from the battery | 11.4 | 10.1 | 14.0 | |
+| Sum without garden, from the battery | 11.1 | 9.8 | 13.7 | |
 | **Sum with garden, at the machines** | 12.8 | 9.9 | 15.2 | |
-| Sum with garden, from the battery | 13.9 | 10.7 | 16.5 | |
+| Sum with garden, from the battery | 13.5 | 10.5 | 16.0 | |
 
 - Heating, cooling, drying and frost come on top, hour by hour from the weather. Together with them the house uses 14 to 17 kWh a day from the battery living normally, 11 to 14 in the saving mode.
 - **Relays:** counted coil by coil in the wiring list of 28 December, 111 coils. Mean of a January day off the grid 73.8 W; on a post 103 W by day.
+- **Losses:** converters and inverters stand in the list with what they draw at rest; the bus figures hold only the part that grows with the load. Heat of relays, converters and inverters goes outdoors with the air of the power bay.
+- **Inverter B** also counts 11 W in each hour in which a climate unit or a warm tray runs on it.
 - **New lines:** fixed draw of the 24 V converters (15 W each, careful), second fresh-air fan, gas fans, small fans at the bed, bed door's magnet, earth-leak sensors.
 - **Smaller than before:** water valves (three of them now open only while water is wanted), drinking pump, solar controllers, home server. The coils of battery and solar switches are inside the relays' 73.8 W, so the old line of 12 W is gone.
 - Hot water is in the list, and stays forbidden until its trial.
 
 ## From the older table to this one
 
-Days that need outside power, new battery, no hookup:
+Days that need outside power, without a garden, new battery, no hookup:
 
 | | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
 | --- | --- | --- | --- | --- | --- |
 | table of 25 December | 129 | 197 | 203 | 174 | 187 |
-| and the relays, 73.8 W for the 12 W of contactors | 171 | 262 | 241 | 248 | 266 |
-| and the rest of the new list | 196 | 285 | 256 | 262 | 295 |
-| and the shorter house with today's climate machines | 190 | 282 | 258 | 261 | 289 |
-| and warm trays and tank mats: this table | 196 | 286 | 258 | 261 | 289 |
+| and the relays, 73.8 W for the 12 W of contactors | 171 | 259 | 239 | 244 | 262 |
+| and the rest of the new list | 186 | 276 | 250 | 258 | 284 |
+| and the shorter house with today's climate machines | 182 | 269 | 252 | 248 | 269 |
+| and warm trays and tank mats: this table | 187 | 272 | 252 | 250 | 269 |
 
-Without plants, the shorter house heats and cools about as much as the older one; it saves mostly on drying. So the steady loads decide.
+Without plants, the shorter house heats and cools about as much as the older one; it saves mostly on drying (Phoenix: cooling 4.1 kWh a day, was 4.2; Atlanta: drying 0.6, was 0.9). So the steady loads decide.
 
 ## What wins days back
 
-Days a year fewer with outside power, one change at a time, no hookup, new battery. Ranked by the sum of five cities.
+Days a year fewer with outside power, one change at a time, without a garden, no hookup, new battery. Ranked by the sum of five cities.
 
 | Change | Denver | Minneapolis | Seattle | Phoenix | Atlanta | State |
 | --- | --- | --- | --- | --- | --- | --- |
-| eight ground boards of 2.3 kW in all | 121 | 143 | 108 | 196 | 229 | forbidden for now: loose panels may be connected on no ground yet (ground-panels, PR 87) |
-| relays at half their draw (goal, way still open) | 28 | 43 | 25 | 28 | 47 | goal |
-| fewer or shorter showers (hot water 1.2, 0.95) | 19 | 29 | 18 | 18 | 35 | habit |
-| 24 V converters that rest at 5 W, not 15 | 12 | 19 | 11 | 12 | 20 | measure ours first; another maker states 4 W |
-| every coil held by an electronic circuit at less current | 13 | 16 | 11 | 12 | 20 | idea, ASSUMED: about 15 W; to be drawn by wiring |
-| both battery halves loaded alike (upper bound) | 12 | 17 | 9 | 3 | 10 | nothing saved, only shared: which supply carries the 24 V bar, which half heats the water |
-| gas fans at half their draw | 6 | 7 | 7 | 5 | 7 | only after the gas trial; protects people |
-| travel and garden controllers asleep | 2 | 3 | 5 | 2 | 7 | decided for now, still to be built |
-| inverters in the economy setting | 1 | 2 | 4 | 1 | 3 | decided for now, after a trial |
-| one hot meal a day | 1 | 3 | 2 | 0 | 2 | habit |
-| dish on for 5 hours a day | -1 | 4 | 3 | 0 | 1 | habit |
-| damp rooms warmed to 20.5 C only, without a garden | 0 | 1 | 2 | 0 | 0 | control setting; damper rooms |
-| rooms at 18 C in winter | -1 | 2 | 2 | 0 | 0 | habit; with the setting above |
-| wiring's three: coil circuits, frugal converters, controllers asleep | 25 | 41 | 22 | 27 | 42 | together |
-| the three habits | 23 | 31 | 20 | 19 | 37 | together |
-| all of these six and 20.5 C | 48 | 70 | 42 | 67 | 85 | together |
-| the same, halves alike | 50 | 76 | 49 | 70 | 88 | together |
-| the same, halves alike, and the eight ground boards | 142 | 168 | 153 | 225 | 265 | together |
+| eight ground boards of 2.3 kW in all | 103 | 125 | 98 | 193 | 206 | forbidden for now: loose panels may be connected on no ground yet (ground-panels, PR 87) |
+| relays at half their draw (goal, way still open) | 24 | 34 | 21 | 35 | 40 | goal; same conditions |
+| fewer or shorter showers (hot water 1.2, 0.95) | 17 | 26 | 15 | 22 | 31 | habit |
+| 24 V converters that rest at 5 W, not 15 | 6 | 19 | 9 | 13 | 15 | measure ours first; another maker states 4 W |
+| every coil held by an electronic circuit at less current | 9 | 15 | 9 | 9 | 16 | idea, ASSUMED: about 15 W; the relay must still fall open when power goes, also from a failed circuit, and pull in again hot (70 °C) after a blink |
+| both battery halves loaded alike (upper bound) | 7 | 15 | 7 | 4 | 10 | nothing saved, only shared: which supply carries the 24 V bar, which half heats the water |
+| travel and garden controllers asleep | 1 | 2 | 4 | 3 | 4 | decided for now, still to be built |
+| gas fans at 85 and 95% speed | 1 | 2 | 2 | 2 | 4 | only once a real tray is measured at 110 L/s or more (drying-duct.md); full speed until then |
+| inverters in the economy setting | 0 | 1 | 2 | 3 | 3 | decided for now, after a trial with climate units and exchanger; the maker's search mode is forbidden on A, it would stop the fresh air |
+| one hot meal a day | 1 | 2 | 0 | 2 | 2 | habit |
+| dish on for 5 hours a day | 0 | 1 | 1 | 2 | 1 | habit |
+| damp rooms warmed to 20.5 C only, without a garden | 0 | 3 | -2 | 0 | -2 | control setting; damper rooms |
+| rooms at 18 C in winter | 1 | -1 | -2 | 0 | -2 | habit; with the setting above |
+| wiring's three: coil circuits, frugal converters, controllers asleep | 21 | 33 | 21 | 33 | 38 | together |
+| the three habits | 17 | 29 | 17 | 23 | 32 | together |
+| wiring's three and the three habits | 39 | 60 | 37 | 75 | 81 | together |
+| the same, halves alike | 40 | 68 | 47 | 77 | 82 | together |
+| the same, halves alike, and the eight ground boards | 131 | 150 | 140 | 217 | 243 | together |
 
-- **Rule of thumb:** 10 W less, day and night, is worth 6 to 14 days a year.
-- **Relays first.** 54 of the 74 W sit in about 90 small relays of 0.36 and 0.5 W each. The large contactors already hold with 2 W after a pull of 47.
-- **Measure one converter at rest** before anything is drawn: 15 W is a careful guess, and another maker states 4 W for a similar one. If ours rests at 5 W, those 11 to 20 days are ours for nothing.
+- **Rule of thumb:** 10 W less, day and night, is worth 6 to 11 days a year.
+- **Relays first.** 54 of the 74 W sit in 84 coils that are made of about 129 small relays of 0.36 and 0.5 W. The large contactors already hold with 2 W after a pull of 47.
+- **These relays cut in danger.** Any saving circuit has to let them fall open when power goes and when the circuit itself fails, and pull in again hot, at 22 V, after a short blink. Shaking and heat are tested before use.
+- **Measure one converter at rest** before anything is drawn: 15 W is a careful guess, and another maker states 4 W for a similar one. If ours rests at 5 W, those 6 to 19 days are ours for nothing.
 - **Showers** win so much because the water is heated in the saving mode too, on the half that carries most of the load.
-- **The halves:** A carries 7.5 of the 11.4 kWh of steady loads, because the water heater and the whole 24 V bar hang on it. Sharing them better costs no power.
-- **Gas fans, alarms, exchanger and the four controllers that protect people stay on.** Slower gas fans count only after the gas trial.
+- **The halves:** A carries 7.3 of the 11.1 kWh of steady loads, because the water heater and the whole 24 V bar hang on it. Sharing them better costs no power.
+- **Gas fans, alarms, exchanger and the four controllers that protect people stay on.** The gas fans may go down to 85 and 95% speed at most, and only once a real tray is measured at 110 L/s or more.
+- **Cooler rooms win nothing here:** cooler air is damper, and the exchanger then runs longer.
 
 ## For the food model
 
-- **Hookup case:** use the column "on a post". **4 kWh and no-hookup cases:** use "normal", and "saving" in the months in which the garden rests.
-- The sums already hold the relays and the climate standby, so the extra 94 W go out again. They hold garden pumps, dosing machine and garden fan, too.
-- They leave out garden lamps, drying, heating, cooling and frost, which the food model works out itself.
-- "From the battery" already holds the losses. A model that adds its own 9% takes the sums at the machines.
+| kWh a day at the machines, with garden | Older list in the model | This list | More |
+| --- | --- | --- | --- |
+| On a post | 8.1 + 94 W = 10.4 | **15.2** | 4.8 |
+| Off the grid or with 4 kWh, living normally | 10.4 | **12.8** | 2.4 |
+| The same, garden resting | 10.4 | **11.1** | 0.7 |
+| Saving mode, people save too | | 9.9 | |
 
-| kWh a day at the machines, with garden | Older list | This list |
-| --- | --- | --- |
-| Household on a post | 8.6 + 94 W = 10.9 | 15.2 |
-| Household off the grid, normal | 10.9 | 12.8 |
-| The same in the saving mode | | 9.9 |
+- **Three things must go out of the model when this list goes in:** its lump of 7.3 kWh (`params-bumper-pull.yaml`), its extra 0.8 for hot water (`HOT` in `garden/spare_weight.py`, both in the hourly books and in the crop program), and the 94 W of relays and standby. All three are inside these sums.
+- **The sums hold** garden pumps, dosing machine and garden fan. **They leave out** garden lamps, drying, heating, cooling and frost.
+- **Garden resting:** pumps and dosing machine at a quarter, people live normally. The saving mode is for hours in which the battery is really low.
+- **Frost:** warm trays and tank mats of the new house use 0.9 kWh a day in Denver and 1.4 in Minneapolis, mean of the year; the model still has the older house's battery and tank heaters (0.1 and 0.2).
+- A model that adds its own 9% loss takes these sums as they are; the true losses are about 5%.
+- Line by line: `electronics/household/list.csv`.
 
 ## What stays open
 
 - **Two readings decide most:** a converter at rest, and the relays' current on a test board.
-- Cooking, lights, dish and showers are guesses about two people. 1 kWh a day from the battery, more or less, moves the count by roughly 25 to 47 days.
+- Cooking, lights, dish and showers are guesses about two people. 1 kWh a day from the battery, more or less, moves the count by roughly 20 to 45 days.
 - The saving mode heats to 17 °C, cools from 28 and dries from 65% humidity; in Minneapolis the rooms fall to 14 °C in the coldest hour with one unit heating.
-- Frost: the count lets people live in the house. Until the cold test, nobody stays aboard at 3 °C or colder.
-- Snow on the panels is left out.
+- Frost: see the last line of the first table.
+- Left out, small or rare: the exchanger's frost heater (8 to 78 kWh a year, runs on a post only), the doorway fan (35 W, only with one climate unit dead; today's wiring starts it by itself, so it needs a switch), the garden's feed pump, snow on the panels.
+- **Read by a separate reader:** twelve findings. The largest: the days were for a house without a garden and the text hid it. Eleven are worked in; the twelfth (cooling higher in the new house) compared a house with plants and is answered above with numbers. The mends are read by the author only.
 - Still to be copied to Kurt's computer.
