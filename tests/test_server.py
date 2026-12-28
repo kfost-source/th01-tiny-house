@@ -303,3 +303,10 @@ def test_last_big_run_passed(name): assert json.loads((ROOT / "sim/server" / nam
 
 def test_big_run_belongs_to_these_files():
     assert json.loads((ROOT / "sim/server/results.json").read_text(encoding="utf-8"))["files tested"] == nonsense.stamp()
+
+
+def test_a_little_carbon_monoxide_and_untreated_water_reach_the_phones():
+    import bridge as B
+    said = lambda a: B.news({"alarms": []}, {"alarms": [a]})
+    assert said("carbon monoxide at 9 ppm or more: go outside, find out why") == ["emergency"] and said("carbon monoxide meter dead: replace it, nobody sleeps here without it") == []
+    assert said("the house valve of the water stands open: taps shut, use the canister. Untreated water may have passed. No tap until the water reset, then run each tap for a minute") == ["water"]
