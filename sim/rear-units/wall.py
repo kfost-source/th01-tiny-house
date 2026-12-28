@@ -77,19 +77,19 @@ WAYS = {"120": lambda h: judge("plates 120 x 120", pads(120, 120), h), "80 x 120
 def check(h): S, kind, P = solve([(1750., 900.)], [(1690., 1810., 840., 960.)], h); print(f"check: one 120 x 120 x 5 plate away from edges, 2.6 kN out (edge.py allows 2.6 to 2.8), mesh {h:g}: share {shares(S, kind, [[2.6, 0, 0]])[kind == 'FOAM'].max():.2f}", flush=True)
 
 
-BLOCK = (1960., 2146., 580., 940.)          # firm foam behind the plate of the top bolt at the corner
+BLOCK = (1960., 2146., 360., 940.)          # firm foam behind the plates of the top and the middle bolt at the corner
 CORNER = {"plate as chosen, plain foam": ((2024., 2144., 660., 860.), 5., ()), "plate 160 x 230 x 6, plain foam": ((1984., 2144., 650., 880.), 6., ()), "plate as chosen, firm foam behind it": ((2024., 2144., 660., 860.), 5., (BLOCK,))}
 
 
 def corner(name, h=30.):
-    """Only the piece of wall round the hardest bolt, y 2,125, z 760: y from 1,800, z 430 to 1,130, its neighbours' own pull left out. Gives the same 0.81 as the whole wall at 30 mm, in 2 minutes instead of 10 and more; at 20 mm about 10."""
+    """Only the piece of wall round the two upper bolts at the corner, z 480 and 760: y from 1,800, z 240 to 1,130, the other four bolts left out. Gives the same 0.81 as the whole wall at 30 mm, in 3 minutes instead of 10 and more."""
     global Y0, Z0, Z1
-    keep = Y0, Z0, Z1; Y0, Z0, Z1 = 1800., 430., 1130.; s = A.build(**A.CHOSEN); i = s.bolt_at.index((2125., 760.)); plate, tp, firm = CORNER[name]
-    try: S, kind, _ = solve([(2125., 760.)], [plate], h, tp, firm=firm)
+    keep = Y0, Z0, Z1; Y0, Z0, Z1 = 1800., 240., 1130.; s = A.build(**A.CHOSEN); i = [s.bolt_at.index((2125., z)) for z in (480., 760.)]; plate, tp, firm = CORNER[name]
+    try: S, kind, _ = solve([(2125., 480.), (2125., 760.)], [CHOSEN[4], plate], h, tp, firm=firm)
     finally: Y0, Z0, Z1 = keep
     best = {}
     for _, w, o, f in A.cases(s):
-        use = shares(S, kind, [f[i] / 1000]); w = "road, one bolt open or none" if w == "road" else "storm" if o is None else "storm, one bolt open"
+        use = shares(S, kind, [f[k] / 1000 for k in i]); w = "road, one bolt open or none" if w == "road" else "storm" if o is None else "storm, one bolt open"
         for k in ("FOAM", "FIRM", "OUT"):
             if (kind == k).any(): best[w, k] = max(best.get((w, k), 0), use[kind == k].max())
     print(f"corner, {name}, mesh {h:g}: " + "; ".join(f"{w}, {dict(FOAM='foam', FIRM='firm foam', OUT='outer skin')[k]} {v:.2f}" for (w, k), v in best.items()), flush=True); return best

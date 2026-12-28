@@ -1,6 +1,9 @@
 DEC-083: only the piece round the hardest bolt, y 2,125, z 760, posts 20 x 3
 corner, plate as chosen, plain foam, mesh 30: road, one bolt open or none, foam 0.63; road, one bolt open or none, outer skin 0.11; storm, foam 0.81; storm, outer skin 0.14; storm, one bolt open, foam 1.09; storm, one bolt open, outer skin 0.18
 corner, plate 160 x 230 x 6, plain foam, mesh 30: road, one bolt open or none, foam 0.53; road, one bolt open or none, outer skin 0.09; storm, foam 0.68; storm, outer skin 0.11; storm, one bolt open, foam 0.91; storm, one bolt open, outer skin 0.15
+With the middle bolt, y 2,125, z 480, in the piece as well, block down to z 360 (chosen):
+corner, plate as chosen, firm foam behind it, mesh 30: road, one bolt open or none, foam 0.21; road, one bolt open or none, firm foam 0.48; road, one bolt open or none, outer skin 0.08; storm, foam 0.27; storm, firm foam 0.60; storm, outer skin 0.07; storm, one bolt open, foam 0.35; storm, one bolt open, firm foam 0.81; storm, one bolt open, outer skin 0.10
+The older block, z 580 to 940, top bolt alone:
 corner, plate as chosen, firm foam behind it, mesh 30: road, one bolt open or none, foam 0.21; road, one bolt open or none, firm foam 0.48; road, one bolt open or none, outer skin 0.06; storm, foam 0.26; storm, firm foam 0.60; storm, outer skin 0.07; storm, one bolt open, foam 0.35; storm, one bolt open, firm foam 0.81; storm, one bolt open, outer skin 0.10
 corner, plate as chosen, firm foam behind it, mesh 20: road, one bolt open or none, foam 0.23; road, one bolt open or none, firm foam 0.50; road, one bolt open or none, outer skin 0.07; storm, foam 0.29; storm, firm foam 0.63; storm, outer skin 0.08; storm, one bolt open, foam 0.39; storm, one bolt open, firm foam 0.85; storm, one bolt open, outer skin 0.11
 

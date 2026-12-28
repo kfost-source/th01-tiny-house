@@ -67,9 +67,21 @@ def single(d=0., n=1, kn=1., size=1600, **kw):
     mid = size / 2; L = [((mid + (i - (n - 1) / 2) * d, mid), kn) for i in range(n)]; p = kw.pop("plate", (300, size - 300, mid - 336, mid + 336)); return run(L, box=(0, size, 0, size), plates=[p], cover=None, rail=None, clamp=True, **kw)
 
 
+PIPES = [(4309, 4351, 479, 521), (4309, 4351, 159, 201)]          # overflow of the rear dirty tank, two holes of 42 as squares
+WINDOW = dict(box=(2600, 3600, 1900, 2440), hole=(2600, 3100, 1900, 2300), cover=None, rail=None, clamp=True, top=.8, tp=5.)          # sun wall over the garden window's rear end, seen as a floor: x along the house, y is the height z
+STRIP = [(2860, 3040, 2305, 2395), (3105, 3235, 2305, 2425)]          # plates of the rinse bag's bar and of rail B with the rack
+
+
+F.FOAM.setdefault("pvc80", (90., .35, 1.0, .9))          # as in garden_thin.py, ASSUMED
+LINTEL = (2850, 3300, 2300, 2440)          # block of that foam over the window's rear end
+
+
+def over_window(rack, bag=.4, rail=.22, h=20., **kw): return run([((2900, 2345), bag), ((3000, 2345), bag), ((3145, 2335), rack), ((3129, 2394), rail / 2), ((3209, 2394), rail / 2)], plates=STRIP, h=h, **WINDOW, **kw)
+
+
 if __name__ == "__main__":
     h = float(next((a for a in sys.argv[1:] if a.isdigit()), 30)); say = lambda r: "; ".join(f"{k.lower()} {v[0]:.2f} at x {v[1][0]:.0f} y {v[1][1]:.0f} z {v[1][2]:.0f}" for k, v in r[0].items())
-    jobs = {"check: one 250 x 350 plate, 8.1 kN, fixing.py says 1.00": lambda: single(kn=8.1, size=1000, plate=(325, 675, 375, 625), h=h), "plate 3, dosing machine's rear foot, with the drain hole": lambda: run(REAR, h=h, **B), "glass front's posts alone, plates 1 and 2": lambda: run(FRONT, h=h, **A),
+    jobs = {"check: one 250 x 350 plate, 8.1 kN, fixing.py says 1.00": lambda: single(kn=8.1, size=1000, plate=(325, 675, 375, 625), h=h), "plate 3, dosing machine's rear foot, with the drain hole": lambda: run(REAR, h=h, **B), "plate 3 of 4 mm, no drain, overflow's two holes": lambda: run(REAR, h=h, tp=4., **dict(B, hole=PIPES)), "over the garden window, rack 1.4 kN": lambda: over_window(1.4), "over the garden window, rack 1.4 kN, firm foam": lambda: over_window(1.4, firm=LINTEL, core="pvc80"), "over the garden window, rack 2.3 kN, firm foam": lambda: over_window(2.3, firm=LINTEL, core="pvc80"), "over the garden window, bag's trial, all on one bolt, 1.24 kN, firm foam": lambda: run([((3000, 2345), 1.24)], plates=STRIP, h=20., firm=LINTEL, core="pvc80", **WINDOW), "glass front's posts alone, plates 1 and 2": lambda: run(FRONT, h=h, **A),
             "plates 1 and 2, all pulls at once": lambda: run(FORE, h=h, **A), "plates 1 and 2, all pulls but the glass front's": lambda: run(FORE[:-4], h=h, **A),
             "one pull of 7.0 kN, 100 mm from the edge": lambda: single(kn=7., h=h, plate=(300, 1300, 700, 1372)), **{f"two pulls of 7.0 kN, {d} apart": (lambda d=d: single(d, 2, 7., h=h)) for d in (165, 250)}}
     words = [a for a in sys.argv[1:] if not a.isdigit()]; jobs = {k: v for k, v in jobs.items() if not words or any(w in k for w in words)}

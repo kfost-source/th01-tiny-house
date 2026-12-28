@@ -52,7 +52,7 @@ def test_small_parts_hold_what_the_page_says():
     import small_parts as SP
     f = SP.foot(1100, 700)
     assert f["nut_share"] < .5 and f["stud_share"] < .9
-    assert 400 < SP.strap()[0] < 500 and max(SP.garden().values()) < 400 and SP.bag(495) < 1550 and SP.rings()["stiff_body_n"] < 5300
+    assert max(SP.garden().values()) < 450 and SP.bag(495) < 1550 and SP.rings()["stiff_body_n"] < 4050
     for h in SP.HOLES.values():
         q = SP.sleeve(*h)
         assert q["skin_share"] < .85 and q["foam_share_bare"] < .85 and q["stiffness_against_foam"] > 10

@@ -2,7 +2,7 @@
 
 2026-12-27, third version, design stage, loads by hand and by simulation; pull tests are planned. House draft 11, climate's [tray page](../gate-3/tray-fit.md) (792268ac). An engineer checks all of it before a build. Kurt's computer still needs a copy.
 
-> **Newer: [shell-open-points.md](../gate-3/shell-open-points.md) (DEC-083, 2026-12-28).** It wins on the posts (20 x 3), the studs at the feet, straps over the units, the foam behind the top bolt at the corner, and the mount's weight (10.1 kg).
+> **Newer: [shell-open-points.md](../gate-3/shell-open-points.md) (DEC-083, 2026-12-28).** It wins on the posts (20 x 3), the studs at the feet, the foam behind the two upper bolts at the corner, and the mount's weight (9.5 kg).
 
 **In short**
 
