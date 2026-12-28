@@ -1,3 +1,28 @@
+DEC-083: only the piece round the hardest bolt, y 2,125, z 760, posts 20 x 3
+corner, plate as chosen, plain foam, mesh 30: road, one bolt open or none, foam 0.63; road, one bolt open or none, outer skin 0.11; storm, foam 0.81; storm, outer skin 0.14; storm, one bolt open, foam 1.09; storm, one bolt open, outer skin 0.18
+corner, plate 160 x 230 x 6, plain foam, mesh 30: road, one bolt open or none, foam 0.53; road, one bolt open or none, outer skin 0.09; storm, foam 0.68; storm, outer skin 0.11; storm, one bolt open, foam 0.91; storm, one bolt open, outer skin 0.15
+With the middle bolt, y 2,125, z 480, in the piece as well, block down to z 360 (chosen):
+corner, plate as chosen, firm foam behind it, mesh 30: road, one bolt open or none, foam 0.21; road, one bolt open or none, firm foam 0.48; road, one bolt open or none, outer skin 0.08; storm, foam 0.27; storm, firm foam 0.60; storm, outer skin 0.07; storm, one bolt open, foam 0.35; storm, one bolt open, firm foam 0.81; storm, one bolt open, outer skin 0.10
+The older block, z 580 to 940, top bolt alone:
+corner, plate as chosen, firm foam behind it, mesh 30: road, one bolt open or none, foam 0.21; road, one bolt open or none, firm foam 0.48; road, one bolt open or none, outer skin 0.06; storm, foam 0.26; storm, firm foam 0.60; storm, outer skin 0.07; storm, one bolt open, foam 0.35; storm, one bolt open, firm foam 0.81; storm, one bolt open, outer skin 0.10
+corner, plate as chosen, firm foam behind it, mesh 20: road, one bolt open or none, foam 0.23; road, one bolt open or none, firm foam 0.50; road, one bolt open or none, outer skin 0.07; storm, foam 0.29; storm, firm foam 0.63; storm, outer skin 0.08; storm, one bolt open, foam 0.39; storm, one bolt open, firm foam 0.85; storm, one bolt open, outer skin 0.11
+
+The whole wall, compared and left:
+all six plates larger (90 x 130, 140 x 180, 140 x 130, 140 x 140, 160 x 230), plates 6 mm, 1.95 kg, mesh 30:
+   road                  foam        0.65 of what is allowed, at y 2134 z 45, 125 from the inside; road +0 +0 -4 g, compressor side +1, open bolt 0
+   road                  outer skin  0.10 of what is allowed, at y 2158 z 491, 136 from the inside; road +0 +0 -4 g, compressor side +1, open bolt 3
+   road                  plate       0.03 of what is allowed, at y 2134 z 491, 133 from the inside; road +0 +0 -4 g, compressor side +1, open bolt 3
+   road                  inner skin  0.03 of what is allowed, at y 2267 z 745, 0 from the inside; road +0.3 +0.3 -2.8 g, compressor side -1, open bolt 3
+   storm                 foam        0.70 of what is allowed, at y 2158 z 745, 133 from the inside; wind away, no lift, compressor side +1, open bolt None
+   storm                 outer skin  0.11 of what is allowed, at y 2134 z 745, 136 from the inside; wind away, no lift, compressor side +1, open bolt None
+   storm                 plate       0.03 of what is allowed, at y 2134 z 775, 133 from the inside; wind away, no lift, compressor side +1, open bolt None
+   storm                 inner skin  0.05 of what is allowed, at y 2267 z 745, 0 from the inside; wind away, no lift, compressor side +1, open bolt None
+   storm, one bolt open  foam        1.04 of what is allowed, at y 2158 z 491, 133 from the inside; wind away, no lift, compressor side +1, open bolt 5
+   storm, one bolt open  outer skin  0.15 of what is allowed, at y 2134 z 745, 136 from the inside; wind away, no lift, compressor side +1, open bolt 2
+   storm, one bolt open  plate       0.04 of what is allowed, at y 2134 z 491, 133 from the inside; wind away, no lift, compressor side +1, open bolt 5
+   storm, one bolt open  inner skin  0.06 of what is allowed, at y 2267 z 445, 0 from the inside; wind away, no lift, compressor side +1, open bolt 5
+
+The whole wall, plain foam, posts 20 x 2 (before DEC-083):
 plates as chosen, plates 5 mm, 1.17 kg, mesh 30:
    road                  foam        0.73 of what is allowed, at y 2134 z 45, 126 from the inside; road +0 +0 -4 g, compressor side +1, open bolt 0
    road                  outer skin  0.11 of what is allowed, at y 2158 z 495, 136 from the inside; road +0 +0 -4 g, compressor side +1, open bolt 3
