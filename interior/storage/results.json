@@ -1,5 +1,5 @@
 {
- "litres": 1068,
+ "litres": 1074,
  "kg": 213.0,
  "groups": {
   "clothes": [
@@ -19,7 +19,7 @@
    45
   ],
   "bath and cleaning": [
-   93,
+   99,
    15
   ],
   "work and papers": [
@@ -129,7 +129,7 @@
    5
   ],
   "entrance cupboard": [
-   223,
+   229,
    38.5
   ],
   "pots pull-out": [
@@ -199,7 +199,7 @@
    6
   ],
   "on the steps": [
-   13,
+   19,
    0
   ],
   "aisle crates": [
@@ -231,11 +231,11 @@
   "entrance cupboard, L on the road": 0.94,
   "clothes cupboard, L": 0.94,
   "kitchen, L": 0.92,
+  "entrance cupboard, L": 0.92,
   "house, kg": 0.91,
   "linen cabinet, L on the road": 0.9,
   "linen cabinet, L": 0.9,
   "entrance cupboard, kg on the road": 0.9,
-  "entrance cupboard, L": 0.89,
   "stairs, L on the road": 0.88,
   "stairs, L": 0.88,
   "aisle crates, L on the road": 0.88,
