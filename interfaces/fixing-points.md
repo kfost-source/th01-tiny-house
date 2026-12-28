@@ -3,7 +3,7 @@
 
 2026-12-28. **FIRST LIST, on paper only. Plates are glued in while the panels are made, so nothing on this list can be added later.** Loads CALCULATED by hand sums or taken from the owners' pages; plates from the shell thread, CALCULATED, not reviewed, never pulled. Places from their owners or set here, **checked one by one against floor plan 5. What later decisions withdrew or moved is corrected; the full check against house draft 12 is still to come.**
 
-**79 things, 249 points, about 80 kg of plates. 9 things have no place at all, 16 ask more than their plate may carry, 20 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
+**85 things, 253 points, about 82 kg of plates. 9 things have no place at all, 13 ask more than their plate may carry, 20 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
 
 x runs from the inside of the front wall to the rear, y from the sun wall to the door wall, z up from the house floor, mm. Load: kN on one point, 1.5 counted in, one neighbour open. Allowed: shell's table with a factor of 2 inside, less near a hole, and less near another plate by how hard that one is pulled.
 
@@ -12,17 +12,14 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | | Thing | Load | Plate | Allowed |
 | --- | --- | --- | --- | --- |
 | FP-03 | Garden end frames beside the window | 2.30 | wall | 1.52 |
-| FP-12 | Dosing machine, rear floor foot, four M8 | 2.50 | floor 160 | 3.97 |
-| FP-14 | Cleaning cupboard | 1.72 | wall | 1.45 |
+| FP-12 | Dosing machine, rear floor foot, four M8 | 2.50 | floor 160 | 5.30 |
 | FP-15 | Power bay, wall | 2.24 | wall | 1.43 |
 | FP-16 | Power bay, wall under the hatch | 2.24 | wall | 1.72 |
 | FP-18 | Control cabinet with home server | 2.83 | wall 160 | 1.65 |
 | FP-48 | Kitchen block, wall | 1.95 | wall | 1.33 |
-| FP-49 | Kitchen block, floor | 1.95 | floor | 1.94 |
 | FP-50 | Hob block and worktops, wall | 2.02 | wall | 1.36 |
 | FP-52 | Fridge | 1.41 | wall | 1.37 |
 | FP-53 | Food drawers | 1.56 | wall | 1.31 |
-| FP-59 | Load rings in the aisle for the road | 4.60 | floor 160 | 2.65 |
 | FP-66 | Bed ladder door side, four plates of two bolts | 2.40 | bed ladder | 1.90 |
 | FP-67 | Bed ladder sun side, four plates of two bolts | 2.40 | bed ladder | 1.90 |
 | FP-91 | Long garden tanks, wall side | 2.90 | wall, if it is one | 2.40 |
@@ -42,7 +39,7 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | FP-82 | Alarm panel by the entrance door | Controls | 2 | 0.18 | not in the cabinet: a person going out has to see it (network thread, 06:08 UTC). Weight and count ASSUMED, already in the 35 kg of the cabinet |
 | FP-91 | Long garden tanks, wall side | Plumbing | 2 | 2.90 | how their back edge is held down is not solved |
 | FP-96 | Bed door, post and hinges | Windows | 2 | 0.35 | plan 5 has the post at x -30 to 0, y 2,106 to 2,146; the bed wall's last points are at y 1,520 |
-| FP-97 | Feed tank T-501 in the rear sun-side corner | Garden, Plumbing | 4 | 0.59 | its stand and filter overlap other parts in the joined 3D model and wait for a redesign (DEC-076); weight full, ASSUMED |
+| FP-103 | Load rings behind the folded steps, crates | Layout | 2 | 3.10 | x 4,610 proposed (DEC-084), flush. 50 kg of crates, holders, plate and beam with two straps to the rear rings; load on a ring ASSUMED like that of the steps, straps unsized. Shell's yes is still to come |
 
 ## Plates that meet something
 
@@ -60,9 +57,9 @@ Under 20 mm to a hole is listed: there a plate loses up to a fifth of its value,
 | Long floor plate 2, x 2,480 to 3,841 | floor, 3,160.5/588.5 | plate ends 10 mm from the hole of the drain at 2440/660 |
 | Long floor plate 2, x 2,480 to 3,841 | floor, 3,160.5/588.5 | plate ends 16 mm from the hole of the drain at 2440/480 |
 | Long floor plate 2, x 2,480 to 3,841 | floor, 3,160.5/588.5 | plate lies 71 mm in the hole of the drain at 3800/400 |
+| Bar of the rinse bag, over the garden window | sun, 2,950/2,350 | plate ends 5 mm from the hole of the garden window |
+| Rail B over the garden, one plate with the rack's upper bolt | sun, 3,170/2,365 | plate ends 5 mm from the hole of the garden window |
 | Control cabinet with home server | sun, 1,297/2,125 and 1,297/2,350 | its own plates meet: one longer plate |
-| Load rings in the aisle for the road | floor, 2,455/880 | plate meets that of: Long floor plate 1, x 1,430 to 2,400 |
-| Load rings in the aisle for the road | floor, 2,455/880 | plate meets that of: Long floor plate 2, x 2,480 to 3,841 |
 
 ## Above the battery
 
@@ -83,18 +80,18 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-02 | Garden trays, two front feet, two bolts each | Garden | floor | 2,114, 2,254, 3,194, 3,334 | 780 | 0 | 4 | 1.12 | shared 1 and 2 | set | rack.py, pulled up, a bolt open |
 | FP-03 | Garden end frames beside the window | Garden | sun | 1,585, 3,595 | 0 | 1,000, 1,950 | 4 | 2.30 | wall, 1.52 | drawn | about 1.4 on the frame, up to 2.3 on the bolt from prying; places agreed by Garden (gate3/garden-safe-food 0a40e609) |
 | FP-04 | Vine gutter | Garden | sun | 1,700, 2,300, 2,880, 3,480 | 0 | 705 | 4 | 0.16 | wall, 1.39 | drawn | rack.py |
-| FP-06 | High shelves | Garden | sun | 3,667, 4,596 | 0 | 1,400, 1,780 | 4 | 0.97 | wall, 1.62 | set | rack report: up and outward together; plan 5 has one tier, box z 1,300 to 1,850, so this load is on the careful side |
+| FP-06 | High shelves | Garden | sun | 3,667, 4,190 | 0 | 1,400, 1,780 | 4 | 0.97 | wall, 1.62 | set | rack report: up and outward together; plan 5 has one tier, box z 1,300 to 1,850, so this load is on the careful side. Its rear end stands at x 4,190; the old point at 4,596 met the feed tank's strip (DEC-083) |
 | FP-07 | Low shelves, wall | Garden | door | 2,679, 3,266 | 2,146 | 500, 1,200 | 4 | 0.87 | wall, 1.37 | set | rack.py, each nut. One end may go to the power bay's panel |
 | FP-08 | Low shelves, front feet | Garden | floor | 2,632, 3,200 | 1,560 | 0 | 2 | 0.87 | floor, 2.22 | set | taken as the wall nuts; no sum of its own |
 | FP-09 | Garden glass front, front post | Interior | floor | 1,581 | 825 | 0 | 1 | 2.70 | shared 1 | drawn | Interior (gate2/plan-2-check b43a5f58): 2.5 kN up at one bolt with 1.3 down at the other, 2.7 at one if its neighbour is gone; the whole foot pulls up 1.2 |
 | FP-10 | Garden glass front, front post head | Interior | ceiling | 1,541, 1,621 | 825 | 2,440 | 2 | 0.46 | roof, 0.65 | set | garden-front.md, sideways |
 | FP-11 | Garden glass front, middle foot that unbolts | Interior | floor | 2,600 | 825 | 0 | 1 | 0.71 | shared 2 | set | garden-front.md, one bolt gone |
-| FP-12 | Dosing machine, rear floor foot, four M8 | Garden | floor | 4,570 | 640 | 0 | 1 | 2.50 | floor 160, 3.97 | drawn | bolts at x 4,560 and 4,620, y 616 and 664 (gate3/garden-safe-food 6a13fd25). **Not shown to hold: the leg stands 47 mm off the plate's middle.** Needs a diagonal tube between the legs on the road and a corner joint of three pins, neither drawn. The bolts' middle is x 4,590, the leg x 4,617, the plate's middle 4,570 |
+| FP-12 | Dosing machine, rear floor foot, four M8 | Garden | floor | 4,570 | 640 | 0 | 1 | 2.50 | floor 160, 5.30 | drawn | bolts at x 4,560 and 4,620, y 616 and 664 (gate3/garden-safe-food 6a13fd25). **Not shown to hold: the leg stands 47 mm off the plate's middle.** Needs a diagonal tube between the legs on the road and a corner joint of three pins, neither drawn. The bolts' middle is x 4,590, the leg x 4,617, the plate's middle 4,570 |
 | FP-13 | Dosing machine, two wall shoes | Garden | sun | 3,776, 4,552 | 0 | 238, 488 | 4 | 3.00 | wall 200, 3.09 | set | two bolts of 1.5 to a plate, x 3,711 and 3,841, 4,487 and 4,617, machine turned round. Counted again by Garden (gate3/garden-safe-food 6a13fd25); the push along the wall counts only up to 30 mm off the skin |
-| FP-14 | Cleaning cupboard | Interior | sun | 1,275, 1,475 | 0 | 300, 1,750 | 4 | 1.72 | wall, 1.45 | set | 16 kg and 40 of contents (Interior, 05:54 UTC); plan 5: x 1,215 to 1,560, 849 deep. Plan 5 counts 25 kg of contents |
+| FP-14 | Cleaning cupboard | Interior | sun | 1,335, 1,535 | 0 | 300, 1,750 | 4 | 1.75 | wall, 1.80 | set | 16 kg and 40 of contents (Interior, 05:54 UTC); plan 5: x 1,215 to 1,560, 849 deep. On the road 36 kg of contents, label 40 (DEC-084). Moved 60 to the rear, clear of the bath ladder's plate (DEC-083) |
 | FP-15 | Power bay, wall | Electrical | door | 3,145, 3,290 | 2,146 | 1,400, 2,360 | 4 | 2.24 | wall, 1.43 | set | 85 + 25 + 8 breaker panel (whether it hangs here is ASSUMED) + 12 frame + 48 wiring + 12 contactors and fuses + 10 for the two Master LV boxes of DEC-055, unless they are in the 12. Clear of its own hatch only at the rear end |
 | FP-16 | Power bay, wall under the hatch | Electrical | door | 2,264, 2,606, 2,955 | 2,146 | 1,355 | 3 | 2.24 | wall, 1.72 | set | the same body |
-| FP-17 | Power bay, feet of its frame | Electrical | floor | 2,205, 3,351 | 1,640 | 0 | 2 | 2.24 | floor, 2.42 | set | the weight list has a frame of 12 kg with four posts to the floor and ties to wall and roof, not designed; the two rear posts would stand on the wheel cover or at the wall and are left out |
+| FP-17 | Power bay, feet of its frame | Electrical | floor | 2,205, 3,351 | 1,640 | 0 | 2 | 2.24 | floor, 2.29 | set | the weight list has a frame of 12 kg with four posts to the floor and ties to wall and roof, not designed; the two rear posts would stand on the wheel cover or at the wall and are left out |
 | FP-18 | Control cabinet with home server | Controls | sun | 1,297, 1,455 | 0 | 2,125, 2,350 | 4 | 2.83 | wall 160, 1.65 | set | box of plan 5 over the cleaning cupboard, x 1,215 to 1,560, y 0 to 600, z 1,995 to 2,440. Controls and network have to say yes: it is high, needs the folding step, and must be ventilated |
 | FP-19 | Two boxes for alarm batteries and barriers | Electrical | open | ? | ? | ? | 8 | 0.17 | wall, if it is one, 2.40 | open | must stand where battery gas does not come; weight ASSUMED for both |
 | FP-20 | Climate unit at the door side of the rear wall | Climate | rear | 4,676 | 1,487, 2,016 | 2,070, 2,230 | 4 | 0.43 | wall, 1.56 | set | box x 4,476 to 4,676, y 1,387 to 2,116, z 1,998 to 2,290 (coordinator, 06:38 UTC); 10.8 kg by its sheet, points set here inside the box |
@@ -107,7 +104,7 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-29 | Long garden tanks, front rings | Plumbing | floor | 1,700, 1,900 | 775 | 0 | 2 | 2.90 | shared 1 | set | one of two straps lost (gate3/garden-safe-food 6a13fd25), Plumbing has to say yes |
 | FP-30 | Water treatment vessels | Plumbing | floor | 3,414 | 355, 680 | 0 | 2 | 2.93 | shared 2 | set | Garden's places, Plumbing has to say yes |
 | FP-31 | Water treatment vessels, back | Plumbing | sun | 3,310, 3,550 | 0 | 370 | 2 | 2.93 | wall 200, 3.05 | drawn | the same; two plates of 200 x 200 instead of three points |
-| FP-32 | Water heater under the stairs | Plumbing | floor | 160, 625 | 1,750, 2,080 | 0 | 4 | 0.70 | floor, 1.89 | set | 10.4 kg and its water, rounded up, ASSUMED |
+| FP-32 | Water heater under the stairs | Plumbing | floor | 160, 625 | 1,750, 2,080 | 0 | 4 | 0.70 | floor, 1.89 | set | 10.4 kg and its water, rounded up, ASSUMED. The plate at 160/1,750 is cut beside the heater's drain hole at 67/1,690 (DEC-083) |
 | FP-34 | Toilet | Plumbing | floor | 140, 460 | 1,070, 1,390 | 0 | 4 | 1.50 | floor, 3.27 | set | a person who sways, ASSUMED |
 | FP-35 | Grab bar in the shower | Interior | sun | 80, 360 | 0 | 950 | 2 | 1.67 | wall 160, 2.00 | set | 1,112 N with 1.5, level |
 | FP-36 | Level grab bar under the bath window | Anchors | sun | 880, 1,080 | 0 | 680 | 2 | 1.35 | wall, 1.38 | drawn | 0.9 kN with 1.5. Ladder page e84be5b1: clear of the ladder's upper bar; whether a hand reaches it over the sill is assumed, to be tried |
@@ -117,19 +114,19 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-41 | Side wall 1 beside the dosing machine | Garden | sun | 3,621 | 0 | 800, 1,180 | 2 | 0.17 | wall, 1.44 | set | Garden's place, plan 4 draws the wall at x 3,623 to 3,653. Bolts sealed, gas-tight to 1,250 mm; weight ASSUMED |
 | FP-42 | Bath wall | Interior | floor | 1,195 | 250, 780 | 0 | 2 | 0.90 | floor, 2.34 | set | the grab bar on it, 0.9 at its lower and upper hold; basin 14 kg hangs on it too |
 | FP-43 | Bath wall, head | Interior | ceiling | 1,195 | 250, 780 | 2,440 | 2 | 0.90 | roof, 1.05 | set | as its foot. The wall is 2,100 high, two square tubes of 25 mm go on to the ceiling |
-| FP-44 | Stair wall | Interior | floor | 100, 1,100 | 1,623 | 0 | 2 | 0.90 | floor, 2.28 | set | somebody leans on it |
+| FP-44 | Stair wall | Interior | floor | 100, 1,100 | 1,623 | 0 | 2 | 0.90 | floor, 2.28 | set | somebody leans on it. The plate at x 100 is cut beside the heater's drain hole (DEC-083) |
 | FP-45 | Stairs with drawers | Interior | floor | 810, 940 | 1,720, 2,070 | 0 | 4 | 1.30 | floor, 1.94 | set | 26 kg and 60 of contents, low steps full; the middle is a guess |
 | FP-46 | Stairs, top | Interior | front | ? | 1,720, 2,070 | 950 | 2 | 1.30 | wall, 2.40 | set | the same body, held at the step of the house |
 | FP-47 | Handrail at the stairs | Interior | door | 930, 550, 150 | 2,146 | 1,194, 1,544, 1,912 | 3 | 1.35 | wall, 2.40 | set | 0.9 kN with 1.5; x and z, 900 over the line of the steps. A second rail bolts through the stair wall |
 | FP-48 | Kitchen block, wall | Interior | door | 4,320, 4,590 | 2,146 | 300, 800 | 4 | 1.95 | wall, 1.33 | set | 62 kg and 40 of contents |
-| FP-49 | Kitchen block, floor | Interior | floor | 4,470, 4,610 | 1,650 | 0 | 2 | 1.95 | floor, 1.94 | set | the same body; the drain takes the place at the front corner |
+| FP-49 | Kitchen block, floor | Interior | floor | 4,470, 4,610 | 1,650 | 0 | 2 | 1.95 | floor, 2.07 | set | the same body; the drain takes the place at the front corner |
 | FP-50 | Hob block and worktops, wall | Interior | door | 3,955, 4,186 | 2,146 | 770 | 2 | 2.02 | wall, 1.36 | set | 17 + 16 and 50 of contents |
-| FP-51 | Hob block and worktops, floor | Interior | floor | 3,955, 4,180 | 1,650 | 0 | 2 | 2.02 | floor, 2.97 | set | the same body |
+| FP-51 | Hob block and worktops, floor | Interior | floor | 3,955, 4,180 | 1,650 | 0 | 2 | 2.02 | floor, 2.81 | set | the same body |
 | FP-52 | Fridge | Interior | door | 3,441, 3,816 | 2,146 | 300, 750 | 4 | 1.41 | wall, 1.37 | set | 18 kg and 15 of food; its own feet cannot hold it at 3 g |
 | FP-53 | Food drawers | Interior | door | 2,276, 2,408, 2,540 | 2,146 | 1,000, 1,210 | 6 | 1.56 | wall, 1.31 | set | 6 kg and 20 of tins, ASSUMED |
 | FP-54 | Extinguisher at the entrance | Fire | door | 2,045 | 2,146 | 800, 1,050 | 2 | 0.18 | wall, 1.52 | set | 3 kg, one of two holds left |
 | FP-55 | Extinguisher at the rear glass door | Layout | open | ? | ? | ? | 2 | 0.18 | wall, if it is one, 2.40 | open | fire asks: side away from the gas pipes, z 800 and 1,050, reachable from the threshold, not over the hob, not behind the open door. Only 126 mm of wall lie there between door hole and kitchen block |
-| FP-59 | Load rings in the aisle for the road | Layout | floor | 2,455, 4,510 | 880, 1,500 | 0 | 4 | 4.60 | floor 160, 2.65 | drawn | four rings of plan 5. 182 kg: 13 table and stools, ASSUMED, 110 ground panels, 12 rear and 12 front steps, 35 anchors and straps; the belongings ride in the truck. 2 g up and 1.5, two straps with one lost, so two rings carry all. That is 2.7 on a ring if the straps stand upright. Slanted along the house, equal pull in both legs, no friction, it is 4.6 with the load 220 mm high and 3.3 at 1,000 (ASSUMED). Straps and load height are not drawn |
+| FP-59 | Load rings in the aisle for the road, folded steps | Layout | floor | 2,440, 3,884 | 1,090, 1,420 | 0 | 4 | 3.90 | floor 160, 4.05 | drawn | new places by shell (DEC-083): 3.9 on a ring with one ring open and 100 kg on the straps, 4.05 allowed there by shell. Since DEC-084 only the steps, 60 kg, hang there with their stops, about 3.1, and the crates' straps come on the rear rings. Shell's yes to that is still to come. Rings lie flush, they stand in a way out |
 | FP-61 | Bed base | Interior | deck | -2,330, -1,405, -480 | 130, 1,520 | 1,149 | 6 | 1.06 | floor, 3.60 | set | 28 kg, mattress and bedding ASSUMED |
 | FP-62 | Clothes shelf | Interior | sun | -300, -100 | 0 | 1,300, 1,950 | 4 | 1.01 | wall, 1.80 | set | 15 kg and 30 of clothes. The plan's label allows 10 kg, so this is careful |
 | FP-63 | Clothes shelf, foot at its free end | Interior | deck | -310, -185 | 900 | 1,149 | 2 | 1.01 | floor, 1.87 | set | the same body; 950 across, so the wall alone is a long lever |
@@ -157,7 +154,13 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-94 | Long floor plate 2, x 2,480 to 3,841 | Garden, Shell | floor | 3,160.5 | 588.5 | 0 | 1 | 5.20 | long 2, 5.30 | drawn | rear post and dosing foot together. **The drain at x 3,800, y 400 goes through this plate:** Garden's drawing does not know it. It needs a hole or a notch, 11 mm of plate stay behind it; a shorter plate does not work, the dosing foot's bolts stand at x 3,741. Shell has to run it. **If the nearest bolts count and not the middles, seven groups on both plates pass even the 8.0 of an 8 mm plate, the worst 10.2** (Garden's own rule, all pulls nearer than 250 mm added): shell has to say. Blind bolts only, the battery is below |
 | FP-95 | Mixing fans under the ceiling | Climate | ceiling | 2,150, 2,850 | 1,175, 1,295 | 2,440 | 4 | 0.06 | roof, 0.85 | set | strip of plan 5, x 2,100 to 2,900, y 1,135 to 1,335; four fans, none chosen |
 | FP-96 | Bed door, post and hinges | Windows | open | ? | ? | ? | 2 | 0.35 | wall, if it is one, 2.40 | open | plan 5 has the post at x -30 to 0, y 2,106 to 2,146; the bed wall's last points are at y 1,520 |
-| FP-97 | Feed tank T-501 in the rear sun-side corner | Garden, Plumbing | open | ? | ? | ? | 4 | 0.59 | wall, if it is one, 2.40 | open | its stand and filter overlap other parts in the joined 3D model and wait for a redesign (DEC-076); weight full, ASSUMED |
+| FP-97 | Feed tank T-501, ledge on the sun wall | Garden, Shell | sun | 4,520 | 0 | 908 | 1 | 0.28 | tank ledge, 1.20 | drawn | DEC-083, four M6 at z 908, tank full although it rides empty |
+| FP-98 | Feed tank T-501, front rail on the rear wall | Garden, Shell | rear | 4,676 | 231 | 912 | 1 | 0.42 | tank rail, 1.20 | drawn | DEC-083, two M6 at z 887 and 937; 0.19 on the road, 0.42 parked with the tie gone |
+| FP-99 | Feed tank T-501, tie and first strap strip | Garden, Shell | sun | 4,437 | 0 | 1,185 | 1 | 0.30 | tank strip, 1.20 | drawn | DEC-083, one piece: tie x 4,427, z 1,225 and 1,275; straps x 4,445, z 1,020, 1,160, 1,350 |
+| FP-100 | Feed tank T-501, second strap strip | Garden, Shell | sun | 4,610 | 0 | 1,185 | 1 | 0.07 | tank strap, 1.20 | drawn | DEC-083, x 4,610, same heights |
+| FP-101 | Bar of the rinse bag, over the garden window | Interior, Shell | sun | 2,950 | 0 | 2,350 | 1 | 1.24 | rinse bar, 2.60 | drawn | DEC-083 and DEC-084: two M6 at x 2,900 and 3,000, z 2,345; 0.43 on the road, 1.24 in the trial with 100 kg. Only with the block of stronger foam x 2,850 to 3,300, z 2,300 to 2,440; bar at most 50 off the wall |
+| FP-102 | Rail B over the garden, one plate with the rack's upper bolt | Garden, Shell | sun | 3,170 | 0 | 2,365 | 1 | 1.40 | rail and rack, 2.50 | drawn | DEC-083: rail B x 3,129 and 3,209, z 2,394; rack x 3,145, z 2,335. With the same foam block. If the rack's bracket pries, 2.3 and 0.90 of the allowed: garden draws it so that it does not |
+| FP-103 | Load rings behind the folded steps, crates | Layout | floor | ? | ? | 0 | 2 | 3.10 | floor 160, 5.30 | open | x 4,610 proposed (DEC-084), flush. 50 kg of crates, holders, plate and beam with two straps to the rear rings; load on a ring ASSUMED like that of the steps, straps unsized. Shell's yes is still to come |
 
 ## Outside: no plate and no value yet
 

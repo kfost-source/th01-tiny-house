@@ -19,8 +19,8 @@ FP-04,Vine gutter,Garden,sun,2880,0,705,0.16,wall,120x120,5,2.4,drawn
 FP-04,Vine gutter,Garden,sun,3480,0,705,0.16,wall,120x120,5,2.4,drawn
 FP-06,High shelves,Garden,sun,3667,0,1400,0.97,wall,120x120,5,2.4,set
 FP-06,High shelves,Garden,sun,3667,0,1780,0.97,wall,120x120,5,2.4,set
-FP-06,High shelves,Garden,sun,4596,0,1400,0.97,wall,120x120,5,2.4,set
-FP-06,High shelves,Garden,sun,4596,0,1780,0.97,wall,120x120,5,2.4,set
+FP-06,High shelves,Garden,sun,4190,0,1400,0.97,wall,120x120,5,2.4,set
+FP-06,High shelves,Garden,sun,4190,0,1780,0.97,wall,120x120,5,2.4,set
 FP-07,"Low shelves, wall",Garden,door,2679,2146,500,0.87,wall,120x120,5,2.4,set
 FP-07,"Low shelves, wall",Garden,door,2679,2146,1200,0.87,wall,120x120,5,2.4,set
 FP-07,"Low shelves, wall",Garden,door,3266,2146,500,0.87,wall,120x120,5,2.4,set
@@ -36,10 +36,10 @@ FP-13,"Dosing machine, two wall shoes",Garden,sun,3776,0,238,3.0,wall 200,200x20
 FP-13,"Dosing machine, two wall shoes",Garden,sun,3776,0,488,3.0,wall 200,200x200,8,5.1,set
 FP-13,"Dosing machine, two wall shoes",Garden,sun,4552,0,238,3.0,wall 200,200x200,8,5.1,set
 FP-13,"Dosing machine, two wall shoes",Garden,sun,4552,0,488,3.0,wall 200,200x200,8,5.1,set
-FP-14,Cleaning cupboard,Interior,sun,1275,0,300,1.72,wall,120x120,5,2.4,set
-FP-14,Cleaning cupboard,Interior,sun,1275,0,1750,1.72,wall,120x120,5,2.4,set
-FP-14,Cleaning cupboard,Interior,sun,1475,0,300,1.72,wall,120x120,5,2.4,set
-FP-14,Cleaning cupboard,Interior,sun,1475,0,1750,1.72,wall,120x120,5,2.4,set
+FP-14,Cleaning cupboard,Interior,sun,1335,0,300,1.75,wall,120x120,5,2.4,set
+FP-14,Cleaning cupboard,Interior,sun,1335,0,1750,1.75,wall,120x120,5,2.4,set
+FP-14,Cleaning cupboard,Interior,sun,1535,0,300,1.75,wall,120x120,5,2.4,set
+FP-14,Cleaning cupboard,Interior,sun,1535,0,1750,1.75,wall,120x120,5,2.4,set
 FP-15,"Power bay, wall",Electrical,door,3145,2146,1400,2.24,wall,120x120,5,2.4,set
 FP-15,"Power bay, wall",Electrical,door,3145,2146,2360,2.24,wall,120x120,5,2.4,set
 FP-15,"Power bay, wall",Electrical,door,3290,2146,1400,2.24,wall,120x120,5,2.4,set
@@ -160,10 +160,10 @@ FP-54,Extinguisher at the entrance,Fire,door,2045,2146,800,0.18,wall,120x120,5,2
 FP-54,Extinguisher at the entrance,Fire,door,2045,2146,1050,0.18,wall,120x120,5,2.4,set
 FP-55,Extinguisher at the rear glass door,Layout,any,,,,0.18,"wall, if it is one",120x120,5,2.4,open
 FP-55,Extinguisher at the rear glass door,Layout,any,,,,0.18,"wall, if it is one",120x120,5,2.4,open
-FP-59,Load rings in the aisle for the road,Layout,floor,2455,880,0,4.6,floor 160,160x160,8,5.3,drawn
-FP-59,Load rings in the aisle for the road,Layout,floor,2455,1500,0,4.6,floor 160,160x160,8,5.3,drawn
-FP-59,Load rings in the aisle for the road,Layout,floor,4510,880,0,4.6,floor 160,160x160,8,5.3,drawn
-FP-59,Load rings in the aisle for the road,Layout,floor,4510,1500,0,4.6,floor 160,160x160,8,5.3,drawn
+FP-59,"Load rings in the aisle for the road, folded steps",Layout,floor,2440,1090,0,3.9,floor 160,160x160,8,5.3,drawn
+FP-59,"Load rings in the aisle for the road, folded steps",Layout,floor,2440,1420,0,3.9,floor 160,160x160,8,5.3,drawn
+FP-59,"Load rings in the aisle for the road, folded steps",Layout,floor,3884,1090,0,3.9,floor 160,160x160,8,5.3,drawn
+FP-59,"Load rings in the aisle for the road, folded steps",Layout,floor,3884,1420,0,3.9,floor 160,160x160,8,5.3,drawn
 FP-61,Bed base,Interior,deck,-2330,130,1149,1.06,floor,120x120,5,3.6,set
 FP-61,Bed base,Interior,deck,-2330,1520,1149,1.06,floor,120x120,5,3.6,set
 FP-61,Bed base,Interior,deck,-1405,130,1149,1.06,floor,120x120,5,3.6,set
@@ -244,7 +244,11 @@ FP-95,Mixing fans under the ceiling,Climate,ceiling,2850,1175,2440,0.06,roof,80x
 FP-95,Mixing fans under the ceiling,Climate,ceiling,2850,1295,2440,0.06,roof,80x80,4,1.3,set
 FP-96,"Bed door, post and hinges",Windows,any,,,,0.35,"wall, if it is one",120x120,5,2.4,open
 FP-96,"Bed door, post and hinges",Windows,any,,,,0.35,"wall, if it is one",120x120,5,2.4,open
-FP-97,Feed tank T-501 in the rear sun-side corner,"Garden, Plumbing",any,,,,0.59,"wall, if it is one",120x120,5,2.4,open
-FP-97,Feed tank T-501 in the rear sun-side corner,"Garden, Plumbing",any,,,,0.59,"wall, if it is one",120x120,5,2.4,open
-FP-97,Feed tank T-501 in the rear sun-side corner,"Garden, Plumbing",any,,,,0.59,"wall, if it is one",120x120,5,2.4,open
-FP-97,Feed tank T-501 in the rear sun-side corner,"Garden, Plumbing",any,,,,0.59,"wall, if it is one",120x120,5,2.4,open
+FP-97,"Feed tank T-501, ledge on the sun wall","Garden, Shell",sun,4520,0,908,0.28,tank ledge,220x75,3,1.2,drawn
+FP-98,"Feed tank T-501, front rail on the rear wall","Garden, Shell",rear,4676,231,912,0.42,tank rail,100x100,4,1.2,drawn
+FP-99,"Feed tank T-501, tie and first strap strip","Garden, Shell",sun,4437,0,1185,0.3,tank strip,80x370,3,1.2,drawn
+FP-100,"Feed tank T-501, second strap strip","Garden, Shell",sun,4610,0,1185,0.07,tank strap,40x370,3,1.2,drawn
+FP-101,"Bar of the rinse bag, over the garden window","Interior, Shell",sun,2950,0,2350,1.24,rinse bar,180x90,4,2.6,drawn
+FP-102,"Rail B over the garden, one plate with the rack's upper bolt","Garden, Shell",sun,3170,0,2365,1.4,rail and rack,130x120,5,2.5,drawn
+FP-103,"Load rings behind the folded steps, crates",Layout,floor,,,,3.1,floor 160,160x160,8,5.3,open
+FP-103,"Load rings behind the folded steps, crates",Layout,floor,,,,3.1,floor 160,160x160,8,5.3,open
