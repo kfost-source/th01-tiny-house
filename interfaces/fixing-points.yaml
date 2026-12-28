@@ -40,8 +40,8 @@ holes:       # finished holes, same plan; kitchen drain by plumbing.md. [wall, a
   - [door, 1040, 1946, 0, 2050, front door]
   - [rear, 700, 1460, 0, 1930, rear glass door]
   - [door, 2246, 3046, 1450, 2350, hatch of the power bay]
-  - [sun, 860, 1010, 2200, 2350, exchanger outlet]
-  - [door, 120, 340, 2355, 2410, bed air intake]
+  - [sun, 50, 190, 1980, 2250, exchanger outlet]
+  - [door, 90, 310, 2215, 2395, bed air intake]
   - [door, 360, 860, 2075, 2295, hood air flap]
   - [rear, 1520, 1600, 250, 330, pipes to the rear unit]
   - [floor, 250, 360, 1170, 1280, toilet drain]
@@ -118,7 +118,7 @@ items:
   - {n: "Shelf over the rear window", by: Interior, wall: any, place: gone, why: "not in plan 4, the garden unit hangs there"}
   - {n: "Table", by: Interior, wall: any, place: gone, why: "loose on its own legs, no plate (table-place.md)"}
   - {n: "Two stools", by: Interior, wall: any, place: gone, why: "no plate; on the road in the strapped load in the aisle"}
-  - {n: "Load rings in the aisle for the road, folded steps", by: Layout, wall: floor, plate: floor 160, x: [2440, 3884], y: [1090, 1420], kn: 3.9, place: drawn, why: "new places by shell (DEC-083): 3.9 on a ring with one ring open and 100 kg on the straps, 4.05 allowed there by shell. Since DEC-084 only the steps, 60 kg, hang there with their stops, about 3.1, and the crates' straps come on the rear rings. Shell's yes to that is still to come. Rings lie flush, they stand in a way out"}
+  - {n: "Load rings in the aisle for the road, folded steps", by: Layout, wall: floor, plate: floor 160, x: [2440, 3884], y: [1090, 1420], kn: 4.0, place: drawn, why: "new places by shell (DEC-083, section 4b): steps 60 kg with their stop bars and the crates' straps 2.40 upward on the hardest ring, the rest up to 4.0 is for tightening, 4.05 allowed. **Each strap tightened by hand to 0.7 kN at most.** Rings lie flush, they stand in a way out"}
   - {n: "Escape ladders when stowed", by: Anchors, wall: any, kg: 54, place: gone, why: "they ride in the truck, 53.6 kg"}
   - {n: "Bed base", by: Interior, wall: deck, x: [-2330, -1405, -480], y: [130, 1520], kg: 60, at: [-1405, 825, 1300], place: set, why: "28 kg, mattress and bedding ASSUMED"}
   - {n: "Clothes shelf", by: Interior, body: clothes, wall: sun, x: [-300, -100], z: [1300, 1950], kg: 45, at: [-200, 475, 1600], place: set, why: "15 kg and 30 of clothes. The plan's label allows 10 kg, so this is careful"}
@@ -163,7 +163,7 @@ items:
   - {n: "Feed tank T-501, second strap strip", by: "Garden, Shell", wall: sun, plate: tank strap, x: [4610], z: [1185], kn: .07, place: drawn, why: "DEC-083, x 4,610, same heights"}
   - {n: "Bar of the rinse bag, over the garden window", by: "Interior, Shell", wall: sun, plate: rinse bar, x: [2950], z: [2350], kn: 1.24, place: drawn, why: "DEC-083 and DEC-084: two M6 at x 2,900 and 3,000, z 2,345; 0.43 on the road, 1.24 in the trial with 100 kg. Only with the block of stronger foam x 2,850 to 3,300, z 2,300 to 2,440; bar at most 50 off the wall"}
   - {n: "Rail B over the garden, one plate with the rack's upper bolt", by: "Garden, Shell", wall: sun, plate: rail and rack, x: [3170], z: [2365], kn: 1.4, place: drawn, why: "DEC-083: rail B x 3,129 and 3,209, z 2,394; rack x 3,145, z 2,335. With the same foam block. If the rack's bracket pries, 2.3 and 0.90 of the allowed: garden draws it so that it does not"}
-  - {n: "Load rings behind the folded steps, crates", by: Layout, wall: floor, plate: floor 160, count: 2, kn: 3.1, place: open, why: "x 4,610 proposed (DEC-084), flush. 50 kg of crates, holders, plate and beam with two straps to the rear rings; load on a ring ASSUMED like that of the steps, straps unsized. Shell's yes is still to come"}
+  - {n: "Load rings behind the folded steps, crates", by: Layout, wall: floor, plate: floor 160, x: [4550], y: [1090, 1420], kn: 2.5, place: drawn, why: "rings at x 4,575, 25 off the middle of their plates (DEC-083, section 4b), flush: 50 kg of crates, holders, plate and beam give 0.98 upward, 1.5 are left for tightening, 0.7 a strap at most. A stop against sliding and the cross strap's points are still to be drawn"}
 outside:     # shell's plates are for the inside; nobody has a value for the outer skin
   - ["Two outdoor climate units, one over the other", "Shell, Climate", "on two uprights at the rear wall, six wall bolts with plates and bushes behind the skin (shell-rear-units.md, house draft 12). The house travels with them only after the shaker test PT-55; pull test PT-56"]
   - ["Two battery gas pipes, never joined: clamps every 0.5 m, folding joint at the roof edge, a catch for the folded top", "Gas, Pack, Build", "sun-side rear corner, x 4,960 and 5,095, to 1.5 m over the roof panels. Raised, one pipe: 57 N and 43 Nm in a 22 m/s gust, 241 N and 180 Nm at 45 (floor-battery-duct.md). Road shake not counted"]

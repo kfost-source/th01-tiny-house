@@ -11,18 +11,28 @@
 - **Unproven:** a real server computer, its real time to stop, phones, people using 18 to 22 boxes in the evening, a heavy house weighed without its hitch.
 - **Files:** `software/server/`, `software/network/gate.py`, `sim/server/`, `reports/gate-5/home-server.md`, `may-we.md`. **Next:** join the control program's round 8 (new alarm texts), then one more long run; people try the pages.
 
+## Ten branches joined, shared numbers revision 31 (2026-12-28)
+
+- **In:** shell's open points (DEC-083), climate's leak page and flush air slots (DEC-088), garden, stops for the folded steps (DEC-084), plumbing's second round (DEC-080), wiring's contact at 75% (DEC-082), home server (DEC-086), food check, household list, owner's pages. **All of it is on paper, nobody sleeps aboard or tows yet.**
+- **Weight: 5,739 kg in the middle, 69 over 5,670; the likely weights add up to 5,650, 20 under.** 9 of 10 draws lie between 5,477 and 6,006; 33% under the limit, 14% through the departure check. 11.8 kg came in, most of it for the folded steps' stops and shell's plates ([line by line](gate-1/gooseneck-weight.md)). **Hitch 1,167 kg at 5,670, 11 less,** because the crates ride behind the folded steps; about 70 kg stand in the last metre at the rear wall, 134 allowed. Truck 1,945 kg, 97 to spare. CALCULATED from mostly ASSUMED weights.
+- **Failure table: 148 rows, 81 can alone hurt somebody or stop something needed; 11 of them only stop the tap water.** New: ice at the fresh-air outlet (FM-C39), which can fall on somebody or hold a window shut in deep frost, and the second way of the heater's drain (FM-W53). 74 protections, 48 without a part. SYS-006 stays unmet.
+- **75 real tests:** PT-75 is new, windows and ladders beside that outlet after three nights at -20 °C. Until it has passed neither window on that wall counts as a sure way out in frost (SAF-40).
+- **Household power renewed:** relays draw 74 W, so outside power is needed on 187 to 272 days a year without a garden (SIMULATED), where 129 to 203 stood. The food runs still use the older list.
+- **Unmet and open:** a stop for the crates in the aisle, so crates stay at home (SAF-08); who opens the steps' pins while two people hold 55 kg, so no flight is taken off until a trial; a place for the front handrail's posts and the foot panels; axle hangers.
+- **Next:** control program's round 8, heat alarm at 28 °C (DEC-090), hangers, the dosing machine's mount (DEC-089), food on the new list, the crates' stop.
+- **Next free numbers:** DEC-091 (085 and 087 are free again; 081 controls, 089 dosing mount, 090 heat alarm are given out), HZ-77, SAF-52, P-79, FM-P36, FM-C40, FM-W54, FM-K28, PT-76.
+- Still to be copied to Kurt's computer.
+
 ## Nine branches joined, shared numbers revision 30 (2026-12-28)
 
-- **In:** small places of floor plan 5 (DEC-084), legal page, 75 real tests brought up to date, plumbing (DEC-080), wiring (DEC-082), the leak at the rear wall (DEC-088), connection sheets, the garden tank's second stand (DEC-079), owner's guides. Each has its section below. **All of it is on paper, nobody sleeps aboard or tows yet.**
+- **In:** small places of floor plan 5 (DEC-084), legal page, 74 real tests brought up to date, plumbing (DEC-080), wiring (DEC-082), the leak at the rear wall (DEC-088), connection sheets, the garden tank's second stand (DEC-079), owner's guides. Each has its section below. **All of it is on paper, nobody sleeps aboard or tows yet.**
 - **Weight: 5,727 kg in the middle, 57 over 5,670; the likely weights add up to 5,638, 32 under.** 9 of 10 draws lie between 5,465 and 5,993; 36% under the limit, 16% through the departure check. Table and stools ride in the truck, which pays for everything that came in ([line by line](gate-1/gooseneck-weight.md)). Hitch 1,178 kg at 5,670. Truck 1,945 kg, 97 to spare, its rear axle about 4,050 lb of our 4,100. CALCULATED from mostly ASSUMED weights.
 - **Two disagreements settled at the stricter value:** on the road at most 4 L stay in the drinking tank, 3 in the front and 2 in the rear dirty tank (SAF-05, SAF-48); drains leave 7.7, 4.7 and 2.6 today, so it is unmet. With cooling lost and any room at 28 °C or more everybody leaves at once (SAF-21), because 30 °C comes about 15 minutes later. The control program still has the older values in both.
-- **Failure table: 148 rows, 81 can alone hurt somebody or stop something needed; 11 of them only stop the tap water.** Newest: the garden tank's top-up valve and high float (FM-W51, W52); a stuck flap in the heater's drain counts as able to hurt alone (W48). **74 protections, 48 without a part.** SYS-006 stays unmet.
+- **Failure table: 146 rows, 80 can alone hurt somebody or stop something needed; 11 of them only stop the tap water.** Newest: the garden tank's top-up valve and high float (FM-W51, W52); a stuck flap in the heater's drain counts as able to hurt alone (W48). **74 protections, 48 without a part.** SYS-006 stays unmet.
 - **Alarm tests after a move take almost 4 hours:** nineteen devices, of which the test program knows sixteen. The strict rule stays, every device before the first night. A shorter round with one shared listening time stands in SAF-45 with nine conditions, out of force until they are drawn, programmed and judged by a fire engineer.
 - **Read by a fresh separate reader:** weights added up again and right; 19 findings, all worked in or named. The worst: an owner's yearly test that would have opened boxes with live wires (P-76, now an electrician's work); 40% battery left only 25 to 75 minutes where the rule allowed 2 hours (SAF-22, now "at once"); three different figures for one gas leak side by side; the acid can 0.32 m from a floor battery (SAF-39). These mends are read by their author only.
 - **Unmet and open:** battery gas ends 1.33 m from the rear tank's roof vent; dosing machine partly over the floor batteries (SAF-39); axle hangers wait for their redesign, so no axle is hung.
-- **Next:** shell's plates (DEC-083), hangers, network, control program, plumbing's second round, the dosing machine's mount (DEC-089).
-- **Next free numbers:** DEC-090 (085 and 087 are free again; 083 shell, 086 network, 089 dosing mount are given out), HZ-77, SAF-52, P-79, FM-P36, FM-C39, FM-W53, FM-K28, PT-75.
-- Still to be copied to Kurt's computer.
+- **Merged** as pull request 123. The newer state stands in the section above.
 
 ## Connection sheets, brought up to main (2026-12-28)
 

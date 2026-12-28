@@ -3,7 +3,7 @@
 
 2026-12-28. **FIRST LIST, on paper only. Plates are glued in while the panels are made, so nothing on this list can be added later.** Loads CALCULATED by hand sums or taken from the owners' pages; plates from the shell thread, CALCULATED, not reviewed, never pulled. Places from their owners or set here, **checked one by one against floor plan 5. What later decisions withdrew or moved is corrected; the full check against house draft 12 is still to come.**
 
-**85 things, 253 points, about 82 kg of plates. 9 things have no place at all, 13 ask more than their plate may carry, 20 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
+**85 things, 253 points, about 82 kg of plates. 8 things have no place at all, 13 ask more than their plate may carry, 20 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
 
 x runs from the inside of the front wall to the rear, y from the sun wall to the door wall, z up from the house floor, mm. Load: kN on one point, 1.5 counted in, one neighbour open. Allowed: shell's table with a factor of 2 inside, less near a hole, and less near another plate by how hard that one is pulled.
 
@@ -39,7 +39,6 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | FP-82 | Alarm panel by the entrance door | Controls | 2 | 0.18 | not in the cabinet: a person going out has to see it (network thread, 06:08 UTC). Weight and count ASSUMED, already in the 35 kg of the cabinet |
 | FP-91 | Long garden tanks, wall side | Plumbing | 2 | 2.90 | how their back edge is held down is not solved |
 | FP-96 | Bed door, post and hinges | Windows | 2 | 0.35 | plan 5 has the post at x -30 to 0, y 2,106 to 2,146; the bed wall's last points are at y 1,520 |
-| FP-103 | Load rings behind the folded steps, crates | Layout | 2 | 3.10 | x 4,610 proposed (DEC-084), flush. 50 kg of crates, holders, plate and beam with two straps to the rear rings; load on a ring ASSUMED like that of the steps, straps unsized. Shell's yes is still to come |
 
 ## Plates that meet something
 
@@ -126,7 +125,7 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-53 | Food drawers | Interior | door | 2,276, 2,408, 2,540 | 2,146 | 1,000, 1,210 | 6 | 1.56 | wall, 1.31 | set | 6 kg and 20 of tins, ASSUMED |
 | FP-54 | Extinguisher at the entrance | Fire | door | 2,045 | 2,146 | 800, 1,050 | 2 | 0.18 | wall, 1.52 | set | 3 kg, one of two holds left |
 | FP-55 | Extinguisher at the rear glass door | Layout | open | ? | ? | ? | 2 | 0.18 | wall, if it is one, 2.40 | open | fire asks: side away from the gas pipes, z 800 and 1,050, reachable from the threshold, not over the hob, not behind the open door. Only 126 mm of wall lie there between door hole and kitchen block |
-| FP-59 | Load rings in the aisle for the road, folded steps | Layout | floor | 2,440, 3,884 | 1,090, 1,420 | 0 | 4 | 3.90 | floor 160, 4.05 | drawn | new places by shell (DEC-083): 3.9 on a ring with one ring open and 100 kg on the straps, 4.05 allowed there by shell. Since DEC-084 only the steps, 60 kg, hang there with their stops, about 3.1, and the crates' straps come on the rear rings. Shell's yes to that is still to come. Rings lie flush, they stand in a way out |
+| FP-59 | Load rings in the aisle for the road, folded steps | Layout | floor | 2,440, 3,884 | 1,090, 1,420 | 0 | 4 | 4.00 | floor 160, 4.05 | drawn | new places by shell (DEC-083, section 4b): steps 60 kg with their stop bars and the crates' straps 2.40 upward on the hardest ring, the rest up to 4.0 is for tightening, 4.05 allowed. **Each strap tightened by hand to 0.7 kN at most.** Rings lie flush, they stand in a way out |
 | FP-61 | Bed base | Interior | deck | -2,330, -1,405, -480 | 130, 1,520 | 1,149 | 6 | 1.06 | floor, 3.60 | set | 28 kg, mattress and bedding ASSUMED |
 | FP-62 | Clothes shelf | Interior | sun | -300, -100 | 0 | 1,300, 1,950 | 4 | 1.01 | wall, 1.80 | set | 15 kg and 30 of clothes. The plan's label allows 10 kg, so this is careful |
 | FP-63 | Clothes shelf, foot at its free end | Interior | deck | -310, -185 | 900 | 1,149 | 2 | 1.01 | floor, 1.87 | set | the same body; 950 across, so the wall alone is a long lever |
@@ -160,7 +159,7 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-100 | Feed tank T-501, second strap strip | Garden, Shell | sun | 4,610 | 0 | 1,185 | 1 | 0.07 | tank strap, 1.20 | drawn | DEC-083, x 4,610, same heights |
 | FP-101 | Bar of the rinse bag, over the garden window | Interior, Shell | sun | 2,950 | 0 | 2,350 | 1 | 1.24 | rinse bar, 2.60 | drawn | DEC-083 and DEC-084: two M6 at x 2,900 and 3,000, z 2,345; 0.43 on the road, 1.24 in the trial with 100 kg. Only with the block of stronger foam x 2,850 to 3,300, z 2,300 to 2,440; bar at most 50 off the wall |
 | FP-102 | Rail B over the garden, one plate with the rack's upper bolt | Garden, Shell | sun | 3,170 | 0 | 2,365 | 1 | 1.40 | rail and rack, 2.50 | drawn | DEC-083: rail B x 3,129 and 3,209, z 2,394; rack x 3,145, z 2,335. With the same foam block. If the rack's bracket pries, 2.3 and 0.90 of the allowed: garden draws it so that it does not |
-| FP-103 | Load rings behind the folded steps, crates | Layout | floor | ? | ? | 0 | 2 | 3.10 | floor 160, 5.30 | open | x 4,610 proposed (DEC-084), flush. 50 kg of crates, holders, plate and beam with two straps to the rear rings; load on a ring ASSUMED like that of the steps, straps unsized. Shell's yes is still to come |
+| FP-103 | Load rings behind the folded steps, crates | Layout | floor | 4,550 | 1,090, 1,420 | 0 | 2 | 2.50 | floor 160, 4.39 | drawn | rings at x 4,575, 25 off the middle of their plates (DEC-083, section 4b), flush: 50 kg of crates, holders, plate and beam give 0.98 upward, 1.5 are left for tightening, 0.7 a strap at most. A stop against sliding and the cross strap's points are still to be drawn |
 
 ## Outside: no plate and no value yet
 

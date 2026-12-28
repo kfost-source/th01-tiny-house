@@ -195,7 +195,7 @@ Weights ASSUMED unless marked.
 - Likely sum 5,639 would become about 5,642 kg, 28 under the limit. Shell's own 3.0 kg come on top. The shared numbers thread books it.
 - **Belongings booked stay as they are.** Named are 118.6 kg in the house (104.5 before) and 94.4 in the truck (110 before): its boxes are full long before the 120 kg.
 - Truck's rear axle: stays at about 4,050 lb with the booked 120 kg, 4,100 is our rule (CALCULATED, whole load on the axle).
-- **Hitch: about 9 to 11 kg less** (CALCULATED by hand, axles 5,610 behind the pin), because crates, plate and holders ride 0.7 to 1.4 m farther to the rear. The last metre at the rear wall then holds about 70 kg of loose load, 134 allowed. The shared numbers thread runs both again.
+- **Hitch: about 9 to 11 kg less** (CALCULATED by hand, axles 5,610 behind the pin), because crates, plate and holders ride 0.7 to 1.4 m farther to the rear. The last metre at the rear wall then holds about 70 kg of loose load, 134 allowed. **Run again on 2026-12-28 for shared numbers revision 31: 11 kg less on the hitch, 1,167 at 5,670 kg, and about 70 kg in that metre.**
 
 ## Who has to answer
 

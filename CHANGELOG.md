@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shared numbers, revision 31: ten branches joined, likely sum 5,650 kg of 5,670, middle 5,739, 69 over; hitch 1,167, 11 less; new block `energy_household`. Stops for the folded steps, shell's plates and two wall cuts are most of the 11.8 kg.
 - Failure table 148 rows, 81 can alone hurt or stop something: ice at the exchanger's outlet (FM-C39) and the heater drain's second way into the front tank (FM-W53) are new. New real test PT-75, windows beside that outlet after three nights at -20 °C; 75 tests in all.
 - Exchanger's outlet and intake as flush slots (`reports/gate-3/rear-wall-leak.md`, section 5, `sim/moisture/outlet_slots.py`): string 3.055 m, slots too small for 45 L/s, frost beside two windows counted, trial and rule for frost.
 - Home server (DEC-086, `reports/gate-5/home-server.md`, `reports/gate-5/may-we.md`): stops Home Assistant cleanly before the house rests it for a night on battery, 19 of 300 s in simulation; the forecast typed by people reaches the controllers; "May we sleep here tonight?" asks for the steps at both doors, refuses with the knob on Away, on a hot day and with last night's forecast; "May we tow today?" checks the least hitch weight of 2,360 lb. A forecast that the house proves wrong stays out until a new one is typed. Four separate readers, 42 findings mended.
