@@ -297,3 +297,4 @@ feed_runs,sensor,"feed pump P-501 runs. STILL TO BE ASKED OF THE WIRING",GDN,yes
 hot_stuck,said,"the relay that lets hot water flow is stuck",PWR,yes/no,,1,"counts as no"
 rinse,said,"a filling or rinse runs, for ten minutes at most",PNL,yes/no,,1,"counts as no"
 forecast_gust_age_s,sensor,"seconds since the home server last told its gust, by a counter that runs only with a new word. THE GATEWAY STILL HAS TO SEND IT",CLM PNL,s,,1,"the gust counts as untold"
+feed_leak,said,"the garden's feed tank seems split",WTR,yes/no,,1,"counts as no: its top-up goes on"

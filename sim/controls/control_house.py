@@ -293,9 +293,10 @@ class House:
         chain = not self.leak_relay and not road("water")
         by_hand = bool(self.hand.get("main_valve")) and in_time                                              # the hand position goes past the panel's contact, never past the floor relay
         soft = chain and (by_hand or pnl("water_ok", True))
-        want = o("WTR", "main_valve", False) and soft and A
+        lets = o("WTR", "taps", True)      # TAPS sits in a row with every other contact (lines 905, 906, 911), so no hand switch goes past the water lock
+        want = o("WTR", "main_valve", False) and lets and soft and A
         if f.get("valve") != "stuck open": self.valve = min(1, self.valve + dt / C["leak"]["valve_close_s"]) if want else max(0, self.valve - dt / C["leak"]["valve_close_s"])
-        pump = not self.spark and spark_ok and (f.get("relay_pump") == "stuck on" or (o("WTR", "pump", False) and soft and B))
+        pump = not self.spark and spark_ok and (f.get("relay_pump") == "stuck on" or (o("WTR", "pump", False) and lets and soft and B))
         fan1 = o("CLM", "fan1", 1.0) if A and not stop("f1") and not road("fan1") and not dead("fan1") and not self.ex_off else 0
         if self.t_out(now) < -30 and now % 3060 < 2820: fan1 = 0                                  # the heat exchanger of fan 1 defrosts for 47 of 51 minutes, climate study
         # the air exchanger has a sensor in each of its two air streams. If only one of them moves, both of its fans stop and fan 2 takes over, until a person resets it. A stop for smoke or gas beats the 60 s: stopped air must not look like missing air
