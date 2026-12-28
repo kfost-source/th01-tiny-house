@@ -183,7 +183,7 @@ def test_parts_list_buys_what_the_page_says():
     for n in ("AC-103", "AC-104"): assert f"{b[n]['gas_bar']}" in q[n] and "0.8" not in q[n].split("3.5 bar")[-1]
     assert {"ZS-102", "FS-102", "overflow of the rear tank"} <= set(q)
 def test_hot_water_waits_for_cold_water():
-    import plumbing_points as X; a, b = X.hot_without_cold(pair=False), X.hot_without_cold(False); assert X.hot_without_cold() == [] and a == ["PS-102 stuck on 'cold water there', no water ahead of XV-102"] and "none, lamp still dark" in b      # the one left with a single cold switch is cold water lost with that guard dead, PS-104 closes it (DEC-082): the two trips stand behind it, scald.py
+    import plumbing_points as X; a, b = X.hot_without_cold(pair=False), X.hot_without_cold(False); assert X.hot_without_cold() == [] and a == ["PS-102 stuck on 'cold water there', no water ahead of XV-102"] and "none, lamp still dark" in b      # the one left with a single cold switch is cold water lost with that guard dead, PS-104 closes it (wiring, 2026-12-28): the two trips stand behind it, scald.py
     assert X.lasts(.16, .8, .9) < .2 < X.lasts(.16, .3, 1.1)      # the first setting was empty before the lamp was lit
 def test_places_for_cad_agree_with_the_pipe_list():
     N, W = D["nodes"], D["places"]; B = W["water_bay"]
