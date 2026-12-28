@@ -6,7 +6,7 @@
 
 - **Six pipe holes hold with a glued sleeve each:** heater's drain (67/1,690, cut 50), both holes of the rear tank's overflow (cut 42), rooms unit's drain, frost drains, the tank's vent through the roof (4,376/104). Roof panel 4 may begin at y 160. The trailer's yes to 4,330/180 and 67/1,690 is still due. SIMULATED on cells of 100 mm, holes by hand.
 - **Outdoor units:** posts with walls of 3 mm stay under yield in the 45 m/s storm with one post open (199 of about 205 MPa). Stronger foam behind two wall bolts: about 0.8 of our limit, 1.02 before. **A small spot beside the stubs' welds reaches 114 MPa on the road, 105 is yield; the shaker test PT-55 judges it.**
-- **UNMET: the units' own feet.** Travelling with mounted units stays forbidden until one unit has passed a trial. Straps over the lid were tried on paper and left.
+- **UNMET: the units' own feet, on the road and in a storm while parked.** Travelling with mounted units stays forbidden until one unit has passed a trial, and nobody stays within 3 m of them once 15 m/s are forecast. Straps over the lid were tried on paper and left.
 - **Fixings:** plates for the garden's tank (CAD waits for garden's 3D check), the bar of the rinse bag, rail B with the rack, both with a block of stronger foam over the garden window. Cupboard FP-14 with 40 kg: bolts to x 1,335 and 1,535. Load rings FP-59 to x 2,440 and 3,884, y 1,090 and 1,420.
 - **UNMET: the folded steps on the road.** Their straps hold them down; stops for 1.2 kN lengthwise and 0.74 kN sideways are still to be drawn (interior).
 - **Weight: 3.0 kg in,** line by line in [the page](gate-3/shell-open-points.md); the garden floor's 26.9 kg are booked already.
