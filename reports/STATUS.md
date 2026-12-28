@@ -34,6 +34,16 @@
 - **Review:** one separate reader, 20 findings, worked in, corrections still to be read again; battery gas left out.
 - **Unproven:** everything here is on paper. 30 of 59 loads have a gap. The fixing points are still to be read against house draft 12. Left out: branches that were unmerged on 2026-12-28.
 
+## Household list renewed, off-grid days counted again (2026-12-28)
+
+- **Replaces the off-grid table of 25 December for quoting** (`reports/gate-2/household-power.md`, `electronics/household/`). SIMULATED from a list that is mostly ASSUMED.
+- **Without a garden, no hookup, 23.6 kWh, six roof panels:** outside power needed on 187 days a year in Denver, 272 Minneapolis, 252 Seattle, 250 Phoenix, 269 Atlanta (was 129, 197, 203, 174, 187). With the garden's pumps, dosing machine and fan 208 to 293.
+- **Why:** relays 74 W day and night where the table had 12, then the converters' draw at rest and a fuller list.
+- **4 kWh a day from outside:** 118, 165, 163, 86, 109 days still short. **Hookup:** 2,800 to 4,550 kWh a year from the post without a garden.
+- **Wins most without new panels:** relays at half their draw 21 to 40 days, shorter showers 15 to 31, converters that rest at 5 W 6 to 19. Eight ground boards 98 to 206, forbidden for now.
+- **Next:** food model runs once on the new list; wiring looks at relay coils and reads one converter at rest; shared numbers take the list.
+- Separate reader: twelve findings, worked in; mends read by the author only. Still to be copied to Kurt's computer.
+
 ## Ten failure rows for hot water, drains and the rear boxes (2026-12-28)
 
 - **Failure table then: 140 rows, 77 of them can alone hurt somebody or stop something needed; SYS-006 stays unmet** (`reports/gate-3/failure-analysis.md`). New: hot water that waits for cold (FM-W39 to W42), the rooms unit's drain flap (W43), the rear tank's overflow and vent (W44, W47), vessels without gas (W45), loose metal at the frost valves (W46).
@@ -1977,7 +1987,7 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **First count, kinder (27 kWh, water heated once a day, still forbidden):** without a garden, on six roof panels and 27 kWh, the house needs a hookup on 117 days a year in Denver, 175 Minneapolis, 183 Seattle, 117 Phoenix, 150 Atlanta. With eight ground boards that exist on paper only: 37, 103, 98, 0, 13. Moving with the season helps most, a bigger battery little.
 - **Still failing:** frost without outside power (no power after 42 h in the coldest week with snow), lost cooling in Phoenix (39 °C), 14 days of water (2.8 days in normal use), 72 hours without sun in most months, humidity on a plain weekday.
 - **Repairs shown in the model only:** room unit that runs from either battery half (33.0 to 27.4 °C in the heat wave), hood off in damp weather, plugging in at 50%.
-- **The off-grid table to quote (SIMULATED, replaces all earlier counts, `sim/twin/final_table.csv`):** the battery of DEC-055, 23.6 kWh in two halves with its temperature limits, six panels, no garden, water hot all day. Hookup on 129 / 197 / 203 / 174 / 187 days new (Denver, Minneapolis, Seattle, Phoenix, Atlanta), with five habits 117 / 189 / 194 / 127 / 166, worn 152 / 238 / 228 / 223 / 240. Nights with enough power under the rule in force 97 / 78 / 76 / 90 / 69; the draft rule would allow 152 / 99 / 118 / 122 / 87. **Nobody sleeps aboard until a fire engineer has judged the gas.** Phoenix is out June to September without battery cooling. Run with today's two climate units; the machine is still open.
+- **The off-grid table quoted until 2026-12-28, now replaced by `gate-2/household-power.md` (SIMULATED, `sim/twin/final_table.csv`):** the battery of DEC-055, 23.6 kWh in two halves with its temperature limits, six panels, no garden, water hot all day. Hookup on 129 / 197 / 203 / 174 / 187 days new (Denver, Minneapolis, Seattle, Phoenix, Atlanta), with five habits 117 / 189 / 194 / 127 / 166, worn 152 / 238 / 228 / 223 / 240. Nights with enough power under the rule in force 97 / 78 / 76 / 90 / 69; the draft rule would allow 152 / 99 / 118 / 122 / 87. **Nobody sleeps aboard until a fire engineer has judged the gas.** Phoenix is out June to September without battery cooling. Run with today's two climate units; the machine is still open.
 - **Corrected 05:25 UTC (SIMULATED):** lost cooling from 28 °C with bare glass: 30 °C after 16 to 23 minutes by day. Empty, plugged-in house in Minneapolis: under 5 °C on six nights in three years, with a false smoke alarm or without one, because the climate units stop under -25 °C.
 - **Files:** `reports/gate-5/digital-twin.md`, `sim/twin/`, `sim/twin/switch-rules.md`, `tests/test_twin.py`. `params/th01.yaml` stays as it was.
 - **Needs:** branch `gate1/dark-days` for the twin and `gate2/roof-only-power` for `offgrid.py` until they are on main (`sim/twin/README.md`). Without them, numba or the weather files, tests are skipped and prove nothing.

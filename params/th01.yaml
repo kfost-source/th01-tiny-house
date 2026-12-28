@@ -187,7 +187,7 @@ moisture:
 power:
   battery_nominal:  {value: 23.6, unit: kWh, min: 23.6, owner: electrical, label: SOURCED, basis: "two MG RS230 of 11.8 kWh, maker's data sheet, DEC-055; the owner asked for about 27 (DEC-052), the brief for 30"}
   battery_usable:   {value: 20.2, unit: kWh, owner: electrical, label: CALCULATED, basis: "23.6 x 0.95 x 0.90, new battery"}
-  climate_standby:  {value: 33, unit: W, owner: climate, label: ASSUMED, basis: "day and night: two climate units waiting 10, own gas sensors 3 and gas fans at both units 16, garden fan with its flap 4, reports/gate-3/drying-duct.md; 0.8 kWh/day; was 27. Outside energy_full and energy_winter for now: it comes in when the energy studies are run again"}
+  climate_standby:  {value: 33, unit: W, owner: climate, label: ASSUMED, basis: "day and night: two climate units waiting 10, own gas sensors 3 and gas fans at both units 16, garden fan with its flap 4, reports/gate-3/drying-duct.md; 35 with the gas fans' converters (18 instead of 16), taken in when food runs on energy_household; 0.8 kWh/day; was 27. Outside energy_full and energy_winter for now: it comes in when the energy studies are run again"}
   relays:           {value: 73, unit: W, owner: electrical, label: CALCULATED, basis: "relays and contactors held in off the grid, mean of a January day, part SOURCED and part ASSUMED, reports/gate-3/wiring-plans.md; 221 relays and contactors, start lock, drain stops, watches of both 24 V supplies, water and hob relays included (wiring-night-water.md); was 70, 66, 63, 49, and 12 in the yearly runs. Outside energy_full and energy_winter until those are run again: 1.5 kWh/day more"}
   solar_total:      {value: 6.02, unit: kW, owner: electrical, label: CALCULATED, basis: "six roof and eight ground panels of 430 W, DEC-006 and DEC-040"}
   solar_roof:       {value: 2.58, unit: kW, owner: electrical, label: CALCULATED, basis: "six roof panels of 430 W, DEC-040; PLAN"}
@@ -261,7 +261,24 @@ load_budget:
   travel_water:     {value: 27, unit: kg, owner: water, label: ASSUMED, basis: "garden tanks 25 L and 2 that stay in the drinking tank; channels are counted with the plants in small_items. Drinking tank and both waste tanks empty on the road, DEC-040"}
   cargo:            {value: 130, unit: kg, owner: chief, label: ASSUMED, basis: "270 for two, of which 120 rides in the truck on every move, DEC-040, and 20 without a name stay at home, DEC-065; the storage list names 118.6 since pots, books and plates moved in from the truck (DEC-084)"}
 
-energy_full:
+energy_household:                 # 2026-12-28, the present house line by line, at the machines. Relays and climate standby are INSIDE: do not add relays, climate_standby or the household lines of energy_full and energy_winter to these. Heating, cooling, drying, frost and garden lamps come on top
+  offgrid:          {value: 10.5, unit: kWh/day, owner: electrical, label: ASSUMED, basis: "living normally, without a garden; 11.1 from the battery; reports/gate-2/household-power.md, electronics/household/list.csv"}
+  saving:           {value: 9.3, unit: kWh/day, owner: electrical, label: ASSUMED, basis: "saving mode, without a garden; the same list"}
+  hookup:           {value: 12.9, unit: kWh/day, owner: electrical, label: ASSUMED, basis: "on a post, without a garden; the same list"}
+  offgrid_garden:   {value: 12.8, unit: kWh/day, owner: electrical, label: ASSUMED, basis: "with garden pumps, dosing machine and garden fan; 11.1 with the garden resting and people living normally"}
+  saving_garden:    {value: 9.9, unit: kWh/day, owner: electrical, label: ASSUMED, basis: "saving mode with the garden at a quarter"}
+  hookup_garden:    {value: 15.2, unit: kWh/day, owner: electrical, label: ASSUMED, basis: "on a post with the garden's machines"}
+  relays_hookup:    {value: 103, unit: W, owner: electrical, label: CALCULATED, basis: "relays and contactors held in by day on a post; off the grid 73.8 as mean of a January day"}
+  converter_rest:   {value: 15, unit: W, owner: electrical, label: ASSUMED, basis: "one 24 V converter at rest, there are two; still to be measured, another maker states 4"}
+  battery_box:      {value: 10.7, unit: W, owner: electrical, label: ASSUMED, basis: "one battery box with its cell boards, there are two: 8.7 SOURCED and 2 ASSUMED"}
+  home_server:      {value: 5.5, unit: W, owner: software, label: ASSUMED, basis: "4.5 to 7, computer still to be tried (DEC-086)"}
+  days_denver:      {value: 187, unit: day/year, owner: electrical, label: SIMULATED, basis: "days on which outside power is needed: no hookup, no garden, 23.6 kWh, six roof panels; 208 with the garden's machines; was 129"}
+  days_minneapolis: {value: 272, unit: day/year, owner: electrical, label: SIMULATED, basis: "the same; 289 with the garden's machines; was 197"}
+  days_seattle:     {value: 252, unit: day/year, owner: electrical, label: SIMULATED, basis: "the same; 265 with the garden's machines; was 203"}
+  days_phoenix:     {value: 250, unit: day/year, owner: electrical, label: SIMULATED, basis: "the same; 266 with the garden's machines; was 174"}
+  days_atlanta:     {value: 269, unit: day/year, owner: electrical, label: SIMULATED, basis: "the same; 293 with the garden's machines; was 187"}
+
+energy_full:                      # OLD: the household lines (automation, cooking, room_devices, fans, hot_water, pumps, fridge) are replaced by energy_household; they stay only until the moisture, crop and twin studies that are locked to them run again
   garden_lights:    {value: 10.1, unit: kWh/day, owner: crop, label: SIMULATED, basis: "OLD bumper-pull body, rerun for this house still to come. DEC-007 on floor plan B with the damper shut, average of five cities, sim/moisture/options.csv"}
   dehumidify:       {value: 6.1, unit: kWh/day, owner: climate, label: SIMULATED, basis: "OLD bumper-pull body, rerun for this house still to come. DEC-007 on floor plan B with the damper shut, average of five cities, sim/moisture/options.csv"}
   automation:       {value: 1.7, unit: kWh/day, owner: software, label: ASSUMED}
@@ -273,7 +290,7 @@ energy_full:
   hot_water:        {value: 2.2, unit: kWh/day, owner: water, label: CALCULATED, basis: "DEC-023, with the tank held at 60 C; 1.7 until the loop shower is used, 2.6 with freshly filled cold water"}
   pumps:            {value: 0.8, unit: kWh/day, owner: water, label: ASSUMED}
   fridge:           {value: 0.7, unit: kWh/day, owner: industrial_design, label: ASSUMED}
-energy_winter:                    # still the first estimate; the moisture report gives winter power by city
+energy_winter:                    # OLD, household lines replaced by energy_household as above; still the first estimate; the moisture report gives winter power by city
   garden_lights:    {value: 2.1, unit: kWh/day, owner: crop, label: ASSUMED}
   dehumidify:       {value: 0.5, unit: kWh/day, owner: climate, label: ASSUMED}
   automation:       {value: 1.2, unit: kWh/day, owner: software, label: ASSUMED}

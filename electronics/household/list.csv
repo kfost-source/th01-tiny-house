@@ -1,0 +1,29 @@
+line,garden,food_model_books_it,bus,half_A,warm,source,normal_kwh,saving_kwh,hookup_kwh,normal_battery_kwh,saving_battery_kwh,hookup_battery_kwh,where
+relays and contactors,False,False,coils,0.8,0.0,C,1.77,1.77,2.4,1.921,1.921,2.605,"electronics/power/wiring.yaml at 3beac442, coil by coil: 111 coils, 79 W by day, 78 by night, solar cut-offs open at dusk, mean 73.8 W; on a post 103 W by day. Coil figures S (Elesta 0.36 and 0.5 W, Gigavac 2 W), timers A"
+"alarms, gas, water and salt sensors, escape lights, radio",False,False,24 V bar,0.7,0.9,A,0.612,0.612,0.612,0.657,0.657,0.657,system.yaml: 8 + 8 + 6 + 3.5 W
+gas fans in the two trays,False,False,24 V,0.5,0.5,S,0.432,0.432,0.432,0.45,0.45,0.45,"drying-duct.md: 16 W at the fans, 18 with their converters, always on"
+leak sensors at the climate units,False,False,24 V,0.5,1.0,A,0.072,0.072,0.072,0.075,0.075,0.075,"gas-leak-fix.md, 3 W"
+bed door's magnet and its charger,False,False,24 V,0.5,1.0,A,0.072,0.072,0.072,0.075,0.075,0.075,"bed-smoke-door.md, 3 W at most"
+earth-leak sensors on the roof leads,False,False,24 V,0.5,0.5,A,0.072,0.072,0.072,0.075,0.075,0.075,"ground-panels, three at 1 W"
+"fresh-air exchanger, everyday step",False,False,120 V,1.0,0.5,A,0.384,0.384,0.384,0.412,0.412,0.412,"15 L/s, 16 W, SAF-14. Its fast step stands with the climate"
+second fresh-air fan,False,False,24 V,0.0,0.5,A,0.12,0.12,0.12,0.125,0.125,0.125,"wiring-night-water.md, 5 W day and night"
+"bed fan, mixing fans, transfer fan",False,False,24 V,0.0,1.0,A,0.19,0.19,0.19,0.198,0.198,0.198,"SYS-006: 5 + 8 + 6 W, about 10 h"
+hood and shower fan,False,False,120 V,0.0,0.3,A,0.046,0.03,0.09,0.049,0.032,0.097,"60 W for 0.7 h, 8 W for 0.5 h"
+climate units waiting,False,False,120 V,0.8,0.3,A,0.15,0.12,0.24,0.161,0.129,0.258,5 W each; the garden's unit only while inverter B is on
+six controllers with sensors and screen,False,False,24 V bar,0.7,1.0,A,0.432,0.432,0.432,0.464,0.464,0.464,"controls.md: 22 W, less the 4 W of coils now counted one by one"
+home server,False,False,24 V,1.0,1.0,A,0.132,0.115,0.132,0.137,0.12,0.137,"network study, DEC-086: 5.5 W (4.5 to 7), computer still to be tried; rests on dark battery nights"
+phone-network router,False,False,24 V,0.5,1.0,S,0.072,0.072,0.072,0.075,0.075,0.075,"3 W, maker's sheet"
+satellite dish,False,False,24 V,1.0,0.0,S,0.4,0.125,0.6,0.416,0.13,0.625,"25 W; 16, 5 and 24 h (A)"
+two battery boxes with their cell boards,False,False,48 V,0.5,0.0,S,0.514,0.514,0.514,0.524,0.524,0.524,wiring-last-points.md: 8.7 W each (S) and 2 W each (A); they hang outdoors
+"two 24 V converters, fixed part",False,False,48 V,0.5,0.0,A,0.72,0.72,0.72,0.735,0.735,0.735,"wiring-last-points.md: 15 W each, careful, still to be measured. Another maker's: 4 W (S)"
+inverters switched on,False,False,48 V,0.8,0.0,S,0.33,0.264,0.53,0.337,0.269,0.541,"11 W each; A all day, B about 3 h while cooking, 24 h on a post. Hours in which B runs for a climate unit or a warm tray are added hour by hour"
+solar controllers at rest,False,False,48 V,0.5,0.0,S,0.036,0.036,0.036,0.037,0.037,0.037,maker's tables: 10 and 20 mA
+tap valves held open,False,False,24 V,1.0,0.9,C,0.18,0.06,0.4,0.187,0.062,0.416,"main valve 10 W by day, 16 h, the others only while water is wanted (lines 905 to 908); on a hose the city valve too"
+"drinking pump, water lamp, flush pump",False,False,24 V,0.5,0.5,C,0.02,0.015,0.02,0.021,0.016,0.021,"57 W and 28 W for 0.2 h, 120 W for 0.02 h"
+hot water,False,False,120 V,1.0,0.5,C,1.6,1.6,2.1,1.719,1.719,2.256,"power-savings page: short showers, jacket on the tank, kept hot all day by the germ rule. Hot water itself is forbidden until its trial"
+cooking,False,False,120 V,0.0,0.7,A,0.9,0.5,1.2,0.967,0.537,1.289,"params 1.2; 0.9 with less oven, 0.7 with a pressure cooker, 0.5 is one hot meal"
+lights and room devices,False,False,24 V,0.8,1.0,A,0.8,0.5,1.0,0.833,0.521,1.041,params 1.0; daily-power page
+refrigerator,False,False,24 V,0.0,1.0,S,0.45,0.45,0.45,0.469,0.469,0.469,"small compressor model, daily-power page; one of 35 dBA still to be found"
+garden pumps,True,False,24 V,0.0,1.0,A,1.32,0.33,1.32,1.374,0.344,1.374,"system.yaml: 55 W day and night, a quarter of it in the saving mode"
+dosing machine,True,False,24 V,0.0,1.0,S,0.864,0.216,0.864,0.9,0.225,0.9,ICD-01: 36 W; a quarter of the time in the saving mode is A
+garden fan with its flap,True,False,24 V,0.0,1.0,S,0.096,0.072,0.096,0.1,0.075,0.1,garden-flap.md: 2.4 W at 60 L/s and 1.5 W for the flap
