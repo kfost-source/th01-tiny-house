@@ -23,6 +23,26 @@
 - **Next free numbers:** DEC-091 (085 and 087 are free again; 081 controls, 089 dosing mount, 090 heat alarm are given out), HZ-77, SAF-52, P-79, FM-P36, FM-C40, FM-W54, FM-K28, PT-76.
 - Still to be copied to Kurt's computer.
 
+## Food on the renewed household list (2026-12-28)
+
+- **Result, CALCULATED from ASSUMED yields and loads, mean of five cities, g a day:** hookup that carries the whole house **343** (part garden **202**) for about 8,200 (4,350) kWh a year. With only 12 / 4 / 0 kWh a day set aside for the garden: **202 / 160 / 0** for 5,300 / 3,560 / 2,490 kWh. **With six roof panels and no hookup there is practically no food from the garden.**
+- **Replaces** 343 / 205 / 32 and 316 / 198 / 32 of 25 December and the closing check's 282 / 173 / 12.
+- **Why:** the house itself takes 15.2 kWh a day on a post and 12.8 otherwise, garden pumps and dosing machine included; the food model had 7.9.
+- **Relays at 37 W less:** no more food where the post carries all, 350 kWh a year less; +13 g with 12 kWh set aside, +2 with 4 or none.
+- **Unmet:** Minneapolis holds the humidity band 92.7% of the hours, 95 asked; lamps at 80% mend it for about 18 g there.
+- **How sure:** losses are counted a little twice and rooms a little too cool for the drying, so A with 12 kWh may be 10 to 15 g better. A separate reader traced the list: it counts once. **Files:** `garden/new_household_food.py`, last section of `reports/gate-2/plan-5-food.md`, `reports/gate-1/food-choices.md`.
+- **Next:** shared numbers take the figures; real yields wait for the grow trial, the relays' and converters' draw for a measurement; the highest hourly draw on a 30 A post with the full garden is still to be checked.
+
+## Household list renewed, off-grid days counted again (2026-12-28)
+
+- **Replaces the off-grid table of 25 December for quoting** (`reports/gate-2/household-power.md`, `electronics/household/`). SIMULATED from a list that is mostly ASSUMED.
+- **Without a garden, no hookup, 23.6 kWh, six roof panels:** outside power needed on 187 days a year in Denver, 272 Minneapolis, 252 Seattle, 250 Phoenix, 269 Atlanta (was 129, 197, 203, 174, 187). With the garden's pumps, dosing machine and fan 208 to 293.
+- **Why:** relays 74 W day and night where the table had 12, then the converters' draw at rest and a fuller list.
+- **4 kWh a day from outside:** 118, 165, 163, 86, 109 days still short. **Hookup:** 2,800 to 4,550 kWh a year from the post without a garden.
+- **Wins most without new panels:** relays at half their draw 21 to 40 days, shorter showers 15 to 31, converters that rest at 5 W 6 to 19. Eight ground boards 98 to 206, forbidden for now.
+- **Next:** food model runs once on the new list; wiring looks at relay coils and reads one converter at rest; shared numbers take the list.
+- Separate reader: twelve findings, worked in; mends read by the author only. Still to be copied to Kurt's computer.
+
 ## Nine branches joined, shared numbers revision 30 (2026-12-28)
 
 - **In:** small places of floor plan 5 (DEC-084), legal page, 74 real tests brought up to date, plumbing (DEC-080), wiring (DEC-082), the leak at the rear wall (DEC-088), connection sheets, the garden tank's second stand (DEC-079), owner's guides. Each has its section below. **All of it is on paper, nobody sleeps aboard or tows yet.**
@@ -44,16 +64,6 @@
 - **Review:** one separate reader, 20 findings, worked in, corrections still to be read again; battery gas left out.
 - **Unproven:** everything here is on paper. 30 of 59 loads have a gap. The fixing points are still to be read against house draft 12. Left out: branches that were unmerged on 2026-12-28.
 
-## Household list renewed, off-grid days counted again (2026-12-28)
-
-- **Replaces the off-grid table of 25 December for quoting** (`reports/gate-2/household-power.md`, `electronics/household/`). SIMULATED from a list that is mostly ASSUMED.
-- **Without a garden, no hookup, 23.6 kWh, six roof panels:** outside power needed on 187 days a year in Denver, 272 Minneapolis, 252 Seattle, 250 Phoenix, 269 Atlanta (was 129, 197, 203, 174, 187). With the garden's pumps, dosing machine and fan 208 to 293.
-- **Why:** relays 74 W day and night where the table had 12, then the converters' draw at rest and a fuller list.
-- **4 kWh a day from outside:** 118, 165, 163, 86, 109 days still short. **Hookup:** 2,800 to 4,550 kWh a year from the post without a garden.
-- **Wins most without new panels:** relays at half their draw 21 to 40 days, shorter showers 15 to 31, converters that rest at 5 W 6 to 19. Eight ground boards 98 to 206, forbidden for now.
-- **Next:** food model runs once on the new list; wiring looks at relay coils and reads one converter at rest; shared numbers take the list.
-- Separate reader: twelve findings, worked in; mends read by the author only. Still to be copied to Kurt's computer.
-
 ## The dosing machine is held to floor and wall (2026-12-28)
 
 - **Found by the owner in the web demo:** the parked machine hung 175 mm over the floor. Its platform was a line in the weight list and never drawn; the clash check cannot see a part that touches nothing.
@@ -65,6 +75,7 @@
 - **Next:** the next whole-house drawing takes in `models/dosing_hold.py` and calls `dosing_hold.work` after `shell_points.work`; shell confirms wall plate (1.5 kN a screw) and feet (3.1 kN, 2.51 in the floor drawing); the web demo follows the drawing.
 - **Files:** `reports/gate-3/dosing-hold.md`, `cad/route/dosing_hold.yaml`, `sim/dosing-hold/`. DEC-089 is taken.
 - Still to be copied to the main folder on Kurt's computer.
+
 
 ## Ten failure rows for hot water, drains and the rear boxes (2026-12-28)
 
@@ -620,6 +631,10 @@
 - **CHECKED AGAIN 2026-12-28, against shared numbers revision 29: 343 / 205 stand if the hookup carries the house's own extra power too (340 / 203 with every change), about 1,150 / 960 kWh a year more. Out of the same limit food falls to at most about 282 / 173, and without extra power to at most about 12.** Cause: safety relays and climate standby, 94 W more day and night. Skylight box, trays, lamps at 28 V and the drying without its duct cost 5 g or less each. A separate reader read it; the household list under these sums is still the older house's and probably 2 to 4 kWh a day too small, so the inside figures are upper values. `garden/still_true.py`, last section of `reports/gate-2/plan-5-food.md`. **Next:** energy study with one renewed household list, then food once more; relays that draw less.
 - **Result, CALCULATED from ASSUMED yields:** g a day on a hookup / at most 4 kWh a day extra / without extra power: **343 / 205 / 32** (12 since the check above), if the hookup also gives the drying's extra power; **316 / 198 / 32** if it comes out of the same limit. Garden lamps full, drying from 53% all year. A separate dryer would give 357 / 205 / 34, none and lamps at 60% 277 / 196 / 32. So 66 of the 80 g come back. The older plan gave 412 / 208 / 31.
 - **Power from outside, mean, as counted then:** 5,040 / 2,400 / 980 kWh a year on top, 4,330 / 2,290 / 980 inside; now 6,190 / 3,360 / 1,630 and 4,720 / 2,840 / 1,630.
+
+- **OVERTAKEN on 2026-12-28 by "Food on the renewed household list" at the top of this page:** 343 / 202 if the post carries everything, 202 / 160 / 0 with 12 / 4 / 0 kWh a day set aside. The figures below use the older household.
+- **Result, CALCULATED from ASSUMED yields:** g a day on a hookup / at most 4 kWh a day extra / without extra power: **343 / 205 / 32**, if the hookup also gives the drying's extra power; **316 / 198 / 32** if it comes out of the same limit. Garden lamps full, drying from 53% all year. A separate dryer would give 357 / 205 / 34, none and lamps at 60% 277 / 196 / 32. So 66 of the 80 g come back. The older plan gave 412 / 208 / 31.
+- **Power from outside, mean:** 5,040 / 2,400 / 980 kWh a year on top, 4,330 / 2,290 / 980 inside.
 - **Fails:** Minneapolis holds the humidity band 92.5% of the hours at the light these plants get (95 asked); lamps at 80% mend it for 18 g. With 4 kWh a day Denver (93.5%) and Phoenix (91.5%) miss it on the dry side. Silent nights cost 3 to 5 g but leave Atlanta at 79% and Minneapolis at 87, lamps trimmed and at the light these plants get; the climate study's 78 and 87.5 are for even light all year.
 - **More shoots:** 0.4 m² bring +29 g a day on a hookup, for 14.7 kg of bought pea seed a year (1.2 kg a month aboard): 40 g of dry seed a day, more than the gain. Advice: stay at 0.5 m².
 - **Open:** water a real climate unit catches per kWh (if 1.3 L, 299 g inside the limit or 730 kWh a year more), yields, noise, SAF-25.

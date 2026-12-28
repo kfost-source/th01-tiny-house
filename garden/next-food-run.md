@@ -1,5 +1,7 @@
 # The food run for floor plan 5: done
 
+**NEWEST, 2026-12-28, on the renewed household list ([plan-5-food.md](../reports/gate-2/plan-5-food.md), last section): 343 / 202 g a day if the post carries the whole house; 202 / 160 / 0 with 12 / 4 / 0 kWh a day set aside for the garden. The run below is the one of 25 December.**
+
 2026-12-25. **Result: 343 g a day on a hookup, 205 with at most 4 kWh a day extra, at most about 12 with no extra power for the garden (checked again 2026-12-28; 32 before),** on 4.11 m² of growing area ([plan-5-food.md](../reports/gate-2/plan-5-food.md), CALCULATED from ASSUMED yields). The climate units and the fresh-air exchanger dry the garden together, and their power comes on top of the limit; inside the limit it is at most about 282, 173 and 12, because the house itself draws 94 W more now. 343 and 205 hold if the hookup carries that too.
 
 **The hand sum below said about 380 and was too high:**

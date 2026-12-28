@@ -37,15 +37,16 @@
 | **All together** | **$2,370** | **$3,760** |
 | **For a kilogram** | **$51** | **$30** |
 
-**The full garden's 343 g** are the newest count for [floor plan 5](../reports/gate-2/plan-5-food.md) (2026-12-25, CALCULATED from ASSUMED yields): 4.11 m² of growing area, of it leaves 1.29, shoots 0.50, vines 1.55 and root trays 0.77; six roof panels, no mushrooms, 15% of leaves, herbs and shoots lost, the garden's air dried by climate units and fresh-air exchanger together. With yields a third lower or 40% higher it is roughly 230 to 480 (scaled by hand from the older count).
+**The full garden's 343 g** are the count for [floor plan 5](../reports/gate-2/plan-5-food.md) (confirmed 2026-12-28 on the renewed household list, CALCULATED from ASSUMED yields): 4.11 m² of growing area, of it leaves 1.29, shoots 0.50, vines 1.55 and root trays 0.77; six roof panels, no mushrooms, 15% of leaves, herbs and shoots lost, the garden's air dried by climate units and fresh-air exchanger together. With yields a third lower or 40% higher it is roughly 230 to 480 (scaled by hand from the older count).
 
 | Power beyond the sun | Food, g a day |
 | --- | --- |
-| Hookup, up to 12 kWh a day extra, the drying on top | **343** |
-| Hookup, up to 4 kWh a day extra | **205** |
-| Hookup, no extra power for the garden | **32** |
+| Hookup carries the whole house, full garden | **343** |
+| The same, part of the garden | **202** |
+| Hookup, only 12 / 4 kWh a day set aside for the garden | **202 / 160** |
+| Hookup, none set aside for the garden | **0** |
 
-**With the drying inside the limit** it is 316, 198 and 32. The full garden buys about 4,060 kWh a year: house and garden together 5,040, less the 980 of the last row. **In that last row beds die after more than four dark days in a row.** For a house that is always off the grid, the twin's figures above count.
+House and full garden together take about 8,200 kWh a year from the post, about 4,850 of it for the garden (two models, a rough difference). The money above was counted with 4,060. **In the last row beds die after more than four dark days in a row.** For a house that is always off the grid, the twin's figures above count.
 
 - Minutes and supplies of the full garden were counted for 5.28 m². They stay as they are, so they are on the careful side.
 
