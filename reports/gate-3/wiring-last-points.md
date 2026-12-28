@@ -8,9 +8,10 @@
 2. **Converter and battery box at rest: 28 W on a careful count, 32 W is the most the night can bear.** 95% at bedtime stays the mark on paper. Two readings settle it before the first night on battery; over 32 W the mark becomes 97%.
 3. **Proof that the battery box is open: no way found without the maker's own contact.** So it becomes a buying condition: no battery box without two helper contacts on its main contactor. **Starting a battery half stays forbidden.**
 4. **Every device has a place.** The power bay is full; about 1.5 m of rail is left for more relays.
-5. **The tray cables are in the weight list** since revision 29. **This page adds 1.6 kg.**
+5. **The tray cables are in the weight list** since revision 29. **This page adds 1.9 kg.**
 6. **A second cold pressure switch, PS-104,** beside PS-102: one stuck switch opens no hot valve without cold and leaves the cold taps running by day. Asleep on battery, one stuck on "low" ends them after two minutes: canister.
 7. **One bar over both lockable switches at the rear wall:** the padlock goes on only with both off. Design on paper, a mock-up has to prove it.
+8. **The garden's 25 L tank gets a high float and a five-minute limit;** the high float shuts the whole house's water.
 
 ## 1. The 26 alarm wires
 
@@ -89,6 +90,24 @@ The lock lets a half start again only if it knows that the maker's contactor has
 
 **Twice a year:** pull one cold switch's plug, open a cold tap: it runs, hot rests. Then the other. Hot water stays forbidden (SAF-18).
 
+## 6. The garden's 25 L tank
+
+Asked by the garden: one float alone could send up to 165 L of drinking water outdoors in about 25 minutes.
+
+| Stop | What it does |
+| --- | --- |
+| Float LS501 | as before: ends each filling |
+| **Five minutes** (25 L take 3.7) | relay KFE ends the filling, stays out until a person resets, and the program calls (lines 928, 499). It counts only while the house valve has power too |
+| **High float LS502, two contacts** | opens both relays of the house's own water chain (lines 929, 904): pump, main valve and house valve shut, water heater and flush pump off, and the program says why (930). **So it also stops water through a valve XV-104 that sticks open.** What the pressure tank still holds, a few litres, can run out |
+| **Drain valves HV-106 and HV-107** | two end switches in a row on HV6: one of them open, no filling and no feed pump |
+
+- **SIMULATED: with both floats up, each single electrical fault leaves the water stopped,** apart from the high float itself stuck.
+- **Its height is the garden's to settle.** Asked for at 25.6 L, it lies under the overflow at 26: water from the drying coils, up to 36 L a day, would trip it in ordinary use. **Proposed: about 10 mm over the overflow's edge.** The coils' trickle leaves below it, a wide open valve stands about 22 mm over the edge (ASSUMED).
+- **The price:** an overfull garden tank shuts all taps until a person has looked. **A broken high float or its wire keeps them dry until repaired: canister.** A long shower during a filling can use up the five minutes: reset. On the road the high float can swing open: reset after parking, as the drain knobs ask anyway.
+- **Left:** a valve that sticks open together with a stuck high float; a jammed reset button or a stuck contact in line 928, which starts the five minutes anew each time, with both floats still behind it; a slow leak from the garden's tank, refilled in short pieces: the program calls after two fillings without a delivery.
+- Relay KFE holds 0.36 W on half A by night: 5 Wh of the 77 to spare.
+- Lamp UV-501 at its new place under the filter: line 440 stays. It and both switches hang under water parts, so tight against water (IP67).
+
 ## Weight
 
 | | kg, ASSUMED |
@@ -101,25 +120,29 @@ The lock lets a half start again only if it knows that the maker's contactor has
 | Bar with hinges (CALCULATED from its size, hinges ASSUMED) | +0.15 |
 | Three lights, one input clamp | +0.03 |
 | Cable of the hand-held button box | +0.1 |
+| Garden tank: high float, end switch on HV-107, cables, relay and timer | +0.3 |
+| Leak tape at the heater's drain funnel: counted by plumbing | 0.0 |
 | Tray cables 0.39, counted in revision 29 | 0.0 |
-| **Together** | **+1.6** |
+| **Together** | **+1.9** |
 
-Likely sum: 5,639 + 1.6 = **5,640.6 of 5,670 kg; the middle 5,727.6, 58 over.**
+Likely sum: 5,639 + 1.9 = **5,640.9 of 5,670 kg; the middle 5,727.9, 58 over.**
 
 ## For the others
 
 - **CAD:** draw the bar over both boxes; PS-104 beside PS-102; draw the bay by `bay.yaml`: plate, two leaves that tip forward, their straps; thermostat 2 to its new place; button box in the valve space.
-- **Plumbing:** a second switch PS-104 like PS-102 on the tee of AC-103; PS-101 with two change-over contacts; agree to the button box beside HV-102.
-- **Shared numbers:** 1.6 kg; failure rows for PS-102 and for the forgotten switch by section 5; [DEC-082](../../decisions/DEC-082.md); buying condition for the battery box; two readings before a night on battery.
-- **Control program:** once the readings are there, 95 or 97%; line 495 has turned round (IN_HOT_SHUT), 498 is new (IN_PUMP_LOW); call when IN_HOUSE_SHUT stays while water flows.
-- **Handbook:** yearly test of the twin wires, the two plugs twice a year, bar and own lock at the rear wall; the electrician does it.
+- **Plumbing** (has answered on `gate3/plumbing-draft13`: PS-104, button box and PS-101 placed; its new leak tape at the funnel under the heater's drains is in the chain of the leak tapes, and has a battery and buzzer of its own for the hours without power): a second switch PS-104 like PS-102 on the tee of AC-103; PS-101 with two change-over contacts; agree to the button box beside HV-102.
+- **Shared numbers:** 1.9 kg; failure rows for PS-102 and for the forgotten switch by section 5; [DEC-082](../../decisions/DEC-082.md); buying condition for the battery box; two readings before a night on battery.
+- **Control program:** once the readings are there, 95 or 97%; line 495 has turned round (IN_HOT_SHUT), 498, 499 and 930 are new (IN_PUMP_LOW, IN_FEED_OK, IN_GARDEN_LEVEL_OK); call when IN_HOUSE_SHUT stays while water flows.
+- **Garden:** height of float LS502 over the overflow, two contacts; end switch on HV-107; a message "garden drain open" while HV6 is open.
+- **Handbook:** lift each garden float twice a year; yearly test of the twin wires, the two plugs twice a year, bar and own lock at the rear wall; the electrician does it.
 - **Battery:** ask for the two contacts once makers may be asked.
 
 ## Checks
 
-- **A fresh separate reader (Claude)** found seven points: leaves that struck the water channel, buttons behind a fixed step, a sheet that asked for one helper contact where two are needed, and four texts that said more than was computed. All are mended; **a second reader took these mends and section 5.** It found seven more, mended here: feeds live inside the locked boxes, a bar hinged on the lids, the night case of a stuck switch, a stuck KZS that hides an open valve, leaves that struck the garden's doors, buttons over a hot coil, guided contacts taken for granted. **These last mends are read by their author only.** Its own sum of the night power agrees: nothing counted twice, 28.2 of 32 W.
+- **A fresh separate reader (Claude)** found seven points: leaves that struck the water channel, buttons behind a fixed step, a sheet that asked for one helper contact where two are needed, and four texts that said more than was computed. All are mended; **a second reader took these mends and section 5.** It found seven more, mended here: feeds live inside the locked boxes, a bar hinged on the lids, the night case of a stuck switch, a stuck KZS that hides an open valve, leaves that struck the garden's doors, buttons over a hot coil, guided contacts taken for granted. A third read section 6: six points, mended too. **The last mends of each round are read by their author only.** Its own sum of the night power agrees: nothing counted twice, 28.2 of 32 W.
 - Start lock as walked before, fingerprint 8d0f484bf57d36ea: the circuit is unchanged.
 - Whole suite, 2026-12-28 in the cloud: 3,238 passed, 9 skipped, 1 failed (`test_release_never_clears_the_read_only_mark_itself`; the cloud works as root, and root may write to read-only files).
+- After the garden's part (section 6): the wiring tests and the tests on power, decisions and pages again, 282 passed. 342 lines, 239 relays and contactors, 163.9 kg, 1,977 single faults.
 
 ## Still open, by danger
 

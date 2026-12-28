@@ -10,7 +10,8 @@
 - **Every device has a place** (`electronics/power/bay.yaml`); the power bay is full. The second outdoor thermostat moves under the raised front part.
 - **A second cold pressure switch, PS-104:** one stuck switch leaves the cold taps running by day and opens no hot valve without cold. Hot water stays forbidden.
 - **One bar over both lockable switches at the rear wall,** for work on units and trays (mock-up planned); inside the boxes the feeds stay live; a stuck KHW, KZS or PS-101 shows by lights.
-- **Weight +1.6 kg,** likely sum 5,640.6 of 5,670, middle 5,727.6. The tray cables stand in revision 29 already.
+- **The garden's 25 L tank** gets a five-minute limit and a high float that shuts the whole house's water.
+- **Weight +1.9 kg,** likely sum 5,640.9 of 5,670, middle 5,727.9. The tray cables stand in revision 29 already.
 - Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
