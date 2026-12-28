@@ -199,7 +199,7 @@ def test_food_safety_plan_agrees_with_itself():
 def test_floor_under_the_garden():
     sys.path.insert(0, str(ROOT / "garden")); import floor_points as F, dosing_base as B; text = (ROOT / "reports/gate-3/floor-under-garden.md").read_text(encoding="utf-8"); edge, both, more = F.misses()
     assert not edge and not both and not more and "**5.5 kN** of 6.3" in text and f"{F.WITH} kg" in text and F.kg() < F.WITH
-    feet = [g for g in F.G if "dosing" in g[0]]; assert [g[2] for g in feet] == [[(x, y) for x in X for y in B.FOOT_Y] for X in B.FOOT_X] and feet[0][1] == pytest.approx(max(B.feet(k)[1] for k in list(B.CASES)[:3]), abs=.06)
+    feet = [g for g in F.G if "dosing" in g[0]]; assert [g[2] for g in feet] == [[(x, y) for x in X for y in B.FOOT_Y] for X in B.FOOT_X] and feet[0][1] == 3.1 > max(B.feet(k)[1] for k in list(B.CASES)[:3])          # DEC-089, sum of three screws; the older study had 2.51
     assert F.draw() == F.OUT.read_text(encoding="utf-8")
 
 

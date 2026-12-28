@@ -98,3 +98,10 @@ def test_rings_in_the_aisle_carry_steps_crates_and_stops():
     front, both, new = AR.lift()
     assert both + AR.STOP["rear"][0] + 2 * .7 < 4.05 and front + AR.STOP["front"][0] + .7 < 4.05 and new + .7 < 2.5          # kN, straps tightened to 0.7; 4.05 from fixing_points.py
     assert all(x1 <= 4636 for x0, x1, y0, y1 in AR.plates(AR.FAR)) and AR.shear()["glue"] < 1          # clear of the wall's inside angle
+
+
+def test_garden_wall_plates_clear_each_other_and_the_wheel_cover():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "sim/fixings"))
+    import garden_wall as GW
+    P = [GW.RACK, GW.TRAYS, *GW.SHOES]; apart = lambda a, b: max(a[0] - b[1], b[0] - a[1], a[2] - b[3], b[2] - a[3])
+    assert min(apart(a, b) for i, a in enumerate(P) for b in P[i + 1:]) >= 5 and all(p[2] >= GW.COVER[2] + 15 for p in GW.SHOES) and GW.RACK[3] <= GW.HOLE[2] - 10

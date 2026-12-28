@@ -11,7 +11,7 @@
 - **The garden's 25 L tank hangs on the walls;** its spreader in the floor is dropped, four plates in the walls take its place.
 - **The bar for the rinse bag, rail B with the garden rack, and the cupboard FP-14 with 40 kg have their fixings.** The first two need a block of stronger foam over the garden window; the cupboard's bolts move.
 - **Folded steps, crates and the air exchanger's two cuts are counted (section 4b).** The step's stops hold on the ring plates, two new rings fit at x 4,575, both cuts hold with a lower upper edge on the far wall. **Still open: what keeps the crates from sliding.**
-- **Weight: 4.0 kg in,** the steps' stops and the crates' rings in interior's list. The garden floor's 26.9 kg are booked already.
+- **Weight: 5.2 kg in,** the steps' stops and the crates' rings in interior's list. The garden floor's 26.9 kg are booked already.
 
 ## 1. Holes for pipes
 
@@ -93,14 +93,16 @@ All behind the **inner** skin, with threaded bushes flush with it, loads by hand
 | Garden tank, tie and first strap strip, one piece | sun | x 4,397 to 4,477, z 1,000 to 1,370, 3 thick | tie x 4,427, z 1,225 and 1,275; straps x 4,445, z 1,020, 1,160, 1,350 | 0.30 | 1.2 |
 | Garden tank, second strap strip | sun | x 4,590 to 4,630, z 1,000 to 1,370, 3 thick | x 4,610, same heights | 0.07 | 1.2 |
 | **Rinse bag's bar** | sun, over the garden window | x 2,860 to 3,040, z 2,305 to 2,395, 4 thick | two, x 2,900 and 3,000, z 2,345 | 0.40 full, 0.43 on the road, 1.24 in the trial with 100 kg | trial at 0.47 of the allowed, with the block below |
-| **Rail B and the rack's end frame, one plate** | sun | x 3,105 to 3,235, z 2,305 to 2,425, 5 thick | rail B x 3,129 and 3,209, z 2,394; **rack x 3,145, z 2,335** (2,370 before) | rack 1.4, rail 0.2 | 0.55 of the allowed; 0.90 if the rack's bolt pulls 2.3 by prying; with the block below |
+| **Rail B and the rack's end frame, one plate** | sun | **x 3,085** to 3,235, z 2,305 to 2,425, 5 thick | rail B x 3,129 and 3,209, z 2,394; **rack x 3,117, z 2,335,** straight through its upright | rack 1.4, rail 0.2 | 0.57 to 0.61 of the allowed, with the block below |
+| **Rack's lower bolt, vine gutter** | sun, under the window | **x 3,000 to 3,235, z 590 to 790, 5 thick** | rack x 3,117, z 690; gutter x 3,050, z 705 | 2.7 | 0.7 to 0.8, section 4c |
+| **Dosing machine's two shoes** | sun | **x 3,129 to 3,379 and 4,048 to 4,298, z 190 to 530, 5 thick** | four M8 each, x 3,227 and 3,281, 4,146 and 4,200, z 306 and 383 | 1.46, one of four open | 0.8, section 4c |
 
-- **Block of the stronger foam over the garden window's rear end: x 2,850 to 3,300, z 2,300 to 2,440, full depth.** Both plates sit in it. In plain foam rack and rail use 1.47 of the allowed at the hole's corner. `garden_floor.py "over the garden"`, 20 mm mesh, SIMULATED; for the mesh add about a tenth, which puts the prying case at its limit: **garden draws the rack's bracket so that it does not pry, with its bolt in the middle of its foot.**
+- **Block of the stronger foam over the garden window's rear end: x 2,850 to 3,300, z 2,300 to 2,440, full depth.** Both plates sit in it. In plain foam rack and rail use 1.47 of the allowed at the hole's corner. `garden_floor.py "over the garden"`, 20 mm mesh, SIMULATED; for the mesh add about a tenth, which puts the prying case at its limit: garden has since put the bolt straight through the upright, so it pulls 1.4 kN without prying.
 - **Garden tank:** the places are garden's newest (branch gate3/garden-tank-stand, 10 mm off the sun wall). **CAD draws tank and plates only once garden's 3D check of that stand has passed.**
 - The 1.2 comes from a plate of 80 x 80 x 4 (`sim/fixings/results.txt`); the thinner and longer ones here are taken as equal to it (ASSUMED), with loads a third of it or less.
 - **Garden tank's strap at x 4,445, z 1,160 and the tie's bolts at x 4,427** stand 65 apart or more. The plates end at x 4,630, before the inside angle (x 4,636). The outdoor units' plates are 1.3 m away.
 - **Rinse bag:** the bar may bear at most 50 off the wall, and its own wall plate stands at z 2,320 to 2,370. Yes to the two inserts 45 above the window's hole.
-- **Rail B:** its end plate covers z 2,364 to 2,424 and so the rack's old bolt. The rack's bolt goes down to z 2,335, its pull rises by 2%. Above z 2,400 the end plate stands on the inside angle: 2 mm of packing below it. Climate's condition stays: the strip above the garden's rear end is closed round the rail, and the slot at z 612 to 674 keeps 430 cm² free.
+- **Rail B:** its end plate covers z 2,364 to 2,424 and so the rack's old bolt. The rack's bolt goes down to z 2,335. Above z 2,400 the end plate stands on the inside angle: 2 mm of packing below it. Climate's condition stays: the strip above the garden's rear end is closed round the rail, and the slot at z 612 to 674 keeps 430 cm² free.
 - **Entrance cupboard FP-14 with 40 kg inside and 16 of its own: 1.72 kN, only 1.45 allowed at its old places,** because the bath ladder's plate lies 5 beside it (`fixing_points.py`). **Its bolts move to x 1,335 and 1,535, same heights: 1.75 kN of 1.80.** The list has counted 40 kg all along.
 - **Folded steps, 100 kg with everything on them. Rings: yes. Stops: drawn by interior, counted in section 4b.** The four load rings FP-59 move to **x 2,440 and 3,884, y 1,090 and 1,420,** plates as listed. There 4.05 kN are allowed; a ring gets 3.9 if one ring is open and all act as one stiff body, 1.5 with one strap lost. The new places also end the front ring's clash with floor plates 1 and 2. Rings lie flush, as they stand in the way out.
 - **The two straps run lengthwise and almost upright, so they hold the packet down and hardly stop it from sliding.** SAF-08 asks for **1.2 kN lengthwise and 0.74 kN sideways,** with 11 mm of room to the garden's foot and the refrigerator. **Interior has drawn two stop bars for that,** bolted into the rings' plates; section 4b counts them. With them the steps weigh 60 kg and the crates ride behind them. SAF-08 stays unmet there until the pull test.
@@ -140,6 +142,24 @@ Interior's page `reports/gate-2/plan-5-places.md` (gate2/plan-5-places 3a2c6977)
 - **How to build it:** corners rounded, 20 or more; a glass-fibre box 2 thick in each cut, glued to foam and both skins, so wet air stays out of the foam; its floor falls outward. The inner skin is cut only where a duct comes in, the outer only at the slot. The old holes (sun x 860 to 1,010, far x 120 to 340 at z 2,355) go.
 - **Weight:** two boxes 0.85, glue 0.2, foam out 0.3: +0.7 kg. Interior's 2.1 kg for the new rings and plates cover the plates' 1.1.
 
+## 4c. Garden rack's rear bolts and the dosing machine's mount
+
+Asked by garden (gate3/garden-tank-stand 5755752c, [its page](garden-draft12.md), section 6) and by the machine's holder (gate3/machine-hold a5ed6229, DEC-089). `sim/fixings/garden_wall.py`, SIMULATED with every neighbour pulling too. The wall's lower edge over the wheel cover (z 172, x under 4,153) counts as free.
+
+| Asked | Answer | Share of the allowed |
+| --- | --- | --- |
+| Rack, upper plate from x 3,085, bolt at x 3,117 | **Yes** | 0.57, 0.61 on 14 mm cells; garden has 0.66 on 10 |
+| Rack, new lower plate x 3,000 to 3,235, z 590 to 790 | **Yes, if the tray rail's plate below gives way** | 0.70 alone; 0.76 to 0.80 is the hardest place with the front shoe beside it |
+| Dosing machine's wall plates 250 x 370 x 5, 1.5 kN on one screw with one of four open | **Yes, cut to 340 high, z 190 to 530.** With 370 the lower edge ends at z 160, below the wall's own edge at 172 | 0.77 to 0.80, also on 13 mm cells |
+| Each foot 3.1 kN, sum of its screws | **Yes** | front 0.59 in the foam, rear 0.83 to 0.87 with plate 3 of 4 mm |
+| 2.6 kN on one floor screw | **Yes, and that is the limit** | front 0.61; rear 0.90 to 0.96 with 4 mm, **0.53 to 0.56 with 6: plate 3 goes back to 6 mm** |
+
+- **The limit is a plate's, so 2.4 kN a screw is withdrawn here.** Wall: 1.5 kN on one screw and 1.0 on two others at once, straight out. Floor: 2.6 on one screw, 3.1 on a foot.
+- **The tray rail (z 543) stands in the way:** its 120 plate would reach up to z 603, 13 into the rack's lower plate. **Its last plate becomes x 2,990 to 3,110, z 485 to 585, bolt at x 3,050.** Counted with 0.73 kN. The list still has plan 4's points at x 3,164 and 3,540, and the first of them would also lie in the dosing machine's front plate. Garden confirms the rail's new bolts.
+- 60 mm of plain foam stay between the rack's plate and the front shoe's; both pull in the runs.
+- `garden/floor_points.py` and `garden_floor.py` now hold 3.1 kN a foot; the drawing's rules still pass (6.0 kN with the front foot's neighbours, 6.8 at the glass front's rear post, 7.3 allowed).
+- Weight: rack's lower plate 0.63, upper 0.03, plate 3 0.5: +1.2 kg. The shoes' plates stand in DEC-089's 2.58 kg and lose 0.2.
+
 ## 5. Weight, line by line
 
 CALCULATED from sizes unless marked.
@@ -157,26 +177,28 @@ CALCULATED from sizes unless marked.
 | Shared plate for rail B and the rack, 0.21, in place of two single ones | 0 | hard points |
 | Rings FP-59 and cupboard FP-14 moved | 0 | |
 | Boxes in the exchanger's two cuts, less foam | +0.7 | hard points |
+| Rack's lower plate 0.63, upper plate 0.03, floor plate 3 of 6 mm 0.5 | +1.2 | hard points; garden floor |
 | Stops for the folded steps; two rings and plates for the crates | in interior's list | interior |
-| **All** | **+4.0** | |
+| **All** | **+5.2** | |
 
-**Garden floor plates: 26.9 kg as drawn with bushes and strip** against 25.4 in shell's older sum. Revision 28 booked the 26.9, so nothing is left to book. **The garden's and the bar's plates may already hide in the 42 kg for hard points (ASSUMED there):** shared numbers decides.
+**Garden floor plates before plate 3 went back to 6 mm: 26.9 kg as drawn with bushes and strip** against 25.4 in shell's older sum. Revision 28 booked the 26.9, so nothing is left to book. **The garden's and the bar's plates may already hide in the 42 kg for hard points (ASSUMED there):** shared numbers decides.
 
 ## 6. Lists
 
 - **CAD:** sleeves and holes of section 1 (as in its table, with the slot), plate 3 without the drain's hole, roof panel 4 from y 160; posts 20 x 3, plug with stud, pin, low nut; both foam blocks; half pad as drawn; plates of section 4 (the garden tank's four wait for garden's 3D check); FP-14 and FP-59 at their new places, FP-32 and FP-44 cut.
+- **CAD, from section 4c:** rack's two plates, tray rail's last plate, dosing machine's wall plates 250 x 340 with z 190 to 530, floor plate 3 of 6 mm.
 - **CAD and interior, from section 4b:** outlet cut x 50 to 190, z 1,980 to 2,250; intake cut x 90 to 310, z 2,215 to 2,395; strip of glass fibre beside the intake; new rings x 4,575, y 1,090 and 1,420, plates x 4,470 to 4,630; crates 5 forward.
 - **Climate:** your foot joint stays, the post brings a pinned stud; travel with mounted units only after the feet's trial.
 - **Plumbing:** holes 42 for pipes of 32; the front tank's two vents through one slot; heater's drain at x 67 in place of 65, cut 50.
-- **Garden:** four plates; rack's bolt at z 2,335 with a bracket that does not pry; rail B's packing.
+- **Garden:** four plates; rack's bolts at x 3,117, z 690 and 2,335; the tray rail's last plate (section 4c); rail B's packing.
 - **Interior:** bar's lever at most 50; a stop and a cross strap's points for the crates, straps tightened to 0.7 kN at most; cupboard's bolts at x 1,335 and 1,535.
 - **Trailer:** overflow's second hole at 4,330/180, cut 42, and the heater's hole at 67/1,690, cut 50.
-- **Fixing list (`interfaces/fixing-points.yaml`):** two new rings at x 4,575, y 1,090 and 1,420, plate floor 160 with its middle at x 4,550, 2.5 kN with tightening; FP-59 with 4.0 kN, tightening in it; the holes of exchanger outlet and bed air intake at section 4b's places; the plates of section 4 as new lines, FP-14 and FP-59 to their new places; FP-32 and FP-44 cut beside the heater's hole; FP-06's old point at x 4,596 goes, it meets the garden tank's strip and garden's rack page has that shelf end at x 4,190.
+- **Fixing list (`interfaces/fixing-points.yaml`):** FP-03's rear points x 3,595 become x 3,117, z 690 (2.7 kN) and x 3,117, z 2,335 (1.4 kN); the rail FP-01 loses x 3,164 and 3,540, garden names its new ones; dosing machine's wall shoes to section 4c's places; two new rings at x 4,575, y 1,090 and 1,420, plate floor 160 with its middle at x 4,550, 2.5 kN with tightening; FP-59 with 4.0 kN, tightening in it; the holes of exchanger outlet and bed air intake at section 4b's places; the plates of section 4 as new lines, FP-14 and FP-59 to their new places; FP-32 and FP-44 cut beside the heater's hole; FP-06's old point at x 4,596 goes, it meets the garden tank's strip and garden's rack page has that shelf end at x 4,190.
 - **Shared numbers:** the table of section 5; PT-56 with the foam block; a trial of one unit's feet beside PT-55, as a condition for travelling with mounted units. Open and unmet stay: SAF-08 until the pull tests, the welds' long life (PT-55), the units' feet.
 
 ## 7. Files
 
-`sim/deck-shell/floor_holes.py`, `air_cuts.py`, `sim/fixings/aisle_rings.py`, `sim/rear-units/small_parts.py`, `unit_arms.py`, `unit_posts.py`, `wall.py`, `sim/fixings/garden_floor.py`, results beside them, `tests/test_rear_units.py`. All runs were made in the cloud.
+`sim/deck-shell/floor_holes.py`, `air_cuts.py`, `sim/fixings/aisle_rings.py`, `garden_wall.py`, `sim/rear-units/small_parts.py`, `unit_arms.py`, `unit_posts.py`, `wall.py`, `sim/fixings/garden_floor.py`, results beside them, `tests/test_rear_units.py`. All runs were made in the cloud.
 
 ## 8. Readers
 
