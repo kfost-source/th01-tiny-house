@@ -53,7 +53,7 @@ The landing's holders end 65 beside the outdoor units, the plate itself perhaps 
 - **At the joint, at head height, calm air:** 0.4 m below it a one-minute leak gives 280% of the burnable limit, 10 kg an hour 164 (rough, too near for the formula). It can burn there.
 - **In calm air a one-minute leak at the units gives 63% of the burnable limit on the ground under the lower unit, 31 under the upper one, on average** (middle 1.4 times that, 89 and 44); with 10 kg an hour 32 and 16. Wind thins it: about 3% at 1 m/s if it mixes over half a metre by two (ASSUMED), with richer streaks in it. **In calm air the gas can also gather on the ground:** the whole charge in a layer of 0.1 m at a quarter of the limit reaches about 6.4 m from the house.
 - **Rule: at least 3 m around the outdoor units, landing and steps included, stay free of flame, smoking, grill and heater, at all times.** The figure is ASSUMED and unproven until PT-47; the pool above reaches farther. Engines stay 10 m from the house (SAF-23). **At a hiss or an alarm the 40 m of card 6 count.**
-- **At a gas alarm the way out is the front door, or a bed window.** Both leak trays reach over the rear doorway, 109 and 123, and leave 528 between them: whoever goes out there passes under one. This fits [card 6](../../handbook/cards/6-refrigerant-leak.md), and the rear door is outside the count of ways out anyway. **A sign on the glass door says it.**
+- **At a gas alarm the way out is the front door, or a bed window.** Both leak trays reach over the rear doorway, 109 and 123, and leave 528 between them: whoever goes out there passes under one. This fits [card 6](../../handbook/cards/6-refrigerant-leak.md), and the rear door is outside the count of ways out anyway. **A sign on the inside of the glass door, at eye height:** "GAS ALARM: USE THE FRONT DOOR. In bed: the bed window. Touch no switch. Front way blocked: leave here at once, upright, without stopping." **Outside, beside the door:** "Gas units here. No flame, no smoking within 10 ft (3 m). Gas alarm: go 130 ft (40 m) away."
 - **The wet steps stay unmet** (5,400 ohm of 24,000). That is work for trailer and wiring. Climate adds one thing: with a dead tray cable melt water can spill there, so that alarm also means "keep off the rear steps".
 - Only the test and a technician can say whether gas from an outdoor joint comes in through the open door.
 
@@ -102,6 +102,8 @@ Trials PT-47 (plywood copy) and PT-20 (finished house), before any gas valve is 
 5. What is left with every fan off? Our sums say it fails there.
 
 **If the valves outdoors become real:** the same test with 10 g let out in a minute, for the unit at rest.
+
+**The garden's new tank stand** (branch gate3/garden-tank-stand, 0f1714e8): **yes, provisional, on the conditions of [climate-draft12.md](climate-draft12.md), section 6.** The lid at 287 under the fan is better than 257: with every fan off about 215% of the burnable limit on it in place of 246, still far over. The top-up valve (x to 4,511, z to 1,725) stands 5 ahead of the fan's box, 36 to its sun side and 145 under it, the suction line 3 ahead and about 221 under it: both at the stream's edge, so they take little of its air (judged by eye, the air contact of that fan shows it). Kept free: everything under the box between lid and fans, x 4,516 to 4,676, y 80 to 660. The gas test reads at the valve too.
 
 ## 8. For the others
 
