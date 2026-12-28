@@ -16,7 +16,7 @@
 
 Measure: x from the front wall, y from the sun wall, z over the lower floor, mm.
 
-**Tried in the house's 3D model:** joined with plumbing's newest branch (c4c540ad): 1,891 parts of the house, 134 pieces of plumbing, 73 pieces of ours: **PASS, 0 overlaps; all eight ways for hands and parts free.** Plumbing's own check on the same state, without our tank: PASS, 0 overlaps. Both know house draft 12 only.
+**Tried in the house's 3D model:** joined with plumbing's newest branch (141af8cc): 1,891 parts of the house, 138 pieces of plumbing, 90 pieces of ours: **PASS, 0 overlaps; all eight ways for hands and parts free.** Plumbing's own check on the same state, without our tank: PASS, 0 overlaps. Both know house draft 12 only.
 
 ## 1. The 25 L tank
 
