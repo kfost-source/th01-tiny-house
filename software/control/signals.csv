@@ -172,7 +172,7 @@ resting,bus,WTR,PNL,list of zones,,10,no zone rests
 batt_wet_a,monitor,water in the case of battery half A,PNL PWR siren TRV,yes/no,,1,"counts as wet: siren, everybody out"
 batt_wet_b,monitor,water in the case of battery half B,PNL PWR siren TRV,yes/no,,1,"counts as wet: siren, everybody out"
 airflow_bed,sensor,behind the bed fan,CLM,yes/no,,1,counts as no air: wakes people
-water_drained,copy,contact of the drain valve,CLM,yes/no,,10,counts as not drained
+water_drained,copy,contact of the drain valve,CLM WTR,yes/no,,10,counts as not drained
 test_days,panel,days since the last monthly test,CLM,days,0..999,3600,counts as due
 gone,bus,PNL,CLM PWR,yes/no,,1,counts as somebody at home
 t_cold,bus,CLM,PWR,degC,-60..60,10,counts as cold
@@ -281,7 +281,12 @@ boots_GDN,said,"how often this controller has started within the last hour",PNL,
 boots_TRV,said,"how often this controller has started within the last hour",PNL,count,,1,"counts as none; a silent controller is named by itself"
 boots_PNL,said,"how often this controller has started within the last hour",PNL,count,,1,"counts as none; a silent controller is named by itself"
 house_shut,sensor,"house valve stands shut (line 494)",WTR,yes/no,,1,"warning; nothing else changes. Says no while the valve belongs shut: taps off, use the canister"
-hot_open,sensor,"hot water may flow (line 495)",WTR,yes/no,,1,"warning. Says yes at rest: water heater off"
+hot_shut,sensor,"the relay that lets hot water flow has opened all its contacts (line 495)",WTR,yes/no,,1,"warning. Says no at rest: water heater off"
+pump_low,sensor,"PS-101: no pressure on the pump side (line 498)",WTR,yes/no,,1,"warning. Says no in a drained house: water heater off"
+feed_ok,sensor,"garden top-up allowed (line 499)",WTR,yes/no,,1,"warning. Says no: call, the filling is locked by wire"
+garden_level_ok,sensor,"garden tank under its high mark (line 930)",WTR,yes/no,,1,"warning. Says no: call, all taps rest by wire"
+garden_drain_shut,sensor,"drain valves HV-106 and HV-107 stand shut. STILL TO BE ASKED OF THE WIRING",WTR,yes/no,,1,"warning"
+garden_drain,said,"the garden's 25 L tank is being drained by hand",GDN,yes/no,,1,"counts as no"
 cold_there,sensor,"pressure switch PS-102, cold water is there (line 496)",WTR,yes/no,,1,"warning"
 filling,sensor,"relay for filling is in (line 497)",WTR,yes/no,,1,"warning. In for over 5 minutes: call"
 rinsing,sensor,"relay KR1, rinse or filling runs (line 924). STILL TO BE ASKED OF THE WIRING",WTR,yes/no,,1,"counts as no rinse: both contacts stay open"

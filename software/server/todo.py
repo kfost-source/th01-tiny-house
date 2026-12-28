@@ -73,13 +73,19 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("the START button of the hob", HINT, "Look whether something presses on it. Have it mended if it sticks.", None),
     ("the garden unit was asked for heat and stands", SOON, "Have the garden unit looked at. In frost sleep elsewhere.", COLD),
     ("outside power has failed in the night", SOON, "Look at the charge and at the heating. Leave the cable alone in the dark.", DARK),
+    ("garden tank, use the canister", SOON, "Use the canister. Look at the garden's 25 L tank and its top-up valve, then press the water reset.", WATER),
+    ("ran past five minutes", SOON, "Look at the floats of the garden's 25 L tank and into its pan, then press the water reset.", None),
+    ("garden drain open", SOON, "Shut the drain valve of the garden's 25 L tank once you are done.", None),
+    ("the program's wire for", SOON, "Have the wire mended.", None),
+    ("the pump's pressure switch says", SOON, "Have the pressure switch looked at, then press the water reset. Use no hot water.", None),
+    ("the house valve says shut while water runs", SOON, "Have the house valve's relay and end switch looked at.", WATER),
     ("the house valve of the water", SOON, "Use the canister and keep every tap shut. Have valve and wire looked at, then press the water reset and run each tap for a minute.", WATER),
     ("lets hot water flow is stuck", SOON, "Use no hot water. Have the relay looked at, then press the water reset.", WATER),
     ("the switch for cold water says", SOON, "Use the canister. Have the pressure switch and the house valve's end switch looked at, then press the water reset.", WATER),
     ("the relay for filling is stuck", SOON, "Have the relay looked at today. Switch the drinking pump's breaker off when the tank is nearly empty.", None),
     ("a rinse lasts longer", SOON, "Have the relay looked at. Hot water waits until then.", None),
     ("the water lock's wire", SOON, "Have the wire mended.", None),
-    ("feed tank was topped up again and again", SOON, "Look into the pan of the garden's feed tank. Dry there: press the seen button, then it is filled again.", None),
+    ("feed tank was topped up again and again", SOON, "Look into the pan of the garden's feed tank. Dry there: press the seen button, then the water reset, and it is filled again.", None),
     ("feed tank stays under 24 L", SOON, "Look at the top-up valve of the garden's feed tank and at its float.", None),
     ("feed pump says for over ten minutes", SOON, "Have the contact and the pump's relay looked at. Look into the pan of the garden's feed tank once a day.", None),
     ("the contact that says water is wanted says no", SOON, "Have the contact looked at. Drink from the sealed bottles until then.", WATER),
@@ -223,7 +229,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
 ELSE = (SOON, "Read the panel by the door.", None)
 
 
-OUTDOORS = re.compile(r"[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook under the tank|[Dd]rain (the|them)|dirty tank|plug and battery|Read another thermometer|Look once whether|waste and grey tanks|garden tank|into (its|the) pan|top-up valve|breaker|Refill the heater|weigh again")      # work on steps, tanks and luggage
+OUTDOORS = re.compile(r"garden's 25 L tank|[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook under the tank|[Dd]rain (the|them)|dirty tank|plug and battery|Read another thermometer|Look once whether|waste and grey tanks|garden tank|into (its|the) pan|top-up valve|breaker|Refill the heater|weigh again")      # work on steps, tanks and luggage
 
 ALL_OUT = re.compile(r"(?i)every(one|body) (leaves?|goes outside) now|water and leave now|ready, leave|get out\b|wake up and leave|(?-i:STRONG WIND|LEAVE NOW)")      # the panel's ALL_OUT and strong wind; a test holds them equal
 

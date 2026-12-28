@@ -103,7 +103,7 @@ def later_faults():
 
 def lock_faults():
     """Eighth round: the water lock (lines 494 to 497, 921 to 927) and the garden's feed tank."""
-    for k, v in (("house_valve", "stuck open"), ("wire_921", "broken"), ("relay_khw", "stuck in"), ("ps_102", "stuck on there"), ("relay_kfl", "stuck in"), ("relay_kr1", "stuck in"), ("feed_pump", "stuck on"), ("top_up", "stuck shut")): yield k, v, {k: v}
+    for k, v in (("house_valve", "stuck open"), ("wire_921", "broken"), ("relay_khw", "stuck in"), ("ps_102", "stuck on there"), ("relay_kfl", "stuck in"), ("relay_kr1", "stuck in"), ("feed_pump", "stuck on"), ("top_up", "stuck shut"), ("top_up", "stuck open"), ("ps_101", "stuck on pressure")): yield k, v, {k: v}
 
 
 def line_faults():
@@ -190,6 +190,7 @@ DEMANDS = {
     "tank leaks while shore water fills it": (5400, 5, ev(leak={"tank": 1.0}, shore_water=True), {}),
     "the dosing machine takes a batch": (2400, 5, ev(deliver=True), dict(hour=10.0)),
     "the garden's feed tank leaks": (9000, 5, ev(feed_leak=.3), dict(hour=10.0)),
+    "the garden's 25 L tank is drained by hand": (2400, 5, ev(garden_drain=True), dict(hour=10.0)),
     "the water system is filled by its button": (1500, 5, ev(btn={"fill": True}, byp_open=True), dict(hour=10.0)),
     "washing hands twelve times": (1500, 1, "hands", {}),
     "smoke alarm that comes and goes, two asleep": (6 * 3600, 30, "chatter", dict(hour=23.0)),

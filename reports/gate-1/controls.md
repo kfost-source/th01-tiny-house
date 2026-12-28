@@ -694,8 +694,13 @@ Open from this round:
 | Subject | What the program does now |
 |---|---|
 | House valve (line 494) | It belongs shut while nobody wants water, while the lamp is dark, and while the program holds the taps. Open for 20 s then: TAPS opens, main valve, house valve and pump rest, "use the canister". Where the lamp was dark meanwhile: **"no tap until the water reset, then run each tap for a minute"** |
-| Hot water relay (495) | In while nobody wants water: water heater off, call. "Use the cold taps only" stands there only while the cold taps may run |
-| Cold water switch (496) | "Cold water is there" and "house valve shut" while water flows for two minutes: one of them is wrong, taps shut |
+| Hot water relay (495) | IN_HOT_SHUT says that both hot contacts are open. Out while nobody wants water: a contact is stuck or a wire broken, water heater off, call. "Use the cold taps only" stands there only while the cold taps may run |
+| Cold water switch (496) | "Cold water is there" and "house valve shut" while water flows for two minutes and nobody wants it: taps shut |
+| House valve says shut while people draw water with the lamp lit | Called after 20 s: its relay or end switch is stuck. Water stays on, for the lamp still guards it |
+| Pressure at the pump (498) | "Pressure" for two minutes in a drained house: PS-101 is stuck, water heater off until the water reset |
+| Garden's filling (499) and high float (930) | "Ran past five minutes": call, locked by wire until the water reset. **"Garden tank, use the canister"**: all taps rest by wire, and the page names the tank |
+| Garden drain (HV-106, HV-107) | "Garden drain open": named, and the emptied tank is no split tank |
+| Three limits made stricter | 90% in both halves at bedtime and the wake-up at 80% on **every** night with shore power; nobody who needs help alone from 25 °C forecast; the hot water lamp after 60 minutes at 60 °C, dark again after two hours below 55 °C (N-48, N-46, M-48) |
 | Filling (497) | In for more than five minutes: call. With the tank's level unknown as well the pump rests |
 | "Water is wanted" says no although water has just run | Named itself, and it accuses no other part |
 | Rinse after a scald trip (RINA, RINB, lines 925 and 926) | The program counts 2 L through the by-pass, then 10 s without flow and with cool probes, then 1.5 L with button 2. Any doubt, a restart or a dead program keeps both contacts open: hot water stays off. **Hot water stays forbidden until the trial with a thermometer; SAF-18 is unmet** |
@@ -707,7 +712,7 @@ Open from this round:
 | Drinking tank that reads full from one moment to the next | Called: the level sensor is wrong |
 | Home server's rest at night | A leak, or carbon monoxide at 9 ppm, takes the word back, so that the message goes out |
 
-**The simulated house** now has the house valve with its end switch, the hot relay, filling and rinse with by-pass and probes, the feed tank with its pump and top-up, and one rule more (feed tank loses 20 L untold). It has no hot valves, no scald trips and no PS-101: **these runs say nothing about scalding.**
+**The simulated house** now has the house valve with its end switch, the hot relay, filling and rinse with by-pass and probes, the feed tank with its pump and top-up, and one rule more (feed tank loses 20 L untold). Its garden is filled at 6.7 L/min, with the five-minute lock and the high float. It has no hot valves and no scald trips, and its PS-101 only says "drained": **these runs say nothing about scalding.**
 
 **Three fresh separate readers (Claude), each on the mends of the one before: 12, 9 and 8 findings.** The worst of each: a feed tank that lost more than a litre a minute emptied the drinking tank without the right call; the very press that the alarm asked for shut off the whole house's water; a house valve stuck open hid behind every ordinary draw, because the simulated relay held five seconds longer than the wired one. All are mended with tests, or stand in the list below. **The mends of the last eight are read by their author only.**
 
@@ -716,7 +721,10 @@ Open from this round:
 Open from this round:
 
 - **For wiring, first: a leak that only the program finds has no contact that shuts the main valve.** Line 905 carries TAPS alone, and TAPS stays closed with a dead program. The simulated house has a contact of the program's own there (`main_valve`, open when the program is dead) with the hand switch round it. Either that contact is drawn, or TAPS gets this job and the hand switch a way round it, never round the lamp. The panel's own water contact (`water_ok`) and the garden's zone are missing on the sheet in the same way.
-- **For wiring, new wires asked for:** relays KR1 and KR2, by-pass switch, probes of the rinse, rinse button 2; the feed tank's float at 24 L and a contact that says that P-501 runs; the switch of drain valve HV-106.
+- **For wiring, new wires asked for:** relays KR1 and KR2, by-pass switch, probes of the rinse, rinse button 2; the feed tank's float at 24 L and a contact that says that P-501 runs; the switches of HV-106 and HV-107 (HV6), and "the house is drained" to the water controller.
+- **For wiring: the five-minute clock of the garden's filling runs while the program rests the garden's own zone.** Then no water comes, the lock falls after five minutes, and a person has to press the water reset after "seen". The alarm asks for both. A contact of the garden's zone in the clock's line would spare the second press.
+- After a restart of the power controller the hot water lamp stays dark until the next heating by day has held 60 °C for an hour. With little sun that can be a day.
+- The cold night alarm box wakes at 80% on every night with shore power in its simulation too; whether its wires do is for wiring to say.
 - While the feed tank's call stands, its top-up goes on asking for water: the lamp burns, and a fault of the lock stays unseen. The alarm says so. Whether the real top-up asks as well is for wiring to say.
 - Taps used again and again with less than about 95 s between draws hide a fault of the lock until the first longer pause.
 - A feed tank that breaks and loses more than a litre a minute is called after about 12 L in a full tank, and later while it is still being refilled after a delivery or the road.

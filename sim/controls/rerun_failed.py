@@ -9,8 +9,8 @@ HERE = Path(__file__).parent; sys.path.insert(0, str(HERE))
 import control_faults as R  # noqa: E402
 LAST = HERE / "rerun_after_mends.csv"
 # what this round has touched: the water lock, rinse and filling, the garden's feed tank, second short blackouts, the server's gust, a level that jumps, and the demands that are new
-CHANGED = ("WTR", "GDN", "house_valve", "wire_921", "relay_khw", "ps_102", "relay_kfl", "relay_kr1", "feed_pump", "top_up", "house_shut", "hot_open", "cold_there", "filling", "rinsing", "rinse_half", "bypass_shut", "probes_cool", "btn_rinse2", "feed_24", "feed_runs", "forecast_gust", "forecast_gust_age_s", "line_forecast_gust", "lvl_fresh", "supply_a", "supply_b", "psu_a", "psu_b", "uv_lamp", "uv_sensor", "uv_ok", "water_wanted", "tap_switch", "flow_main", "flow_garden", "flow_fill", "tap_garden", "valve", "relay_pump")
-DEMANDS = ("the dosing machine takes a batch", "the garden's feed tank leaks", "the water system is filled by its button")
+CHANGED = ("WTR", "GDN", "house_valve", "wire_921", "relay_khw", "ps_102", "relay_kfl", "relay_kr1", "feed_pump", "top_up", "house_shut", "hot_shut", "pump_low", "ps_101", "feed_ok", "garden_level_ok", "garden_drain_shut", "water_drained", "hot_tank_t", "forecast_high", "cold_there", "filling", "rinsing", "rinse_half", "bypass_shut", "probes_cool", "btn_rinse2", "feed_24", "feed_runs", "forecast_gust", "forecast_gust_age_s", "line_forecast_gust", "lvl_fresh", "supply_a", "supply_b", "psu_a", "psu_b", "uv_lamp", "uv_sensor", "uv_ok", "water_wanted", "tap_switch", "flow_main", "flow_garden", "flow_fill", "tap_garden", "valve", "relay_pump")
+DEMANDS = ("the dosing machine takes a batch", "the garden's feed tank leaks", "the garden's 25 L tank is drained by hand", "the water system is filled by its button")
 
 
 def broken(row): return set(row["broken_rule"].split("; ")) - {""}
