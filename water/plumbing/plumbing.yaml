@@ -256,6 +256,7 @@ front_tank_vent:             # 2026-12-28. Climate (rear-wall-leak.md, section 5
   grey: [[590, 1590, -148], [590, 1590, 2320], [1190, 1475, 2332], [4376, 1475, 2396], [4376, 104, 2423]]      # up in the bath's corner beside the coat hooks, along the aisle's ceiling beside the pipe channel, rising 2%, so its own water runs back with the house 1 degree out of level too. Joints glued, tested with pressure, none pushed; sealed where it leaves the bath
   toilet: [[540, 1590, -148], [540, 1590, 1100], [590, 1590, 1130]]      # starts in the toilet chamber: a tube in the grey chamber's top leads to its lid; joins far over the highest rim
   outside_mm: 32
+  floor_slot: [519, 611, 1569, 1611]      # shell, 2026-12-28: ONE slot with round ends for both pipes, oval glass-fibre sleeve 86 x 36 inside, 2 of sealant round each pipe
   cover: [518, 618, 1568, 1608, 0, 2100]      # thin box round both in the bath's corner
 tank_stops: {"front, toilet": 0.9, "front, grey": 0.75, "rear, kitchen": 0.9}      # taps rest at this level, ALL YEAR. Grey 75% since 2026-12-28: heater, coil and front pipes always find room there if the heater's drain flap sticks. A stop that came with the cold only would find a tank filled to 90% before
 collected_outlet: {under_the_house: [2440, 660], hose_end: [3100, -900]}      # the hose is laid out by hand
