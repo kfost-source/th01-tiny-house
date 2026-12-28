@@ -108,7 +108,7 @@ def page():
          "| Line | Needed for | Pieces | What is known | Found | Owner |", "| --- | --- | --- | --- | --- | --- |"]
     o += [f"| {r['id']} | {r['function']} | {r['quantity']} | {r['note'] or 'nothing yet'}{'. ' + r['on_sale'][0].upper() + r['on_sale'][1:] if r['on_sale'] else ''} | {sum(x['line'] == r['id'] and x['fits'] != 'miss' for x in OFFERS) or ''} | {names[r['owner']]} |"
           for r in all_rows if r["state"] == "none"]
-    o += ["", "The safety list counts 46 of 72 protections without a part (`safety/protections.md`). Most are grouped in the lines above; for nine a candidate stands in the whole list, and a few are only a check, not a part.", "",
+    o += ["", "The safety list counts 48 of 74 protections without a part (`safety/protections.md`). Most are grouped in the lines above; for nine a candidate stands in the whole list, and a few are only a check, not a part.", "",
           "## 2. Parts that are no longer sold, or were sold out", "", "**Dropped by the maker or a shop, or doubtful:**", "",
           "| Line | Part | What the page said | State | Owner |", "| --- | --- | --- | --- | --- |"]
     line = lambda r: f"| {r['id']} | {r['part'] or r['function']} | {r['on_sale']} | {STATES[r['state']]} | {names[r['owner']]} |"

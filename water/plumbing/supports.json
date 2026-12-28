@@ -98,14 +98,6 @@
    "treatment_kg": 48,
    "treatment_along_n": 565,
    "treatment_across_n": 353
-  },
-  "catch tank under the stairs": {
-   "full_kg": 34,
-   "largest_on_one_point_n": 749,
-   "along_n": 400,
-   "across_n": 250,
-   "post_foot_mpa": 1.7,
-   "kg": 1.4
   }
  },
  "front_tank_walls_mpa": {
@@ -114,26 +106,24 @@
   "lid_if_4_mm": 18.9,
   "inner_wall": 3.1
  },
- "straps_kg": 35.2,
+ "straps_kg": 33.8,
  "straps_kg_before": 15,
  "drains": {
   "D1": 0.23,
   "D2": 0.2,
   "D4": 0.62,
   "D3": 0.15,
-  "D5": 1.11,
   "D9": 0.04,
-  "D8": 0.06,
   "D7": 0.52,
   "three vents, two and two joined at the ceiling, two through the roof": 1.12,
   "six dry traps": 1.2,
   "capped funnel": 0.2,
-  "backwater valve and two hand valves": 0.8,
+  "backwater valve and hand valve of the kitchen": 0.4,
   "hose to pump the garden low": 0.3,
   "fittings": 0.8,
   "caps and hose ends": 0.5
  },
- "drains_kg": 7.9,
+ "drains_kg": 6.3,
  "drains_kg_before": 11,
  "first_drawing_pipe_kg": 7.3,
  "tanks_kg": {
@@ -143,5 +133,5 @@
   "rear_before": 8.4,
   "second_dump_valve": 0.8
  },
- "net_kg": 21.8
+ "net_kg": 18.8
 }

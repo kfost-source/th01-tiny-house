@@ -69,10 +69,6 @@ FP-21,Gas sensor and relay at each climate unit,Climate,any,,,,0.04,"wall, if it
 FP-21,Gas sensor and relay at each climate unit,Climate,any,,,,0.04,"wall, if it is one",120x120,5,2.4,open
 FP-21,Gas sensor and relay at each climate unit,Climate,any,,,,0.04,"wall, if it is one",120x120,5,2.4,open
 FP-21,Gas sensor and relay at each climate unit,Climate,any,,,,0.04,"wall, if it is one",120x120,5,2.4,open
-FP-22,Dehumidifier,Climate,any,,,,0.36,"wall, if it is one",120x120,5,2.4,open
-FP-22,Dehumidifier,Climate,any,,,,0.36,"wall, if it is one",120x120,5,2.4,open
-FP-22,Dehumidifier,Climate,any,,,,0.36,"wall, if it is one",120x120,5,2.4,open
-FP-22,Dehumidifier,Climate,any,,,,0.36,"wall, if it is one",120x120,5,2.4,open
 FP-23,Air exchanger over the bath,Air,ceiling,610,300,2440,0.43,roof,80x80,4,1.3,set
 FP-23,Air exchanger over the bath,Air,ceiling,610,800,2440,0.43,roof,80x80,4,1.3,set
 FP-23,Air exchanger over the bath,Air,ceiling,1090,300,2440,0.43,roof,80x80,4,1.3,set
@@ -107,8 +103,6 @@ FP-32,Water heater under the stairs,Plumbing,floor,160,1750,0,0.7,floor,120x120,
 FP-32,Water heater under the stairs,Plumbing,floor,160,2080,0,0.7,floor,120x120,5,3.6,set
 FP-32,Water heater under the stairs,Plumbing,floor,625,1750,0,0.7,floor,120x120,5,3.6,set
 FP-32,Water heater under the stairs,Plumbing,floor,625,2080,0,0.7,floor,120x120,5,3.6,set
-FP-33,"Catch tank under the stairs, front",Plumbing,front,0,1720,430,8.37,wall,120x120,5,2.4,set
-FP-33,"Catch tank under the stairs, front",Plumbing,front,0,2070,430,8.37,wall,120x120,5,2.4,set
 FP-34,Toilet,Plumbing,floor,140,1070,0,1.5,floor,120x120,5,3.6,set
 FP-34,Toilet,Plumbing,floor,140,1390,0,1.5,floor,120x120,5,3.6,set
 FP-34,Toilet,Plumbing,floor,460,1070,0,1.5,floor,120x120,5,3.6,set
@@ -234,8 +228,6 @@ FP-79,Pots pull-out,Interior,door,2550,2146,300,1.74,wall,120x120,5,2.4,set
 FP-79,Pots pull-out,Interior,door,2550,2146,780,1.74,wall,120x120,5,2.4,set
 FP-80,Eye and skin rinse,Interior,any,,,,1.59,"wall, if it is one",120x120,5,2.4,open
 FP-80,Eye and skin rinse,Interior,any,,,,1.59,"wall, if it is one",120x120,5,2.4,open
-FP-81,"Catch tank under the stairs, side",Plumbing,door,120,2146,430,8.37,wall,120x120,5,2.4,set
-FP-81,"Catch tank under the stairs, side",Plumbing,door,400,2146,430,8.37,wall,120x120,5,2.4,set
 FP-82,Alarm panel by the entrance door,Controls,any,,,,0.18,"wall, if it is one",120x120,5,2.4,open
 FP-82,Alarm panel by the entrance door,Controls,any,,,,0.18,"wall, if it is one",120x120,5,2.4,open
 FP-91,"Long garden tanks, wall side",Plumbing,any,,,,2.9,"wall, if it is one",120x120,5,2.4,open
@@ -252,3 +244,7 @@ FP-95,Mixing fans under the ceiling,Climate,ceiling,2850,1175,2440,0.06,roof,80x
 FP-95,Mixing fans under the ceiling,Climate,ceiling,2850,1295,2440,0.06,roof,80x80,4,1.3,set
 FP-96,"Bed door, post and hinges",Windows,any,,,,0.35,"wall, if it is one",120x120,5,2.4,open
 FP-96,"Bed door, post and hinges",Windows,any,,,,0.35,"wall, if it is one",120x120,5,2.4,open
+FP-97,Feed tank T-501 in the rear sun-side corner,"Garden, Plumbing",any,,,,0.59,"wall, if it is one",120x120,5,2.4,open
+FP-97,Feed tank T-501 in the rear sun-side corner,"Garden, Plumbing",any,,,,0.59,"wall, if it is one",120x120,5,2.4,open
+FP-97,Feed tank T-501 in the rear sun-side corner,"Garden, Plumbing",any,,,,0.59,"wall, if it is one",120x120,5,2.4,open
+FP-97,Feed tank T-501 in the rear sun-side corner,"Garden, Plumbing",any,,,,0.59,"wall, if it is one",120x120,5,2.4,open

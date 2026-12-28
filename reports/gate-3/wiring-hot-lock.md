@@ -2,6 +2,8 @@
 
 2026-12-27, second state, on `gate3/climate-draft12-mended` (house draft 12 with the newest plumbing, climate and garden). A reader's findings on the first state are mended here, and the lists of plumbing and garden are wired in. Answers wiring's list in [plumbing-open-points.md](plumbing-open-points.md) and the open point 1 of [draft 12](../gate-2/house-draft-v12.md). Wins over [wiring-warm-trays.md](wiring-warm-trays.md) and [wiring-night-water.md](wiring-night-water.md) where they differ. Sheets E3, E4, E5, E8, E9 from `electronics/power/wiring.yaml`; places in `electronics/power/rear_boxes.yaml`. **Design stage: logic SIMULATED on the plan as written, places CALCULATED against the drawing, trial on real parts still to come.**
 
+**Newer, 2026-12-28:** a second cold pressure switch, lights, one bar over both lockable switches: [wiring-last-points.md](wiring-last-points.md), section 5.
+
 **Result:**
 
 1. **Both hot valves now rest shut and open only once lamp, house valve, cold side and pump side are ready.** No single **electrical** fault leaves hot water running on without cold, by day, at night, or in the morning after a night on battery. A check valve or a hot valve that sticks by itself is a plumbing fault and stands outside this list; the scald trips are there for it. **Hot water stays forbidden until a trial with a thermometer at the tap has passed; SAF-18 stays unmet.**

@@ -1,31 +1,38 @@
 # ICD-05: electrical and climate
 
-Sources: `electronics/power/system.yaml`, `reports/gate-1/electrical.md`, `reports/gate-1/climate-units.md`, `backup-heat-extraction.md`. PROVISIONAL: `solar-safety.md`, `dark-days-and-damp.md`.
+**Brought up to main c2ab1f71 on 2026-12-28** (DEC-058, 061, 063, 067 to 071, 075, 077). Sources: `electronics/power/wiring.yaml`, `reports/gate-3/wiring-plans.md`, `wiring-one-supply.md`, `wiring-warm-trays.md`, `drying-duct.md`, `climate-draft12.md`. All of it is a design; the trial on real parts is still to come.
 
-| Load | Climate side | Electrical side | Half, off at | State |
+| Load | Climate side | Electrical side | Supply, off at | State |
 | --- | --- | --- | --- | --- |
-| Room unit | 750 to 950 W, up to 1,100 W, 115 V, SOURCED | 1,000 W, 1,700 W start, ASSUMED | A, 25% | **M-14** |
-| Garden unit | The same | 900 W, 1,500 W start, ASSUMED | B, 35% | **M-14** |
-| Circuit | Own circuit, 17 A wiring | 12 AWG, 20 A breaker | | Agreed |
-| Dehumidifier | 580 W, on a socket that can go to **either** inverter | 580 W, 3,600 W start, on panel B; the whole panel can be switched to A | B, 35% | **M-15** |
-| Fresh-air fans | 15 L/s in every mode; 1.0 kWh/day, so 42 W | 15 W "on low" at the end | A and B, never | **M-03** |
-| Doorway fan, refrigerant sensor | From the battery side | Not listed | none | **M-02, M-13** |
-| Hood | 95 L/s | In a 100 W kitchen row | B, 25% | Agreed |
-| Shower fan, garden fans, damper, coil pumps | Needed | Not listed | none | **M-13** |
-| Lamps off on a refrigerant leak | Needed at once | Two lamp banks, one on each half; relays act on voltage only | A and B | **M-02** |
-| Wet-pad fan at the bed | none | **Out of the design** (climate, 05:04 UTC): nobody shelters at the bed in heat | none | N-37 |
-| Power bay | none | 71 L/s outdoor air, never from the rooms | | Agreed |
-| Battery pack | Held at 8 to 10 °C by a warmer of its own ([ICD-14](ICD-14-floor-battery.md)) | Charging stops at 4 °C, back at 6; stops at 40 to 42 °C. **These switches stop the chargers only, never the battery contactors** | each half its own | **N-50, N-51** |
+| Rooms unit | Heats, cools, dries. Up to 1,100 W, 115 V | 1,100 W, 1,700 W start | Inverter A, 25%; by hand to B | M-14: relay holds the water heater off |
+| Garden unit | The same; beside the rooms unit on the rear wall | 900 W, 1,500 W start | Inverter B, 35% | Agreed |
+| Separate dryer | **None** (DEC-061). Both units and the exchanger dry | none | none | M-15 settled: with one inverter lost the other carries a drying unit, sockets and exchanger, 1,800 W of 2,200 |
+| Exchanger | 15 L/s; 45 while damp, 6 to 22 h | 30 W, 60 more on the fast step | Inverter A, 12%; fast step 35% | M-03: noise 30.4 to 33.1 dBA at the pillow against 30, SYS-010 unmet |
+| Preheater of the exchanger | Only while air flows | 1,000 W | Inverter B, only on a 30 A post, waits for the hob | Agreed |
+| Spare fresh-air fan, bed fan, four mixing fans | On another supply than the exchanger | 5, 5 and 8 W | Shared 24 V bar, never | Agreed |
+| Garden fan and its flap | 60 L/s by day, 30 at night; off within 30 s of gas at the slot | 20 and 1.5 W | B, 24 V | Agreed |
+| Doorway fan | Only with a healthy, quiet gas sensor | 35 W | B, 24 V | M-02 |
+| Gas fans under both units | Always on, own battery behind them | 18 W with losses | Shared bar | An air switch at each; one without air stops both units |
+| Hood and its flap | 95 L/s, only with the flap proven open | In the kitchen row; flap 2 W | Inverter B; flap on the shared bar | The program still has to take over the flap's contact |
+| Warm trays under the outdoor units | Only under 3 °C outdoors | 92 W each | Rear box over the rear door | Cold test to come (DEC-071) |
+| Lamps on a refrigerant leak | Off at once | Off by relays KSPK1 and KSPK2 at the 3% warning | Both banks | M-02 |
+| Power bay | none | Outdoor air only, never from the rooms | | Agreed |
+| Battery | Kept over the frost line by its own mats ([ICD-14](ICD-14-floor-battery.md)) | Charging stops in frost and at 42 °C. **These switches stop the chargers only, never the battery contactors** | each half its own | **N-50, N-51** |
 
-**The hob pauses the garden machines** through a relay (electrical). The climate model does not know this; minor for normal cooking.
+**The hob and the units:** the hob has power only behind two contactors, both units stand while it cooks and for 20 minutes after, and a welded contactor leaves the heating (DEC-068).
+
+**Single parts that take both units:** 26 broken alarm wires, a dead alarm contact or one gas fan without air stop both on purpose. So does the box at the rear wall that feeds them. SAF-21 and SAF-22 are unmet.
+
+**Rear boxes:** two flat boxes over the rear door, one for each unit, each with its own lockable switch (DEC-075, DEC-077). An electrician judges the place; nobody has yet.
 
 ## When one side fails
 
 | Fault | Climate does | Electrical does |
 | --- | --- | --- |
-| Inverter A alone lost, its battery half alive | Until someone switches: garden doors open, doorway fan on, **only while the leak sensor is healthy and quiet** (SAF-25). After that the room unit runs again and the garden follows it | Panel A moved to inverter B by hand. The garden unit, dehumidifier and hob then stay off, **M-15** |
-| Inverter B alone lost, its battery half alive | Room unit follows on, garden doors open (same condition), lamps down; no drying | Panel B moved to A by hand |
-| **One battery half dark, or both, cause still unknown** | Cooling, heat and one or both fans lost. **Everybody out at once** (N-52); it may be a failing cell | Sirens on their two batteries, exit lights on a battery in each lamp (table in [ICD-14](ICD-14-floor-battery.md), section 4). **Nobody goes in to change over until the cause is known** |
-| Red switch pressed by a person | Both halves dark. People are leaving for the reason they pressed it | The same. Started again by **one start button, inside** (project lead, 05:02 UTC) |
-| Fan supply lost | One fan left. 7.5 L/s is accepted (SAF-14); the watts for it are unstated, **M-03** | The other 24 V supply carries on |
-| Climate unit draws too much | none | Breaker or inverter opens; half's 120 V loads are lost |
+| Inverter A alone lost, its battery half alive | The garden unit follows the rooms; the spare fan brings fresh air | A person moves the rooms unit to B by the knob; hob and rooms unit then exclude each other |
+| Inverter B alone lost, its battery half alive | Rooms unit follows on, lamps down | Refrigerator and garden pumps run on from 24 V |
+| **One battery half dark, or both, cause still unknown** | Cooling, heat or fans lost. **Everybody out at once** (N-52); it may be a failing cell | Sirens on their two batteries, exit lights on a battery in each lamp ([ICD-14](ICD-14-floor-battery.md), section 4). **Nobody goes in to change over until the cause is known** |
+| Red switch pressed by a person | Both halves dark. People are leaving for the reason they pressed it | The start lock (DEC-063) holds: after heat, gas or an unknown code only a professional's key gives the permit, one key a half. **Starting is forbidden altogether until a proof that the maker's contactor is open is found** |
+| One 24 V supply lost | Fans, units and alarms run on from the shared bar | The other supply carries the bar; dosing machine or flush pump rests |
+| Everything starts at once after a blackout | Units wait their minutes | Starts come one after the other (DEC-069). A second short blackout within ten minutes still starts pump and water heater together: controls |
+| Climate unit draws too much | The other unit runs on | Breaker or inverter opens |

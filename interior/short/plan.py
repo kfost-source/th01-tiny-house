@@ -223,6 +223,16 @@ for n_, y_ in (("sun", 910), ("door", 1470)): put(f"plate holder, {n_} side", [2
 C["over_budget"]["interior"] += 5
 put("inside main switch", [1210, 1290, 800, 890, 1450, 1700]); put("extinguisher", [2092, 2184, 1600, 1700, 700, 1150], kg={"interior": 2}); C["over_budget"]["interior"] += 1
 put("grip at the top stairs", [-100, -30, 1565, 1595, 1250, 1750], soft=True, kg={"raised_part": .5}); C["over_budget"]["raised_part"] = C["over_budget"].get("raised_part", 0) + .5
+# small places, 2026-12-28 (DEC-084, reports/gate-2/plan-5-places.md). The dryer is out (DEC-061), table and two flat stools ride in the truck, plate and holders lie on the folded steps
+b["climate units"]["kg"]["climate"] += b.pop("dryer")["kg"]["climate"]; b.pop("table and stools, folded"); C["over_budget"]["interior"] -= 14
+put("rear steps", [2490, 3834, 860, 1545, 0, 198]); put("top plate at the glass door", [2490, 2737, 860, 1520, 200, 225])
+for n_, y_ in (("sun", 910), ("door", 1470)): put(f"plate holder, {n_} side", [2750, 2963, y_ - 25, y_ + 25, 310, 435]); put(f"plate holder, {n_} side, front leg", [2857, 2865, y_ - 25, y_ + 25, 200, 310]); put(f"plate holder, {n_} side, rear leg", [2937, 2945, y_ - 25, y_ + 25, 200, 310])
+put("beam of the rear landing's rail", [2468, 3238, 1100, 1260, 227, 277], soft=True, mode="road", kg={"interior": 3.5}); C["over_budget"]["interior"] += 3.5      # the truck has no place for this one
+put("two crates on the steps", [3240, 3834, 900, 1500, 200, 600], soft=True, mode="road")
+put("linen cabinet", [875, 1120, 0, 500, 0, 450]); put("closed strip beside the linen cabinet", [1120, 1180, 0, 500, 0, 450], kind="water", kg={"interior": .5}); C["over_budget"]["interior"] += .5
+put("bar over the garden window", [2931, 2969, 40, 800, 2355, 2393], kind="garden", inside="root trays, vines above", soft=True, kg={"interior": 1.9}); C["over_budget"]["interior"] += 1.9      # carries rinse bag and catch tray, its ends run on to the lintel, y 2, and to the inner face of the front's upper rail, y 806
+put("rinse tub, folded", [1480, 1550, 440, 740, 12, 612], inside="cleaning, mushrooms", kg={"interior": 1.4}); C["over_budget"]["interior"] += 1.4
+put("bath curtain", [1181, 1209, 900, 1608, 20, 2050], kind="bath", soft=True, kg={"interior": 1.6}); C["over_budget"]["interior"] += 1.6
 for n_, x_, z_ in (("front side lamp", (-2540, -2445), (1215, 1240)), ("front side reflector", (-120, -25), (190, 250)), ("rear side lamp and reflector", (4690, 4785), (190, 250))):
     for s_, y_ in (("sun side", (-146, -140)), ("door side", (2286, 2292))): put(f"{n_}, {s_}", [*x_, *y_, *z_], kind="wall", outside="rear", kg={"rear_guard_tape": .1})
 # front clearance lamps: x -2600 to -2590, y -110 to -15 and 2161 to 2256, z 2370 to 2395. Not a block: the plan check allows nothing ahead of the front wall

@@ -74,7 +74,7 @@
 - hours_a_12_to_5pct: 18.5
 - hours_b_12_to_5pct: 12.8
 - hours_b_with_95w_frost: 5.7
-- power electronics and wiring: 163.8 kg against 116 kg budgeted; this size adds 0 kg of battery and panels
+- power electronics and wiring: 163.9 kg against 116 kg budgeted; this size adds 0 kg of battery and panels
 
 ## Settings and shared limits
 

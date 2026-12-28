@@ -17,7 +17,7 @@
 
 ## Every week, and after each calibration
 
-**First the [gas rules](4-weekly.md).*** <!-- climate, SAF-25 -->
+**First the [gas rules](4-weekly.md): both climate units off, gas fans seen running.*** <!-- climate, SAF-25 -->
 
 - [ ] All three pH probes into fresh test liquid pH 4, then pH 7, **from another maker** than the calibration liquid. <!-- dosing -->
 - [ ] All read within 0.1? Good. **If they differ: no feeding.** After eight days without this check the house stops feeding.* <!-- dosing -->
@@ -46,6 +46,15 @@
 - [ ] **Keep it out of every drain and out of the can.** None open in time: the move waits.* <!-- dosing, water, SAF-15 -->
 
 **Acid on somebody:** [card 11](../cards/11-somebody-hurt.md). <!-- aid, dosing -->
+
+## Afterwards: the water of an eye rinse
+
+**The dirty tank and every drain are forbidden for it.** The person comes first; the tub can wait. Bottle shut, machine off, window open.* <!-- dosing, water, SAF-46 -->
+
+- [ ] Goggles, gloves, face away. **Only after our acid of 1 N:** strew 4 oz (120 g) of dry baking soda in slowly, by the spoon, and stir. Any other bottle: add nothing. <!-- dosing -->
+- [ ] Wait an hour, until nothing foams. Pump it into two empty 15 L (4 gal) cans kept for this, three quarters full; drinking canisters are forbidden. Rinse tub and pump into them too. Caps a quarter turn loose for a day. <!-- dosing -->
+- [ ] Write on them: which bottle, date, "rinse water". Upright outdoors, in the shade, away from the doors; then to a collection point for chemicals. <!-- dosing -->
+- [ ] **Nobody sleeps aboard while the tub stands full.** The two cans still need a place.* <!-- dosing, interior -->
 
 ---
 \* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-16 and M-55 in the [list](../../interfaces/mismatches.md).
