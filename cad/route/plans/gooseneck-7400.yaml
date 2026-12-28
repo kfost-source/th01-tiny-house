@@ -25,7 +25,7 @@ openings:
   - {name: shower drain, kind: hole, side: floor, u: [400, 460], v: [440, 500]}
   - {name: kitchen drain, kind: hole, side: floor, u: [2410, 2470], v: [630, 690]}
   - {name: pipes to the rear unit, kind: hole, side: rear, u: [1980, 2060], v: [2060, 2140]}
-  - {name: exchanger outlet, kind: hole, side: sun, u: [860, 1010], v: [2200, 2350]}
+  - {name: exchanger outlet, kind: hole, side: sun, u: [1000, 1140], v: [2200, 2340]}
   - {name: hood air flap, kind: hole, side: far, u: [360, 860], v: [2075, 2295]}
   - {name: garden drain, kind: hole, side: floor, u: [4168, 4216], v: [522, 570]}
   - {name: sink drain, kind: hole, side: floor, u: [4310, 4370], v: [1605, 1665]}
@@ -98,8 +98,8 @@ blocks:
   - {name: eye and skin rinse, kind: space, number: TH01-INT-STR-2009-A, boxes: [[2790, 3110, 250, 550, 1700, 2100]], kg: {interior: 5}, label: ASSUMED, inside: ['root trays, vines above']}
   - {name: 'stool 1, NOT before a gas test', kind: space, number: TH01-INT-LNG-2002-A, boxes: [[1250, 1610, 900, 1260, 0, 450]], kg: {interior: 0.1}, label: ASSUMED}
   - {name: 'stool 2, NOT before a gas test', kind: space, number: TH01-INT-LNG-2003-A, boxes: [[1520, 1880, 1330, 1690, 0, 450]], kg: {interior: 0.1}, label: ASSUMED}
-  - {name: preheater, kind: space, number: TH01-CLI-HPM-2005-A, boxes: [[5, 297, 1300, 1592, 2120, 2323]], kg: {climate: 4.5}, label: ASSUMED, inside: [shelf over the bath]}
-  - {name: straight duct, kind: space, number: TH01-CLI-HPM-2006-A, boxes: [[76, 226, 1002, 1300, 2145, 2295]], kg: {climate: 1}, label: ASSUMED, inside: [shelf over the bath]}
+  - {name: preheater, kind: space, number: TH01-CLI-HPM-2005-A, boxes: [[84, 376, 1300, 1592, 2223, 2426]], kg: {climate: 4.5}, label: ASSUMED, inside: [shelf over the bath]}
+  - {name: straight duct, kind: space, number: TH01-CLI-HPM-2006-A, boxes: [[155, 305, 1002, 1300, 2250, 2400]], kg: {climate: 1}, label: ASSUMED, inside: [shelf over the bath]}
   - {name: silencer to the bed, kind: space, number: TH01-CLI-HPM-2007-A, boxes: [[5, 185, 0, 1000, 2110, 2290]], kg: {climate: 1}, label: ASSUMED, inside: [shelf over the bath]}
   - {name: silencer for used air, kind: space, number: TH01-CLI-HPM-2008-A, boxes: [[375, 555, 250, 1250, 2110, 2290]], kg: {climate: 1}, label: ASSUMED, inside: [shelf over the bath]}
   - {name: flat duct over the stairs, kind: space, number: TH01-CLI-HPM-2009-A, boxes: [[120, 340, 1612, 2146, 2330, 2440]], kg: {climate: 1}, label: ASSUMED}
@@ -173,10 +173,15 @@ blocks:
   - {name: 'plate holder, door side, front leg', kind: space, number: TH01-INT-STR-2024-A, boxes: [[2857, 2865, 1445, 1495, 200, 310]], kg: {interior: 0.5}, label: ASSUMED, home: [2070, -110, -520]}
   - {name: 'plate holder, door side, rear leg', kind: space, number: TH01-INT-STR-2025-A, boxes: [[2937, 2945, 1445, 1495, 200, 310]], kg: {interior: 0.5}, label: ASSUMED, home: [2070, -110, -520]}
   - {name: grip at the top stairs, kind: space, number: TH01-INT-STP-2002-A, boxes: [[-100, -30, 1565, 1595, 1250, 1750]], kg: {raised_part: 0.5}, label: ASSUMED}
-  - {name: beam of the rear landing's rail, kind: space, number: TH01-INT-STR-2026-A, boxes: [[2468, 3238, 1100, 1260, 227, 277]], kg: {interior: 3.5}, label: ASSUMED, home: false}
-  - {name: closed strip beside the linen cabinet, kind: space, number: TH01-INT-STR-2027-A, boxes: [[1120, 1180, 0, 500, 0, 450]], kg: {interior: 0.5}, label: ASSUMED}
-  - {name: bar over the garden window, kind: space, number: TH01-INT-STR-2028-A, boxes: [[2931, 2969, 40, 800, 2355, 2393]], kg: {interior: 1.9}, label: ASSUMED, inside: ['root trays, vines above']}
-  - {name: 'rinse tub, folded', kind: space, number: TH01-INT-STR-2029-A, boxes: [[1480, 1550, 440, 740, 12, 612]], kg: {interior: 1.4}, label: ASSUMED, inside: [entrance cupboard]}
+  - {name: 'cold duct, taper', kind: space, number: TH01-CLI-HPM-2017-A, boxes: [[120, 340, 1592, 1608, 2330, 2426]], kg: {climate: 0.1}, label: ASSUMED, inside: [shelf over the bath]}
+  - {name: used air duct to the outlet, kind: space, number: TH01-CLI-HPM-2018-A, boxes: [[1000, 1136, 0, 250, 2200, 2340]], kg: {climate: 0.3}, label: ASSUMED, inside: [shelf over the bath]}
+  - {name: 'cold duct, bend', kind: space, number: TH01-CLI-HPM-2019-A, boxes: [[155, 305, 870, 1002, 2292, 2402]], kg: {climate: 0.2}, label: ASSUMED, inside: [shelf over the bath]}
+  - {name: cold duct to the exchanger, kind: space, number: TH01-CLI-HPM-2020-A, boxes: [[155, 565, 600, 870, 2292, 2402]], kg: {climate: 0.5}, label: ASSUMED, inside: [shelf over the bath]}
+  - {name: folding cans for rinse water, kind: space, number: TH01-INT-STR-2026-A, boxes: [[1410, 1478, 440, 740, 12, 312]], kg: {interior: 0.8}, label: ASSUMED, inside: [entrance cupboard]}
+  - {name: beam of the rear landing's rail, kind: space, number: TH01-INT-STR-2027-A, boxes: [[2468, 3238, 1100, 1260, 227, 277]], kg: {interior: 3.5}, label: ASSUMED, home: false}
+  - {name: closed strip beside the linen cabinet, kind: space, number: TH01-INT-STR-2028-A, boxes: [[1120, 1180, 0, 500, 0, 450]], kg: {interior: 0.5}, label: ASSUMED}
+  - {name: bar over the garden window, kind: space, number: TH01-INT-STR-2029-A, boxes: [[2931, 2969, 40, 800, 2355, 2393]], kg: {interior: 1.9}, label: ASSUMED, inside: ['root trays, vines above']}
+  - {name: 'rinse tub, folded', kind: space, number: TH01-INT-STR-2030-A, boxes: [[1480, 1550, 440, 740, 12, 612]], kg: {interior: 1.4}, label: ASSUMED, inside: [entrance cupboard]}
   - {name: bath curtain, kind: space, number: TH01-INT-LIN-2010-A, boxes: [[1181, 1209, 900, 1608, 20, 2050]], kg: {interior: 1.6}, label: ASSUMED}
   - {name: 'front side lamp, sun side', kind: space, number: TH01-CHA-GRD-2006-A, boxes: [[-2540, -2445, -146, -140, 1215, 1240]], kg: {rear_guard_tape: 0.1}, label: ASSUMED}
   - {name: 'front side lamp, door side', kind: space, number: TH01-CHA-GRD-2007-A, boxes: [[-2540, -2445, 2286, 2292, 1215, 1240]], kg: {rear_guard_tape: 0.1}, label: ASSUMED}
@@ -193,7 +198,7 @@ blocks:
 undrawn:
   - {line: solar, item: ground panels, kg: 110, at: [2365, 1163, 600]}
   - {line: power_wiring, item: wiring, kg: 55.0, at: [2038, 1073, 1900]}
-  - {line: climate, item: ducts, kg: 17.5, at: [2038, 1073, 1900]}
+  - {line: climate, item: ducts, kg: 16.4, at: [2038, 1073, 1900]}
   - {line: interior, item: 'floor, wall and ceiling finishes, trim, lamps', kg: 81, at: [2038, 1073, 1900]}
   - {line: interior, item: entry steps, kg: 12, at: [1493, 1846, 200]}
   - {line: safety, item: alarms, kg: 25, at: [2038, 1073, 1900]}
@@ -246,4 +251,4 @@ undrawn:
   - {line: chassis, item: neck, kg: 354.6, at: [-1150, 1073, 900]}
   - {line: chassis, item: lower frame, kg: 827.4, at: [2338, 1073, -290]}
   - {line: chassis, item: axles and wheels, kg: 415.0, at: [3193, 1073, -440]}
-list_kg: {power_wiring: 187.0, interior: 490.7, garden_doser: 382.1, water_system: 171.9, bathroom: 60.3, raised_part: 64.5, climate: 177.0, rear_guard_tape: 35.6, battery: 515.0, automation: 45.5, solar: 194.0, safety: 34.0, shell: 931.9, windows_doors: 321.0, small_items: 157.0, travel_water: 27.0, cargo: 150.0, chassis: 1597.0}
+list_kg: {power_wiring: 187.0, interior: 491.5, garden_doser: 382.1, water_system: 171.9, bathroom: 60.3, raised_part: 64.5, climate: 177.0, rear_guard_tape: 35.6, battery: 515.0, automation: 45.5, solar: 194.0, safety: 34.0, shell: 931.9, windows_doors: 321.0, small_items: 157.0, travel_water: 27.0, cargo: 150.0, chassis: 1597.0}

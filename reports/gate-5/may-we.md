@@ -102,6 +102,8 @@ Six more unsettled points of the handbook keep the answer at No: gas test for dr
 
 The mends were read by another reader, who found three more (last night's low, axles alone, the rest's own notice counted as an alarm). Those last mends are read by their author only.
 
+**Still to be asked on the tow page:** cans with the water of an eye rinse in the truck keep the house parked (page 22, new on 2026-12-28). It goes into the box "Packed by the loading plan" with the next long run.
+
 ## What this cannot show
 
 - **People can tick what is not so.** Then the page is wrong and does not know it.

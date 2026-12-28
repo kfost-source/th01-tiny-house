@@ -47,14 +47,7 @@
 
 **Acid on somebody:** [card 11](../cards/11-somebody-hurt.md). <!-- aid, dosing -->
 
-## Afterwards: the water of an eye rinse
-
-**The dirty tank and every drain are forbidden for it.** The person comes first; the tub can wait. Bottle shut, machine off, window open.* <!-- dosing, water, SAF-46 -->
-
-- [ ] Goggles, gloves, face away. **Only after our acid of 1 N:** strew 4 oz (120 g) of dry baking soda in slowly, by the spoon, and stir. Any other bottle: add nothing. <!-- dosing -->
-- [ ] Wait an hour, until nothing foams. Pump it into two empty 15 L (4 gal) cans kept for this, three quarters full; drinking canisters are forbidden. Rinse tub and pump into them too. Caps a quarter turn loose for a day. <!-- dosing -->
-- [ ] Write on them: which bottle, date, "rinse water". Upright outdoors, in the shade, away from the doors; then to a collection point for chemicals. <!-- dosing -->
-- [ ] **Nobody sleeps aboard while the tub stands full.** The two cans still need a place.* <!-- dosing, interior -->
+**Water of an eye rinse:** the dirty tank and every drain are forbidden for it, [its own page](22-water-of-an-eye-rinse.md).* <!-- dosing, water, SAF-46 -->
 
 ---
 \* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-16 and M-55 in the [list](../../interfaces/mismatches.md).

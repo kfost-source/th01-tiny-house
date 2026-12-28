@@ -31,6 +31,7 @@ things:
     kitchen paper and reserve: [8, 1, kitchen, kitchen]      # 10 L less than before: buy less at a time
     "vacuum cleaner, mop, bottles": [35, 8, entrance cupboard, entrance cupboard]
     rinse tub, folded: [13, 0, entrance cupboard, on the steps]      # its 1.2 kg are furniture; on the road flat on the folded rear steps. DEC-084
+    two folding cans for rinse water: [6, 0, entrance cupboard, on the steps]      # 0.8 kg are furniture; polyethylene, about 19 L each, folded 34 thick (A). DEC-084
   work and papers:
     "two laptops, screen, cables, camera": [30, 8, entrance cupboard, aisle crates]      # top shelf, in a lidded steel box, never charging there
     lidded steel box for the laptops: [0, 1.5, entrance cupboard, aisle crates]
