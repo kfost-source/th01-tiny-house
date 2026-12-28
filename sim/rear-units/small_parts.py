@@ -28,12 +28,14 @@ def garden():
     return {"ledge, 4 bolts": 700 * 13 / 11 / 3, "front rail, 2 bolts": 350 * 10 / 36 * 2, "front rail with the tie gone, parked": 21000 / 50, "tie, 2 bolts": 230 + 350 * 5 / 25, "strap, 6 bolts": 31 * 9.81 * .8 * 1.5 / 5}
 
 
-HOLES = {"heater's drain": (50, 13.2, .0416, .10, 3.8), "overflow up": (42, 14.1, .033, .10, 3.8), "overflow down": (42, 21.1, .0257, .10, 3.8), "rooms unit's drain": (35, 14.7, .0203, .10, 3.8), "frost drains": (60, 14.7, .0203, .10, 3.8), "tank's vent, roof": (42, 5.7, .0107, .23, 17.)}          # hole mm; highest skin stress within 200 and core shear beside it, MPa, glue whole or gone: sim/deck-shell/results-floor-holes.txt; the foam's allowed shear and its shear stiffness, floor XPS, roof PVC
+HOLES = {"heater's drain": (50, 13.2, .0416, .10, 3.8), "heater's second way": (42, 11.5, .0209, .10, 3.8), "front tank's vents, one slot 92 x 42": (42, 11.5, .0215, .10, 3.8, 3., 92.), "overflow up": (42, 14.1, .033, .10, 3.8), "overflow down": (42, 21.1, .0257, .10, 3.8), "rooms unit's drain": (35, 14.7, .0203, .10, 3.8), "frost drains": (60, 14.7, .0203, .10, 3.8), "tank's vent, roof": (42, 5.7, .0107, .23, 17.)}          # hole mm; highest skin stress within 200 and core shear beside it, MPa, glue whole or gone: sim/deck-shell/results-floor-holes.txt; the foam's allowed shear and its shear stiffness, floor XPS, roof PVC
 
 
-def sleeve(hole, skin, shear, allowed, soft, t=3.):
+def sleeve(hole, skin, shear, allowed, soft, t=3., long=None):
     """At a bare hole the skin's stress is three times as high and the foam's shear twice; a glass-fibre tube glued to foam and both skins is far stiffer than the foam it replaces."""
-    a = np.pi / 4 * (hole ** 2 - (hole - 2 * t) ** 2); return dict(skin_share=3 * skin / 75, foam_share_bare=2 * shear / allowed, stiffness_against_foam=a / 2 * 3500 / (np.pi / 4 * hole ** 2 * soft))
+    more = (long or hole) - hole; a = np.pi / 4 * (hole ** 2 - (hole - 2 * t) ** 2) + 2 * t * more; whole = np.pi / 4 * hole ** 2 + hole * more
+    peak, turn = 1 + 2 * np.sqrt((hole + more) / hole), 1 + (hole + more) / hole          # a slot with round ends, pulled across its length; 3 and 2 at a round hole
+    return dict(skin_share=peak * skin / 75, foam_share_bare=turn * shear / allowed, stiffness_against_foam=a / 2 * 3500 / (whole * soft))
 
 
 def bag(n):
