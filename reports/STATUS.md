@@ -46,6 +46,15 @@
 - **Still ahead:** every test. Nobody was contacted and nothing bought. **A separate reader found 16 points,** all worked in; the worst: the load test of the steps was weaker than the rule, the start lock's known gap could have passed, and the finished house's tests had no safe order. These mends are read by their author only.
 - **Next free test number:** PT-74. Still to be copied to Kurt's computer.
 
+## Garden's 25 L feed tank: stand on two walls, second version (2026-12-28)
+
+- **The tank hangs on the sun wall and the rear wall, nothing of its stand below z 872** ([the page](gate-3/garden-draft12.md), [DEC-079](../decisions/DEC-079.md)). It replaces the posts that stood before the drinking pump and touched its suction pipe. Joined with plumbing's newest branch: `garden/feed_tank_fit.py` and `water/plumbing/ceiling_fit.py` **PASS, 0 overlaps,** against house draft 12.
+- **One stop before a frost:** HV-106 empties the tank, the new HV-107 filter, lamp and feed line, a plug the pump. SAF-22 stays unmet until the cold trial.
+- **Open:** plates inside both walls (shell, DEC-083); a second float, a 5 minute limit and HV-107's switch are drawn by wiring (gate3/wiring-last-points) and still to be joined; climate's yes to top-up valve and suction line beside the first leak fan is provisional, about 215% of the burnable limit on the lid with every fan off, SAF-25 unmet; hands, assembly, filled tank, cold and priming trials.
+- **Rinse bar on the garden front's rail: yes,** 1.66 times to yield, 1.5 asked, by a straight line between two runs. **Rinse water:** own tub, then closed cans for a collection point (water's decision); two cans of 15 L still need a place. Acid aboard stays forbidden (SAF-46).
+- **Weight:** 3.68 kg in place of 3.86 for this line of the list, before shell's wall plates.
+- One fresh separate reader, 15 points worked in or named; the mends are read by their author only. Still to be copied to Kurt's computer.
+
 ## Plumbing after the garden tank's move: vent, heater's drain, buttons (2026-12-28)
 
 - **Rear dirty tank's roof vent (DEC-080):** new way up at x 4,394, y 104, clear of the garden's filter; ends at z 2,900, 0.97 m over the rear door and 3 m or more from every other door and window, 4.1 m level from the nearest air intake. **SAF-46 stays unmet:** the battery's gas mouth is 1.33 m away (2.3 asked round a flame), the power bay's hatch 2.6, and a 32 mm vent can close with frost.
@@ -80,7 +89,7 @@
 
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
 
-- **WAITING FOR A REDESIGN, so nobody draws or builds from them:** the **axle hangers** (DEC-074), the **stand and filter of the garden's 25 L feed tank** (DEC-076) and the **roof vent of the rear dirty tank** (SAF-46). What fails:
+- **WAITING FOR A REDESIGN, so nobody draws or builds from them:** the **axle hangers** (DEC-074), the **stand and filter of the garden's 25 L feed tank** (DEC-076; second version of 2026-12-28 above) and the **roof vent of the rear dirty tank** (SAF-46). What fails:
   - **Hangers:** long life at the bolts to the rail 1.02 of the limit, 1.37 with the code's factor of 1.35; SAF-06 stays unmet. The sum before left out the wheel's straight push. CALCULATED.
   - **Garden stand:** `garden/feed_tank_fit.py` on the joined design: **FAIL, 3 overlaps.** Its front post touches the drinking pump's suction pipe and stands before the pump and the rooms unit's funnel; its filter and air inlet stand in the roof vent. Frost steps for this tank and room for its drain are open too.
   - **Vent:** the way of DEC-074's first state is withdrawn, water would have come up beside the rear door. Plumbing's overflow, holes at 4,330/500 and 4,330/180, waits for a look by trailer and shell.
