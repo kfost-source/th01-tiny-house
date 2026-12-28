@@ -10,11 +10,9 @@ L = F.L; OUT = L.HERE / "truck-with-steps.svg"
 
 
 def items():
-    """The load as plan.yaml writes it, with what front_steps.py takes out, puts in and moves."""
+    """The load as plan.yaml writes it, with what front_steps.py takes out and puts in."""
     old = {k: v for k, v in L.P["truck_items"].items() if k not in F.GONE}
-    b = F.boxes()["four pads, flat on the blankets"]
-    old[F.PADS] = old[F.PADS] | {"at": [a for a, _ in b], "size": [z - a for a, z in b]}
-    old = {{"closed box D, on box C": "closed box D, on the rest of the strap gear", F.PADS: "four pads, flat on the bag of blankets"}.get(k, k): v for k, v in old.items()}
+    old = {{"closed box D, on box C": "closed box D, on the rest of the strap gear"}.get(k, k): v for k, v in old.items()}
     return {k: {"kg": kg, "at": at, "size": size} for k, (at, size, kg) in F.NEW.items()} | old
 
 

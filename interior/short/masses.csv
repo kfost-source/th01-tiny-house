@@ -52,8 +52,8 @@ garden_doser,"side wall 1, removable end",1,3188,690,1470,30
 interior,eye and skin rinse,5,2950,400,2745,320
 interior,seat 1,0.1,1430,1080,1070,360
 interior,seat 2,0.1,1700,1510,1070,360
-climate,preheater,4.5,151,1446,3066,292
-climate,straight duct,1,151,1151,3065,150
+climate,preheater,4.5,230,1446,3170,292
+climate,straight duct,1,230,1151,3170,150
 climate,silencer to the bed,1,95,500,3045,180
 climate,silencer for used air,1,465,750,3045,180
 climate,flat duct over the stairs,1,230,1879,3230,220
@@ -123,6 +123,11 @@ interior,"plate holder, door side",1.5,2856,1470,1218,213
 interior,"plate holder, door side, front leg",0.5,2861,1470,1100,8
 interior,"plate holder, door side, rear leg",0.5,2941,1470,1100,8
 raised_part,grip at the top stairs,0.5,-65,1580,2345,70
+climate,"cold duct, taper",0.1,230,1600,3223,220
+climate,used air duct to the outlet,0.3,1068,125,3115,136
+climate,"cold duct, bend",0.2,230,936,3192,150
+climate,cold duct to the exchanger,0.5,360,735,3192,410
+interior,folding cans for rinse water,0.8,1444,590,1007,68
 interior,beam of the rear landing's rail,3.5,2853,1180,1097,770
 interior,closed strip beside the linen cabinet,0.5,1150,250,1070,60
 interior,bar over the garden window,1.9,2950,420,3219,38
@@ -136,7 +141,7 @@ rear_guard_tape,"rear side lamp and reflector, sun side",0.1,4738,-143,1065,95
 rear_guard_tape,"rear side lamp and reflector, door side",0.1,4738,2289,1065,95
 solar,ground panels,110,2365,1163,1445,2050
 power_wiring,wiring,63,2038,1073,2745,4676
-climate,ducts,17.5,2038,1073,2745,4676
+climate,ducts,16.4,2038,1073,2745,4676
 interior,"floor, wall and ceiling finishes, trim, lamps",81,2038,1073,2745,4676
 interior,entry steps,12,1493,1846,1045,700
 safety,alarms,25,2038,1073,2745,4676

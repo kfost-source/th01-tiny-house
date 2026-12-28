@@ -13,7 +13,7 @@
 - [ ] Truck clear, red switch off for one minute; for a night or an unattended house straps on. **Measure frame to stake as on [Anchors](16-anchors.md): over the limit, hands off; a low reading proves nothing.*** <!-- electrical, SAF-17 -->
 - [ ] **A bar with a red tag stays across each doorway until its flight and its landing rail are on.** It comes off only while the flight passes; whoever is inside stays behind the sill; then back at once.* <!-- SAF-40, guides -->
 
-**The front door first, all of this list. Only then one goes in over the front steps, [air read](1-arriving.md) at the door before.** Glass door still shut: beam and holders out by the front, crates one by one forward. **Then the glass door opens, the flight goes out, the same list at the rear door** (order still to be tried).* <!-- SAF-40, SAF-23 -->
+**The front door first, all of this list. Only then one goes in over the front steps, [air read](1-arriving.md) at the door before.** Glass door still shut: beam, holders, rinse tub and cans out by the front, crates one by one forward. **Then the glass door opens, the flight goes out, the same list at the rear door** (order still to be tried).* <!-- SAF-40, SAF-23 -->
 
 1. Holders on: at the front two arms in their sleeves; at the rear two holders over the guard bar, pins in below it.* <!-- SAF-40 -->
 2. The flight, about 120 lb (55 kg): two lift, by the marked handles only. The links close like scissors: fingers, bare feet clear. <!-- guides -->
@@ -32,7 +32,7 @@ First the meter inside, then power off, as at the top of [Hitching](7-hitching.m
 1. **Rear door first. One inside, one outside.** Red-tagged bar across the doorway; it comes off only while the flight passes. <!-- SAF-40 -->
 2. **Landing rail off, right before its flight.** Handrail and foot panels off. <!-- SAF-40 -->
 3. Lower end up, folded, **while the plate still hangs latched.** Two hold it, latches last: **then the whole weight, plate included, is in your hands.*** <!-- SAF-40 -->
-4. Flight in by the glass door, into the aisle, **then both rear holders, the rail's beam: the guard bar is bare.** The one inside latches the glass door, sets the crates on last if they travel, straps all of it down before going out. <!-- SAF-40, SAF-05, SAF-08 -->
+4. Flight in by the glass door, into the aisle, **then both rear holders, the rail's beam: the guard bar is bare.** The one inside latches the glass door, lays the rinse tub and folding cans flat on them, sets the crates on last if they travel, straps all of it down before going out. <!-- SAF-40, SAF-05, SAF-08 -->
 5. Rear landing rail with its post round to the truck. <!-- SAF-40 -->
 6. **The last person leaves by the front door, down the front steps, which still hang with their landing rail,** and locks up. <!-- SAF-40 -->
 7. Front, from the ground: landing rail, flight, arms. Into the truck, tied, **before it backs under:** [Packing](8-packing-the-truck.md). <!-- SAF-40, SAF-08 -->

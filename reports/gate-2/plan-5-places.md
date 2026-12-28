@@ -2,7 +2,7 @@
 
 2026-12-28. Status: Concept, for the next house drawing. Places CALCULATED on the plan's boxes, sizes ASSUMED unless a source stands beside them. Trials come with the first real parts.
 
-**Result: every small thing on the list has a place, no wall or big block moves, and the house gets about 5 kg lighter.** Table and stools ride in the truck, the 40 L from the shelf over the rear door go into the entrance cupboard, the bath gets a curtain, and the rinse gets a bar to hang from and a folding tub. **Acid stays forbidden aboard until rinse, bar and tub have been tried (SAF-46).**
+**Result: every small thing on the list has a place, no wall or big block moves, and the house gets about 4.5 kg lighter.** Table and stools ride in the truck, the 40 L from the shelf over the rear door go into the entrance cupboard, the bath gets a curtain, and the rinse gets a bar to hang from and a folding tub. **Acid stays forbidden aboard until rinse, bar and tub have been tried (SAF-46).**
 
 Axes as in the plan: x from the front wall of the lower room to the rear, y from the sun side, z from the lower floor. mm.
 
@@ -22,6 +22,12 @@ Axes as in the plan: x from the front wall of the lower room to the rear, y from
 | Yoke under it, along the house | 2,780 to 3,120 | 388 to 413 | 2,328 to 2,353 | tube 25.4 x 3.2, 340 long; two slings carry the bag, four cords the catch tray |
 | **Rinse tub, folded, at home** | 1,480 to 1,550 | 440 to 740 | 12 to 612 | on edge in the entrance cupboard, right behind its rolling front. On the road flat on the folded steps, under the same straps |
 | Rinse tub, in use | 2,740 to 3,340 | 860 to 1,160 | 0 to 200 | under the rinse's head |
+| **Two folding cans for the caught water** | 1,410 to 1,478 | 440 to 740 | 12 to 312 | about 19 L each, folded, beside the tub; on the road with it on the folded steps |
+| **Exchanger's outlet** | 1,000 to 1,140 | sun wall | 2,200 to 2,340 | was 860 to 1,010. Cap opens downward |
+| Duct from exchanger to outlet | 1,000 to 1,136 | 0 to 250 | 2,200 to 2,340 | new |
+| Preheater | 84 to 376 | 1,300 to 1,592 | 2,223 to 2,426 | now in line with the flat duct over the stairs; taper of 16 between them |
+| Straight duct after it | 155 to 305 | 1,002 to 1,300 | 2,250 to 2,400 | moved with it |
+| **Cold duct to the exchanger** | 155 to 305, then to 565 | 1,002 to 870, then 870 to 600 | 2,292 to 2,402 | the undrawn piece: between the two silencers, over the used-air silencer |
 | **Bath curtain** | 1,181 to 1,209 | 900 to 1,608 | 20 to 2,050 | in the wall's opening, drawn open toward y 1,608, away from the main switch |
 | Dryer in the entrance cupboard | out | | | DEC-061 |
 
@@ -29,7 +35,7 @@ Axes as in the plan: x from the front wall of the lower room to the rear, y from
 
 ## The 40 L from the shelf over the rear door
 
-**Into the entrance cupboard.** About 440 L are clear in it now, 250 of them counted as usable (ASSUMED). At home it holds 223 L and 38.5 kg, on the road 235 L and 36 kg. Label 50 kg parked, 40 on the road. **Its fixing FP-14 was counted once with 40 kg inside and once, for plan 5, with 25: it has to be run again with 40.**
+**Into the entrance cupboard.** About 440 L are clear in it now, 250 of them counted as usable (ASSUMED). At home it holds 229 L, cans below included, and 38.5 kg, on the road 235 L and 36 kg. Label 50 kg parked, 40 on the road. **Its fixing FP-14 was counted once with 40 kg inside and once, for plan 5, with 25: it has to be run again with 40.**
 
 - **Laptops, screen, cables, camera:** top shelf, in a lidded steel box. **Never charging there:** straw lies below and the control cabinet stands above. They charge in sight, as before. **Provisional until the fire owner answers,** because the cabinet with the alarms stands right above. If the answer is no, the box goes to the truck's cab at home too.
 - **Spare filters, 10 L,** and the garden's 10 L of spares that shared their booking: middle shelf.
@@ -78,6 +84,30 @@ The exchanger draws 45 L/s through the bath and asks for 300 cm² with the door 
 - **Price:** sounds and smells pass more easily than through a door, **and a curtain holds back no smoke.** The escape study gives the bath 40 to 95 s, less than the 3 minutes wanted; its second way out is the window with the ladder. **The fire owner has to say whether a curtain will do.** Drawn open it hangs about 20 from the coats.
 - The noise study already counted an open doorway. If you want a real door later, the rolling slats fit in the same opening for about 4.5 kg more.
 
+## The caught rinse water: two folding cans
+
+The garden pumps the caught water into two cans that go to a collection point. **Two rigid cans of 15 L need about 36 L; the entrance cupboard has 27 left.** So: two folding cans of polyethylene, about 19 L each, together 6 L folded and 0.8 kg. Such cans are sold as [a cube of 11.3 in, 287 mm](https://www.sportsmansguide.com/product/index/reliance-fold-a-carrier-water-container-25-or-5-gal?a=2278739), 0.25 to 0.39 kg each by shop (SOURCED); folded size and the kind of polyethylene are ASSUMED.
+
+- Filled with 12 L each they stand **in the rinse tub,** 600 x 300, which then catches a leak on the way. Label: rinse water, no drinking.
+- Looked at: rigid cans in the truck's bed (in frost and gone when the truck is away) and on the linen cabinet (under the bath's window, a way out). Both out.
+- **Garden and chemicals have to say yes to a folding can,** and it gets a day's trial with thinned, neutralized acid.
+
+## Fresh air: 3 m between outlet and intake
+
+| How it is measured | Before | Now | Asked |
+| --- | --- | --- | --- |
+| Level, straight through the house | 2.49 m | 2.53 m | |
+| **As a string over the roof, nearest edge to nearest edge, caps open downward** | 3.04 m | **3.06 m** | 3 |
+| The same, openings facing outward | 2.84 m | 2.88 m | |
+
+CALCULATED: outer faces y -137 and 2,283, roof's top at 2,560. **Air travels round the house, so the string counts:** [ASHRAE 62.1, addendum ag of 2024](https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_1_2022_ag_20240430.pdf) measures that way (read through a search page). SAF-14 says 3 m and leaves the way of measuring open, so **climate decides whether the string counts there.** 6 cm to spare are little: caps come first, then a tape.
+
+- **Farther back does not work:** the control cabinet fills the wall up to the ceiling from x 1,215. The 2,113 that a level 3 m needs lie in the garden, behind it.
+- **The outlet still sits above the bath's window,** 170 over the opening, as before. With that window open, used air can come back in. Climate has to say whether the exchanger pauses then.
+- The hood's flap: 3 m or more by the string too, with a cap that opens downward.
+- **Preheater:** straight air for 0.53 m before it and 0.3 after it, with a short taper right at its mouth. Its maker has to agree to that taper. Exchanger's ports on this side: ASSUMED.
+- The cold duct needs its insulation all round; it lies on the used-air silencer. Weight stays inside climate's duct line.
+
 ## The truck with the front steps in it
 
 `sim/loading/front_steps.py` lays everything over the loading plan's boxes: **no overlap, nothing in the coupler's way.** The tightest places are the front door's landing rail, 2 mm under the neck's lowest swing, and its beam, 5 mm. **Heights on a real truck come first.**
@@ -85,6 +115,7 @@ The exchanger draws 45 L/s through the bath and asks for 300 cm² with the door 
 | What | Before | Now |
 | --- | --- | --- |
 | Front steps | no place | across the front, on the spare wheel |
+| **Four leg pads** | on edge at the curb side | **the same place again:** ahead of the house's front, open to the sky, first in reach. For it the arms moved 35 and the table 30 toward the driver's side |
 | Two arms, both landing rails, the front door's beam | no place | behind and on top of the steps |
 | Box A (books, plates), box C (seats) | in | out |
 | Box B | 400 high | 232 high: tins and dry food only |
@@ -111,12 +142,13 @@ Weights ASSUMED unless marked.
 | Beam of the rear landing's rail (CALCULATED) | +3.5 | -3.5 |
 | Bar 0.96, yoke 0.26 (CALCULATED), shoes, bolts, slings | +1.9 | |
 | Rinse tub | +1.2 | |
+| Two folding cans | +0.8 | |
 | Bath curtain with rail | +1.6 | |
 | Closed strip with two grilles | +0.5 | |
 | Boxes A and C out, without what was in them | | -11.0 |
-| **Together** | **-5.3** | **-0.5** |
+| **Together** | **-4.5** | **-0.5** |
 
-- Likely sum 5,639 would become about 5,634 kg, 36 under the limit. The shared numbers thread books it.
+- Likely sum 5,639 would become about 5,634.5 kg, 35 under the limit. The shared numbers thread books it.
 - **Belongings booked stay as they are.** Named are 118.6 kg in the house (104.5 before) and 94.4 in the truck (110 before): its boxes are full long before the 120 kg.
 - Truck's rear axle: stays at about 4,050 lb with the booked 120 kg, 4,100 is our rule (CALCULATED, whole load on the axle).
 - **Hitch: about 1 to 3 kg less,** 3 are to spare (CALCULATED by hand, axles 5,610 behind the pin): the lines above +0.6; belongings -2 to -4, because the crates ride at x 3,240 to 3,834, although the entrance cupboard carries more. **So the crates stay at the rear end.** The shared numbers thread runs it again.
@@ -129,14 +161,16 @@ Weights ASSUMED unless marked.
 | Garden, front | shoe on the upper rail; is the way free past strings, lamp rods and skylight film? |
 | Chemicals | where the caught rinse water goes; tub, its width and thinned acid |
 | Fire | does a curtain do for the bath, and in which class; laptops in a steel box in the entrance cupboard |
+| Climate | string or level measure for SAF-14; exchanger with the bath's window open; caps, taper, ports |
+| Garden and chemicals | folding cans instead of rigid ones |
 | Fixings | FP-14 with 40 kg on the road; straps over the folded steps |
 | Trailer | truck heights, tie points, the posts and foot panels of the front steps |
 | CAD | the table at the top; clash check |
 
 ## Checks
 
-- **Plan check:** nothing overlaps, nothing missing. Trial drawing of the plan's blocks: FreeCAD to STEP PASS, 4428 of 4428, to Blender PASS, 5313 of 5313; clash check PASS, 589 close pairs, 0 unplanned. The drawing tool ends with FAIL on weight, 5,752 kg, because it takes the largest of several lists for each line; the shared numbers' likely sum is the one that counts.
+- **Plan check:** nothing overlaps, nothing missing. Trial drawing of the plan's blocks: FreeCAD to STEP PASS, 4503 of 4503, to Blender PASS, 5403 of 5403; clash check PASS, 594 close pairs, 0 unplanned. The drawing tool ends with FAIL on weight, 5,752 kg, because it takes the largest of several lists for each line; the shared numbers' likely sum is the one that counts.
 - **The clash check knows blocks.** Bar, yoke and curtain meet the real garden front, strings, film and coats first in the next house drawing.
-- The plan's own list: 5,541.5 kg, 5,546.6 before.
-- **Read by one separate reader:** 11 findings, among them an aluminium with too low a yield for the thin bar, the landing beam counted at twice its weight, and a tub that closed the aisle. All worked in or named here; the mends are read by their author only.
+- The plan's own list: 5,542.3 kg, 5,546.6 before.
+- **Read by one separate reader:** 11 findings, among them an aluminium with too low a yield for the thin bar, the landing beam counted at twice its weight, and a tub that closed the aisle. All worked in or named here; the mends are read by their author only, and so are the leg pads, outlet, duct and cans, which came later.
 - Run it: `PANELS=6 python interior/short/plan.py`, `python sim/loading/front_steps.py`, `python interior/storage/storage.py`, `pytest tests/test_storage.py tests/test_front_steps_in_truck.py tests/test_interior_short.py`.
