@@ -18,7 +18,7 @@
 
 **Garden**
 
-- [ ] **Before you go to the dosing machine: climate unit above it OFF, gas fans seen running, gas sensor quiet.** Taller than 6 ft 4 in (1.95 m): stoop. Afterwards unit on again.* <!-- climate, SAF-25 -->
+- [ ] **Before you go to the dosing machine: both climate units OFF, gas fans seen running, gas sensor quiet.** Taller than 6 ft 4 in (1.95 m): stoop. Afterwards units on again.* <!-- climate, SAF-25 -->
 - [ ] **[Empty the can under the dosing machine](17-rejected-food-can.md), fresh soda in.*** <!-- dosing -->
 - [ ] Dosing machine: light on top, page Overview, no puddle. <!-- dosing -->
 - [ ] Water moving in every loop? Leaves can wilt within 1 to 4 hours without it.* <!-- controls -->

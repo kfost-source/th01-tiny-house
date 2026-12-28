@@ -22,7 +22,7 @@
 
 A climate unit hangs above it, and its gas can burn. <!-- climate, SAF-25 -->
 
-- [ ] **Both climate units off. Gas sensor quiet. Gas fans at both units (planned) seen running. Glass door open. No flame, no power tool.*** <!-- climate, SAF-25 -->
+- [ ] **Both climate units off. Gas sensor quiet. Gas fans at both units (planned) seen running. Glass door open. No flame, no power tool. Keep it short.*** <!-- climate, SAF-25 -->
 - [ ] **A gas fan is missing or stands still: no work here, and the climate units stay off.*** <!-- climate, SAF-25 -->
 - [ ] **Scrubbing, hoses, an electronics box open:** unplug the machine first, at the plug outside the gas area.* <!-- climate, dosing -->
 - [ ] **With power, electronics boxes shut, touch no plug:** calibration, safety test, probes, "new water", pouring in cleaner and pressing Start.* <!-- climate, dosing -->

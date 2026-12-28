@@ -16,6 +16,12 @@
 - [ ] **The metal of landing rail and handrail feet counts as house metal. A tingle: [card 13](../cards/13-voltage-or-moved.md).** Wet with salty water the steps fail today's electric sum.* <!-- electrical -->
 - [ ] Ice on treads, latches, wheels: clear it before you step on. <!-- SAF-40, NO RULE -->
 
+## The rear landing and the climate units outside
+
+- [ ] **No flame, smoking, grill or heater within 10 ft (3 m) of the outdoor units, landing and steps included, at any time.** Their gas can burn. The distance is assumed, a gas trial comes. Engines stay 33 ft (10 m) from the house.* <!-- climate, SAF-25, SAF-23 -->
+- [ ] **Hissing, an oily smell or a gas alarm: out by the front door or a bed window,** [card 6](../cards/6-refrigerant-leak.md). The rear door stays shut: both leak trays reach over it. A sign on the glass door is planned.* <!-- climate, SAF-25 -->
+- [ ] **Alarm of an outdoor tray in frost: keep off the rear steps.** Melt water freezes there.* <!-- climate, SAF-40 -->
+
 ## Something has changed
 
 - [ ] **The house has slid, or a tingle: [card 13](../cards/13-voltage-or-moved.md) first, before anybody goes to the steps.** <!-- electrical, SAF-40 -->

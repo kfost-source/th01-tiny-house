@@ -11,7 +11,7 @@
 Also after three idle days, before the machine restarts, and before every new bottle of acid. <!-- dosing -->
 
 1. **Look at the screen first.** An alarm: write it down. **Acid alarm: [page 14](14-plant-food.md) first.** Still busy: wait. Lamp "Can full" on: next part. <!-- dosing -->
-2. **Climate unit above off, gas fans seen running, gas sensor quiet. Machine off.** Goggles, gloves. Window open or fan on. Hose off at its coupling, then slide the can out, lid open, face well to the side. Wait until foaming ends. <!-- dosing -->
+2. **Both climate units off, gas fans seen running, gas sensor quiet. Machine off.** Goggles, gloves. Window open or fan on. Hose off at its coupling, then slide the can out, lid open, face well to the side. Wait until foaming ends. <!-- dosing -->
 3. **Stir first,** dip a clear cup, test with a strip for pH 5 to 9. After an alarm or a reset also with the garden's hand meter: **both must show 7 or more.** <!-- dosing -->
 4. **Under 7:** dissolve 4 oz (120 g) of baking soda in 1 pint (½ L) of water, pour it in slowly. Lid open, stir, test after an hour. **Then still 6 to 7: no more soda, stir and wait.** Still under 6, or always short of 7: leave it full, machine stays off, call the maker. <!-- dosing, NO RULE -->
 5. **7 or more:** has the rear dirty tank room? Over 2 gal (8 L) in the can: take the rest out with a jug first. Pour slowly through the funnel behind the machine, close its cap.* <!-- dosing, water -->

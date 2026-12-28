@@ -8,7 +8,7 @@
 - **Moving-day clock 40 minutes longer:** the steps have minutes of their own (ASSUMED). 100 miles with two people: ready at about 18:15, 23:05 if every step is slow. Arrive 6 hours before sunset. **The alarm tests come on top, 3 hours or more:** requirements has to say whether one listening time may cover several alarms.
 - **Packing page follows DEC-084, provisional** until the shared numbers have counted the truck's rear axle again; new picture `sim/loading/truck-with-steps.svg`.
 - **One separate reader, 30 findings worked in or passed on, before the packing page changed; a second reader found 12 more in the mends and the packing page, worked in; those last mends are read by their author only.** Everything is still to be tried.
-- **Files:** `handbook/`, `sim/moving/`, `reports/gate-4/owner-guides.md` (last part: nine open points for the owners of the designs), `reports/gate-4/moving-day.md`. Still to be copied to Kurt's computer.
+- **Files:** `handbook/`, `sim/moving/`, `reports/gate-4/owner-guides.md` (last part: ten open points for the owners of the designs), `reports/gate-4/moving-day.md`. Still to be copied to Kurt's computer.
 
 ## Floor plan 5: places for the small things, daylight (2026-12-28)
 
