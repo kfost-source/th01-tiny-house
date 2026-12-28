@@ -46,8 +46,8 @@ def test_hot_water_that_may_flow_at_rest_switches_the_heater_off():
 
 def test_cold_water_behind_a_shut_valve_while_water_flows_shuts_the_taps():
     c = L.Water(); s = dict(day().sense(), house_shut=True, cold_there=True, water_wanted=True); say = []
-    for t in range(0, 119): say = []; assert c.hot_lock(*(lambda: (c.nvm.update(gap=1.0), (float(t), s, True, True, 4.0, True, False, say))[1])())
-    c.nvm["gap"] = 1.0; assert not c.hot_lock(120.0, s, True, True, 4.0, True, False, say) and "use the canister" in say[-1]
+    for t in range(0, 119): say = []; assert c.hot_lock(*(lambda: (c.nvm.update(gap=1.0, flow_s=0.0), (float(t), s, True, True, 4.0, False, say))[1])())
+    c.nvm["gap"] = 1.0; assert not c.hot_lock(120.0, s, True, True, 4.0, False, say) and "use the canister" in say[-1]
 
 
 def test_a_filling_relay_that_sticks_is_said_after_five_minutes():
@@ -188,7 +188,7 @@ def test_no_errand_to_tank_or_breaker_beside_a_call_to_leave(gas):
 
 def test_a_wanted_contact_that_says_no_accuses_nobody_else():
     h = day(); h.faults = {"water_wanted": False}; h.tap["kitchen"] = True; h.run(120, 2)
-    assert says(h, "wanted says no while a tap runs") and not says(h, "house valve") and not says(h, "hot water flow") and not says(h, "light sensor") and h.flow["kitchen"] > 0 and h.out["PWR"]["hot_water"], words(h)
+    assert says(h, "although water has just run") and not says(h, "house valve") and not says(h, "hot water flow") and not says(h, "light sensor") and h.flow["kitchen"] > 0 and h.out["PWR"]["hot_water"], words(h)
     h.tap["kitchen"] = False; h.run(200, 2); assert h.out["WTR"]["taps"], words(h)
 
 
@@ -197,12 +197,12 @@ def test_cold_taps_are_named_only_while_they_may_run():
     h.faults["house_valve"] = "stuck open"; h.run(120, 2); assert says(h, "hot water is off") and not says(h, "cold taps"), words(h)
 
 
-def test_a_leak_in_the_common_pipe_shows_during_a_filling_with_the_by_pass_shut():
-    h = day(); h.faults = {"hidden_leak": True}; push(h, "fill"); h.leak["pipes"] = 2.0; h.run(90, 2); assert h.valve == 0 and h.lost < 4, h.lost
+def test_a_leak_in_the_common_pipe_shows_during_a_rinse_with_the_by_pass_shut():
+    h = day(); h.faults = {"hidden_leak": True}; push(h, "rinse1"); h.leak["pipes"] = 2.0; h.run(90, 2); assert h.valve == 0 and h.lost < 4, h.lost
 
 
 def test_a_rinse_wire_that_blinks_begins_no_new_ten_minutes():
-    w = L.Water(); w.nvm["gap"] = 1.0; seen = [w.rinse_time(t % 300 != 0) for t in range(1, 3000)]; assert seen[100] and not any(seen[1000:1190])
+    w = L.Water(); w.nvm["gap"] = 1.0; seen = [w.rinse_time(float(t), t % 300 != 0) for t in range(1, 3000)]; assert seen[100] and not any(seen[1000:1190])
 
 
 def test_a_stuck_filling_relay_blames_only_itself():
@@ -223,3 +223,48 @@ def test_a_full_tank_whose_sensor_sticks_at_the_top_is_said():
 
 def test_typing_the_gust_in_ends_its_call():
     h = day(); h.faults = {"forecast_gust": None}; h.run(900, 5); assert says(h, "no believable gust"); h.forecast_wind = 4.0; h.forecast_wind_h = 0.0; h.run(30, 5); assert not says(h, "no believable gust"), words(h)
+
+
+# 8. what the second reader found
+def test_a_dry_pan_and_the_seen_press_fill_the_tank_and_keep_the_house_in_water():
+    h = day(hour=9.0); h.feed_leak = 1.2; h.run(3000, 5); assert says(h, "topped up again and again"); h.feed_leak = 0.0; h.run(600, 5)
+    assert not says(h, "is not believed") and not says(h, "without end"), words(h)
+    push(h, "seen"); h.run(1500, 5); assert h.feed_l >= 24 and not says(h, "leak") and h.out["WTR"]["main_valve"], (h.feed_l, words(h)); h.tap["kitchen"] = True; h.run(20, 2); assert h.flow["kitchen"] > 0
+
+
+@pytest.mark.parametrize("first", ("fill", "rinse1"))
+def test_a_rinse_right_after_a_filling_or_rinse_is_no_leak(first):
+    h = day(); push(h, first); h.run(640, 2); rinse(h); assert h.kr2 and h.out["WTR"]["main_valve"] and not says(h, "leak"), words(h)
+
+
+def test_a_filling_into_the_heater_with_the_by_pass_shut_is_no_leak():
+    h = day(); h.faults = {"hidden_leak": True}; push(h, "fill"); h.leak["pipes"] = 4.0; h.run(230, 2); assert h.valve == 1, "15 L into the heater"
+    h.run(900, 2); assert h.valve == 0, "it goes on for longer than a filling"
+
+
+def test_the_road_after_a_delivery_raises_no_call_at_arrival():
+    h = H.House(hour=9.0, t_out=15, soc=1.0); h.run(10, 2); h.deliver = True; h.run(3600, 10); h.knob = "TRAVEL"; h.run(600, 10); h.feed_l = 0.0; h.run(600, 10); h.knob = "HOME"; h.run(1500, 5); assert h.feed_l > 20 and not says(h, "topped up"), words(h)
+
+
+def test_a_tank_filled_by_the_hose_before_still_shows_a_jump_to_full():
+    h = H.House(hour=9, t_out=15, soc=1.0); h.level["fresh"] = .6; h.shore_water = True; h.run(2 * 3600, 10); assert h.level["fresh"] > .9; h.shore_water = False; h.run(10, 5)
+    while h.level["fresh"] > .73: draw(h, 200); h.run(900, 10)
+    h.faults = {"lvl_fresh": 1.0}; h.run(60, 5); assert says(h, "reads full"), words(h)
+
+
+@pytest.mark.parametrize("s", (6, 10, 14, 40, 120))
+def test_short_draws_beside_a_dead_wanted_contact_accuse_nobody_else(s):
+    h = day(); h.faults = {"water_wanted": False}
+    for _ in range(3): draw(h, s); h.run(200, 2)
+    assert says(h, "although water has just run") and not says(h, "house valve") and not says(h, "hot water flow") and not says(h, "light sensor") and h.out["WTR"]["taps"], words(h)
+
+
+def test_the_seen_button_pressed_for_something_else_wipes_no_count():
+    h = day(hour=9.0); h.feed_leak = .3; heard = []
+    for _ in range(6): h.run(290, 5); heard.append(bool(says(h, "topped up"))); push(h, "seen", 10)
+    assert any(heard)
+
+
+def test_two_top_ups_days_apart_are_no_split_tank():
+    h = H.House(hour=9.0, t_out=15, soc=1.0); h.shore = True; h.sun_w = lambda now: 1500.0; h.run(60, 5)
+    for _ in range(3): h.feed_l = 23.9; h.run(600, 10); assert not says(h, "topped up"), words(h); h.run(90000, 60)

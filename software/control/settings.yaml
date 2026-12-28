@@ -12,7 +12,10 @@ leak:
   uv_after_s: 10         # light this long after water was wanted: the sensor or the lamp's relay lies. ASSUMED
   level_top: 0.98        # the hose stops at fill_to, so a tank over this that rose without the hose is a wrong sensor. ASSUMED
   level_jump_l: 6        # above twice what its meter let through. ASSUMED
-  wish_s: 15             # "wanted" says no while a tap runs, for this long. ASSUMED
+  level_look_s: 900      # the level is compared with the lowest of about this long. ASSUMED
+  wish_after_s: 75       # lamp and house valve stay on for 65 s after water has run (lines 917 to 920). ASSUMED
+  rinse_out_s: 30        # a rinse relay that has let go for this long begins anew. ASSUMED
+  wish_s: 15             # "wanted" says no although water has just run, for this long. ASSUMED
   house_s: 20            # house valve open, or hot water let through, this long while it belongs shut (lines 494, 495). ASSUMED
   cold_s: 120            # "cold water is there" behind a shut house valve while water flows (line 496). ASSUMED
   filling_s: 300         # filling lasts four minutes by its own timer (lines 497, 927)
@@ -275,6 +278,8 @@ garden:
   feed_ran_s: 60         # the feed pump ran this long: a delivery, and no top-up counts any more. ASSUMED
   top_end_s: 60          # no flow for this long ends a top-up. ASSUMED
   top_least_l: 0.5       # less is a meter's noise. ASSUMED
+  feed_refill_l: 22.5    # what a delivery of 20 L draws, garden-draft12.md
+  top_apart_s: 86400     # two top-ups further apart than this are ordinary losses. ASSUMED
   feed_most_s: 600       # and longer than this it is a contact that lies. ASSUMED
   top_most_l: 30         # litres topped up since the last delivery, more than a whole tank: call. ASSUMED
   top_ups: 2             # so many without a delivery: call. Garden, garden-draft12.md

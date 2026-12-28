@@ -156,9 +156,10 @@ class Controller:
         if self.hold("gap", now, s["flow_main"] is not None and all(s[f"flow_{z}"] is not None for z in ZONES) and main - both > max(c["mismatch_l_min"], c["mismatch_share"] * main), c["mismatch_s"]): why = why or "water lost between the meters"
         if self.hold("long", now, tot >= c["flow_l_min"], c["long_draw_s"]) and not long_ok: why = why or "water ran for 10 minutes without a break"
         return why
-    def rinse_time(self, told):
+    def rinse_time(self, now, told):
         """True while a filling or rinse runs, for `rinse_s` at most: a relay that sticks must not blind the look for leaks."""
-        n = self.nvm; n["rinse_run"] = min(2 * CFG["leak"]["rinse_s"], n.get("rinse_run", 0.0) + n["gap"]) if told else max(0.0, n.get("rinse_run", 0.0) - n["gap"])      # forgotten as slowly as it came: a wire that blinks begins no new ten minutes
+        n = self.nvm; n["rinse_run"] = min(2 * CFG["leak"]["rinse_s"], n.get("rinse_run", 0.0) + n["gap"]) if told else 0.0 if self.hold("rinse_out", now, True, CFG["leak"]["rinse_out_s"]) else n.get("rinse_run", 0.0)      # a wire that blinks begins no new ten minutes, a relay that has let go does
+        if told: self.hold("rinse_out", now, False, 1)
         return bool(told) and n["rinse_run"] <= CFG["leak"]["rinse_s"]
     def night(self, now, s):
         """People may be asleep: the diesel heater stays off. The timer relay and the bed switch come in on one contact; the own clock backs them up. A broken wire counts as night."""
@@ -381,9 +382,10 @@ class Water(Controller):
         limit = c["arrival_l_min"] if mode == "ARRIVAL" else c["flow_l_min"]       # after the road the pipes are tested with a finer limit
         tot = max([main or 0, sum(f or 0 for f in flows.values())])
         if wet: why = why or f"floor wet: {wet[0]}"
-        supply = self.nvm.get("go", False) and (s["lvl_fresh"] is None or s["lvl_fresh"] > .03); rest = self.nvm.setdefault("rest", {}); tap = self.taps(now, s, supply, rest)      # a resting zone gives no water, so its contact is not judged
-        alarms += [f"tap contact in {z} is not believed" for z in ZONES if self.nvm.get(f"tap_{z}") and z not in rest]
-        rinse = self.rinse_time(s["rinsing"] is True or s["filling"] is True) and not self.hold("byp_shut", now, s["bypass_shut"] is True and s["btn_rinse2"] is not True, c["settle_s"]); why = why or self.leak_signs(now, s, tap, limit, c["no_fixture_s"], rinse)
+        supply = self.nvm.get("go", False) and (s["lvl_fresh"] is None or s["lvl_fresh"] > .03); rest = self.nvm.setdefault("rest", {}); dry = {"garden": now} if bus.get(now, "feed_leak") is True else {}; tap = self.taps(now, s, supply, {**rest, **dry})      # a resting zone gives no water, so its contact is not judged; nor does the garden while its feed tank seems split
+        alarms += [f"tap contact in {z} is not believed" for z in ZONES if self.nvm.get(f"tap_{z}") and z not in rest and z not in dry]
+        rinse = self.rinse_time(now, s["rinsing"] is True or s["filling"] is True) and not self.hold("byp_shut", now, s["bypass_shut"] is True and s["btn_rinse2"] is not True and not self.held.get("is_fill"), c["settle_s"]); self.held["is_fill"] = s["filling"] is True or bool(self.held.get("is_fill")) and s["rinsing"] is True      # a filling runs into the heater, too, with the by-pass shut
+        why = why or self.leak_signs(now, s, tap, limit, c["no_fixture_s"], rinse)
         # a draw at its limit is no leak: that zone alone rests until its tap has been shut. A leak hidden behind the tap shows itself then
         for z in ZONES:
             if self.held.get("over", {}).get(z): rest.setdefault(z, now)
@@ -395,19 +397,20 @@ class Water(Controller):
         if not bad and sum(flows.values()) - main > max(c["mismatch_l_min"], c["mismatch_share"] * tot): alarms.append("main meter reads low")
         if bad: alarms.append("water meter broken")
         # the lamp burns only while water is wanted, and the house valve opens only on its light (lines 906, 915 to 919, DEC-069). So it is judged while water is wanted, and light at rest means a sensor or relay that lies
+        self.nvm["flow_s"] = 0.0 if tot >= c["flow_l_min"] else min(1e6, self.nvm.get("flow_s", 1e6) + self.nvm["gap"])      # seconds since water ran: lamp and house valve stay on for about a minute after it
         wanted, lit = s["water_wanted"], s["uv_ok"]; again = self.pressed(s["btn_water"], "btn")
         # gas and a dead supply A darken a healthy lamp, and the wire holds the water back meanwhile. A lamp that failed stays failed until a person has pressed the water reset: that press allows one try
         dead = sum(tray_dead(s).values()) > 0; tray = self.nvm["tray_x"] = self.hold("tray_s", now, dead, CFG["gas_fans"]["proven_s"]) or self.nvm.get("tray_x", False) and lit is not True and not self.pressed(s["btn_alarm"], "btn_x")      # its relay keeps the lamp dark until the reset. A short blip leaves nothing behind, and a lamp that is lit proves the relay back
         excused = s["supply_a"] is False or bool(({k for k in ("refr_rooms", "refr_garden", "batt_gas") if s[k] is not False} | set(bus.get(now, "emergency") or ())) - {"person"}) or dead or tray
         if self.hold("uv_dark", now, wanted is True and lit is not True and not excused, c["uv_wait_s"]): self.nvm["uv_dark"] = True
         elif again: self.nvm["uv_dark"] = False
-        if self.hold("uv_lies", now, wanted is False and not (tot >= c["flow_l_min"] and any(s[f"tap_{z}"] is True for z in ZONES)) and lit is True and s["house_shut"] is not False, c["uv_after_s"]): self.nvm["uv_lies"] = True
+        if self.hold("uv_lies", now, wanted is False and self.nvm["flow_s"] > c["wish_after_s"] and lit is True and s["house_shut"] is not False, c["uv_after_s"]): self.nvm["uv_lies"] = True
         elif again and lit is False: self.nvm["uv_lies"] = False
         uv = lit is not None and not self.nvm.get("uv_dark") and not self.nvm.get("uv_lies")
-        lock = self.hot_lock(now, s, wanted, lit, tot, any(s[f"tap_{z}"] is True for z in ZONES), again, alarms)
+        lock = self.hot_lock(now, s, wanted, lit, tot, again, alarms)
         if self.nvm.get("uv_lies"): alarms.append("the light sensor of the water lamp says lit while the lamp rests: taps shut, untreated water could pass. Drink from the bottle")
         if self.hold("uv_wish", now, wanted is None, c["supply_s"]): alarms.append("the contact that says water is wanted is silent, a wire is broken: nobody watches the water lamp")
-        n = self.nvm; n["drip_s"] = min(c["wanted_s"] + 300.0, max(0.0, n.get("drip_s", 0.0) + n["gap"] * (1.0 if wanted is True else -0.5))) if tot < c["flow_l_min"] else 0.0      # a dripping tap asks again and again, so the seconds are added up
+        n = self.nvm; n["drip_s"] = min(c["wanted_s"] + 300.0, max(0.0, n.get("drip_s", 0.0) + n["gap"] * (1.0 if wanted is True else -0.5))) if tot < c["flow_l_min"] and not dry else 0.0      # a dripping tap asks again and again, so the seconds are added up
         if n["drip_s"] >= c["wanted_s"]: alarms.append("water is wanted without end: a tap drips, or its switch is stuck, and the water lamp burns on")
         for h, text in (("a", "24 V supply A is gone, or it was within the last half hour: a tap that stays dry waits for it"), ("b", "24 V supply B is gone: the flush pump rests, flush with a bucket")):
             if self.hold(f"supply_{h}", now, s[f"supply_{h}"] is not True, c["supply_s"]): alarms.append(text if s[f"supply_{h}"] is False else f"the contact of 24 V supply {h.upper()} is silent: a wire is broken")
@@ -415,6 +418,8 @@ class Water(Controller):
         n = self.nvm; now_l = s["lvl_fresh"]; low, came = n.get("lvl_low", (now_l, 0.0)); came += (s["flow_fill"] or 0.0) * n["gap"] / 60      # the lowest level of late, and what the hose has brought since
         if now_l is None or mode == "TRAVEL": n.pop("lvl_low", None)
         else: n["lvl_low"] = (now_l, 0.0) if low is None or now_l <= low + .005 or n.get("lvl_jump") and again else (low, came)
+        n["lvl_t"] = n.get("lvl_t", 0.0) + n["gap"]
+        if n["lvl_t"] > c["level_look_s"] and now_l is not None and mode != "TRAVEL" and now_l < c["level_top"]: n["lvl_low"] = (now_l, 0.0); n["lvl_t"] = 0.0      # an old filling hides no jump of today
         if None not in (low, now_l) and mode != "TRAVEL" and s["flow_fill"] is not None and now_l >= c["level_top"] and (now_l - low) * TANKS["fresh"] > 2 * came + c["level_jump_l"]: n["lvl_jump"] = True
         elif again or s["lvl_fresh"] is None or s["lvl_fresh"] < c["level_top"]: self.nvm["lvl_jump"] = False
         if self.nvm.get("lvl_jump"): alarms.append("the drinking tank reads full from one moment to the next: its level sensor is wrong, and a leak or an empty tank would stay unseen. Look under the tank and have the sensor looked at")
@@ -454,7 +459,7 @@ class Water(Controller):
         if mode != "ARRIVAL": self.nvm.pop("arrived", None); testing = False
         else: testing = now - self.nvm.setdefault("arrived", now) < c["arrival_test_s"]
         go = why is None and not bad and uv and lock
-        zone = {"kitchen": m["taps"] and not full["waste"], "toilet": m["taps"] and not full["waste"], "bath": m["taps"] and not full["grey"], "garden": m["garden_water"] and bus.get(now, "feed_leak") is not True}      # a feed tank that seems split gets no more drinking water
+        zone = {"kitchen": m["taps"] and not full["waste"], "toilet": m["taps"] and not full["waste"], "bath": m["taps"] and not full["grey"], "garden": m["garden_water"] and not dry}      # a feed tank that seems split gets no more drinking water
         main_on = bool(go and any(zone.values()))
         zone = {z: bool(go and v and not testing) for z, v in zone.items()}; self.nvm["go"] = any(zone.values()); zone = {z: v and z not in rest for z, v in zone.items()}
         # city water: its valve takes 10 W, so it opens only for a tank that has room, and it shuts again when no water comes, because then no hose is on. It looks again every `hose_again_s`, and at a press of the button for long draws. The night without shore power has no watt for it
@@ -464,24 +469,24 @@ class Water(Controller):
         hose = hose and n["no_hose"] <= 0
         out = {"danger": loud(alarms), "taps": lock and not n.get("uv_lies"), "fill": hose and (lvl is not None or now - self.held.get("long_t", -1e9) < c["long_ok_s"]) and not (self.nvm.get("tank_leak") or s["wet_tanks"] is not False) and mode != "TRAVEL", "main_valve": main_on, "pump": main_on and (lvl > c["dry_level"] if lvl is not None else not n.get("fill_stuck")) and back >= CFG["power"]["starts_s"]["pump"], "draw_soon": any(self.held.get("soon", {}).values()) or any(z in rest for z in ZONES), **{f"zone_{z}": v for z, v in zone.items()}}
         self.held["fill_was"] = out["fill"]; self.held["taps_on"] = out["taps"]; out.update(self.rinse(now, s, flows, main))
-        return out, {"hot_stuck": bool(n.get("hot_stuck")), "rinse": rinse, "leak": why or "", "water_on": self.nvm["go"], "wtr_alarm": alarms, **self.boots(now), "flushing": (flows["toilet"] or 0) >= c["flow_l_min"], "resting": list(rest), "waste_full": full["waste"], "levels": {k: s[f"lvl_{k}"] for k in ("fresh", "grey", "waste", "garden")}}
+        return out, {"hot_stuck": bool(n.get("hot_stuck")), "rinse": rinse, "leak": why or "", "water_on": self.nvm["go"], "wtr_alarm": alarms, **self.boots(now), "flushing": (flows["toilet"] or 0) >= c["flow_l_min"], "resting": sorted({*rest, *dry}), "waste_full": full["waste"], "levels": {k: s[f"lvl_{k}"] for k in ("fresh", "grey", "waste", "garden")}}
 
 
-    def hot_lock(self, now, s, wanted, lit, tot, tapped, again, alarms):
+    def hot_lock(self, now, s, wanted, lit, tot, again, alarms):
         """The water lock's four wires to the program (lines 494 to 497, reports/gate-3/wiring-hot-lock.md). True while the taps may run.
         House valve: it belongs shut while nobody wants water, while the lamp is dark, and while this program holds the taps. Open then: it sticks or its wire is broken. The lamp burns by itself, and pump and main valve rest over TAPS. Where the lamp was dark meanwhile, up to 2 L from the pressure tank may have passed it."""
         c = CFG["leak"]; n = self.nvm; shut = s["house_shut"]; power = s["supply_a"] is not False or s["supply_b"] is not False      # without any 24 V its relay is out as well
         rest = wanted is False or lit is False or self.held.get("taps_on") is False
-        # water runs from an open tap and "wanted" says no: then that contact lies, and it may accuse nobody else
-        if self.hold("wish_lies", now, wanted is False and tapped and tot >= c["flow_l_min"], c["wish_s"]): n["wish_lies"] = True
+        # water ran just now, lamp and house valve are on by wire, and "wanted" says no: then that contact lies, and it may accuse nobody else
+        if self.hold("wish_lies", now, wanted is False and n["flow_s"] < c["wish_after_s"] and lit is True and shut is False, c["wish_s"]): n["wish_lies"] = True
         elif wanted is True: n["wish_lies"] = False
-        if n.get("wish_lies"): alarms.append("the contact that says water is wanted says no while a tap runs: have it looked at. Nobody watches the water lamp until then")
-        asleep = wanted is False and not n.get("wish_lies") and not (tapped and tot >= c["flow_l_min"])      # truly nobody wants water
+        if n.get("wish_lies"): alarms.append("the contact that says water is wanted says no although water has just run: have it looked at. Nobody watches the water lamp until then")
+        asleep = wanted is False and not n.get("wish_lies") and n["flow_s"] > c["wish_after_s"]      # truly nobody wants water
         rest = rest and (asleep or lit is False or self.held.get("taps_on") is False)
         if self.hold("house_open", now, shut is False and rest and power, c["house_s"]): n["house_open"] = True
         elif again and shut is True: n["house_open"] = n["house_dark"] = False
         if n.get("house_open") and shut is False and lit is not True: n["house_dark"] = True
-        if n.get("house_open"): alarms.append("the house valve of the water stands open while it belongs shut, or its wire is broken: taps shut, use the canister." + (" Untreated water may have passed. No tap until the water reset, then run each tap for a minute" if n.get("house_dark") else " Have it looked at, then press the water reset"))
+        if n.get("house_open"): alarms.append("the house valve of the water stands open while it belongs shut, or the wire of the valve or of the lamp sensor is broken: taps shut, use the canister." + (" Untreated water may have passed. No tap until the water reset, then run each tap for a minute" if n.get("house_dark") else " Have it looked at, then press the water reset"))
         if self.hold("hot_stuck", now, s["hot_open"] is True and asleep, c["house_s"]): n["hot_stuck"] = True
         elif again and s["hot_open"] is False: n["hot_stuck"] = False
         if self.hold("cold_stuck", now, s["cold_there"] is True and shut is True and tot >= c["flow_l_min"], c["cold_s"]): n["cold_stuck"] = True
@@ -845,14 +850,16 @@ class Garden(Controller):
         """The garden's feed tank of 25 L (T-501, reports/gate-3/garden-draft12.md). A split tank runs into its pan and out of the house, and the top-up fills it again and again: so a top-up that ends in a full tank is counted, and a delivery wipes the count."""
         g = CFG["garden"]; n = self.nvm; full = s["feed_24"]; flow = (s["flow_garden"] or 0) > .3; runs = s["feed_runs"]
         n["ran_s"] = n.get("ran_s", 0.0) + n["gap"] if runs is True else 0.0; long = n["ran_s"] > g["feed_most_s"]      # a delivery empties the tank within five minutes: longer is a contact that lies
-        if n["ran_s"] >= g["feed_ran_s"] and not long: n["top_ups"] = -1; n["top_l"] = n["since_l"] = 0.0      # the refill after it is no top-up without a delivery
+        if n["ran_s"] >= g["feed_ran_s"] and not long: n["top_ups"] = -1; n["top_l"] = 0.0; n["since_l"] = -g["feed_refill_l"]      # the refill after it is no top-up without a delivery
+        if self.mode(now, bus) == "TRAVEL": n["top_ups"] = -1; n["top_l"] = 0.0; n["since_l"] = -g["feed_refill_l"]; n["feed_leak"] = False      # it is emptied for the road
         if long: alarms.append("the contact of the garden's feed pump says for over ten minutes that it runs: its wire or the pump's relay is stuck, and a leaking feed tank would stay unseen. Have it looked at")
         n["since_l"] = n.get("since_l", 0.0) + (s["flow_garden"] * n["gap"] / 60 if flow else 0.0)      # a tank that loses water faster than a litre a minute is topped up without a pause
         if flow: n["top_l"] = n.get("top_l", 0.0) + s["flow_garden"] * n["gap"] / 60
+        n["top_age"] = min(1e6, n.get("top_age", 0.0) + n["gap"])
         if self.hold("top_end", now, not flow, g["top_end_s"]):
-            if n.get("top_l", 0.0) >= g["top_least_l"] and full is True: n["top_ups"] = n.get("top_ups", 0) + 1
+            if n.get("top_l", 0.0) >= g["top_least_l"] and full is True: n["top_ups"] = min(n.get("top_ups", 0), 0 if n.get("top_age", 0.0) > g["top_apart_s"] else 99) + 1; n["top_age"] = 0.0      # a little lost in days is no split tank
             if full is True or n.get("top_l", 0.0) < g["top_least_l"]: n["top_l"] = 0.0      # interrupted by a rest or a power cut: the rest of it belongs to the same top-up
-        if self.pressed(s["btn_seen"], "btn_feed"): n["top_ups"] = 0; n["since_l"] = 0.0
+        if self.pressed(s["btn_seen"], "btn_feed") and n.get("feed_leak"): n["top_ups"] = 0; n["since_l"] = 0.0
         if n.get("top_ups", 0) >= g["top_ups"] or n["since_l"] > g["top_most_l"]: n["feed_leak"] = True
         elif n.get("top_ups", 0) <= 0 and n["since_l"] < g["top_most_l"]: n["feed_leak"] = False
         if n.get("feed_leak"): alarms.append("the garden's feed tank was topped up again and again without a delivery: it may leak, and drinking water runs away unseen. No more water runs to it. Look into its pan, then press the seen button")
@@ -1053,7 +1060,7 @@ class Panel(Trip):
         water_reset = self.pressed(s["btn_water"], "btn2")
         if water_reset: self.nvm["tank_leak"] = False; self.nvm.pop("book", None)
         if SECOND_OPINION:
-            if self.leak_signs(now, s, tap, c["flow_l_min"], c["second_opinion_s"], self.rinse_time(bus.get(now, "rinse") is True)): self.nvm["leak"] = True
+            if self.leak_signs(now, s, tap, c["flow_l_min"], c["second_opinion_s"], self.rinse_time(now, bus.get(now, "rinse") is True)): self.nvm["leak"] = True
             if water_reset: self.nvm["leak"] = False; self.nvm["idle_l"] = {}; self.held = {**{k: v for k, v in self.held.items() if k in PANEL_KEEPS or k.startswith("co_")}, "btn_long": True}      # forgets what it measured of the water, and nothing else
             for z in ZONES:
                 if self.hold(f"over_{z}", now, self.held.get("over", {}).get(z, False), 60): self.nvm["leak"] = True      # the water controller should have rested that zone by now

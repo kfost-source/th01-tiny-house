@@ -161,7 +161,7 @@ def test_dead_heat_alarm_is_told_and_no_shower_or_single_sensor_empties_the_hous
 
 
 def test_long_garden_refill_rests_and_goes_on_without_shutting_the_house_off():
-    h = H.House().run(30); h.tap["garden"] = True; got = 0
+    h = H.House().run(30); h.nvm["GDN"]["since_l"] = -22.5; h.tap["garden"] = True; got = 0      # after a delivery
     for _ in range(1800):
         h.step(1); got += h.flow["garden"] / 60
         if got >= 34: h.tap["garden"] = False
