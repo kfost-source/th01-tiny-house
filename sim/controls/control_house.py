@@ -53,6 +53,9 @@ class View:
     def get(self, now, *a, **k): return self.bus.get(now + self.off, *a, **k)
 
 
+CO_DEVICES = [k for k, v in L.alarm_test.DEVICES.items() if v == "co"]      # two listed alarms and two low-level sensors
+
+
 class House:
     def __init__(self, t_out=5.0, people=2, hour=0.0, knob="HOME", soc=0.8, sun_w=lambda now: 0.0, t_room=20.0, t_batt=10.0, server=True, ask=None, health=1.0, faults=()):
         self.now = self.start = hour * 3600.0; self.t_out = t_out if callable(t_out) else (lambda now: t_out)
@@ -65,7 +68,7 @@ class House:
         self.win = {"desk": False, "lounge": False, "rear": False, "bath": False}; self.pin_share = .20; self.cargo = 0.0; self.ticket = EMPTY_KG; self.payload = 2041.0
         self.faults = dict(faults); self.nvm = {n: {} for n in L.CONTROLLERS}; self.ctl = {n: k(self.nvm[n]) for n, k in L.CONTROLLERS.items()}
         self.bus = L.Bus(); self.out = {n: {} for n in L.CONTROLLERS}; self.kick = dict.fromkeys(L.CONTROLLERS, self.now); self.trips = {n: [] for n in L.CONTROLLERS}; self.off = set(); self.was = dict.fromkeys(L.CONTROLLERS, True)
-        self.valve = 0.0; self.leak_relay = self.co_latch = self.lit_was = self.cut = self.dropped = self.stands = self.siren_was = self.reset_was = self.fresh = self.air_latch = self.batt_wet = self.half_out = self.run_dry = False; self.rinse_t = self.fill_t = None; self.kr2 = self.kfl = self.house_stood = self.hot_open = self.trip_ready = self.byp_open = self.dv107 = self.probe_hot = self.feeds = self.deliver = self.topping = False; self.cold_there = True; self.feed_l, self.feed_leak, self.byp, self.rinse_was = 25.0, 0.0, 0.0, ""; self.kfe = True; self.garden_high = self.garden_drain = False; self.top_s = 0.0; self.co_fan_s = self.warm_s = self.bare_s = 0.0; self.lv_open = {"a": False, "b": False}; self.server, self.ask = server, ask; self.off_by_hand = False; 
+        self.valve = 0.0; self.leak_relay = self.co_latch = self.lit_was = self.cut = self.dropped = self.stands = self.siren_was = self.reset_was = self.fresh = self.air_latch = self.batt_wet = self.half_out = self.run_dry = False; self.rinse_t = self.fill_t = None; self.kr2 = self.kfl = self.house_stood = self.hot_open = self.trip_ready = self.byp_open = self.dv107 = self.probe_hot = self.feeds = self.deliver = self.topping = False; self.cold_there = True; self.feed_l, self.feed_leak, self.byp, self.rinse_was = 25.0, 0.0, 0.0, ""; self.kfe = True; self.garden_high = self.garden_drain = False; self.top_s = 0.0; self.dark_chain = False; self.co_fan_s = self.warm_s = self.bare_s = 0.0; self.lv_open = {"a": False, "b": False}; self.server, self.ask = server, ask; self.off_by_hand = False; 
         self.stow(knob == "TRAVEL"); self.gusts = [(self.now - 3600, self.wind)]; self.trip_gust = 5.0; self.storm_due = False; self.drain_full = {"rooms": False, "garden": False}; self.exch_water = False; self.kdr = {"rooms": True, "garden": True}; self.free_t = {"rooms": -1e9, "garden": -1e9}; self.cold10 = {1: self.t_out(self.now) < 11.5, 2: self.t_out(self.now) < 11.5}; self.rest_t = {}; self.leaf = {1: False, 2: False}; self.garden_fan = 0; self.hp_set = "off"; self.hp_keep = "cool" if self.t_out(self.now) > 24 else "heat"; self.gu_set = "heat"; self.g_cools = False; self.drip_s = 0.0; self.trip_gust_h = self.forecast_wind_h = 1.0; self.forecast_wind = 2.0; self.tilted = False; self.cleared = (); self.wait = set(); self.test_open = self.test_button = self.first_alarm = None; self.test_press = False; self.test_waits = None; self.loud_t = -1e9; self.hand_off = {"a": False, "b": False}; self.under_batt = True; self.fire_test_t = self.now; self.quiet_box = True; self.line_t = {}
         for n in ("TRV", "PNL"): self.nvm[n].update(calm_s=7200.0, still_s=0.0)      # the house has stood here for a while and both have watched the wind
         self.tray_on = {k: True for k in TRAY}; self.tray_ok = True; self.tray_s = 0.0; self.tray_t = -1e9; self.tray_off = self.tray_was = False; self.box_keeps = {1: set(), 2: set()}; self.cleared_was = set(); self.dark = set(); self.trip_code = {}; self.pressed_on = set(); self.trip_t = {"a": [], "b": []}; self.gfb = 1.0; self.unit_air = self.garden_air = 147.0; self.lamp_hot = False; self.exit_batt = 1.0; self.readers = {x: flash_code.Reader(x) for x in "ab"}; self.box = {x: {"start_ok": True, "text": "", "reading": False} for x in "ab"}; self.box_code = {"a": 6, "b": 6}; self.off_t = {"a": None, "b": None}
@@ -107,12 +110,12 @@ class House:
 
     def gas_seen(self, i): return (self.batt_gas or self.test_button == f"gas_detector_{i}") and not self.gas_dead(i)
 
-    def co_heard(self): return self.co or self.test_button == "co_alarm"
+    def co_heard(self): return self.co or self.test_button in CO_DEVICES
 
     def sounding(self):
         """The devices that sound now, by their own names. The alarm board keeps the first one until all are silent; as soon as a second one senses something by itself, it says "several"."""
         sm = self.smokes(); r = [n for n, v in zip([f"smoke_{i}" for i in range(1, 6)] + ["heat_hob", "smoke_garden", "smoke_garden_2"], sm) if v is True]
-        r += ["co_alarm"] * bool(self.co_heard()) + [f"gas_detector_{i}" for i in (1, 2) if self.gas_seen(i)] + ["siren_board"] * bool(any(self.stop_fire))
+        r += [self.test_button if self.test_button in CO_DEVICES and not self.co else "co_alarm"] * bool(self.co_heard()) + [f"gas_detector_{i}" for i in (1, 2) if self.gas_seen(i)] + ["siren_board"] * bool(any(self.stop_fire))
         return r + [f"refr_{k}_{i}" for k, v in self.refr.items() for i in (1, 2) if self.faults.get(f"refr_{k}_{i}") not in ("dead", "dead inside") and (v or self.test_button == f"refr_{k}_{i}")]
 
     def frame_dead(self, i): return "dead" in (self.faults.get("frame_meter"), self.faults.get(f"frame_meter_{i}"))      # two meters, each with its own rod; "frame_meter" means both
@@ -152,7 +155,7 @@ class House:
         for z in L.ZONES: s[f"flow_{z}"] = flow[z]; s[f"tap_{z}"] = self.tap[z]
         road = {k: 1.5 * v / TANK[k] for k, v in C["travel"]["tank_l"].items()}
         for k in self.level: s[f"lvl_{k}"] = self.level[k]; s[f"low_{k}"] = self.level[k] <= road[k]
-        for k in ("waste", "grey"): s[f"high_{k}"] = self.level[k] > (.92 if k == "waste" else .97)
+        for k in ("waste", "grey"): s[f"high_{k}"] = self.level[k] > (.92 if k == "waste" else .77)
         for k, v in self.win.items(): s.update({f"win_{k}": v} if k != "bath" else {})
         for k in (*L.LATCHES, *L.STATES, *L.STOWED): s[f"{k}_yes"] = self.truth(k); s[f"{k}_no"] = not s[f"{k}_yes"]
         for k, f in self.faults.items():
@@ -274,6 +277,8 @@ class House:
         elif self.tray_s >= C["gas_fans"]["proven_s"]: self.tray_off = True      # stays so until a person presses the reset while every fan blows
         self.tray_t = now if self.tray_off else self.tray_t; self.tray_ok = not self.tray_off or f.get("relay_tray") == "bridged"; spark_ok = self.tray_ok and not self.refr_latch
         up24 = {"a": A and not dead("psu_a"), "b": B and not dead("psu_b")}
+        if not any(up24.values()) and not self.shore: self.leak_relay = self.dark_chain = True; self.kfe = False      # the whole 24 V was gone: water chain and garden filling wait for the water reset (lines 903, 904, 928)
+        elif not self.leak_relay: self.dark_chain = False
         for k, on in up24.items(): self.sup_t[k] = self.sup_t[k] if on and self.sup_t[k] is not None else now if on else None      # each 24 V supply has a watch that lets go at once and pulls in late
         self.supply = {k: self.sup_t[k] is not None and now - self.sup_t[k] >= {"a": 1800, "b": 60}[k] for k in "ab"}
         # the water lamp (lines 906, 915 to 919): it burns while water is wanted and 60 s longer, never beside a refrigerant leak, and the house valve opens only on its light
@@ -397,7 +402,7 @@ class House:
         self.feeds = bool(self.deliver and up24["b"] and spark_ok and self.feed_l > .7 and (o("GDN", "doser", False) and (self.feeds or o("GDN", "feed_permit", False))) or f.get("feed_pump") == "stuck on")
         self.drawn_l = getattr(self, "drawn_l", 0.0) + 5 * dt / 60 if self.feeds else 0.0
         if self.drawn_l >= 22.5: self.deliver = False
-        self.feed_l = min(26.0, max(0.0, self.feed_l + (self.flow["garden"] - 5 * self.feeds - self.feed_leak) * dt / 60)); top = f.get("top_up") != "stuck shut" and not self.garden_drain and self.kfe and (self.feed_l < 24 or self.topping and self.feed_l < 25) or f.get("top_up") == "stuck open"
+        self.feed_l = min(26.0, max(0.0, self.feed_l + (self.flow["garden"] - 5 * self.feeds - self.feed_leak) * dt / 60)); top = f.get("top_up") != "stuck shut" and not self.garden_drain and self.kfe and not self.leak_relay and self.knob != "TRAVEL" and (self.feed_l < 24 or self.topping and self.feed_l < 25) or f.get("top_up") == "stuck open"
         if self.garden_drain: self.feed_l = max(0.0, self.feed_l - 10 * dt / 60)
         # five minutes on end lock the filling (lines 928, 499); the high float shuts the house's water (929, 930). Both wait for the water reset
         self.top_s = self.top_s + dt if self.topping and self.house_valve else 0.0
@@ -595,7 +600,7 @@ class House:
         if act["charging"] and self.t_batt < 0: bad(14)
         if act["flood"] and self.spill > .3 and next(iter(self.leak), None) in ("garden", "doser"): bad(15)
         if not all(self.on.values()) and not self.cut: bad(16)
-        self.drawn = {z: self.drawn[z] + dt if self.tap[z] else 0 for z in L.ZONES}; self.alarmed = self.alarmed or self.smoke_t0 is not None or self.co or self.co_ppm > 0 or self.fan_stop; fine = not self.alarmed and self.now - self.tray_t > 120 and not any(self.trip_t.values()) and self.cell_over < 25 and self.t_batt + self.cell_over < 45 and not self.leak and not self.faults and not self.smoke and not self.co and not self.batt_gas and not self.batt_wet and not self.dropped and all(self.on.values()) and max(self.level["waste"], self.level["grey"]) < .88 and self.level["fresh"] > .05 and self.leak_t0 is None
+        self.drawn = {z: self.drawn[z] + dt if self.tap[z] else 0 for z in L.ZONES}; self.alarmed = self.alarmed or self.smoke_t0 is not None or self.co or self.co_ppm > 0 or self.fan_stop; fine = not self.alarmed and self.now - self.tray_t > 120 and not any(self.trip_t.values()) and self.cell_over < 25 and self.t_batt + self.cell_over < 45 and not self.leak and not self.faults and not self.smoke and not self.co and not self.batt_gas and not self.batt_wet and not self.dropped and all(self.on.values()) and self.level["waste"] < .88 and self.level["grey"] < .73 and not self.dark_chain and self.level["fresh"] > .05 and self.leak_t0 is None
         if fine and self.knob in ("HOME", "SAVER", "WINTER") and self.now - self.start > 120 and not act["water"]: bad(17)
         if "tank" in self.leak and self.lost > 20 and not any("TANK MAY BE LEAKING" in a for a in [*said, *heard("wtr_alarm")]) or ("tank" in self.leak and self.lost > 20 and not act["danger"] and not act["buzzer"]): bad(18)
         if self.now - self.garden_wet > 3600 and self.garden_need() and not any("PLANTS WITHOUT WATER" in a for a in heard("gdn_alarm")) and not any("GDN is not answering" in a for a in heard("alarms")) and not act["buzzer"]: bad(19)

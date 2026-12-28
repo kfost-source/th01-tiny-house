@@ -693,7 +693,7 @@ def test_the_evening_before_people_are_told_not_to_sleep_here(shore, soc, lock, 
 
 @pytest.mark.parametrize("soc, out, wakes", [(.79, -3, True), (.85, -3, False), (.79, 4, True), (.85, 4, False)])
 def test_on_shore_power_80_percent_wakes_people(soc, out, wakes):
-    h = H.House(t_out=out, hour=23, soc=soc, sun_w=lambda now: 300.); h.shore = True; h.obey = False; h.run(120, 5); assert any("LESS THAN THE HOUSE USES" in a for a in h.bus.d["alarms"][0]) == wakes == h.act["danger"]
+    h = H.House(t_out=out, hour=23, soc=soc, sun_w=lambda now: 300.); h.shore = True; h.obey = False; h.run(400, 5); assert any("LESS THAN THE HOUSE USES" in a for a in h.bus.d["alarms"][0]) == wakes == h.act["danger"]
 
 
 def test_on_battery_lamps_dehumidifier_and_water_heater_stop_as_soon_as_people_sleep():
@@ -721,7 +721,7 @@ def test_people_can_have_18_degrees_by_day_from_the_diesel_heater_when_no_unit_w
     h = H.House(t_out=-20, hour=8, t_room=19); h.faults = {"heatpump": "dead"}; low = []; h.run(10 * 3600, 20, lambda x: low.append(x.t_room)); assert min(low) > 17.5, min(low)
 
 
-@pytest.mark.parametrize("soc, shore, out, hour, said", [(.46, 0, 5, 23, None), (.39, 0, 5, 23, "WILL NOT LAST"), (.19, 0, 5, 23, "NEARLY EMPTY"), (.39, 1500, 5, 23, None), (.39, 0, 15, 23, None), (.39, 0, 5, 12, None)])
+@pytest.mark.parametrize("soc, shore, out, hour, said", [(.46, 0, 5, 23, None), (.39, 0, 5, 23, "WILL NOT LAST"), (.19, 0, 5, 23, "NEARLY EMPTY"), (.39, 1500, 5, 23, None), (.39, 0, 15, 23, None), (.39, 0, 5, 12, "WILL NOT LAST")])
 def test_a_low_battery_wakes_people_on_a_cold_night(soc, shore, out, hour, said):
     h = H.House(t_out=out, hour=hour, soc=soc, sun_w=lambda now: float(shore)); h.shore = bool(shore); h.obey = False; h.run(120, 5); a = [x for x in h.bus.d["alarms"][0] if "WILL NOT LAST" in x or "NEARLY EMPTY, WAKE" in x]
     assert (not a if said is None else said in a[0] and h.act["danger"]), a

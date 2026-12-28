@@ -327,7 +327,7 @@ def test_ninety_percent_at_bedtime_on_every_night_with_shore_power(low):
 
 
 def test_shore_power_wakes_at_eighty_percent_in_a_mild_cold_night_too():
-    h = H.House(hour=1.0, t_out=6, soc=.79, sun_w=lambda now: 0.0); h.shore = True; h.forecast_low = 6.0; h.run(300, 5); assert says(h, "THE POST GIVES LESS"), words(h)
+    h = H.House(hour=1.0, t_out=6, soc=.79, sun_w=lambda now: 0.0); h.shore = True; h.forecast_low = 6.0; h.run(400, 5); assert says(h, "THE POST GIVES LESS"), words(h)
 
 
 @pytest.mark.parametrize("high, said", ((24.0, False), (25.0, True)))
@@ -346,3 +346,48 @@ def test_the_hot_water_lamp_wants_an_hour_at_sixty_and_two_hours_under_55_put_it
 
 def test_a_locked_filling_keeps_the_call_of_a_split_tank_standing():
     h = day(hour=10.0); h.feed_leak = .3; h.run(9000, 5); assert not h.harm and says(h, "topped up again and again"), (h.harm, words(h))
+
+
+# 11. after the fourth separate reader
+def test_after_an_overfull_garden_tank_the_reason_stands_until_the_water_reset():
+    h = day(); h.faults = {"top_up": "stuck open"}; h.run(300, 2); assert h.valve == 0; h.faults = {}; h.feed_l = 5.0; h.tap["kitchen"] = True; h.run(600, 2)
+    assert h.flow["kitchen"] == 0 and says(h, "garden tank, use the canister") and not says(h, "is not believed"), words(h); push(h, "water"); h.run(60, 2); assert h.flow["kitchen"] > 0 and not says(h, "canister"), words(h)
+
+
+def test_a_stuck_pump_switch_is_forgotten_with_the_reset_in_a_filled_house():
+    h = day(); h.run_dry = True; h.faults = {"ps_101": "stuck on pressure"}; h.run(300, 5); assert says(h, "pump's pressure switch"); h.faults = {}; h.run_dry = False; h.run(60, 5); push(h, "water"); h.run(60, 5); assert not says(h, "pump's pressure switch")
+
+
+def test_a_blackout_of_the_whole_house_leaves_the_taps_dry_until_the_reset_and_says_so():
+    h = day(); blackout(h, 120); h.tap["kitchen"] = True; h.run(120, 2); assert h.flow["kitchen"] == 0 and says(h, "wait for the water reset") and not says(h, "is not believed"), words(h)
+    push(h, "water"); h.run(120, 2); assert h.flow["kitchen"] > 0 and not says(h, "wait for the water reset"), words(h)
+
+
+def test_a_lost_feed_of_the_inputs_accuses_neither_valve_nor_relay():
+    h = day(); h.faults = {"supply_a": False, "water_wanted": False, "house_shut": False, "hot_shut": False}; h.run(200, 2); assert says(h, "feed of the water inputs") and h.out["WTR"]["taps"] and not says(h, "stands open") and not says(h, "lets hot water flow"), words(h)
+    h.faults = {}; h.run(2000, 5); assert not says(h, "hot water is off") and not says(h, "feed of the water inputs"), words(h)
+
+
+def test_a_battery_that_fills_at_the_post_wakes_nobody():
+    h = H.House(hour=23.0, t_out=8, soc=.6, sun_w=lambda now: 3000.0); h.shore = True; h.forecast_low = 8.0; h.run(1500, 5); assert not says(h, "THE POST GIVES LESS"), words(h)
+    h = H.House(hour=23.0, t_out=8, soc=.6, sun_w=lambda now: 0.0); h.shore = True; h.forecast_low = 8.0; h.run(1500, 5); assert says(h, "THE POST GIVES LESS"), words(h)
+
+
+def test_ninety_percent_is_asked_in_the_evening_only_and_forgotten_once_it_is_there():
+    h = H.House(hour=15.0, t_out=14, soc=.85, sun_w=lambda now: 2500.0); h.shore = True; h.run(300, 5); assert not says(h, "at 90%"), words(h)
+    h = H.House(hour=21.9, t_out=14, soc=.86, sun_w=lambda now: 3500.0); h.shore = True; h.run(600, 5); assert says(h, "at 90%"); h.run(2 * 3600, 10); assert min(h.charge_of.values()) > .9 and not says(h, "at 90%"), words(h)
+
+
+def test_awake_on_battery_everybody_leaves_at_forty_percent_in_the_cold():
+    for low, soc, out in ((4.0, .39, True), (4.0, .45, False), (15.0, .39, False)):
+        h = H.House(hour=12.0, t_out=low + 1, soc=soc, sun_w=lambda now: 0.0); h.obey = False; h.forecast_low = low; h.run(120, 5); assert bool(says(h, "HEAT WILL NOT LAST, EVERYONE LEAVE NOW")) is out, (low, soc, words(h))
+
+
+def test_cooling_lost_and_28_degrees_sends_everybody_out_at_once():
+    h = H.House(t_out=36, t_room=26.0, hour=13, soc=1.0, sun_w=lambda now: 2000.); h.obey = False; h.run(60, 5); h.faults = {"heatpump": "dead"}; h.run(120, 5); assert not says(h, "EVERYONE LEAVE NOW"), words(h)
+    h.t_room = 28.6; h.run(120, 5); assert says(h, "EVERYONE LEAVE NOW"), words(h)
+
+
+@pytest.mark.parametrize("lvl, on", ((.70, True), (.78, False)))
+def test_the_taps_rest_at_three_quarters_of_the_front_grey_tank(lvl, on):
+    h = day(); h.level["grey"] = lvl; h.run(60, 2); h.tap["kitchen"] = True; h.run(20, 2); assert (h.flow["kitchen"] > 0) is on, words(h)
