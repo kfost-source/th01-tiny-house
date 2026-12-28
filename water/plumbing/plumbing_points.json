@@ -183,6 +183,20 @@
    "ok": false
   }
  },
+ "stuck_flap": {
+  "litres_a_second": 0.152,
+  "stands_over_the_weir_mm": 9.7,
+  "pipe_falls": 0.013,
+  "highest_water_z_leaning_1_degree": 44,
+  "first_burst_highest_z": 142,
+  "lid_z": 170,
+  "comes_l": 22.5,
+  "room_l": {
+   "at 90%": 9.9,
+   "at its own stop": 24.8
+  },
+  "grey_days_at_its_stop": 2.3
+ },
  "pressure_to_spare_bar": {
   "at_rest_over_opening": 0.5,
   "one_tap_of_6_l_min_over_opening": 0.04,
@@ -197,7 +211,7 @@
  },
  "clash": [],
  "weight": {
-  "draft_13_kg": 1.44,
+  "draft_13_kg": 2.29,
   "added_kg": 1.81,
   "likely_sum_before_kg": 5668,
   "limit_kg": 5670,
