@@ -2,21 +2,21 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**The small closed can under the dosing machine may hold acid.** Acid in old dirty water makes a deadly gas. **So keep it out of drains, and into the dirty tank only by this page.*** <!-- dosing, water, SAF-15 -->
+**The small closed can under the dosing machine may hold acid.** Acid in old dirty water makes a deadly gas. **So keep it out of drains, and into the dirty tank only by this page.** Eye rinse water: [page 14](14-plant-food.md).* <!-- dosing, water, SAF-15 -->
 
 **No soda in the house: no feeding. No can: no acid aboard.*** <!-- dosing -->
 
 ## Every day, five minutes; at the latest every second*
 
-Also after three idle days, before the machine restarts, and before every new bottle of acid. <!-- dosing -->
+Also after three idle days, before a restart, and before every new acid bottle. <!-- dosing -->
 
-1. **Look at the screen first.** An alarm: write it down. **Acid alarm: [page 14](14-plant-food.md) first.** Still busy: wait. Lamp "Can full" on: next part. <!-- dosing -->
-2. **Both climate units off, gas fans seen running, gas sensor quiet. Machine off.** Goggles, gloves. Window open or fan on. Hose off at its coupling, then slide the can out, lid open, face well to the side. Wait until foaming ends. <!-- dosing -->
+1. **Look at the screen first.** An alarm: write it down. **Acid alarm: [page 14](14-plant-food.md) first.** Busy: wait. Lamp "Can full" on: next part. <!-- dosing -->
+2. **Both climate units off, gas fans seen running, gas sensor quiet. Machine off.** Goggles, gloves. Window open or fan on. Hose off, slide the can out, lid open, face to the side. Wait until foaming ends. <!-- dosing -->
 3. **Stir first,** dip a clear cup, test with a strip for pH 5 to 9. After an alarm or a reset also with the garden's hand meter: **both must show 7 or more.** <!-- dosing -->
-4. **Under 7:** dissolve 4 oz (120 g) of baking soda in 1 pint (½ L) of water, pour it in slowly. Lid open, stir, test after an hour. **Then still 6 to 7: no more soda, stir and wait.** Still under 6, or always short of 7: leave it full, machine stays off, call the maker. <!-- dosing, NO RULE -->
-5. **7 or more:** has the rear dirty tank room? Over 2 gal (8 L) in the can: take the rest out with a jug first. Pour slowly through the funnel behind the machine, close its cap.* <!-- dosing, water -->
+4. **Under 7:** stir 4 oz (120 g) of baking soda into 1 pint (½ L) of water: under half dissolves. Stir all in slowly, rinse the cup into the can. Lid open, test after an hour. **Then still 6 to 7: no more soda, stir and wait.** Still under 6, or always short of 7: leave it full, machine stays off, call the maker. <!-- dosing, NO RULE -->
+5. **7 or more:** has the rear dirty tank room? Over 2 gal (8 L) in the can: take the rest out with a jug first. Pour slowly through the funnel behind the machine, cap on.* <!-- dosing, water -->
 
-- [ ] **FRESH SODA IN: 4 oz (120 g) in 1 pint (½ L) of water. Tick this before every OK.** Forgotten, and no test: acid gets through.* <!-- dosing -->
+- [ ] **FRESH SODA IN: 4 oz (120 g) in 1 pint (½ L) of water, stirred, cup rinsed into the can. Tick this before every OK.** Forgotten: acid gets through.* <!-- dosing -->
 
 6. Lid on, can back until it clicks, hose on, machine on. **Only now press OK.** It drains 1 L. <!-- dosing -->
 
@@ -39,7 +39,7 @@ Also after three idle days, before the machine restarts, and before every new bo
 **Up to 11 gal (40 L): into a 16 gal (60 L) tub. Somebody watches it all the time.** Tub, fittings: still to be built.* <!-- dosing -->
 
 - [ ] **Empty the rear dirty tank first:** 12 gal (45 L) must be free. <!-- dosing, water -->
-- [ ] **Hose, both floats to the tub**, **cleaning: acid bottle out;** then 4 oz (120 g) of dissolved soda in. <!-- dosing -->
+- [ ] **Hose, both floats to the tub, cleaning: acid bottle out;** then soda in, mixed as above. <!-- dosing -->
 - [ ] **Cleaning:** After an acid alarm only when an ordinary drain into the can tested 7 or more. <!-- dosing -->
 - [ ] **New water:** the acid bottle stays in, so nobody leaves the room. <!-- dosing -->
 - [ ] Afterwards stir and test with the **hand meter,** cleaner bleaches strips. 7 or more: jug by jug through the funnel. <!-- dosing, water -->
@@ -48,7 +48,7 @@ Also after three idle days, before the machine restarts, and before every new bo
 
 - [ ] Can empty. **The machine's two legs and the diagonal tube back on: eight bolts, about 15 minutes.*** <!-- dosing, SAF-08 -->
 
-**Every month:** rinse the can with water only, chlorine forbidden. Lift both floats: does the machine stop?* <!-- dosing -->
+**Every month:** rinse the can with water, chlorine forbidden. Lift both floats: machine stops?* <!-- dosing -->
 
 ---
 \* provisional, may still change. No chemist has read it. Source: branch `gate3/garden-safe-food`.
