@@ -13,9 +13,9 @@
 5. **The house valve stays ahead of the water lamp.** Two vessels of 0.16 L give the first water of cold and hot taps; switches have places and settings.
 6. **Leak tapes: two dishes confirmed, one replaced by a tray under the whole water bay, two places added,** drip rings on the pipes.
 7. **CAD has places for every part named below,** with the garden's tank gone from the stairs and the heater's drain pipe drawn on paper to the hole at x 65, y 1,690. **The heater stays empty until pipe, flap and hose are built and tried.**
-8. **Draining takes longer with the garden's tank in it:** 9.8 minutes in gloves in place of 8.9, **13.1 with slow hands, 10 asked. SAF-22 stays unmet.**
+8. **Draining takes longer with the garden's tank in it. SAF-22 stays unmet,** 10 minutes asked, all by hand sums: single knobs 7.1 minutes with bare hands and 12.4 in gloves; linked handles 10.2 in gloves and **13.6 with slow hands.** Shower pan and pump carried out as well: 16.0 in gloves.
 
-**Weight: 1.8 kg more (ASSUMED), 0.1 less than this page's earlier state. On draft 12's 5,668 kg the likely sum becomes 5,669.8 of 5,670:** full. **Since then, 2026-12-28: 1.04 kg more** for the roof vent's real length and the heater's drain, on the joined list's 5,639: about **5,640 of 5,670.** Climate's later 0.78 kg less, garden's 0.02 and wiring's 0.4 kg more bring it to 5,669.5. The entry steps need more to come out, see [Weight](#weight).
+**Weight: 1.8 kg more (ASSUMED), 0.1 less than this page's earlier state. On draft 12's 5,668 kg the likely sum becomes 5,669.8 of 5,670:** full. **Since then, 2026-12-28: 1.39 kg more** for the roof vent's real length, the heater's drain, cleaning cap and gauge lines, on the joined list's 5,639: about **5,640 of 5,670.** Climate's later 0.78 kg less, garden's 0.02 and wiring's 0.4 kg more bring it to 5,669.5. The entry steps need more to come out, see [Weight](#weight).
 
 Numbers in `water/plumbing/plumbing.yaml`; sums in `frost_grid.py`, `plumbing_points.py`, `empties.py`, `ceiling_fit.py`. x from the front wall, y from the sun wall, z over the lower floor, mm.
 
@@ -69,7 +69,7 @@ Coldest pipe when the valve opens, 1 °C late (at 2 °C instead of 3):
 - **Bath and kitchen stay at 20 °C or more when it is colder than -20 °C outdoors.** To shut the front valves again at -37 °C the bath needs 22 °C.
 - **If the kitchen's sensor fails too,** an open valve is fed by the pump until "pressure low" stops it.
 - **Outside this sum:** the way up and down (metal is counted as tall as the room), the suction pipe under the dosing machine, pipes above the cabinets, draughts, sun, wet foam, screws, and heat that flows up or down. **Trial (VT-13): thermometers on the lowest bend, behind the packed cabinet, in the strip, at the check valve in the heater bay, on both valves; the pipes empty, the heating off on a cold night.** Passed when every pipe stays within 1 °C of its own valve.
-- A stuck valve still leaves about 1 L in the front pipes, and slow hands still need 11.9 of 10 minutes to drain.
+- A stuck valve still leaves about 1 L in the front pipes, and slow hands need 13.6 minutes to drain, 10 asked.
 
 **Other cures looked at:** thicker foam alone (opens in a room of 19 °C at -37 and leaves the corner bend colder than the valve); a third valve in the linen strip (its water has no way out there); metal lining in the strip and behind the cabinet (helps, but the packed cabinet already passes without it).
 
@@ -106,10 +106,10 @@ Outside x 43 to 138, y 43 to 128, z 130 to 370, as before.
 | The sink's waste, z 717, overflow blocked: 0.7 L more are enough | **21, breaks** | 10 |
 
 - **New: an overflow of its own,** thin 32 mm pipe, 1.33 m: from the lid at 4,330/500 up to its crest at z 181, over the suction pipe, down through its own hole at 4,330/180, outside the frame's rail, forward to 4,150/-50. It ends in open air over the funnel of the rear frost drain's hose, whose end lies 2.1 m from the rear door. Everything up to the floor is indoors. It carries 0.39 L/s before water reaches the trays' notch, 0.32 with the house one degree out of level (CALCULATED); the sink's tap gives about 0.13 (8 L/min). A full sink let go at once can bring more for some seconds; then the backwater valve in the trays' way has to hold.
-- **A dry flap** in its downward leg, z 60 to 160, keeps cold air, insects and smell out. Product to be chosen; it has to open for a trickle of 0.7 L an hour.
+- **A dry flap** in its downward leg, z 60 to 160, under a screwed cleaning cap at 4,330/180, z 205 to 235: it comes out upward and the leg is flushed from there. It keeps cold air, insects and smell out. Product to be chosen; it has to open for a trickle of 0.7 L an hour.
 - **Its bare end would freeze shut within 1 to 3 hours at -20 °C.** So 0.35 m of the trays' heating cable, 4 W in 13 mm foam, keeps it open down to -31 °C (CALCULATED); wiring gives it a supply and a thermostat of its own at 3 °C (line 320).
 - **In frost it buys hours only.** The hose beyond freezes, water falls at the pipe's end, 1.0 m from the rear door, and ice grows up toward it: a slippery way out. The message at 75% stays needed, and a full tank is emptied the same day. D9 stays shut while "tank full" shows. **A flap stuck shut** brings back the last row of the table: try it at every frost drain.
-- **The tank also needs air: the roof vent.** 32 mm pipe from the overflow's crest: 4,330/230/260, 4,394/104/275, 4,394/104/1,720, 4,376/104/1,790, through the roof to z 2,900, 0.34 m over it. Roof panel 4 has to begin at y 126 in place of 46 and ends at 2,180. Distances by `vent()` in `plumbing_points.py`, rule of [DEC-078](../../decisions/DEC-078.md):
+- **The tank also needs air: the roof vent.** 32 mm pipe from the overflow's crest: 4,330/340/260, 4,394/104/275, 4,394/104/1,720, 4,376/104/1,790, through the roof to z 2,900, 0.34 m over it. Roof panel 4 has to begin at y 160 in place of 46, so that a flange of 40 fits, and ends at 2,214, 9 mm before the roof's edge angle: shell decides. Distances by `vent()` in `plumbing_points.py`, rule of [DEC-078](../../decisions/DEC-078.md):
 
 | Opening | Distance, m | Over its top, m | |
 | --- | --- | --- | --- |
@@ -119,8 +119,11 @@ Outside x 43 to 138, y 43 to 128, z 130 to 370, as before.
 | Air flap for the hood, an intake | 4.18 | 0.60 | meets, 3 m |
 | Bed air intake | 4.61 | 0.50 | meets, 3 m |
 | Hatch of the power bay | 2.61 | 0.55 | **misses** as an opening like any other |
+| Mouth of the battery's gas pipes | 1.33 at home, 0.53 on the road | | **misses** the 2.3 m kept round a possible flame |
 
-  Fixed glass (garden window, skylight) is left out. The bay hatch opens for service only and two screwed panels part the bay from the rooms: whether it counts is for shared numbers. The plan names no hole for fresh air into the exchanger yet: it has to keep 3 m too. **In long deep cold a 32 mm vent can close with frost;** the US code asks for 3 in through the roof in such places (from memory). Foam round the last 0.5 m, and a licensed plumber judges the size. The pipe throws a thin shadow on roof panel 4, its loss still to be summed.
+  **A battery's gas can burn at its mouth, and the vent leads to a tank full of air and sewer gas.** Its end over the roof is aluminium; battery and fire thread have to judge the distance.
+
+  Fixed glass (garden window, skylight) is left out. The bay hatch opens for service only and two screwed panels part the bay from the rooms: whether it counts is for shared numbers. The plan names no hole for fresh air into the exchanger yet: it has to keep 3 m too. **In long deep cold a 32 mm vent can close with frost;** the US code asks for 3 in through the roof in such places (from memory). Foam from z 2,010 up to the ceiling, over the rooms unit's gutter, and a licensed plumber judges the size. The pipe throws a thin shadow on roof panel 4, its loss still to be summed.
 - **The capped floor funnel D9 becomes a screwed plug with a rubber ring,** tight to 0.1 bar, with a loose funnel for pouring.
 - **Warmth:** 15 L of meltwater a day cost 3 W to bring from 1 to 5 °C. One mat of 60 W then holds 5 °C down to -27 °C in still air instead of -28.
 
@@ -153,6 +156,9 @@ Outside x 43 to 138, y 43 to 128, z 130 to 370, as before.
 - **A tap that drips 1 mL a minute** calls lamp and valve every 35 to 48 minutes. A thin stream under 0.57 L/min makes them come and go about once a minute. 
 - **Heater with the house valve shut:** its water grows into its own vessel AC-102, 3.1 bar from 8 to 65 °C.
 - **To find before buying:** gap and range of the pressure switches (a gap of 0.3 bar), contacts for milliamps, US drinking water listing of all of them, setting of the flow switch for water that runs downward, whether it empties, a house valve with an end switch.
+
+- **Each vessel's gas can be read and filled from the front,** once a year with its water side empty: AC-101 and AC-103 by thin lines to a plate at 4,500 to 4,560, 222 to 232, z 700 to 730; AC-102 by one to 440/1,660/450 and AC-104 at its own valve, both under the third tread. A line that leaks empties its vessel: tight for a week before use, to be tried.
+- **PS-102 may get a second contact, separate from the first;** wiring decides, then the part changes.
 
 ## 5. Leak tapes
 
@@ -193,7 +199,7 @@ Tried against the 1,896 parts of [house draft 12](../gate-2/house-draft-v12.md) 
 - **The place is free:** the garden's 25 L tank has left the stairs for the rear corner ([DEC-076](../../decisions/DEC-076.md)). Mixer, both hot valves and the coil of 7.2 m keep heights of 385 to 665.
 - **Buttons FILL, RINSE 1, RINSE 2:** 391, 421 and 451/1,662/628, on a plate on the stair wall's inner side, 375 to 468, 1,645 to 1,680, z 600 to 655. The third tread covers them. HV-102 is 0.35 m away, so one hand holds the by-pass and the other presses. **Switches:** one at the handle of HV-102, two contacts at the knob of DV-107. PS-101 with two contacts sits over the filter, 4,572 to 4,608, 136 to 172, z 460 to 535.
 - Coil: middle 350/1,775, 225 across, 11 turns, z 387 to 583, falling all the way. Second hot valve XV-106 inside it, vessel AC-104 with PS-103 upright over it, z 545 to 645. Mixer 350/1,990, first hot valve 420/2,010, check valve CV-101 290/2,050. The garden's top-up now leaves the riser in the rear corner at 4,400/20/1,684 and climbs 8 mm to XV-104.
-- **The heater's drain pipe:** DV-103 at 44/1,690 and DV-107 at 86/1,690, outlets at z 40, over one funnel (22 to 108, 1,668 to 1,712, rim z 32), then 40 mm pipe straight down through the frame's hole at **65/1,690** to z -410. The wool box leaves them its corner, 10 to 125, 1,642 to 1,735. A dry flap at z -60 to -10 keeps cold air off: a frost valve opens at 3 °C and would empty the heater. Below, an open drop of 40 mm into a hose of 4.6 m, laid on arrival, to the drinking tank's hose end at 3,100/-900. **With the hose shut by ice, up to 65 °C hot water falls 1.1 m from the front door: everybody stands 2 m away first, as before.**
+- **The heater's drain pipe:** DV-103 at 54/1,690 and DV-107 at 96/1,690, outlets at z 40, over one funnel (28 to 116, 1,668 to 1,712, rim z 32), then 40 mm pipe straight down through the frame's hole at **65/1,690** to z -410. The wool box leaves them its corner, 10 to 125, 1,642 to 1,735. **The knobs lie too deep for a hand, so each has a rod up to a lever at z 450,** reached through the lifted third tread; both pipes from the stair wall run at y 1,760 to stay clear. A dry flap at z -60 to -10 keeps cold air off: a frost valve opens at 3 °C and would empty the heater. Pipe and flap come out downward. **Stuck shut, the flap would send 18 L of up to 65 °C into the stairs. So DV-107 opens first, 1 L, then a look at the funnel with the lamp, then DV-103.** Below, an open drop of 40 mm into a hose of 4.6 m, laid on arrival, to the drinking tank's hose end at 3,100/-900. **With the hose shut by ice, up to 65 °C hot water falls 1.1 m from the front door: everybody stands 2 m away first, as before.**
 - **The heater stays empty** until this pipe, flap and hose are built and tried, and hot water stays forbidden until the hot-lock trial.
 
 **Reaching the parts in the water bay is still to be shown:** pump and filter stand 6 mm apart in front of house valve, meter and lamp, and the rooms unit's hose passes 1 mm beside the pump. Asked: quick couplings on both, so the front row comes out in a minute for the lamp trial twice a year, or a wider spread; a cardboard mock-up decides.
@@ -222,7 +228,7 @@ Tried against the 1,896 parts of [house draft 12](../gate-2/house-draft-v12.md) 
 | Empty conduit for a later shower loop goes | -0.15 |
 | **Together** (ASSUMED but the named) | **1.8** |
 
-**Against this page's earlier 1.89:** the mends add 0.41 and take out 0.39 (old vent 0.20, funnel, openings). The switches weigh 0.10 more than counted, and 0.20 goes because two of them stood in DEC-069 as well. Now 1.81. With climate's 0.78 less, garden's 0.02 and wiring's 0.4 of cables the likely sum is **5,669.5**. Strap-on boss, quick couplings and the pressure tank's strap have no line yet. The roof vent lies in the 7.2 m of vent pipe that `supports.py` holds already.
+**Against this page's earlier 1.89:** the mends add 0.41 and take out 0.39 (old vent 0.20, funnel, openings). The switches weigh 0.10 more than counted, and 0.20 goes because two of them stood in DEC-069 as well. Now 1.81. With climate's 0.78 less, garden's 0.02 and wiring's 0.4 of cables the likely sum is **5,669.5**. Strap-on boss, quick couplings and the pressure tank's strap have no line yet. Of the roof vent, `supports.py` holds a part already; the missing 1.3 m stand in the next table.
 
 Against main 0f908f56 this is plumbing's whole difference; every other piece is a change of place. In the middle of the estimates it adds the same.
 
@@ -232,32 +238,39 @@ Against main 0f908f56 this is plumbing's whole difference; every other piece is 
 
 | | kg |
 | --- | --- |
-| Roof vent of the rear tank, 1.2 m longer than the list held (CALCULATED; front tank's two vents ASSUMED at 5.5 m) | 0.19 |
-| Foam round its last 0.5 m | 0.02 |
+| Roof vent of the rear tank, 1.3 m longer than the list held (CALCULATED; front tank's two vents ASSUMED at 5.5 m) | 0.20 |
+| Foam round its last 0.4 m; its end over the roof in aluminium | 0.07 |
+| Tee with cleaning cap over the overflow's flap | 0.08 |
+| Gauge lines of three vessels, plate | 0.10 |
+| Two rods with levers at the heater's drains | 0.10 |
 | Heater's drain: pipe 0.10, funnel and dry flap 0.13 | 0.23 |
 | Its hose, 4.6 m, laid on arrival | 0.55 |
-| Longer pipes from heater and coil to it, 0.47 m | 0.06 |
+| Longer pipes in the heater bay, 0.59 m | 0.07 |
 | Garden's top-up branch, 0.05 m shorter | -0.01 |
-| **Together** (ASSUMED but the named) | **1.04** |
+| **Together** (ASSUMED but the named) | **1.39** |
 
-Likely sum: 5,639 of [revision 29](../../params/th01.yaml) + 1.04 = **5,640 of 5,670.** The middle of the estimates stays over the limit as before. Out of `supports.py`, and left out of this sum until shared numbers say that the list held them: shelf and posts under the small tank 1.40, garden drain D5 with its two valves 1.5, drain D8 0.06. The garden page names the same pieces, so they count once.
+Likely sum: 5,639 of [revision 29](../../params/th01.yaml) + 1.4 = **5,640 of 5,670.** The middle of the estimates stays over the limit as before. Out of `supports.py`, and left out of this sum until shared numbers say that the list held them: shelf and posts under the small tank 1.40, garden drain D5 with its two valves 1.5, drain D8 0.06. The garden page names the same pieces, so they count once.
 
 ## For the others
 
-- **CAD, new on 2026-12-28:** `rear_tank_vent` (new way), `heater_outlet`, `heater_bay` (buttons, switches), PS-101 in `guards`, roof panel 4 from y 126, tee of the garden's top-up at 4,400/20/1,684; D5 and D8 go.
+- **CAD, new on 2026-12-28:** `rear_tank_vent` (new way), `heater_outlet`, `heater_bay` (buttons, switches), PS-101 in `guards`, roof panel 4 from y 160, tee of the garden's top-up at 4,400/20/1,684; D5 and D8 go.
 - **CAD:** section 6; the sink drain's bend is already 70 mm higher in `kitchen.yaml`, `outdoor_units.yaml` and `ceiling_water.yaml`; metal at all seven valves (`frost_metal`, `corner_drain`), strip, sleeves and hood of the front box; tray and tapes of section 5; flap and higher funnel; overflow and roof vent (`rear_tank_overflow`, `rear_tank_vent`), roof panel 4; suction pipe's new drop (`suction_way`); screwed plug D9; strap-on boss; two openings and the rail at the sink cupboard; the linen strip's grilles and rails out.
 - **Wiring, before any hot water:** lines 907 and 908 get "water wanted, lamp lit, PS-102 over 1.3 bar, PS-101 has pressure" and let go 5 s before XV-102; PS-103 beside PS-102 in line 917; ZS-102 lights the lamp by itself, also with the chain latched. Then five places of tape instead of three; a lead from TS-107 to the metal in the front corner. The hot valves' coils then rest between draws. **New since wiring-hot-lock.md:** the contact of PS-101 in 908; marks 1.0 and 1.3 bar, pump 2.0 to 2.7; the filling button (section 4) and the rinse buttons; 4 W for the overflow's end. PS-102 and FS-102 stand in DEC-069's 1.3 kg only.
 - **Control program:** the rule for a house valve stuck open (section 4); PS-102 "there" for minutes while XV-102 is shut and water flows: stuck switch, hot valves off; frost alarm by sensor, table of section 1; message at 75% of the rear tank under 3 °C.
 - **Shared numbers:** 1.8 kg, line by line above; pump 2.0 to 2.7 bar; SAF-46's 3 m against "3 ft over the opening"; SAF-22's text (on paper 1.5 °C or more as designed, 0.8 with one thing wrong, -0.4 with two; trial to come, slow hands and stuck valve stay); SAF-18 waits for the new wiring; bath and kitchen at 20 °C under -20 °C outdoors; failure rows for PS-102 stuck on "there", a flap stuck shut, a vessel that has lost its gas, metal come loose, a blocked tank vent, an overflow frozen or stuck shut; test: spray on the box, a hot draw from rest with a thermometer at the tap. Climate asked for a row on a backwater valve that leaks: FM-W38 has it.
 - **Garden:** the tank hangs on the walls now; its down pipe ends in the frost drains' hole of 60 at 4,560/110. That hole is large enough: the pipe takes 380 of about 2,400 mm², all three frost valves together need about 150 (CALCULATED). Still asked: a dry flap in its overflow, which is an open way for cold air from outdoors to the tank's lid; one drain for its feed line.
 - **Frame and shell:** the overflow's hole at 4,330/180; the vent's at 4,376/104 in the roof.
+- **Battery and fire:** the vent's end 1.33 m from the mouth of the battery's gas pipes, 0.53 on the road.
+- **Shared numbers:** failure rows for the heater's flap stuck shut, a vent closed by frost, a gauge line that leaks; whether a service hatch counts as an opening.
+- **Handbook card 7:** fire outside, "Travel", supply A dead and one gas fan without air are missing among the states with a dark lamp.
 - **Handbook and build guide:** drain list with the garden's tank (lever HV-106, drain of the feed line, plug of P-501), rule for the dark lamp, `water.md` without the tank under the stairs.
 - **Interior:** the sink cupboard's openings and the 60 mm at its rear stay free.
 
 ## Checks
 
 - `empties.py`: every one of 9 sections empties, also with one planted fault caught at a time (`tests/test_plumbing.py`).
-- `ceiling_fit.py`: 1,896 parts of draft 12, 127 new pieces, 0 overlaps besides the holes meant for them; the roof vent counts on roof panel 4 moving by 80 mm, and vent, PS-101 and suction pipe stand in the old reserved block of the water bay.
+- `ceiling_fit.py`: 1,896 parts of draft 12, 134 new pieces, 0 overlaps besides the holes meant for them; the roof vent counts on roof panel 4 moving by 114 mm, and vent, PS-101 and suction pipe stand in the old reserved block of the water bay.
+- **Fourth reader, 2026-12-28,** on vent, heater's drain and places: eight points, among them knobs out of reach, the flap that could flood the stairs and the battery's gas mouth. Mended or named above, these mends read by the author only. Frost shares of DV-103 and 107 at their new place are still to be summed.
 - **Second fresh reader, 2026-12-27:** the vent's crest at z 350 stood over the trays' notch, the parts list bought PS-102 with old marks and left out three parts, the coil had no relief. Mended above. **Third reader on these mends:** eight more points, among them the freezing end, two taps at once and the suction pipe in the funnel's way. Worked in here and tried by programs; read by the author only.
 - **Older figures this page replaces:** the frost tables of [three plumbing points](plumbing-three-points.md); its sum took the box to be as cold as the corner, and the grid shows it was warmer.
 - **Fresh separate reader, 13 findings, all worked in here or named as open.** It repeated the front corner with a grid of its own and agreed. It found the hot draw without cold water, a lamp that went out while a stuck valve still passed water, vessels that were empty too early, the coldest pipes of the water bay left out of the frost sum, the kitchen's gap counted too kindly, and the lid under a full sink. The mends are tried by programs and tests (`tests/test_plumbing.py`) and read by their author only.

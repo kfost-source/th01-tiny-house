@@ -101,7 +101,7 @@ def test_peroxide_dose():
     import disinfect as X; r = X.main(); assert r["peroxide_3_percent_l"] * 30 / D["water_tanks"]["drinking"]["litres"] == pytest.approx(.3, abs=.002) and r["left_mg_l"]["with_one_rinse_of_20_l"] < .5 and X.STRENGTH <= 30      # never more than 3%
     t = (C.HERE.parent.parent / "reports/gate-2/water-after-a-move.md").read_text(encoding="utf-8"); assert f"About {r['hands_min']['day_1']} minutes of work on the first day and {r['hands_min']['day_2']} on the second" in t
 def test_quick_drain():
-    import drain_time as X; r = X.main(); w = r["linked handles, heater drain 12.07 mm"]; assert w == [5.5, 9.8, 13.1] and r["linked handles, heater drain 6 mm"][1] > 10      # the report's numbers
+    import drain_time as X; r = X.main(); w = r["linked handles, heater drain 12.07 mm"]; assert w == [5.7, 10.2, 13.6] and r["linked handles, heater drain 6 mm"][1] > 10      # the report's numbers
     assert X.job(2, 6, False, 1) > sum(s[2] for s in X.STEPS) + X.LOOK      # the look waits for the slowest outlet
 def test_tanks_run_dry():
     import run_dry as X; r = X.main(); assert max(v["1 deg"] for v in r["stays_l"].values()) < 2 and max(v["2 deg"] for v in r["stays_l"].values()) < 5      # the departure check trusts "empty" under 5 L
@@ -164,15 +164,18 @@ def test_a_full_rear_tank_runs_over_far_from_the_door_before_anything_else():
     k = D["heater_bay"]["coil_relief"]; assert any(k["valve"] in q and "HC" in q for q in D["pipes"] if isinstance(q, list)) and D["behind_house_valve"]["pump_bar"][1] + .1 < k["opens_at_most_bar"] < k["parts_hold_bar"] and r["overflow_end"]["open_down_to_c"] <= -25
     assert all(w == [] for w in r["in_the_way_to_the_rooms_funnel"].values())
 def test_roof_vent_keeps_its_distance_and_misses_one_hatch():
-    import plumbing_points as X; v = X.vent(); assert {n for n, q in v.items() if not q["ok"]} == {"bay hatch"} and v["rear glass door"]["over_its_top_m"] >= .92 and all(v[n]["m"] >= 3 for n in ("hood air flap", "bed air intake"))
+    import plumbing_points as X; v = X.vent(); assert {n for n, q in v.items() if not q["ok"]} == {"bay hatch", "battery gas mouth"} and v["rear glass door"]["over_its_top_m"] >= .92 and all(v[n]["m"] >= 3 for n in ("hood air flap", "bed air intake"))
     way = D["rear_tank_vent"]["way"]; assert way[-1][:2] == D["rear_tank_vent"]["roof_hole"] and way[-1][2] == D["rear_tank_vent"]["top_z"] and all(a[2] <= b[2] for a, b in zip(way, way[1:]))      # always rising, so its own water runs back
     sys.path.insert(0, str(ROOT / "garden")); import feed_tank as T; r = D["rear_tank_vent"]["outside_mm"] / 2; near = lambda b: min(math.hypot(max(b[0] - x, 0, x - b[1]), max(b[2] - y, 0, y - b[3])) - r for x, y, z in way[2:] if True)
     assert all(near(b) > 0 for n, b in T.FEED.items()) and near(T.PAN) > 0 and near(T.TANK["box"]) > 0
 def test_heater_drains_over_the_frames_hole():
     h, f = D["heater_outlet"], yaml.safe_load((ROOT / "chassis/frame-v1.yaml").read_text(encoding="utf-8"))["floor_holes"]["heater_drain"]; x, y, z = h["pipe"][-1]; assert [x, y] == f["house_at"] == D["floor_drains"]["heater: DV-103, 107"]["at"] and h["outside_mm"] < f["hole"] and z + 845 <= 440
     a = h["funnel"]; assert all(a[0] < v[0] < a[1] and a[2] < v[1] < a[3] and v[2] > a[5] and v[2] == D["nodes"][n]["z"] * 1000 for n, v in h["valves"].items()) and h["hose_end"] == D["collected_outlet"]["hose_end"]
+def test_vessels_and_flap_can_be_reached():
+    g, c = D["gauge_valves"], D["rear_tank_overflow"]["cap"]; assert set(g) == {n for n in D["nodes"] if n.startswith("AC-")} and c["at"] == D["rear_tank_overflow"]["way"][3][:2] and c["draw_out_to_z"] - c["z"][1] >= D["rear_tank_overflow"]["flap"]["z"][1] - D["rear_tank_overflow"]["flap"]["z"][0]
+    a, b = D["rear_tank_vent"]["way"][1:3]; u = [q - p for p, q in zip(a[:2], b[:2])]; v = [q - p for p, q in zip(a[:2], c["at"])]; assert abs(u[0] * v[1] - u[1] * v[0]) / math.hypot(*u) > 16 + 20      # the vent passes beside the flap's way out
 def test_dark_lamp_states_are_all_named():
-    page = (ROOT / "reports/gate-3/plumbing-open-points.md").read_text(encoding="utf-8"); assert len(D["dark_lamp"]) == 9 and all(w in page for w in ("alarm at 3%", "one gas fan", "smoke", "carbon monoxide", "battery gas", "fire outside", '"Travel"', "both halves off", "supply A dead"))
+    page = (ROOT / "reports/gate-3/plumbing-open-points.md").read_text(encoding="utf-8"); assert len(D["dark_lamp"]) == 9 and sum(k in (ROOT / "reports/gate-3/wiring-hot-lock.md").read_text(encoding="utf-8").split("stuck open,**")[1].split("\n")[0] for k in ("refrigerant", "gas fan", "smoke", "carbon monoxide", "battery gas", "fire outside", "Travel", "both halves off", "supply A")) == 9 and all(w in page for w in ("alarm at 3%", "one gas fan", "smoke", "carbon monoxide", "battery gas", "fire outside", '"Travel"', "both halves off", "supply A dead"))
 def test_garden_tank_is_in_the_drain_list(): s = next(q for q in D["steps"] if "HV-106" in q["what"]); assert "garden tank" in s["run"] and next(q for q in D["steps"] if q.get("wait"))["after"] == [9] and D["nodes"]["XV-104"]["z"] > D["nodes"]["CG"]["z"]
 def test_parts_list_buys_what_the_page_says():
     import csv; q = {k["tag"] if "tag" in k else next(iter(k.values())): " ".join(str(v) for v in k.values()) for k in csv.DictReader((ROOT / "water/plumbing/parts.csv").open(encoding="utf-8"))}; b = D["behind_house_valve"]

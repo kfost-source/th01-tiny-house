@@ -164,6 +164,11 @@
    "m": 4.18,
    "over_its_top_m": 0.6,
    "ok": true
+  },
+  "battery gas mouth": {
+   "at home": 1.33,
+   "on the road": 0.53,
+   "ok": false
   }
  },
  "pressure_to_spare_bar": {
@@ -180,7 +185,7 @@
  },
  "clash": [],
  "weight": {
-  "draft_13_kg": 1.04,
+  "draft_13_kg": 1.39,
   "added_kg": 1.81,
   "likely_sum_before_kg": 5668,
   "limit_kg": 5670,
