@@ -2,14 +2,14 @@
 """How long the battery carries the house after the cold night alarm sounds. Hand sum, CALCULATED from ASSUMED values and the climate study's heat loss.
   python3 sim/interfaces/cold_night.py"""
 LOSS = 1789 / 43                         # W per K, backup heat study: 1,789 W hold 18 C at -25 C, heat recovery running (sim/moisture/backup_heat.json)
-HALF = 30.72 / 2                         # kWh in one battery half, six packs in all, SOURCED
+HALF = 23.6 / 2                          # kWh in one battery half, one MG RS230 each (DEC-055), SOURCED; was 30.72 / 2 for six packs
 COP = {-10: 2.0, -15: 1.7}               # heat for each unit of electricity, ASSUMED
 OTHER = 500                              # W for fans, pumps, frost heaters, controls, ASSUMED
-UNLOCKED = 1000                          # W more when lamps, dehumidifier and water heater are not locked off at night, ASSUMED
+UNLOCKED = 1000                          # W more when garden lamps, drying and water heater are not locked off at night, ASSUMED
 ROOM = 20
 
 
-WALL = 27                                # kWh in two wall units together, Kurt's decision of 2026-12-25, taken as usable, ASSUMED
+WALL = 23.6                              # kWh in both together, taken as usable from full to empty, ASSUMED; was 27
 def full_night(out, share=1, more=0): return WALL * 1000 * share / (load(out) + more)      # h from full to empty; share: aged, one unit dead
 
 

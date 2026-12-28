@@ -2,6 +2,8 @@
 
 2026-12-27, second state, on `gate3/climate-draft12-mended` (house draft 12 with the newest plumbing, climate and garden). A reader's findings on the first state are mended here, and the lists of plumbing and garden are wired in. Answers wiring's list in [plumbing-open-points.md](plumbing-open-points.md) and the open point 1 of [draft 12](../gate-2/house-draft-v12.md). Wins over [wiring-warm-trays.md](wiring-warm-trays.md) and [wiring-night-water.md](wiring-night-water.md) where they differ. Sheets E3, E4, E5, E8, E9 from `electronics/power/wiring.yaml`; places in `electronics/power/rear_boxes.yaml`. **Design stage: logic SIMULATED on the plan as written, places CALCULATED against the drawing, trial on real parts still to come.**
 
+**Newer, 2026-12-28:** a second cold pressure switch, lights, one bar over both lockable switches: [wiring-last-points.md](wiring-last-points.md), section 5.
+
 **Result:**
 
 1. **Both hot valves now rest shut and open only once lamp, house valve, cold side and pump side are ready.** No single **electrical** fault leaves hot water running on without cold, by day, at night, or in the morning after a night on battery. A check valve or a hot valve that sticks by itself is a plumbing fault and stands outside this list; the scald trips are there for it. **Hot water stays forbidden until a trial with a thermometer at the tap has passed; SAF-18 stays unmet.**
@@ -165,7 +167,7 @@ Boxes, side by side: feed in from above, out at the side towards the own unit. C
 - **Shell:** four screws a box into plates over the door, 2 kg a box at most.
 - **Plumbing:** the contacts to buy above, two at PS-101, a switch at the handle of HV-102, both contacts at DV-107; the 5 L vessel; places for the three buttons.
 - **Control program:** lines 494 to 497; contacts RINA and RINB for the rinse, and `ASK.FEED` for P-501 with its lamp; "no tap until the reset" for a house valve stuck open beside a dark lamp; "taps" now also shuts the main valve; house valve not shut without a wish for water: taps off, "use the canister"; "cold is there" for minutes with the house valve shut and water flowing: taps off; KHW in at rest: hot water off, call.
-- **Shared numbers:** the 1.4 kg above and plumbing's 5 L vessel; two lockable switches instead of one; tripped cut-out has its alarm; SAF-18 waits for the trial only; failure rows: KHW stuck, KZS's contact in 908 stuck, one switch locked and the other forgotten, an empty hot main that calls; [DEC-077](../../decisions/DEC-077.md).
+- **Shared numbers:** the 1.4 kg above and plumbing's 5 L vessel; two lockable switches instead of one; tripped cut-out has its alarm; SAF-18 waits for the trial only; failure rows: KHW stuck, KZS's contact in 908 stuck, one switch locked and the other forgotten, an empty hot main that calls (all in: FM-W40, W41, P35, W42); [DEC-077](../../decisions/DEC-077.md).
 - **Handbook:** twice a year: house valve unplugged, hot tap open, nothing may run. PS-101 plugged out with a hot tap open: hot has to stop. Page for filling and rinse with the buttons.
 
 ## Checks

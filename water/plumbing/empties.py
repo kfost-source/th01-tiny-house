@@ -6,6 +6,7 @@ import json, math, sys
 from pathlib import Path
 import networkx as nx, yaml
 HERE = Path(__file__).parent; G = 9.81
+GARDEN_TANK = 3.0      # min for the 25 L through HV-106, garden/feed_tank.py, overflow()
 
 
 def load(): return yaml.safe_load((HERE / "plumbing.yaml").read_text(encoding="utf-8"))
@@ -159,7 +160,7 @@ def main():
     d = load(); bad, info = empties(d); D = d["drain"]
     for i in info.values(): i["minutes"] = round(drain_minutes(d, i["litres"] + i["pushed_out_by_vessel"], i["top_m"], i["bottom_m"]), 1)
     ps = pipes(d); tank = tank_minutes(d)
-    r = dict(faults=bad, sections=info, tank_minutes=round(tank, 1), steps=timeline(d, info | {"tank": {"minutes": tank}}), tank_minutes_frost_valve=round(drain_minutes(d, FULL := d["water_tanks"]["drinking"]["litres"], d["nodes"]["T-101"]["z"] + FULL / 1000 / D["tank_area_m2"], .08, tail=D["tail_below_floor_m"])), litres_behind_central_mixer=behind_mixer(d), taps_hot={t: at_tap(d, t) for t in OUT}, taps_cold={t: at_tap(d, t, False) for t in OUT},
+    r = dict(faults=bad, sections=info, tank_minutes=round(tank, 1), steps=timeline(d, info | {"tank": {"minutes": tank}, "garden tank": {"minutes": GARDEN_TANK}}), tank_minutes_frost_valve=round(drain_minutes(d, FULL := d["water_tanks"]["drinking"]["litres"], d["nodes"]["T-101"]["z"] + FULL / 1000 / D["tank_area_m2"], .08, tail=D["tail_below_floor_m"])), litres_behind_central_mixer=behind_mixer(d), taps_hot={t: at_tap(d, t) for t in OUT}, taps_cold={t: at_tap(d, t, False) for t in OUT},
              pipe_m={b: round(sum(q["m"] for q in ps if q["bore"] == b), 1) for b in "qht"}, pipe_kg=round(sum(q["m"] * d["kg_m"].get(q["bore"], 0) for q in ps), 2), used_tanks_l=used_litres(d), used_tanks_days={k: round(v / d["used_l_day"][k], 1) for k, v in used_litres(d).items()}, used_tanks_held_back_l_one_degree=held_back(d), pockets_l=round(sum(x["litres"] for x in d["pockets"]), 2), smallest_bore_mm_that_empties=round(bond_bore_mm(), 1), frost=frost())
     (HERE / "results.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8")
     o = [f"every section empties: {'FAIL ' + str(bad) if bad else 'pass'}, {len(info)} sections"]

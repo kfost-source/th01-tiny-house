@@ -61,7 +61,7 @@
 
 **Arrive 6 hours before sunset and by 16:15. One with a helper: 7 hours, by 15:00.*** **Rain, ice, dark, gusts over 13 mph: stay hitched.** <!-- guides -->
 
-**On top: sixteen alarm tests, by day, 3¼ hours.* Too late, something missing? Sleep elsewhere.**† <!-- SAF-17, M-45 -->
+**On top: nineteen alarm tests, by day, 3¾ hours.* Too late, something missing? Sleep elsewhere.**† <!-- SAF-17, M-45 -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet: see M-45 in the [list](../../interfaces/mismatches.md). Sums: [clock](../../sim/moving/results.md).

@@ -2,11 +2,16 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
+## After an alarm, a drive or a power loss
+
+Alarm for gas, smoke, carbon monoxide or fire outside, a gas fan that stands, the knob on Travel, both battery halves off, or a 24 V supply gone: the water lamp is kept dark. **No tap until that alarm is cleared as its card says and the water is reset. Then run each cold tap for a minute,** and use it as usual. Either half off alone counts the same. Unsure why the lamp is dark: treat it as failed, next list.* [Why](../routines/11-water.md) <!-- SAF-12, water, electrical -->
+
+## Water that may be bad
+
 **Any of these: stop using the taps.**
 
 - The panel says the ultraviolet lamp failed, or that there is salt in the water.* <!-- controls -->
 - The drinking tank was above 25 °C (77 °F) for a day. <!-- SAF-12 -->
-- **The water lamp is kept dark:** a gas, smoke, carbon monoxide or outside-fire alarm, a gas fan standing still, knob at Travel, both battery halves off, or a 24 V supply gone. **No tap until that alarm is cleared as its card says and the water is reset; then run each cold tap for a minute.** Unsure why it is dark: treat it as failed.* [Why](../routines/11-water.md) <!-- SAF-12, water, electrical -->
 - Odd taste, smell or colour. Flood water or sewage was near the tank. <!-- NO RULE -->
 
 **Do**
