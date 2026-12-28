@@ -11,7 +11,7 @@
 | 1. Farm shop instead of an industrial hall, and only for about 13 months (9 to 20) instead of 19 | $428,000 to 434,000 | **The house must be allowed to stand beside that shop for 4 to 8 more months,** with power post, water, a place for waste, ground anchors and people sleeping in it: it may not go on a road before the last steps. That ground and the heating are still to be priced |
 | 2. Borrow or resell the tools | $423,000 to 429,000 | Errands |
 | 3. You pull cables and hang pipes; licensed people plan, connect, test and sign | **$412,000 to 418,000** | 100 hours or more; only where the state and the professionals agree |
-| **Real tests, needed before anyone uses the house** | **+ $43,000 to 126,000, two burn tests still to be priced** | In none of the sums above |
+| **Real tests, needed before anyone uses the house** | **+ $44,000 to 130,000 for 44 of 73 tests; 27 more, the burn tests among them, still to be priced** | In none of the sums above |
 
 - **Changes 1 and 2 touch no safety rule,** if the test pieces are glued before in a garage held at 18 to 25 °C with the same glue and method, and floor and hoist are checked before the first panel. Ask for a month-by-month extension and the right to come back in for a repair. **Today nobody may sleep in the house yet, and the trials need a few nights in it. Until the sleeping rules allow that, count only the cheaper rent: about $437,000 to 447,000,** and $421,000 to 431,000 with changes 2 and 3.
 - **Change 3 changes a rule of the plan:** who does the work, not who checks it. You never touch battery, cable lugs, earth wires or the roof panels' wires.

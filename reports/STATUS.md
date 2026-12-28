@@ -8,10 +8,10 @@
 - **The one that can hurt alone (FM-P35):** each box over the rear door has a lockable switch. Lock one, forget the other, and the lower tray and the relay KYR stay live; KYR has only a fuse ahead of it. Labels and "lock both, then test" are the measure on paper; an electrician judges it.
 - **PS-102 (FM-W39) has one change-over contact:** stuck on "cold is there" it leaves the cold taps dry too. Wiring is asked for a second contact, and for relays with forcibly guided contacts (KHW, KZS).
 - **Five protections with a test:** P-72 to P-76. The list holds 72, 46 without a part; its monthly round grows to about 101 minutes, ASSUMED, still far over the goal of 15.
-- **Water board PT-08** now holds the hot draw from rest with the faults bridged one at a time, and the spray on the front frost box. Hot water stays forbidden until it has passed (SAF-18).
+- **Water board PT-08** now holds the hot draw from rest with the faults bridged one at a time, PT-64 the same at the real taps, PT-61 the spray on the front frost box. Hot water stays forbidden until it has passed (SAF-18).
 - **Next:** wiring looks at KYR's place ahead of the 5 mA switches; plumbing draws a cleaning cap for the overflow's flap, which can be neither reached nor flushed as drawn; the vent of the rear tank waits for its redesign.
 - **Read by a fresh separate reader:** 15 findings on these rows and on the mends after pull request 121, worked in or named here; the weights of revision 29 add up. The new mends are read by their author only.
-- **Next free numbers:** DEC-088 (079 garden, 080 plumbing, 081 controls, 082 wiring, 083 shell, 084 interior, 085 legal, 086 network and 087 guides are given out), HZ-77, SAF-52, P-77, FM-P36, FM-C38, FM-W48, FM-K28, PT-57.
+- **Next free numbers:** DEC-088 (079 garden, 080 plumbing, 081 controls, 082 wiring, 083 shell, 084 interior, 085 legal, 086 network and 087 guides are given out), HZ-77, SAF-52, P-77, FM-P36, FM-C38, FM-W48, FM-K28, PT-74. DEC-085 is free again.
 - Still to be copied to Kurt's computer.
 
 ## Floor plan 5: places for the small things, daylight (2026-12-28)
@@ -24,6 +24,17 @@
 - **Daylight, SIMULATED for plan 5:** 86% of daytime hours with 300 lux on three quarters of the room in Seattle, 89% in Denver.
 - **Acid stays forbidden aboard (SAF-46)** until rinse, bar and tub have been tried and the chemicals owner has said where the caught water goes.
 - **Next:** CAD draws the page's first table; shell, garden, chemicals, fire and trailer answer its last one; the loading plan's drawing and the owners' packing page follow the new load.
+
+## Real tests and expert reviews brought up to date (2026-12-28)
+
+- **73 real tests instead of 56 ([the list](gate-4/physical-tests.md)), in the order in which a mistake can kill:** starting a battery half, opening a gas valve, wind, entry steps, hot water, frost, acid, garden loops, then sleep and road. Each line is a ban that ends only when its tests have passed.
+- **New, PT-57 to PT-73:** crush tube under a press, axle hanger on a load machine (waits for the redesign), entry steps under load and with people, start lock, frost valves on the bench and on a cold night, garden air flap, garden tank shaken, hot water at the tap, warm trays in real frost, eye rinse with bar and tub (DEC-084, still to be joined), 24 V supplies at night, garden water, a misplaced jack under the battery guard, the warm tray on a bench, the hob's lock after an alarm. **PT-47 is rewritten:** both units on the rear wall, trays with fans, electric boxes over the rear door.
+- **On hold or gone:** the shower that uses its water again (PT-10), diesel (PT-37), dryer, closed box round the climate unit, mushrooms.
+- **Corrected, because the old text was more daring than today's rules:** wind (out at 12 m/s measured or 15 forecast instead of 22), cold (3 °C rule, lines of card 4), acid on the road (forbidden for good).
+- **Cost:** 44,480 to 129,760 dollars for the 44 tests with a price; 27 more have none, so the real total is far higher.
+- **The seven question sheets** (`safety/reviews/`) stand on floor plan 5 now, with new questions on start lock, boxes over the rear door, hanger welds, steps, hot water, roof vent and meltwater.
+- **Still ahead:** every test. Nobody was contacted and nothing bought. **A separate reader found 16 points,** all worked in; the worst: the load test of the steps was weaker than the rule, the start lock's known gap could have passed, and the finished house's tests had no safe order. These mends are read by their author only.
+- **Next free test number:** PT-74. Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
 
@@ -38,7 +49,6 @@
 - **Read by a fresh separate reader:** the wiring of the hot valves held in 1,958 single faults tried in a running draw, the cold night alarm's 3 °C change is right, the earlier readers' points are mended but for those above. The mends made after this reader are read by their author only.
 - **Next:** hangers (trailer), garden stand with plumbing, both overflow holes (trailer, shell); the failure rows asked by wiring and plumbing are in, see above.
 - **Next free numbers:** see the section above.
-- Still to be copied to Kurt's computer.
 
 ## Legal page: lamps, tank vent, handrail, five points of floor plan 5 (2026-12-28)
 

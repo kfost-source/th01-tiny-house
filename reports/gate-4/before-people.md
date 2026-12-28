@@ -33,7 +33,7 @@
 | **Heat, cold and storm** | | | |
 | The house stays below deadly heat when the cooling stops | SAF-21 | **Fails:** 41 to 49 °C; people must leave | Climate |
 | Heat and unfrozen water for 24 hours with the power lost at -37 °C | SAF-22 | **Fails:** no heat is left when the battery or its inverters fail. Draining takes 8 minutes for drinking water, 38 for all water; 10 allowed | Climate, plumbing |
-| Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 70 of 113 single failures still hurt or stop something; 20 of them can stop the heat | Electrical, controls |
+| Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 77 of 140 single failures still hurt or stop something; 24 of them can stop the heat | Electrical, controls |
 | Everything important also works by hand, without the server | SYS-007 | **Fails:** missing are a switch for the water heater and others | Controls |
 | Straps on every night, and they hold the storm; each anchor pull-tested | SAF-17 | **Fails:** three straps a side hold by a careful sum up to a gust of 15 m/s (34 mph), when people must already be gone (still to be reviewed). So no sleeping above a forecast of 8 m/s. The 45 m/s storm is still to be shown, weak ground is too weak. Today's frame has anchor places for two of six; ten fail to fit | Shell |
 | A car or a shelter within reach, and reserve water | SAF-43 | **Still to be shown:** the arriving page asks for it now; nobody has tried it in the cold | Owner's guides |
@@ -57,7 +57,7 @@
 | Nobody works on the roof without a railed platform | SAF-26 | **Still to be shown:** no platform planned | Owner's guides |
 | Nobody outside can switch anything in the house | SAF-47 | **Partly:** holds in simulation with the proposed gateway | Network |
 
-**Papers and people first:** the maker's battery fire report; a fire model of the bed; signed reviews for fire, electrical, gas, water and structure; then the [real tests](physical-tests.md) PT-06 and PT-16, then PT-17 to PT-22, PT-25, PT-26, PT-28 to PT-30 and PT-37 to PT-39 on the finished house, and last PT-27, the first nights with a watcher outside. Nobody has been contacted.
+**Papers and people first:** the maker's battery fire report; a fire model of the bed; signed reviews for fire, electrical, gas, water and structure; then the [real tests](physical-tests.md) PT-06, PT-16, PT-47, PT-53, PT-59 and PT-60, then PT-17 to PT-22, PT-25, PT-26, PT-28 to PT-30, PT-38, PT-39, PT-50, PT-51, PT-64, PT-67, PT-70 and PT-73 on the finished house, before frost PT-65 and PT-66, before a night on battery PT-69, the burn tests PT-40 and PT-45, and last PT-27, the first nights with a watcher outside. Nobody has been contacted.
 
 ## Before anyone tows it
 
@@ -85,7 +85,7 @@
 | Size within the law | LEG-02 | **Partly:** met on paper | Layout |
 | Label and lights as the law asks | LEG-03 | **Still to be shown:** waits for the frame | Trailer |
 
-**Papers and people first:** the trailer engineer's signed review, a legal plate, then the real tests PT-11 to PT-13 on the bare trailer and PT-23, PT-24, PT-33, PT-35 or a certificate, and PT-36 with the house. Before that it travels only on a carrier.
+**Papers and people first:** the trailer engineer's signed review, a legal plate, then the real tests PT-54, PT-57, PT-58 and PT-71 on battery guard, crush tube and axle hanger, PT-11 to PT-13 on the bare trailer and PT-23, PT-24, PT-33, PT-35 or a certificate, PT-36 and PT-63 with the house, and PT-55 when the outdoor units ride along. Before that it travels only on a carrier.
 
 ## What stands in the way first
 
