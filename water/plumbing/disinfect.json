@@ -3,7 +3,7 @@
   "suction": 0.48,
   "pump": 2.37,
   "cold": 2.17,
-  "coil": 0.95,
+  "coil": 0.98,
   "hot": 1.0
  },
  "pipes_kept_full_kg": 7.0,

@@ -8,10 +8,10 @@ import empties as C
 HERE = Path(__file__).parent; D = C.load(); N = D["nodes"]
 Y = lambda z: z * 14 if z <= .8 else 11.2 + (z - .8) * 4          # low part stretched, so that the falls can be seen
 COL = dict(c="#1f6fb4", h="#c0281c", m="#e07b16", w="#a0469b"); SIZE = dict(q="3/4", h="1/2", t="3/8")
-X = {"AC-102": .9, "DV-103": 1.9, "E-101": 3.1, "EH": 3.1, "VB-103": 2.2, "XV-105": 3.1, "TMV-4": 4.3, "VB-M": 5.1, "FL-101": 5.35, "TS-105": 5.7, "TS-106": 6.1, "HC": 7.9, "HV-102": 4.75, "CV-102": 4.75, "DV-107": 7.9, "XV-106": 8.4, "VB-HX": 8.9, "CV-101": 5.6, "CH": 6.6, "XV-104": 7.0, "CT": 10.2, "XV-103": 10.2, "VB-T": 10.2,
+X = {"AC-102": .9, "DV-103": 1.9, "E-101": 3.1, "EH": 3.1, "VB-103": 2.2, "XV-105": 3.1, "TMV-4": 4.3, "VB-M": 5.1, "FL-101": 5.35, "TS-105": 5.7, "TS-106": 6.1, "HC": 7.9, "HV-102": 4.75, "CV-102": 4.75, "DV-107": 7.9, "XV-106": 8.4, "VB-HX": 8.9, "CV-101": 5.6, "CH": 6.6, "CT": 10.2, "XV-103": 10.2, "VB-T": 10.2,
      "CS": 14.0, "HS": 14.8, "HV-1": 14.4, "VB-B": 14.0, "VB-HB": 14.8, "SM": 15.6, "QV-3": 16.4, "SH-1": 15.6, "CB": 19.0, "HB": 19.8, "TMV-2": 19.4, "VB-BC": 19.0, "VB-BH": 19.8, "BAS": 18.3,
      "HF": 21.9, "HE": 21.9, "CF": 20.9, "CE": 20.9, "CN": 17.0, "DV-110": 17.0, "HN": 17.8, "DV-111": 17.8, "CW": 26.4, "DV-102": 26.4, "UV-101": 26.4, "FT-101": 26.4, "VB-102": 26.4, "XV-102": 27.4, "VB-104": 28.4, "F-101": 28.9, "PO": 30.6, "DV-104": 30.6, "AC-101": 29.9, "P-101": 31.8, "SJ": 33.1, "DV-106": 33.1, "XV-101": 34.2, "VA-101": 34.2, "T-101": 34.9,
-     "FS-102": 26.4, "AC-103": 25.6, "AC-104": 8.8, "CR": 26.4, "CU": 33.0, "VB-KT": 33.0, "HU": 36.0, "VB-HT": 36.0, "CX": 42.4, "HX": 45.3, "DV-108": 42.4, "DV-109": 45.3, "CK": 42.4, "HK": 45.3, "TMV-3": 43.0, "KC2": 41.9, "QV-2": 41.2, "QV-1": 44.6, "KIT": 46.4}
+     "CG": 26.4, "XV-104": 25.4, "FS-102": 26.4, "AC-103": 25.6, "AC-104": 8.8, "CR": 26.4, "CU": 33.0, "VB-KT": 33.0, "HU": 36.0, "VB-HT": 36.0, "CX": 42.4, "HX": 45.3, "DV-108": 42.4, "DV-109": 45.3, "CK": 42.4, "HK": 45.3, "TMV-3": 43.0, "KC2": 41.9, "QV-2": 41.2, "QV-1": 44.6, "KIT": 46.4}
 
 
 def main():
@@ -71,7 +71,7 @@ def main():
     # used water: every fixture straight down into the tank under it
     L = C.used_litres(D); br, gr = "#7a4a1e", "#6b6b6b"
     for x0, x1, t, c in ((8.9, 12.3, f"FRONT TANK, chamber 1\ntoilet, {L['front, toilet']} L", br), (12.3, 22.2, f"FRONT TANK, chamber 2: grey, {L['front, grey']} L. Full wall between the chambers", gr), (28.6, 47.4, f"REAR TANK: kitchen, garden tray, dosing machine, {L['rear, kitchen']} L", "#9a7b2f")): a.add_patch(Rectangle((x0, -5.0), x1 - x0, 1.0, fc="white", ec=c, lw=2.5, zorder=4)); T((x0 + x1) / 2, -4.5, t, fontsize=10.5, color=c)
-    for x, c, t, top in ((11.6, br, "D4 toilet\n3 in", ""), (16.2, gr, "D1 shower 1 1/2 in", "QV-3 and pan"), (21.4, gr, "D2 basin\n1 1/4 in", ""), (46.4, "#9a7b2f", "D3 kitchen\n1 1/2 in", "QV-1, QV-2 and sink"), (36.4, "#9a7b2f", "D5 garden tray, hand valve,\nbackwater valve; D9 capped funnel", "")):
+    for x, c, t, top in ((11.6, br, "D4 toilet\n3 in", ""), (16.2, gr, "D1 shower 1 1/2 in", "QV-3 and pan"), (21.4, gr, "D2 basin\n1 1/4 in", ""), (46.4, "#9a7b2f", "D3 kitchen\n1 1/2 in", "QV-1, QV-2 and sink"), (36.4, "#9a7b2f", "D9 screwed plug\nfor the machine's can", "")):
         a.plot([x, x], [0, -4], color=c, lw=5, zorder=2); T(x - .2, -3.3, t, fontsize=10, color=c, ha="right", bbox=dict(fc="white", ec="none", pad=.4)); a.add_patch(Rectangle((x - .3, -.45), .6, .4, fc="#333", ec="white", zorder=5)); top and T(x, .3, top, fontsize=9)
     a.plot([1.0, 1.0], [0, -3.6], color=gr, lw=5, zorder=2); a.add_patch(Rectangle((.7, -.45), .6, .4, fc="#333", ec="white", zorder=5)); T(1.0, -3.9, "D7 relief funnel, 1 1/4 in,\nto chamber 2", fontsize=10, color=gr)
     for x in (9.4, 13.4, 45.0): a.annotate("", (x, -5.7), (x, -5.0), arrowprops=dict(arrowstyle="-|>", color="#444", lw=2.5)); T(x + .25, -5.45, "to sewer", fontsize=10, ha="left")
