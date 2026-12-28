@@ -328,3 +328,43 @@ def test_hot_days_and_the_charge_for_a_mild_night(monkeypatch):
     full = lambda x: dict.fromkeys(("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b"), x)
     need = L["battery_pct"]; night = lambda x, low=20, **k: sleep(a={"s_low": low, "s_high": 34}, t_out=32, **{**full(x), "shore_ok": False, **k})
     for low in (L["battery_c"], 20, 30): assert night(need + 1, low)["answer"] == W.NONE and "Too little" in text(night(need, low)) and night(need + 1, low, soc_bms_b=need - 5)["answer"] == night(need + 1, low, soc_bms_a=None)["answer"] == W.NO and night(20, low, shore_ok=True)["answer"] == W.NONE, low
+
+
+def test_a_forecast_proved_wrong_stays_out_until_a_new_one_is_typed():
+    for k, bad, good in (("s_high", {"t_out": 32}, None), ("s_gust", {"wind": 9}, None), ("s_low", {"t_out": 8}, None)):
+        b, put, wire, c = bridge(); b.data(0, report()); tell(b, NIGHT); b.tick(1, 16); assert page(put)["answer"] == W.NONE
+        b.data(2, report(**bad)); b.tick(3, 16); assert page(put)["answer"] == W.NO and "forecast is wrong" in text(page(put)), k
+        for i in range(70): c[0] += 60; b.data(4 + 60 * i, report())
+        b.tick(4150, 17); assert page(put)["answer"] == W.NO and "forecast is wrong" in text(page(put)) and ("th01/house/said/" + k, "None") in put, k      # an hour later, all is mild again
+        f = b.forecast(); assert (f["forecast_high"] >= 32, f["forecast_gust"] >= 9, f["forecast_low"] <= 8)[("s_high", "s_gust", "s_low").index(k)], (k, f)      # the controllers keep the worst that was measured
+        tell(b, {k: NIGHT[k]}); b.tick(4151, 17); assert page(put)["answer"] == W.NONE, (k, text(page(put)))
+    b, put, _, c = bridge(); b.data(0, report()); tell(b, TRIP); b.data(1, report(mode="TRAVEL", wind=9)); assert b.said.get(c[0], "t_gust") is None
+
+
+def test_what_the_house_has_measured_since_yesterday_counts():
+    s = said(NIGHT); s.out = {TIME // H - 30: (20, 40)}; x = W.sleep(HOUSE, s, TIME, SETTLED, (8, 60)); assert x["answer"] == W.NO and "Too hot: 40" in text(x)
+    s.out = {TIME // H - 40: (-9, 40)}; assert W.sleep(HOUSE, s, TIME, SETTLED, (8, 60))["answer"] == W.NONE
+    s.out = {TIME // H - 14: (-1, 5)}; assert "Last night was too cold: -1" in text(W.sleep(HOUSE, s, TIME, SETTLED, (8, 60)))
+
+
+def test_nine_oclock_counts_when_the_clock_jumps_over_it():
+    for a, z, gone in ((22, 10, True), (8, 9, True), (10, 11, False), (22, 23, False), (23, 3, False)):
+        b, _, _, _ = bridge(); b.data(0, report()); b.tick(0, a); tell(b, NIGHT); b.tick(1, z); assert ("s_low" not in b.said.d) is gone, (a, z)
+    b, _, _, _ = bridge(); b.data(100, report()); b.tick(100, 22); tell(b, NIGHT); b.tick(99.5, 21); assert "s_low" in b.said.d and None not in b.forecast().values()      # set back over a full hour: the evening's forecast stays
+
+
+def test_an_order_to_leave_stays_after_a_lull():
+    """The forecast said 40 mph, the roof has had more: the page may not become milder when the wind drops for an hour."""
+    b, put, _, c = bridge(); b.data(0, report()); tell(b, {**NIGHT, "s_gust": 40, "s_low": -8}); b.tick(1, 20); assert "everybody leaves" in text(page(put)); b.data(2, report(wind=21, t_out=-10))
+    for i in range(70): c[0] += 60; b.data(4 + 60 * i, report())
+    b.tick(4150, 21); x = page(put); assert "everybody leaves" in x["why"][0]["title"] and "Nobody stays aboard" in text(x) and "Too cold: -10" in text(x)
+    b, put, _, c = bridge(); b.data(0, report()); tell(b, {**NIGHT, "s_gust": 13}); b.data(2, report(wind=8))      # 17.9 mph, with half a step of the sensor 19
+    for i in range(70): c[0] += 60; b.data(4 + 60 * i, report())
+    b.tick(4150, 21); assert page(put)["answer"] == W.NO
+
+
+def test_page_two_says_the_same_in_both_units(tmp_path):
+    f = tmp_path / "h/routines/2-before-driving-off.md"; shutil.copytree(ROOT / "handbook", tmp_path / "h"); t = f.read_text(encoding="utf-8"); n = 0
+    for a, z in (("3 L (3 qt)", "3 L (5 qt)"), ("2 L (2 qt)", "4 L (2 qt)"), ("4 L (1 gal)", "14 L (1 gal)"), *((x, f"{int(x.split()[0]) + 5}{x[x.index(' '):]}") for x in dict.fromkeys(re.findall(r"\d+ mph \(\d+ km/h\)", t)))):
+        assert a in t; f.write_text(t.replace(a, z, 1), encoding="utf-8"); n += 1; pytest.raises(ValueError, R.read, tmp_path / "h")
+    assert n >= 7

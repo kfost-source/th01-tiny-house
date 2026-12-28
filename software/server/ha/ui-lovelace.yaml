@@ -79,7 +79,7 @@ views:
             entities:
               - {entity: number.th01_s_low, name: Lowest temperature}
               - {entity: number.th01_s_last, name: Lowest last night}
-              - {entity: number.th01_s_high, name: Highest today and tomorrow}
+              - {entity: number.th01_s_high, name: "Highest yesterday, today, tomorrow"}
               - {entity: number.th01_s_gust, name: Strongest gust}
           - type: markdown
             grid_options: {columns: full}
@@ -91,6 +91,8 @@ views:
 
               **In mph.** Meters a second times 2.24, km/h times 0.62. **No gust is named?** Type one and a half times the strongest wind. **You find nothing?** Then the answer stays No.
 
+              **Lowest, highest and gust also go to the house's own alarms: they decide by them whether to warn you of the night or call you out. Type only what you have looked up.**
+
               It counts for 8 hours, and goes out at 9 in the morning. To type the same number again, press Forget all answers first.
       - cards:
           - {type: heading, heading: Look yourself and tick, icon: mdi:clipboard-check}
@@ -100,9 +102,9 @@ views:
             entities:
               - {type: section, label: "No thunderstorm, storm or snowstorm forecast, no watch; solid building within 15 minutes named; vehicle, water, phone ready"}
               - {entity: switch.th01_s_storm, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Ground level to 1 degree and firm: no soaked, soft, slick or loose place, ice, snow, peat, fill. Straps set: every painted loop straight"}
+              - {type: section, label: "Ground level to 1 degree and firm: no soaked, soft, slick or loose place, ice, snow, peat, fill, nothing that can flood. Straps set: every painted loop straight"}
               - {entity: switch.th01_s_ground, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Under the house and 5 ft round it: no dry grass, leaves, mulch or wood. Any lawn is short and green"}
+              - {type: section, label: "Under the house and 5 ft round it: no dry grass, leaves, mulch, wood, stored things, skirt or cloth wheel covers. Any lawn is short and green. No dead tree or branch in reach"}
               - {entity: switch.th01_s_around, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "The ground's surface is dry: free of dew, and no rain until 9 in the morning"}
               - {entity: switch.th01_s_dry, name: I have looked, icon: mdi:eye-check-outline}
@@ -114,8 +116,12 @@ views:
               - {entity: switch.th01_s_volts, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Steps at both doors hung, locked, pins seen on both sides, stepped on by an adult today; 9¼ ft clear behind the house; nobody here needs help on steps"}
               - {entity: switch.th01_s_steps, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Both bed windows: both ladders measured and tagged, each of us climbed one by day, both windows opened once and fully shut again. Ways out, air vents clear, free of snow"}
+              - {type: section, label: "Ladders at both bed windows measured and tagged. Each of us has climbed down both by day, without help, somebody beside the ladder"}
               - {entity: switch.th01_s_ways, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Both bed windows opened once and fully shut again. Ways out and air vents clear, free of snow. No deep snow on the roof"}
+              - {entity: switch.th01_s_exits, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Aisle empty from the bed to both doors, floor rings lying flat"}
+              - {entity: switch.th01_s_aisle, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Everybody here can climb out alone. No child sleeps or plays in the bed over the truck, guests included"}
               - {entity: switch.th01_s_people, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "An hour has passed since the drive, and no wheel hub is hotter than the rest"}
@@ -141,7 +147,7 @@ views:
               - {type: section, label: "Cold night: alarm tested this evening, I see both green lamps NIGHT OK lit"}
               - {entity: switch.th01_s_lamps, name: I have looked, icon: mdi:eye-check-outline}
           - {type: button, entity: button.th01_new_s, name: Forget all answers, icon: mdi:eraser, show_icon: false, tap_action: {action: perform-action, perform_action: button.press, target: {entity_id: button.th01_new_s}, confirmation: {text: "Empties every box and number of this page, on all screens."}}, grid_options: {columns: full, rows: 1}}
-          - {type: markdown, grid_options: {columns: full}, content: "An answer goes out by itself: after 8 hours, forecast and dry ground at 9 in the morning too, the green lamps after 14, the place and the alarm test after a week. All of them when the knob goes to or from Travel, when the house has not been heard for 5 minutes, or when this server restarts. **This page lights no lamp and silences no alarm. The green lamps at the bed and the printed cards count more than it does.**"}
+          - {type: markdown, grid_options: {columns: full}, content: "An answer goes out by itself: after 8 hours, forecast and dry ground at 9 in the morning too, the green lamps after 14, the place and the alarm test after a week. All of them when the knob goes to or from Travel, when the house has not been heard for 5 minutes, or when this server restarts. **A tick lights no lamp and silences no alarm. The green lamps at the bed and the printed cards count more than it does.**"}
   - title: Tow today?
     path: tow
     icon: mdi:truck-trailer
@@ -212,6 +218,8 @@ views:
               - {entity: switch.th01_t_glass, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Hitched by day and dry, gusts forecast under 13 mph, by the list to its end: lift test, pull test, brakes, lamps"}
               - {entity: switch.th01_t_hitched, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Aisle empty: no steps, crates or other loose things in it on the road"}
+              - {entity: switch.th01_t_aisle, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Walked round: nobody and no animal inside; windows, doors, vents, skylight shut and latched; I see the READY lamp lit"}
               - {entity: switch.th01_t_walk, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Road dry, and no rain on the way"}

@@ -58,7 +58,7 @@ class Bridge:
     """All the thinking, without cable, broker or clock. `publish(topic, text)` and `write(bytes)` are given from outside."""
     def __init__(self, publish, write, box=None, folder=None, up=awake, run=None):
         self.last_mode = self.up_heard = None; self.up, self.said, self.gusts, self.limits = up, W.Said(), {}, limits.load()      # `up` only counts upwards: no wrong or set clock makes an old answer young
-        self.publish, self.write, self.box, self.dir = publish, write, M.Outbox(box), folder; self.last_put = {}; self.v = {}; self.heard = None; self.told = {}; self.last_all = -1e9; self.lines = link.Lines(link.FROM_HOUSE); self.blind = self.started = None; self.backup_days = None; self.sent = {}; self.alive = None; self.full = False; self.prev = -1e9; self.hour = self.rest_u = self.flag_u = self.told_rest = None; self.box.box = [m for m in self.box.box if m["key"] != "rest"]; self.sign = Path(run or folder) / "rest" if run or folder else None
+        self.publish, self.write, self.box, self.dir = publish, write, M.Outbox(box), folder; self.last_put = {}; self.ticked = -1e9; self.v = {}; self.heard = None; self.told = {}; self.last_all = -1e9; self.lines = link.Lines(link.FROM_HOUSE); self.blind = self.started = None; self.backup_days = None; self.sent = {}; self.alive = None; self.full = False; self.prev = -1e9; self.hour = self.rest_u = self.flag_u = self.told_rest = None; self.box.box = [m for m in self.box.box if m["key"] != "rest"]; self.sign = Path(run or folder) / "rest" if run or folder else None
         try: young = self.sign is not None and abs(time.time() - self.sign.stat().st_mtime) < 60
         except OSError: young = False
         if young: self.rest_u = self.told_rest = self.up() - REST_S - SAY_S      # only this program has started again in the middle of a rest: the phones know, Home Assistant is down, and stays so while the word stands
@@ -96,9 +96,9 @@ class Bridge:
     def forecast(self):
         """What is known about tonight, for the controllers, the worst of all sources; None: untold. Only with a number that a person has typed: a weather service alone can make it worse, never good.
         The pages want a new answer after 8 hours, before anybody goes to bed. Here it counts until 9 in the morning, TOLD_H at most, or the panel would wake sleepers at 4 because of a missing forecast."""
-        u = self.up(); g = lambda k: self.said.d[k][0] if k in self.said.d and 0 <= self.said.age(u, k) <= TOLD_H else None; most = lambda f, *x: None if x[0] is None else round(f(y for y in x if y is not None), 2)
-        roof = [x for k, x in self.gusts.items() if k > u // 60 - 60]; out = self.v.get("t_out"); gust = most(max, g("s_gust"), g("n_gust"), *roof)      # a forecast that the house itself has proved wrong goes out as what the house has measured
-        return {"forecast_low": most(min, g("s_low"), g("n_low"), out), "forecast_high": most(max, g("s_high"), out), "forecast_gust": None if gust is None else round(gust * .44704, 2)}
+        u = self.up(); bad = lambda k: (*self.said.d.get(k, ()), None, None, None)[2] if len(self.said.d.get(k, ())) > 2 else None; g = lambda k: self.said.d[k][0] if k in self.said.d and 0 <= self.said.age(u, k) <= TOLD_H else None; most = lambda f, *x: None if x[0] is None else round(f(y for y in x if y is not None), 2)
+        roof = [x for k, x in self.gusts.items() if k > u // 60 - 60]; out = self.v.get("t_out"); gust = most(max, g("s_gust"), g("n_gust"), bad("s_gust"), *roof)      # a forecast that the house itself has proved wrong goes out as what the house has measured
+        return {"forecast_low": most(min, g("s_low"), g("n_low"), out, bad("s_low")), "forecast_high": most(max, g("s_high"), out, bad("s_high")), "forecast_gust": None if gust is None else round(gust * .44704, 2)}
     def clock(self, now):
         """The clock was set back: old times count from now, or everything would wait until the clock has caught up."""
         if now < self.prev - 1:
@@ -128,10 +128,10 @@ class Bridge:
             if self.last_mode == "TRAVEL" != new["mode"]: self.said.forget("s", "t", "n")
             self.last_mode = new["mode"]
         if new["wind"] is not None: m = int(u // 60); self.gusts[m] = max(self.gusts.get(m, 0), W.mph(new["wind"] + SIG["number"]["wind"]["step"] / 2)); self.gusts = {k: g for k, g in self.gusts.items() if k > m - 60}      # the upper edge of the sensor's step
-        self.v, self.heard = new, now
+        self.said.seen(u, new["t_out"], None if new["wind"] is None else W.mph(new["wind"] + SIG["number"]["wind"]["step"] / 2)); self.v, self.heard = new, now
     def tick(self, now, hour):
         """Once a second."""
-        self.clock(now); own = [(T.SOON, "The server's disk is full", "Messages and history may be lost. The house does not need them.")] if self.full else []
+        back = now < self.ticked; self.ticked = now; self.clock(now); own = [(T.SOON, "The server's disk is full", "Messages and history may be lost. The house does not need them.")] if self.full else []
         self.started = now if self.started is None else self.started; silent = now - (self.heard if self.heard is not None else self.started); blind = self.heard is None or silent > BLIND_S
         if silent > BLIND_S and not self.blind: self.put(now, "bus")
         self.blind = silent > BLIND_S
@@ -142,7 +142,7 @@ class Bridge:
         try: do = T.todo(self.v, None if self.heard is None and silent <= BLIND_S else silent, self.backup_days, hour, own=own, straps=self.said.get(self.up(), "s_straps") is True)
         except Exception as e: do = [{"level": T.SOON, "title": f"This list has a fault ({type(e).__name__})", "do": "Read the panel by the door.", "card": ""}]
         out["th01/house/todo"] = json.dumps({"level": max([x["level"] for x in do], default=0), "count": len(do), "list": do}); out["th01/house/hears"] = "OFF" if blind else "ON"
-        if self.hour is not None and self.hour < W.MORNING <= hour: self.said.drop(*W.OVER)      # last night's forecast is over
+        if self.hour is not None and W.MORNING <= hour and (self.hour < W.MORNING or hour < self.hour and not back): self.said.drop(*W.OVER)      # last night's forecast is over
         self.hour = hour; u = self.up()
         seen = [g for k, g in self.gusts.items() if k > u // 60 - 60]
         for page, x in W.both(self.v, self.said, u, self.limits, seen and (max(seen), len(seen)), blind).items(): out[f"th01/house/{page}"] = json.dumps(x, ensure_ascii=False)
@@ -158,7 +158,7 @@ class Bridge:
             self.last_all = now; v = self.v; soc = [v[k] for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b") if v.get(k) is not None]
             self.save("look.json", {"at": self.heard, "mode": v.get("mode"), "alarms": (v.get("alarms") or [])[:12], "t_room": v.get("t_room"), "t_out": v.get("t_out"), "battery": min(soc) if soc else None, "fresh": v.get("level_fresh"), "waste": v.get("level_waste")})
     def ask(self, word):
-        """What Home Assistant may say: a person's wish for a mode (the gateway checks again, and a hand on the knob wins), "GOT leak" when that message has been handed on, "ALIVE" once a minute, and "SAY ..." when somebody answers a question on the pages Sleep and Tow, which stays in this program."""
+        """What Home Assistant may say: a person's wish for a mode (the gateway checks again, and a hand on the knob wins), "GOT leak" when that message has been handed on, "ALIVE" once a minute, and "SAY ..." when somebody answers a question on the pages Sleep and Tow, which stays in this program, but for the three numbers of the forecast: they go on to the controllers (forecast)."""
         now = time.time()
         if word == "ALIVE": self.alive = now; self.save("ha-alive", now); return True
         if word.startswith("GOT "):
