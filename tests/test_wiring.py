@@ -627,7 +627,21 @@ def test_a_house_valve_stuck_open_burns_the_lamp_and_is_named():
     h = at_rest(W.running()).set(ZSH=False); assert "UVLAMP" in h.run and "IN_HOUSE_SHUT" not in h.run and "IN_HOUSE_SHUT" in at_rest(W.running()).run
     assert not {"WATERPUMP", "XV101", "XV102"} & h.set(TAPS=False).run and "UVLAMP" in h.run and "UVLAMP" in h.set(FLOOR=False).run
     assert "UVLAMP" in at_rest(W.running()).fault(cut=["921"]).run      # a broken wire counts as open
-    assert "IN_COLD_THERE" in W.running().run and "IN_HOT_OPEN" in at_rest(W.running()).fault(stuck=["KHW"]).run
+    assert "IN_COLD_THERE" in W.running().run and "IN_HOT_SHUT" in at_rest(W.running()).run and "IN_HOT_SHUT" not in at_rest(W.running()).fault(stuck=["KHW"]).run
+    assert "IN_PUMP_LOW" in W.running().set(PRS=False).run and "IN_PUMP_LOW" not in W.running().run
+    for r in ("KHW", "KZS"): assert W.relays_for(r)[0].startswith("relay"), r      # forcibly guided contacts, so the reading contact knows of a stuck one
+
+
+@pytest.mark.parametrize("n", ["1", "2"])
+def test_one_stuck_cold_switch_leaves_cold_taps_and_opens_no_hot_valve(n):
+    """FM-W39: PS-102 alone, stuck on "cold is there", left the cold taps dry. Stuck: both sides of its change-over contact stay as they are."""
+    other = {"1": "2", "2": "1"}[n]; shut = {"XV105", "XV106"}
+    h = at_rest(W.running()).set(**{"PSC": True, "PSW": False}); assert "XV102" not in h.run
+    h.set(**{f"PSW__{other}": True, f"PSC__{other}": False}); assert "XV102" in h.run and not shut & h.set(ZSH=False, PSH=True).run, "cold runs, hot rests without cold"
+    h = at_rest(W.running()).set(**{f"PSW__{n}": True, f"PSC__{n}": False}); assert "XV102" in h.run and not shut & h.set(ZSH=False, PSH=True).run      # stuck on "low"
+    h = at_rest(W.running()).set(**{f"PSW__{n}": False, f"PSC__{n}": False, f"PSW__{other}": True}); assert "XV102" in h.run and not shut & h.set(ZSH=False).run      # plug pulled: both sides open
+    for low in (False, True):      # asleep on battery: stuck on "there" the other calls; stuck on "low" the two minutes run out
+        h = at_rest(W.running()).night(post=False).set(**{f"PSW__{n}": low, f"PSC__{n}": not low}).set(**{f"PSW__{other}": True, f"PSC__{other}": False}); assert "XV102" in h.run and not shut & h.set(ZSH=False).run
 
 
 def test_a_cut_out_of_a_tray_calls_by_itself():

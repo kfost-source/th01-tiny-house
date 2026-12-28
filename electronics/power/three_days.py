@@ -64,6 +64,11 @@ BED_NEED_VALVES, BED_NEED_LAMP, BED_NEED_DRAWN = more(VALVES_W), more(LAMP_W), m
 bed_has = lambda mark: KWH * (COLD_AGED - (1 - mark))                          # what a cold, aged half holds, if the meter counts against the label
 
 
+# What converter and battery box take for themselves in such a night, half A. The sum above holds 27 W of it and leaves 5: together they may lose 32
+BOX_W, CELLS_W, CONV_W, CONV_FULL, CONV_FIXED, REST_BEARS = 8.7, 2, 480, .926, 15, 32      # S: battery box "active", maker's sheet; A: the cells' own boards; S: converter, S: maker's test report; A, careful: its loss without load
+rest_w = lambda load=158: {"battery box": BOX_W + CELLS_W, "converter": CONV_FIXED + (CONV_W * (1 / CONV_FULL - 1) - CONV_FIXED) * (load / CONV_W) ** 2}
+
+
 def table():
     o = [f"Usable from full down to {FLOOR:.0%}: {usable(1):.1f} kWh new, {usable(AGED):.1f} aged, so {usable(1) / 3:.1f} and {usable(AGED) / 3:.1f} a day.", "", "| kWh a day from the battery | Normal, no post | 72-hour step | What the household does |", "| --- | --- | --- | --- |"]
     o += [f"| {n} | {a / e:.2f} | {b / e:.2f} | {t} |" for n, (a, b, e, t) in LOADS.items()] + [f"| **Together, no heating or cooling** | **{base(0):.1f}** | **{base(1):.1f}** | off as well: {OFF_ANYWAY} |", "", "| Average January day | Heating, kWh a day | Together | Hours, new | Hours, aged | Battery needed for 72 h, aged |", "| --- | --- | --- | --- | --- | --- |"]
