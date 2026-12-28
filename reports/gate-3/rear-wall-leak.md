@@ -63,7 +63,7 @@ The landing's holders end 65 beside the outdoor units, the plate itself perhaps 
 | --- | --- | --- |
 | Refrigerant alone, warning or alarm | **run on; the unit's own fan stops with its compressor** | they thin the gas: 33% in place of 141 at pump height, if the tray catches it. The unit's own fan would blow it past the tray: 58 to 96% |
 | Smoke, battery gas, unknown gas or carbon monoxide, alone | **stop** | together they push 266 L/s from the ceiling to the floor. In 30 s that is 29% of the rooms' air, in 60 s 57%: people would lose the clear air near the floor |
-| **Two at once, refrigerant among them** | **stop** | a fire is the likelier and faster killer. **The price is high:** in a fast leak then 141% at the pump, 525 at the face, 601 on the lid, and pump, lamp and machine may still have power, because the warning takes up to a minute and the alarm up to 30 s. So people leave at the first sound, whichever it is |
+| **Two at once, refrigerant among them** | **stop** | a fire is the likelier and faster killer. **The price is high:** in a fast leak then 141% at the pump, 525 at the face, 601 on the lid, and pump, lamp and machine have power until the fans' air switches open (wiring's lines 442 and 443, delay still to be tried). So people leave at the first sound, whichever it is |
 | Dead sensor, dead gas fan | the others run on; compressors, hob and machines stop | as wired |
 
 Looked at: refrigerant always wins (fans would stir a real fire's smoke), and stopping a minute late (costs the clear air just while people leave). Both out. **This is the order wiring and interface sheet already hold; it stays provisional until a fire engineer agrees.**
@@ -109,10 +109,22 @@ Trials PT-47 (plywood copy) and PT-20 (finished house), before any gas valve is 
 
 **If the valves outdoors become real:** the same test with 10 g let out in a minute, for the unit at rest.
 
-**The garden's new tank stand** (branch gate3/garden-tank-stand, 0f1714e8): **yes, provisional, on the conditions of [climate-draft12.md](climate-draft12.md), section 6.** The lid at 287 under the fan is better than 257: with every fan off about 215% of the burnable limit on it in place of 246, still far over. The top-up valve (x to 4,511, z to 1,725) stands 5 ahead of the fan's box, 36 to its sun side and 145 under it, the suction line 3 ahead and about 221 under it: both at the stream's edge, so they take little of its air (judged by eye, the air contact of that fan shows it). Kept free: everything under the box between lid and fans, x 4,516 to 4,676, y 80 to 660. The gas test reads at the valve too.
+**The garden's new tank stand** (branch gate3/garden-tank-stand, 0f1714e8): **yes, provisional, on the conditions of [climate-draft12.md](climate-draft12.md), section 6.** The lid at 287 under the fan is a little better than 257. The top-up valve (x to 4,511, z to 1,725) stands 5 ahead of the fan's box, 36 to its sun side and 145 under it, the suction line 3 ahead and about 221 under it: both at the stream's edge, so they take little of its air (judged by eye, the air contact of that fan shows it). Kept free: everything under the box between lid and fans, x 4,516 to 4,676, y 80 to 660. The gas test reads at the valve too.
+
+**Which figure counts for that yes: the leak through one place.** A tray that leans, or a crack right over one fan, sends most of the gas to one hole. The four-hole figure holds only for an even share, which nobody has shown.
+
+| One-minute leak, lid of the garden's tank, average / middle | 257 under the fan | 287, the new stand |
+| --- | --- | --- |
+| **Every fan off, through one place: this one counts** | 429 / 601% | **391 / 547%** |
+| Every fan off, shared evenly by four holes: the mild end | 246 / 344 | 215 / 301 |
+
+- **The yes holds at 391 too, for drawing only,** and it rests on the power cut, since either figure is far over what burns: pump P-501, its lamp and top-up valve XV-104 lose power as soon as one gas fan's air is missing (wiring's lines 442, 443, 440, 910), and people leave. On paper only, to be tried. Without the tank the same stream would fall on past the screen and thin to 101 / 141% at the drinking pump, so the tank keeps richer gas at face height.
+- **New weak point, with the fans running.** Our 33% under the rooms' unit (41 with one fan dead), and the 47 and 67 with the tank, which build on the garden unit's higher 41 and 56, count on an even share too. If one fan of four gets half the gas its stream has 46% on average, 62 in the middle; **if it gets all of it, 86 and 118: it can burn,** and pump and lamp keep power until the sensor warns, up to a minute, perhaps the whole leak. **The power cut on missing air gives no help here, because every fan turns. The only protection today is that the gas valves stay shut.** The same holds for the garden's unit. From about 60% of the gas at one fan the middle passes 75%, the mark where the tank moves under the stairs; earlier still with the lid's turning back (CALCULATED).
+- **So the gas test changes:** the gas is let out over each fan in turn, at the unit's two ends and with the tray leaning 3°, tank in place, besides the even leak. The worst reading counts for the 75%. If the share is uneven, a sheet with holes over the fans that spreads the gas is tried first. Until that test is passed the gas valves stay shut (step C5).
 
 ## 8. For the others
 
+- **Shared numbers, PT-47:** leak over each fan in turn and with the tray leaning (section 7); lid 391% on average at the new stand's height.
 - **Shared numbers:** the blind-detector trial of section 3 as a new test; the doorway and landing as places of PT-47; SAF-25's text stays. Lamps' setting for damp places.
 - **Guides:** the daily routine asks for the unit off and a quiet sensor; both units off and "gas fans seen running" are missing there. Card 6 lets the rooms unit's own fan run on in a leak: it has to stop, the gas fans run on. "Keep off the rear steps" at the tray alarm. Sign on the glass door.
 - **Plumbing:** the front tank's vent.
@@ -128,3 +140,5 @@ Trials PT-47 (plywood copy) and PT-20 (finished house), before any gas valve is 
 One fresh separate reader (Claude): "not yet", twelve findings, worked in above. The worst: the reason for stopping the fans claimed that all sparks are off by then; pumping down lacked a stop for a leaking unit; the joint at head height was left out of the landing's sum; "no engine within 3 m" would have allowed one at 4. **These mends are read by their author only.**
 
 A second fresh reader read the points on the exchanger's outlet in section 5: verdict "not yet", seven findings, the worst of them ice at the escape window. All are worked in or named open; these mends are read by their author only.
+
+A third fresh reader checked the lid figures and the uneven share in section 7: figures confirmed by their own sums, six findings on wording and on the power cut, worked in and read by their author only.
