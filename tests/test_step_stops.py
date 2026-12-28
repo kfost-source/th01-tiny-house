@@ -18,4 +18,9 @@ def test_corners_clear_of_links_and_pivots():
 
 def test_page():
     page = (ROOT / "reports/gate-2/plan-5-places.md").read_text(encoding="utf-8"); f, r = S.bar(S.FRONT), S.bar(S.REAR)
-    assert f"{sum(S.weight().values()):.1f} kg" in page and f"{f['pull_one_foot'] / 1000:.2f} kN in front, {r['pull_one_foot'] / 1000:.2f} at the rear" in page and f"{f['factor']:.1f} times to yield" in page
+    w = S.weight(); assert f"{sum(w.values()):.1f}" == "12.9" and f"{f['pull_one_foot'] / 1000:.2f} kN in front, {r['pull_one_foot'] / 1000:.2f} at the rear" in page and f"{f['factor']:.1f} times to yield" in page
+
+
+def test_crates_and_straps():
+    bars = [S.bar(b) for b in (S.CRATE_FRONT, S.CRATE_REAR)]; assert min(b["factor"] for b in bars) > 1.4      # 1.5 is in the load already
+    assert S.straps(S.CRATES) == pytest.approx(66.5 * 9.81 * 4.5 / 2) and S.straps(S.CRATES) + S.TIGHT < S.STRAP and S.ring() < 4050

@@ -1,0 +1,25 @@
+CALCULATED by handling.py from ASSUMED sections. Design stage, trial with a dummy planned.
+
+  bare: 42.2
+  middle: 495.3
+  hook_1_u: 584.0
+  hook_1_z: 538.4
+  hook_2_u: 457.7
+  hook_2_z: 636.7
+  hook_1_z_at_start: 348.5
+  stand_follows: 99.6
+  winch_folding: 30.0
+  winch_all: 45.2
+  pull_out_free: 375.0
+  hook_1_over_sill: 938.0
+  inner_block_inside: 267.0
+  tie_from: 200.0
+  rollers_until: 440.8
+  middle_inside_then: 207.8
+  outer_block_then: 27.8
+  push: 12.6
+  tips_along: 25.9
+  tips_across: 24.9
+  room_units: 25.0
+  room_board: 15.0
+  room_heads: 72.5

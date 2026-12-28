@@ -2,7 +2,7 @@
 
 2026-12-28. Status: Concept, for the next house drawing. Places CALCULATED on the plan's boxes, sizes ASSUMED unless a source stands beside them. Trials come with the first real parts.
 
-**Result: every small thing on the list has a place, no wall or big block moves, and the house gets about 3 kg heavier, because the folded steps need stops.** Table and stools ride with the truck, the 40 L from the shelf over the rear door go into the entrance cupboard, the bath gets a curtain, and the rinse gets a bar to hang from and a folding tub. **Acid stays forbidden aboard until rinse, bar and tub have been tried (SAF-46).**
+**Result: every small thing on the list has a place, no wall or big block moves, and the house gets about 3 kg heavier here, and 10 more with [hanging the steps and taking them off](steps-on-and-off.md).** The table rides in the truck, one stool there and one in the aisle, the 40 L from the shelf over the rear door go into the entrance cupboard, the bath gets a curtain, and the rinse gets a bar to hang from and a folding tub. **Acid stays forbidden aboard until rinse, bar and tub have been tried (SAF-46).**
 
 Axes as in the plan: x from the front wall of the lower room to the rear, y from the sun side, z from the lower floor. mm.
 
@@ -14,26 +14,29 @@ Axes as in the plan: x from the front wall of the lower room to the rear, y from
 | Plate of the rear door | 3,960 to 4,207 | 860 to 1,520 | 470 to 495 | road only, on crates and tub |
 | Two plate holders, flat | 3,968 to 4,333 | 865 to 1,137, 1,145 to 1,417 | 495 to 545 | road only, on the plate |
 | Beam of the rear landing's rail, on edge | 3,860 to 4,630 | 1,430 to 1,480 | 495 to 655 | road only; the truck has no place for it |
-| **Two crates, on the floor behind the steps** | 3,950 to 4,544 | 900 to 1,500 | 0 to 400 | road only. Behind the steps, because their treads lie tilted when folded |
-| Table and stools in the aisle | out | | | they ride in the truck |
+| **Two crates, on the floor behind the steps** | 3,945 to 4,539 | 900 to 1,500 | 0 to 400 | road only. Behind the steps, because their treads lie tilted when folded |
+| Rear handrail's posts and tube; stool; rear landing rail | 3,660 to 4,665; 3,955 to 4,666; 3,655 to 4,665 | 870 to 1,065; 1,075 to 1,393; 1,200 to 1,290 | 545 to 645; 545 to 596; 596 to 641 | road only, on the holders |
+| Table in the aisle | out | | | rides in the truck |
 | Linen cabinet | 875 to 1,120 | 0 to 500 | 0 to 450 | as `bath.yaml` has it |
 | Closed strip for both pipes | 1,120 to 1,180 | 0 to 500 | 0 to 450 | as `ceiling_water.yaml` has it: two openings of 60 cm², each with a rail 20 ahead. The plan now agrees |
 | **Bar over the garden window** | 2,931 to 2,969 | 2 to 806 | 2,355 to 2,393 | tube 38.1 x 3.2, the same as the front's rail (6063-T52); 7 under the vines' top rail |
 | Yoke under it, along the house | 2,780 to 3,120 | 388 to 413 | 2,328 to 2,353 | tube 25.4 x 3.2, 340 long; two slings carry the bag, four cords the catch tray |
-| **Rinse tub, folded, at home** | 1,480 to 1,550 | 440 to 740 | 12 to 612 | on edge in the entrance cupboard, right behind its rolling front. On the road flat on the crates |
+| **Rinse tub, folded, at home** | 1,480 to 1,550 | 440 to 740 | 12 to 612 | on edge in the entrance cupboard, right behind its rolling front. On the road flat on the crates. **Inside it a polyethylene sheet of 0.5, 900 x 500,** for under the cans while they fill (garden) |
 | Rinse tub, in use | 2,740 to 3,340 | 860 to 1,160 | 0 to 200 | under the rinse's head |
 | **Two folding cans for the caught water** | 1,410 to 1,478 | 440 to 740 | 12 to 312 | about 19 L each, folded, beside the tub, on the road too |
-| **Exchanger's outlet** | 50 to 190 | sun wall | 2,055 to 2,135 | was 860 to 1,010. A slot flush with the wall |
-| **Air intake** | 90 to 310 | far wall | 2,300 to 2,350 | 50 lower and 30 forward; also flush |
-| Used-air duct to the outlet | 710 to 850, then 50 to 850 | 250 to 145, then 145 to 5 | 2,110 to 2,250 | from the exchanger's sun side forward along the wall, then down inside the wall to the slot |
-| Fresh air from the exchanger to the bed's silencer | 855 to 995, then 5 to 995 | the same | 2,255 to 2,395 | right above the used-air duct |
-| Silencer to the bed | 5 to 185 | 160 to 1,160 | 2,258 to 2,438 | 148 higher, 160 farther to the door side |
-| Used-air silencer, and its duct to the exchanger | 375 to 555, then to 705 | 290 to 1,290, then 290 to 150 | 2,110 to 2,290 | 40 farther to the door side |
-| Preheater, straight duct after it | 114 to 406, 187 to 373 | 1,300 to 1,592, 1,002 to 1,300 | 2,223 to 2,426, 2,250 to 2,400 | taper of 16 to the flat duct over the stairs |
+| **Exchanger's outlet** | 50 to 190 | sun wall | slot 1,980 to 2,110, cut inside to 2,250 | was 860 to 1,010. Flush with the wall. Size by climate, cut by shell |
+| **Air intake** | 90 to 310 | far wall | slot 2,215 to 2,325, cut inside to 2,395 | flush. **Grille blades on its upper 26,** z 2,299 to 2,325: there it stands opposite the flat duct, and snow could blow straight in |
+| Flat duct over the stairs | 90 to 310 | 1,612 to 2,146 | 2,299 to 2,395 | 30 forward, 31 lower; 9 over the open bed door |
+| Used-air duct to the outlet, 160 x 160 | 710 to 870, then 50 to 870 | 250 to 165, then 165 to 5 | 2,105 to 2,265 | from the exchanger's sun side forward along the wall, then down inside the wall to the slot |
+| Fresh air from the exchanger to the bed's silencer, 160 x 160 | 855 to 1,015, then 5 to 1,015 | the same | 2,270 to 2,430 | right above the used-air duct |
+| Silencer to the bed | 5 to 185 | 165 to 1,165 | 2,258 to 2,438 | 148 higher, 165 farther to the door side |
+| Used-air silencer, then its turn into the exchanger's front side, 160 x 160 | 375 to 555, to 565 | 450 to 1,290, 290 to 450 | 2,110 to 2,290, 2,130 to 2,290 | silencer 840 long, 1,000 before: climate judges the noise |
+| Preheater, straight duct after it | 114 to 406, 187 to 373 | 1,300 to 1,592, 1,002 to 1,300 | 2,223 to 2,426, 2,250 to 2,400 | taper of 16 to the flat duct over the stairs, x 90 to 340 |
 | Cold duct to the exchanger | 187 to 373, then to 565 | 1,002 to 870, then 870 to 600 | 2,292 to 2,432 | between and over the silencers |
-| Load rings, middles | 2,440 and 3,884; two more at 4,610 | 1,090 and 1,420 | flush | four by shell; **the last two, with plates, are new, for the crates** |
+| Load rings, middles | 2,440 and 3,884; two more at 4,575 | 1,090 and 1,420 | flush | all by shell; **the last two, with plates 160 x 160 x 8, are for the crates** |
 | **Stop bar, front** | 2,470 to 2,490 | 894 to 1,511 | 0 to 60 | road only; corner angles up to z 95, feet round the rings |
 | **Stop bar, rear** | 3,834 to 3,854 | 864 to 1,541 | 0 to 60 | road only; steel corners up to z 165 |
+| **Stop bars of the crates** | 3,925 to 3,945; 4,607 to 4,627 | 895 to 1,505 | 0 to 60 | road only |
 | **Bath curtain** | 1,181 to 1,209 | 900 to 1,608 | 20 to 2,050 | in the wall's opening, drawn open toward y 1,608, away from the main switch |
 | Dryer in the entrance cupboard | out | | | DEC-061 |
 
@@ -100,7 +103,7 @@ The garden pumps the caught water into two cans that go to a collection point. *
 
 ## Fresh air: the outlet leaves the bath window's side
 
-**Climate's reader found a danger:** the exchanger's used air is damp. In frost it could ice up the bath window, its latches, the ladder's post at x 1,200 and the ladder: a way out (SAF-40). The outlet at x 1,000 to 1,140 ended 170 above that window. **It moves to the front end of the same wall: a slot at x 50 to 190, z 2,055 to 2,135.**
+**Climate's reader found a danger:** the exchanger's used air is damp. In frost it could ice up the bath window, its latches, the ladder's post at x 1,200 and the ladder: a way out (SAF-40). The outlet at x 1,000 to 1,140 ended 170 above that window. **It moves to the front end of the same wall: a slot at x 50 to 190, z 1,980 to 2,110.**
 
 | | Before, x 1,000 | **Now, x 50 to 190** | Climate's duct outdoors, mouth at x 1,450 |
 | --- | --- | --- | --- |
@@ -108,30 +111,33 @@ The garden pumps the caught water into two cans that go to a collection point. *
 | To latches and ladder's post, x 1,200 | 0.06 m beside | **1.01 m** | 0.25 m |
 | To the window's hinges, x 500 | 0.50 m | **0.31 m** | 0.95 m |
 | To the bed window on this wall | 2.1 m | **1.15 m** | 2.6 m |
-| To the air intake, string over the roof (asked: 3 m) | 3.06 m, only with caps that stand out | **3.05 m, both slots open outward** | 3.19 m |
-| To the hood's flap, the same way | 3.3 m | **3.11 m** | |
+| To the air intake, string over the roof (asked: 3 m) | 3.06 m, only with caps that stand out | **3.10 m, both slots open outward** | 3.19 m |
+| To the hood's flap, the same way | 3.3 m | **3.14 m** | |
 | Width on the road, 2,438 allowed | caps left out | **2,420, nothing stands out** | 2,460 with a duct 40 deep: **off for every drive, 3 m above the ground** |
 
 CALCULATED: outer faces y -137 and 2,283, roof's top at 2,560. The string counts for our own used air, says climate; [ASHRAE 62.1](https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_1_2022_ag_20240430.pdf) measures that way (read through a page reader).
 
-- **Why slots:** lamps and reflectors already use the whole width, so a cap might stand out 9 mm. Both ducts turn down inside the wall, 137 thick, and end in a slot flush with it: outlet 140 x 80, 1.3 m/s at 15 L/s and 4 at 45. The air leaves straight outward, away from wall and windows. Rain runs out over a sloped sill. **Grilles sit inside the slots:** the drawing has them 12 proud of the wall, which would be too wide on both sides (CAD). **5 cm to spare on 3 m: a tape on the finished house decides.**
+- **Why slots:** lamps and reflectors already use the whole width, so a cap might stand out 9 mm. Both ducts turn down inside the wall, 137 thick, and end in a slot flush with it: outlet 140 x 130, 0.8 m/s at 15 L/s and 2.5 at 45. The air leaves straight outward, away from wall and windows. Rain runs out over a sloped sill. **Grilles sit inside the slots:** the drawing has them 12 proud of the wall, which would be too wide on both sides (CAD). **10 cm to spare on 3 m: a tape on the finished house decides.**
 - **0.31 m is less than the 0.9 m a guide for homes asks from a window that opens. SAF-40 stays unmet there until the frost trial has passed.** Hinges and the open leaf are now the nearest parts, latches and ladder are far. **Trial:** a night at -20 °C with 15 L/s; then bath window, the bed window on this wall, their hinges, latches and both ladders all work by hand. And smoke in wind with each window open.
 - **Ice under the slot:** the low power box stands 2.2 m below, x 100 to 1,100, and somebody may stand there. The sill gets a drip edge; whoever goes there in frost looks up first. Electrical looks at plug and lid.
-- **Shell has to say yes** to the cut x 50 to 190, z 2,055 to 2,250 in the sun wall and to the intake's, x 90 to 340, z 2,300 to 2,440 in the far wall: foam is gone there, near the corner where the raised part begins. Nothing is cut before that run.
+- **Shell says yes to both cuts** (gate3/shell-open-points, section 4b): sun wall x 50 to 190, z 1,980 to 2,250; far wall x 90 to 310, z 2,215 to 2,395; each with a glued glass-fibre box, corners 20 or more, and a strip of glass fibre beside the hood's opening. +0.7 kg, shell's line.
 - **Looked at as well:** a duct indoors to the rear (the control cabinet fills the wall up to the ceiling from x 1,215); through the roof (solar panels to x 1,602); under the floor (2.4 m of duct through the bath, damp air under the tanks); through the underside of the raised part (a duct through the bed space, ice over hitch and cables).
 - **All four ducts of the exchanger now have a way as blocks of 140,** insulation inside them. The exchanger's ports are ASSUMED on its sun side: **the maker's drawing decides whether it fits.** Weight stays inside climate's duct line.
+- **Square ducts of 160, asked by climate:** used air and the way to the bed have them. **They do not fit in four places:** straight duct 186 x 150 and cold duct 186 x 140, with the same area or more; the flat duct, 220 x 96, held by shell's cut; the turns inside the walls, 137 deep; and at the ports, because the exchanger is 241 high and its lower edge stands 45 over the used-air duct's: tapers there.
 - **Bath window open:** the exchanger runs on, says climate.
 
 ## The truck with the front steps in it
 
-`sim/loading/front_steps.py` lays everything over the loading plan's boxes: **no overlap, nothing in the coupler's way.** The tightest place is the folded front steps on the spare wheel, 4 mm under the neck's lowest swing: they are 188 high with the handrail's sockets, 145 was wrong. Next are the arms with 63 mm. **Heights on a real truck come first.**
+`sim/loading/front_steps.py` lays everything over the loading plan's boxes: **no overlap, nothing in the coupler's way.** The tightest place is the folded front steps on the spare wheel, 4 mm under the neck's lowest swing, and the stool on box D, 2 mm. The steps are 188 high with the handrail's sockets, 145 was wrong. Next is the landing rail with 6 mm. **Heights on a real truck come first.**
 
 | What | Before | Now |
 | --- | --- | --- |
 | Front steps | no place | across the front, on the spare wheel |
 | **Four leg pads** | on edge at the curb side | **the same place again:** ahead of the house's front, open to the sky, first in reach. For it the arms moved 35 and the table 30 toward the driver's side |
 | Two arms | no place | behind the steps |
-| Both landing rails, the front door's beam, two flat stools | no place, in the house | **on the cab's rack,** 66.8 of 75 kg on it (rack and limit ASSUMED and SOURCED in the loading plan) |
+| Front handrail's posts and tube, frame of the stand for the steps (its winch and wheels: a bag at the curb side of the bed) | no place | **on the cab's rack,** 71.7 of 75 kg on it (rack and limit ASSUMED and SOURCED in the loading plan) |
+| Foot panels of both flights | no place | on the driver's wheel box |
+| One flat stool; front landing rail; its beam | in the house; no place | on box D; on the arms; beside box E |
 | Box A (books, plates), box C (seats) | in | out |
 | Box B | 400 high | 232 high: tins and dry food only |
 | Strap gear | one stack | 232 high, the rest where box C stood |
@@ -139,7 +145,7 @@ CALCULATED: outer faces y -137 and 2,283, roof's top at 2,560. The string counts
 
 - **Stools that fold flat:** 711 x 318 x 51 folded ([one kind](https://www.houzz.com/products/round-folding-stool-heavy-duty-18-padded-300-lb-capacity-white-prvw-vr~190355220)), 457 high, 1.9 kg, for 300 lb ([a similar one](https://www.kohls.com/product/prd-4633861/lavish-home-18-in-heavy-duty-folding-stool.jsp)) (SOURCED from shop pages, two different stools). The plan's fixed stools of 360 x 360 x 450 find no place there.
 - **Pushed out of the truck:** pots 35 L, 7 kg and books 15 L, 8 kg into the entrance cupboard, plates 18 L, 3.6 kg into the food drawers. 118.6 kg of named things then ride in the house, 130 are booked: **no new weight.**
-- **Without a place still:** the front handrail's posts with their knees, and its foot panels with wheels. The loading plan's own drawing and the owners' packing page still show the old load.
+- The loose parts of the steps now have places, only the boards under their wheels are open: [the table](steps-on-and-off.md#loose-parts). The loading plan's own drawing and the owners' packing page still show the old load.
 
 ## Loading and unloading the aisle
 
@@ -147,8 +153,10 @@ CALCULATED: outer faces y -137 and 2,283, roof's top at 2,560. The string counts
 
 | On the road | About, kg | Held by |
 | --- | --- | --- |
-| Folded steps with posts and rail | 60 | two straps lengthwise between the rings at x 2,440 and 3,884, and the stops below |
-| Crates 24.5, two chairs 6, plate and holders 14, beam 3.5, tub and cans 2 | 50 | two straps lengthwise from x 3,884 to 4,610, one strap across. **At most 30 kg in the crates** (50 before) |
+| Folded steps, bare, with their blocks | 43 (60 in the sums below) | two straps lengthwise, laid as a cross, x 2,440 to 3,884, and the stops below |
+| Crates 24.5, two chairs 6, plate and holders 14, beam 3.5, tub and cans 2, posts 9.7, stool 4, landing rail 2.5 | 66.5 | two straps the same way, x 3,884 to 4,575, a belt round the heap, two stop bars, four loops for what lies on top. **At most 30 kg in the crates** (50 before) |
+
+**Straps and the crates' stops:** [steps-on-and-off.md](steps-on-and-off.md#aisle-straps-and-a-stop-for-the-crates).
 
 **Stops of the steps** (`sim/loading/step_stops.py`, by hand, CALCULATED: 60 kg, 0.8 g forward, 0.5 rearward and sideways, times 1.5, one foot doing all of it):
 
@@ -160,19 +168,11 @@ CALCULATED: outer faces y -137 and 2,283, roof's top at 2,560. The string counts
 | Four blocks under the links, tied to them | plastic, 58 high |
 
 - **Weakest: the front bar, 1.6 times to yield; 1.5 is already in the load.** The rear one has 2.4.
-- **Pull on one ring plate: 0.74 kN in front, 0.76 at the rear, sideways 0.18 at most; 2.1 kN of push along the floor on the two M8.** The straps' own pull comes on top, by share of weight about 2.3 of the 3.9 kN that shell counted for 100 kg. Together about 3.1 of 4.05. **Shell has to count it, with the crates' straps on the rear rings and the two new rings.**
+- **Pull on one ring plate: 0.74 kN in front, 0.76 at the rear, sideways 0.18 at most; 2.1 kN of push along the floor on the two M8.** **Shell says yes,** with straps tightened to 0.7 kN at most.
 - Sideways 1 to play; 6 stay free to the refrigerator and 5 to the garden's foot.
-- **Open: strap sizes, and what stops the crates from sliding** toward the glass door, 132 behind them. SAF-08 stays unmet for the load in the aisle until both are shown and a pull test has passed.
+- SAF-08 stays unmet for the load in the aisle until shell has counted the crates' share and a pull test has passed.
 
-**Arriving.** Everybody stays out of the aisle until step 4.
-
-1. Front steps out of the truck and hung.
-2. **Glass door open, from the ground** (that it opens from outside is ASSUMED; if not, one person climbs over the packet, hands on the kitchen row).
-3. Straps off, buckles at the rear end. Beam, holders, plate, tub, cans and crates out of the glass door, floor 0.85 m above the ground.
-4. Steps' straps off, both stop bars and the four blocks out, steps out of the glass door and hung.
-5. **Look: aisle empty, rings flat, no bar left. Before that nobody sleeps aboard.** Bars and straps ride home in the truck's strap gear.
-
-Leaving goes the other way round. To be tried with cardboard and sand bags.
+**Order of arriving and leaving:** [steps-on-and-off.md](steps-on-and-off.md). On arrival the crates' heap comes out of the glass door first, from the ground (that the door opens from outside is ASSUMED; if not, one person climbs over the packet, hands on the kitchen row). **Before anybody sleeps aboard: aisle empty, rings flat, no bar left.**
 
 ## Weight, line by line
 
@@ -190,32 +190,34 @@ Weights ASSUMED unless marked.
 | **Stops of the folded steps:** bars 4.6, bolts 0.4, blocks 0.5, together 5.5 kg (CALCULATED) | +5.5 | |
 | Two more load rings with floor plates | +2.1 | |
 | Boxes A and C out, without what was in them | | -11.0 |
-| **Together** | **+3.1** | **-0.5** |
+| **Together, without the steps' handling** | **+3.1** | **-0.5** |
+| [Hanging the steps and taking them off](steps-on-and-off.md#weight) | +9.7 | +15.9 |
+| **Sum** | **+12.8** | **+15.4** |
 
-- Likely sum 5,639 would become about 5,642 kg, 28 under the limit. Shell's own 3.0 kg come on top. The shared numbers thread books it.
+- Likely sum 5,639 would become about 5,652 kg, 18 under the limit. Shell's own 4.0 kg come on top: 14 are left. The shared numbers thread books it.
 - **Belongings booked stay as they are.** Named are 118.6 kg in the house (104.5 before) and 94.4 in the truck (110 before): its boxes are full long before the 120 kg.
 - Truck's rear axle: stays at about 4,050 lb with the booked 120 kg, 4,100 is our rule (CALCULATED, whole load on the axle).
-- **Hitch: about 9 to 11 kg less** (CALCULATED by hand, axles 5,610 behind the pin), because crates, plate and holders ride 0.7 to 1.4 m farther to the rear. The last metre at the rear wall then holds about 70 kg of loose load, 134 allowed. The shared numbers thread runs both again.
+- **Hitch: about 13 to 15 kg less** (CALCULATED by hand, axles 5,610 behind the pin), because crates, plate and holders ride 0.7 to 1.4 m farther to the rear. The last metre at the rear wall then holds about 90 kg of loose load, 134 allowed. The shared numbers thread runs both again.
 
 ## Who has to answer
 
 | Who | What |
 | --- | --- |
-| Shell | cuts for outlet and intake; stops' pull on the rings' plates; two more rings at x 4,610 |
+| Shell | rings with 66.5 kg on the crates' side; how far a load rolls with one strap of a cross lost |
 | Garden, front | **yes to the shoe, 1.66 times to yield;** anything more on that rail needs a new run |
 | Chemicals | tub, its width and thinned acid |
 | Fire | does a curtain do for the bath, and in which class; laptops in a steel box in the entrance cupboard |
-| Climate | outlet at x 50 to 190, moved silencer, taper, ports; frost trial |
+| Climate | shorter used-air silencer, places without 160, ports; frost trial |
 | Electrical | drips and ice over the low power box |
-| Fixings | FP-14 and FP-59 to shell's places; size of the straps |
-| Trailer | truck heights, tie points, the posts and foot panels of the front steps |
+| Fixings | FP-14 and FP-59 to shell's places |
+| Trailer | truck heights, tie points, height of the ball |
 | CAD | the table at the top; clash check |
 
 ## Checks
 
-- **Plan check:** nothing overlaps, nothing missing. Trial drawing of the plan's blocks: FreeCAD to STEP PASS, 4593 of 4593, to Blender PASS, 5511 of 5511; clash check PASS, 599 close pairs, 0 unplanned. The drawing tool ends with FAIL on weight, 5,760 kg, because it takes the largest of several lists for each line; the shared numbers' likely sum is the one that counts.
+- **Plan check:** nothing overlaps, nothing missing. Trial drawing of the plan's blocks: FreeCAD to STEP PASS, 4638 of 4638, to Blender PASS, 5565 of 5565; clash check PASS, 597 close pairs, 0 unplanned. The drawing tool ends with FAIL on weight, 5,770 kg, because it takes the largest of several lists for each line; the shared numbers' likely sum is the one that counts.
 - **The clash check knows blocks.** Bar, yoke and curtain meet the real garden front, strings, film and coats first in the next house drawing.
-- The plan's own list: 5,549.7 kg, 5,546.6 before.
+- The plan's own list: 5,559.4 kg, 5,546.6 before.
 - **Read by one separate reader:** 11 findings, among them an aluminium with too low a yield for the thin bar, the landing beam counted at twice its weight, and a tub that closed the aisle. All worked in or named here.
 - **Outlet, ducts, stops, leg pads and cans: a second separate reader, "accept after mends", 12 findings.** The worst: front steps booked 145 high where they are 188, a load standing on sloping treads, feet of the stops that would have bent, caps wider than the road allows. All worked in; **these mends are read by their author only.**
 - Run it: `PANELS=6 python interior/short/plan.py`, `python sim/loading/front_steps.py`, `python sim/loading/step_stops.py`, `python interior/storage/storage.py`, `pytest tests/test_storage.py tests/test_front_steps_in_truck.py tests/test_step_stops.py tests/test_interior_short.py`.

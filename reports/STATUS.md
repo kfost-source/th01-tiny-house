@@ -5,12 +5,13 @@
 ## Floor plan 5: places for the small things, daylight (2026-12-28)
 
 - **Every small thing left over has a place, no wall or big block moves ([the page](gate-2/plan-5-places.md), [DEC-084](../decisions/DEC-084.md)).** Laptops and filters from the shelf over the rear door go into the entrance cupboard, never charging there. The rinse bag hangs from a bar over the garden window, its water falls into a folding tub of 36 L. The bath gets a curtain with 496 cm² for the exchanger's air; **fire still has to agree to curtain and laptops.** The folded rear steps lie with their middle at y 1,202.5, 11 mm free on each side.
-- **The front steps have a place in the truck on paper** (`sim/loading/front_steps.py`, 0 overlaps, tightest 4 mm), with the table; landing rails and two flat stools go on the cab's rack.
+- **The front steps have a place in the truck on paper** (`sim/loading/front_steps.py`, 0 overlaps, tightest 4 mm), with the table; the loose parts have places, the cab's rack holds 71.7 of 75 kg. **Open: the two boards under the flights' wheels, about 12 kg each, stand in no list.**
 - **Storage counted anew for floor plan 5:** 118.6 kg of named things in the house, 130 booked; 94.4 in the truck. Every place is about nine tenths full.
-- **Weight, for the shared numbers:** house 3.1 kg more, truck 0.5 less, hitch 9 to 11 less, line by line on the page.
+- **Weight, for the shared numbers:** house 12.8 kg more, truck 15.4 more, hitch 13 to 15 less, line by line on the page. Likely sum with shell's lines about 5,656 of 5,670.
 - **Added the same day:** leg pads back within first reach in the truck; two folding cans take the caught rinse water, garden agrees with conditions.
-- **Bath window as a way out (SAF-40):** in frost the exchanger's damp air could have iced up its latches and ladder. The outlet moves to a flush slot at x 50 to 190, 1.0 m from them, 3.05 m from the intake. Shell has to say yes to the cuts; a frost trial decides.
-- **Folded steps on the road:** nothing rides on them any more; two stop bars (5.5 kg) hold them, crates and plate stand on the floor behind. Shell counts the pull. Crates' stop and strap sizes are open, SAF-08 unmet there.
+- **Bath window as a way out (SAF-40):** in frost the exchanger's damp air could have iced up its latches and ladder. The outlet moves to a flush slot at x 50 to 190, 1.0 m from them, 3.10 m from the intake. Shell says yes to the cuts; a frost trial decides.
+- **Taking the steps off ([page](gate-2/steps-on-and-off.md), [DEC-089](../decisions/DEC-089.md)):** a stand on wheels with a hand winch takes all of the weight before a latch opens; no hand carries it, about 13 kg of push (CALCULATED). The separate reader refused a first version and accepted the second after mends; those are read by their author only. **The handbook's stop stays until a trial with a dummy has passed.**
+- **Folded steps and crates on the road:** four stop bars, four hand-pulled straps, four loops. Shell counts the crates' share, SAF-08 unmet there until a pull test.
 - **Read by one separate reader,** 11 findings, all worked in or named on the page; a second one read the later additions, 12 findings, worked in; the last mends are read by their author only.
 - **Daylight, SIMULATED for plan 5:** 86% of daytime hours with 300 lux on three quarters of the room in Seattle, 89% in Denver.
 - **Acid stays forbidden aboard (SAF-46)** until rinse, bar and tub have been tried and the chemicals owner has said where the caught water goes.

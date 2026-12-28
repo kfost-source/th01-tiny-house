@@ -137,6 +137,8 @@ This table and the room for sinking hold **on the board only.** If the house sli
 
 ## Who takes them in, and in what order
 
+> **Overtaken on 2026-12-28 by [steps-on-and-off.md](steps-on-and-off.md):** a stand on wheels carries the flight while latches are opened. Folded in the truck the front flight is 188 high, 235 to 423 over the bed.
+
 **Leaving, two people, truck still in front of the house**
 
 1. Rear door first. One inside, one outside: rail off, foot panels off. **Lower end up and folded while the plate still hangs latched. Two people hold it, latches last.** In by the glass door, into the aisle. Holders after it.
