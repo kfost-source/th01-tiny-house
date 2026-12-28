@@ -24,28 +24,28 @@
    "today, study's tank loss": {
     "shower": 0.61,
     "sinks": 0.28,
-    "left_in_pipes": 0.25,
+    "left_in_pipes": 0.26,
     "tank_loss": 0.95,
     "total": 2.1
    },
    "today, low tank loss": {
     "shower": 0.61,
     "sinks": 0.28,
-    "left_in_pipes": 0.25,
+    "left_in_pipes": 0.26,
     "tank_loss": 0.55,
     "total": 1.69
    },
    "jacket": {
     "shower": 0.61,
     "sinks": 0.28,
-    "left_in_pipes": 0.25,
+    "left_in_pipes": 0.26,
     "tank_loss": 0.5,
     "total": 1.65
    },
    "jacket, if the loss is low already": {
     "shower": 0.61,
     "sinks": 0.28,
-    "left_in_pipes": 0.25,
+    "left_in_pipes": 0.26,
     "tank_loss": 0.39,
     "total": 1.54
    },
@@ -138,7 +138,7 @@
   "ua": 0.77,
   "shower": 0.61,
   "sinks": 0.28,
-  "left_in_pipes": 0.25,
+  "left_in_pipes": 0.26,
   "tank_loss": 0.81,
   "total": 1.96
  },
@@ -171,5 +171,5 @@
    "showers_cool": 0
   }
  },
- "closed_store_48_c_and_jacket": 1.45
+ "closed_store_48_c_and_jacket": 1.46
 }
