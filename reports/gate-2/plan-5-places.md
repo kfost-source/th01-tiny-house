@@ -100,6 +100,8 @@ The garden pumps the caught water into two cans that go to a collection point. *
 
 ## Fresh air: the outlet leaves the bath window's side
 
+**Newer than the figures below: shell's final cuts ([shell-open-points.md](../gate-3/shell-open-points.md), section 4b, DEC-083).** Outlet slot z 1,980 to 2,110, 140 x 130; intake slot z 2,215 to 2,325, 220 x 110; string 3.105 m. The flat duct to the intake comes in at z 2,299 to 2,395, x 90 to 310. The new load rings stand at x 4,575, the crates at x 3,945 to 4,539, and each strap is tightened by hand to 0.7 kN at most. CAD draws these.
+
 **Climate's reader found a danger:** the exchanger's used air is damp. In frost it could ice up the bath window, its latches, the ladder's post at x 1,200 and the ladder: a way out (SAF-40). The outlet at x 1,000 to 1,140 ended 170 above that window. **It moves to the front end of the same wall: a slot at x 50 to 190, z 2,055 to 2,135.**
 
 | | Before, x 1,000 | **Now, x 50 to 190** | Climate's duct outdoors, mouth at x 1,450 |
