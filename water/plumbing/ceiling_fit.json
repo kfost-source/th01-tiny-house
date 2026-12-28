@@ -1,6 +1,6 @@
 {
  "parts": 1896,
- "new": 134,
+ "new": 136,
  "meant": [
   [
    "cold 1 water bay",
@@ -41,6 +41,16 @@
    "treatment AC-103",
    "WAT-FRS-2003 water treatment",
    563255
+  ],
+  [
+   "treatment PS-102",
+   "WAT-FRS-2003 water treatment",
+   95904
+  ],
+  [
+   "treatment PS-104",
+   "WAT-FRS-2003 water treatment",
+   95904
   ],
   [
    "treatment rooms funnel",
