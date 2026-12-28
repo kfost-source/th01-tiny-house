@@ -14,11 +14,11 @@
 - [ ] Warm season and 72 °F (22 °C) or more forecast: [outside screens](../guides/3-glass-and-shades.md) down now. Gusts over 18 mph (8 m/s), or any storm watch: card 8.* <!-- controls, SAF-17 -->
 - [ ] **The battery's gas pipe open, straight and clear, and every sensor reporting? Else nobody stays aboard at all.*** <!-- SAF-01 -->
 - [ ] Dry grass, leaves or wood within 5 ft (1.5 m) of the house? Clear them. The lawn itself is dry: nobody sleeps here.* <!-- SAF-31, SAF-10 -->
-- [ ] Waste tank below 80%? Drinking tank above one third? The rear dirty tank fills in two days. **"One climate unit is out": empty it today;** above 82 °F (28 °C) indoors [card 3](../cards/3-cooling-lost.md).* <!-- controls, climate -->
+- [ ] Waste tank below 80%? Drinking tank above one third? The rear dirty tank fills in two days. **"One climate unit is out": [card 3](../cards/3-cooling-lost.md).*** <!-- controls, climate -->
 
 **Garden**
 
-- [ ] **Before you go to the dosing machine: climate unit above it OFF, gas sensor healthy and quiet.** Taller than 6 ft 4 in (1.95 m): stoop. Afterwards unit on again.* <!-- climate, SAF-25 -->
+- [ ] **Before you go to the dosing machine: both climate units OFF, gas fans seen running, gas sensor quiet.** Taller than 6 ft 4 in (1.95 m): stoop. Afterwards units on again.* <!-- climate, SAF-25 -->
 - [ ] **[Empty the can under the dosing machine](17-rejected-food-can.md), fresh soda in.*** <!-- dosing -->
 - [ ] Dosing machine: light on top, page Overview, no puddle. <!-- dosing -->
 - [ ] Water moving in every loop? Leaves can wilt within 1 to 4 hours without it.* <!-- controls -->
@@ -26,7 +26,7 @@
 - [ ] Pick, tie, clear dead leaves. Wash your hands first. <!-- NO RULE -->
 - [ ] **Sprouts are forbidden for now:** five clean laboratory tests in a row come first, again for each new lot of seed. **Sprouts and shoots: always cooked, also then. Everything else from a loop: cooked until that loop has three clean monthly water tests in a row;** raw lettuce also needs a clean test of a head.* Potato and tomato **plants** are poisonous. <!-- SAF-19 -->
 
-- [ ] Any tap or shower unused for 3 days: run 2 L (½ gal) of hot and 1 L of cold water.*† <!-- SAF-12, water, M-49 -->
+- [ ] Any tap or shower unused for 3 days: run 1 L (1 qt) of cold water, shower head low in the pan. Hot: [forbidden for now](11-water.md).*† <!-- SAF-12, water, M-49 -->
 
 **Evening**
 

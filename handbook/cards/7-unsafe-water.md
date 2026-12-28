@@ -2,11 +2,16 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
+## After an alarm, a drive or a power loss
+
+Alarm for gas, smoke, carbon monoxide or fire outside, a gas fan that stands, the knob on Travel, both battery halves off, or a 24 V supply gone: the water lamp is kept dark. **No tap until that alarm is cleared as its card says and the water is reset. Then run each cold tap for a minute,** and use it as usual. Either half off alone counts the same. Unsure why the lamp is dark: treat it as failed, next list.* [Why](../routines/11-water.md) <!-- SAF-12, water, electrical -->
+
+## Water that may be bad
+
 **Any of these: stop using the taps.**
 
 - The panel says the ultraviolet lamp failed, or that there is salt in the water.* <!-- controls -->
 - The drinking tank was above 25 °C (77 °F) for a day. <!-- SAF-12 -->
-- A gas, smoke or carbon monoxide alarm has just been, or both halves were off: **no tap until the reset, then run each tap for a minute.*** <!-- SAF-12, water -->
 - Odd taste, smell or colour. Flood water or sewage was near the tank. <!-- NO RULE -->
 
 **Do**
@@ -22,7 +27,7 @@
 
 ## The green lamp at the shower is dark
 
-The hot tank has been too cool, and germs can grow. No shower and no hot water until the lamp is green.† **The hot water has shut itself off: touch no tap,** [water page](../routines/11-water.md). <!-- SAF-12, controls, M-48 -->
+The hot tank has been too cool, and germs can grow. No shower and no hot water until the lamp is green.† **Today hot water is forbidden also with a green lamp,** until a trial at the tap has passed.* **The hot water has shut itself off: touch no tap,** [water page](../routines/11-water.md). <!-- SAF-12, controls, M-48 -->
 
 ---
 \* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-16, M-42 and M-48 in the [list](../../interfaces/mismatches.md).

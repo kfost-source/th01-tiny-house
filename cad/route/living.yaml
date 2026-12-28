@@ -6,9 +6,8 @@ blocks:              # last read from fffbbb7e (version 5, frozen); the plan fil
   table: [1680, 2180, 880, 1280, 0, 40]
   "stool 1, NOT before a gas test": [1250, 1610, 900, 1260, 0, 450]
   "stool 2, NOT before a gas test": [1520, 1880, 1330, 1690, 0, 450]
-  "table and stools, folded": [2490, 3240, 860, 1520, 110, 560]
 table: {raised: 710, top: 24, corner: 30, leg: 28, inset: [40, 80], rail: [40, 16]}
 stool: {cushion: 40, board: 18, leg: 24, inset: 34, rung_z: 140, corner: 40}
 not_drawn:
-  - ["Straps that hold table and stools on the road", "not designed; without them they are loose"]
+  - ["Table and stools on the road", "they ride in the truck, sim/loading/front_steps.py (DEC-084); there the stools are a kind that folds flat, still to be chosen and drawn"]
   - ["Leg sockets and screws", "not designed"]

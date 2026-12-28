@@ -4,12 +4,12 @@
 
 ```text
  controllers == CAN bus == GATEWAY == serial cable == bridge.py == Mosquitto == Home Assistant == phones, wall screens
-                           gate.py + link.py: HOME, SAVER, WINTER in, everything out, never waits
+                           gate.py + link.py: HOME, SAVER, WINTER and the typed forecast in, everything out, waits for nobody
 ```
 
 | File | What it does |
 | --- | --- |
-| `signals.yaml` | The 46 values the screens get, with unit and believable range. Names are those of `software/control/signals.csv` |
+| `signals.yaml` | The 47 values the screens get, with unit and believable range. Names are those of `software/control/signals.csv` |
 | `make.py` | Writes Home Assistant's list of values, checks names, builds the set for the installer |
 | `link.py` | The line on the serial cable, for both ends |
 | `bridge.py` | Checks each report, tells the screens, carries a wish back, holds messages until the internet is there, sends the sign of life |
@@ -43,12 +43,17 @@ You need a small computer with 4 GB of memory and a 64 GB disk or more, Debian 1
 
 **A weather service** is off as delivered. It would learn where the house stands, and it can only make the answers of the two pages worse; the forecast is typed in by hand anyway. If you want one: add it on the screens as the owner and give its entity the name `weather.house_forecast`.
 
+**Nights on battery.** On a calm one the house cuts this server's power until morning ([DEC-086](../../decisions/DEC-086.md)). It says so 5 minutes before. `bridge.py` tells the phones and puts up the sign `/run/th01-bridge/rest`, `th01-server watch` stops Home Assistant so that the history is on the disk, and starts it again if the sign goes away. The house knows a calm night only from the forecast typed on the page "May we sleep here tonight?".
+
+**A watcher outside** (`beat_url`) hears nothing on such a night and would raise its alarm. Give it a pause from 10 in the evening to 8 in the morning, or leave it off.
+
 ## Everyday work: `/opt/th01/th01-server`
 
 | Word | What happens |
 | --- | --- |
 | `state` | What runs, the last good backup, the last one on the stick, room on the disk |
 | `update 2027.1.0` | Backup first, then the new program. It must give two signs of life through its automations within 5 minutes, or the old program and its data come back by themselves |
+| *(any of these)* | While the house rests the server for a night on battery they refuse to start: its power goes within minutes. Morning, or outside power first |
 | `back` | The program and the data from before the last update. **What happened since is lost from the history** |
 | `restore FILE` | Loads a backup and the program version it was made with. The state before is set aside and kept |
 
@@ -64,6 +69,7 @@ You need a small computer with 4 GB of memory and a 64 GB disk or more, Debian 1
 | You see | Do this |
 | --- | --- |
 | Black page: "This screen has lost the server" | Panel by the door, printed cards. Wait a minute, then pull the server's plug and put it back in |
+| The same at night on battery, after the message "The home server and the dish rest" | All is well: the house saves its battery. The screens come back in the morning, with outside power, or after an alarm that calls people out |
 | "This screen does not hear the house" | Believe the panel by the door. Look at the cable between server and gateway |
 | "The house stays in ..." | The knob is on another setting than AUTO, or the last change was under 15 minutes ago. A wish made off AUTO is thrown away; turning the knob off AUTO ends an old one |
 | "The server's disk is full" | `th01-server state`; delete the oldest files in `/srv/th01/backup` |

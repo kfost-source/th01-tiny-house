@@ -140,7 +140,7 @@ The house has no spare storage. **What leaves with the mushrooms makes the room:
 | What | For how long | Litres | Place |
 | --- | --- | --- | --- |
 | Seed, mats, plugs, pots, scissors | 3 months | about 30 | Cleaning cupboard, where 20 L are already booked for it. Dry, closed tins against mice and damp |
-| Spare pump, tubes, strainers, gloves, meters | a year | about 10 | Shelf over the rear door, the 10 L booked for filters |
+| Spare pump, tubes, strainers, gloves, meters | a year | about 10 | Entrance cupboard, middle shelf, the 10 L booked for filters (DEC-084) |
 | Dry salts | 3 months, 0.9 kg | 2 | **Outside box, own tub.** Two of them feed a fire: never with seed, straw, paper, oil |
 | Bicarbonate | 3 months | 1 | Outside box, another tub |
 | Test liquids | 3 months | 2 | Indoors, away from food: they must not freeze |

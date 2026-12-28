@@ -124,6 +124,84 @@ def test_messages_fit_the_broker():
     b, put, _ = bridge(); long = [f"{'x' * 150} {i}" for i in range(40)]; b.data(0, report(alarms=long, emergency=["smoke", "co", "batt_gas"])); b.tick(1, 12); assert max(len(x.encode()) for _, x in put) < 4000
 
 
+def rester(tmp_path):
+    c = [0.0]; put = []; b = B.Bridge(lambda t, x: put.append((t, x)), lambda x: None, folder=tmp_path, up=lambda: c[0]); flag = tmp_path / "rest"
+    def run(n, got=True, blind=False, **k):
+        """n seconds of the house saying k; the first second at which the flag was there."""
+        first = None
+        for i in range(n):
+            c[0] += 1; blind or b.data(c[0], report(**k)); b.tick(c[0], 23); b.alive = c[0]; b.deliver(c[0], lambda: True)
+            if got: [b.ask("GOT " + m["key"]) for m in list(b.box.box)]
+            if first is None and flag.exists(): first = i + 1
+        return first
+    return b, put, run, flag, c
+
+
+def test_rests_at_the_word_and_wakes_without_it(tmp_path):
+    b, put, run, flag, c = rester(tmp_path); assert run(30) is None and run(9, server_rests=True) is None and run(20) is None      # a word that flickers
+    at = run(120, server_rests=True); assert B.REST_S <= at <= B.REST_S + 5 and sum(json.loads(x)["key"] == "rest" for t, x in put if t.endswith("message")) == 1; was = json.loads(flag.read_text()); run(15, server_rests=True); assert json.loads(flag.read_text()) > was      # kept young
+    run(1); assert not flag.exists(); run(20, server_rests=True); assert flag.exists() and sum(json.loads(x)["key"] == "rest" for t, x in put if t.endswith("message")) == 2; run(1, server_rests=None); assert not flag.exists()
+    run(20, server_rests=True); assert flag.exists(); run(40, blind=True); assert not flag.exists()                                # nobody knows what the house does: stay up
+
+
+def test_rests_after_the_messages_are_out_and_in_time(tmp_path):
+    import yaml; b, put, run, flag, c = rester(tmp_path); assert run(200, server_rests=True, alarms=["carbon monoxide at 9 ppm or more"]) == pytest.approx(B.REST_S, abs=5)      # which alarm ends the rest is the controllers' word: they cut on time, so the history has to be closed
+    flag.unlink(); b, put, run, flag, c = rester(tmp_path); at = run(200, got=False, server_rests=True); assert at == pytest.approx(B.REST_S + B.SAY_S, abs=2)      # nobody confirms the message
+    warn = yaml.safe_load((ROOT / "software/control/settings.yaml").read_text(encoding="utf-8"))["power"]["server_warn_s"]; unit = (S / "system/th01-ha.service").read_text(); stop = int(re.search(r"TimeoutStopSec=(\d+)", unit)[1]); poll = int(re.search(r"TH01_POLL:-(\d+)", (S / "system/th01-server").read_text())[1]); assert at + 1 + poll + stop + 60 <= warn
+    run(1, got=False); assert "rest" not in [m["key"] for m in b.box.box]                                                          # an old "I rest now" is not sent in the morning
+    flag.write_text("1"); os.utime(flag, (time.time() - 90,) * 2); n = B.Bridge(lambda t, x: None, lambda x: None, [{"key": "rest", "at": 0, "last": 0, "count": 1}], tmp_path); assert not flag.exists() and not n.box.box
+
+
+def test_bridge_that_starts_again_in_a_rest_keeps_it(tmp_path):
+    for word in (True, False):
+        flag = tmp_path / "rest"; flag.write_text("0"); c = [0.0]; put = []; b = B.Bridge(lambda t, x: put.append((t, x)), lambda x: None, folder=tmp_path, up=lambda: c[0])
+        for i in range(3): c[0] += 1; b.tick(c[0], 23); assert flag.exists()                                                       # the house is still to be heard
+        c[0] += 1; b.data(c[0], report(server_rests=word)); b.tick(c[0], 23); assert flag.exists() is word and not b.box.box
+    flag.write_text("0"); b = B.Bridge(lambda t, x: None, lambda x: None, folder=tmp_path, up=lambda: c[0]); c[0] += 1; b.tick(c[0], 23); c[0] += B.BLIND_S + 1; b.tick(c[0], 23); assert not flag.exists()
+
+
+def test_a_full_disk_does_not_stop_the_rest(tmp_path):
+    c = [0.0]; run = tmp_path / "run"; run.mkdir(); b = B.Bridge(lambda t, x: None, lambda x: None, folder=tmp_path / "gone", up=lambda: c[0], run=run)
+    for i in range(120): c[0] += 1; b.data(c[0], report(server_rests=True)); b.tick(c[0], 23)
+    assert (run / "rest").exists() and b.full
+
+
+def test_typed_forecast_goes_to_the_controllers():
+    c = [0.0]; wire = []; b = B.Bridge(lambda t, x: None, wire.append, up=lambda: c[0]); door = link.Door(G.Gate(), G.WORDS, G.Weather())
+    def words(): c[0] += 15; wire.clear(); b.data(c[0], report()); b.tick(c[0], 20); got = door.heard(c[0], b"".join(wire), "HOME"); assert got is None; return door.weather.words(c[0])
+    assert words() == {}; b.ask("SAY n_gust 9"); assert words() == {}                                                              # a weather service alone says nothing
+    for x in ("SAY s_low 52", "SAY s_high 70", "SAY s_gust 8"): assert b.ask(x)
+    w = words(); assert w == {"forecast_low": 11.11, "forecast_high": 21.11, "forecast_gust": 4.02, "forecast_gust_age_s": 0}; b.ask("SAY n_gust 30"); b.ask("SAY n_low -3"); w = words(); assert w["forecast_gust"] == 13.41 and w["forecast_low"] == -3      # it can only make it worse
+    c[0] += 9 * 3600; b.up_heard = c[0]; assert words()["forecast_gust"] == 13.41 and b.said.get(c[0], "s_gust") is None; c[0] += 5 * 3600; b.up_heard = c[0]; assert words() == {}      # nobody is woken at 4 by a forecast that is missing
+    for x in ("SAY s_low 52", "SAY s_high 70", "SAY s_gust 8"): b.ask(x)
+    assert words()["forecast_gust"] == 3.58; b.ask("SAY s NEW"); assert words() == {}                                               # taken back: at once
+    for x in ("SAY s_low 52", "SAY s_high 70", "SAY s_gust 8"): b.ask(x)
+    c[0] += 15; wire.clear(); b.data(c[0], report(wind=11.5, t_out=2.0)); b.tick(c[0], 20); door.heard(c[0], b"".join(wire), "HOME"); w = door.weather.words(c[0]); assert w["forecast_gust"] >= 11.5 and w["forecast_low"] == 2      # proved wrong by the house itself
+    L = nonsense.H.L
+    assert {k: v for k, v in G.FORECAST.items()} == L.FORECAST
+
+
+@pytest.mark.skipif(sys.platform != "linux", reason="needs Linux")
+def test_helper_stops_home_assistant_for_the_rest_and_starts_it_again(tmp_path):
+    r = tmp_path; b = r / "bin"; b.mkdir(); (r / "var/lib/th01").mkdir(parents=True); (r / "run/th01-bridge").mkdir(parents=True); flag = r / "run/th01-bridge/rest"; on = r / "on"; on.write_text(""); log = r / "log"; log.write_text(""); (r / "var/lib/th01/ha-alive").write_text("1")
+    for n, t in (("systemctl", f'case "$1" in is-active) [ -e {on} ]; exit;; stop) [ ! -e {r}/stuck ] || {{ rm {r}/stuck; exit 1; }}; rm -f {on};; start) touch {on};; esac; echo "$*" >> {log}'), ("sync", f"echo sync >> {log}")): (b / n).write_text("#!/bin/sh\n" + t + "\n"); (b / n).chmod(0o755)
+    go = lambda: subprocess.Popen(["sh", str(S / "system/th01-server"), "watch"], env={**os.environ, "PATH": f"{b}:{os.environ['PATH']}", "TH01_ROOT": str(r), "TH01_POLL": ".1"}, stdout=subprocess.DEVNULL); said = lambda: [x for x in log.read_text().splitlines()]
+    import time
+    def until(want):
+        for _ in range(60):
+            if said() == want: time.sleep(.4); return said() == want                                                                # and nothing more after it
+            time.sleep(.1)
+        return False
+    p = go()
+    try:
+        assert until([]); flag.write_text("1"); assert until(["stop th01-ha", "sync"]); flag.unlink(); assert until(["stop th01-ha", "sync", "start th01-ha"]); log.write_text("")
+        flag.write_text("1"); assert until(["stop th01-ha", "sync"]); p.kill(); p.wait(); p = go(); assert until(["stop th01-ha", "sync"])      # the helper itself died: it knows what it has done
+        log.write_text(""); on.write_text(""); assert until(["stop th01-ha", "sync"]); log.write_text(""); (r / "stuck").write_text(""); on.write_text(""); assert until(["sync", "stop th01-ha", "sync"])      # started again by somebody; a stop that fails is tried again
+        for w in ("update 2027.1.0", "back", "restore x", "accounts"): x = subprocess.run(["sh", str(S / "system/th01-server"), *w.split()], env={**os.environ, "PATH": f"{b}:{os.environ['PATH']}", "TH01_ROOT": str(r)}, capture_output=True, text=True); assert x.returncode == 1 and "Nothing was changed" in x.stderr, w
+        log.write_text("stop th01-ha\nsync\n"); os.utime(flag, (time.time() - 90,) * 2); assert until(["stop th01-ha", "sync", "start th01-ha"])                                  # the bridge has died and the file grows old
+    finally: p.kill(); p.wait()
+
+
 def test_help_button_never_says_stay_out():
     assert B.news({}, {"emergency": ["person"]}) == ["person"] and B.news({}, {"emergency": ["smoke"]}) == ["emergency"]; import messages as M; assert "Go and look" in M.TEXT["person"][1]
 

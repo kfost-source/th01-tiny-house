@@ -1,7 +1,7 @@
 <!-- written by wiring.py, do not edit -->
 # One fault at a time
 
-SIMULATED by `electronics/power/wiring.py` on the plan as written: 337 lines, 182 relays and contactors, 1257 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
+SIMULATED by `electronics/power/wiring.py` on the plan as written: 342 lines, 183 relays and contactors, 1268 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
 
 | What happens | All parts well | One wire broken | One contact stuck closed, and what then still runs | One relay stuck in, and what then still runs | One whole sensor or switch says "well" for ever |
 | --- | --- | --- | --- | --- | --- |
@@ -55,11 +55,11 @@ Over 10 °C outdoors a full drain takes the power of its own unit. Under 10 °C 
 
 | What stands full | Warm outdoors: stops | runs on | Cold outdoors: has power | Single faults that let it run on in warmth | that take power in the cold which a free drain would leave | that stop a unit with a free drain | Single faults that leave no unit in warmth |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Rooms unit's funnel full, or its wire cut** | rooms | garden | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | 49 of 1958 |
-| **Kitchen funnel full, or its wire cut** | garden | rooms | garden, rooms | LVG.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LVG stuck | none | none | 49 of 1958 |
-| **Rear dirty tank at 90%, or its wire cut** | garden | rooms | garden, rooms | LR90.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LR90 stuck | none | none | 49 of 1958 |
-| **Drinking pipe leaks, all tapes wet** | none | garden, rooms | garden, rooms | none | none | none | 26 of 1958 |
-| **Everything full** | garden, rooms | none | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRG stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | all: both stop of 1958 |
+| **Rooms unit's funnel full, or its wire cut** | rooms | garden | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | 49 of 1977 |
+| **Kitchen funnel full, or its wire cut** | garden | rooms | garden, rooms | LVG.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LVG stuck | none | none | 49 of 1977 |
+| **Rear dirty tank at 90%, or its wire cut** | garden | rooms | garden, rooms | LR90.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LR90 stuck | none | none | 49 of 1977 |
+| **Drinking pipe leaks, all tapes wet** | none | garden, rooms | garden, rooms | none | none | none | 26 of 1977 |
+| **Everything full** | garden, rooms | none | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRG stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | all: both stop of 1977 |
 
 **Broken wires that take the heating of BOTH units by themselves, full drains or free ones: 26** (lines 427, 428, 429, 430, 432, 433, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 442, 443, 809 on board 1, 809 on board 2). They belong to gas, smoke, fire, parking and air alarms, where a broken wire has to count as the alarm. The frost valves in the pipes need neither unit nor power.
 
@@ -70,7 +70,7 @@ CALCULATED from the list `load24` in `wiring.yaml`, most of it ASSUMED. Everythi
 | Which supply | Runs, W | A | With the largest start, A | Comes back after a blackout: first moment, A | seconds later, pumps, A | Holds |
 | --- | --- | --- | --- | --- | --- | --- |
 | supply A gone, B alone | 428 | 17.7 | 20.8 | 25.2 | 23.9 | **yes** |
-| supply B gone, A alone | 345 | 14.3 | 18.9 | 23.5 | 18.9 | **yes** |
+| supply B gone, A alone | 345 | 14.2 | 18.9 | 23.5 | 18.9 | **yes** |
 | A gone, and the voltage watch KVA stuck in | 665 | 27.5 | 30.6 | 25.2 | 33.7 | **NO** |
 | B gone, and the voltage watch KVB stuck in | 465 | 19.2 | 26.6 | 23.5 | 23.9 | **yes** |
 | both well, A set higher and feeding the bar | 465 | 19.2 | 26.6 | 23.5 | 23.9 | **yes** |
@@ -83,7 +83,7 @@ CALCULATED from the list `load24` in `wiring.yaml`, most of it ASSUMED. Everythi
 | --- | --- | --- | --- | --- | --- |
 | Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A) | 115 | 6.9 | 33.8 | 28.1 | 29.5 |
 | Sealed contactor Gigavac GV200, 48 V, about 2 W held (S), with own contact | 12 | 4.6 | 12.0 | 12.0 | 4.0 |
-| The same with six contacts, Elesta SIR 6 sensitive | 64 | 4.2 | 26.0 | 25.5 | 25.5 |
+| The same with six contacts, Elesta SIR 6 sensitive | 65 | 4.2 | 26.5 | 25.5 | 25.5 |
 | Contactor inside the maker's box: counted with the battery | 2 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Contactor Eaton DILM25-01(RDC24), 24 V, 0.9 W held (S) | 19 | 10.1 | 15.3 | 0.9 | 6.3 |
 | Real off-delay timer, 0.3, 0.5, 1.5, 5, 10 or 55 s, 1 or 20 min, lets go late without power (A, none chosen). KRX has to pull in within 20 ms | 16 | 1.3 | 8.4 | 6.6 | 6.6 |
@@ -91,4 +91,4 @@ CALCULATED from the list `load24` in `wiring.yaml`, most of it ASSUMED. Everythi
 | Voltage watch relay for 24 V, lets go under 23.6 V on A, 22.8 on B, 21 at KHD; KVA pulls in 30 min late, KVB 1 min (A, none chosen; KHD needs 7 contacts, so with a helper relay) | 3 | 0.2 | 1.8 | 1.8 | 1.2 |
 | Half of a mechanically locked pair of the same make (weight and 0.9 W: A) | 4 | 2.2 | 1.8 | 1.8 | 1.8 |
 | Relay with a 120 V coil and two mechanically linked change-over poles of 10 A, for the lower warm tray (A, none chosen) | 1 | 0.1 | 1.2 | 0.0 | 1.2 |
-| **Together** | 238 | 29.8 | 102 | 79 | 78 |
+| **Together** | 239 | 29.9 | 103 | 79 | 78 |
