@@ -2,6 +2,17 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Real tests and expert reviews brought up to date (2026-12-28)
+
+- **73 real tests instead of 56 ([the list](gate-4/physical-tests.md)), in the order in which a mistake can kill:** starting a battery half, opening a gas valve, wind, entry steps, hot water, frost, acid, garden loops, then sleep and road. Each line is a ban that ends only when its tests have passed.
+- **New, PT-57 to PT-73:** crush tube under a press, axle hanger on a load machine (waits for the redesign), entry steps under load and with people, start lock, frost valves on the bench and on a cold night, garden air flap, garden tank shaken, hot water at the tap, warm trays in real frost, eye rinse with bar and tub (DEC-084, still to be joined), 24 V supplies at night, garden water, a misplaced jack under the battery guard, the warm tray on a bench, the hob's lock after an alarm. **PT-47 is rewritten:** both units on the rear wall, trays with fans, electric boxes over the rear door.
+- **On hold or gone:** the shower that uses its water again (PT-10), diesel (PT-37), dryer, closed box round the climate unit, mushrooms.
+- **Corrected, because the old text was more daring than today's rules:** wind (out at 12 m/s measured or 15 forecast instead of 22), cold (3 °C rule, lines of card 4), acid on the road (forbidden for good).
+- **Cost:** 44,480 to 129,760 dollars for the 44 tests with a price; 27 more have none, so the real total is far higher.
+- **The seven question sheets** (`safety/reviews/`) stand on floor plan 5 now, with new questions on start lock, boxes over the rear door, hanger welds, steps, hot water, roof vent and meltwater.
+- **Still ahead:** every test. Nobody was contacted and nothing bought. **A separate reader found 16 points,** all worked in; the worst: the load test of the steps was weaker than the rule, the start lock's known gap could have passed, and the finished house's tests had no safe order. These mends are read by their author only.
+- **Next free test number:** PT-74. Still to be copied to Kurt's computer.
+
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
 
 - **WAITING FOR A REDESIGN, so nobody draws or builds from them:** the **axle hangers** (DEC-074), the **stand and filter of the garden's 25 L feed tank** (DEC-076) and the **roof vent of the rear dirty tank** (SAF-46). What fails:
@@ -14,7 +25,7 @@
 - **Handbook:** card 7 now says "no tap until the reset, then run each tap for a minute" after a gas, smoke or carbon monoxide alarm or a loss of both halves; card 4 names the lamp for too cold outside.
 - **Read by a fresh separate reader:** the wiring of the hot valves held in 1,958 single faults tried in a running draw, the cold night alarm's 3 °C change is right, the earlier readers' points are mended but for those above. The mends made after this reader are read by their author only.
 - **Next:** hangers (trailer), garden stand with plumbing, both overflow holes (trailer, shell); failure rows asked by wiring and plumbing (relay KHW or a contact stuck, one lockable switch forgotten, empty hot main, PS-102 stuck on "there", flap stuck, vessel without gas, tank vent blocked).
-- **Next free numbers:** DEC-079, HZ-77, SAF-52, P-72, FM-P35, FM-C38, FM-W39, FM-K28, PT-57.
+- **Next free numbers:** DEC-079, HZ-77, SAF-52, P-72, FM-P35, FM-C38, FM-W39, FM-K28, PT-74.
 - Still to be copied to Kurt's computer.
 
 ## Axle hangers: long life misses on paper; lighter frame, two floor holes (2026-12-27)

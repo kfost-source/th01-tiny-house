@@ -57,7 +57,7 @@
 | Nobody works on the roof without a railed platform | SAF-26 | **Still to be shown:** no platform planned | Owner's guides |
 | Nobody outside can switch anything in the house | SAF-47 | **Partly:** holds in simulation with the proposed gateway | Network |
 
-**Papers and people first:** the maker's battery fire report; a fire model of the bed; signed reviews for fire, electrical, gas, water and structure; then the [real tests](physical-tests.md) PT-06 and PT-16, then PT-17 to PT-22, PT-25, PT-26, PT-28 to PT-30 and PT-37 to PT-39 on the finished house, and last PT-27, the first nights with a watcher outside. Nobody has been contacted.
+**Papers and people first:** the maker's battery fire report; a fire model of the bed; signed reviews for fire, electrical, gas, water and structure; then the [real tests](physical-tests.md) PT-06, PT-16, PT-47, PT-53, PT-59 and PT-60, then PT-17 to PT-22, PT-25, PT-26, PT-28 to PT-30, PT-38, PT-39, PT-50, PT-51, PT-64, PT-67, PT-70 and PT-73 on the finished house, before frost PT-65 and PT-66, before a night on battery PT-69, the burn tests PT-40 and PT-45, and last PT-27, the first nights with a watcher outside. Nobody has been contacted.
 
 ## Before anyone tows it
 
@@ -85,7 +85,7 @@
 | Size within the law | LEG-02 | **Partly:** met on paper | Layout |
 | Label and lights as the law asks | LEG-03 | **Still to be shown:** waits for the frame | Trailer |
 
-**Papers and people first:** the trailer engineer's signed review, a legal plate, then the real tests PT-11 to PT-13 on the bare trailer and PT-23, PT-24, PT-33, PT-35 or a certificate, and PT-36 with the house. Before that it travels only on a carrier.
+**Papers and people first:** the trailer engineer's signed review, a legal plate, then the real tests PT-54, PT-57, PT-58 and PT-71 on battery guard, crush tube and axle hanger, PT-11 to PT-13 on the bare trailer and PT-23, PT-24, PT-33, PT-35 or a certificate, PT-36 and PT-63 with the house, and PT-55 when the outdoor units ride along. Before that it travels only on a carrier.
 
 ## What stands in the way first
 
