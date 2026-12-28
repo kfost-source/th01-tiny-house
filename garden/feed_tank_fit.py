@@ -5,6 +5,7 @@ import os, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent; os.environ.setdefault("TH01_PLAN", "cad/route/plans/gooseneck-7400.yaml"); sys.path[:0] = [str(ROOT / "garden"), str(ROOT / "water/plumbing")]
 import feed_tank as T                                                          # noqa: E402
+import rack as R                                                               # noqa: E402
 import ceiling_fit as C                                                        # noqa: E402
 ROOTS = ("GRW-SHV-3001", "GRW-SHV-3002", "GRW-SHV-3003", "GRW-SHV-3007", "GRW-SHV-304", "GRW-DOS-3534", "GRW-DOS-3539", "GRW-SHV-3412", "GRW-SUN-3401", "GRW-SUN-3402", "GRW-SUN-3403", "GRW-SUN-3404")      # root tray and what lies in it: goes 3 mm to the rear as one
 OLD = ("WAT-GRY-2002", "GRW-DOS-3559", "GRW-DOS-3560", "WAT-FRS-2003")          # small tank under the stairs, catch tray and hose, the water bay's old reserved block
@@ -33,6 +34,7 @@ def pieces():
     o += [(f"floor tray, {n}", b(*q)) for n, q in {"over the floor's angle": (x0, wx, y0, 42, 2.1, 3), "floor front part": (x0, wx, 42, y1, 0, 1), "floor rear part": (wx, x1, wy, y1, 0, 1), "front strip": (fx0, fx1, y1, fy, 0, 1), "rim front": (fx0, fx1, fy - 1.8, fy, 1, r), "rim post side": (x0, fx0, y1 - 1, y1, 1, r), "rim rear post": (fx1, x1, y1 - 1, y1, 1, r),
           "return front": (fx0, fx0 + 1, y1, fy, 1, r), "return rear": (fx1 - 1, fx1, y1, fy, 1, r), "rim sun wall": (x0, wx, y0, y0 + 1, 3, r), "rim front end": (x0, x0 + 1, y0, y1, 3, r), "rim rear end": (x1 - 1, x1, wy, y1, 1, r), "rim at the wheel cover": (wx, x1, wy, wy + 1, 1, r), "rim beside the wheel cover": (wx - 1, wx, y0, wy, 3, r)}.items()]
     o += [(f"sleeve {i + 1}", b(x - q, x + q, y - q, y + q, 1, r)) for i, (x, y, q) in enumerate(T.SLEEVES)] + [("catch tray", b(*T.CATCH))] + line("catch tray's hose", T.HOSE["way"], 19) + [("lip folded down", b(*T.LIP["x"], *T.LIP["y"], *T.LIP["z"]))]
+    x, (lo, hi) = R.REAR_X, R.BOLTS; o += [("rack's lower wall bolt, block", b(x - 12.5, x + 12.5, 0, R.STAND_OFF, lo - 60, lo + 60)), ("rack's upper wall bolt, tube", C.rod((x, 0, hi), (x, R.STAND_OFF, hi), 10))] + [(f"rack's wall bolt, head and key {i + 1}", C.rod((x, 65.4, z), (x, 170, z), 8)) for i, z in enumerate(R.BOLTS)]
     return o
 
 
