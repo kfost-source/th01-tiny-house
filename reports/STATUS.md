@@ -10,6 +10,16 @@
 - **Two separate readers, 26 findings,** worked in; the last mends are read by their author only.
 - **Unproven:** a real server computer, its real time to stop, phones, people using 17 to 21 boxes in the evening, a heavy house weighed without its hitch.
 - **Files:** `software/server/`, `software/network/gate.py`, `sim/server/`, `reports/gate-5/home-server.md`, `may-we.md`. **Next:** join the control program's round 8 (new alarm texts), then one more long run; people try the pages.
+## Ten failure rows for hot water, drains and the rear boxes (2026-12-28)
+
+- **Failure table: 140 rows, 77 of them can alone hurt somebody or stop something needed; SYS-006 stays unmet** (`reports/gate-3/failure-analysis.md`). New: hot water that waits for cold (FM-W39 to W42), the rooms unit's drain flap (W43), the rear tank's overflow and vent (W44, W47), vessels without gas (W45), loose metal at the frost valves (W46).
+- **The one that can hurt alone (FM-P35):** each box over the rear door has a lockable switch. Lock one, forget the other, and the lower tray and the relay KYR stay live; KYR has only a fuse ahead of it. Labels and "lock both, then test" are the measure on paper; an electrician judges it.
+- **PS-102 (FM-W39) has one change-over contact:** stuck on "cold is there" it leaves the cold taps dry too. Wiring is asked for a second contact, and for relays with forcibly guided contacts (KHW, KZS).
+- **Five protections with a test:** P-72 to P-76. The list holds 72, 46 without a part; its monthly round grows to about 101 minutes, ASSUMED, still far over the goal of 15.
+- **Water board PT-08** now holds the hot draw from rest with the faults bridged one at a time, and the spray on the front frost box. Hot water stays forbidden until it has passed (SAF-18).
+- **Next:** wiring looks at KYR's place ahead of the 5 mA switches; plumbing draws a cleaning cap for the overflow's flap, which can be neither reached nor flushed as drawn; the vent of the rear tank waits for its redesign.
+- **Read by a fresh separate reader:** 15 findings on these rows and on the mends after pull request 121, worked in or named here; the weights of revision 29 add up. The new mends are read by their author only.
+- **Next free numbers:** DEC-088 (079 garden, 080 plumbing, 081 controls, 082 wiring, 083 shell, 084 interior, 085 legal, 086 network and 087 guides are given out), HZ-77, SAF-52, P-77, FM-P36, FM-C38, FM-W48, FM-K28, PT-57.
 - Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
@@ -23,8 +33,8 @@
 - **Tank vents (DEC-078):** within 3 m of a door or window a roof vent counts when it ends 0.92 m (3 ft) above the opening, as the US model code asks; air intakes keep the 3 m. SAF-46 stays unmet.
 - **Handbook:** card 7 now says "no tap until the reset, then run each tap for a minute" after a gas, smoke or carbon monoxide alarm or a loss of both halves; card 4 names the lamp for too cold outside.
 - **Read by a fresh separate reader:** the wiring of the hot valves held in 1,958 single faults tried in a running draw, the cold night alarm's 3 °C change is right, the earlier readers' points are mended but for those above. The mends made after this reader are read by their author only.
-- **Next:** hangers (trailer), garden stand with plumbing, both overflow holes (trailer, shell); failure rows asked by wiring and plumbing (relay KHW or a contact stuck, one lockable switch forgotten, empty hot main, PS-102 stuck on "there", flap stuck, vessel without gas, tank vent blocked).
-- **Next free numbers:** DEC-079, HZ-77, SAF-52, P-72, FM-P35, FM-C38, FM-W39, FM-K28, PT-57.
+- **Next:** hangers (trailer), garden stand with plumbing, both overflow holes (trailer, shell); the failure rows asked by wiring and plumbing are in, see above.
+- **Next free numbers:** see the section above.
 - Still to be copied to Kurt's computer.
 
 ## Axle hangers: long life misses on paper; lighter frame, two floor holes (2026-12-27)
