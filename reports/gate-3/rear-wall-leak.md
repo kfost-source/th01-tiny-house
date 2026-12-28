@@ -81,17 +81,45 @@ The hole called "bed air intake" (far wall, x 120 to 340) is meant to feed the f
 | Level distance, m | Fresh air intake | Hood's flap | Asked |
 | --- | --- | --- | --- |
 | Rear tank's vent, 4,376 / 104 (plumbing's newest way) | 4.59 | 4.14 | 3.05: **fits** |
-| Our own used air, exchanger's outlet on the other long side, x 1,000 to 1,140 ([interior's new place](../gate-2/plan-5-places.md), branch gate2/plan-5-places) | 2.51 level (interior prints 2.53), **3.06 as a string over the roof** | 3.05 as a string | 3, **by the string: fits on paper, 6 cm to spare** |
+| Our own used air: outlet slot in the sun wall, x 50 to 190 ([interior's newest place](../gate-2/plan-5-places.md), branch gate2/plan-5-places, 3a2c6977) | 2.42 level, **3.055 as a string over the roof** | 3.11 as a string | 3, the exchanger's maker 3.048: **by the string it fits on paper, 5 cm and 7 mm to spare** |
 | Hood's outlet | 3.59 | 3.07 | 3: fits |
 
 - **Front dirty tank's vent: no place found in plan or plumbing file.** The tank lies right under the intake. To keep 3.05 m level from both holes the vent has to leave the roof **at x 2,946 or more at the sun side's edge (y 60), 3,658 in the middle, 3,902 at the door side.** For plumbing.
 - **The string counts, for our own used air.** The 3 m come from the [order sheet](../../manufacturing/order-sheets/06-air.md); SAF-14's text names 3 m for the battery vent only, so it needs a line of its own for used air. [ASHRAE 62.1, appendix B](https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_1_2022_ag_20240430.pdf) measures from outlet to intake along the shortest "stretched string", nearest point to nearest point. The standard for homes, [62.2, addendum f](https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_2_2022_f_20240221.pdf), asks 3 m and names no way of measuring there; its exceptions use the string, one of them 1.5 m between an inlet and an outlet of the same home (SOURCED, both read through a page reader).
-- **Result: 3.06 m, on paper, only with caps that open downward.** Facing outward it is 2.88 and misses. Tape on the finished house; the exchanger's own sheet may ask for more. **Tank vents and battery vent stay measured level,** stricter on purpose.
+- **Tank vents and battery vent stay measured level,** stricter on purpose.
 - **Bath window open: the exchanger runs on.** Some used air comes back through the window. Most of it should leave again, because the exchanger draws from the bath (ASSUMED; wind can push it into the rooms). The sleepers' fresh air enters on the other wall. **A pause would take that air away, and a stuck window contact would do it unseen.** Only the higher step for damp (45 L/s) may rest while a window is open. In humid summer weather the window stays shut while the house dries.
 - **The alarms' order stays:** smoke, battery gas, unknown gas or carbon monoxide stop the exchanger; at refrigerant alone it runs on. If its fan dies, the spare fan takes over.
-- **OPEN: the outlet's place over an escape window, SAF-40 unmet there.** It ends 170 over the opening; [a guide for homes](https://sws.nrel.gov/spec/603031) asks 0.9 m from a window that opens (62.2 frees windows from this for the outlets of baths and kitchens, which may leave a whole-house exchanger out). The downward cap that wins the 3 m blows damp air at that window. In frost, ice can hold the leaf, its latch, the ladder's post at x 1,200 or the ladder. **Proposal to interior and shell:** a flat insulated duct outdoors, at the outlet's height, leads the air rearward past the post to x 1,450 or more, opening downward there. The string to the intake gets longer with it. For the guide's 0.9 m it would have to reach about x 2,045, over the garden window. Width on the road, weight and wind on it are still to be worked out.
-- **Trials:** smoke at the outlet, window open, in wind, at 15 and at 45 L/s; and a night at -20 °C, after which window, latch, post and ladder all work by hand.
+- **Where outlet and intake go:** the next part.
 - **Battery gas mouth, 1.33 m from the tank vent:** with the fire review. Climate's fans stop at battery gas; both intakes then draw nothing.
+
+### Outlet and intake as slots flush with the walls
+
+The old outlet ended 170 over the bath window, a way out. A duct outdoors, as climate proposed, makes the house too wide for the road. Interior's answer: outlet x 50 to 190, z 2,055 to 2,135 in the sun wall; intake x 90 to 310, z 2,300 to 2,350 in the far wall. `sim/moisture/outlet_slots.py`, all CALCULATED by hand formulas from mostly ASSUMED inputs.
+
+**Climate agrees with the places, provisional, for drawing. The slots as drawn are too small for the damp step of 45 L/s. SAF-40 stays unmet until the frost trial.**
+
+| Point | Result | |
+| --- | --- | --- |
+| String | 425 up, 2,420 across, 210 down: 3.055 m | Ours asks 3.000. The [maker's manual](https://renewaire.com/wp-content/uploads/2025/11/EV_PremiumMAN_300733_001_JUN26.pdf) asks 10 ft, 3.048, from an exhaust outlet and leaves the way of measuring open (read through a page reader). **7 mm is less than building tolerance: both top edges go 25 lower,** which gives 3.10 |
+| Pressure, 15 L/s | about 23 Pa in each stream | fits easily |
+| **Pressure, 45 L/s, as drawn** | **205 to 208 Pa** with 25 of insulation inside the ducts of 140, so 90 stay free | the maker's table gives 180 Pa at that flow: **fails,** about 43 L/s would come |
+| **Asked: larger slots, ducts as drawn** | outlet 140 x 130, intake 220 x 110: 155 to 165 Pa with 25 of insulation, 85 to 92 with 15 | Fits, with little left for dirty filters at 25. The slots grow downward, so the string keeps its length. The manual asks R-6 on ducts to the outdoors, about 25 of the best foam; ducts of 160 wherever there is room help most. Its collars take round ducts of 6 or 8 in (152 or 203), so each port needs a taper, and at least 1 m of duct |
+| Snow at the intake | the air rises inside the wall at 0.7 m/s with 15 L/s, 2.0 with 45 | Snow stays down [under 1 m/s](https://www.csemag.com/articles/using-louvers-to-prevent-snow-intake/) (SOURCED for a tall chamber; this one is short). **In snowfall the 45 L/s step rests.** The floor of the slot slopes outward; look at screen and slot daily in snow |
+
+**Frost beside the outlet, one night at -20 °C, 15 L/s, wind of 1 m/s along the wall all night.** The used air leaves at about 0 °C with 4 g/m³ of water, some 5 kg a day.
+
+| Part, as cold as the outdoors | Distance | Frost in 8 hours |
+| --- | --- | --- |
+| Bath window's hinges and front edge | 0.31 m | about 0.5 kg/m², a few millimetres of loose frost; 0.7 in weaker wind |
+| Bed window on the sun wall, its near edge | 1.15 m | about 0.04; 0.1 in weaker wind |
+
+- **Better than before, still a risk.** Frost gathers for as long as the wind stays: about 1.4 kg/m² at the bath window in 24 hours. The wind blows toward one of the two windows at a time, bath or bed. The bed window on the far wall should stay clear of this air (ASSUMED; wind over the roof is left out of the sum). SAF-40 asks for two ways from each bed.
+- **Today the [winter routine](../../handbook/routines/5-winter.md) keeps everybody away at 3 °C or colder, so nobody sleeps beside this frost.** For the time after the cold tests, provisional: at 0 °C or colder both windows on the sun wall are opened fully before bed **and again in the morning.** Damp room air can freeze on a cold seal, so the seals are wiped dry, and an hour later each window is opened a crack once more. Ice comes off hinges, seals and ladders. One that sticks: nobody sleeps there that night.
+- **Trial, -20 °C, three days and nights in a row, evening opening included, 15 L/s, then 45 if that step may run in frost:** a fan blows 0.5 to 1 m/s along the wall, first toward the bath window, then toward the bed window, then over the roof. Each morning all three windows open within 10 seconds with 89 N or less (SYS-011), and both ladders work; the power box's lid opens, and the red switch can be reached and pulled. Smoke in wind, windows open, shows how much comes back in.
+- **Falling ice.** A piece of 0.2 kg (ASSUMED) has about 4 J at a head bent over the low power box, x 100 to 1,100, where the shore cable plugs in: it hurts and can cut. **The red switch sits round the corner, on the lower front wall at y 30** ([wiring-plans.md](wiring-plans.md)); whoever pulls it stands beside the slot's front end. So **the sill drips at its rear end, x 190, away from the switch, and the box gets a sloping lid with a rim.** Ice on the sill is knocked off from the side with a broom before anybody bends there. If the trial shows icicles, a warm cable of 2 to 4 W goes into the sill (wiring).
+- **Ports: ASSUMED still.** The maker's drawing decides; used and fresh pair may be swapped, says its sheet, and any mounting position is allowed.
+- **Interior:** larger slots, 25 lower; ducts of 160 where they fit. **Shell:** may the cuts grow by 50 and 60 downward, and sit 25 lower?
+- **A separate reader found six points** (red switch looked for in the wrong box, an evening rule that could freeze a window shut, wider ducts without room, and smaller ones); all worked in, read by their author only.
 
 ## 6. Damp air in Minneapolis
 
@@ -129,7 +157,9 @@ Trials PT-47 (plywood copy) and PT-20 (finished house), before any gas valve is 
 - **Guides:** the daily routine asks for the unit off and a quiet sensor; both units off and "gas fans seen running" are missing there. Card 6 lets the rooms unit's own fan run on in a leak: it has to stop, the gas fans run on. "Keep off the rear steps" at the tray alarm. Sign on the glass door.
 - **Plumbing:** the front tank's vent.
 - **Wiring and control program:** the units' own fans stop with their compressors at refrigerant; ICD-07 left that to climate.
-- **Layout, interior:** the outlet stands over an escape window: lead it past the ladder's post (section 5). Caps open downward.
+- **Layout, interior and shell:** slots 25 lower and larger (section 5).
+- **Wiring:** sloping lid with a rim on the low power box; the red switch stays free of ice.
+- **Guides:** after the cold tests: both sun-side windows opened evening and morning at 0 °C or colder, seals wiped dry; ice off the sill before anybody bends over the power box.
 - **Shared numbers, SAF-14:** a line for the house's own used air, "3 m to every fresh air intake, measured as a stretched string from nearest edge to nearest edge"; level for tank and battery vents.
 - **Fire:** order of the fans, places of the smoke alarms.
 - **Buying:** ask first for a unit whose maker allows shut-off valves outdoors.
