@@ -26,7 +26,7 @@
 - [ ] Drinking water: 12 L (3 gal) sealed, soft pouches, on the heated cab's floor.*† <!-- M-42, guides -->
 - [ ] Ground panels out? **Dry only: switch off, unplug.** Wet: hands off.† <!-- SAF-09, M-43 -->
 - [ ] Shore lead, hoses, screens off or in. <!-- SAF-05 -->
-- [ ] **Red switch off, then [both steps](19-steps-at-the-doors.md): rear first; last person out by the front. Then [packing part 1](8-packing-the-truck.md), before the truck backs under.*** <!-- SAF-05, SAF-40 -->
+- [ ] **Red switch off, then [both steps](23-taking-the-steps-off.md): rear first; last person out by the front. Then [packing part 1](8-packing-the-truck.md), before the truck backs under.*** <!-- SAF-05, SAF-40 -->
 - [ ] All of [Hitching](7-hitching.md).* Anchors stay, caps on. <!-- SAF-05, SAF-17, SAF-27 -->
 - [ ] **Both battery gas pipes (planned) folded, caught, each looked at:** raised, 16 ft (5 m) high.* <!-- SAF-01, SAF-05 -->
 - [ ] Tyre pressure. Wheel nuts: torque wrench. Outdoor units' frame: welds whole, all cross bolts in.* <!-- SAF-31, SAF-08, shell -->

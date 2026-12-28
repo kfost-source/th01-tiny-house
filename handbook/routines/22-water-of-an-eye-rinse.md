@@ -18,10 +18,11 @@
 1. Goggles, gloves, face turned away. **Only after our acid marked 1 N:** strew 4 oz (120 g) of dry baking soda in slowly, a spoon at a time, and stir. After any other bottle: add nothing.* <!-- dosing -->
 2. Wait an hour, until nothing foams: a closed can could swell. <!-- dosing -->
 3. Unfold both cans (planned, kept folded beside the folded tub) on the floor beside the tub. Pump the water in, **at most 3 gal (12 L) in each.** Drinking canisters are forbidden for this.* <!-- dosing, interior -->
-4. Rinse tub and pump with half a gallon (2 L) of clean water, into the cans too. <!-- dosing -->
-5. **Tub empty: lift both cans into it at once, one at a time, 29 lb (13 kg) each.** A folding can may leak at a fold, and the tub catches it.* <!-- dosing -->
-6. Caps a quarter turn loose for a day, then shut. **A can that bulges: open it and leave it loose for another day.*** <!-- dosing -->
-7. Write on each: which bottle, the date, "rinse water, may hold acid, only for the collection point". <!-- dosing -->
+4. Rinse tub and pump with 1 quart (1 L) of clean water, into the cans too. <!-- dosing -->
+5. **Tub empty: lift both cans into it at once, 29 lb (13 kg) each.** A folding can may leak at a fold, and the tub catches it.* <!-- dosing -->
+6. **Out by day, caps shut, goggles and gloves on: the empty tub first, then one can at a time over the steps.** Outdoors back into the tub.* <!-- dosing, SAF-40 -->
+7. Caps a quarter turn loose for a day, then shut. **A can that bulges: open it and leave it loose for another day.*** <!-- dosing -->
+8. Write on each: which bottle, the date, "rinse water, may hold acid, only for the collection point". <!-- dosing -->
 
 ## Until they leave
 

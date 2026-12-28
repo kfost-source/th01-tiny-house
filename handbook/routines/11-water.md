@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**HOT WATER IS FORBIDDEN until a trial with a thermometer at the tap has passed,** faults included, always under 115 °F (46 °C). Until then the heater stays empty, its breaker off.* <!-- water, electrical, SAF-18 -->
+**HOT WATER IS FORBIDDEN until the heater's drain and a thermometer trial at the tap have passed,** faults included, always under 115 °F (46 °C). Until then the heater stays empty, its breaker off.* <!-- water, electrical, SAF-18 -->
 
 ## Draining: frost, or a long stop
 
