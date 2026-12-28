@@ -13,14 +13,14 @@
   "server/ha/http.json": "7d32ed3746f0aa0a",
   "server/ha/packages/house.yaml": "6884d678ef5f0c67",
   "server/ha/packages/people.yaml": "cc2fbb8522c2940a",
-  "server/ha/packages/th01_signals.yaml": "16e970598c021d8a",
+  "server/ha/packages/th01_signals.yaml": "0a0396d39b392027",
   "server/ha/secrets.example.yaml": "34d3238b4525cd26",
-  "server/ha/ui-lovelace.yaml": "be74e1856a6379a5",
+  "server/ha/ui-lovelace.yaml": "a02316b46d9dd130",
   "server/install.sh": "912faa8e7b7aebec",
   "server/limits.py": "5d9fcca14c4c43ce",
   "server/link.py": "8a50cf01e3474a14",
   "server/make.py": "47f92e2e6f3b5594",
-  "server/may_we.py": "e68379b04e5277b9",
+  "server/may_we.py": "4ad82d33f1e83109",
   "server/setup_ha.py": "b3e7f1e56164ba9f",
   "server/signals.yaml": "58c4f8de359eb5e0",
   "server/system/90-th01.rules": "d714b940f5cbfd8f",
@@ -41,11 +41,11 @@
  "seen": {
   "first start, seconds": [
    true,
-   4.3
+   3.1
   ],
   "all signals reach the screens, seconds": [
    true,
-   8.1
+   7.6
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -73,11 +73,11 @@
   ],
   "leak: on the screens, seconds": [
    true,
-   1.5
+   1.0
   ],
   "smoke: red line with the card, seconds": [
    true,
-   1.0
+   1.5
   ],
   "the card opens without internet": [
    true,
@@ -97,7 +97,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   10.5
+   24.5
   ],
   "they arrive, danger included": [
    true,
@@ -107,7 +107,7 @@
     "**SMOKE. Everyone out now** Follow the card. Go back in only",
     "ALARM in the house: smoke, gas, carbon monoxide, bad air or ",
     "Leak found. Water is shut off. 2 times.",
-    "Mode changed."
+    "Mode changed. It began 2 min ago; the message was held up."
    ]
   ],
   "all over: red is gone, seconds": [
@@ -175,7 +175,7 @@
   ],
   "and twelve such hours later the forecast is too old and the boxes go out, seconds": [
    true,
-   40.6
+   40.0
   ],
   "all of that said nothing to the house: words the gateway let through": [
    true,
@@ -188,7 +188,7 @@
   "towing, all settled, weighed, ticked: no reason found, seconds": [
    true,
    [
-    0.5,
+    1.0,
     [
      "At most 55 mph. Bends at most 40 mph, and always at least 10 mph less than the yellow sign says; without a sign, at least 10 mph under the legal limit, tight ones slower still. Street corners at most 10 mph.",
      "Bridges, high banks and passes: slower still, by the next line of card 10. Ice or snow on the way: stop at the first place off the road. Look at the wind again every hour on the road."
@@ -196,7 +196,7 @@
     "[]",
     [
      [],
-     40520.0
+     40630.0
     ]
    ]
   ],
@@ -222,7 +222,7 @@
   ],
   "server goes on: uncovered, seconds": [
    true,
-   "4.9"
+   "5.1"
   ],
   "server killed: covered, seconds": [
    true,
@@ -230,15 +230,15 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "1.9"
+   "2.6"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.41
+   0.29
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
-   169
+   168
   ],
   "the screens say unknown, not the last value": [
    true,
@@ -259,7 +259,7 @@
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    17.8,
+    19.1,
     "ha"
    ]
   ],
@@ -269,7 +269,7 @@
   ],
   "backup while running, tried at once": [
    true,
-   "backup: 84 files, tried, 2.2 MB"
+   "backup: 87 files, tried, 2.2 MB"
   ],
   "one changed bit is noticed": [
    true,
@@ -277,13 +277,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   13.7
+   14.7
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    3586,
-    3704
+    3282,
+    3400
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -295,7 +295,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1549"
+   "0 of 1572"
   ],
   "rest: the screens follow the other house, seconds": [
    true,
@@ -308,7 +308,7 @@
   "rest: a calm forecast typed on the page reaches the control program, which says the word, seconds": [
    true,
    [
-    11.7,
+    11.0,
     3.58,
     true,
     [
@@ -319,7 +319,7 @@
   "rest: phones are told first, then Home Assistant has ended by itself; seconds after the word, of 300": [
    true,
    [
-    11.8,
+    12.8,
     19,
     0
    ]
@@ -328,7 +328,7 @@
    true,
    [
     [
-     "2026-12-28 21:52:02.695813",
+     "2026-12-28 22:21:54.157172",
      0
     ],
     []
@@ -336,27 +336,27 @@
   ],
   "rest: outside power comes back before the cut: the screens are right again by themselves, seconds": [
    true,
-   27.3
+   27.2
   ],
   "rest: once more, Home Assistant down in seconds, then the control program cuts the power": [
    true,
    [
     15,
-    18.9
+    18.8
    ]
   ],
   "rest: power back, screens right again, seconds": [
    true,
-   16.8
+   17.9
   ],
   "rest: history whole, rows before and after": [
    true,
    [
-    4382,
-    4500,
+    4079,
+    4197,
     [
      [
-      "2026-12-28 21:52:54.367796",
+      "2026-12-28 22:22:45.245200",
       0
      ],
      []
