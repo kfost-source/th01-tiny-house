@@ -37,7 +37,7 @@ DEC-012: no free water surface wider than **0.6 m** across the house. The house 
 
 So little water is worse than much. The older hand sum found the reason: road fills swing at the house's own rate, 0.44 a second in the drinking tank and 0.50 a second in the garden, against about 0.5 for the house.
 
-**How empty is empty? Two answers in main, N-55:** the sway study asks for at most 4 L in the drinking tank, 3 in the front and 2 in the rear dirty tank, and withdrew 8, 5 and 3. SAF-05, SAF-48 and the program's READY still take 8 L of drinking water and 3 to 5 in the dirty tanks. **Until that is settled, use the sway study's figures by hand.**
+**How empty is empty? Settled, N-55:** the sway study asks for at most 4 L in the drinking tank, 3 in the front and 2 in the rear dirty tank, and withdrew 8, 5 and 3. SAF-05 and SAF-48 say the same; the program's READY still takes 8 L of drinking water and 3 in the dirty tanks. **Until it follows, check the smaller figures by hand.**
 
 **Each tank gets** a lengthwise wall wherever a free surface over 0.6 m can occur, with holes low and high so that it still drains and vents; fixings for its **full** weight at 3 g, 0.8 g and 0.5 g, although it rides empty; a sealed cover and a vent that does not spill at 0.5 g.
 

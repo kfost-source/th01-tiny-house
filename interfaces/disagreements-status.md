@@ -61,7 +61,7 @@
 | N-35 | Garden vent shuts at 3 or 2 °C | 3 °C comes before 2, so both hold | |
 | N-36 | Smoke outdoors | A button with a relay of its own stops every fan; the panel says what to do | |
 | N-39 | Garden unit helps the rooms | Signal and relay are drawn and programmed | |
-| N-41 | Dirty tank's stop | 90% in SAF-46 and program. SAF-46's standing still says 95 (see the shared numbers' line in [owed.md](owed.md)) | |
+| N-41 | Dirty tank's stop | 90% in SAF-46 and program. SAF-46's standing says the same | |
 | N-44 | Bed window for stale air | Open until under 1,500 ppm: card 9, sequences | |
 | N-45 | Who leaves first in heat | Children, older, ill and pregnant people and pets: card 3, sequences | |
 | N-49 | 16 or 15 °C at the bed | Card 4, wires, program and ICD-13 all say 15 °C for 20 minutes or 13 °C at once | |
@@ -96,7 +96,7 @@ CALCULATED from `data/weather/` by `sim/interfaces/cooking_days.py`. Days of wil
 | M-51 | Snow on the roof | How deep 1.9 kPa is, and what people do before that | Shell, guides |
 | M-52 | Draining by hand | All water takes about 38 minutes, the drinking water 11.9 to 14.5; SAF-22 asks 10 | Plumbing, numbers |
 | M-53 | Ladders at the ways out | 71 s with one window jammed, 60 allowed (SAF-40). Extinguisher and blanket are drawn | Layout |
-| M-55 | Acid rinse | Bag of 22.5 L is drawn. Its 25 L catch has no place, 15 minutes are untried. **Until then acid aboard is forbidden** | Garden, plumbing |
+| M-55 | Acid rinse | Bag of 22.5 L is drawn, bar and tub have a place on paper (DEC-084). 15 minutes are untried. **Until then acid aboard is forbidden** | Garden, plumbing |
 | M-56 | Hitch parts | Latch, chains, breakaway switch and legs: sizes on order sheet 2, real parts still to be chosen | Trailer |
 | M-58 | Battery between the rails | The same open question as N-09 | Battery |
 | M-60 | Garden on a sunny drive | Goal 25 °C, 30 for a driving day, 35 for 3 hours. Nothing cools or airs it on the road | Climate, garden |

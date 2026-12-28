@@ -24,7 +24,7 @@
 6. **The house listens for 10 minutes. Stay awake and near, press nothing, no cooking.** <!-- SAF-45 -->
 7. **Wait until the panel says that the test has passed. Then press the alarm reset once more:** cleared. Write down device and date. <!-- SAF-45, SAF-41, SAF-12 -->
 
-**Next device: from the top. No tap until the last one has passed; then each cold tap for a minute.** Sixteen devices, about 12 minutes each.*
+**Next device: from the top. No tap until the last one has passed; then each cold tap for a minute.** Nineteen devices, about 12 minutes each.* **Three of the four carbon monoxide devices are still missing in the test switch.***
 
 ## Then it is a real alarm
 

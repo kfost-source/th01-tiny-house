@@ -1,6 +1,6 @@
 # Who answers what
 
-2026-12-28, main c2ab1f71 (decisions up to DEC-078). **Only open lines,** the most dangerous first in each table. Left the thread that answers, then who waits for it. Points: [N](disagreements-status.md), [M](status.md), sheets ICD. Threads that work on a branch right now strike their lines when it is in main.
+2026-12-28, main c2ab1f71 and the branches joined for revision 30 (decisions up to DEC-088). **Only open lines,** the most dangerous first in each table. Left the thread that answers, then who waits for it. Points: [N](disagreements-status.md), [M](status.md), sheets ICD. Threads that work on a branch right now strike their lines when it is in main.
 
 Short names: **Numbers** = Keep shared numbers and rules current. **Controls** = Finish the house control program. **Electrical** = Draw the house wiring plans. **Climate** = Finish the house climate design. **Plumbing** = Make the plumbing freeze- and scald-proof. **Garden** = Plan the garden year and grow trial. **Shell** = Recheck shell strength with floor battery. **Trailer** = Choose a gooseneck trailer design. **Layout** = Lay out the tiny house interior. **Guides** = Write the owner's quick guides. **Network** = Protect the house network and updates. **Battery** = the closed threads on battery pack, gas pipe, cells, cooling and road; the coordinator reopens one when its line comes up. **Tests** = List real tests and expert reviews. **CAD** = Prepare matching CAD in three programs.
 
@@ -13,6 +13,8 @@ Each needs one answer or one edit, no new study.
 | Controls, Plumbing | Trailer, Guides | **How empty the tanks must be on the road: settled at 4 L in the drinking tank, 3 in the front and 2 in the rear dirty tank** (SAF-05, SAF-48, routine 2). The program's READY still allows 8 and 3. Plumbing says how the drains get that low (7.7, 4.7 and 2.6 L stay today) and whether a probe can tell | N-55 |
 | Controls, Plumbing | Guides | **Green lamp for hot water:** SAF-12 asks 60 minutes at 60 °C; the program is content after about 10 (`hot_tank_logs`) | M-48 |
 | Numbers | Electrical, Climate | SAF-14 still needs one text for battery gas and refrigerant as two signals | N-42 |
+| Controls, Electrical | Guides | **"Leave now" at 28 °C with cooling lost** (SAF-21, SAF-44): the drawn heat alarm only warns there | N-32 |
+| Controls | Guides | **Alarm test mode knows one of four carbon monoxide devices** (P-02, P-03): the other three would end a test as a real alarm. Nineteen devices, not sixteen | SAF-45 |
 | Controls, Electrical | Climate, Guides | **90% at bedtime:** SYS-006 and card 4 ask it on every cold night on shore power. The program asks only under a forecast of 0 °C and wakes at 40% instead of 80 above it; the drawn green lamps light at 80% | N-48 |
 | Controls | Guides | **Children, helpless people and pets alone: settled at a forecast of 25 °C** (SAF-21, card 3). The program still says 30 | N-46 |
 | Controls | Guides, Climate | **A room at 28 °C without cooling: settled, everybody leaves at once** (SAF-21, card 3), because 30 °C comes about 15 minutes later. The program still waits 30 minutes, which count only under 28 °C | N-32 |
@@ -60,9 +62,9 @@ Each needs one answer or one edit, no new study.
 | Climate, Layout | Controls | **Nobody sleeps in the raised bed before this is done:** bed door, flap and sounder built, cracks measured; air at the pillow with one fan stopped; the way from outlet to intake | N-01, N-02, M-59 |
 | Climate | Controls | Real products in the list of machines | N-21 |
 | Climate, Garden | Trailer, Guides | What holds the garden at 25 to 30 °C on a sunny drive | M-60 |
-| Garden, Plumbing | Guides | **Acid rinse:** a place for its 25 L catch, and 15 minutes tried without power. Until then acid aboard is forbidden | M-55 |
+| Garden, Interior | Guides | **Acid rinse:** bar and tub have a place on paper (DEC-084); 15 minutes tried without power, and a place for the two 15 L cans, are open. Until then acid aboard is forbidden | M-55 |
 | Garden | Controls | Sensors for the dosing machine's level unit, chosen; plants on a quarter of the pump time; who holds the nutrient water at 18 to 22 °C; a change of hardness | M-07, M-10, M-18 |
-| Garden, Plumbing | Shell, Trailer | The feed tank's stand and filter redrawn (they overlap in the 3D model); then its overflow holes through the floor | ICD-02 |
+| Shell, Garden | Trailer | The feed tank's stand is redrawn on two walls with 0 overlaps (DEC-079). Open: plates in both walls (DEC-083), a mock-up, its overflow holes through the floor | ICD-02 |
 | Controls | Guides | Outside screens tried in wind over 10 m/s | N-33 |
 | Layout | Guides | Ladder that takes 71 s with one window jammed, 60 allowed | M-53 |
 | Layout, Shell | Electrical, Guides | A storm place for the eight loose panels that holds SAF-08 and SAF-17 | M-43 |
@@ -72,7 +74,7 @@ Each needs one answer or one edit, no new study.
 | Owes | To | What | Point |
 | --- | --- | --- | --- |
 | Plumbing, Electrical | Guides | **Scalding (SAF-18): hot water stays forbidden** until ten draws from rest have been measured with a thermometer at the tap | ICD-04 |
-| Plumbing | CAD | The heater's frost drain, 16 L of up to 65 °C, drawn through the floor near x 65, y 1,690. The heater stays empty until then | ICD-04 |
+| Plumbing | CAD | The heater's frost drain has its way through the floor on paper (DEC-080); still to be drawn in CAD, built and tried. The heater stays empty until then | ICD-04 |
 | Plumbing | Guides, Numbers | Draining by hand: about 38 minutes for all water, 10 asked | M-52 |
 | Plumbing | Controls, Guides | A flush after 3 days without use, which hand taps cannot do by themselves; what an hour at 60 °C costs in the saving modes | M-49, M-20 |
 | Plumbing | Guides | How tank and pipes stay clean without chlorine, and after unsafe water; a place for the reserve water | M-16, M-42 |

@@ -4,7 +4,7 @@
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains, legs and the tie points in the bed are still to be settled.
 
-**All weights are provisional.*** Only two people ride.
+**All weights provisional.*** Only two people ride.
 
 ## The truck, about 1,065 lb (483 kg)
 
@@ -15,7 +15,7 @@
 **The day before**
 
 - [ ] Your things: 205 lb (94 kg) at most. Hard ones into four closed boxes, at most: B 37 lb (17 kg), D and E 29 (13) each, F 20 (9). **B tins; D, F tools; E food, cups.*** <!-- guides -->
-- [ ] Soft ones, clothes and bedding, into six bags of 15 lb (7 kg) at most. <!-- SAF-08, guides -->
+- [ ] Clothes and bedding into six bags of 15 lb (7 kg) at most. <!-- SAF-08, guides -->
 
 **Part 1: everybody up and out for good, BEFORE the truck backs under the house**
 
@@ -32,18 +32,18 @@
 
 **Part 2: hitched, standing beside the front of the bed, curb side**
 
-- [ ] Meter and stake, jack and wrenches, ramps, two straps each. **Nothing on top. The four leg pads belong here too and still lack a place.*** <!-- SAF-17, SAF-27, guides -->
+- [ ] Meter and stake, jack and wrenches, ramps, two straps each. **Nothing on top. The four leg pads belong here and lack a place.*** <!-- SAF-17, SAF-27, guides -->
 - [ ] **Chocks go back to the wheels until the battery runs ([page 18](18-starting-the-battery.md)).** Then in last. <!-- SAF-27 -->
 
 ## The house: 290 lb (130 kg)
 
 | Place | Most |
 | --- | --- |
-| Aisle, rear end, on the folded steps: two crates and chairs. Sport things, laptops; in frost tins, jars | 55 lb (25 kg) |
+| Aisle, rear end, on the folded steps: two crates and chairs. Sport things, laptops; in frost tins, jars | 66 lb (30 kg) |
 | Entrance cupboard: books, pots, bedding | 79 lb (36 kg) |
 | Kitchen row; food drawers | 33 lb (15 kg); 9 lb (4 kg) |
 | Stairs | 28 lb (12.5 kg) |
-| Linen cabinet | 13 lb (6 kg) |
+| Linen cabinet; refrigerator | 13 lb (6 kg); 33 lb (15 kg) |
 | **At the front wall, and over the truck on bed deck or shelf** | **nothing** |
 
 - [ ] **Only these.** Hitch too heavy: empty the stairs first.* <!-- sway, SAF-38 -->
