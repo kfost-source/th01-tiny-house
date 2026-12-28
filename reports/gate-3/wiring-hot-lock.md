@@ -165,7 +165,7 @@ Boxes, side by side: feed in from above, out at the side towards the own unit. C
 - **Shell:** four screws a box into plates over the door, 2 kg a box at most.
 - **Plumbing:** the contacts to buy above, two at PS-101, a switch at the handle of HV-102, both contacts at DV-107; the 5 L vessel; places for the three buttons.
 - **Control program:** lines 494 to 497; contacts RINA and RINB for the rinse, and `ASK.FEED` for P-501 with its lamp; "no tap until the reset" for a house valve stuck open beside a dark lamp; "taps" now also shuts the main valve; house valve not shut without a wish for water: taps off, "use the canister"; "cold is there" for minutes with the house valve shut and water flowing: taps off; KHW in at rest: hot water off, call.
-- **Shared numbers:** the 1.4 kg above and plumbing's 5 L vessel; two lockable switches instead of one; tripped cut-out has its alarm; SAF-18 waits for the trial only; failure rows: KHW stuck, KZS's contact in 908 stuck, one switch locked and the other forgotten, an empty hot main that calls; [DEC-077](../../decisions/DEC-077.md).
+- **Shared numbers:** the 1.4 kg above and plumbing's 5 L vessel; two lockable switches instead of one; tripped cut-out has its alarm; SAF-18 waits for the trial only; failure rows: KHW stuck, KZS's contact in 908 stuck, one switch locked and the other forgotten, an empty hot main that calls (all in: FM-W40, W41, P35, W42); [DEC-077](../../decisions/DEC-077.md).
 - **Handbook:** twice a year: house valve unplugged, hot tap open, nothing may run. PS-101 plugged out with a hot tap open: hot has to stop. Page for filling and rinse with the buttons.
 
 ## Checks
