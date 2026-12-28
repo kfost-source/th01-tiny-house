@@ -16,6 +16,9 @@ RestartSec=2
 WatchdogSec=30
 StateDirectory=th01
 StateDirectoryMode=0750
+# for the sign `rest`: in memory, so that a full disk cannot stop it, and gone after every start of the computer. Kept when only this program starts again
+RuntimeDirectory=th01-bridge
+RuntimeDirectoryPreserve=restart
 NoNewPrivileges=yes
 ProtectSystem=strict
 ProtectHome=yes

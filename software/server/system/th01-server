@@ -2,8 +2,9 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Everyday work on the home server:  accounts | fetch VERSION | update VERSION | back | restore FILE | state
 set -eu
-F=ghcr.io/home-assistant/home-assistant; I=localhost/th01-ha; R=${TH01_ROOT:-}; H=$R/srv/th01/home; B=$R/srv/th01/backup; E=$R/etc/th01; ALIVE=$R/var/lib/th01/ha-alive; STEP=${TH01_STEP:-5}
+F=ghcr.io/home-assistant/home-assistant; I=localhost/th01-ha; R=${TH01_ROOT:-}; H=$R/srv/th01/home; B=$R/srv/th01/backup; E=$R/etc/th01; ALIVE=$R/var/lib/th01/ha-alive; STEP=${TH01_STEP:-5}; POLL=${TH01_POLL:-10}; REST=$R/run/th01-bridge/rest; RESTING=$R/run/th01/resting      # /run is empty after every start of the computer
 age() { [ -e "$ALIVE" ] && echo $(( $(date +%s) - $(stat -c %Y "$ALIVE") )) || echo 999999; }
+rests() { [ -e "$REST" ] || return 1; a=$(( $(date +%s) - $(stat -c %Y "$REST" 2>/dev/null || echo 0) )); [ $a -lt 60 ] && [ $a -gt -60 ]; }
 up() { # Home Assistant says ALIVE every 30 s through its automations and the broker. A page alone proves nothing: it is there in recovery mode too. Two signs, at most 5 minutes
   i=0; n=0; last=$(stat -c %Y "$ALIVE" 2>/dev/null || echo 0); while [ $i -lt 60 ]; do sleep "$STEP"; now=$(stat -c %Y "$ALIVE" 2>/dev/null || echo 0); [ "$now" = "$last" ] || { n=$((n+1)); last=$now; }; [ $n -lt 2 ] || return 0; i=$((i+1)); done; return 1; }
 start() { systemctl start mosquitto th01-bridge th01-ha; }
@@ -22,12 +23,15 @@ cert() { # our own small authority, whose certificate each phone installs once, 
     (umask 077; printf 'subjectAltName=IP:%s\nextendedKeyUsage=serverAuth\nbasicConstraints=CA:FALSE\n' "$name" > "$T/ext"; openssl req -newkey ec -pkeyopt ec_paramgen_curve:prime256v1 -nodes -subj "/CN=$name" -keyout "$T/house.key" -out "$T/req" 2>/dev/null
     openssl x509 -req -in "$T/req" -CA "$T/ca.crt" -CAkey "$S/ca.key" -days 390 -extfile "$T/ext" -out "$T/house.crt" 2>/dev/null; rm -f "$T/req" "$T/ext"); echo new; fi
   mkdir -p "$H/broker"; cp "$T/house.crt" "$H/broker/broker.crt"; cp "$T/house.key" "$H/broker/broker.key"; }
+case "${1:-}" in accounts|update|back|restore) ! rests || { echo "The house rests this server and cuts its power within minutes. Try again in the morning, or plug in outside power first. Nothing was changed" >&2; exit 1; };; esac
 case "${1:-}" in
   accounts) podman exec th01-ha true && podman run --rm -it --network=host -v /opt/th01:/th01:ro -v $H/secrets/broker-app.pw:/pw:ro --entrypoint python3 $I:now /th01/server/setup_ha.py https://127.0.0.1 /pw && systemctl restart th01-ha && up && echo "ready";;
   fetch) podman pull "$F:$2"; podman tag "$F:$2" $I:now;;
   update) # new program, with a way back: a backup first, and back by itself when it is not really working in five minutes
     podman pull "$F:$2"; systemctl start th01-backup.service; newest > "$B/before-update"; podman tag $I:now $I:before; podman tag "$F:$2" $I:now; systemctl restart th01-ha
-    if up; then echo "runs. Look at the screens. Not happy: th01-server back"; else echo "does not work, going back" >&2; "$0" back; exit 1; fi;;
+    if up; then echo "runs. Look at the screens. Not happy: th01-server back"
+    elif rests; then echo "The house rests this server in the middle of the trial. The new program stays in; look at the screens in the morning. Not happy: th01-server back" >&2; exit 1
+    else echo "does not work, going back" >&2; "$0" back; exit 1; fi;;
   back) podman image exists $I:before || { echo "there is no program from before" >&2; exit 1; }; b=$(cat "$B/before-update"); put_back "$b"; podman tag $I:before $I:now; start; up && echo "the old one runs again, as it was at $b";;
   restore) put_back "$2"; v=$(cat "$H/ha/.HA_VERSION")      # the program must not be older than its data
     podman image exists "$F:$v" || podman pull "$F:$v"; podman tag "$F:$v" $I:now
@@ -38,7 +42,13 @@ case "${1:-}" in
   cert) cert;;
   nightly) # before each backup, by th01-backup.service
     settings; new=$(cert); owners; mountpoint -q /media/th01-stick || mount /media/th01-stick 2>/dev/null || true; [ -z "$new" ] || systemctl restart mosquitto th01-ha;;
-  watch) # a program that hangs is not dead, so systemd does not see it
-    while :; do sleep 60; if [ "$(age)" -gt 600 ] && [ -d "$H/ha/.storage" ] && [ $(( $(date +%s) - $(date -d "$(systemctl show -p ActiveEnterTimestamp --value th01-ha)" +%s) )) -gt 600 ]; then echo "no sign of life for ten minutes, starting Home Assistant again"; systemctl restart th01-ha; fi; done;;
+  watch) # Two things. The controllers rest this server for a night on battery: the bridge then keeps the file `rest` young, Home Assistant is stopped here so that its history is closed and on the disk
+    # before the power goes, and started again when the file is gone or old. And: a program that hangs is not dead, so systemd does not see it
+    n=0; while :; do sleep "$POLL"
+      if rests; then      # looked at each time: somebody or the nightly backup may have started it again
+        mkdir -p "${RESTING%/*}"; : > "$RESTING"
+        if systemctl is-active -q th01-ha; then echo "the house rests this server, stopping Home Assistant"; systemctl stop th01-ha || echo "that failed, trying again" >&2; sync; fi; continue; fi
+      if [ -e "$RESTING" ]; then echo "the rest is over, starting Home Assistant"; systemctl start th01-ha && rm -f "$RESTING"; n=0; continue; fi
+      n=$((n+1)); [ $n -ge 6 ] || continue; n=0; if [ "$(age)" -gt 600 ] && [ -d "$H/ha/.storage" ] && [ $(( $(date +%s) - $(date -d "$(systemctl show -p ActiveEnterTimestamp --value th01-ha)" +%s) )) -gt 600 ]; then echo "no sign of life for ten minutes, starting Home Assistant again"; systemctl restart th01-ha; fi; done;;
   *) sed -n 3p "$0"; exit 1;;
 esac

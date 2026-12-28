@@ -86,11 +86,27 @@ For the test the server's ten minutes of watching the wind were cut to none; the
 
 Left as they are: a number outside the box's range is refused by the screen and the older number stays; and the page cannot tell who ticked, only how long ago.
 
+## Second reader, 2026-12-28
+
+Steps at both doors and the least hitch weight (2,360 lb, read from page 2 and held against card 10) went in first. Then a fresh reader went through both pages against every line of the handbook: **14 findings.** The worst, now mended:
+
+1. **With the knob on Away, Arrival or Maintenance the page found no reason against sleeping,** though the control program keeps some wake-up alarms to itself then. Now only Home, Energy saver and Winter pass.
+2. **A hot day on the thermometer was ignored** when somebody had typed a cool one: 104 °F outside, 68 typed, no reason found.
+3. **This morning's forecast answered for the coming night.** Forecast, storm watch and dry ground now go out at 9 in the morning.
+4. **The voltage question asked half the rule.** Now a box of its own: at most 12 V direct and 5 V alternating, after plugging in.
+5. **A scale under the wheels alone, or a weight in kilograms, passed.** Under 11,200 lb (ASSUMED) the answer is No. A heavy house weighed without its hitch still passes above that.
+6. Asked now: no child in the bed over the truck, no engine within 33 ft, bed fan every evening, last night's low, faults left from before, garden window fogged, outdoor units' frame, tanks as fast as ever.
+7. **Boxes repeat numbers of the handbook, and a change there went unseen.** 19 such sentences now stop the build when they change (`ASKED` in `read_handbook.py`).
+
+Five more unsettled points of the handbook keep the answer at No: gas test for drying, main switch and start lock, starting the battery, rear anchors, tie points in the truck bed. **The page now has 17 boxes, four more on a cold night, and four numbers. Four boxes count for a week. That is long; people have to try it.**
+
+The mends were read by another reader, who found three more (last night's low, axles alone, the rest's own notice counted as an alarm). Those last mends are read by their author only.
+
 ## What this cannot show
 
 - **People can tick what is not so.** Then the page is wrong and does not know it.
-- Rules are compared line by line only when a line forbids sleeping, staying or towing. A rule in other words is not noticed.
-- Heat has no question of its own: the cooling alarms speak, and the box for storms asks for vehicle, water and phone.
+- Rules are compared line by line only when a line forbids sleeping, staying or towing. A rule in other words stays unseen, but for the 19 sentences above.
+- A house towed with the knob on another place than Travel keeps its week-old answers. Card and page ask for Travel.
 - The wind on the roof, the bed thermometer and the outside power are not on the controllers' bus yet, and the sensor may sit in a lee. Without them the answer is No.
 - Nobody has used the pages. Whether "No reason found against it" is read as a yes must be tried with people.
 
