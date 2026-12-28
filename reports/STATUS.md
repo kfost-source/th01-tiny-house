@@ -17,6 +17,15 @@
 - **Next free numbers:** DEC-079, HZ-77, SAF-52, P-72, FM-P35, FM-C38, FM-W39, FM-K28, PT-57.
 - Still to be copied to Kurt's computer.
 
+## Legal page: lamps, tank vent, handrail, five points of floor plan 5 (2026-12-28)
+
+- **Every lamp drawn stands at an allowed height; two red reflectors facing the rear are missing,** and the white strips at the upper rear corners need 75 mm to the clearance lamps ([the page](gate-3/legal-page-finish.md)). **The folded battery gas pipes hide the middle three rear lamps from below.** CAD has to change all three.
+- **Sources found:** 3 ft above doors and windows for a tank vent (DEC-078), 864 to 965 mm for the handrail (DEC-073). Proposed for the vent's redesign: end at z 2,900 or more in place of 2,860. Draft 12 still draws the handrail at 851; 869 counts.
+- **Five points of floor plan 5:** dryer gone, the order "gas fans on or off" is written, provisional; the person under the rooms unit, the landing at the rear door and the garden front's rear post keep parts to draw or test. SAF-25, SAF-40 and SAF-46 stay unmet.
+- **Entry steps, new:** about 171 mm stand open between the treads and more below the rails, 102 at most in house rules: a small child can slip through. Boards and nets are to be drawn (trailer).
+- One separate reader, nine findings, worked in; the mends are read by their author only.
+- **Next:** CAD draws reflectors, strips, lamps clear of the pipes, handrail and coupling cover. Everything else on the legal side needs people. Still to be copied to Kurt's computer.
+
 ## Axle hangers: long life misses on paper; lighter frame, two floor holes (2026-12-27)
 
 - **The clamp round the axle tube is withdrawn (DEC-074):** on a real tube with round corners tight bolts bend the tube to its yield and lose their pull.
