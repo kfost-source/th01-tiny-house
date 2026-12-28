@@ -169,7 +169,7 @@ def test_roof_vent_keeps_its_distance_and_misses_one_hatch():
     sys.path.insert(0, str(ROOT / "garden")); import feed_tank as T; r = D["rear_tank_vent"]["outside_mm"] / 2; near = lambda b: min(math.hypot(max(b[0] - x, 0, x - b[1]), max(b[2] - y, 0, y - b[3])) - r for x, y, z in way[2:] if True)
     assert all(near(b) > 0 for n, b in T.FEED.items()) and near(T.PAN) > 0 and near(T.TANK["box"]) > 0
 def test_heater_drains_over_the_frames_hole():
-    h, f = D["heater_outlet"], yaml.safe_load((ROOT / "chassis/frame-v1.yaml").read_text(encoding="utf-8"))["floor_holes"]["heater_drain"]; x, y, z = h["pipe"][-1]; assert [x, y] == f["house_at"] == D["floor_drains"]["heater: DV-103, 107"]["at"] and h["outside_mm"] < f["hole"] and z + 845 <= 440
+    h, f = D["heater_outlet"], yaml.safe_load((ROOT / "chassis/frame-v1.yaml").read_text(encoding="utf-8"))["floor_holes"]["heater_drain"]; x, y, z = h["pipe"][-1]; assert [x, y] == D["floor_drains"]["heater: DV-103, 107"]["at"] and math.dist([x, y], f["house_at"]) <= 2 and h["outside_mm"] < f["hole"] and z + 845 <= 440
     a, w = h["sump"]["box"], h["sump"]["weir"]; assert all(a[0] < v[0] < a[1] and w["y"] < v[1] < a[3] and v[2] > w["z"] and v[2] == D["nodes"][n]["z"] * 1000 for n, v in h["valves"].items()) and h["hose_end"] == D["collected_outlet"]["hose_end"]
 def test_a_stuck_flap_floods_nothing():
     import plumbing_points as X; r = X.stuck_flap(); h = D["heater_outlet"]; a, b, c = h["second_way"]["pipe"]; x, y, _ = h["relief_pipe"]["way"][-1]; s = h["sump"]; d7 = next(q for q in D["used"] if q["id"] == "D7"); assert r["highest_water_z_leaning_1_degree"] < r["first_burst_highest_z"] < r["lid_z"] and r["room_l"]["at 90%"] < r["comes_l"] < r["room_l"]["at its own stop"] and r["grey_days_at_its_stop"] >= 2.0

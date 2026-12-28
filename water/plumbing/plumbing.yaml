@@ -230,15 +230,15 @@ ways_out:                    # mm, on the outside of the walls, layout d357b2d. 
   bed window far: [[-1800, 2283], [-850, 2283]]
 floor_drains:                # holes for frost and leaks, DEC-055: none between x 2,540 and 3,760, none through the wheel cover (a tyre fire stands behind it)
   "tank: hand drain and frost valve": {at: [2440, 660], pipe_mm: 60}      # 50 mm pipe from the tray's pocket forward under the tank
-  "heater: DV-103, 107": {at: [65, 1690], pipe_mm: 45}      # DEC-074
+  "heater: DV-103, 107": {at: [67, 1690], pipe_mm: 50}      # DEC-074; shell and trailer, 2026-12-28: 2 mm to the rear, cut 50, sleeve 50 by 44
   "tray of the tank, leaks": {at: [2440, 480], pipe_mm: 48}
   "pump, suction, cold: DV-104, 106, 102": {at: [4560, 110], pipe_mm: 60}      # about 5 L; all three valves stand in the rear corner over one funnel. The kitchen's own hole at 4,540/2,060 is given up, 2026-12-26
-heater_outlet:               # 2026-12-28, for the hole of DEC-074 at 65/1,690. Both frost drains of the heater stand side by side in the corner of front and stair wall; the wool box leaves them that corner. ONE SUMP, TWO WAYS OUT: a stuck flap sends the water over a weir into the front dirty tank, with nobody there
+heater_outlet:               # 2026-12-28, for the hole of DEC-074, now at 67/1,690. Both frost drains of the heater stand side by side in the corner of front and stair wall; the wool box leaves them that corner. ONE SUMP, TWO WAYS OUT: a stuck flap sends the water over a weir into the front dirty tank, with nobody there
   valves: {DV-103: [54, 1690, 40], DV-107: [96, 1690, 40]}
   rods: {to_z: 450, thick: 10, why: "a hand cannot reach 0.27 m down into the wool's corner: each knob gets a rod up over the wool, reached through the lifted third tread, 0.15 to 0.4 m forward of it, under the fourth step (z 691)", lever: "one lever for both, a bar from rod to rod, quarter turn, frost valves still open one by one", feeds: "from E-101 and HC, way into the corner still to be drawn"}
   corner_free: [10, 125, 1642, 1735, 0, 380]
   sump: {box: [14, 122, 1646, 1718, 3, 170], lid_z: 170, weir: {y: 1668, z: 34, wide: 88}, why: "a closed box round both valves, lid in two halves round both rods, because the heater's vessel presses out the first litres as a jet. Door side of the weir: under both valves, pipe outdoors. Sun side: relief valves and overflow, pipe D7 to the front tank. OPEN for a plumber: the outlets hang inside the box, so the weir and D7 stand in for an air gap; after a day with both ways blocked the pipes are rinsed with peroxide before anyone drinks"}
-  pipe: [[65, 1690, 12], [65, 1690, -410]]
+  pipe: [[67, 1690, 12], [67, 1690, -410]]
   cups: "at every set-up and each autumn, two cups of 0.2 L: through a tube into the door side, it has to arrive outdoors; then through the relief funnel into the sun side, NOTHING may arrive outdoors, or the way to the tank is shut (that side holds 0.07 L up to the weir)"
   left_over: "both ways blocked at once; front tank or its tubes frozen, after about a day at -20 °C with its mats dead; tubes between the grey chambers blocked: then 11 L find room"
   outside_mm: 40
@@ -348,7 +348,7 @@ rear_tank_overflow:          # 2026-12-27, second reader. A full rear tank runs 
   cap: {at: [4330, 180], z: [205, 235], across: 40, draw_out_to_z: 335, why: "tee with a screwed cap and rubber ring right over the flap: the flap comes out upward and the leg is flushed from there, with the water bay's front open (asked 2026-12-28)"}
   runs_over_z: 181           # lowest inside of the pipe at its crest
   flap: {z: [60, 160], kind: "dry flap in the downward leg, indoors: shut against cold air, insects and smell from below; opens under a few mm of water"}
-  warm_tail: {z_below: -160, heat_w: 4, foam_mm: 13, metres: 0.35, why: "the bare end would freeze shut in 1 to 3 hours at -20 °C with a trickle of 0.7 L an hour. A piece of the trays' heating cable on it, in foam, on its own thermostat at 3 °C, fed by half B, wiring line 320"}
+  warm_tail: {z_below: -160, heat_w: 4, foam_mm: 13, metres: 0.35, why: "the bare end would freeze shut in 1 to 3 hours at -20 °C with a trickle of 0.7 L an hour. A piece of the trays' heating cable on it, in foam, on its own thermostat at 3 °C, fed by half B, wiring line 320", open: "the trailer's rear leg leaves x 4,312 to 4,348, y 162 to 198 under the floor: the bare pipe fits, the foam of 58 is too wide. Way and warmth below z -141 wait for the leg's sizes"}
   then: "ends in open air over the funnel of the rear frost drain's hose, 40 mm over it, beside that drain's own end: two open drops, so tank water has no way back. Hose end 2.1 m from the rear door"
 dark_lamp:                   # with a house valve stuck open, water may pass the lamp unlit in these states (wiring-hot-lock.md). Pump at rest; the pressure tank still pushes up to 2 L. RULE for all: no tap until the reset, then run each tap for a minute
   - refrigerant warning at 3%
