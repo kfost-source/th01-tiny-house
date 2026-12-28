@@ -16,3 +16,8 @@ def test_fits_and_page():
 
 def test_the_check_sees_an_overlap():
     b = F.boxes(); b["stool 1, flat"][0] = [-1300, -982]; assert F.L.truck_faults(b)
+
+
+def test_the_owners_picture_is_current():
+    import truck_with_steps as T
+    assert T.OUT.read_text(encoding="utf-8") == T.draw() and f"({T.total():.0f} kg)" in (ROOT / "handbook/routines/8-packing-the-truck.md").read_text(encoding="utf-8")

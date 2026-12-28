@@ -17,7 +17,7 @@
 
 ## Every week, and after each calibration
 
-**First the [gas rules](4-weekly.md).*** <!-- climate, SAF-25 -->
+**First the [gas rules](4-weekly.md): climate unit off, gas fans seen running.*** <!-- climate, SAF-25 -->
 
 - [ ] All three pH probes into fresh test liquid pH 4, then pH 7, **from another maker** than the calibration liquid. <!-- dosing -->
 - [ ] All read within 0.1? Good. **If they differ: no feeding.** After eight days without this check the house stops feeding.* <!-- dosing -->

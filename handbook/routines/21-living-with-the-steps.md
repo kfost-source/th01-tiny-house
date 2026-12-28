@@ -1,0 +1,34 @@
+# LIVING WITH THE STEPS
+
+> **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
+>
+> **NOBODY RELIES ON THESE STEPS YET.** Design on paper; load test, wet test and trials with people come first. <!-- SAF-40 -->
+
+**In danger: out at once, the nearest way without smoke or fire.** Hanging and taking off: [page 19](19-steps-at-the-doors.md). <!-- SAF-40 -->
+
+**One person at a time on a flight. Whoever needs help on steps sleeps elsewhere.*** <!-- SAF-40 -->
+
+## Every time you use a door
+
+- [ ] **Open the door all the way, until its stay (still to be drawn) holds it.** The open door is the landing's other railing: loose or half shut, that side is a drop of 2½ ft (0.8 m).* <!-- SAF-40 -->
+- [ ] Rear door: fingers out of the gap beside the landing rail.* <!-- SAF-40 -->
+- [ ] **A small child fits through between the treads, 6¾ in (171 mm) open, below the landing rail and beside the treads.** Boards and nets are still to be drawn. **Until they are on: a small child only in an adult's hand; otherwise both doors stay shut.*** <!-- SAF-40 -->
+- [ ] **The metal of landing rail and handrail feet counts as house metal. A tingle: [card 13](../cards/13-voltage-or-moved.md).** Wet with salty water the steps fail today's electric sum.* <!-- electrical -->
+- [ ] Ice on treads, latches, wheels: clear it before you step on. <!-- SAF-40, NO RULE -->
+
+## Something has changed
+
+- [ ] **The house has slid, or a tingle: [card 13](../cards/13-voltage-or-moved.md) first, before anybody goes to the steps.** <!-- electrical, SAF-40 -->
+- [ ] Only sunk a little: look at board and wheels before the next use. <!-- SAF-40 -->
+- [ ] Steps grown steep: only for getting out, backwards.* <!-- SAF-40 -->
+- [ ] The house fell off its front legs: the front steps are lost. When card 13 sends you out: the rear door.* <!-- SAF-40 -->
+
+## Looking after them
+
+- [ ] **A day and a week after every hanging:** the handrail's bolts tightened again, eight on each flight, 21 lb-ft (28 Nm), lock tabs bent back against the heads. Grease stays, thread glue is forbidden.* <!-- SAF-40 -->
+- [ ] **Every year:** rock each link sideways at its pivots. **Play of 1/50 in (0.5 mm) or more in one plastic sleeve: that flight rests until a new sleeve is in.** Only the soft plastic sleeve as drawn; bronze, steel, hard plastic are forbidden: the link breaks sooner.* <!-- SAF-40 -->
+- [ ] Every year too: cracks, white places in the glass fibre, worn slings, bent pins: out of use. <!-- SAF-40, NO RULE -->
+- [ ] **A flight rests: nobody sleeps here until both hang again.** <!-- SAF-40 -->
+
+---
+\* provisional, may still change. Design: [door steps](../../reports/gate-2/door-steps.md).

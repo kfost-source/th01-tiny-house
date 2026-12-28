@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Owner's handbook follows everything merged by 2026-12-27 (2026-12-28)
+
+- **Three new pages, 42 in all:** hanging and taking off the steps at both doors, living with them, testing an alarm. Hot water is forbidden on every page that names it, until the trial at the tap. No tap while the water lamp is kept dark, until the reset. One climate unit out has its own lines on card 3.
+- **Moving-day clock 40 minutes longer:** the steps have minutes of their own (ASSUMED). 100 miles with two people: ready at about 18:15, 23:05 if every step is slow. Arrive 6 hours before sunset. **The alarm tests come on top, 3 hours or more:** requirements has to say whether one listening time may cover several alarms.
+- **Packing page follows DEC-084, provisional** until the shared numbers have counted the truck's rear axle again; new picture `sim/loading/truck-with-steps.svg`.
+- **One separate reader, 30 findings worked in or passed on, before the packing page changed; a second reader found 12 more in the mends and the packing page, worked in; those last mends are read by their author only.** Everything is still to be tried.
+- **Files:** `handbook/`, `sim/moving/`, `reports/gate-4/owner-guides.md` (last part: nine open points for the owners of the designs), `reports/gate-4/moving-day.md`. Still to be copied to Kurt's computer.
+
 ## Floor plan 5: places for the small things, daylight (2026-12-28)
 
 - **Every small thing left over has a place, no wall or big block moves ([the page](gate-2/plan-5-places.md), [DEC-084](../decisions/DEC-084.md)).** Laptops and filters from the shelf over the rear door go into the entrance cupboard, never charging there. The rinse bag hangs from a bar over the garden window, its water falls into a folding tub of 36 L. The bath gets a curtain with 496 cm² for the exchanger's air; **fire still has to agree to curtain and laptops.** The folded rear steps lie with their middle at y 1,202.5, 11 mm free on each side.

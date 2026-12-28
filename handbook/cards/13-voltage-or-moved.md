@@ -18,7 +18,7 @@
 
 1. Shoes on. One at a time, whoever is slower first. <!-- electrical -->
 2. **Never touch bare metal of the house and the ground at the same time.** <!-- electrical -->
-3. Down the insulated steps, hand on the insulated rail, onto the ground. **Then let go, hands off for good.** <!-- electrical -->
+3. Down the insulated steps, hand on the insulated rail, onto the ground. The landing's posts are metal: pass them without touching.* **Then let go, hands off for good.** <!-- electrical -->
 4. **No insulated steps at this door: the other door.** None there either: a doorway with nothing in front, let go of everything, jump, feet together.* <!-- electrical -->
 5. **Short steps for the first 10 ft (3 m). Touch no strap, chain or leg:** the soil round them carries voltage too. <!-- electrical -->
 6. Far away, nobody goes back. Tell the helpers: "the house may be live". <!-- electrical, NO RULE -->
