@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """The control program's eighth round: the water lock's four wires, the rinse after a scald trip, the garden's feed tank, two short blackouts, the rooms unit's funnel beside a live frame. All results SIMULATED."""
 import pytest
+from test_controls import cook
 from test_controls_ready import H, L, C, press, says, words
 
 def day(**k): h = H.House(**{**dict(hour=12.0, t_out=15, soc=1.0), **k}); h.run(120, 2); return h
@@ -391,3 +392,39 @@ def test_cooling_lost_and_28_degrees_sends_everybody_out_at_once():
 @pytest.mark.parametrize("lvl, on", ((.70, True), (.78, False)))
 def test_the_taps_rest_at_three_quarters_of_the_front_grey_tank(lvl, on):
     h = day(); h.level["grey"] = lvl; h.run(60, 2); h.tap["kitchen"] = True; h.run(20, 2); assert (h.flow["kitchen"] > 0) is on, words(h)
+
+
+# 12. after the fifth separate reader
+@pytest.mark.parametrize("why", ("stuck shunt", "charger that comes and goes"))
+def test_a_half_that_loses_at_the_post_is_said_whatever_one_meter_says(why):
+    on = why != "stuck shunt"; h = H.House(hour=22.5, t_out=0, soc={"a": .45, "b": 1.0}, sun_w=lambda now: 4000.0 if on and now % 280 < 20 else 0.0); h.shore = True; h.obey = False; h.forecast_low = 0.0
+    if not on: h.faults = {"soc_shunt_a": .9}
+    h.run(3 * 3600, 10); assert says(h, "THE POST GIVES LESS") and h.act["danger"], words(h)
+
+
+def test_who_plugs_in_after_the_call_is_left_in_peace():
+    h = H.House(hour=1.0, t_out=5, soc=.36, sun_w=lambda now: 0.0); h.obey = False; h.forecast_low = 5.0; h.run(120, 5); assert says(h, "HEAT WILL NOT LAST"); h.shore = True; h.sun_w = lambda now: 5000.0; h.run(2400, 10); assert not says(h, "THE POST GIVES LESS") and not h.act["danger"], words(h)
+
+
+@pytest.mark.parametrize("zone", ("bath", "kitchen"))
+def test_a_tap_left_open_at_a_full_grey_tank_is_no_leak_afterwards(zone):
+    h = day(); h.level["grey"] = .745; h.tap["bath"] = True; h.run(120, 2); h.tap[zone] = True; h.run(300, 2); assert h.flow["bath"] == 0 and not says(h, "is not believed") and not says(h, "without end"), words(h)
+    h.level["grey"] = .1; h.run(120, 2); assert h.flow[zone] > 0 and not says(h, "leak"), words(h)
+
+
+@pytest.mark.parametrize("faults, soc, low, out", (({"t_out": None}, .38, 18.0, 27.0), ({"soc_shunt_a": .30}, .95, 2.0, 5.0), ({"soc_shunt_a": None, "soc_bms_a": None}, .95, 2.0, 5.0), ({}, .386, 8.0, 17.0)))
+def test_awake_people_are_sent_out_by_real_cold_and_a_real_low_battery_only(faults, soc, low, out):
+    h = H.House(hour=11.0, t_out=out, soc=soc, sun_w=lambda now: 0.0); h.obey = False; h.forecast_low = low; h.faults = faults; h.run(200, 5); assert not says(h, "HEAT WILL NOT LAST"), words(h)
+
+
+def test_who_comes_home_after_midnight_hears_of_a_low_battery():
+    h = H.House(knob="AWAY", people=0, hour=0.4, t_out=8, soc=.5, sun_w=lambda now: 0.0); h.shore = True; h.run(60, 5); h.knob = "HOME"; h.people = 2; h.run(60, 5); assert says(h, "at 90%"), words(h)
+
+
+def test_the_reset_in_the_first_minute_after_a_blackout_ends_its_call():
+    h = day(); blackout(h, 120); h.run(20, 1); push(h, "water"); h.run(600, 2); assert not says(h, "the power was gone"), words(h)
+
+
+def test_a_meal_on_a_hot_day_sends_nobody_out():
+    h = H.House(t_out=33, t_room=26.5, hour=12, soc=1.0, sun_w=lambda now: 3000.0); h.run(60, 5); cook(h); h.run(900, 5); h.hob_latched = False; h.run(4, 2); h.hob_latched = True; assert not h.act["hob"]; seen = []
+    h.run(3600, 5, lambda x: seen.extend(a for a in x.bus.d["alarms"][0] if "EVERYONE LEAVE" in a)); assert not seen, seen[:1]

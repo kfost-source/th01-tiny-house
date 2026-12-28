@@ -490,7 +490,7 @@ def test_every_rule_can_fire():
     h = H.House(soc=.001); go(h, 7200, 10)
     h = H.House(); h.nvm["WTR"]["leak"] = "stuck"; go(h, 150)
     h = H.House(); h.leak = {"tank": 5.0}; h.faults = {"WTR": "unplugged", "hidden_leak": True, "lvl_fresh": .8}; go(h, 300)
-    h = H.House(); h.faults = {"garden_pump": "dead", "GDN": {"say": {"gdn_alarm": []}}}; go(h, 4000, 10)
+    h = H.House(hour=12, soc=1.0); h.faults = {"garden_pump": "dead", "GDN": {"say": {"gdn_alarm": []}}}; go(h, 4000, 10)
     h = H.House(t_out=40, t_room=31, knob="AWAY", server=False); h.faults = {"heatpump": "dead", "heat_alarm": "dead", "PNL": {"out": {"buzzer": False, "danger": False}}}; go(h, 900, 5)
     h = H.House(people=2); h.bed = 2900; h.faults = {"co2_alarm": "dead"}; go(h, 5); h = H.House(people=2); h.co2 = 3100; h.faults = {"feed_A": "dead", "feed_B": "dead", "co2_alarm": "dead"}; go(h, 5)
     h = H.House(t_out=-20, t_room=6); h.faults = {"heat_alarm": "dead", "CLM": {"out": {"danger": False}}, "PNL": {"out": {"buzzer": False, "danger": False}}}; go(h, 5)

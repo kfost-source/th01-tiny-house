@@ -84,7 +84,8 @@ power:                   # state of charge at which each stage of shedding start
   volts_fine: 51.4       # above this, lightly loaded, a half is not nearly empty, whatever one level sensor says
   night_wake: 0.40       # on a cold night on battery this level in either half wakes people, loud at once: the heat will not last until morning. Climate, CALCULATED, under review
   night_wake_shore: 0.80 # on shore power, whatever the forecast (SYS-006, card 4): the post gives less than the house uses
-  post_less_s: 300       # so long a half has to lose charge at the post before anybody is woken. ASSUMED
+  post_look_s: 900       # so often the level tells whether the battery fills at the post. ASSUMED
+  awake_room_c: 16       # outdoor thermometer silent: rooms under this count as cold outside. ASSUMED
   night_out: 0.20        # and here everybody goes. In the worst case 1.3 to 1.4 h lie between the two
   night_cold_c: 10       # a night counts as cold below this outdoors, or when nobody knows. ASSUMED
   last: 0.05             # the voltage relay opens a half's contactor here (DEC-024)
