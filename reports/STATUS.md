@@ -4,10 +4,11 @@
 
 ## Garden's 25 L feed tank: stand on two walls, second version (2026-12-28)
 
-- **The tank hangs on the sun wall and the rear wall, nothing of its stand below z 872** ([the page](gate-3/garden-draft12.md), [DEC-079](../decisions/DEC-079.md)). It replaces the posts that stood before the drinking pump and touched its suction pipe. Joined with plumbing's newest branch: `garden/feed_tank_fit.py` and `water/plumbing/ceiling_fit.py` **PASS, 0 overlaps,** against house draft 12.
+- **The tank hangs on the sun wall and the rear wall, nothing of its stand below z 872** ([the page](gate-3/garden-draft12.md), [DEC-079](../decisions/DEC-079.md)). It replaces the posts that stood before the drinking pump and touched its suction pipe. Joined with plumbing 44308753: `garden/feed_tank_fit.py` and `water/plumbing/ceiling_fit.py` **PASS, 0 overlaps,** against house draft 12.
 - **One stop before a frost:** HV-106 empties the tank, the new HV-107 filter, lamp and feed line, a plug the pump. SAF-22 stays unmet until the cold trial.
 - **Open:** plates inside both walls (shell, DEC-083); a second float, a 5 minute limit and HV-107's switch are drawn by wiring (gate3/wiring-last-points) and still to be joined; climate's yes to top-up valve and suction line beside the first leak fan is provisional, about 215% of the burnable limit on the lid with every fan off, SAF-25 unmet; hands, assembly, filled tank, cold and priming trials.
 - **Rinse bar on the garden front's rail: yes,** 1.66 times to yield, 1.5 asked, by a straight line between two runs. **Rinse water:** own tub, then closed cans for a collection point (water's decision); two folding cans of 19 L, each used once and standing in the tub, still to be tried with thinned acid. Acid aboard stays forbidden (SAF-46).
+- **Rack's rear frame:** wall bolts straight through the upright, x 3,117, z 690 and 2,335; upper plate from x 3,085, new lower plate 235 x 200 for shell, 0.66 and 0.74 of the allowed (section 6). In no list yet: lower plate 0.63 kg, sheet for the rinse cans 0.2.
 - **Weight:** 3.68 kg in place of 3.86 for this line of the list, before shell's wall plates.
 - One fresh separate reader, 15 points worked in or named; the mends are read by their author only. Still to be copied to Kurt's computer.
 
@@ -15,10 +16,10 @@
 
 - **Rear dirty tank's roof vent (DEC-080):** new way up at x 4,394, y 104, clear of the garden's filter; ends at z 2,900, 0.97 m over the rear door and 3 m or more from every other door and window, 4.1 m level from the nearest air intake. **SAF-46 stays unmet:** the battery's gas mouth is 1.33 m away (2.3 asked round a flame), the power bay's hatch 2.6, and a 32 mm vent can close with frost.
 - **Heater's drain:** pipe on paper to the frame's hole at x 65, y 1,690, then a hose to 2 m from every way out. **The heater stays empty until it is built and tried.**
-- **Garden's 25 L tank taken over:** top-up branch at the rear corner, drains D5 and D8 out, frost steps in the drain list. **Draining takes 10.4 minutes in gloves with linked handles, 13.9 with slow hands, 10 asked: SAF-22 unmet.**
+- **Garden's 25 L tank taken over:** top-up branch at the rear corner, drains D5 and D8 out, frost steps in the drain list. **Draining takes 8.5 minutes in gloves with linked handles, 11.2 with slow hands, 10 asked, on paper: SAF-22 unmet.**
 - **Places:** PS-101 with two contacts, a second cold pressure switch PS-104 beside PS-102, switches at HV-102 and DV-107, a hand-held box with FILL, RINSE 1, RINSE 2 under the third tread. All nine states with a dark water lamp are listed.
-- **Asked by the shared numbers' reader:** a cleaning cap over the overflow's flap, gauge valves of all four vessels within reach. Two separate readers found eight points each, all mended or named; the last mends read by the author only. **Open: the relief funnel's way down (D7) and a stuck flap under the heater's drain while nobody is there; the heater stays empty until both are solved.**
-- **Weight:** 1.44 kg more, likely sum about 5,640 of 5,670.
+- **Asked by the shared numbers' reader:** a cleaning cap over the overflow's flap, gauge valves of all four vessels within reach. Two separate readers found eight points each, all mended or named; the last mends read by the author only. **Relief valves and heater drain share one sump with two ways out: a stuck flap outdoors sends the water into the front dirty tank, for which taps now rest at 75% of its grey side (2.3 days in place of 2.8). The front tank's vent joins the rear one under the ceiling. The heater stays empty until sump and flaps are built and tried. Open: the overflow's warm end beside the trailer's rear leg.**
+- **Weight:** 2.3 kg more, likely sum about 5,641 of 5,670.
 - **Files:** `reports/gate-3/plumbing-open-points.md`, `water/plumbing/`. **Next:** CAD, garden's stand joined in the 3D check, shell looks at the roof hole. Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)

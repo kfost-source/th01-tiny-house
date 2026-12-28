@@ -24,7 +24,7 @@ u, w = O.UPPER, O.LOWER; box(*u["x"], u["z"], u["z"] + 20, L); box(*w["x"], w["z
 b, c = O.BAG, O.CATCH; box(b[0], b[1], b[4], b[5], "#cfe3ee", "#4d7288"); text((b[0] + b[1]) / 2, 1890, "eye rinse", 11); box(c[0], c[1], c[4], c[5], B); text(2935, 1610, "catch tray", 11)
 for v in (3206, 4203 - q): box(v, v + q, 1600, 1950, A)
 box(3233, 4175, 1655, 1690, P); [box(v, v + 400, 1690, 1720, "#e9d9b8") for v in (3303, 3706)]; box(3231, 4178, 1922, 1942, L); text(3704, 1760, "high shelf, leaves", 11)
-for z in R.BOLTS: o.append(f'<circle cx="{x(3145):.1f}" cy="{y(z):.1f}" r="4" fill="#b03a2e"/>')
+for z in R.BOLTS: o.append(f'<circle cx="{x(R.REAR_X):.1f}" cy="{y(z):.1f}" r="4" fill="#b03a2e"/>')
 for z in R.BOLTS_FRONT: o.append(f'<circle cx="{x(1585):.1f}" cy="{y(z):.1f}" r="4" fill="#b03a2e"/>')
 lx = X0
 for i, (c, n) in enumerate(((A, "aluminium tube"), (P, "pan with liner"), (L, "lamps"), ("#e9d9b8", "loose trays"), ("#c9d9bf", "vines"), ("#b03a2e", "wall bolts"))): box(lx + 465 * i, lx + 465 * i + 50, -130, -80, c); text(lx + 465 * i + 65, -125, n, 12, "start")
