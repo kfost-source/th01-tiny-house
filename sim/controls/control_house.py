@@ -76,6 +76,8 @@ class House:
 
     soc = property(lambda self: min(self.charge_of.values()))
 
+    HOLD_S = 60      # "wanted" stays this long after water has run: 55 s and 5 s more by wire (lines 917, 920)
+
     def stow(self, away):
         """Straps, steps and arms: all in their travel places, or all in use."""
         self.straps = 0 if away else 6; self.is_so.update(dict.fromkeys(L.STOWED, bool(away)))
@@ -277,7 +279,7 @@ class House:
         # the water lamp (lines 906, 915 to 919): it burns while water is wanted and 60 s longer, never beside a refrigerant leak, and the house valve opens only on its light
         if f.get("tap") == "drips" and now % 100 < 1 + dt and now - self.want_t > 61: self.want_t = now      # a drip asks for about a minute, again and again
         if any(self.tap.values()) or any((q(now) if callable(q) else q) for z, q in self.leak.items() if z != "tank"): self.want_t = now
-        self.wanted = f.get("tap_switch") == "stuck on" or now - self.want_t <= 60 and f.get("tap_switch") != "dead"; self.uv_t = now if self.wanted else getattr(self, "uv_t", -1e9); kzs = up24["a"] or up24["b"]; self.uv_on = bool((now - self.uv_t <= 5 or self.house_stood and kzs) and spark_ok and up24["a"] and not dead("uv_lamp")); self.uv_says = self.uv_on or f.get("uv_sensor") == "stuck on"; power = self.wanted and self.uv_says and o("WTR", "taps", True); self.house_valve = power or f.get("house_valve") == "stuck open"
+        self.wanted = f.get("tap_switch") == "stuck on" or now - self.want_t <= self.HOLD_S and f.get("tap_switch") != "dead"; self.uv_t = now if self.wanted else getattr(self, "uv_t", -1e9); kzs = up24["a"] or up24["b"]; self.uv_on = bool((now - self.uv_t <= 5 or self.house_stood and kzs) and spark_ok and up24["a"] and not dead("uv_lamp")); self.uv_says = self.uv_on or f.get("uv_sensor") == "stuck on"; power = self.wanted and self.uv_says and o("WTR", "taps", True); self.house_valve = power or f.get("house_valve") == "stuck open"
         self.house_stood = self.house_valve or f.get("wire_921") == "broken" or not kzs      # relay KZS (line 921): out while the valve has left "shut", with its wire broken and without power
         # hot valves' relay KHW (line 923) and the buttons for filling and rinse (924 to 927)
         self.cold_there = f.get("ps_102") == "stuck on there" or not (any(self.tap.values()) and not self.house_valve); self.hot_open = f.get("relay_khw") == "stuck in" or bool(power and self.cold_there and up24["a"] or power and self.cold_there and up24["b"])

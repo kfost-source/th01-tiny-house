@@ -14,6 +14,7 @@ leak:
   level_jump_l: 6        # above twice what its meter let through. ASSUMED
   level_look_s: 900      # the level is compared with the lowest of about this long. ASSUMED
   wish_after_s: 75       # lamp and house valve stay on for 65 s after water has run (lines 917 to 920). ASSUMED
+  wish_within_s: 40      # "wanted" holds for 55 s after water has run, so a "no" sooner than this is a lie. ASSUMED
   rinse_out_s: 30        # a rinse relay that has let go for this long begins anew. ASSUMED
   wish_s: 15             # "wanted" says no although water has just run, for this long. ASSUMED
   house_s: 20            # house valve open, or hot water let through, this long while it belongs shut (lines 494, 495). ASSUMED
@@ -278,10 +279,10 @@ garden:
   feed_ran_s: 60         # the feed pump ran this long: a delivery, and no top-up counts any more. ASSUMED
   top_end_s: 60          # no flow for this long ends a top-up. ASSUMED
   top_least_l: 0.5       # less is a meter's noise. ASSUMED
-  feed_refill_l: 22.5    # what a delivery of 20 L draws, garden-draft12.md
+  feed_refill_l: 25      # an empty tank takes this much before the count begins
   top_apart_s: 86400     # two top-ups further apart than this are ordinary losses. ASSUMED
   feed_most_s: 600       # and longer than this it is a contact that lies. ASSUMED
-  top_most_l: 30         # litres topped up since the last delivery, more than a whole tank: call. ASSUMED
+  top_most_l: 12         # litres topped up after the tank has been full once, without a delivery: call. ASSUMED
   top_ups: 2             # so many without a delivery: call. Garden, garden-draft12.md
   feed_low_s: 3600       # under 24 L this long although water is there. ASSUMED; a full top-up takes 5 minutes
   can_l: 16              # the dosing machine drains into a can of its own, DEC-057, never into the dirty tank. Floats at can_stop_l (feed pump off) and can_cut_l (hose valve shut, the machine's 24 V off until a person resets it)

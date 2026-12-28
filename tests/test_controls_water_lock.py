@@ -164,7 +164,7 @@ def test_beside_a_live_frame_the_funnel_is_cleared_from_inside_only_once_the_ele
 # 7. what the first reader of this round found
 @pytest.mark.parametrize("flow", (.1, .5, 1.2, 2.0, 3.5))
 def test_a_split_feed_tank_is_called_aloud_whatever_it_loses(flow):
-    h = day(hour=9.0); h.feed_leak = flow; h.run(3 * 3600 if flow < .4 else 3000, 5); assert says(h, "topped up again and again") and h.out["PNL"]["buzzer"] and h.feed_lost < 62, (h.feed_lost, words(h))
+    h = day(hour=9.0); h.feed_leak = flow; h.run(3 * 3600 if flow < .4 else 3000, 5); assert says(h, "topped up again and again") and h.out["PNL"]["buzzer"] and h.feed_lost < 45, (h.feed_lost, words(h))
     h.btn["seen"] = True; h.run(5, 5); h.btn.pop("seen"); h.run(20, 5); assert not says(h, "topped up again and again")
 
 
@@ -180,7 +180,7 @@ def test_a_feed_pump_contact_that_always_says_yes_hides_no_leak():
 @pytest.mark.parametrize("gas", ("refr", "smoke"))
 def test_no_errand_to_tank_or_breaker_beside_a_call_to_leave(gas):
     import sys; sys.path.insert(0, str(L.ROOT / "software/server")); import todo as T
-    h = day(); h.feed_leak = 2.0; h.run(1200, 5); h.faults = {"feed_pump": "stuck on"}; h.run(60, 5)
+    h = day(); h.feed_leak = 2.0; h.run(1200, 5); assert says(h, "into its pan"); h.faults = {"feed_pump": "stuck on"}; h.run(60, 5)
     if gas == "refr": h.refr["garden"] = True
     else: h.smoke = True
     h.run(100, 2); do = " ".join(x["do"] for x in T.todo({"alarms": words(h), "emergency": h.bus.d["emergency"][0]}, most=30)); assert not says(h, "into its pan") and "breaker" not in do and "pan" not in do.split(), (words(h), do)
@@ -268,3 +268,31 @@ def test_the_seen_button_pressed_for_something_else_wipes_no_count():
 def test_two_top_ups_days_apart_are_no_split_tank():
     h = H.House(hour=9.0, t_out=15, soc=1.0); h.shore = True; h.sun_w = lambda now: 1500.0; h.run(60, 5)
     for _ in range(3): h.feed_l = 23.9; h.run(600, 10); assert not says(h, "topped up"), words(h); h.run(90000, 60)
+
+
+# 9. what the third reader found
+@pytest.mark.parametrize("hold", (55, 60))
+@pytest.mark.parametrize("fault", ({"house_valve": "stuck open"}, {"wire_921": "broken"}))
+def test_an_open_house_valve_shows_after_an_ordinary_draw_and_accuses_no_contact(monkeypatch, hold, fault):
+    monkeypatch.setattr(H.House, "HOLD_S", hold); h = day(); h.faults = fault; draw(h, 40); h.run(200, 2); assert says(h, "use the canister") and not says(h, "although water has just run"), words(h)
+
+
+def test_a_delivery_wipes_no_standing_call():
+    h = day(hour=9.0); h.feed_leak = .3; h.run(1800, 5); assert says(h, "topped up again and again"); h.deliver = True; h.run(300, 5); assert says(h, "topped up again and again")
+
+
+def test_a_pipe_that_breaks_after_the_four_minutes_of_filling_shows():
+    h = day(); h.faults = {"hidden_leak": True}; push(h, "fill"); h.run(260, 2); h.leak["pipes"] = 4.0; h.run(60, 2); assert h.valve == 0 and h.lost < 4
+
+
+def test_little_top_ups_days_apart_never_add_up_to_a_call():
+    h = H.House(hour=9.0, t_out=15, soc=1.0); h.shore = True; h.sun_w = lambda now: 1500.0; h.run(60, 5)
+    for _ in range(14): h.nvm["GDN"]["top_age"] = 9e4; h.feed_l = 23.8; h.run(400, 10); assert not says(h, "topped up"), words(h)
+
+
+@pytest.mark.parametrize("what", ("leak", "co"))
+def test_a_leak_or_a_little_carbon_monoxide_takes_the_word_back_that_lets_the_server_rest(what):
+    h = H.House(hour=23.0, t_out=15, soc=1.0); h.forecast_high = 18.0; h.obey = False; h.run(400, 5); assert h.bus.d["server_rests"][0] is True
+    if what == "leak": h.leak["kitchen"] = 1.0
+    else: h.co_ppm = 12.0
+    h.run(120, 5); assert h.bus.d["server_rests"][0] is False, words(h)
