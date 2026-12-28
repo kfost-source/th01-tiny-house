@@ -8,7 +8,7 @@
 
 ## The truck, about 1,065 lb (483 kg)
 
-**Provisional: heights, rear axle to be checked again. Weigh first.*** <!-- guides, SAF-38 -->
+**Heights provisional.* The rear axle has little to spare: weigh first.*** <!-- guides, SAF-38 -->
 
 ![Truck bed from above](../../sim/loading/truck-with-steps.svg)
 
@@ -20,9 +20,9 @@
 **Part 1: everybody up and out for good, BEFORE the truck backs under the house**
 
 - [ ] Spare wheel bolted at the front, driver's side. **[Front steps](19-steps-at-the-doors.md), folded, across it.** Table on edge behind. <!-- guides, SAF-40 -->
-- [ ] Box B at the front, 8 L water can in it, in frost-free weather only. **Once the house straps are off:** half the strap gear beside B, the rest under box D by the tailgate. **Lids locked.** <!-- SAF-43, SAF-17, guides -->
+- [ ] Box B at the front, 8 L water can in it only when frost-free. **Once the house straps are off:** half the strap gear beside B, the rest under box D by the tailgate. **Lids locked.** <!-- SAF-43, SAF-17, guides -->
 - [ ] On top: both front arms, both landing rails, the front beam, two folding stools.* <!-- SAF-40, guides -->
-- [ ] Neck prop and shore cord, once off the house; box E on them, the tripod's pads flat on E. Box G (hoist, scale, test tools) in front of box D. Panel anchors on the wheel box. Test blankets, head plate, chain in a bag by the tailgate, curb side. **Push pole, driver's bar: no place yet.**† House anchors stay. <!-- SAF-16, guides, M-45 -->
+- [ ] Neck prop and shore cord, once off the house; box E on them, the tripod's pads flat on E. Box G (hoist, scale, test tools) in front of box D. Panel anchors on the wheel box. Bag of blankets, head plate, chain by the tailgate, curb side. **Push pole, driver's bar: no place yet.**† House anchors stay. <!-- SAF-16, guides, M-45 -->
 - [ ] **Window ladders** onto the cab rack (open) with the tripod's tubes, two people, step. Two ties each, nothing behind the cab's back wall. <!-- SAF-40, SAF-28, SAF-08, guides -->
 - [ ] **Nothing higher than 16 inches (41 cm) above the bed floor.** Only what lies on top at the front, 17 in (43 cm), and the tripod's pads, 19½ in (49 cm). **Red areas empty.*** <!-- SAF-28, guides -->
 - [ ] **Two straps on every piece in the bed,** now. Shake each. Rain covers low. <!-- SAF-08 -->
@@ -32,14 +32,14 @@
 
 **Part 2: hitched, standing beside the front of the bed, curb side**
 
-- [ ] Meter and stake, jack and wrenches, ramps, two straps each. **Nothing on top. The four leg pads belong here and lack a place.*** <!-- SAF-17, SAF-27, guides -->
+- [ ] Meter, stake, jack, wrenches, **the four leg pads on edge beside the jack,** ramps, two straps each. **Nothing on top.*** <!-- SAF-17, SAF-27, guides -->
 - [ ] **Chocks go back to the wheels until the battery runs ([page 18](18-starting-the-battery.md)).** Then in last. <!-- SAF-27 -->
 
 ## The house: 290 lb (130 kg)
 
 | Place | Most |
 | --- | --- |
-| Aisle, rear end, on the folded steps: two crates and chairs. Sport things, laptops; in frost tins, jars | 66 lb (30 kg) |
+| Aisle, rear end, on the folded steps: two crates: sport things, laptops in steel box; in frost tins, jars. Two chairs | 67 lb (30.5 kg) |
 | Entrance cupboard: books, pots, bedding | 79 lb (36 kg) |
 | Kitchen row; food drawers | 33 lb (15 kg); 9 lb (4 kg) |
 | Stairs | 28 lb (12.5 kg) |
@@ -47,7 +47,7 @@
 | **At the front wall, and over the truck on bed deck or shelf** | **nothing** |
 
 - [ ] **Only these.** Hitch too heavy: empty the stairs first.* <!-- sway, SAF-38 -->
-- [ ] **Rear steps folded in the aisle, holders and landing rail's beam on them, crates last.** Straps unsized: until then crates, chairs stay at home. **Front handrail posts and foot panels still lack a place.*** <!-- SAF-40, SAF-08, guides -->
+- [ ] **Rear steps folded in the aisle, holders, landing rail's beam, rinse tub, folding cans flat on them, crates last.** Straps unsized: until then crates, chairs stay at home. **Front handrail posts, foot panels: place still open.*** <!-- SAF-40, SAF-08, guides -->
 - [ ] Every latch shut. Nothing loose. <!-- SAF-05, SAF-08 -->
 - [ ] At most 295 lb (134 kg) in the last metre at the rear wall.* <!-- SAF-38, guides -->
 
