@@ -18,7 +18,7 @@
 1. Goggles, gloves, face turned away. **Only after our acid marked 1 N:** strew 4 oz (120 g) of dry baking soda in slowly, a spoon at a time, and stir. After any other bottle: add nothing.* <!-- dosing -->
 2. Wait an hour, until nothing foams: a closed can could swell. <!-- dosing -->
 3. **After our acid only: dip a pH strip. It has to read 6 or more;** 8 is usual with soda. Under 6: another 2 oz (60 g) of soda, wait until the foaming stops, test again. A bottle marked "1 M" can hold twice the acid of 1 N.* <!-- dosing -->
-4. Unfold both cans (planned, kept folded beside the folded tub) beside the tub, **on a sheet with raised edges, such as a boot tray:** until the tub is empty they have no second wall. Pump the water in, **at most 3.3 gal (12.5 L) in each.** Drinking canisters are forbidden for this.* <!-- dosing, interior -->
+4. Unfold both cans (planned, kept folded beside the folded tub) beside the tub, **on the plastic sheet with its edges clipped up (planned, kept inside the folded tub):** until the tub is empty they have no second wall. Pump the water in, **at most 3.3 gal (12.5 L) in each.** Drinking canisters are forbidden for this.* <!-- dosing, interior -->
 5. Rinse tub and pump twice with 1 pint (½ L) of clean water, each pumped into the cans too.* <!-- dosing -->
 6. **Tub empty: lift both cans into it at once, up to 30 lb (14 kg) each.** A folding can may leak at a fold, and the tub catches it.* <!-- dosing -->
 7. **Out by day, caps shut, goggles and gloves on: the empty tub first, then one can at a time over the steps.** Outdoors back into the tub, a loose cover over it against rain, open at the sides so that gas gets out.* <!-- dosing, SAF-40 -->
