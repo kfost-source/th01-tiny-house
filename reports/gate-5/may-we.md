@@ -106,7 +106,7 @@ The mends were read by another reader, who found three more (last night's low, a
 2. Yesterday's heat was asked for nowhere. Now the question names yesterday, and the house's own thermometer counts for 36 hours.
 3. Three texts said that typed numbers stay on the page, though the forecast goes to the house's alarms.
 4. The ladder question asked for one ladder. Now everybody has climbed down both.
-5. Tow page: five more places of the handbook keep the answer at No until each is settled; steps at the doors one more on the sleep page. **23 open points now.**
+5. Tow page: four more places of the handbook keep the answer at No until each is settled; steps at the doors one more on the sleep page. **23 open points now.**
 6. Asked now: things stored under the house, ground that can flood, dead trees, deep snow on the roof.
 7. Misprints in one of two units on page 2 stop the build.
 
