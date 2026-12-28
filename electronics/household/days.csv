@@ -1,0 +1,31 @@
+case,worn,city,normal_days,saving_days,short_days,outside_kwh_year,outside_kwh_worst_day,outside_kwh_day_worst_month,short_kwh_year,use_kwh_day,saving_use_kwh_day
+no hookup,False,Denver,53,116,196,1338,29.4,13.8,1338,14.8,12.0
+4 kWh a day from outside,False,Denver,198,55,112,2033,29.4,13.8,675,14.8,12.0
+hookup,False,Denver,365,0,,2988,33.9,18.6,,17.3,12.0
+no hookup,True,Denver,15,90,260,1528,29.4,14.1,1528,14.8,12.0
+4 kWh a day from outside,True,Denver,147,93,125,2193,29.4,14.1,741,14.8,12.0
+hookup,True,Denver,365,0,,3323,33.9,18.8,,17.3,12.0
+no hookup,False,Minneapolis,13,67,286,2630,34.8,21.1,2630,16.7,13.6
+4 kWh a day from outside,False,Minneapolis,107,94,164,3111,34.8,21.1,1679,16.7,13.6
+hookup,False,Minneapolis,365,0,,4485,39.4,25.7,,19.0,13.6
+no hookup,True,Minneapolis,5,42,319,2823,34.8,21.2,2823,16.7,13.6
+4 kWh a day from outside,True,Minneapolis,56,120,190,3202,34.8,21.2,1746,16.7,13.6
+hookup,True,Minneapolis,365,0,,4731,39.4,25.8,,19.0,13.6
+no hookup,False,Seattle,44,64,258,1571,24.5,9.8,1571,13.7,10.6
+4 kWh a day from outside,False,Seattle,120,83,162,2074,24.5,9.8,675,13.7,10.6
+hookup,False,Seattle,365,0,,3233,29.0,14.3,,16.0,10.6
+no hookup,True,Seattle,11,72,282,1719,24.5,10.1,1719,13.7,10.6
+4 kWh a day from outside,True,Seattle,97,87,182,2198,24.5,10.0,742,13.7,10.6
+hookup,True,Seattle,365,0,,3494,29.0,14.6,,16.0,10.6
+no hookup,False,Phoenix,40,64,261,1315,21.9,11.1,1315,16.3,13.4
+4 kWh a day from outside,False,Phoenix,141,129,95,1890,21.9,11.2,487,16.3,13.4
+hookup,False,Phoenix,365,0,,3241,28.3,17.3,,19.2,13.4
+no hookup,True,Phoenix,8,60,298,1584,21.9,12.0,1584,16.3,13.4
+4 kWh a day from outside,True,Phoenix,102,135,129,2073,21.9,12.1,612,16.3,13.4
+hookup,True,Phoenix,365,0,,3620,28.3,18.2,,19.2,13.4
+no hookup,False,Atlanta,8,68,289,1164,17.0,6.6,1164,15.3,11.8
+4 kWh a day from outside,False,Atlanta,84,167,114,1682,17.0,6.7,229,15.3,11.8
+hookup,False,Atlanta,365,0,,3272,21.9,11.8,,17.8,11.8
+no hookup,True,Atlanta,1,32,332,1452,17.1,7.1,1452,15.3,11.8
+4 kWh a day from outside,True,Atlanta,42,155,168,1816,17.1,7.2,355,15.3,11.8
+hookup,True,Atlanta,365,0,,3596,21.9,12.3,,17.8,11.8

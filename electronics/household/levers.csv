@@ -1,0 +1,91 @@
+change,city,use_kwh_day_less,normal_days,saving_days,short_days,normal_won,short_won,rooms_over_60pct_h_year
+every coil held by an electronic circuit at less current,Denver,0.39,68,114,183,15,13,0
+"relays at half their draw (goal, way still open)",Denver,0.96,95,102,168,42,28,0
+"24 V converters that rest at 5 W, not 15",Denver,0.47,72,110,184,19,12,0
+travel and garden controllers asleep,Denver,0.1,58,113,194,5,2,0
+inverters in the economy setting,Denver,0.06,56,115,195,3,1,0
+gas fans at half their draw,Denver,0.23,63,112,190,10,6,0
+dish on for 5 hours a day,Denver,0.3,62,107,197,9,-1,0
+one hot meal a day,Denver,0.42,63,107,195,10,1,0
+"fewer or shorter showers (hot water 1.2, 0.95)",Denver,0.43,72,116,177,19,19,0
+"damp rooms warmed to 20.5 C only, without a garden",Denver,0.03,55,114,196,2,0,0
+rooms at 18 C in winter,Denver,0.57,55,113,197,2,-1,0
+both battery halves loaded alike (upper bound),Denver,0.0,59,122,184,6,12,0
+eight ground boards of 2.3 kW in all,Denver,0.0,229,61,75,176,121,0
+"wiring's three: coil circuits, frugal converters, controllers asleep",Denver,0.96,96,99,171,43,25,0
+the three habits,Denver,1.15,93,100,173,40,23,0
+all of these six and 20.5 C,Denver,2.14,146,72,148,93,48,0
+"the same, halves alike",Denver,2.14,152,67,146,99,50,0
+"the same, halves alike, and the eight ground boards",Denver,2.14,274,37,54,221,142,0
+every coil held by an electronic circuit at less current,Minneapolis,0.34,18,78,270,5,16,0
+"relays at half their draw (goal, way still open)",Minneapolis,0.84,23,100,243,10,43,0
+"24 V converters that rest at 5 W, not 15",Minneapolis,0.4,18,80,267,5,19,0
+travel and garden controllers asleep,Minneapolis,0.09,13,69,283,0,3,0
+inverters in the economy setting,Minneapolis,0.06,13,69,284,0,2,0
+gas fans at half their draw,Minneapolis,0.21,16,71,279,3,7,0
+dish on for 5 hours a day,Minneapolis,0.3,15,68,282,2,4,0
+one hot meal a day,Minneapolis,0.38,15,67,283,2,3,0
+"fewer or shorter showers (hot water 1.2, 0.95)",Minneapolis,0.4,17,92,257,4,29,0
+"damp rooms warmed to 20.5 C only, without a garden",Minneapolis,-0.18,15,66,285,2,1,72
+rooms at 18 C in winter,Minneapolis,0.28,14,67,284,1,2,1097
+both battery halves loaded alike (upper bound),Minneapolis,0.0,14,82,269,1,17,0
+eight ground boards of 2.3 kW in all,Minneapolis,0.0,159,63,143,146,143,0
+"wiring's three: coil circuits, frugal converters, controllers asleep",Minneapolis,0.83,24,97,245,11,41,0
+the three habits,Minneapolis,1.08,22,88,255,9,31,0
+all of these six and 20.5 C,Minneapolis,1.48,48,101,216,35,70,181
+"the same, halves alike",Minneapolis,1.48,53,103,210,40,76,181
+"the same, halves alike, and the eight ground boards",Minneapolis,1.48,193,54,118,180,168,181
+every coil held by an electronic circuit at less current,Seattle,0.34,50,68,247,6,11,0
+"relays at half their draw (goal, way still open)",Seattle,0.83,63,69,233,19,25,0
+"24 V converters that rest at 5 W, not 15",Seattle,0.39,53,65,247,9,11,0
+travel and garden controllers asleep,Seattle,0.08,45,68,253,1,5,0
+inverters in the economy setting,Seattle,0.05,45,66,254,1,4,0
+gas fans at half their draw,Seattle,0.21,47,68,251,3,7,0
+dish on for 5 hours a day,Seattle,0.3,48,62,255,4,3,0
+one hot meal a day,Seattle,0.38,48,62,256,4,2,0
+"fewer or shorter showers (hot water 1.2, 0.95)",Seattle,0.39,55,71,240,11,18,0
+"damp rooms warmed to 20.5 C only, without a garden",Seattle,-0.21,54,55,256,10,2,3
+rooms at 18 C in winter,Seattle,-0.3,44,65,256,0,2,1845
+both battery halves loaded alike (upper bound),Seattle,0.0,52,65,249,8,9,0
+eight ground boards of 2.3 kW in all,Seattle,0.0,153,62,150,109,108,0
+"wiring's three: coil circuits, frugal converters, controllers asleep",Seattle,0.81,62,68,236,18,22,0
+the three habits,Seattle,1.06,63,64,238,19,20,0
+all of these six and 20.5 C,Seattle,1.24,74,75,216,30,42,4
+"the same, halves alike",Seattle,1.24,78,79,209,34,49,4
+"the same, halves alike, and the eight ground boards",Seattle,1.24,194,66,105,150,153,4
+every coil held by an electronic circuit at less current,Phoenix,0.48,52,64,249,12,12,0
+"relays at half their draw (goal, way still open)",Phoenix,1.19,66,66,233,26,28,0
+"24 V converters that rest at 5 W, not 15",Phoenix,0.59,52,64,249,12,12,0
+travel and garden controllers asleep,Phoenix,0.13,44,63,259,4,2,0
+inverters in the economy setting,Phoenix,0.08,41,64,260,1,1,0
+gas fans at half their draw,Phoenix,0.26,46,64,256,6,5,0
+dish on for 5 hours a day,Phoenix,0.3,46,58,261,6,0,0
+one hot meal a day,Phoenix,0.5,48,56,261,8,0,0
+"fewer or shorter showers (hot water 1.2, 0.95)",Phoenix,0.48,53,70,243,13,18,0
+"damp rooms warmed to 20.5 C only, without a garden",Phoenix,0.02,40,64,261,0,0,0
+rooms at 18 C in winter,Phoenix,0.04,40,64,261,0,0,2
+both battery halves loaded alike (upper bound),Phoenix,0.0,46,62,258,6,3,0
+eight ground boards of 2.3 kW in all,Phoenix,0.0,249,52,65,209,196,0
+"wiring's three: coil circuits, frugal converters, controllers asleep",Phoenix,1.19,64,67,234,24,27,0
+the three habits,Phoenix,1.28,64,59,242,24,19,0
+all of these six and 20.5 C,Phoenix,2.49,93,78,194,53,67,0
+"the same, halves alike",Phoenix,2.49,98,77,191,58,70,0
+"the same, halves alike, and the eight ground boards",Phoenix,2.49,294,35,36,254,225,0
+every coil held by an electronic circuit at less current,Atlanta,0.39,11,85,269,3,20,0
+"relays at half their draw (goal, way still open)",Atlanta,0.95,15,108,242,7,47,0
+"24 V converters that rest at 5 W, not 15",Atlanta,0.46,10,87,269,2,20,0
+travel and garden controllers asleep,Atlanta,0.1,8,75,282,0,7,0
+inverters in the economy setting,Atlanta,0.06,9,71,286,1,3,0
+gas fans at half their draw,Atlanta,0.23,10,73,282,2,7,0
+dish on for 5 hours a day,Atlanta,0.3,9,68,288,1,1,0
+one hot meal a day,Atlanta,0.42,9,69,287,1,2,0
+"fewer or shorter showers (hot water 1.2, 0.95)",Atlanta,0.43,12,99,254,4,35,0
+"damp rooms warmed to 20.5 C only, without a garden",Atlanta,-0.6,10,66,289,2,0,164
+rooms at 18 C in winter,Atlanta,-0.22,10,67,289,2,0,1866
+both battery halves loaded alike (upper bound),Atlanta,0.0,9,78,279,1,10,0
+eight ground boards of 2.3 kW in all,Atlanta,0.0,211,94,60,203,229,0
+"wiring's three: coil circuits, frugal converters, controllers asleep",Atlanta,0.95,16,102,247,8,42,0
+the three habits,Atlanta,1.14,15,99,252,7,37,0
+all of these six and 20.5 C,Atlanta,1.16,29,133,204,21,85,330
+"the same, halves alike",Atlanta,1.16,33,131,201,25,88,330
+"the same, halves alike, and the eight ground boards",Atlanta,1.16,257,85,24,249,265,330

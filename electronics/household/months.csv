@@ -1,0 +1,181 @@
+case,city,month,normal,saving,short,outside_kwh_day,use_kwh_day
+no hookup,Denver,1,0.0,0.0,1.0,13.83,19.1
+no hookup,Denver,2,0.0,0.0,1.0,7.51,16.4
+no hookup,Denver,3,0.0,0.22,0.78,3.65,15.0
+no hookup,Denver,4,0.22,0.5,0.28,0.93,13.6
+no hookup,Denver,5,0.59,0.26,0.15,0.2,12.8
+no hookup,Denver,6,0.51,0.41,0.08,0.11,14.3
+no hookup,Denver,7,0.33,0.63,0.03,0.02,15.2
+no hookup,Denver,8,0.04,0.81,0.15,0.19,14.6
+no hookup,Denver,9,0.02,0.78,0.2,0.23,13.4
+no hookup,Denver,10,0.0,0.19,0.81,2.16,13.0
+no hookup,Denver,11,0.0,0.0,1.0,6.65,14.7
+no hookup,Denver,12,0.01,0.0,0.99,8.54,15.2
+4 kWh a day from outside,Denver,1,0.0,0.01,0.99,13.8,19.1
+4 kWh a day from outside,Denver,2,0.01,0.35,0.64,7.81,16.4
+4 kWh a day from outside,Denver,3,0.29,0.43,0.28,4.94,15.0
+4 kWh a day from outside,Denver,4,0.72,0.21,0.07,3.66,13.6
+4 kWh a day from outside,Denver,5,0.97,0.03,0.0,2.91,12.8
+4 kWh a day from outside,Denver,6,0.98,0.02,0.0,3.24,14.3
+4 kWh a day from outside,Denver,7,0.98,0.02,0.0,3.44,15.2
+4 kWh a day from outside,Denver,8,0.92,0.08,0.0,3.77,14.6
+4 kWh a day from outside,Denver,9,0.98,0.02,0.0,3.76,13.4
+4 kWh a day from outside,Denver,10,0.62,0.32,0.05,4.29,13.0
+4 kWh a day from outside,Denver,11,0.0,0.33,0.67,6.6,14.7
+4 kWh a day from outside,Denver,12,0.01,0.0,0.99,8.56,15.2
+hookup,Denver,1,0.0,0.0,1.0,18.57,21.0
+hookup,Denver,2,0.0,0.0,1.0,12.69,18.6
+hookup,Denver,3,0.0,0.0,1.0,8.72,17.3
+hookup,Denver,4,0.01,0.0,0.99,4.73,16.2
+hookup,Denver,5,0.12,0.0,0.88,2.77,15.6
+hookup,Denver,6,0.03,0.0,0.97,3.52,17.2
+hookup,Denver,7,0.02,0.0,0.98,4.17,18.2
+hookup,Denver,8,0.0,0.0,1.0,5.23,17.5
+hookup,Denver,9,0.0,0.0,1.0,5.37,16.3
+hookup,Denver,10,0.0,0.0,1.0,7.52,15.8
+hookup,Denver,11,0.0,0.0,1.0,11.66,17.0
+hookup,Denver,12,0.01,0.0,0.99,13.3,17.3
+no hookup,Minneapolis,1,0.0,0.0,1.0,21.14,24.6
+no hookup,Minneapolis,2,0.0,0.0,1.0,16.56,21.5
+no hookup,Minneapolis,3,0.0,0.01,0.99,7.99,16.4
+no hookup,Minneapolis,4,0.0,0.31,0.69,2.47,13.7
+no hookup,Minneapolis,5,0.31,0.4,0.29,0.56,13.3
+no hookup,Minneapolis,6,0.08,0.5,0.42,0.95,15.1
+no hookup,Minneapolis,7,0.01,0.51,0.48,0.74,16.0
+no hookup,Minneapolis,8,0.0,0.3,0.7,1.71,15.4
+no hookup,Minneapolis,9,0.0,0.17,0.83,2.19,14.4
+no hookup,Minneapolis,10,0.0,0.0,1.0,4.62,13.2
+no hookup,Minneapolis,11,0.0,0.0,1.0,10.05,15.7
+no hookup,Minneapolis,12,0.01,0.0,0.99,17.72,21.2
+4 kWh a day from outside,Minneapolis,1,0.0,0.0,1.0,21.1,24.6
+4 kWh a day from outside,Minneapolis,2,0.0,0.01,0.99,16.57,21.5
+4 kWh a day from outside,Minneapolis,3,0.04,0.3,0.66,8.26,16.4
+4 kWh a day from outside,Minneapolis,4,0.49,0.32,0.19,4.52,13.7
+4 kWh a day from outside,Minneapolis,5,0.82,0.18,0.0,3.43,13.3
+4 kWh a day from outside,Minneapolis,6,0.63,0.34,0.02,3.83,15.1
+4 kWh a day from outside,Minneapolis,7,0.63,0.37,0.0,3.92,16.0
+4 kWh a day from outside,Minneapolis,8,0.43,0.52,0.05,4.0,15.4
+4 kWh a day from outside,Minneapolis,9,0.39,0.49,0.12,4.09,14.4
+4 kWh a day from outside,Minneapolis,10,0.06,0.53,0.41,4.91,13.2
+4 kWh a day from outside,Minneapolis,11,0.0,0.0,1.0,10.04,15.7
+4 kWh a day from outside,Minneapolis,12,0.01,0.0,0.99,17.76,21.2
+hookup,Minneapolis,1,0.0,0.0,1.0,25.66,26.4
+hookup,Minneapolis,2,0.0,0.0,1.0,21.28,23.4
+hookup,Minneapolis,3,0.0,0.0,1.0,12.93,18.5
+hookup,Minneapolis,4,0.0,0.0,1.0,7.13,16.0
+hookup,Minneapolis,5,0.04,0.0,0.96,4.26,15.9
+hookup,Minneapolis,6,0.02,0.0,0.98,6.57,17.7
+hookup,Minneapolis,7,0.0,0.0,1.0,6.71,18.7
+hookup,Minneapolis,8,0.0,0.0,1.0,7.91,18.0
+hookup,Minneapolis,9,0.0,0.0,1.0,8.44,17.0
+hookup,Minneapolis,10,0.0,0.0,1.0,9.86,15.7
+hookup,Minneapolis,11,0.0,0.0,1.0,14.74,17.7
+hookup,Minneapolis,12,0.01,0.0,0.99,22.13,23.0
+no hookup,Seattle,1,0.0,0.0,1.0,9.82,14.6
+no hookup,Seattle,2,0.0,0.0,1.0,8.08,14.0
+no hookup,Seattle,3,0.0,0.01,0.99,4.85,13.1
+no hookup,Seattle,4,0.08,0.31,0.61,2.07,12.8
+no hookup,Seattle,5,0.24,0.46,0.3,0.52,13.3
+no hookup,Seattle,6,0.42,0.37,0.21,0.28,13.6
+no hookup,Seattle,7,0.62,0.33,0.04,0.04,14.3
+no hookup,Seattle,8,0.05,0.51,0.44,0.9,14.4
+no hookup,Seattle,9,0.0,0.09,0.91,2.34,13.8
+no hookup,Seattle,10,0.0,0.0,1.0,5.31,13.4
+no hookup,Seattle,11,0.0,0.0,1.0,7.98,13.4
+no hookup,Seattle,12,0.01,0.0,0.99,9.54,13.7
+4 kWh a day from outside,Seattle,1,0.0,0.01,0.99,9.8,14.6
+4 kWh a day from outside,Seattle,2,0.0,0.0,1.0,8.09,14.0
+4 kWh a day from outside,Seattle,3,0.04,0.38,0.58,5.25,13.1
+4 kWh a day from outside,Seattle,4,0.43,0.51,0.06,3.78,12.8
+4 kWh a day from outside,Seattle,5,0.8,0.2,0.0,3.55,13.3
+4 kWh a day from outside,Seattle,6,0.86,0.14,0.0,3.39,13.6
+4 kWh a day from outside,Seattle,7,0.97,0.03,0.0,3.33,14.3
+4 kWh a day from outside,Seattle,8,0.61,0.35,0.03,4.0,14.4
+4 kWh a day from outside,Seattle,9,0.2,0.73,0.07,4.09,13.8
+4 kWh a day from outside,Seattle,10,0.0,0.37,0.63,5.34,13.4
+4 kWh a day from outside,Seattle,11,0.0,0.0,1.0,7.97,13.4
+4 kWh a day from outside,Seattle,12,0.01,0.0,0.99,9.58,13.7
+hookup,Seattle,1,0.0,0.0,1.0,14.34,16.6
+hookup,Seattle,2,0.0,0.0,1.0,12.72,16.1
+hookup,Seattle,3,0.0,0.0,1.0,9.59,15.3
+hookup,Seattle,4,0.0,0.0,1.0,6.33,15.2
+hookup,Seattle,5,0.0,0.0,1.0,4.38,15.8
+hookup,Seattle,6,0.12,0.0,0.88,3.57,16.0
+hookup,Seattle,7,0.11,0.0,0.89,2.67,16.8
+hookup,Seattle,8,0.0,0.0,1.0,6.54,16.8
+hookup,Seattle,9,0.0,0.0,1.0,8.47,16.2
+hookup,Seattle,10,0.0,0.0,1.0,10.82,15.6
+hookup,Seattle,11,0.0,0.0,1.0,12.97,15.5
+hookup,Seattle,12,0.01,0.0,0.99,13.97,15.7
+no hookup,Phoenix,1,0.0,0.0,1.0,3.35,12.6
+no hookup,Phoenix,2,0.0,0.21,0.79,1.5,12.7
+no hookup,Phoenix,3,0.1,0.69,0.22,0.34,12.9
+no hookup,Phoenix,4,0.69,0.29,0.02,0.02,14.6
+no hookup,Phoenix,5,0.45,0.51,0.04,0.04,16.9
+no hookup,Phoenix,6,0.07,0.39,0.54,3.38,20.4
+no hookup,Phoenix,7,0.0,0.0,1.0,11.13,22.5
+no hookup,Phoenix,8,0.0,0.0,1.0,9.23,21.6
+no hookup,Phoenix,9,0.0,0.01,0.99,4.65,19.0
+no hookup,Phoenix,10,0.0,0.02,0.98,2.79,16.0
+no hookup,Phoenix,11,0.0,0.0,1.0,2.8,13.1
+no hookup,Phoenix,12,0.01,0.0,0.99,3.68,12.4
+4 kWh a day from outside,Phoenix,1,0.02,0.83,0.15,4.13,12.6
+4 kWh a day from outside,Phoenix,2,0.68,0.29,0.02,3.94,12.7
+4 kWh a day from outside,Phoenix,3,0.98,0.02,0.0,3.54,12.9
+4 kWh a day from outside,Phoenix,4,1.0,0.0,0.0,3.06,14.6
+4 kWh a day from outside,Phoenix,5,0.99,0.01,0.0,3.59,16.9
+4 kWh a day from outside,Phoenix,6,0.48,0.24,0.28,5.33,20.4
+4 kWh a day from outside,Phoenix,7,0.0,0.11,0.89,11.16,22.5
+4 kWh a day from outside,Phoenix,8,0.0,0.05,0.95,9.28,21.6
+4 kWh a day from outside,Phoenix,9,0.07,0.44,0.49,5.37,19.0
+4 kWh a day from outside,Phoenix,10,0.24,0.58,0.18,4.38,16.0
+4 kWh a day from outside,Phoenix,11,0.21,0.73,0.06,4.06,13.1
+4 kWh a day from outside,Phoenix,12,0.01,0.9,0.09,4.07,12.4
+hookup,Phoenix,1,0.0,0.0,1.0,8.42,15.3
+hookup,Phoenix,2,0.0,0.0,1.0,6.64,15.5
+hookup,Phoenix,3,0.0,0.0,1.0,4.82,15.7
+hookup,Phoenix,4,0.02,0.0,0.98,3.03,17.6
+hookup,Phoenix,5,0.01,0.0,0.99,4.01,20.0
+hookup,Phoenix,6,0.0,0.0,1.0,9.19,23.5
+hookup,Phoenix,7,0.0,0.0,1.0,17.35,25.7
+hookup,Phoenix,8,0.0,0.0,1.0,15.51,24.9
+hookup,Phoenix,9,0.0,0.0,1.0,11.0,22.2
+hookup,Phoenix,10,0.0,0.0,1.0,8.99,19.1
+hookup,Phoenix,11,0.0,0.0,1.0,8.42,16.0
+hookup,Phoenix,12,0.01,0.0,0.99,8.8,15.2
+no hookup,Atlanta,1,0.0,0.01,0.99,6.63,14.7
+no hookup,Atlanta,2,0.0,0.02,0.98,4.03,13.8
+no hookup,Atlanta,3,0.0,0.44,0.56,1.67,13.6
+no hookup,Atlanta,4,0.19,0.39,0.42,0.9,14.2
+no hookup,Atlanta,5,0.06,0.35,0.58,1.51,15.5
+no hookup,Atlanta,6,0.0,0.32,0.68,1.53,17.3
+no hookup,Atlanta,7,0.0,0.03,0.97,3.78,18.9
+no hookup,Atlanta,8,0.0,0.17,0.83,3.38,17.8
+no hookup,Atlanta,9,0.0,0.19,0.81,2.69,16.0
+no hookup,Atlanta,10,0.0,0.29,0.71,1.99,13.9
+no hookup,Atlanta,11,0.0,0.0,1.0,4.11,13.5
+no hookup,Atlanta,12,0.01,0.0,0.99,5.95,13.9
+4 kWh a day from outside,Atlanta,1,0.01,0.1,0.89,6.67,14.7
+4 kWh a day from outside,Atlanta,2,0.05,0.58,0.38,4.62,13.8
+4 kWh a day from outside,Atlanta,3,0.52,0.35,0.13,4.22,13.6
+4 kWh a day from outside,Atlanta,4,0.58,0.41,0.01,3.84,14.2
+4 kWh a day from outside,Atlanta,5,0.42,0.53,0.05,3.97,15.5
+4 kWh a day from outside,Atlanta,6,0.36,0.6,0.04,4.04,17.3
+4 kWh a day from outside,Atlanta,7,0.05,0.67,0.28,4.41,18.9
+4 kWh a day from outside,Atlanta,8,0.13,0.53,0.34,4.52,17.8
+4 kWh a day from outside,Atlanta,9,0.2,0.62,0.18,4.3,16.0
+4 kWh a day from outside,Atlanta,10,0.39,0.48,0.13,4.15,13.9
+4 kWh a day from outside,Atlanta,11,0.06,0.57,0.38,4.53,13.5
+4 kWh a day from outside,Atlanta,12,0.01,0.07,0.91,5.93,13.9
+hookup,Atlanta,1,0.0,0.0,1.0,11.8,16.9
+hookup,Atlanta,2,0.0,0.0,1.0,9.55,16.1
+hookup,Atlanta,3,0.0,0.0,1.0,6.95,16.0
+hookup,Atlanta,4,0.02,0.0,0.98,5.91,16.7
+hookup,Atlanta,5,0.03,0.0,0.97,7.31,18.0
+hookup,Atlanta,6,0.0,0.0,1.0,7.95,20.2
+hookup,Atlanta,7,0.0,0.0,1.0,10.03,21.8
+hookup,Atlanta,8,0.0,0.0,1.0,9.64,20.7
+hookup,Atlanta,9,0.0,0.0,1.0,9.36,18.7
+hookup,Atlanta,10,0.0,0.0,1.0,7.96,16.5
+hookup,Atlanta,11,0.0,0.0,1.0,9.79,16.0
+hookup,Atlanta,12,0.01,0.0,0.99,11.17,16.1
