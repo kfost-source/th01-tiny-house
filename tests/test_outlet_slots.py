@@ -8,14 +8,13 @@ sys.path.insert(0, str(ROOT / "sim/moisture"))
 import outlet_slots as S  # noqa: E402
 
 
-def test_string_keeps_ours_and_barely_the_makers():
-    assert round(S.string()) == 3055 and S.ASK["maker"] < S.string() < S.ASK["maker"] + 10
-    low = lambda s: dict(x=s["x"], z=(s["z"][0], s["z"][1] - 25)); assert round(S.string(low(S.OUT), low(S.IN))) == 3105
+def test_string_keeps_ours_and_the_makers():
+    assert round(S.string()) == 3105 and S.string() > S.ASK["maker"] > S.ASK["ours"] and round(S.string(S.OUT, S.FLAP)) == 3140
 
 
-def test_drawn_slots_fail_the_damp_step_and_larger_ones_pass():
-    drawn, large = S.pressure(45), S.pressure(45, out=(140, 130), into=(220, 110))
-    assert min(drawn["used"], drawn["fresh"]) > S.FAN[45] > max(large["used"], large["fresh"]) and S.most() == 43
+def test_first_slots_fail_the_damp_step_and_shells_cuts_pass():
+    first, now = S.pressure(45, **S.FIRST), S.pressure(45)
+    assert min(first["used"], first["fresh"]) > S.FAN[45] > max(now["used"], now["fresh"]) and round(now["used"]) == 169 and round(now["fresh"]) == 159
     assert max(S.pressure(15)[k] for k in ("used", "fresh")) < 30
 
 
