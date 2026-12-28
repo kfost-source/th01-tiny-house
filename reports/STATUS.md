@@ -57,6 +57,16 @@
 - **Weight +1.6 kg,** likely sum 5,640.6 of 5,670, middle 5,727.6. The tray cables stand in revision 29 already.
 - Still to be copied to Kurt's computer.
 
+## Climate: refrigerant leak at the rear wall, what paper can settle (2026-12-28)
+
+- **SAF-25 stays unmet.** With every fan off a one-minute leak gives 375% of the burnable limit at a face under the rooms' unit and 141 in the middle at the drinking pump, 16 allowed by the stricter breathing limit (CALCULATED, [the page](gate-3/rear-wall-leak.md), [DEC-088](../decisions/DEC-088.md)).
+- **Rules that count now:** the place under the unit is for short service only, unit off, gas fans seen running; no flame within 3 m at least of the outdoor units, landing included, engines 10 m from the house; at a gas alarm out by the front door or a bed window, because both leak trays reach over the rear doorway.
+- **Next design step: shut-off valves outdoors.** After a regular stop pump and lamp then stay at roughly 6 to 12% with every fan off, the face at 35 to 67; little help after a power cut or alarm, none in a fast leak while the unit runs. SAF-25 stays unmet with them too. About 2 kg, maker and technician first.
+- **Gas fans:** run at refrigerant alone, stop at smoke, battery gas, unknown gas or carbon monoxide, also when both sound; the units' own fans stop with their compressors. New trial before any gas valve is opened: each of those detectors held in the real gas has to stay silent.
+- **Rear tank's vent keeps 4.59 and 4.14 m from the two holes that draw air in, 3.05 asked. The front tank's vent has no place yet:** x 2,946 or more at the sun side's edge. The exchanger's outlet stands 2.49 m from the fresh air intake, 3 asked: layout.
+- **Minneapolis:** garden lamps at 80% there bring 95.3% of the hours, 95 asked (SIMULATED, run again), for about 18 g of food a day.
+- One fresh separate reader, twelve findings worked in; the mends are read by their author only. Next: heavy-gas test PT-47. Still to be copied to Kurt's computer.
+
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
 
 - **WAITING FOR A REDESIGN, so nobody draws or builds from them:** the **axle hangers** (DEC-074), the **stand and filter of the garden's 25 L feed tank** (DEC-076) and the **roof vent of the rear dirty tank** (SAF-46). What fails:

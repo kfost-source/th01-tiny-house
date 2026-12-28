@@ -24,7 +24,7 @@
 | No single fault gives anybody a shock, solar panels included | SAF-09 | **Fails** on published data: no fitting earth-fault device found | Electrical |
 | Chemicals and fuel are kept away from the power bay | SAF-39 | **Fails** in the last merged plan: the acid machine is under the power bay. The newest plan parts them | Layout |
 | **Air** | | | |
-| Fresh air at the bed all night, also with one fan lost or a duct blocked | SAF-14 | **Fails:** snow or leaves on a shared air intake give more than 5,000 ppm after 4 to 6 hours. With free ducts it holds on paper | Climate |
+| Fresh air at the bed all night, also with one fan lost or a duct blocked | SAF-14 | **Fails:** snow or leaves on a shared air intake give more than 5,000 ppm after 4 to 6 hours. With free ducts it holds on paper. The exchanger's outlet stands 2.49 m from the fresh air intake, 3 asked | Climate |
 | No burner in the house, no exhaust from an engine outside, no carbon monoxide at the pillow | SAF-23 | **Still to be shown:** the diesel heater is out of the design, but the control draft still runs the fans at full on carbon monoxide; sensors still to be chosen | Controls |
 | A refrigerant leak stays too thin to burn | SAF-25 | **Fails:** 34 to 54% on the room floor and about 71% on average, 100% in the middle, on the worktop under the garden's unit (share of the burnable limit), 25 allowed. The units now dry the house too, so their fans run far more often; a leak then reaches 58% in the stream. Trays with fans are designed, 41% in the middle while they run, 141 at the drinking pump when all are dead; gas test still to come | Climate |
 | No fuel aboard, and none near a way out | SAF-42 | **Still to be shown:** tank, cans and filler are out of the design; the drawings and lists still have them | Layout |
@@ -33,7 +33,7 @@
 | **Heat, cold and storm** | | | |
 | The house stays below deadly heat when the cooling stops | SAF-21 | **Fails:** 41 to 49 °C; people must leave | Climate |
 | Heat and unfrozen water for 24 hours with the power lost at -37 °C | SAF-22 | **Fails:** no heat is left when the battery or its inverters fail. Draining takes 8 minutes for drinking water, 38 for all water; 10 allowed | Climate, plumbing |
-| Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 76 of 143 single failures still hurt or stop something; 24 of them can stop the heat | Electrical, controls |
+| Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 77 of 144 single failures still hurt or stop something; 24 of them can stop the heat | Electrical, controls |
 | Everything important also works by hand, without the server | SYS-007 | **Fails:** missing are a switch for the water heater and others | Controls |
 | Straps on every night, and they hold the storm; each anchor pull-tested | SAF-17 | **Fails:** three straps a side hold by a careful sum up to a gust of 15 m/s (34 mph), when people must already be gone (still to be reviewed). So no sleeping above a forecast of 8 m/s. The 45 m/s storm is still to be shown, weak ground is too weak. Today's frame has anchor places for two of six; ten fail to fit | Shell |
 | A car or a shelter within reach, and reserve water | SAF-43 | **Still to be shown:** the arriving page asks for it now; nobody has tried it in the cold | Owner's guides |

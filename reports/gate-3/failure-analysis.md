@@ -2,7 +2,7 @@
 
 2026-12-24, counted again on 2026-12-25 without the diesel heater (DEC-058). Desk work, reviewed three times by someone other than the author, and the new count once more. Trailer, frame and shell are left out.
 
-**Result: SYS-006 is unmet.** Of 143 failures in [safety/fmea.csv](../../safety/fmea.csv), 76 can alone hurt somebody or stop heat, cooling, fresh air, water, light or an alarm; 9 of these only stop the tap water. Seven more could not be judged. The table is not complete, so read "at least 76". The worst pattern: **house power goes off at night, the air stops, and nobody is woken.** The second: **heat is electric only.** What takes the battery, inverter A or the rooms' climate unit takes the heat too, and so do the refrigerant sensor and the gas fans at the units, because their protection stops both compressors. So 24 failures can now stop it, seven before (that count was for deep cold only). Then the plan is that everybody leaves, and that has to be possible. Nobody sleeps there when the forecast low is under the line in SYS-006 (10 °C on battery; on shore power 0 with both climate units, +5 with the rooms' unit alone; provisional).
+**Result: SYS-006 is unmet.** Of 144 failures in [safety/fmea.csv](../../safety/fmea.csv), 77 can alone hurt somebody or stop heat, cooling, fresh air, water, light or an alarm; 9 of these only stop the tap water. Seven more could not be judged. The table is not complete, so read "at least 77". The worst pattern: **house power goes off at night, the air stops, and nobody is woken.** The second: **heat is electric only.** What takes the battery, inverter A or the rooms' climate unit takes the heat too, and so do the refrigerant sensor and the gas fans at the units, because their protection stops both compressors. So 24 failures can now stop it, seven before (that count was for deep cold only). Then the plan is that everybody leaves, and that has to be possible. Nobody sleeps there when the forecast low is under the line in SYS-006 (10 °C on battery; on shore power 0 with both climate units, +5 with the rooms' unit alone; provisional).
 
 **What the heater's leaving changed:** six rows about the heater itself are gone, and their numbers stay unused, four describe something else now (C07 no second heat, C09 a burner somebody brings in, C17 shower fan with the house shut, C23 a fuel can beside the house), two are new (P29 dead shore power post in frost, C32 gas fans at the units that stand still). Fewer rows do not mean a safer house: carbon monoxide and fuel went down, loss of heat went up.
 
@@ -35,6 +35,7 @@ These come before any score, because a rare disaster scores low. "Fix" means a d
 | Water heater switched on empty | W13 | None: the interlock is a sentence, not a part |
 | Carbon monoxide from the idling truck under the bed | C22 | The alarm should stop the fans; today's draft runs them at full, which draws in more. Provisional rule only: engine never on while hitched or within 10 m with anyone inside, no air intake there, sealed floor |
 | Refrigerant leak from a climate unit | C18 | **Still to be solved.** A one-minute leak with the fans off gives 34 to 54% on the room floor and about 71% on average, 100% in the middle, on the worktop under the garden's unit (share of what can burn), 25% allowed (CALCULATED, provisional): it can burn there. No unit hangs in the closed garden. Own sensors and fans that always run are planned, still to be chosen |
+| A smoke or gas alarm takes the leak's mist for its own danger and stops the gas fans | C38 | Trial PT-74 before any gas valve is opened, on paper |
 | Hand vent brings smoke to the bed | C24 | None |
 | Cooking fire | C25 | None |
 | Cracked 200 L tank near battery and wiring | W08 | None: pan and drain still to be designed |
@@ -66,7 +67,7 @@ Also at 45: **power bay** with one fan, where water, dust or heat reaches both h
 
 | One failure can | Rows |
 | --- | --- |
-| Hurt somebody directly | P01, P11, P13, P14, P16, P17, P20, P23 to P25, P28, P35, C09, C16 to C18, C22, C24, C25, C27, C29, W08, W12, W13, W15, W23, W29, W31, W32 |
+| Hurt somebody directly | P01, P11, P13, P14, P16, P17, P20, P23 to P25, P28, P35, C09, C16 to C18, C22, C24, C25, C27, C29, C38, W08, W12, W13, W15, W23, W29, W31, W32 |
 | Stop powered fresh air | P01, P04 to P07, P20, P23, C06, C30, C31; K18 until a person resets it |
 | Stop heat (what counts in frost) | P01, P02, P04 to P07, P09, P11, P20, P23, P29, P30, P32, P34, C01, C07, C18, C19, C31, C32, C34, K08, K18, K20 |
 | Stop cooling | P01, P02, P04 to P07, P09 to P11, P14 (after hours), P20, P23, P30, P32, P34, C01, C03, C18, C19, C32, K08, K18, K20 |

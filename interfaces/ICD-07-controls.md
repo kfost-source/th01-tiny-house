@@ -87,7 +87,7 @@ From climate's review, 2026-12-25, and SAF-25 on gate2/no-heater-rules 677c5636.
 **Still to be settled, for climate, electrical and the technician:**
 
 - **The control design says otherwise in one point:** its list (`reports/gate-1/controls-next.md`, 3.4) never cuts the bed fan on a leak. It follows climate's older answer and has to change if this table is confirmed.
-- **The two units' own fans in a leak:** SAF-25 names only the gas fans. The older rule (room unit's fan on, garden unit's off) was made for a unit inside the garden and is gone; climate has to say.
+- **The two units' own fans in a leak:** **each stops with its compressor** (DEC-088, SAF-25): it would blow the gas past the tray, 58 to 96% of the burnable limit in its stream against 33 to 41 with the gas fans alone. The relay for it is still to be drawn.
 - **Sensors:** SAF-25 asks for one at the drip tray of each unit and one 50 to 100 mm above the garden's floor under the trays. None is chosen.
 - **Not in climate's list:** dehumidifier (a compressor with its own refrigerant), garden fans, shower fan, UV lamps, pumps, sockets. Lamps come from the earlier answer to M-02 and are kept here.
 - **In frost** everything that heats is off. People need the warm vehicle of SAF-43, and the water parts must drain by themselves (SAF-22).
