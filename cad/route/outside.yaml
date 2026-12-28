@@ -38,13 +38,13 @@ side_lights: {reflector_high: 28, front: {y: [[-110, -15], [2161, 2256]], z: [23
 window: {bead: 18}
 wall: {proud: 2.2}     # the shell's outside angles stand up to 2 proud of the skin
 hatch: {gap: 4, t: 40, seal: 12, latch: [90, 34, 3], kg: 4.5}      # bay hatch, hinged at the top; how it opens and seals is not designed
-grille: {border: 22, t: 10, step: 18, slot: 10, names: [exchanger outlet, hood air flap, hood outlet, bed air intake]}      # weather grilles over the plan's holes in the walls; free area and rain not checked
+grille: {border: 22, t: 10, step: 18, slot: 10, names: [hood air flap, hood outlet]}      # weather grilles over the plan's holes in the walls; free area and rain not checked
 openings:            # last read from floor plan 5; the plan file wins when it is there
   bay hatch: {side: far, u: [2246, 3046], v: [1450, 2350]}
-  exchanger outlet: {side: sun, u: [860, 1010], v: [2200, 2350]}
+  exchanger outlet: {side: sun, u: [50, 190], v: [1980, 2250]}
   hood air flap: {side: far, u: [360, 860], v: [2075, 2295]}
   hood outlet: {side: far, u: [3866, 3986], v: [2270, 2390]}
-  bed air intake: {side: far, u: [120, 340], v: [2350, 2400]}
+  bed air intake: {side: far, u: [90, 310], v: [2215, 2395]}
 body: {length: 4676, width: 2146}
 not_drawn:
   - ["Two lengthwise wires of each roof panel, all wires of the crosswise one, wire screws, panel cables", "their ends have no agreed place"]

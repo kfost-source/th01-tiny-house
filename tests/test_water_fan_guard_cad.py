@@ -111,7 +111,7 @@ def test_walls_lift_out_over_their_pegs():
 
 
 def test_fan_box_and_flap_are_the_pages():
-    F = {q.number[9:17]: q for q in fixtures.model(P).parts}; assert box(F["HPM-2017"]) == pytest.approx([1605, 2125, 835, 970, 2190, 2350], abs=.01) and not [n for n in F if n.startswith("HPM-404")]
+    F = {q.number[9:17]: q for q in fixtures.model(P).parts}; assert box(F["HPM-2117"]) == pytest.approx([1605, 2125, 835, 970, 2190, 2350], abs=.01) and not [n for n in F if n.startswith("HPM-404")]
     for n in ("HPM-4051", "HPM-4052"): assert [round(a.position.X) for a in F[n].at] == [1680, 1825, 1970]
     b = F["HPM-4053"]; shut, free = [[box(b, a) for a in v] for v in (b.at, b.states["home"])]; lip = [box(F["HPM-4057"], a) for a in F["HPM-4057"].at]
     for s, l in zip(shut, lip): assert s[2] == pytest.approx(l[3], abs=.01) and s[0] <= l[0] + .01 and s[1] >= l[1] - .01 and s[4] <= l[4] + .01 and s[5] >= l[5] - .01      # each leaf covers its whole rubber lip

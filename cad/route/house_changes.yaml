@@ -18,7 +18,12 @@ gone:                # blocks of the plan that are not drawn
   kitchen frost pipe under the floor, forward: "same"
   eye and skin rinse: "drawn as a bag on a bar, models/undercarriage.py, from reports/gate-2/plan-5-places.md"
   grab bar at the bath window: "old outline; the bar sunk into the bath wall takes its place, ladder_parts.yaml"
-  dryer: "PROVISIONAL: the climate units and the fresh-air exchanger dry the air instead, reports/gate-3/garden-dryer.md and drying-duct.md"
+  strap ring 1: "drawn flush in plates under the floor's skin, models/aisle.py"
+  strap ring 2: "same"
+  strap ring 3: "same"
+  strap ring 4: "same"
+  strap ring 5: "same; x 4,575 by shell-open-points.md, section 4b"
+  strap ring 6: "same"
 closed:              # openings of the plan that stay shut
   garden drain: "reports/gate-3/shell-open-points.md: drain D5 is gone, floor plate 3 keeps its foam whole"
   relief valves drain: "plumbing.yaml heater_outlet: the relief water goes through the heater's sump; the hole at 600/1,667 goes"
@@ -32,6 +37,8 @@ holes:               # openings that the plan does not have
   - {name: rooms unit's water, kind: hole, side: floor, u: [4425.5, 4454.5], v: [95.5, 124.5], why: "reports/gate-3/plumbing-three-points.md: own hole, cut 35 with a sleeve, for the rooms unit's water, so that it stays apart from the pump's frost drains. PROVISIONAL, for the shell study"}
   - {name: warm trays' drain, kind: hole, side: rear, u: [1813.5, 1888.5], v: [209.5, 284.5], why: "reports/gate-3/meltwater.md: hole of 75 for the foamed drain pipe, middle y 1,851, z 247"}
 openings:            # new sizes of holes that the plan has
+  exchanger outlet: {u: [50, 190], v: [1980, 2250], why: "shell-open-points.md, section 4b; slot, box and blades: aisle.yaml"}
+  bed air intake: {u: [90, 310], v: [2215, 2395], why: "same page"}
   'pump, suction, cold, hot': {u: [4533, 4587], v: [83, 137], why: "same page: cut 60, bore 54"}
   feed tank drain: {u: [422, 458], v: [1649, 1685], why: "reports/gate-3/shell-open-points.md: the heater's second way, cut 42 at 440/1,667"}
   pipes to the rear unit: {v: [2030, 2110], why: "reports/gate-3/tray-fit.md: the garden unit's refrigerant pipes, middle z 2,070 instead of 2,100, so that they fall to the outside"}

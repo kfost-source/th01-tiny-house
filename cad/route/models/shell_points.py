@@ -66,11 +66,11 @@ def inner(g):
         for u, z in bolts:
             if not (u0 < u < u1 and z0 < z < z1): raise SystemExit(f"plate {name}: bolt {u}, {z} lies outside")
             s = s - (rod(b["d"] / 2 + .05, 40, (u, -30, z), "y") if sun else rod(b["d"] / 2 + .05, 40, (4670, u, z), "x")); at.setdefault((sun, t), []).append((u, z))
-        g.add(f"WLL-423{i + 1}", f"Plate behind the inner skin: {name}, provisional", one(s), [A0], "FIN-ALU-MILL", "aluminium")
+        g.add(f"WLL-426{i + 1}", f"Plate behind the inner skin: {name}, provisional", one(s), [A0], "FIN-ALU-MILL", "aluminium")
     for i, ((sun, t), P) in enumerate(at.items()):
         ax = "y" if sun else "x"; o = lambda n: (0, n, 0) if sun else (n, 0, 0); far = skin + e + t + .05
         s = rod(b["d"] / 2, b["long"], o(-b["long"]), "y") + rod(cd / 2, ct, o(-far - ct), "y") - rod(b["thread"] / 2 + .05, 40, o(-20), "y") if sun else rod(b["d"] / 2, b["long"], (0, 0, 0), "x") + rod(cd / 2, ct, o(far), "x") - rod(b["thread"] / 2 + .05, 40, o(-20), "x")
-        g.add(f"WLL-424{i + 1}", f"Bush M6 with a collar in a plate of {t} mm behind the {'sun wall' if sun else 'rear wall'}'s inner skin", s, [(u, 0, z) if sun else (4676, u, z) for u, z in P], "FIN-QO-STEEL", "stainless")
+        g.add(f"WLL-427{i + 1}", f"Bush M6 with a collar in a plate of {t} mm behind the {'sun wall' if sun else 'rear wall'}'s inner skin", s, [(u, 0, z) if sun else (4676, u, z) for u, z in P], "FIN-QO-STEEL", "stainless")
 
 
 def edge(p):

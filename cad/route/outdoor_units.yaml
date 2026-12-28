@@ -46,7 +46,7 @@ end_board: {hole: 40, at: [1851, 243.9]}      # in the sink cupboard's end board
 pipes:               # refrigerant, trays section 4: middle of each pair; both ends for the valves led level, chosen
   sizes: {gas: 9.52, liquid: 6.35, wall: 0.8, wrap: 9, apart: 14}      # bends, ways of both pairs and the loop over the upper unit: climate_draft12.yaml
   valves: {x: [4950, 5180], y: [2280.2, 2345], z: [[400, 570], [1065, 1235]]}
-  plug: {garden: [1980, 2060, 2030, 2110], rooms: [560, 640, 2060, 2140], conduit: [20, 16], at: {garden: [1993, 2045], rooms: [600, 2128]}, plate: 10, t: 1}      # foam in both wall holes (house_changes.yaml, plan) round the pipes, a tube for wiring's cables, a plate outside, 10 larger on each side, on sealant; chosen
+  plug: {plate: 10, t: 1, bush: [1.2, 3]}      # foam in both wall holes round pipes and cables, places: electronics/power/rear_boxes.yaml; bush: its wall and how much longer than the plate is thick, chosen
   clip: {t: 1.2, wide: 20, garden_z: [1720, 1480], coil_y: 1794, rooms_z: [1700, 1400, 1000], rooms_y: [1000, 1400]}      # chosen
 gutter: {y: [680, 1480], x: [4813.1, 4866], back: 16, z: 1962, deep: 14, fall: 0.02, t: 1}      # under the pipes over the rear door, falls to the corner side; back: flange higher on the wall, screwed and sealed; chosen. The door's hole ends at y 1,460
 drip_cap: {y: [1560, 2080], z: 1560, out: 4925, fall: 20, up: 25, t: 1}      # on the wall over the gap behind the units; ends before the corner's angle and the pipes; chosen

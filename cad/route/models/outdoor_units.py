@@ -2,8 +2,9 @@
 """The two outdoor climate units on their uprights at the rear wall: mount, warm trays with foam, cords and boot, one drain through the wall into the sink's drain, foot joints, refrigerant pipes, gutter over the rear door, drip cap. Plan axes. Sizes and sources: cad/route/outdoor_units.yaml. PROVISIONAL, design stage.
 """
 import math
+import yaml
 from build123d import Circle, Face, FilletPolyline, Line, Location, Plane, Polyline, Pos, RegularPolygon, Rot, Shell, Solid, ThreePointArc, Torus, Vector, Wire, extrude, make_face, sweep
-from spec import Model
+from spec import ROOT, Model
 from models.ceiling_water import cube, one, slope, straight
 from models.shapes import Group, at_z, box, group, pipe, rod, soft
 D = group("outdoor_units"); A0 = (0, 0, 0); NAMES = ("lower", "upper"); WHO = ("rooms", "garden")
@@ -187,13 +188,16 @@ def refrigerant(g):
 
 
 def plugs(g):
-    """Foam in both refrigerant holes with a tube for the cables, and a plate outside."""
-    q = D["pipes"]; k = q["plug"]; co, ci = k["conduit"]; X0, X1 = 4676.1, D["skin_x"]; r = q["sizes"]["wrap"]
+    """Foam in both refrigerant holes, each cable alone in it, and a plate outside with a rubber bush for each cable: electronics/power/rear_boxes.yaml. The cables themselves: models/power_bay.py."""
+    q = D["pipes"]; k = q["plug"]; X0, X1 = 4676.1, D["skin_x"]; r = q["sizes"]["wrap"]; W = yaml.safe_load((ROOT / "electronics/power/rear_boxes.yaml").read_text(encoding="utf-8")); wall, over = k["bush"]; n = 4330
     for i, w in enumerate(("garden", "rooms")):
-        a, b, c, d = k[w]; y, z = k["at"][w]; P_ = pair({"garden": "garden to coil", "rooms": "rooms"}[w]); fill = [pipe(P_[n][:3], q["sizes"][n] + 2 * r + .4, 0, C12["bend"][n]) for n in P_]; tube = rod(co / 2, X1 + 12 - X0, (X0, y, z), "x")
-        s = cube([X0, X1 - .05, a + .1, b - .1, c + .1, d - .1]) - rod(co / 2 + .1, 200, (X0 - 9, y, z), "x"); e = k["plate"]; pl = cube([X1 + .05, X1 + .05 + k["t"], a - e, b + e, c - e, d + e]) - rod(co / 2 + .2, 200, (X0 - 9, y, z), "x")
+        a, b, c, d = W["holes"][w]["hole"]; P_ = pair({"garden": "garden to coil", "rooms": "rooms"}[w]); fill = [pipe(P_[m][:3], q["sizes"][m] + 2 * r + .4, 0, C12["bend"][m]) for m in P_]
+        s = cube([X0, X1 - .05, a + .1, b - .1, c + .1, d - .1]); e = k["plate"]; x = X1 + .05; pl = cube([x, x + k["t"], a - e, b + e, c - e, d + e])
         for v in fill: s, pl = s - v, pl - v
-        g.add(f"HPM-430{1 + 3 * i}", f"Foam round the {w} pipes in the rear wall", one(s), [A0], "FIN-QO-LINER", kg=round(s.volume * 35e-9, 3), label="ASSUMED"); g.add(f"HPM-430{2 + 3 * i}", f"Plate on sealant outside round the {w} pipes", one(pl), [A0], "FIN-QO-ALU", "aluminium"); g.add(f"HPM-430{3 + 3 * i}", f"Tube through the wall for the cables beside the {w} pipes, sealed at both ends", tube - rod(ci / 2, 300, (X0 - 9, y, z), "x"), [A0], "FIN-QO-LID", "polyethylene")
+        for what, (y, z) in W["holes"][w]["cables"].items():
+            h = W["cables"][what]["d"] / 2; s, pl = s - rod(h + .05, 200, (X0 - 9, y, z), "x"), pl - rod(h + wall + .05, 200, (X0 - 9, y, z), "x"); n += 1
+            g.add(f"HPM-{n}", f"Rubber bush of one cable in the {w} plate outside, {what.replace('_', ' ')}", rod(h + wall, k["t"] + over, (x, y, z), "x") - rod(h + .05, 90, (x - 9, y, z), "x"), [A0], "FIN-QO-SEAL", "rubber")
+        g.add(f"HPM-430{1 + 3 * i}", f"Foam round the {w} pipes and cables in the rear wall", one(s), [A0], "FIN-QO-LINER", kg=round(s.volume * 35e-9, 3), label="ASSUMED"); g.add(f"HPM-430{2 + 3 * i}", f"Plate on sealant outside round the {w} pipes", one(pl), [A0], "FIN-QO-ALU", "aluminium")
 
 
 def soft_edges(g):

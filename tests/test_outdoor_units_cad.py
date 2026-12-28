@@ -111,9 +111,20 @@ def test_roof_leads_bend_softly_and_the_gland_sheds_water():
 
 
 def test_wiring_places():
-    a, b, s = box(L["DST-4211"]), box(L["DST-4212"]), box(L["DST-4231"]); assert a[4] - b[5] >= 60 and b[4] - s[5] >= 60      # air for cables between both boxes and over the switch
-    for n, h in (("DST-4221", a), ("DST-4222", a), ("DST-4223", a), ("DST-4224", a), ("DST-4225", b), ("DST-4226", b), ("DST-4227", b)): v = box(L[n]); assert all(v[k] > h[k] for k in (0, 2, 4)) and all(v[k] < h[k] for k in (1, 3, 5)), n
-    assert len(L["SEN-4201"].at) == 2 and L["DST-4233"].description.endswith("Open the rear switch, lock it, then test.")
+    """Boxes over the rear door as rear_boxes.yaml has them, every device inside its own box; the thermostats at their places of bay.yaml; the power bay's inside in its room and with its weight."""
+    from models import power_bay
+    R = {q.number[9:17]: q for q in power_bay.model(P).parts}; q = power_bay.R["boxes"]
+    for body, half, devices in (("DST-4211", "rooms", range(4221, 4225)), ("DST-4212", "garden", range(4225, 4231))):
+        h = box(R[body]); assert h[2:4] == pytest.approx(q["y"][half], abs=.01) and h[4:] == pytest.approx(q["z"], abs=.01)
+        for n in devices: v = box(R[f"DST-{n}"]); assert all(v[k] > h[k] for k in (0, 2, 4)) and all(v[k] < h[k] for k in (1, 3, 5)), n
+    assert len(L["SEN-4201"].at) == 2 and all("INSIDE THESE BOXES THE FEEDS STAY LIVE" in R[n].description for n in ("DST-4213", "DST-4214")); a = power_bay.B["devices"]["outdoor_thermostat_2"]["box"]; assert tuple(L["SEN-4201"].at[1].position) == pytest.approx((a[0], a[2], a[4]))
+    bay = power_bay.B["bay"]; total = 0
+    for n, v in R.items():
+        if not n.startswith("INV"): continue
+        total += (v.mass if v.mass is not None else v.shape.volume * 2.7e-6) * len(v.at)
+        if v.description.startswith(("Hinge", "Foot")): continue
+        for a in v.at: h = box(v, a); assert all(h[k] >= bay[k] - .2 for k in (0, 2, 4)) and all(h[k] <= bay[k] + .2 for k in (1, 3, 5)), n
+    assert total == pytest.approx(85, abs=.5)
     for n, k in (("WST-4211", "rear"), ("WST-4212", "front")): q = E.D["tank_mats"][k]["box"]; assert len(L[n].at) == 2 and all(box(L[n], v)[4] == pytest.approx(q[4] + 30, abs=.01) for v in L[n].at)
 
 
@@ -149,9 +160,13 @@ def test_boot_pipe_hangs_on_the_trays_collar_and_the_sleeve_slides():
 
 
 def test_wall_holes_are_filled():
-    """Both refrigerant holes: nine tenths of the section filled in the middle of the wall; the cable tube is wiring's, sealed after the cables."""
-    for w, names in (("garden", ("4281", "4282", "4283", "4284", "4301", "4303")), ("rooms", ("4285", "4286", "4287", "4288", "4304", "4306"))):
-        a, b, c, d = D["pipes"]["plug"][w]; slab = cube([4740, 4742, a, b, c, d]); full = sum(shared(M[f"HPM-{n}"].shape, slab) for n in names); assert full / slab.volume > .9, (w, full / slab.volume)
+    """Both refrigerant holes: nine tenths of the section filled in the middle of the wall, each cable alone in the foam with a bush in the plate."""
+    from models import power_bay
+    C = {q.number[9:17]: q.shape for q in power_bay.model(P).parts}
+    for w, names, cab in (("garden", ("4281", "4282", "4283", "4284", "4301"), range(4255, 4259)), ("rooms", ("4285", "4286", "4287", "4288", "4304"), range(4251, 4255))):
+        a, b, c, d = power_bay.R["holes"][w]["hole"]; slab = cube([4740, 4742, a, b, c, d]); full = sum(shared(M[f"HPM-{n}"].shape, slab) for n in names) + sum(shared(C[f"DST-{n}"], slab) for n in cab); assert full / slab.volume > .9, (w, full / slab.volume)
+        for n in cab: assert all(shared(C[f"DST-{n}"], M[f"HPM-{m}"].shape) < 1 for m in (*names, "4302" if w == "garden" else "4305"))
+    assert len([n for n in M if n.startswith("HPM-433")]) == 8
 
 
 def test_gutter_coil_and_boot_are_held():
