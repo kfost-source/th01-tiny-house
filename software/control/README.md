@@ -111,7 +111,7 @@ What stays to the end takes 113 W: 46 on half A, 67 on half B with the refrigera
 **Hot weather.** Rooms can pass 30 °C about 15 minutes after the cooling stops (climate study, hard case at noon, provisional). So there are two alarms, and cooling works from 27 °C at the latest, so that a healthy house sets off neither.
 
 1. **First alarm:** cooling lost in the hot season, or any room over 28 °C in any season. Children, older, ill or pregnant people and pets leave. The garden doors are opened and the doorway fan started only while the leak sensors are healthy and quiet; the lamps go off. People who are out get the message in the same moment, because a pet alone cannot leave.
-2. **Second, louder alarm at 30 °C:** everyone leaves now. Everyone also leaves when the cooling is not back 30 minutes after the first alarm, whatever the temperature (SAF-21). It can be made shorter, not longer. One lying thermometer alone warns, but empties no house whose cooling works.
+2. **Second, louder alarm at 30 °C:** everyone leaves now. With the cooling lost, everyone leaves at 28 °C in any room, at once (SAF-21). Everyone also leaves when the cooling is not back 30 minutes after the first alarm, whatever the temperature (SAF-21). It can be made shorter, not longer. One lying thermometer alone warns, but empties no house whose cooling works.
 
 "Hot season" means over 25 °C outdoors at any time in the last 7 days, our own definition. Not knowing counts as hot. A unit that the battery plan has switched off counts as lost, unless rooms are under 26 °C and it is under 24 °C outdoors.
 
