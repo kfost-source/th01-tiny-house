@@ -68,7 +68,7 @@ def weather(days, seed):
     for i in range(n):
         if i % 60 < 30: door.heard(a.now, b"".join(link.pack({k: round(r.uniform(*G.FORECAST[k]), 1)}) for k in r.choices(list(G.FORECAST), k=20)), a.knob)
         f = door.weather.words(a.now); [setattr(a, k, f.get(k)) for k in G.FORECAST]; a.obey = b.obey = False; a.step(DT); b.step(DT); apart += hard(a) != hard(b); most = max(most, abs(a.t_room - b.t_room)); warned |= set(a.bus.d.get("alarms", ([],))[0]) - set(b.bus.d.get("alarms", ([],))[0])
-    return {"kind": "flood of permitted forecasts", "seed": seed, "steps": n, "steps that differ in mode, water or climate unit": apart, "rooms apart at most, C": round(most, 2), "warnings it caused": sorted(warned)}
+    return {"kind": "flood of permitted forecasts", "seed": seed, "steps": n, "steps that differ in mode, water or climate unit": apart, "rooms apart at most, C": round(most, 2), "different warnings it caused": len(warned), "for example": sorted(warned)[:3]}
 
 
 def off(days):
