@@ -6,19 +6,19 @@
 
 ## Draining: frost, or a long stop
 
-One person, 16 minutes in gloves, about 8 with bare hands; no power needed. **No single handle.**† <!-- water, SAF-22, M-52 -->
+One person in gloves, by hand sums: 8½ minutes with linked handles (planned), 11 with slow hands, 14 with single knobs, pan and pump. **No single handle.** No power needed.† <!-- water, SAF-22, M-52 -->
 
 **A move, mild all the way:** [Tap water after a move](15-water-after-a-move.md). **Heat warning: keep the tank full. Other days: empty it only with new water at hand.** <!-- water, SAF-12 -->
 
 1. **Everybody 2 m (7 ft) away from every outlet, the heater bay's too: up to 149 °F (65 °C), it burns in seconds. Shower corner and sink cupboard: 109 °F (43 °C), after a fault 120 °F (49 °C). You too: stand to the side.** Also the morning after you switched the heater off.* <!-- water, SAF-34 -->
 2. Before any knob or tap: breakers of water heater and water off. An empty heater burns. <!-- SAF-34, M-23 -->
 3. Water bay: the tank's lever marked DRAIN, then three knobs half a turn.* <!-- water -->
-4. Heater bay: a cup of water into the funnel must run out below. Blocked: leave the heater full. Then two knobs. **Shower, front corner: two more. Kitchen sink: two more.*** <!-- water -->
+4. Heater bay: one lever for both drains.* **Shower, front corner: two more. Kitchen sink: two more.*** <!-- water -->
 5. Open kitchen, basin and shower taps. Leave them open. <!-- water -->
-6. Pull the hand levers of the three rinse valves.* <!-- water -->
-7. Toilet: flush until nothing comes, block the flap open.* <!-- water -->
+6. Clip the toilet's flush open. Pull the three rinse valves' levers.* <!-- water -->
+7. **Garden's feed tank, rear corner: open both valves, undo the pump's plug.** Then the toilet: block the flap open.* <!-- water -->
 8. Shower: wait until the corner has stopped running. Bail and wipe the pan dry. <!-- water -->
-9. **Garden's feed tank, rear corner: open both valves, undo the pump's plug.*** Water bay: pump and filter out, into the truck.* <!-- water -->
+9. Water bay: pump and filter out, into the truck.* <!-- water -->
 10. From the side: every outlet has run and stopped. Hang up the EMPTY tag. <!-- water -->
 
 In frost without heat the garden's big tanks and the waste tanks need emptying too: about 38 minutes in all.* **People first: if anybody is in danger, leave the water.** Keep off the wet ground: ice. <!-- water, SAF-22, guides -->
