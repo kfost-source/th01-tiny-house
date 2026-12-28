@@ -4,14 +4,14 @@
 
 **In short**
 
-- **The new pipe holes hold,** five in the floor and one in the roof, each with a glass-fibre sleeve glued to foam and both skins.
+- **The new pipe holes hold,** seven round ones and one slot, one of them in the roof, each with a glass-fibre sleeve glued to foam and both skins.
 - **The wall foam behind the hardest bolt of the outdoor units came to 1.02 of our own limit in the 45 m/s storm.** A block of stronger foam there brings it to about 0.8.
 - **With one post open in that storm the steel posts yielded** (235 MPa against about 205). With walls of 3 mm they reach 199, under yield. **Small spots at the edges of the holes beside the stubs' welds go over their yield, by the model already on the road: 114 MPa, 105 is yield** (101 with the older posts). The shaker test has to judge them.
 - **The units' own feet are still unproven,** because the makers' papers are silent. **Until a trial shows them, travelling with the units mounted stays forbidden,** as it already is for the welds. Straps over the units were tried on paper and left: they slow a fall and let the unit slide.
 - **The garden's 25 L tank hangs on the walls;** its spreader in the floor is dropped, four plates in the walls take its place.
 - **The bar for the rinse bag, rail B with the garden rack, and the cupboard FP-14 with 40 kg have their fixings.** The first two need a block of stronger foam over the garden window; the cupboard's bolts move.
 - **Still open: the folded steps.** Their straps have rings, while what stops them sideways and lengthwise is still to be drawn.
-- **Weight: 3.0 kg in,** the steps' stops still to come. The garden floor's 26.9 kg are booked already.
+- **Weight: 3.3 kg in,** the steps' stops still to come. The garden floor's 26.9 kg are booked already.
 
 ## 1. Holes for pipes
 
@@ -20,15 +20,18 @@
 | Hole | Place | Cut | Skin at the edge, share of 75 MPa | Foam beside a bare hole, share of the allowed half strength |
 | --- | --- | --- | --- | --- |
 | Heater's drain, floor | **67/1,690** (65 asked) | **50** (45 asked) | 0.53 | 0.83 |
+| Heater's second way, D7, floor | 440/1,667 | 42 | 0.46 | 0.42 |
+| **Front tank's two vents, one slot,** floor | x 519 to 611, y 1,569 to 1,611 | **92 x 42, ends round** | 0.61 | 0.69 |
 | Tank's overflow up, floor | 4,330/500 | **42** (36 asked) | 0.56 | 0.66 |
 | Tank's overflow down, floor | 4,330/180 | **42** (36 asked) | 0.84 | 0.51 |
 | Rooms unit's own drain, floor | 4,440/110 | 35, pipe of 25 | 0.59 | 0.41 |
 | Frost drains, floor | 4,560/110 | 60 | 0.59 | 0.41 |
 | Tank's vent, roof | 4,376/104 | 42 | 0.23 | 0.09 |
 
-**Rules for all six**
+**Rules for all of them**
 
 - **Round, cut with a hole saw, edges smooth.** A sleeve of glass fibre, wall 3, as long as the panel is thick, glued to the foam all round and to both skins. It is far stiffer than the foam it replaces, and it keeps water out of the foam. **The sleeve goes in before the pipe.**
+- **The front tank's vents share one slot.** Plumbing asked for two holes of 38 or 42 at x 540 and 590, y 1,590. They stand 50 apart, so only 8 to 12 of floor would stay between them, and that thin web would crack first. One oval sleeve, 92 x 42 outside and 86 x 36 inside, passes both pipes of 32 at their places with 2 all round. The hole asked before at 600/1,667 goes.
 - **Why 42:** the pipe is 32 outside; a sleeve of 42 by 36 leaves 2 all round for soft sealant. Plumbing's newest pipe for the heater is 40 outside: a cut of 50 with a sleeve of 50 by 44 passes it, 2 farther to the rear so that the cut stays clear of the corner angle. The frame has nothing there.
 - Room beside them: the heater's hole begins 2 from the inside corner angle (x 40) and ends 28 before the front dirty tank (x 120). **Two floor plates have to make room for it:** the stair wall's (FP-44, x 100, y 1,623) is cut to y 1,563 to 1,655, 92 in place of 120, for 0.9 kN about 1.7 allowed (by share of its area); the water heater's (FP-32, x 160, y 1,750) begins at x 112 in place of 100, for 0.7 kN. The overflow's first hole begins 7 from floor plate 3 (x 4,302); its second ends 49 before the rail's flange (y 250). At least 70 of whole floor stay between any two holes.
 - **Dosing machine's rear foot, plate 3 of 4 mm, all pulls at once:** foam 0.53 with and without the overflow's holes on the 30 mm mesh, about 0.7 with the 1.30 that thin plates ask on a coarser one. The old drain's hole in plate 3 stays closed, because drain D5 is gone.
@@ -112,22 +115,22 @@ CALCULATED from sizes unless marked.
 | Block of stronger foam behind the two upper bolts, less the plain foam | +0.7 | the same |
 | Studs and pins in place of bolts | 0 | the same |
 | **Outdoor units' mount, new sum** | **9.5** | 8.4 before |
-| Six sleeves in floor and roof | +0.6 | hard points |
+| Eight sleeves in floor and roof, one of them oval | +0.9 | hard points |
 | Four plates and 14 bushes for the garden's tank | +0.7 | hard points |
 | Plate for the rinse bag's bar | +0.2 | hard points |
 | Block of stronger foam over the garden window | +0.4 | hard points |
 | Shared plate for rail B and the rack, 0.21, in place of two single ones | 0 | hard points |
 | Rings FP-59 and cupboard FP-14 moved | 0 | |
 | Stops for the folded steps | open | interior |
-| **All** | **+3.0** | |
+| **All** | **+3.3** | |
 
 **Garden floor plates: 26.9 kg as drawn with bushes and strip** against 25.4 in shell's older sum. Revision 28 booked the 26.9, so nothing is left to book. **The garden's and the bar's plates may already hide in the 42 kg for hard points (ASSUMED there):** shared numbers decides.
 
 ## 6. Lists
 
-- **CAD:** sleeves and holes of section 1 (42, 42, 50, 35, 60, 42), plate 3 without the drain's hole, roof panel 4 from y 160; posts 20 x 3, plug with stud, pin, low nut; both foam blocks; half pad as drawn; plates of section 4 (the garden tank's four wait for garden's 3D check); FP-14 and FP-59 at their new places, FP-32 and FP-44 cut.
+- **CAD:** sleeves and holes of section 1 (as in its table, with the slot), plate 3 without the drain's hole, roof panel 4 from y 160; posts 20 x 3, plug with stud, pin, low nut; both foam blocks; half pad as drawn; plates of section 4 (the garden tank's four wait for garden's 3D check); FP-14 and FP-59 at their new places, FP-32 and FP-44 cut.
 - **Climate:** your foot joint stays, the post brings a pinned stud; travel with mounted units only after the feet's trial.
-- **Plumbing:** holes 42 for pipes of 32; heater's drain at x 67 in place of 65, cut 50.
+- **Plumbing:** holes 42 for pipes of 32; the front tank's two vents through one slot; heater's drain at x 67 in place of 65, cut 50.
 - **Garden:** four plates; rack's bolt at z 2,335 with a bracket that does not pry; rail B's packing.
 - **Interior:** bar's lever at most 50; stops for the steps; cupboard's bolts at x 1,335 and 1,535.
 - **Trailer:** overflow's second hole at 4,330/180, cut 42, and the heater's hole at 67/1,690, cut 50.
@@ -140,4 +143,4 @@ CALCULATED from sizes unless marked.
 
 ## 8. Readers
 
-First version: refused by a fresh separate reader with ten findings: straps that cannot hold a unit, a weld that softens the stud, the middle wall bolt left out of the foam run, FP-14 over its plate, folded steps free to slide, the stub's edge over yield on the road, the rack's prying bolt, the garden stand's own stop sign, one floor hole left out, small wording. All ten are worked in above. Second version, another fresh reader: refused until three points were mended (a nut lock that climate had already struck out, two floor plates under the heater's hole, a pin called visible that a tray hides), and six smaller ones. They asked for places and words, no new simulation, and are worked in; **these last mends are read by their author only.**
+First version: refused by a fresh separate reader with ten findings: straps that cannot hold a unit, a weld that softens the stud, the middle wall bolt left out of the foam run, FP-14 over its plate, folded steps free to slide, the stub's edge over yield on the road, the rack's prying bolt, the garden stand's own stop sign, one floor hole left out, small wording. All ten are worked in above. Second version, another fresh reader: refused until three points were mended (a nut lock that climate had already struck out, two floor plates under the heater's hole, a pin called visible that a tray hides), and six smaller ones. They asked for places and words, no new simulation, and are worked in; **these last mends are read by their author only,** and so are the two openings over the front dirty tank, added after that.

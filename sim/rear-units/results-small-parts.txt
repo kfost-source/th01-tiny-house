@@ -6,6 +6,8 @@ foot as asked, 1.1 kN up and 0.7 sideways: nut_share 0.48, stud_pull_mpa 166.67,
 half pad: pressure_mpa 4.68, one_half_alone_mpa 10.33, lost_height_mm 0.00, pull_left_n 9095.00
 garden tank, N on one bolt: ledge, 4 bolts 275.76, front rail, 2 bolts 194.44, front rail with the tie gone, parked 420.00, tie, 2 bolts 300.00, strap, 6 bolts 72.99
 hole, heater's drain: skin_share 0.53, foam_share_bare 0.83, stiffness_against_foam 103.89
+hole, heater's second way: skin_share 0.46, foam_share_bare 0.42, stiffness_against_foam 122.18
+hole, front tank's vents, one slot 92 x 42: skin_share 0.61, foam_share_bare 0.69, stiffness_against_foam 88.20
 hole, overflow up: skin_share 0.56, foam_share_bare 0.66, stiffness_against_foam 122.18
 hole, overflow down: skin_share 0.84, foam_share_bare 0.51, stiffness_against_foam 122.18
 hole, rooms unit's drain: skin_share 0.59, foam_share_bare 0.41, stiffness_against_foam 144.36

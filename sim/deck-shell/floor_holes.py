@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""What floor and roof carry round plumbing's new holes, floor plan 5 on frame 1, all road and storm cases, glue whole and gone: the heater's drain at 65/1,690 and the rear dirty tank's overflow, up at 4,330/500, down at 4,330/180; the rooms unit's own drain at 4,440/110; the frost drains' at 4,560/110; the rear tank's vent through the roof at 4,376/104. Skin stress within 200 mm of each and core shear in the four cells of 100 mm round each, without the hole. SIMULATED. House axes, mm.
+"""What floor and roof carry round plumbing's new holes, floor plan 5 on frame 1, all road and storm cases, glue whole and gone: the heater's drain at 67/1,690, its second way at 440/1,667, the front dirty tank's vents beside 565/1,590 and the rear dirty tank's overflow, up at 4,330/500, down at 4,330/180; the rooms unit's own drain at 4,440/110; the frost drains' at 4,560/110; the rear tank's vent through the roof at 4,376/104. Skin stress within 200 mm of each and core shear in the four cells of 100 mm round each, without the hole. SIMULATED. House axes, mm.
 Run: python sim/deck-shell/floor_holes.py [gone] [18000 or 11000]          2 to 4 minutes"""
 import sys
 import numpy as np
 import shell_house as H
 
-HOLES = {"heater's drain": ("floor", 65, 1690), "overflow up": ("floor", 4330, 500), "overflow down": ("floor", 4330, 180), "rooms unit's drain": ("floor", 4440, 110), "frost drains": ("floor", 4560, 110), "tank's vent": ("roof", 4376, 104)}
+HOLES = {"heater's drain": ("floor", 67, 1690), "front tank's vents": ("floor", 565, 1590), "heater's second way": ("floor", 440, 1667), "overflow up": ("floor", 4330, 500), "overflow down": ("floor", 4330, 180), "rooms unit's drain": ("floor", 4440, 110), "frost drains": ("floor", 4560, 110), "tank's vent": ("roof", 4376, 104)}
 
 if __name__ == "__main__":
     gone = "gone" in sys.argv; H.use("short"); H.use("plan5"); H.use("frame1"); H.C["skin"]["E"] = float(next((a for a in sys.argv[1:] if a.isdigit()), 18000)); dx = H.openings()["power bay"][2] - 3046; best = {}
