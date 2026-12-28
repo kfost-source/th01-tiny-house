@@ -113,18 +113,18 @@
  },
  "tank_minutes": 1.8,
  "steps": {
-  "hands_done_min": 8.8,
-  "last_section_empty_min": 6.8,
-  "hands_only_min": 8.8,
+  "hands_done_min": 7.9,
+  "last_section_empty_min": 6.7,
+  "hands_only_min": 7.8,
   "each": {
    "tank": 3.0,
    "suction": 1.4,
    "pump": 1.8,
    "cold": 1.6,
-   "heater": 6.2,
-   "coil": 2.1,
-   "hot": 3.3,
-   "garden tank": 6.8
+   "heater": 6.0,
+   "coil": 1.9,
+   "hot": 3.1,
+   "garden tank": 6.7
   }
  },
  "tank_minutes_frost_valve": 41,

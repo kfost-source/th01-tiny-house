@@ -114,7 +114,7 @@
   "D4": 0.62,
   "D3": 0.15,
   "D9": 0.04,
-  "D7": 0.52,
+  "D7": 0.33,
   "three vents, two and two joined at the ceiling, two through the roof": 1.12,
   "six dry traps": 1.2,
   "capped funnel": 0.2,
@@ -123,7 +123,7 @@
   "fittings": 0.8,
   "caps and hose ends": 0.5
  },
- "drains_kg": 6.3,
+ "drains_kg": 6.1,
  "drains_kg_before": 11,
  "first_drawing_pipe_kg": 7.3,
  "tanks_kg": {
@@ -133,5 +133,5 @@
   "rear_before": 8.4,
   "second_dump_valve": 0.8
  },
- "net_kg": 18.8
+ "net_kg": 18.6
 }

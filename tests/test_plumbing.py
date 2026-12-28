@@ -101,7 +101,7 @@ def test_peroxide_dose():
     import disinfect as X; r = X.main(); assert r["peroxide_3_percent_l"] * 30 / D["water_tanks"]["drinking"]["litres"] == pytest.approx(.3, abs=.002) and r["left_mg_l"]["with_one_rinse_of_20_l"] < .5 and X.STRENGTH <= 30      # never more than 3%
     t = (C.HERE.parent.parent / "reports/gate-2/water-after-a-move.md").read_text(encoding="utf-8"); assert f"About {r['hands_min']['day_1']} minutes of work on the first day and {r['hands_min']['day_2']} on the second" in t
 def test_quick_drain():
-    import drain_time as X; r = X.main(); w = r["linked handles, heater drain 8 mm"]; assert w == [6.9, 10.4, 13.9] and r["linked handles, heater drain 6 mm"][1] > 10      # the report's numbers
+    import drain_time as X; r = X.main(); w = r["linked handles, heater drain 8 mm"]; assert w == [6.6, 8.5, 11.2] and r["linked handles, heater drain 6 mm"][1] > 10      # the report's numbers
     assert X.job(2, 6, False, 1) > sum(s[2] for s in X.STEPS) + X.LOOK      # the look waits for the slowest outlet
 def test_tanks_run_dry():
     import run_dry as X; r = X.main(); assert max(v["1 deg"] for v in r["stays_l"].values()) < 2 and max(v["2 deg"] for v in r["stays_l"].values()) < 5      # the departure check trusts "empty" under 5 L
@@ -170,7 +170,13 @@ def test_roof_vent_keeps_its_distance_and_misses_one_hatch():
     assert all(near(b) > 0 for n, b in T.FEED.items()) and near(T.PAN) > 0 and near(T.TANK["box"]) > 0
 def test_heater_drains_over_the_frames_hole():
     h, f = D["heater_outlet"], yaml.safe_load((ROOT / "chassis/frame-v1.yaml").read_text(encoding="utf-8"))["floor_holes"]["heater_drain"]; x, y, z = h["pipe"][-1]; assert [x, y] == f["house_at"] == D["floor_drains"]["heater: DV-103, 107"]["at"] and h["outside_mm"] < f["hole"] and z + 845 <= 440
-    a = h["funnel"]; assert all(a[0] < v[0] < a[1] and a[2] < v[1] < a[3] and v[2] > a[5] and v[2] == D["nodes"][n]["z"] * 1000 for n, v in h["valves"].items()) and h["hose_end"] == D["collected_outlet"]["hose_end"]
+    a, w = h["sump"]["box"], h["sump"]["weir"]; assert all(a[0] < v[0] < a[1] and w["y"] < v[1] < a[3] and v[2] - w["z"] >= 2 * D["drain"]["valve_bore_mm"] and v[2] == D["nodes"][n]["z"] * 1000 for n, v in h["valves"].items()) and h["hose_end"] == D["collected_outlet"]["hose_end"]
+def test_a_stuck_flap_floods_nothing():
+    import plumbing_points as X; r = X.stuck_flap(); h = D["heater_outlet"]; a, b, c = h["second_way"]["pipe"]; x, y, _ = h["relief_pipe"]["way"][-1]; s = h["sump"]; d7 = next(q for q in D["used"] if q["id"] == "D7"); assert r["highest_water_z_leaning_1_degree"] < r["rim_z"] and r["room_l"]["at 90%"] < r["comes_l"] < r["room_l"]["at the frost stop"] and r["grey_days_with_the_frost_stop"] >= 2.0
+    assert a[2] + 16 < s["box"][5] and a[2] - h["second_way"]["bore_mm"] / 2 < s["weir"]["z"] and b[2] - 16 >= 0 and a[2] > b[2] > c[2] and a[2] + 16 < 50 and d7["at"] == b[:2] and s["box"][0] < x < s["box"][1] and s["box"][2] < y < s["weir"]["y"] and h["relief_pipe"]["way"][-1][2] > s["weir"]["z"]
+def test_front_tank_breathes_through_the_rear_vent():
+    v = D["front_tank_vent"]; g, t, r = v["grey"], v["toilet"], D["rear_tank_vent"]["way"]; f = D["used_tanks"]["front"]["box"]; assert g[-1][:2] == r[-1][:2] and r[-2][2] < g[-1][2] < r[-1][2] and all(a[2] < b[2] for a, b in zip(g, g[1:])) and all((b[2] - a[2]) / math.dist(a[:2], b[:2]) >= .015 for a, b in zip(g[1:], g[2:])) and t[-1][:2] == g[0][:2] and t[-1][2] > 1000
+    assert all(f[0] + 30 < p[0] < f[1] - 30 and f[2] + 30 < p[1] < f[3] - 30 for p in (g[0], t[0]))
 def test_vessels_and_flap_can_be_reached():
     g, c = D["gauge_valves"], D["rear_tank_overflow"]["cap"]; assert set(g) == {n for n in D["nodes"] if n.startswith("AC-")} and c["at"] == D["rear_tank_overflow"]["way"][3][:2] and c["draw_out_to_z"] - c["z"][1] >= D["rear_tank_overflow"]["flap"]["z"][1] - D["rear_tank_overflow"]["flap"]["z"][0]
     near = min(math.dist((p[0] + t / 50 * (q[0] - p[0]), p[1] + t / 50 * (q[1] - p[1])), c["at"]) for p, q in zip(D["rear_tank_vent"]["way"], D["rear_tank_vent"]["way"][1:]) for t in range(51)); assert near - 16 - c["across"] / 2 >= 15      # the vent passes beside the flap's way out

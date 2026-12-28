@@ -1,6 +1,6 @@
 {
  "parts": 1896,
- "new": 138,
+ "new": 147,
  "meant": [
   [
    "cold 1 water bay",
@@ -223,6 +223,66 @@
    3770
   ],
   [
+   "relief drain 2",
+   "WAT-WST-2001 waste tank",
+   1608
+  ],
+  [
+   "relief pipe 1",
+   "WAT-HOT-2001 water heater",
+   83975
+  ],
+  [
+   "front vent grey 1",
+   "SHL-FLR-1001 Floor outside skin",
+   965
+  ],
+  [
+   "front vent grey 1",
+   "SHL-FLR-1002 Floor foam",
+   92488
+  ],
+  [
+   "front vent grey 1",
+   "SHL-FLR-1003 Floor firm top foam",
+   16085
+  ],
+  [
+   "front vent grey 1",
+   "SHL-FLR-1004 Floor top skin",
+   2413
+  ],
+  [
+   "front vent grey 1",
+   "INT-STR-2002 shelf over the bath",
+   193019
+  ],
+  [
+   "front vent grey 2",
+   "INT-STR-2002 shelf over the bath",
+   450448
+  ],
+  [
+   "front vent toilet 1",
+   "SHL-FLR-1001 Floor outside skin",
+   965
+  ],
+  [
+   "front vent toilet 1",
+   "SHL-FLR-1002 Floor foam",
+   92488
+  ],
+  [
+   "front vent toilet 1",
+   "SHL-FLR-1003 Floor firm top foam",
+   16085
+  ],
+  [
+   "front vent toilet 1",
+   "SHL-FLR-1004 Floor top skin",
+   2413
+  ],
+  [
    "rod of DV-103",
    "WAT-HOT-2001 water heater",
    20813
@@ -408,6 +468,21 @@
    "overflow 2",
    "tank vent 1",
    10178
+  ],
+  [
+   "tank vent 6",
+   "front vent grey 4",
+   10924
+  ],
+  [
+   "relief drain 1",
+   "heater sump",
+   92
+  ],
+  [
+   "relief pipe 1",
+   "heater sump",
+   763
   ]
  ],
  "overlaps": []
