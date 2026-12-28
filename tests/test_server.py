@@ -275,15 +275,16 @@ def test_missing_stick_does_not_spoil_a_backup(home, tmp_path, capsys):
 
 # --- the helper for updates, with stand-ins for podman and systemd that behave as told
 @pytest.mark.skipif(sys.platform != "linux" or os.geteuid() != 0 or not shutil.which("openssl"), reason="needs Linux, root and openssl")
-@pytest.mark.parametrize("new_works", [True, False])
+@pytest.mark.parametrize("new_works", [True, False, "a short rest during the trial"])
 def test_update_and_the_way_back(tmp_path, new_works):
     r = tmp_path / "r"; b = r / "bin"; b.mkdir(parents=True); (r / "opt/th01/server").mkdir(parents=True); (r / "etc/th01").mkdir(parents=True); (r / "var/lib/th01").mkdir(parents=True); (r / "srv/th01/home/ha/.storage").mkdir(parents=True); (r / "srv/th01/home/broker").mkdir(); (r / "srv/th01/home/secrets").mkdir(); (r / "srv/th01/home/secrets/broker-gateway.pw").write_text("x")
     for n in ("backup.py",): shutil.copy(S / n, r / "opt/th01/server" / n)
     (r / "etc/th01/backup.key").write_text("a long password for tests"); data = r / "srv/th01/home/ha/.storage/data"; data.write_text("old data"); tags = r / "tags"; tags.write_text("localhost/th01-ha:now old\n"); alive = r / "var/lib/th01/ha-alive"
     prog = {"podman": f"""case "$1" in pull) ;; tag) v=$(grep "^$2 " {tags} | tail -1 | cut -d' ' -f2); [ -n "$v" ] || v=new; grep -v "^$3 " {tags} > {tags}.n || true; echo "$3 $v" >> {tags}.n; mv {tags}.n {tags};; image) grep -q "^$3 " {tags};; esac""",
-        "systemctl": f"""case "$*" in "start th01-backup.service") exec {sys.executable} -B {r}/opt/th01/server/backup.py make {r}/srv/th01/home {r}/srv/th01/backup {r}/etc/th01/backup.key;; restart*th01-ha*|start*th01-ha*) v=$(grep "^localhost/th01-ha:now " {tags} | cut -d' ' -f2); if [ "$v" = old ] || [ {int(new_works)} = 1 ]; then [ "$v" = old ] || echo "new data" > {data}; (for i in 1 2 3 4 5 6; do touch {alive}; sleep 1.1; done) >/dev/null 2>&1 & else echo "spoiled" > {data}; fi;; esac""", "chown": ":"}
+        "systemctl": f"""case "$*" in "start th01-backup.service") exec {sys.executable} -B {r}/opt/th01/server/backup.py make {r}/srv/th01/home {r}/srv/th01/backup {r}/etc/th01/backup.key;; restart*th01-ha*|start*th01-ha*) v=$(grep "^localhost/th01-ha:now " {tags} | cut -d' ' -f2); if [ "$v" = old ] || [ {int(new_works is True)} = 1 ]; then [ "$v" = old ] || echo "new data" > {data}; (for i in 1 2 3 4 5 6; do touch {alive}; sleep 1.1; done) >/dev/null 2>&1 & else echo "spoiled" > {data}; if [ {int(new_works not in (True, False))} = 1 ]; then mkdir -p {r}/run/th01-bridge; touch {r}/run/th01-bridge/rest; (sleep 1; rm {r}/run/th01-bridge/rest) >/dev/null 2>&1 & fi; fi;; esac""", "chown": ":"}
     for n, t in prog.items(): (b / n).write_text("#!/bin/sh\n" + t + "\n"); (b / n).chmod(0o755)
     env = {**os.environ, "PATH": f"{b}:{os.environ['PATH']}", "TH01_ROOT": str(r), "TH01_STEP": ".1"}; helper = S / "system/th01-server"; x = subprocess.run(["sh", str(helper), "update", "2027.1.0"], capture_output=True, text=True, env=env, timeout=60); now = tags.read_text()
+    if new_works not in (True, False): assert x.returncode == 1 and "in the middle of the trial" in x.stderr and "th01-ha:now new" in now and not (r / "run/th01-bridge/rest").exists(), x.stderr; return      # the rest stopped it, so the trial says nothing about the new program
     if new_works:
         assert x.returncode == 0 and "runs" in x.stdout and data.read_text() == "new data\n" and "th01-ha:now new" in now, x.stderr
         x = subprocess.run(["sh", str(helper), "back"], capture_output=True, text=True, env=env, timeout=60); assert x.returncode == 0, x.stderr
