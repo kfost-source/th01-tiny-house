@@ -1,0 +1,159 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""The control program's eighth round: the water lock's four wires, the rinse after a scald trip, the garden's feed tank, two short blackouts, the rooms unit's funnel beside a live frame. All results SIMULATED."""
+import pytest
+from test_controls_ready import H, L, C, press, says, words
+
+def day(**k): h = H.House(**{**dict(hour=12.0, t_out=15, soc=1.0), **k}); h.run(120, 2); return h
+def push(h, k, s=4): h.btn[k] = True; h.run(s, 2); h.btn.pop(k)
+def draw(h, s=60, z="kitchen"): h.tap[z] = True; h.run(s, 2); h.tap[z] = False
+
+
+# 1. lines 494 to 497
+def test_a_healthy_draw_raises_nothing_and_opens_and_shuts_the_house_valve():
+    h = day(); h.tap["kitchen"] = True; h.run(60, 2); assert h.house_valve and h.hot_open and h.flow["kitchen"] > 0
+    h.tap["kitchen"] = False; h.run(300, 2); assert not h.house_stood and not h.hot_open and not says(h, "house valve") and not says(h, "hot water flow") and h.out["WTR"]["taps"], words(h)
+
+
+@pytest.mark.parametrize("fault", ({"house_valve": "stuck open"}, {"wire_921": "broken"}))
+def test_a_house_valve_that_left_shut_at_rest_stops_pump_and_main_valve(fault):
+    h = day(); draw(h); h.faults = fault; h.run(150, 2); w = h.out["WTR"]
+    assert says(h, "use the canister") and not (w["taps"] or w["main_valve"] or w["pump"]) and h.valve == 0, words(h)
+    assert h.uv_on and not says(h, "light sensor of the water lamp") and not says(h, "run each tap for a minute"), "the lamp burns by wire, and its sensor is right"
+    h.tap["kitchen"] = True; h.run(60, 2); assert h.flow["kitchen"] == 0; h.tap["kitchen"] = False
+    push(h, "water"); h.run(60, 2); assert says(h, "use the canister"), "a press while it still stands open changes nothing"
+    h.faults = {}; h.run(100, 2); assert says(h, "use the canister"); push(h, "water"); h.run(60, 2); assert not says(h, "use the canister") and h.out["WTR"]["taps"], words(h)
+
+
+@pytest.mark.parametrize("dark", ({"uv_lamp": "dead"}, {"psu_a": "dead"}))
+def test_an_open_house_valve_beside_a_dark_lamp_asks_for_the_reset_and_a_minute_at_each_tap(dark):
+    h = day(); h.faults = {"house_valve": "stuck open", **dark}; h.run(120, 2)
+    assert says(h, "No tap until the water reset, then run each tap for a minute") and not h.out["WTR"]["main_valve"] and h.valve == 0, words(h)
+    h.faults = {"house_valve": "stuck open"}; h.run(1900, 5); assert says(h, "run each tap for a minute"), "what has passed stays said"
+
+
+def test_a_leak_stops_the_water_over_taps_too():
+    """The wiring's main valve has one contact of the program, TAPS (line 905)."""
+    h = day(); h.leak["kitchen"] = 1.0; h.run(120, 2); assert not h.out["WTR"]["taps"] and not h.house_valve and h.valve == 0
+
+
+def test_hot_water_that_may_flow_at_rest_switches_the_heater_off():
+    h = day(); assert h.out["PWR"]["hot_water"]; h.faults = {"relay_khw": "stuck in"}; h.run(60, 2)
+    assert says(h, "hot water is off") and not h.out["PWR"]["hot_water"] and h.out["WTR"]["taps"], words(h)
+    h.faults = {}; h.run(4, 2); push(h, "water"); h.run(20, 2); assert h.out["PWR"]["hot_water"]
+
+
+def test_cold_water_behind_a_shut_valve_while_water_flows_shuts_the_taps():
+    c = L.Water(); s = dict(day().sense(), house_shut=True, cold_there=True, water_wanted=True); say = []
+    for t in range(0, 119): say = []; assert c.hot_lock(*(lambda: (c.nvm.update(gap=1.0), (float(t), s, True, True, 4.0, False, say))[1])())
+    c.nvm["gap"] = 1.0; assert not c.hot_lock(120.0, s, True, True, 4.0, False, say) and "use the canister" in say[-1]
+
+
+def test_a_filling_relay_that_sticks_is_said_after_five_minutes():
+    h = day(); h.btn["fill"] = True; h.run(280, 2); assert not says(h, "relay for filling"); h.btn.pop("fill"); h.faults = {"relay_kfl": "stuck in"}; h.run(330, 2)
+    assert says(h, "nothing guards the drinking pump"), words(h); h.faults["lvl_fresh"] = None; h.run(20, 2); assert not h.out["WTR"]["pump"], "nobody knows the level: the pump rests"
+
+
+@pytest.mark.parametrize("k", ("house_shut", "hot_open", "cold_there", "filling"))
+def test_a_broken_wire_of_the_lock_is_named_and_leaves_the_water_on(k):
+    h = day(); h.faults = {k: None}; h.run(120, 2); assert says(h, "water lock's wire") and h.out["WTR"]["taps"], words(h)
+
+
+# 2. rinse
+def rinse(h):
+    h.dv107 = h.byp_open = True; push(h, "rinse1"); h.run(60, 2); h.byp_open = False; h.run(20, 2); return h
+
+
+def test_the_whole_rinse_goes_through_and_no_leak_is_called():
+    h = rinse(day()); assert h.kr2 and not h.trip_ready and not says(h, "leak"), words(h)
+    h.dv107 = False; h.btn["rinse2"] = True; h.run(16, 2); assert not h.trip_ready; h.run(20, 2); assert h.out["WTR"]["rinse_b"]; h.btn.pop("rinse2"); h.run(4, 2); assert h.trip_ready
+    h.run(700, 5); assert not h.kr2 and not h.out["WTR"]["rinse_a"] and not h.out["WTR"]["rinse_b"] and not says(h, "leak") and h.out["WTR"]["taps"], words(h)
+
+
+def test_less_than_two_litres_or_less_than_ten_seconds_leave_the_first_half_open():
+    h = day(); h.dv107 = h.byp_open = True; push(h, "rinse1"); h.run(14, 2); h.byp_open = False; h.run(60, 2); assert not h.kr2
+    h.byp_open = True; h.run(60, 2); h.byp_open = False; h.run(8, 2); assert not h.kr2; h.run(12, 2); assert h.kr2
+
+
+def test_a_probe_that_rises_starts_the_count_anew():
+    h = day(); h.dv107 = h.byp_open = True; push(h, "rinse1"); h.run(60, 2); h.byp_open = False; h.probe_hot = True; h.run(4, 2); h.probe_hot = False; h.run(60, 2); assert not h.kr2
+    h.byp_open = True; h.run(60, 2); h.byp_open = False; h.run(20, 2); assert h.kr2
+
+
+@pytest.mark.parametrize("fault", ({"WTR": "unplugged"}, {"bypass_shut": None}, {"probes_cool": None}, {"flow_main": None}, {"rinsing": None}, {"flow_main": 0.0}))
+def test_every_doubt_leaves_hot_water_off(fault): h = day(); h.faults = fault; rinse(h); assert not h.kr2
+
+
+def test_a_rinse_relay_that_sticks_blinds_no_look_for_leaks():
+    h = day(); h.faults = {"relay_kr1": "stuck in"}; h.run(720, 5); assert says(h, "a rinse lasts longer"), words(h); h.leak["toilet"] = 1.0; h.run(120, 2); assert h.valve == 0 and says(h, "leak")
+
+
+# 3. the garden's feed tank
+def test_a_delivery_begins_at_24_litres_and_ends_although_the_tank_falls():
+    h = day(); h.feed_l = 23.5; h.faults = {"top_up": "stuck shut"}; h.deliver = True; h.run(300, 5); assert not h.feeds and not h.out["GDN"]["feed_permit"]
+    h.faults = {}; h.run(60, 5); assert h.feeds; h.run(1200, 5); assert not h.deliver and h.feed_l > 24 and not says(h, "topped up twice") and not says(h, "leak"), (h.feed_l, words(h))
+
+
+def test_a_tank_that_stays_low_is_said():
+    h = day(); h.feed_l = 10.0; h.faults = {"top_up": "stuck shut"}; h.run(3000, 10); assert not says(h, "stays under 24 L"); h.run(900, 10); assert says(h, "stays under 24 L")
+
+
+def test_a_split_feed_tank_is_called_at_the_second_top_up():
+    h = day(); h.feed_leak = .1; out = []; h.run(900, 5, lambda x: out.append(bool(says(x, "topped up twice")))); assert not any(out); h.run(1500, 5); assert says(h, "topped up twice"), (h.feed_l, h.nvm["GDN"].get("top_ups"), words(h))
+
+
+def test_deliveries_day_after_day_raise_no_call():
+    h = H.House(hour=9.0, t_out=15, soc=1.0); h.run(10, 2); out = []
+    for _ in range(4): h.deliver = True; h.run(5400, 10, lambda x: out.append(bool(says(x, "topped up", "stays under 24", "feed pump")))); assert not h.deliver and h.feed_l >= 24
+    assert not any(out), words(h)
+
+
+def test_a_feed_pump_that_runs_by_itself_is_said():
+    h = day(hour=22.0); h.faults = {"feed_pump": "stuck on"}; h.spill = 0; h.leak["bath"] = 1.0; h.run(300, 5); assert says(h, "feed pump runs although"), words(h)
+
+
+# 4. two short blackouts within ten minutes
+def blackout(h, s): h.on = {"a": False, "b": False}; h.run(s, 1); h.on = {"a": True, "b": True}
+@pytest.mark.parametrize("second", (3, 8, 28, 45))
+def test_a_second_short_blackout_starts_pump_and_heater_one_after_the_other(second):
+    h = day(); draw(h); blackout(h, 60); h.run(240, 1); blackout(h, second); at = {}
+    t0 = h.now
+    for _ in range(150):
+        h.step(1)
+        for k, on in (("pump", h.out["WTR"].get("pump")), ("heater", h.out["PWR"].get("hot_water"))):
+            if on: at.setdefault(k, h.now - t0)
+    assert 20 <= at["pump"] <= 35 and at["heater"] - at["pump"] >= 20, at
+
+
+@pytest.mark.parametrize("up, away", ((22, 35), (24, 31), (15, 3), (15, 11)))
+def test_a_controller_that_starts_again_and_again_gets_water_to_the_taps(up, away):
+    h = day(); h.faults = {"WTR": ("reboots", up, away)}; on = []
+    for _ in range(900): h.step(1); on.append(bool(h.out["WTR"].get("pump")))
+    assert "WTR" in h.off or sum(on[300:]) > 100
+
+
+# 5. faults that went unnoticed
+@pytest.mark.parametrize("fault", (None, "stuck", 0.0))
+def test_a_gust_forecast_that_is_broken_stuck_or_zero_is_said_by_day(fault):
+    h = day(); h.faults = {"forecast_gust": fault}; h.run(1500, 5); assert says(h, "no believable gust"), words(h); h.faults = {}; h.run(20, 5); assert not says(h, "no believable gust")
+
+
+def test_a_tank_that_reads_full_from_one_moment_to_the_next_is_said():
+    h = day(); h.faults = {"lvl_fresh": 1.0}; h.run(60, 5); assert says(h, "reads full from one moment"), words(h); h.faults = {}; h.run(20, 5); assert not says(h, "reads full from one moment")
+
+
+def test_a_hose_fills_the_tank_without_that_word():
+    h = H.House(hour=12, t_out=15, soc=1.0); h.level["fresh"] = .7; h.shore_water = True; h.run(10, 5); out = []; h.run(2 * 3600, 10, lambda x: out.append(bool(says(x, "reads full")))); assert h.level["fresh"] > .9 and not any(out)
+
+
+# 6. the rooms unit's funnel
+def funnel(live=False, on=True, **k):
+    h = H.House(hour=12, t_out=8, soc=1.0); h.drain_full["rooms"] = True; [setattr(h, a, b) for a, b in k.items()]; h.frame_v = 60.0 if live else 0.0; h.run(400, 2); return h
+
+
+def test_beside_a_live_frame_the_funnel_is_cleared_from_inside_only_once_the_electrician_has_agreed(monkeypatch):
+    h = funnel(live=True); assert says(h, "THE FRAME IS LIVE") and not says(h, "tube and syringe") and says(h, "funnel of the rooms unit is full"), words(h)
+    assert L.CFG["drains"]["funnel_inside"] is False
+    monkeypatch.setitem(L.CFG["drains"], "funnel_inside", True); h = funnel(live=True); assert says(h, "clear it from inside, at the water bay, with tube and syringe"), words(h)
+    h = funnel(); assert says(h, "empty it today") and not says(h, "syringe"), "nothing else stands: the everyday text"
+    for k in (dict(smoke=True), dict(batt_gas=True), dict(wind=20.0)): h = funnel(live=True, **k); assert not says(h, "syringe"), (k, words(h))
+    h = funnel(live=True); h.drain_full = {"rooms": False, "garden": True}; h.run(4000, 5); assert not says(h, "syringe") and says(h, "rear dirty tank is full"), words(h)

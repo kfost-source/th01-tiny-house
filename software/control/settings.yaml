@@ -10,6 +10,15 @@ stale_s: 10              # a bus value older than this is treated as missing
 leak:
   uv_wait_s: 10          # water wanted and no light for this long: the lamp has failed (line 483). ASSUMED
   uv_after_s: 10         # light this long after water was wanted: the sensor or the lamp's relay lies. ASSUMED
+  level_top: 0.98        # the hose stops at fill_to, so a tank over this that rose by level_jump within a minute is a wrong sensor. ASSUMED
+  level_jump: 0.10
+  house_s: 20            # house valve open, or hot water let through, this long while it belongs shut (lines 494, 495). ASSUMED
+  cold_s: 120            # "cold water is there" behind a shut house valve while water flows (line 496). ASSUMED
+  filling_s: 300         # filling lasts four minutes by its own timer (lines 497, 927)
+  rinse_s: 660           # filling and rinse hold ten minutes by their timer (line 924); after this the relay is stuck
+  rinse_a_l: 2.0         # first half of the rinse, lines 925 and 926
+  rinse_wait_s: 10
+  rinse_b_l: 1.5
   wanted_s: 900          # water wanted this long while next to nothing flows (line 480, wiring's page)
   supply_s: 60           # a 24 V supply gone for this long (lines 478, 479). ASSUMED
   fill_from: 0.78        # city water fills the drinking tank from here
@@ -197,6 +206,8 @@ climate:
   garden_trial_s: 14400  # unless it has run within this time. ASSUMED
   coil_s: 1200           # the garden unit runs to dry or cool for this long and its coil is still warm. ASSUMED
   seen_jam_s: 300        # the "seen" button held or its wire silent for this long. ASSUMED
+  no_gust_s: 300         # the server tells the temperature and no gust for this long. ASSUMED
+  gust_pulse_s: 900      # the server's gust counts only with a fresh pulse, as the wind meter does. ASSUMED
   no_word_s: 1200        # home and no word about wind or cold for this long: said also by day. The server starts within 4 minutes in the simulated house. ASSUMED
   garden_warms_k: 0.5    # it grew this much warmer while the rooms unit rests: the garden unit heats, whatever its contact says. ASSUMED
   garden_soon_s: 3600    # and this soon when the room grew warmer meanwhile. ASSUMED
@@ -230,6 +241,7 @@ climate:
     night_s: 1440        # at most this much drying in an hour outside air_hours (reports/gate-3/drying-duct.md)
     lamps_low_s: 600     # one climate unit out for this long: garden lamps at their winter step until it is repaired. ASSUMED
 drains:                  # DEC-067: a full drain takes a climate unit's power over 10 C outdoors, by wire. Under that the program lets it heat only
+  funnel_inside: false   # true only once an electrician has agreed that a person may clear the rooms unit's funnel from inside beside a live frame (climate-draft12.md, section 5). Until then this errand waits, as every other
   cold_c: 10             # both outdoor thermostats close under this
   open_c: 13             # and are open again by this at the latest. ASSUMED
   off_k: 3               # a thermostat this far beside the program's own outdoor sensor is wrong. ASSUMED
@@ -259,6 +271,11 @@ garden:
   loop_low: 0.5          # loops under this share and no water delivered for unfed_s of open permit: alarm, whatever the machine says. ASSUMED
   unfed_s: 21600
   doser_hours: [8, 20]   # the dosing machine is loud (55 dBA target), so it takes no water at night. Interface study, M-24
+  feed_ran_s: 60         # the feed pump ran this long: a delivery, and no top-up counts any more. ASSUMED
+  top_end_s: 60          # no flow for this long ends a top-up. ASSUMED
+  top_least_l: 0.5       # less is a meter's noise. ASSUMED
+  top_ups: 2             # so many without a delivery: call. Garden, garden-draft12.md
+  feed_low_s: 3600       # under 24 L this long although water is there. ASSUMED; a full top-up takes 5 minutes
   can_l: 16              # the dosing machine drains into a can of its own, DEC-057, never into the dirty tank. Floats at can_stop_l (feed pump off) and can_cut_l (hose valve shut, the machine's 24 V off until a person resets it)
   can_stop_l: 9
   can_cut_l: 13

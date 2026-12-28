@@ -120,7 +120,7 @@ def test_one_draw_ends_after_25_litres_or_5_minutes_and_comes_back_when_the_tap_
     h = H.House().run(30); h.tap["bath"] = True; h.run(260); assert h.flow["bath"] > 0 and h.out["WTR"]["draw_soon"]; h.run(80); assert h.flow["bath"] == 0 and h.act["water"]
     assert h.flow["bath"] == 0 and h.bus.d["leak"][0] == ""; h.run(300); h.tap["bath"] = False; h.run(5); h.tap["bath"] = True; h.run(5); assert h.flow["bath"] > 0, "shut the tap and open it again: water is back"
     h = H.House().run(30); h.tap["bath"] = True; h.faults = {"WTR": {"out": R.ON["WTR"]}}; h.run(420); assert not h.act["water"], "a lying water controller: the panel ends it"
-    s = H.House().sense(); w = L.Water(); b = L.Bus(); go = lambda t, f: (b.put(t, {"mode": "HOME"}), w.step(t, {**s, "flow_kitchen": f, "flow_main": f, "tap_kitchen": f > 0}, b)[0]["zone_kitchen"])[1]
+    s = H.House().sense(); w = L.Water(); b = L.Bus(); go = lambda t, f: (b.put(t, {"mode": "HOME"}), w.step(t, {**s, "flow_kitchen": f, "flow_main": f, "tap_kitchen": f > 0, "house_shut": False, "water_wanted": True, "uv_ok": True}, b)[0]["zone_kitchen"])[1]
     assert all(go(t, 6.0) for t in range(245)) and not go(255, 6.0)
 
 
@@ -521,11 +521,12 @@ def test_every_rule_can_fire():
     h = H.House(hour=12); h.storm_due = True; go(h, 120)
     h = H.House(hour=12, t_out=5, soc=1.0); h.drain_full["garden"] = True; h.faults = {"CLM": {"out": R.ON["CLM"]}}; go(h, 700)
     h = H.House(hour=12, t_out=5, soc=1.0); h.faults = {"CLM": {"out": R.ON["CLM"]}, "leaf_1": "stuck shut", "leaf_wire": "bridged"}; go(h, 120)
-    h = H.House(hour=12); h.faults = {"uv_lamp": "dead", "uv_sensor": "stuck on", "WTR": "unplugged"}; h.tap["kitchen"] = True; go(h, 300)
+    h = H.House(hour=12); h.faults = {"uv_lamp": "dead", "uv_sensor": "stuck on", "WTR": {"out": R.ON["WTR"]}}; h.tap["kitchen"] = True; go(h, 300)
     h = H.House(hour=12); h.shore_water = True; h.level["fresh"] = .05; go(h, 5)
     quiet = {"CLM": {"say": {"clm_alarm": []}, "out": {"danger": False, "tell_out": False}}, "WTR": {"say": {"wtr_alarm": []}, "out": {"danger": False}}, "PNL": {"say": {"alarms": []}, "out": {"danger": False, "buzzer": False, "tell_out": False, "warn_out": False}}}
     h = H.House(hour=20, t_out=-12, soc=1.0, sun_w=lambda now: 1500.0); h.obey = False; h.shore = True; h.t_dirty["waste"] = .5; h.faults = {**quiet, "cable_low": "dead", "cable_up": "dead", "mat_a": "dead", "mat_b": "dead"}; go(h, 14 * 3600, 30)
     h = H.House(); h.faults = {"PNL": {"say": {"alarms": ["THE FRAME IS LIVE: stay inside", "look at the rear steps and grit them"]}}}; go(h, 30)
+    h = H.House(hour=12); h.feed_leak = .5; h.faults = {**quiet, "GDN": {"say": {"gdn_alarm": []}}}; go(h, 3600, 5)
     assert seen == set(H.House.RULES), set(H.House.RULES) - seen
 
 
