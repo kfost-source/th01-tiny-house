@@ -7,3 +7,10 @@ one pull of 7.0 kN, 100 mm from the edge: share of what is allowed: plate 0.05 a
 two pulls of 7.0 kN, 165 apart: share of what is allowed: plate 0.05 at x 757 y 800 z 132; foam 0.87 at x 887 y 800 z 124; top 0.29 at x 887 y 800 z 138; bot 0.14 at x 800 y 800 z 1
 two pulls of 7.0 kN, 250 apart: share of what is allowed: plate 0.04 at x 713 y 800 z 132; foam 0.77 at x 930 y 800 z 124; top 0.26 at x 930 y 800 z 138; bot 0.13 at x 800 y 800 z 1
 Mesh of 45 mm. The check in the first line should read 1.00 and gives 0.82, so foam shares close to a pull count 1.22 times: 0.72 at the plates with all pulls at once (0.59 read there, z over 90), 0.94 for two pulls of 7.0 kN 250 mm apart, 1.06 at 165 apart, 0.84 for one 100 mm from the edge. The 0.96 at z 18 is the shear beside the rail that carries the floor, all pulls at full value at once.
+
+DEC-083, 2026-12-28:
+plate 3 of 4 mm, no drain, overflow's two holes: share of what is allowed: plate 0.05 at x 4168 y 679 z 134; foam 0.53 at x 4168 y 679 z 128; top 0.13 at x 4168 y 679 z 138; bot 0.05 at x 4168 y 707 z 1
+over the garden window, rack 1.4 kN: share of what is allowed: plate 0.03 at x 3133 y 2332 z 134; foam 1.47 at x 3102 y 2302 z 134; top 0.14 at x 3151 y 2332 z 137; bot 0.03 at x 3102 y 2302 z 1
+over the garden window, rack 1.4 kN, firm foam: share of what is allowed: plate 0.03 at x 3133 y 2332 z 134; foam 0.11 at x 3151 y 2290 z 134; top 0.10 at x 3133 y 2432 z 137; bot 0.03 at x 3102 y 2432 z 1; firm 0.55 at x 3151 y 2332 z 127
+over the garden window, rack 2.3 kN, firm foam: share of what is allowed: plate 0.04 at x 3133 y 2332 z 134; foam 0.18 at x 3151 y 2290 z 134; top 0.15 at x 3151 y 2432 z 137; bot 0.04 at x 3133 y 2432 z 1; firm 0.90 at x 3151 y 2332 z 127
+over the garden window, bag's trial, all on one bolt, 1.24 kN, firm foam: share of what is allowed: plate 0.03 at x 2990 y 2350 z 134; foam 0.03 at x 3102 y 2290 z 18; top 0.07 at x 2990 y 2350 z 137; bot 0.02 at x 2990 y 2432 z 1; firm 0.47 at x 3010 y 2350 z 127

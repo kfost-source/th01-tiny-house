@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Runs on the home server between the gateway's serial cable and the message broker. Tells the screens what the controllers report, and carries one of three
-words back. Nothing in the house waits for this program. It keeps the messages for people who are out until the internet is there, and sends the sign of life.
+words and the forecast back. Nothing in the house waits for this program. It keeps the messages for people who are out until the internet is there, and sends the sign of life.
     python3 bridge.py /etc/th01/bridge.yaml"""
 import json, os, re, socket, sys, threading, time, urllib.request
 from pathlib import Path
@@ -12,6 +12,8 @@ SIG = yaml.safe_load((HERE / "signals.yaml").read_text(encoding="utf-8"))
 WORDS = ("HOME", "SAVER", "WINTER")
 AGAIN_S, BLIND_S, OLD_S, AWAY_S = 15, 30, 40, 300                      # everything is told again this often; the screens call a value unknown after OLD_S without it
 topic = lambda name: f"th01/{next(d[name]['area'] for d in SIG.values() if name in d)}/{name}"
+TOLD_H = 14
+REST_S, SAY_S, FLAG_S = 10, 90, 10      # the word "server_rests" must stand this long; the message to the phones gets this long at most; then the file `rest` is renewed this often. th01-server sees it within 10 s and stops Home Assistant, 90 s at most: 200 of the 300 s that the controllers leave (server_warn_s)
 SLOW = {topic(n) for n in SIG["number"]}                   # readings only every AGAIN_S, or two months of history would fill the disk; alarms, words and yes or no at once
 
 
@@ -54,9 +56,13 @@ def awake():
 
 class Bridge:
     """All the thinking, without cable, broker or clock. `publish(topic, text)` and `write(bytes)` are given from outside."""
-    def __init__(self, publish, write, box=None, folder=None, up=awake):
+    def __init__(self, publish, write, box=None, folder=None, up=awake, run=None):
         self.last_mode = self.up_heard = None; self.up, self.said, self.gusts, self.limits = up, W.Said(), {}, limits.load()      # `up` only counts upwards: no wrong or set clock makes an old answer young
-        self.publish, self.write, self.box, self.dir = publish, write, M.Outbox(box), folder; self.last_put = {}; self.v = {}; self.heard = None; self.told = {}; self.last_all = -1e9; self.lines = link.Lines(link.FROM_HOUSE); self.blind = self.started = None; self.backup_days = None; self.sent = {}; self.alive = None; self.full = False; self.prev = -1e9
+        self.publish, self.write, self.box, self.dir = publish, write, M.Outbox(box), folder; self.last_put = {}; self.v = {}; self.heard = None; self.told = {}; self.last_all = -1e9; self.lines = link.Lines(link.FROM_HOUSE); self.blind = self.started = None; self.backup_days = None; self.sent = {}; self.alive = None; self.full = False; self.prev = -1e9; self.hour = self.rest_u = self.flag_u = self.told_rest = None; self.box.box = [m for m in self.box.box if m["key"] != "rest"]; self.sign = Path(run or folder) / "rest" if run or folder else None
+        try: young = self.sign is not None and abs(time.time() - self.sign.stat().st_mtime) < 60
+        except OSError: young = False
+        if young: self.rest_u = self.told_rest = self.up() - REST_S - SAY_S      # only this program has started again in the middle of a rest: the phones know, Home Assistant is down, and stays so while the word stands
+        else: self.wake()
     def save(self, name, obj):
         """Whole or not at all, also when the plug is pulled."""
         if not self.dir: return
@@ -65,6 +71,34 @@ class Bridge:
             with open(t, "w", encoding="utf-8") as h: json.dump(obj, h); h.flush(); os.fsync(h.fileno())
             os.replace(t, f); self.full = False
         except OSError: self.full = True                                    # a full disk must not stop the screens
+    def wake(self):
+        """Takes the sign away, so that Home Assistant starts again."""
+        self.rest_u = self.flag_u = None
+        try: self.sign and self.sign.unlink(missing_ok=True)
+        except OSError: pass                                                 # it grows old by itself
+    def rest(self, now, blind):
+        """The controllers cut the server's power a few minutes after they say `server_rests`. Until then the history has to be closed and on the disk. This program and the computer stay up and listen: when the word goes away first, all comes back by itself.
+        Which alarm ends the rest is decided there alone: staying up against the word would only mean a cut in the middle of writing."""
+        u = self.up(); v = self.v
+        if blind or v.get("server_rests") is not True:
+            if self.rest_u is not None: self.box.box = [m for m in self.box.box if m["key"] != "rest"]; self.save("outbox.json", self.box.box); self.wake()
+            return
+        if self.rest_u is None: self.rest_u = u
+        since = u - self.rest_u
+        if since < REST_S: return
+        if self.flag_u is None and since < REST_S + SAY_S:
+            if self.told_rest != self.rest_u: self.told_rest = self.rest_u; self.last_put.pop("rest", None); self.put(now, "rest")
+            if self.box.box: return                                          # everything that waits goes out first
+        if self.flag_u is None or u - self.flag_u >= FLAG_S:
+            self.flag_u = u
+            try: self.sign and self.sign.write_text(f"{now:.0f}")
+            except OSError: self.flag_u = None
+    def forecast(self):
+        """What is known about tonight, for the controllers, the worst of all sources; None: untold. Only with a number that a person has typed: a weather service alone can make it worse, never good.
+        The pages want a new answer after 8 hours, before anybody goes to bed. Here it counts until 9 in the morning, TOLD_H at most, or the panel would wake sleepers at 4 because of a missing forecast."""
+        u = self.up(); g = lambda k: self.said.d[k][0] if k in self.said.d and 0 <= self.said.age(u, k) <= TOLD_H else None; most = lambda f, *x: None if x[0] is None else round(f(y for y in x if y is not None), 2)
+        roof = [x for k, x in self.gusts.items() if k > u // 60 - 60]; out = self.v.get("t_out"); gust = most(max, g("s_gust"), g("n_gust"), *roof)      # a forecast that the house itself has proved wrong goes out as what the house has measured
+        return {"forecast_low": most(min, g("s_low"), g("n_low"), out), "forecast_high": most(max, g("s_high"), out), "forecast_gust": None if gust is None else round(gust * .44704, 2)}
     def clock(self, now):
         """The clock was set back: old times count from now, or everything would wait until the clock has caught up."""
         if now < self.prev - 1:
@@ -108,7 +142,8 @@ class Bridge:
         try: do = T.todo(self.v, None if self.heard is None and silent <= BLIND_S else silent, self.backup_days, hour, own=own, straps=self.said.get(self.up(), "s_straps") is True)
         except Exception as e: do = [{"level": T.SOON, "title": f"This list has a fault ({type(e).__name__})", "do": "Read the panel by the door.", "card": ""}]
         out["th01/house/todo"] = json.dumps({"level": max([x["level"] for x in do], default=0), "count": len(do), "list": do}); out["th01/house/hears"] = "OFF" if blind else "ON"
-        u = self.up()
+        if self.hour is not None and self.hour < W.MORNING <= hour: self.said.drop(*W.OVER)      # last night's forecast is over
+        self.hour = hour; u = self.up()
         seen = [g for k, g in self.gusts.items() if k > u // 60 - 60]
         for page, x in W.both(self.v, self.said, u, self.limits, seen and (max(seen), len(seen)), blind).items(): out[f"th01/house/{page}"] = json.dumps(x, ensure_ascii=False)
         for k in (*W.TICKS, *W.NUMBERS): out[f"th01/house/said/{k}"] = self.said.show(u, k)
@@ -116,7 +151,10 @@ class Bridge:
         for t, x in out.items():
             if every or (t not in SLOW and self.told.get(t) != x): self.publish(t, x)
         self.told = out
+        if self.heard is not None or silent > BLIND_S: self.rest(now, blind)
         if every:
+            if not blind:
+                for k, x in self.forecast().items(): self.write(link.pack({k: x}))
             self.last_all = now; v = self.v; soc = [v[k] for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b") if v.get(k) is not None]
             self.save("look.json", {"at": self.heard, "mode": v.get("mode"), "alarms": (v.get("alarms") or [])[:12], "t_room": v.get("t_room"), "t_out": v.get("t_out"), "battery": min(soc) if soc else None, "fresh": v.get("level_fresh"), "waste": v.get("level_waste")})
     def ask(self, word):
@@ -158,7 +196,7 @@ def main(cfg):
             if fd[0] is not None: os.write(fd[0], b)
         except OSError: pass
     c = mqtt.Client(mqtt.CallbackAPIVersion.VERSION2, client_id="th01-bridge"); c.username_pw_set("gateway", Path(cfg["password_file"]).read_text().strip()); c.will_set("th01/house/bridge", "offline", 1, True)
-    b = Bridge(lambda t, x: c.publish(t, x, 1 if t.endswith("message") else 0) and None, write, box, folder)
+    b = Bridge(lambda t, x: c.publish(t, x, 1 if t.endswith("message") else 0) and None, write, box, folder, run=cfg.get("run", "/run/th01-bridge"))
     def joined(client, *a): client.subscribe("ask/mode"); client.publish("th01/house/bridge", "online", 1, True); b.last_all = -1e9
     def heard(client, u, m):
         if not m.retain:                                                     # a word left lying on the broker is nobody's wish

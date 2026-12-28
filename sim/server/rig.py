@@ -22,7 +22,7 @@ class Gateway(threading.Thread):
     """The simulated house with the gateway program in front of the serial line. A twin without any server runs beside it: both must do the same unless a mode was asked for."""
     def __init__(self, **house):
         super().__init__(daemon=True); self.m, s = pty.openpty(); tty.setraw(s); tty.setraw(self.m); os.set_blocking(self.m, False); self.path = os.ttyname(s); self.keep = s
-        self.h, self.twin = H.House(server=False, **house), H.House(server=False, **house); self.door = link.Door(G.Gate(), G.WORDS); self.lock = threading.Lock(); self.slowest = 0.0; self.steps = 0; self.apart = 0; self.asked = []; self.go = True; self.mute = False
+        self.h, self.twin = H.House(server=False, **house), H.House(server=False, **house); self.door = link.Door(G.Gate(), G.WORDS, G.Weather()); self.lock = threading.Lock(); self.slowest = 0.0; self.steps = 0; self.apart = 0; self.asked = []; self.go = True; self.mute = False; self.fast = FAST; self.told = False
     def run(self):
         t = time.time()
         while self.go:
@@ -31,10 +31,12 @@ class Gateway(threading.Thread):
                 except OSError: raw = b""
                 t0 = time.perf_counter(); w = self.door.heard(self.h.now, raw, self.h.knob)
                 if w: self.asked.append((self.h.now, w["server_ask"])); self.h.bus.put(self.h.now, w)
+                f = self.door.weather.words(self.h.now); self.told |= bool(f)
+                if self.told: [setattr(h, k, f.get(k)) for h in (self.h, self.twin) for k in G.FORECAST]      # until somebody has typed a forecast the simulated house keeps its own calm one. The twin hears it too: both must still do the same
                 self.h.step(DT); self.twin.step(DT); self.steps += 1; st = status(self.h); t0 = time.perf_counter()
                 if not self.mute: self.door.tell(self.m, st)
                 self.slowest = max(self.slowest, time.perf_counter() - t0); self.apart += (self.h.out, self.h.t_room, self.h.valve) != (self.twin.out, self.twin.t_room, self.twin.valve)
-            t += DT / FAST; time.sleep(max(0, t - time.time()))
+            t += DT / self.fast; time.sleep(max(0, t - time.time()))
     def both(self, f):
         with self.lock: f(self.h); f(self.twin)
 
@@ -47,7 +49,7 @@ class Server:
         r = str(self.root); self.home = self.root / "srv/th01/home"; self.ha = self.home / "ha"
         f = self.ha / ".storage/http"; f.write_text(f.read_text().replace("/config/", f"{self.ha}/").replace('"server_port": 443', f'"server_port": {PORT}'))      # the port is the only thing that differs from the real one
         (self.ha / "secrets.yaml").write_text(f"units: metric\ntime_zone: UTC\n"); (self.root / "etc/mosquitto/conf.d/th01.conf").write_text((self.root / "etc/mosquitto/conf.d/th01.conf").read_text().replace(" /srv/", f" {r}/srv/"))
-        (self.root / "lib").mkdir(exist_ok=True); (self.root / "etc/th01/bridge.yaml").write_text(json.dumps({"serial": gw.path, "password_file": f"{self.home}/secrets/broker-gateway.pw", "beat_url": "", "internet_check": ["203.0.113.10"], "folder": f"{r}/lib", "backup_mark": f"{r}/srv/th01/last-good", "outside_s": 2, **(bridge or {})}))
+        (self.root / "lib").mkdir(exist_ok=True); (self.root / "run/th01-bridge").mkdir(parents=True, exist_ok=True); (self.root / "etc/th01/bridge.yaml").write_text(json.dumps({"serial": gw.path, "password_file": f"{self.home}/secrets/broker-gateway.pw", "beat_url": "", "internet_check": ["203.0.113.10"], "folder": f"{r}/lib", "run": f"{r}/run/th01-bridge", "backup_mark": f"{r}/srv/th01/last-good", "outside_s": 2, **(bridge or {})}))
         self.sh(f"chown -R mosquitto {self.home}/broker")
     def sh(self, c, **k):
         r = subprocess.run([str(x) for x in c] if isinstance(c, list) else ["sh", "-ec", c], capture_output=True, text=True, **k)
@@ -186,9 +188,9 @@ def may_we(s, gw, R, pics):
         f.write_text(f.read_text().replace("WIND_MIN = 10 ", "WIND_MIN = 0 "))                       # the ten minutes of watching the wind are tried in tests/test_may_we.py
         if hour: f.write_text(f.read_text().replace("HOUR = 3600", f"HOUR = {hour}"))
         s.kill("bridge"); s.start("bridge"); time.sleep(3); return wait(lambda: page("sleep")["state"] == W.NO and "hear" not in text("sleep"), 60)
-    def night(): tick("s"); put("s_low", 52); put("s_high", 70); put("s_gust", 12)
+    def night(): tick("s"); put("s_low", 52); put("s_last", 50); put("s_high", 70); put("s_gust", 12)
     gw.both(lambda h: (setattr(h, "shore", True), setattr(h, "wind", 2.0), setattr(h, "t_out", lambda now: 12.0))); wait(lambda: have("binary_sensor.th01_shore_ok") == "on", 60)
-    night(); time.sleep(3); R["as delivered: every box ticked and a good forecast, still No, because the handbook says that anchors, ladders and legs do not exist yet"] = is_("sleep", W.NO) and "anchors are not chosen" in text("sleep"), text("sleep")[:300]
+    night(); time.sleep(3); R["as delivered: every box ticked and a good forecast, still No, because the handbook says that anchors, ladders and legs do not exist yet"] = is_("sleep", W.NO) and "anchors are still to be chosen" in text("sleep"), text("sleep")[:300]
     if pics: pictures(s, pics / "today", "sleep,tow")
     fresh(); R["a restart forgets every answer"] = have("switch.th01_s_storm") == "off" and have("number.th01_s_low") in ("unknown", "unavailable") and is_("sleep", W.NO), have("switch.th01_s_storm")
     night(); R["all settled, ticked and typed in: no reason found, seconds"] = (t := wait(lambda: is_("sleep", W.NONE), 30)) is not None, t if t is not None else text("sleep")[:500]; R["52 typed on a screen in °F stays 52 there and is 11.1 °C for the rules"] = "11.1 °C (52 °F)" in json.dumps(page("sleep")["attributes"]["facts"], ensure_ascii=False) and float(have("number.th01_s_low")) == 52, page("sleep")["attributes"]["facts"]
@@ -243,6 +245,51 @@ def backups(s, gw, R, token):
     return new
 
 
+class Helper(threading.Thread):
+    """The real `th01-server watch`, with a stand-in for systemctl that hands stop and start of Home Assistant to this rig."""
+    def __init__(self, s):
+        super().__init__(daemon=True); self.s = s; r = s.root; (r / "bin").mkdir(exist_ok=True); (r / "var/lib").mkdir(parents=True, exist_ok=True); self.ask, self.ok = r / "bin/ask", r / "bin/ok"; self.did = []; self.go = True; self.code = None
+        if not (r / "var/lib/th01").exists(): (r / "var/lib/th01").symlink_to(r / "lib")
+        (r / "bin/systemctl").write_text(f'#!/bin/sh\ncase "$1" in show) date;; is-active) [ -e {r}/bin/up ];; *) rm -f {self.ok}; echo "$1" > {self.ask}.n; mv {self.ask}.n {self.ask}; while [ ! -e {self.ok} ]; do sleep .1; done;; esac\n'); (r / "bin/systemctl").chmod(0o755); (r / "bin/up").write_text("")
+        self.p = subprocess.Popen(["sh", str(r / "opt/th01/th01-server"), "watch"], env={**os.environ, "PATH": f"{r}/bin:{os.environ['PATH']}", "TH01_ROOT": str(r)}, stdout=open(r / "helper.log", "a"), stderr=subprocess.STDOUT)
+    def run(self):
+        while self.go:
+            if self.ask.exists():
+                w = self.ask.read_text().strip(); self.ask.unlink()
+                if w == "stop": self.s.kill("ha", signal.SIGTERM); self.code = self.s.p["ha"].returncode; (self.ok.parent / "up").unlink()
+                else: self.s.start("ha"); (self.ok.parent / "up").write_text("")
+                self.did.append((w, time.time())); self.ok.write_text("")
+            time.sleep(.1)
+    def end(self): self.p.kill(); self.p.wait(); self.go = False
+
+
+def history(s):
+    """(whole, rows, runs that did not end properly), read from a copy, as a stopped server left it."""
+    f = s.ha / "home-assistant_v2.db"; left = [p.name for p in s.ha.glob("home-assistant_v2.db-*") if p.stat().st_size]; d = sqlite3.connect(f"file:{f}?mode=ro", uri=True); whole = d.execute("pragma quick_check").fetchone()[0] == "ok"; rows = d.execute("select count(*) from states").fetchone()[0]; end = d.execute("select end, closed_incorrect from recorder_runs order by run_id desc limit 1").fetchone(); d.close(); return whole and end[0] is not None and not end[1] and not left, rows, (end, left)
+
+
+def rests(s, R):
+    """A calm evening on battery in another simulated house. The control program rests the server, but only once somebody has typed a calm forecast. First outside power comes back in time, then the power is really cut."""
+    gw = Gateway(t_out=14.0, people=2, knob="AUTO", hour=22.2, soc=.9); gw.told = True; gw.both(lambda h: (setattr(h, "shore", False), setattr(h, "wind", 2.0))); gw.start(); h = Helper(s); h.start(); said = lambda k: gw.h.bus.get(gw.h.now, k)
+    f = s.root / "etc/th01/bridge.yaml"; f.write_text(json.dumps({**json.loads(f.read_text()), "serial": gw.path})); s.kill("bridge"); ear = socket.create_server(("203.0.113.10", 443)); ear.listen(50); s.start("bridge"); token = s.login(PEOPLE["residents"][0])["access_token"]
+    put = lambda k, x: s.get("/api/services/number/set_value", token, {"entity_id": f"number.th01_{k}", "value": x}); word = lambda: said("server_rests") is True; R["rest: the screens follow the other house, seconds"] = (t := wait(lambda: not screens(s, token, gw), 60)) is not None, t
+    time.sleep(20); R["rest: nobody has typed a forecast, the server stays up"] = not word(), said("calm_night")
+    us = "us_customary" in (s.ha / "secrets.yaml").read_text(); put("s_low", 54 if us else 12); put("s_high", 70 if us else 21); put("s_gust", 8)
+    R["rest: a calm forecast typed on the page reaches the control program, which says the word, seconds"] = (t := wait(word, 90, .05)) is not None, (t, gw.h.forecast_gust, said("calm_night"), said("pwr_alarm")); gw.fast = 1; t0 = time.time()
+    seen = wait(lambda: any("home server and the dish rest" in n for n in notes(s, token)), 100, .3); t = wait(lambda: [w for w, _ in h.did] == ["stop"], 200, .1); R["rest: phones are told first, then Home Assistant has ended by itself; seconds after the word, of 300"] = seen is not None and t is not None and time.time() - t0 < 240 and h.code == 0, (seen, round(time.time() - t0), h.code)
+    whole, rows, more = history(s); R["rest: history closed and whole"] = whole, more
+    gw.both(lambda x: setattr(x, "shore", True)); R["rest: outside power comes back before the cut: the screens are right again by themselves, seconds"] = (t := wait(lambda: [w for w, _ in h.did] == ["stop", "start"] and not screens(s, token, gw), 180)) is not None, t
+    time.sleep(5); gw.both(lambda x: setattr(x, "shore", False)); t = wait(word, 60, .1); t0 = time.time(); down = wait(lambda: [w for w, _ in h.did] == ["stop", "start", "stop"], 200, .1); took = time.time() - t0; whole, rows, more = history(s); gw.fast = FAST
+    cut = wait(lambda: not gw.h.server_on, 60, .05); R["rest: once more, Home Assistant down in seconds, then the control program cuts the power"] = None not in (t, down, cut) and took < 240, (round(took), cut)
+    h.end(); [s.kill(n) for n in ("bridge", "mosquitto")]; time.sleep(1); gw.both(lambda x: setattr(x, "shore", True)); t0 = time.time(); s.start(); s.up()      # the morning, or an alarm: the computer starts from nothing
+    t = wait(lambda: not screens(s, token, gw), 120); R["rest: power back, screens right again, seconds"] = t is not None and h.code == 0, round(time.time() - t0, 1); now = history_rows(s); R["rest: history whole, rows before and after"] = whole and now >= rows, (rows, now, more); box = json.loads((s.root / "lib/outbox.json").read_text()); R["rest: no old message about the rest goes out"] = "rest" not in [m["key"] for m in box], [m["key"] for m in box]
+    ear.close(); gw.go = False
+
+
+def history_rows(s):
+    with sqlite3.connect(f"file:{s.ha}/home-assistant_v2.db?mode=ro", uri=True) as d: return d.execute("select count(*) from states").fetchone()[0]
+
+
 def ws_call(s, token, msg):
     """One question over the websocket, asked by the Python that has aiohttp."""
     code = "import asyncio,aiohttp,json,sys\nasync def m():\n a=json.load(sys.stdin)\n async with aiohttp.ClientSession(connector=aiohttp.TCPConnector(ssl=False)) as s:\n  w=await s.ws_connect(a['u']); await w.receive_json(); await w.send_json({'type':'auth','access_token':a['t']}); await w.receive_json(); await w.send_json({'id':1,**a['m']}); print(json.dumps((await w.receive_json())['result']))\nasyncio.run(m())"
@@ -275,6 +322,7 @@ def main(a):
     pics = Path(a[a.index("--pictures") + 1]).resolve() if "--pictures" in a else None; R = {}; gw = Gateway(t_out=8.0, people=2, knob="AUTO", hour=10, sun_w=lambda now: 1500.0); gw.start(); s = Server(gw); s.start(); t0 = time.time()
     try:
         R["first start, seconds"] = True, round(s.up(), 1); print(s.accounts().strip()); s.kill("ha", signal.SIGTERM); (s.root / "ha.log").unlink(); s.start("ha"); s.up(); token, _ = first_day(s, gw, R); gw.both(lambda h: None)
+        if "--rests" in a: rests(s, R); raise RuntimeError("stopped here on purpose, --rests")      # one story by itself while working on it
         with gw.lock: gw.twin = __import__("copy").deepcopy(gw.h); gw.twin.sun_w = gw.h.sun_w; gw.apart = 0; steps = gw.steps      # from here on nothing is asked: the house beside the server and its twin must stay the same to the last digit
         s.asked = len(gw.asked); alarms(s, gw, R, token)
         may_we(s, gw, R, pics); token = s.login(PEOPLE["residents"][0])["access_token"]
@@ -283,6 +331,7 @@ def main(a):
         covered(s, R, pics)
         hang(s, gw, R, token); deaths(s, gw, R, token); backups(s, gw, R, token)
         R["house with a dying server and its twin without one: steps that differ"] = gw.apart == 0, f"{gw.apart} of {gw.steps - steps}"
+        rests(s, R)
     except Exception: R["the run itself"] = False, __import__("traceback").format_exc()[-900:]
     finally: gw.go = False; s.stop()
     good = all(g for g, _ in R.values())

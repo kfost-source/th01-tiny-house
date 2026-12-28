@@ -21,6 +21,7 @@ def test_every_hidden_protection_is_listed():
 def test_each_line_meets_saf_41_on_paper():
     rules = set(re.findall(r"UID: (S\w\w-\d+)", "".join((ROOT / "requirements" / f).read_text(encoding="utf-8") for f in ("safety-and-legal.sdoc", "system.sdoc"))))
     assert [r["id"] for r in ROWS] == [f"P-{n:02}" for n in range(1, len(ROWS) + len(P.RETIRED) + 1) if n not in P.RETIRED]
+    assert not [r["id"] for r in ROWS if None in r or None in r.values()]      # a comma without quotes moves every later column
     for r in ROWS:
         assert all(r[k] for k in ("protection", "against", "test", "who", "interval", "end_date", "part")), r["id"]
         assert set(r["rules"].split("; ")) <= rules, r["id"]

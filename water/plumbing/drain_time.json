@@ -6,38 +6,38 @@
   "12.07": 1.8
  },
  "today_with_pan_and_pump": [
-  8.0,
-  14.5
+  7.8,
+  14.2
  ],
  "single knobs, heater drain 6 mm": [
   10.2,
   12.4,
-  14.5
+  14.1
  ],
  "single knobs, heater drain 6 mm, pump out": [
   10.2,
-  12.7,
-  16.9
+  12.4,
+  16.5
  ],
  "single knobs, heater drain 8 mm": [
   6.9,
-  10.8,
-  14.5
+  10.6,
+  14.1
  ],
  "single knobs, heater drain 8 mm, pump out": [
-  7.0,
-  12.7,
-  16.9
+  7.2,
+  12.4,
+  16.5
  ],
  "single knobs, heater drain 12.07 mm": [
-  6.0,
-  10.8,
-  14.5
+  6.2,
+  10.6,
+  14.1
  ],
  "single knobs, heater drain 12.07 mm, pump out": [
-  7.0,
-  12.7,
-  16.9
+  7.2,
+  12.4,
+  16.5
  ],
  "linked handles, heater drain 6 mm": [
   9.8,
@@ -47,27 +47,27 @@
  "linked handles, heater drain 6 mm, pump out": [
   9.8,
   11.8,
-  14.3
+  13.6
  ],
  "linked handles, heater drain 8 mm": [
   6.6,
-  8.9,
-  11.9
+  8.5,
+  11.2
  ],
  "linked handles, heater drain 8 mm, pump out": [
   6.6,
-  10.8,
-  14.3
+  10.3,
+  13.6
  ],
  "linked handles, heater drain 12.07 mm": [
-  5.0,
-  8.9,
-  11.9
+  5.2,
+  8.5,
+  11.2
  ],
  "linked handles, heater drain 12.07 mm, pump out": [
-  6.0,
-  10.8,
-  14.3
+  6.2,
+  10.3,
+  13.6
  ],
  "blow_out_on_top": [
   11.0,

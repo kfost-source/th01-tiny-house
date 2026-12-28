@@ -11,7 +11,7 @@
 | Rear landing | **No flame, smoking or grill within 3 m at least of the outdoor units, landing included; engines 10 m from the house, as SAF-23 says. At a gas alarm the rear door is no way out:** the trays reach over both its sides |
 | Order of the gas fans | **Stays as written, provisional,** with a condition: every other alarm is shown to be blind to this gas before a valve is opened. **New: the unit's own fan stops with its compressor** |
 | Garden's rear post | Strength and the shared wall plate belong to shell and garden. For the gas only two things count, section 4 |
-| Dirty tank's vent against our air intakes | **4.59 and 4.14 m level, 3.05 asked: fits.** The front tank's vent has no place yet; section 5 says where it may stand |
+| Dirty tank's vent against our air intakes | **4.61 and 4.14 m level, 3.05 asked: fits.** The front tank's vent joins it (plumbing) |
 | Damp air in Minneapolis | Garden lamps at 80% there: 95.3% of the hours, 95 asked, about 18 g of food a day less |
 
 ## 1. A person under the rooms' unit
@@ -76,16 +76,16 @@ It holds on paper, 1.71 times to yield. What is left is a wall plate for rail B 
 
 ## 5. Tank vents and our air
 
-The hole called "bed air intake" (far wall, x 120 to 340) is meant to feed the fresh-air exchanger: the flat duct over the stairs starts there ([quiet-air.md](../gate-2/quiet-air.md)). The piece from its end to the exchanger is drawn on interior's branch, with the exchanger's ports ASSUMED; "fresh air intake" would be the better name. The second hole that draws air in is the hood's flap (x 360 to 860).
+The hole called "bed air intake" (far wall, now x 90 to 310) is meant to feed the fresh-air exchanger: the flat duct over the stairs starts there ([quiet-air.md](../gate-2/quiet-air.md)). The piece from its end to the exchanger is drawn by interior, with the exchanger's ports ASSUMED; "fresh air intake" would be the better name. The second hole that draws air in is the hood's flap (x 360 to 860).
 
 | Level distance, m | Fresh air intake | Hood's flap | Asked |
 | --- | --- | --- | --- |
-| Rear tank's vent, 4,376 / 104 (plumbing's newest way) | 4.59 | 4.14 | 3.05: **fits** |
-| Our own used air: outlet slot in the sun wall, x 50 to 190 ([interior's newest place](../gate-2/plan-5-places.md), branch gate2/plan-5-places, 3a2c6977) | 2.42 level, **3.055 as a string over the roof** | 3.11 as a string | 3, the exchanger's maker 3.048: **by the string it fits on paper, 5 cm and 7 mm to spare** |
-| Hood's outlet | 3.59 | 3.07 | 3: fits |
+| Rear tank's vent, 4,376 / 104 (plumbing's newest way) | 4.61 | 4.14 | 3.05: **fits** |
+| Our own used air: outlet slot in the sun wall, x 50 to 190 ([interior's newest place](../gate-2/plan-5-places.md), DEC-084) | 2.42 level, **3.055 as a string over the roof** | 3.11 as a string | 3, the exchanger's maker 3.048: **by the string it fits on paper, 5 cm and 7 mm to spare** |
+| Hood's outlet | 3.62 | 3.07 | 3: fits |
 
-- **Front dirty tank's vent: no place found in plan or plumbing file.** The tank lies right under the intake. To keep 3.05 m level from both holes the vent has to leave the roof **at x 2,946 or more at the sun side's edge (y 60), 3,658 in the middle, 3,902 at the door side.** For plumbing.
-- **The string counts, for our own used air.** The 3 m come from the [order sheet](../../manufacturing/order-sheets/06-air.md); SAF-14's text names 3 m for the battery vent only, so it needs a line of its own for used air. [ASHRAE 62.1, appendix B](https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_1_2022_ag_20240430.pdf) measures from outlet to intake along the shortest "stretched string", nearest point to nearest point. The standard for homes, [62.2, addendum f](https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_2_2022_f_20240221.pdf), asks 3 m and names no way of measuring there; its exceptions use the string, one of them 1.5 m between an inlet and an outlet of the same home (SOURCED, both read through a page reader).
+- **Front dirty tank's vent: settled by plumbing** ([plumbing-open-points.md](plumbing-open-points.md)). It joins the rear tank's vent and leaves the roof there. A roof vent of its own would have to stand at x 2,946 or more at the sun side's edge.
+- **The string counts, for our own used air.** The 3 m come from the [order sheet](../../manufacturing/order-sheets/06-air.md); SAF-14 now holds a line of its own for them, measured as a string. [ASHRAE 62.1, appendix B](https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_1_2022_ag_20240430.pdf) measures from outlet to intake along the shortest "stretched string", nearest point to nearest point. The standard for homes, [62.2, addendum f](https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_2_2022_f_20240221.pdf), asks 3 m and names no way of measuring there; its exceptions use the string, one of them 1.5 m between an inlet and an outlet of the same home (SOURCED, both read through a page reader).
 - **Tank vents and battery vent stay measured level,** stricter on purpose.
 - **Bath window open: the exchanger runs on.** Some used air comes back through the window. Most of it should leave again, because the exchanger draws from the bath (ASSUMED; wind can push it into the rooms). The sleepers' fresh air enters on the other wall. **A pause would take that air away, and a stuck window contact would do it unseen.** Only the higher step for damp (45 L/s) may rest while a window is open. In humid summer weather the window stays shut while the house dries.
 - **The alarms' order stays:** smoke, battery gas, unknown gas or carbon monoxide stop the exchanger; at refrigerant alone it runs on. If its fan dies, the spare fan takes over.
@@ -155,12 +155,10 @@ Trials PT-47 (plywood copy) and PT-20 (finished house), before any gas valve is 
 - **Shared numbers, PT-47:** leak over each fan in turn and with the tray leaning (section 7); lid 391% on average at the new stand's height.
 - **Shared numbers:** the blind-detector trial of section 3 as a new test; the doorway and landing as places of PT-47; SAF-25's text stays. Lamps' setting for damp places.
 - **Guides:** the daily routine asks for the unit off and a quiet sensor; both units off and "gas fans seen running" are missing there. Card 6 lets the rooms unit's own fan run on in a leak: it has to stop, the gas fans run on. "Keep off the rear steps" at the tray alarm. Sign on the glass door.
-- **Plumbing:** the front tank's vent.
 - **Wiring and control program:** the units' own fans stop with their compressors at refrigerant; ICD-07 left that to climate.
 - **Layout, interior and shell:** slots 25 lower and larger (section 5).
 - **Wiring:** sloping lid with a rim on the low power box; the red switch stays free of ice.
 - **Guides:** after the cold tests: both sun-side windows opened evening and morning at 0 °C or colder, seals wiped dry; ice off the sill before anybody bends over the power box.
-- **Shared numbers, SAF-14:** a line for the house's own used air, "3 m to every fresh air intake, measured as a stretched string from nearest edge to nearest edge"; level for tank and battery vents.
 - **Fire:** order of the fans, places of the smoke alarms.
 - **Buying:** ask first for a unit whose maker allows shut-off valves outdoors.
 - **Weight:** 0 now; about 2 kg if the valves come.

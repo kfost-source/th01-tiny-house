@@ -103,7 +103,7 @@ def model(p):
 
     # ---- holders at the rear, over the guard bar
     inner = -(b[1] - b[0]) - 2 * o - 2 * t; s = holder_top() + bx([-t, 0], [-w / 2, w / 2], z) + bx([inner, inner + t], [-w / 2, w / 2], z); q = D["pin"]; inner += t; s -= rod(h["hole"] / 2, 200, (inner - t - 20, 0, q["z"]), "x"); top = B["top plate at the glass door"]
-    lay = [Location((top[0] + 8 - H["arm_u"][0], top[2] + 5 + i * 280 + 758, top[4] + w / 2), (90, 0, 0)) for i in (0, 1)]      # on the road they lie flat on the folded table
+    lay = [Location((top[0] + 8 - H["arm_u"][0], top[2] + 5 + i * 280 + 758, top[5] + w / 2), (90, 0, 0)) for i in (0, 1)]      # on the road they lie flat on the landing plate, on the two crates (DEC-084)
     home(4301, "Holder over the rear guard bar with two jaws", s, [doors["rear"] * Location((0, v, 0)) for v in (-half, half)], zinc, lay)
     home(4302, "Pin under the guard bar, 25", rod(q["d"] / 2, -inner + t + 2 * q["past"], axis="x"), [doors["rear"] * Location((inner - t - q["past"], v, q["z"])) for v in (-half, half)], zinc, [a * Location((inner - t - q["past"], 0, q["z"])) for a in lay], **mid0)
     q = C["latch"]; e = X["side"] / 2; lw, lt = H["latch_bar"]; z1 = H["arm_z"][1]; s = bx([0, lt], [-lw / 2, lw / 2], q["high"]) - bx([-1, lt + 1], [-q["slot"] / 2, q["slot"] / 2], [q["high"][0] - 1, z1 + .2]); u = A0 + e + .2

@@ -6,6 +6,7 @@ import json, math, sys
 from pathlib import Path
 import networkx as nx, yaml
 HERE = Path(__file__).parent; G = 9.81
+GARDEN_TANK = 3.0      # min for the 25 L through HV-106, garden/feed_tank.py, overflow()
 
 
 def load(): return yaml.safe_load((HERE / "plumbing.yaml").read_text(encoding="utf-8"))
@@ -77,19 +78,19 @@ def tank_minutes(d, bore=None):
     return sum(full / n / (area(b * 1000) * math.sqrt(2 * G * (z0 + (top - z0) * (1 - (i + .5) / n) - h["outlet_z"]) / k)) for i in range(n)) / 60
 
 
-def used_litres(d, stop=.90):
+def used_litres(d, stop=None):
     """Litres of each chamber up to its stop: foam 30 mm on sides and floor inside the outline, floor falling 4% across and 2% along (or as t["falls"] says) to a low point in the middle of the long side."""
-    o = {}
+    o = {}; at = lambda c: stop or d["tank_stops"][c]      # each chamber's own level contact, all year
     for n, t in d["used_tanks"].items():
-        x0, x1, y0, y1, z0, z1 = t["box"]; w = t["wall_mm"]; fx, fy = t.get("falls", (.04, .02)); X, Y = x1 - x0 - 60 - 2 * w, y1 - y0 - 60 - 2 * w; deep = z1 - z0 - 30 - 2 * w - fx * X / 2 - fy * Y / 4; full = X * Y * deep * stop / 1e6
-        c = t.get("toilet_chamber"); toilet = (c["x"][1] - c["x"][0]) * (c["y"][1] - c["y"][0]) * deep * stop / 1e6 if c else 0
-        o |= {f"{n}, toilet": round(toilet), f"{n}, grey": round(full - toilet)} if c else {f"{n}, kitchen": round(full)}
+        x0, x1, y0, y1, z0, z1 = t["box"]; w = t["wall_mm"]; fx, fy = t.get("falls", (.04, .02)); X, Y = x1 - x0 - 60 - 2 * w, y1 - y0 - 60 - 2 * w; deep = z1 - z0 - 30 - 2 * w - fx * X / 2 - fy * Y / 4; full = X * Y * deep / 1e6
+        c = t.get("toilet_chamber"); toilet = (c["x"][1] - c["x"][0]) * (c["y"][1] - c["y"][0]) * deep / 1e6 if c else 0
+        o |= {f"{n}, toilet": round(toilet * at(f"{n}, toilet")), f"{n}, grey": round((full - toilet) * at(f"{n}, grey"))} if c else {f"{n}, kitchen": round(full * at(f"{n}, kitchen"))}
     return o
 
 
 def held_back(d, lean=.0175):
     """Most litres that stay in each tank when the house leans one degree along the tank, against its 2% fall. The cell at one end empties toward the low point, the other holds a wedge, plus what stands before it reaches the hole or tube."""
-    o = {}
+    o = {}; at = lambda c: stop or d["tank_stops"][c]      # each chamber's own level contact, all year
     for n, t in d["used_tanks"].items():
         x0, x1, y0, y1, *_ = t["box"]; walls = t["walls_y"]; w = (x1 - x0 - 60) / 1000; low = {"front": walls[0], "rear": sum(walls) / len(walls)}[n] / 1000; worst = 0
         for end in ((y0 + 30) / 1000, (y1 - 30) / 1000): L = abs(end - low); worst = max(worst, .5 * max(lean - t.get("falls", (.04, .02))[1], 0) * L * L * w * 1000)
@@ -159,7 +160,7 @@ def main():
     d = load(); bad, info = empties(d); D = d["drain"]
     for i in info.values(): i["minutes"] = round(drain_minutes(d, i["litres"] + i["pushed_out_by_vessel"], i["top_m"], i["bottom_m"]), 1)
     ps = pipes(d); tank = tank_minutes(d)
-    r = dict(faults=bad, sections=info, tank_minutes=round(tank, 1), steps=timeline(d, info | {"tank": {"minutes": tank}}), tank_minutes_frost_valve=round(drain_minutes(d, FULL := d["water_tanks"]["drinking"]["litres"], d["nodes"]["T-101"]["z"] + FULL / 1000 / D["tank_area_m2"], .08, tail=D["tail_below_floor_m"])), litres_behind_central_mixer=behind_mixer(d), taps_hot={t: at_tap(d, t) for t in OUT}, taps_cold={t: at_tap(d, t, False) for t in OUT},
+    r = dict(faults=bad, sections=info, tank_minutes=round(tank, 1), steps=timeline(d, info | {"tank": {"minutes": tank}, "garden tank": {"minutes": GARDEN_TANK}}), tank_minutes_frost_valve=round(drain_minutes(d, FULL := d["water_tanks"]["drinking"]["litres"], d["nodes"]["T-101"]["z"] + FULL / 1000 / D["tank_area_m2"], .08, tail=D["tail_below_floor_m"])), litres_behind_central_mixer=behind_mixer(d), taps_hot={t: at_tap(d, t) for t in OUT}, taps_cold={t: at_tap(d, t, False) for t in OUT},
              pipe_m={b: round(sum(q["m"] for q in ps if q["bore"] == b), 1) for b in "qht"}, pipe_kg=round(sum(q["m"] * d["kg_m"].get(q["bore"], 0) for q in ps), 2), used_tanks_l=used_litres(d), used_tanks_days={k: round(v / d["used_l_day"][k], 1) for k, v in used_litres(d).items()}, used_tanks_held_back_l_one_degree=held_back(d), pockets_l=round(sum(x["litres"] for x in d["pockets"]), 2), smallest_bore_mm_that_empties=round(bond_bore_mm(), 1), frost=frost())
     (HERE / "results.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8")
     o = [f"every section empties: {'FAIL ' + str(bad) if bad else 'pass'}, {len(info)} sections"]

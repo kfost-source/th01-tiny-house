@@ -2,7 +2,7 @@
 
 **For:** a person who designs safety circuits for a living, such as an engineer for burner or machine safety controls. **Rules:** SAF-22, 41, 44, SYS-006.
 
-**Status: Concept. Not ready to send: no circuit is drawn.** Designed on paper, still to be shown to work. Nobody has been contacted.
+**Status: Concept, a draft to keep unsent until the circuit is drawn.** Designed on paper, still to be shown to work. Contacting anyone waits for the owner's yes. **It now also warns at 3 °C outdoors (ICD-13):** until the outdoor units' warm trays have passed PT-66 nobody stays aboard at 3 °C or colder.
 
 ## What you receive
 

@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
+# 2026-12-28: what later decisions took out or moved is corrected against main c2ab1f71. The places themselves were last checked one by one against floor plan 5; the check against house draft 12 is still to come.
 # Every place in walls, floor and roof that needs a plate built into the panel. Read by sim/interfaces/fixing_points.py.
 # mm, room measure of interior/short/plan.py (gate2/interior-short, version 5, f9ed123d): x from the inside of the front wall towards the rear, y from the inside of the sun wall towards the door wall, z up from the house floor (add 837 for the road).
 # points: every x with every y with every z. kn: load on ONE point, 1.5 in it, one neighbour open. Or kg (with contents) and at (its middle, x y z): then the script solves it as a stiff body on equal springs with SAF-08 as settled; before 06:00 UTC 3 g up or down with 0.8 g along and 0.5 g across at once, 1.5, each point open in turn.
@@ -40,17 +41,16 @@ holes:       # finished holes, same plan; kitchen drain by plumbing.md. [wall, a
   - [floor, 250, 360, 1170, 1280, toilet drain]
   - [floor, 400, 460, 440, 500, shower drain]
   - [floor, 4310, 4370, 1605, 1665, kitchen drain]
-  - [floor, 4220, 4280, 560, 620, garden tray drain]      # plan 5; Garden asks for about x 4,200 (DEC-057)
   - [floor, 645, 695, 845, 895, basin drain]
   - [floor, 2410, 2470, 630, 690, drain at 2440/660]
   - [floor, 2416, 2464, 456, 504, drain at 2440/480]
   - [floor, 3770, 3830, 370, 430, drain at 3800/400]
   - [door, 3866, 3986, 2270, 2390, hood outlet]
   - [ceiling, 1714, 3538, 89, 1030, skylight]
-  - [floor, 2258, 2282, 1678, 1702, battery lead A plus]
-  - [floor, 2323, 2347, 1678, 1702, battery lead A minus]
-  - [floor, 2393, 2417, 1678, 1702, battery lead B plus]
-  - [floor, 2458, 2482, 1678, 1702, battery lead B minus]
+  - [floor, 2246, 2278, 1674, 1706, battery lead A plus]
+  - [floor, 2318, 2350, 1674, 1706, battery lead A minus]
+  - [floor, 2394, 2426, 1674, 1706, battery lead B plus]
+  - [floor, 2466, 2498, 1674, 1706, battery lead B minus]
   - [floor, 2288, 2312, 1743, 1767, battery signals A]
   - [floor, 2425, 2449, 1743, 1767, battery signals B]
 items:
@@ -75,7 +75,7 @@ items:
   - {n: "Two boxes for alarm batteries and barriers", by: Electrical, wall: any, count: 8, kg: 20, place: open, why: "must stand where battery gas does not come; weight ASSUMED for both"}
   - {n: "Climate unit at the door side of the rear wall", by: Climate, wall: rear, y: [1487, 2016], z: [2070, 2230], kg: 10.8, at: [4576, 1751, 2144], place: set, why: "box x 4,476 to 4,676, y 1,387 to 2,116, z 1,998 to 2,290 (coordinator, 06:38 UTC); 10.8 kg by its sheet, points set here inside the box"}
   - {n: "Gas sensor and relay at each climate unit", by: Climate, wall: any, count: 4, kg: 2, place: open, why: "not chosen, not weighed (05:33 UTC). **Each unit also needs a gas fan of 110 L/s that always runs (SAF-25); plan 5 has none and its weight is not in here**; kg ASSUMED"}
-  - {n: "Dehumidifier", by: Climate, wall: any, count: 4, kg: 18.6, place: open, why: "no box in the plan"}
+  - {n: "Dehumidifier", by: Climate, wall: any, place: gone, why: "no separate dryer, the climate units dry (DEC-061)"}
   - {n: "Air exchanger over the bath", by: Air, wall: ceiling, x: [610, 1090], y: [300, 800], kg: 14.5, at: [850, 552, 2270], place: set, why: "Air says yes, 05:44 UTC, on paper. Soft hangers; its door swings down, so nothing may hang below it"}
   - {n: "Preheater 1 kW", by: Air, wall: ceiling, x: [65, 237], y: [1360, 1530], kg: 4.5, at: [151, 1446, 2222], place: set, why: "box of plan 4, y 1,300 to 1,592; four points, because two on one line let it swing down with one open. Weight assumed"}
   - {n: "Silencer to the bed", by: Air, wall: ceiling, x: [50, 140], y: [150, 500, 850], kg: 2, at: [95, 500, 2200], place: set, why: "box of plan 4, x 5 to 185, y 0 to 1,000; soft, about 1 kg and its straight duct, assumed"}
@@ -86,7 +86,7 @@ items:
   - {n: "Water treatment vessels", by: Plumbing, body: vessels, wall: floor, plate: floor 160, x: [3414], y: [355, 680], kg: 48, at: [3430, 518, 245], stands: 2, place: set, why: "Garden's places, Plumbing has to say yes"}
   - {n: "Water treatment vessels, back", by: Plumbing, body: vessels, wall: sun, plate: wall 200, x: [3310, 3550], z: [370], place: drawn, why: "the same; two plates of 200 x 200 instead of three points"}
   - {n: "Water heater under the stairs", by: Plumbing, wall: floor, x: [160, 625], y: [1750, 2080], kg: 20, at: [350, 1892, 215], place: set, why: "10.4 kg and its water, rounded up, ASSUMED"}
-  - {n: "Catch tank under the stairs, front", by: Plumbing, wall: front, y: [1720, 2070], z: [430], body: catch, kg: 34, at: [250, 1895, 525], place: set, why: "Plumbing's proposal, Layout has to confirm; 4 kg and 30 L. **Held at two walls only, with one point open it hangs on almost one line, so full it asks far too much** (about 1 kN empty): it needs a shelf or foot at its free corner. Whether it rides empty is not written"}
+  - {n: "Catch tank under the stairs, front", by: Plumbing, wall: any, place: gone, why: "no tank under the stairs any more; the feed tank stands in the rear corner (DEC-076), last line of this list"}
   - {n: "Toilet", by: Plumbing, wall: floor, x: [140, 460], y: [1070, 1390], kn: 1.5, place: set, why: "a person who sways, ASSUMED"}
   - {n: "Grab bar in the shower", by: Interior, wall: sun, plate: wall 160, x: [80, 360], z: [950], kn: 1.67, place: set, why: "1,112 N with 1.5, level"}
   - {n: "Level grab bar under the bath window", by: Anchors, wall: sun, x: [880, 1080], z: [680], kn: 1.35, place: drawn, why: "0.9 kN with 1.5. Ladder page e84be5b1: clear of the ladder's upper bar; whether a hand reaches it over the sill is assumed, to be tried"}
@@ -134,7 +134,7 @@ items:
   - {n: "Climate unit at the sun side of the rear wall", by: Climate, wall: rear, y: [130, 659], z: [2070, 2230], kg: 10.8, at: [4576, 394, 2144], place: set, why: "box y 30 to 759, the same heights; as the other one"}
   - {n: "Pots pull-out", by: Interior, wall: door, x: [2330, 2550], z: [300, 780], kg: 44, at: [2416, 1865, 575], place: set, why: "new in plan 4: 14 kg and 30 of contents, x 2,216 to 2,616"}
   - {n: "Eye and skin rinse", by: Interior, wall: any, count: 2, kg: 27, place: open, why: "new in plan 4: 27 kg full, empty on the road, over the garden trays at x 3,240 to 3,560, y 250 to 550, z 1,700 to 2,100. In front of the window, so nothing there to screw it to"}
-  - {n: "Catch tank under the stairs, side", by: Plumbing, wall: door, x: [120, 400], z: [430], body: catch, place: set, why: "the same tank"}
+  - {n: "Catch tank under the stairs, side", by: Plumbing, wall: any, place: gone, why: "the same tank"}
   - {n: "Alarm panel by the entrance door", by: Controls, wall: any, count: 2, kg: 3, place: open, why: "not in the cabinet: a person going out has to see it (network thread, 06:08 UTC). Weight and count ASSUMED, already in the 35 kg of the cabinet"}
   # shared floor plates, Garden's drawing garden/floor_points.py. A thing with "stands" stands on these and has no plate of its own
   - {n: "Shared plate A: narrow garden tank, drinking tank", by: Garden, wall: any, place: gone, why: "replaced by two long plates"}
@@ -151,22 +151,24 @@ items:
   - {n: "Long floor plate 2, x 2,480 to 3,841", by: "Garden, Shell", wall: floor, plate: long 2, x: [3160.5], y: [588.5], kn: 5.2, place: drawn, why: "rear post and dosing foot together. **The drain at x 3,800, y 400 goes through this plate:** Garden's drawing does not know it. It needs a hole or a notch, 11 mm of plate stay behind it; a shorter plate does not work, the dosing foot's bolts stand at x 3,741. Shell has to run it. **If the nearest bolts count and not the middles, seven groups on both plates pass even the 8.0 of an 8 mm plate, the worst 10.2** (Garden's own rule, all pulls nearer than 250 mm added): shell has to say. Blind bolts only, the battery is below"}
   - {n: "Mixing fans under the ceiling", by: Climate, wall: ceiling, x: [2150, 2850], y: [1175, 1295], kg: 2, at: [2500, 1235, 2390], place: set, why: "strip of plan 5, x 2,100 to 2,900, y 1,135 to 1,335; four fans, none chosen"}
   - {n: "Bed door, post and hinges", by: Windows, wall: any, count: 2, kg: 6, place: open, why: "plan 5 has the post at x -30 to 0, y 2,106 to 2,146; the bed wall's last points are at y 1,520"}
+  - {n: "Feed tank T-501 in the rear sun-side corner", by: "Garden, Plumbing", wall: any, count: 4, kg: 30, place: open, why: "its stand and filter overlap other parts in the joined 3D model and wait for a redesign (DEC-076); weight full, ASSUMED"}
 outside:     # shell's plates are for the inside; nobody has a value for the outer skin
-  - ["Rear outdoor unit, 25 kg", Climate, "x 4,823 to 5,193, y 1,500 to 2,220, floor height; whether on the frame or the wall is not said"]
+  - ["Two outdoor climate units, one over the other", "Shell, Climate", "on two uprights at the rear wall, six wall bolts with plates and bushes behind the skin (shell-rear-units.md, house draft 12). The house travels with them only after the shaker test PT-55; pull test PT-56"]
   - ["Two battery gas pipes, never joined: clamps every 0.5 m, folding joint at the roof edge, a catch for the folded top", "Gas, Pack, Build", "sun-side rear corner, x 4,960 and 5,095, to 1.5 m over the roof panels. Raised, one pipe: 57 N and 43 Nm in a 22 m/s gust, 241 N and 180 Nm at 45 (floor-battery-duct.md). Road shake not counted"]
   - ["Bed ladder's hook plates on the outside", Anchors, "flat steel of 5 mm is too weak (420 N/mm²); thicker or folded, not sized"]
   - ["Post beside each bed and bath window, two sockets each, 1.5 kN in any direction", Anchors, "x -810 (door side) and -1,060 (sun side), and 1,200 at the bath window; at sill height and 0.8 m higher. **Possible clash:** at the beds the lower socket comes close to the front edge of the rear grab bar's plate"]
   - ["Pads for the bath ladder's legs, 1.5 kN push each", Anchors, "0.75 m under its plates"]
   - ["Sun rollers at the garden window and the skylight, side rails", "Windows, Shell", "1.2 kN a screw was assumed for an insert glued into the outer skin; nobody has a value. Windows proposes a solid glass-fibre strip in the hole's side edges, or screws into the window's frame. Until then the rollers stay in above 10 m/s, about 60 N a screw. The framed screens sit on the window leaves and need no plate"]
-  - ["Insulated entry steps at both doors: hooks that carry steps, rail and a person", "Layout, Build", "front door and rear glass door, about 16 kg each, ASSUMED; no load on the hooks known. The rail stands on the lower part of the steps, not on the door frame"]
+  - ["Steps at both doors: landings, hooks, folding flights", "Trailer, Shell", "hung on the frame (DEC-062, DEC-073, door-steps.md); the rail stands on the landing. Joints on paper, tests to come"]
   - ["Tail lamps, marker lamps, dish, sensors", "Trailer, Network", "lamp place clashes with the gas pipes"]
   - ["Two roof anchor plates 600 x 160 x 8, ten M8 each, 22.2 kN", Shell, "900 and 3,500 mm behind the pin; solved in deck-shell.md"]
   - ["Roof panels on glass-fibre strips", Air, "glued on the outside, no plate (roof-panel-mounts.md)"]
 left_out:    # in the plan or the weight list, but gone
-  - "Wall heater (no electric heaters since 05:22 UTC), third mushroom box (not in the first build), refrigerant troughs, side wall 2"
+  - "Wall heater (no electric heaters), mushroom boxes (first build), dryer, refrigerant troughs, side wall 2"
 floor_later: # holes the floor panel needs while it lies flat
-  - "Steel sleeves for the six holes of the battery leads and signals. Plan 5 has the holes, Electrical, Pack and Shell have not said yes (ICD-14)"
+  - "Steel sleeves for the six holes of the battery leads and signals. Electrical and shell agree on places and 32 mm; fire still has to (ICD-14)"
   - "A hole or notch where the rear tank's drain at x 3,800, y 400 meets long floor plate 2 (Garden, Plumbing, Shell)"
+  - "Garden floor by the newest shell sum: plates 1 and 2 of 6 mm, a third of 4 mm under the dosing machine's rear, foam strip over the rail (shell-rear-units.md). The third plate is drawn in house draft 12 and still missing in the sums here"
 small:       # under 2 kg each: a screw nut, no plate, but the place must be known because of cables and doors
   - "Clear film frames that close the garden to the ceiling, about 3 kg together; stair rail, padded edge, shelf and lamps at the bed"
   - "Exit lights 12, sirens 3, smoke, gas, carbon monoxide, heat and leak sensors, thermometers"

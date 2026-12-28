@@ -1,0 +1,151 @@
+change,reading,outside_power,site,grams,outside_kwh_year,outside_kwh_day_worst,lamps_kwh,in_band
+as counted on 25 December,inside,up to 12 kWh a day,Denver,347.3,3499.1,13.8,5.8,97.7
+as counted on 25 December,inside,up to 12 kWh a day,Minneapolis,279.4,4921.0,17.5,4.3,95.5
+as counted on 25 December,inside,up to 12 kWh a day,Seattle,271.4,4834.8,13.6,4.2,99.6
+as counted on 25 December,inside,up to 12 kWh a day,Phoenix,370.4,3658.1,13.2,6.6,95.6
+as counted on 25 December,inside,up to 12 kWh a day,Atlanta,313.8,4752.3,13.6,4.8,99.7
+as counted on 25 December,inside,up to 4 kWh a day,Denver,246.8,2032.5,10.1,3.7,93.4
+as counted on 25 December,inside,up to 4 kWh a day,Minneapolis,169.4,2900.5,17.5,2.3,95.8
+as counted on 25 December,inside,up to 4 kWh a day,Seattle,181.2,2822.0,13.1,2.5,99.8
+as counted on 25 December,inside,up to 4 kWh a day,Phoenix,229.5,1684.8,5.9,3.3,91.9
+as counted on 25 December,inside,up to 4 kWh a day,Atlanta,163.3,1991.9,8.3,2.1,99.6
+as counted on 25 December,inside,none,Denver,74.1,682.0,7.3,1.2,
+as counted on 25 December,inside,none,Minneapolis,13.2,1685.1,14.1,0.5,
+as counted on 25 December,inside,none,Seattle,20.1,1358.7,8.6,0.6,
+as counted on 25 December,inside,none,Phoenix,47.0,336.1,2.1,0.9,
+as counted on 25 December,inside,none,Atlanta,5.8,857.3,4.9,0.4,
+as counted on 25 December,on top,up to 12 kWh a day,Denver,357.6,3681.8,16.2,6.0,98.5
+as counted on 25 December,on top,up to 12 kWh a day,Minneapolis,308.9,5788.6,17.5,5.2,92.5
+as counted on 25 December,on top,up to 12 kWh a day,Seattle,323.3,6197.4,19.8,5.4,98.8
+as counted on 25 December,on top,up to 12 kWh a day,Phoenix,369.1,3622.9,12.8,6.5,95.6
+as counted on 25 December,on top,up to 12 kWh a day,Atlanta,354.1,5909.6,18.2,6.1,96.5
+as counted on 25 December,on top,up to 4 kWh a day,Denver,254.7,2116.4,10.1,3.8,93.5
+as counted on 25 December,on top,up to 4 kWh a day,Minneapolis,176.7,3009.5,17.5,2.5,95.8
+as counted on 25 December,on top,up to 4 kWh a day,Seattle,201.3,3197.5,13.1,2.9,99.8
+as counted on 25 December,on top,up to 4 kWh a day,Phoenix,224.1,1510.4,5.1,3.2,91.5
+as counted on 25 December,on top,up to 4 kWh a day,Atlanta,170.0,2148.8,8.3,2.2,99.6
+drying,inside,up to 12 kWh a day,Denver,344.4,3615.7,13.8,5.7,97.5
+drying,inside,up to 12 kWh a day,Minneapolis,274.2,4966.2,17.6,4.2,94.7
+drying,inside,up to 12 kWh a day,Seattle,261.6,4845.1,13.7,3.9,99.7
+drying,inside,up to 12 kWh a day,Phoenix,369.5,3795.0,13.2,6.5,95.5
+drying,inside,up to 12 kWh a day,Atlanta,307.6,4760.8,13.6,4.7,98.2
+drying,inside,up to 4 kWh a day,Denver,244.9,2036.2,10.2,3.6,93.3
+drying,inside,up to 4 kWh a day,Minneapolis,168.1,2916.9,17.6,2.3,95.8
+drying,inside,up to 4 kWh a day,Seattle,178.4,2865.7,13.3,2.4,99.8
+drying,inside,up to 4 kWh a day,Phoenix,226.6,1687.2,5.9,3.2,91.8
+drying,inside,up to 4 kWh a day,Atlanta,161.5,1964.9,8.4,2.1,99.6
+drying,inside,none,Denver,76.2,681.8,7.3,1.2,
+drying,inside,none,Minneapolis,13.0,1688.1,14.1,0.5,
+drying,inside,none,Seattle,19.9,1368.8,8.7,0.6,
+drying,inside,none,Phoenix,46.9,337.0,2.1,0.9,
+drying,inside,none,Atlanta,5.8,863.1,4.9,0.4,
+drying,on top,up to 12 kWh a day,Denver,357.6,3872.1,16.7,6.0,98.5
+drying,on top,up to 12 kWh a day,Minneapolis,308.9,6010.1,18.6,5.2,92.1
+drying,on top,up to 12 kWh a day,Seattle,323.3,6564.2,20.9,5.4,98.8
+drying,on top,up to 12 kWh a day,Phoenix,369.1,3781.8,13.4,6.5,95.5
+drying,on top,up to 12 kWh a day,Atlanta,354.1,6116.9,19.4,6.1,95.1
+drying,on top,up to 4 kWh a day,Denver,254.7,2179.5,10.2,3.8,93.5
+drying,on top,up to 4 kWh a day,Minneapolis,176.7,3051.3,17.6,2.5,95.8
+drying,on top,up to 4 kWh a day,Seattle,201.3,3318.0,13.3,2.9,99.8
+drying,on top,up to 4 kWh a day,Phoenix,224.1,1550.2,5.4,3.2,91.5
+drying,on top,up to 4 kWh a day,Atlanta,170.0,2179.9,8.4,2.2,99.6
+house,inside,up to 12 kWh a day,Denver,328.1,4063.2,13.5,5.4,96.4
+house,inside,up to 12 kWh a day,Minneapolis,252.0,5211.2,20.0,3.7,96.1
+house,inside,up to 12 kWh a day,Seattle,239.3,4936.7,15.6,3.5,99.8
+house,inside,up to 12 kWh a day,Phoenix,358.6,4260.2,13.5,6.1,95.5
+house,inside,up to 12 kWh a day,Atlanta,266.3,4813.9,13.7,3.9,99.8
+house,inside,up to 4 kWh a day,Denver,192.6,2380.6,12.6,2.8,92.5
+house,inside,up to 4 kWh a day,Minneapolis,162.2,3539.6,20.0,2.2,95.8
+house,inside,up to 4 kWh a day,Seattle,165.9,3439.1,15.6,2.2,99.8
+house,inside,up to 4 kWh a day,Phoenix,189.9,1958.3,6.9,2.6,90.3
+house,inside,up to 4 kWh a day,Atlanta,159.8,2675.2,10.7,2.1,99.6
+house,inside,none,Denver,31.4,1153.0,9.8,0.7,
+house,inside,none,Minneapolis,1.2,2402.3,16.5,0.2,
+house,inside,none,Seattle,5.2,2021.5,11.1,0.3,
+house,inside,none,Phoenix,26.0,931.2,4.6,0.5,
+house,inside,none,Atlanta,0.5,1599.3,7.4,0.1,
+house,on top,up to 12 kWh a day,Denver,357.6,4579.3,18.7,6.0,98.5
+house,on top,up to 12 kWh a day,Minneapolis,308.9,6686.2,20.0,5.2,92.5
+house,on top,up to 12 kWh a day,Seattle,323.3,7094.9,22.3,5.4,98.8
+house,on top,up to 12 kWh a day,Phoenix,369.1,4520.4,15.3,6.5,95.6
+house,on top,up to 12 kWh a day,Atlanta,354.1,6807.1,20.7,6.1,96.5
+house,on top,up to 4 kWh a day,Denver,254.7,3013.7,12.6,3.8,93.5
+house,on top,up to 4 kWh a day,Minneapolis,176.7,3907.8,20.0,2.5,95.8
+house,on top,up to 4 kWh a day,Seattle,201.3,4095.4,15.6,2.9,99.8
+house,on top,up to 4 kWh a day,Phoenix,224.1,2410.5,7.6,3.2,91.5
+house,on top,up to 4 kWh a day,Atlanta,170.0,3046.4,10.7,2.2,99.6
+sun,inside,up to 12 kWh a day,Denver,346.0,3488.8,13.8,5.8,97.7
+sun,inside,up to 12 kWh a day,Minneapolis,279.0,4911.6,17.5,4.3,95.5
+sun,inside,up to 12 kWh a day,Seattle,271.0,4832.8,13.7,4.2,99.6
+sun,inside,up to 12 kWh a day,Phoenix,369.2,3652.8,13.2,6.6,95.5
+sun,inside,up to 12 kWh a day,Atlanta,313.0,4750.8,13.6,4.8,99.7
+sun,inside,up to 4 kWh a day,Denver,245.0,2030.8,10.1,3.7,93.3
+sun,inside,up to 4 kWh a day,Minneapolis,169.3,2900.6,17.5,2.3,95.8
+sun,inside,up to 4 kWh a day,Seattle,181.2,2823.6,13.1,2.5,99.8
+sun,inside,up to 4 kWh a day,Phoenix,228.0,1684.2,5.9,3.3,91.8
+sun,inside,up to 4 kWh a day,Atlanta,163.1,1992.0,8.3,2.1,99.6
+sun,inside,none,Denver,74.1,682.0,7.3,1.2,
+sun,inside,none,Minneapolis,13.2,1685.1,14.1,0.5,
+sun,inside,none,Seattle,20.1,1358.7,8.6,0.6,
+sun,inside,none,Phoenix,47.0,336.1,2.1,0.9,
+sun,inside,none,Atlanta,5.8,857.3,4.9,0.4,
+sun,on top,up to 12 kWh a day,Denver,356.2,3667.4,16.2,6.0,98.5
+sun,on top,up to 12 kWh a day,Minneapolis,307.8,5772.0,17.5,5.2,92.7
+sun,on top,up to 12 kWh a day,Seattle,322.2,6173.9,19.7,5.4,98.9
+sun,on top,up to 12 kWh a day,Phoenix,367.9,3617.4,12.8,6.5,95.6
+sun,on top,up to 12 kWh a day,Atlanta,353.2,5890.5,18.1,6.1,96.8
+sun,on top,up to 4 kWh a day,Denver,253.2,2112.4,10.1,3.8,93.5
+sun,on top,up to 4 kWh a day,Minneapolis,176.5,3009.4,17.5,2.5,95.8
+sun,on top,up to 4 kWh a day,Seattle,201.0,3195.4,13.1,2.9,99.8
+sun,on top,up to 4 kWh a day,Phoenix,221.7,1487.7,5.1,3.3,91.3
+sun,on top,up to 4 kWh a day,Atlanta,169.7,2149.1,8.3,2.2,99.6
+lamps,inside,up to 12 kWh a day,Denver,346.8,3568.9,13.9,6.0,97.7
+lamps,inside,up to 12 kWh a day,Minneapolis,278.0,4940.4,17.6,4.4,95.6
+lamps,inside,up to 12 kWh a day,Seattle,269.5,4841.3,13.7,4.3,99.6
+lamps,inside,up to 12 kWh a day,Phoenix,369.7,3748.2,13.2,6.8,95.6
+lamps,inside,up to 12 kWh a day,Atlanta,311.2,4764.2,13.6,4.9,99.8
+lamps,inside,up to 4 kWh a day,Denver,242.8,2045.3,10.2,3.8,93.3
+lamps,inside,up to 4 kWh a day,Minneapolis,168.4,2920.9,17.6,2.4,95.8
+lamps,inside,up to 4 kWh a day,Seattle,180.3,2843.8,13.2,2.5,99.8
+lamps,inside,up to 4 kWh a day,Phoenix,225.3,1634.1,5.6,3.3,91.7
+lamps,inside,up to 4 kWh a day,Atlanta,162.5,2015.1,8.3,2.1,99.6
+lamps,inside,none,Denver,74.9,680.5,7.3,1.2,
+lamps,inside,none,Minneapolis,12.7,1682.1,14.0,0.5,
+lamps,inside,none,Seattle,19.9,1352.8,8.6,0.6,
+lamps,inside,none,Phoenix,45.7,340.3,2.1,0.9,
+lamps,inside,none,Atlanta,5.7,859.2,4.9,0.4,
+lamps,on top,up to 12 kWh a day,Denver,357.1,3751.4,16.2,6.2,98.5
+lamps,on top,up to 12 kWh a day,Minneapolis,307.7,5817.2,17.6,5.3,92.8
+lamps,on top,up to 12 kWh a day,Seattle,321.4,6212.3,19.8,5.6,98.8
+lamps,on top,up to 12 kWh a day,Phoenix,368.4,3711.9,12.9,6.7,95.6
+lamps,on top,up to 12 kWh a day,Atlanta,352.3,5927.2,18.2,6.2,97.0
+lamps,on top,up to 4 kWh a day,Denver,251.0,2125.2,10.2,3.9,93.5
+lamps,on top,up to 4 kWh a day,Minneapolis,175.4,3028.2,17.6,2.5,95.8
+lamps,on top,up to 4 kWh a day,Seattle,202.4,3203.6,13.2,2.9,99.8
+lamps,on top,up to 4 kWh a day,Phoenix,219.0,1502.8,5.1,3.3,91.2
+lamps,on top,up to 4 kWh a day,Atlanta,168.6,2166.9,8.3,2.3,99.6
+all four,inside,up to 12 kWh a day,Denver,323.2,4217.6,13.5,5.5,96.2
+all four,inside,up to 12 kWh a day,Minneapolis,244.2,5239.2,20.1,3.7,95.7
+all four,inside,up to 12 kWh a day,Seattle,233.6,4967.6,15.9,3.5,99.8
+all four,inside,up to 12 kWh a day,Phoenix,351.6,4356.4,13.6,6.1,95.2
+all four,inside,up to 12 kWh a day,Atlanta,255.2,4837.2,13.7,3.9,99.7
+all four,inside,up to 4 kWh a day,Denver,189.2,2388.3,12.7,2.7,92.4
+all four,inside,up to 4 kWh a day,Minneapolis,161.4,3585.2,20.1,2.2,95.8
+all four,inside,up to 4 kWh a day,Seattle,166.7,3509.0,15.9,2.3,99.8
+all four,inside,up to 4 kWh a day,Phoenix,185.9,1991.4,7.0,2.7,90.2
+all four,inside,up to 4 kWh a day,Atlanta,159.8,2726.3,10.9,2.2,99.6
+all four,inside,none,Denver,29.9,1153.6,9.7,0.7,
+all four,inside,none,Minneapolis,1.1,2404.1,16.5,0.2,
+all four,inside,none,Seattle,4.7,2035.6,11.1,0.3,
+all four,inside,none,Phoenix,25.7,938.4,4.6,0.5,
+all four,inside,none,Atlanta,0.5,1607.8,7.4,0.1,
+all four,on top,up to 12 kWh a day,Denver,355.7,4820.0,19.1,6.2,98.4
+all four,on top,up to 12 kWh a day,Minneapolis,306.6,6916.9,20.9,5.3,92.5
+all four,on top,up to 12 kWh a day,Seattle,320.5,7451.5,23.3,5.6,98.9
+all four,on top,up to 12 kWh a day,Phoenix,367.2,4762.8,16.1,6.7,95.5
+all four,on top,up to 12 kWh a day,Atlanta,351.4,7009.3,21.6,6.2,95.7
+all four,on top,up to 4 kWh a day,Denver,249.4,3078.2,12.7,3.9,93.4
+all four,on top,up to 4 kWh a day,Minneapolis,175.2,3966.3,20.1,2.5,95.8
+all four,on top,up to 4 kWh a day,Seattle,202.1,4216.6,15.9,2.9,99.8
+all four,on top,up to 4 kWh a day,Phoenix,218.0,2435.7,7.9,3.3,91.2
+all four,on top,up to 4 kWh a day,Atlanta,168.4,3095.8,10.9,2.3,99.6

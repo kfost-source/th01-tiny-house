@@ -24,16 +24,16 @@
 | No single fault gives anybody a shock, solar panels included | SAF-09 | **Fails** on published data: no fitting earth-fault device found | Electrical |
 | Chemicals and fuel are kept away from the power bay | SAF-39 | **Fails** in the last merged plan: the acid machine is under the power bay. The newest plan parts them | Layout |
 | **Air** | | | |
-| Fresh air at the bed all night, also with one fan lost or a duct blocked | SAF-14 | **Fails:** snow or leaves on a shared air intake give more than 5,000 ppm after 4 to 6 hours. With free ducts it holds on paper | Climate |
+| Fresh air at the bed all night, also with one fan lost or a duct blocked | SAF-14 | **Fails:** snow or leaves on a shared air intake give more than 5,000 ppm after 4 to 6 hours. With free ducts it holds on paper. The exchanger's outlet stands 2.49 m from the fresh air intake, 3 asked | Climate |
 | No burner in the house, no exhaust from an engine outside, no carbon monoxide at the pillow | SAF-23 | **Still to be shown:** the diesel heater is out of the design, but the control draft still runs the fans at full on carbon monoxide; sensors still to be chosen | Controls |
-| A refrigerant leak stays too thin to burn | SAF-25 | **Fails:** 34 to 54% on the room floor and about 71% on average, 100% in the middle, on the worktop under the garden's unit (share of the burnable limit), 25 allowed. The units now dry the house too, so their fans run far more often; a leak then reaches 58% in the stream. Trays with fans are designed, 41% in the middle while they run, 141 at the drinking pump when all are dead; gas test still to come | Climate |
+| A refrigerant leak stays too thin to burn | SAF-25 | **Fails:** 375% of the burnable limit on average at the face of a person under the rooms' unit, 391 on the garden tank's lid, 141 in the middle at the drinking pump, 25 allowed. The units now dry the house too, so their fans run far more often; a leak then reaches 58% in the stream. Trays with fans are designed, 41% in the middle while they run with an even share, up to 118 if one fan gets the whole leak; gas test still to come | Climate |
 | No fuel aboard, and none near a way out | SAF-42 | **Still to be shown:** tank, cans and filler are out of the design; the drawings and lists still have them | Layout |
 | Sewage and its gas stay out of the rooms | SAF-46 | **Still to be shown:** stop at 90% and rinse container still to be drawn | Plumbing |
 | No mold, no spores from the mushrooms | SAF-20 | **Still to be shown** | Climate, garden |
 | **Heat, cold and storm** | | | |
 | The house stays below deadly heat when the cooling stops | SAF-21 | **Fails:** 41 to 49 °C; people must leave | Climate |
 | Heat and unfrozen water for 24 hours with the power lost at -37 °C | SAF-22 | **Fails:** no heat is left when the battery or its inverters fail. Draining takes 8 minutes for drinking water, 38 for all water; 10 allowed | Climate, plumbing |
-| Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 70 of 113 single failures still hurt or stop something; 20 of them can stop the heat | Electrical, controls |
+| Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 80 of 146 single failures still hurt or stop something; 24 of them can stop the heat | Electrical, controls |
 | Everything important also works by hand, without the server | SYS-007 | **Fails:** missing are a switch for the water heater and others | Controls |
 | Straps on every night, and they hold the storm; each anchor pull-tested | SAF-17 | **Fails:** three straps a side hold by a careful sum up to a gust of 15 m/s (34 mph), when people must already be gone (still to be reviewed). So no sleeping above a forecast of 8 m/s. The 45 m/s storm is still to be shown, weak ground is too weak. Today's frame has anchor places for two of six; ten fail to fit | Shell |
 | A car or a shelter within reach, and reserve water | SAF-43 | **Still to be shown:** the arriving page asks for it now; nobody has tried it in the cold | Owner's guides |
@@ -57,7 +57,7 @@
 | Nobody works on the roof without a railed platform | SAF-26 | **Still to be shown:** no platform planned | Owner's guides |
 | Nobody outside can switch anything in the house | SAF-47 | **Partly:** holds in simulation with the proposed gateway | Network |
 
-**Papers and people first:** the maker's battery fire report; a fire model of the bed; signed reviews for fire, electrical, gas, water and structure; then the [real tests](physical-tests.md) PT-06 and PT-16, then PT-17 to PT-22, PT-25, PT-26, PT-28 to PT-30 and PT-37 to PT-39 on the finished house, and last PT-27, the first nights with a watcher outside. Nobody has been contacted.
+**Papers and people first:** the maker's battery fire report; a fire model of the bed; signed reviews for fire, electrical, gas, water and structure; then the [real tests](physical-tests.md) PT-06, PT-16, PT-47, PT-53, PT-59 and PT-60, then PT-17 to PT-22, PT-25, PT-26, PT-28 to PT-30, PT-38, PT-39, PT-50, PT-51, PT-64, PT-67, PT-70 and PT-73 on the finished house, before frost PT-65 and PT-66, before a night on battery PT-69, the burn tests PT-40 and PT-45, and last PT-27, the first nights with a watcher outside. Nobody has been contacted.
 
 ## Before anyone tows it
 
@@ -65,7 +65,7 @@
 
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
-| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Fails:** 5,726 kg in the middle of the estimates, 56 over the limit; about 1 estimate in 3 is under it. The scale decides, and things come out until it passes | Weight |
+| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Fails:** 5,727 kg in the middle of the estimates, 57 over the limit; about 1 estimate in 3 is under it. The scale decides, and things come out until it passes | Weight |
 | Frame, neck joint, axles, coupler and tyres carry the load | SAF-06 | **Fails:** the neck joint is too weak and is being redesigned; the axle hangers miss their long life, 1.02 of the limit, 1.37 with the code's factor (DEC-074), redesign and shaker test to come | Trailer |
 | The hitch carries its right share, measured before each trip | SAF-38 | **Still to be shown:** about 1,178 kg planned, 47 under the most a scale may show; no scale chosen | Sway, weight |
 | A stone, a kerb or a misplaced jack does not reach the battery under the floor | SAF-51 | **Still to be shown:** the guard's 3 mm sheet holds in simulation, at a slot's edge just at the edge of the mesh rule; the press test PT-54 comes before it is built, and nothing tells the driver of a blow | Structures, fire |
@@ -85,7 +85,7 @@
 | Size within the law | LEG-02 | **Partly:** met on paper | Layout |
 | Label and lights as the law asks | LEG-03 | **Still to be shown:** waits for the frame | Trailer |
 
-**Papers and people first:** the trailer engineer's signed review, a legal plate, then the real tests PT-11 to PT-13 on the bare trailer and PT-23, PT-24, PT-33, PT-35 or a certificate, and PT-36 with the house. Before that it travels only on a carrier.
+**Papers and people first:** the trailer engineer's signed review, a legal plate, then the real tests PT-54, PT-57, PT-58 and PT-71 on battery guard, crush tube and axle hanger, PT-11 to PT-13 on the bare trailer and PT-23, PT-24, PT-33, PT-35 or a certificate, PT-36 and PT-63 with the house, and PT-55 when the outdoor units ride along. Before that it travels only on a carrier.
 
 ## What stands in the way first
 

@@ -6,8 +6,9 @@ import empties as C
 HERE = Path(__file__).parent; D = C.load()
 GLOVES = 25.0 / (13 + 50 / 60)                     # whole job in work gloves at -1 C against bare hands at 20 C, average of six men, pilot study, SOURCED (pmc.ncbi.nlm.nih.gov/articles/PMC8835575). Deep cold and darkness are not in it
 # minutes of hands, all ASSUMED. (what, one knob after the other, linked handles). The heater starts to run out at the end of step 3; the last look waits for it
-STEPS = [("two breakers off, everybody 2 m away, headlamp on", .5, .5), ("water bay: tank lever and three drains", .75, .5), ("heater bay: two drains", .5, .4), ("kitchen: two drains, tap open", .5, .4),
-         ("basin: two drains; basin and shower open, purge levers", 1.25, .65), ("toilet: hold it open until cup and pressure tank are empty, block the flap, antifreeze", 1.5, 1.5)]
+STEPS = [("two breakers off, everybody 2 m away, headlamp on", .5, .5), ("water bay: tank lever and three drains", .75, .5), ("heater bay: two drains, one lever", .5, .4), ("kitchen: two drains, tap open", .5, .4),
+         ("basin: two drains; basin and shower open, clip on the flush, purge levers", 1.35, .75), ("garden's 25 L tank: lever, drain of its feed line, plug of its pump", .65, .5), ("toilet: block the flap, antifreeze", .6, .6)]
+FLUSH = 1.0                                        # minutes that cup and pressure tank need to run empty through the clipped flush, ASSUMED; hands go on meanwhile
 LOOK, PUMP = 1.0, 1.0
 BLOW = 11.0                                        # compressor on, shut off tank and heater, seven outlets twice, hose off
 ALL = dict(sewer=10.0, second_grey=2.0, garden_and_rest=7.0, dosing_machine=15.0, rest=4.0)      # the service study's 38 minutes, sim/service/access.yaml, J17
@@ -18,7 +19,7 @@ def heater_runs(bore): i = C.empties(D)[1]["heater"]; return C.drain_minutes(D, 
 
 def job(way, bore, pump, f):
     """Minutes from start to the end of the last look. f: how much slower the hands are; water does not run slower."""
-    t = [s[way] * f for s in STEPS]; hands = sum(t) + (PUMP * f if pump else 0); return round(max(hands, sum(t[:3]) + heater_runs(bore)) + LOOK * f, 1)
+    t = [s[way] * f for s in STEPS]; hands = sum(t) + max(0, FLUSH - t[-2]) + (PUMP * f if pump else 0); return round(max(hands, sum(t[:3]) + heater_runs(bore)) + LOOK * f, 1)
 
 
 def main():

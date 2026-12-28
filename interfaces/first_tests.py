@@ -13,7 +13,7 @@ load = lambda p: yaml.safe_load((ROOT / p).read_text(encoding="utf-8"))
 LOADS, VESSELS = load("interfaces/loads.yaml")["loads"], load("interfaces/barriers.yaml")["vessels"]
 # a function works if every load of each group has power ("all"), or if one of them has ("any")
 FUNCTIONS = {"tap water": "all", "plants watered": "all", "nutrient feed": "all", "fresh air": "any", "air at the bed": "all", "refrigerator": "all", "escape lights": "any", "alarms": "any", "hot water": "all", "cooling": "any", "drying": "any", "heating": "any", "remote messages": "all",
-             "plants lit": "any", "flush": "all", "cooking": "all", "frost": "any", "garden cooling": "all"}
+             "plants lit": "any", "flush": "all", "cooking": "all", "frost": "any", "garden cooling": "all", "gas fans": "all", "thaw water": "all"}
 LOSS = {"half A": lambda l: l["half"] == "A", "half B": lambda l: l["half"] == "B", "24 V supply A": lambda l: l["half"] == "A" and l["bus"] == "24 V", "24 V supply B": lambda l: l["half"] == "B" and l["bus"] == "24 V",
         "inverter A": lambda l: l["half"] == "A" and l["bus"] == "120 V", "inverter B": lambda l: l["half"] == "B" and l["bus"] == "120 V", "all house power": lambda l: l["half"] != "own"}
 STEPS = {"below 45%": 1, "below 35%": 2, "below 25%": 3, "below 12%": 4}
@@ -73,9 +73,9 @@ def backflow(vessels=None):
 
 
 def report():
-    t = ["# First tests of the connections", "", "Made by `python interfaces/first_tests.py --write`; do not edit. CALCULATED as tables of logic from today's designs, before the owners' corrections. Nothing was simulated or measured here.", ""]
+    t = ["# First tests of the connections", "", "Made by `python interfaces/first_tests.py --write`; do not edit. CALCULATED as tables of logic from the designs in main. Nothing was simulated or measured here.", ""]
     S = survive(); mark = {True: "works", False: "**lost**", None: "?"}
-    t += ["## IT-16, in part: what survives", "", "Before anybody touches a switch. The charge rows take **both** halves as equally low; in the house each half sheds by its own charge. Heating counts the backup heater too: with it alone, its battery lasts 16 to 30 hours. **?** = a load it needs has no half or step yet (`loads.yaml`). \"Works\" says only that every load on the list has power.", "",
+    t += ["## IT-16, in part: what survives", "", "Before anybody touches a switch. The charge rows take **both** halves as equally low; in the house each half sheds by its own charge. **Heating is the rooms' unit alone:** no burner and no electric heater is aboard, so with it lost everybody leaves (ICD-13). The gas fans carry a battery of their own on top. **?** = a load it needs has no half or step yet (`loads.yaml`). \"Works\" says only that every load on the list has power.", "",
           "| | " + " | ".join(FUNCTIONS) + " |", "| --- |" + " --- |" * len(FUNCTIONS)] + ["| " + n + " | " + " | ".join(mark[r[f]] for f in FUNCTIONS) + " |" for n, r in S.items()]
     t += ["", "**Not in this table:** the hand switches (panel to the other inverter, plug-in links), lights in lux, opening the exits, and the eight modes.", ""]
     t += ["## IT-12, scheme: faults that flood an open drop", "", "First the drops that guard drinking water, then the others. **Floods only if** the vessel is closed, or the inlet ends below its open rim; with the inlet 25 mm above an open rim the water spills over the rim first. The water design does not say which. An open path also needs lost pressure: the line normally stands at 1.4 to 2.7 bar.", "", "| Fault | Vessel | Filled by | What is left |", "| --- | --- | --- | --- |"]
@@ -83,7 +83,7 @@ def report():
     t += [f"| {' and '.join(f)} | {v}, {VESSELS[v]['name']} | {', '.join(i)} | {left} |" for f, v, i, left in rows]
     gaps = [l for l in LOADS if l.get("gap")]; known = [l for l in LOADS if l["run"] is not None and l["h"] is not None]
     t += ["", "## M-13: the load list", "", f"{len(LOADS)} loads, **{len(gaps)} with a gap**; {sum(l['run'] is None for l in LOADS)} without watts, {sum(l['half'] is None for l in LOADS)} without a half.", "",
-          f"The {len(known)} loads with watts and hours add up to {sum(l['run'] * l['h'] for l in known) / 1000:.1f} kWh/day at full run. That is a ceiling for these, not a day's use: lamps rarely run at their full figure, and the dosing machine's 36 W is an average for a garden of 40 m².", "",
+          f"The {len(known)} loads with watts and hours add up to {sum(l['run'] * l['h'] for l in known) / 1000:.1f} kWh/day at full run. That is a ceiling for these, not a day's use: lamps rarely run at their full figure, and the dosing machine's 36 W is an average for a garden of 40 m². **It says nothing about battery nights:** those have their own sums.", "",
           "| Owner | Load | Missing |", "| --- | --- | --- |"] + [f"| {l['owner']} | {l['n']} | {l['gap']} |" for l in sorted(gaps, key=lambda l: l["owner"])]
     return "\n".join(t) + "\n"
 

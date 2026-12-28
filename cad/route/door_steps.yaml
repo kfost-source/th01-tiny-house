@@ -3,21 +3,17 @@
 # Every size of flight, foot, rail and jaws comes from sim/door-steps/steps.yaml; holders, pins, sleeves and arms from chassis/frame-v1.yaml, steps_at_the_doors. Here stands only what neither of them gives, "chosen" so that it can be drawn.
 # One flight left-handed, one right-handed: the handrail stands on the side away from the door's hinge. The front flight and its arms ride in the truck.
 plan: gooseneck-7400
-blocks:              # last read from the plan file of bc6dc3e3; the plan file wins when it is there
-  rear steps: [2490, 3740, 860, 1520, 0, 200]
-  top plate at the glass door: [2490, 2737, 860, 1520, 652, 677]
-  "plate holder, sun side": [2750, 2963, 885, 935, 762, 887]
-  "plate holder, sun side, front leg": [2857, 2865, 885, 935, 652, 762]
-  "plate holder, sun side, rear leg": [2937, 2945, 885, 935, 652, 762]
-  "plate holder, door side": [2750, 2963, 1445, 1495, 762, 887]
-  "plate holder, door side, front leg": [2857, 2865, 1445, 1495, 652, 762]
-  "plate holder, door side, rear leg": [2937, 2945, 1445, 1495, 652, 762]
+blocks:              # last read from the plan file of DEC-084; the plan file wins when it is there
+  rear steps: [2490, 3834, 860, 1545, 0, 198]
+  top plate at the glass door: [3960, 4207, 860, 1520, 470, 495]
+  "plate holder, sun side": [3968, 4333, 865, 1137, 495, 545]
+  "plate holder, door side": [3968, 4333, 1145, 1417, 495, 545]
 holder: {bar: [50, 8], leg_z: [486, 708], play: 1, hole: 26}      # legs end 2 under the jaws' floor
 pin: {d: 25, z: 521, past: 10}
 arm: {side: 60, wall: 5, y: [760, 1407], z: 547, pin: [16, 930], plates: [90, 6]}      # y was from 745: thicker base plate and doubler push the sleeve's floor out to 758.4
 hands: {rear: 1, front: -1}      # side of the handrail along v: rear toward the far wall, front toward the rear
 front: {middle_y: [1213, 1493]}
-packet: {x0: 2490, floor: 0, middle_y: 1192.3}      # as far from the cover of the garden's floor gap (849.05) as fits, chosen
+packet: {x0: 2490, floor: 0, middle_y: 1202.5}      # 11 free to the cover of the garden's floor gap (849.05) and to the refrigerator (1,556), DEC-084
 chosen:
   jaw: {floor: 10, back: 10, lip_over: 39}      # floor under the crossbar, back on the house's side, lip over the whole crossbar
   latch: {high: [680, 740], slot: 12.4}
