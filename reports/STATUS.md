@@ -5,10 +5,11 @@
 ## The dosing machine is held to floor and wall (2026-12-28)
 
 - **Found by the owner in the web demo:** the parked machine hung 175 mm over the floor. Its platform was a line in the weight list and never drawn; the clash check cannot see a part that touches nothing.
-- **New holder that stays on, road and parked (DEC-089):** four arms under the wheels' plates, eight tongues in the machine's base tubes, two bars, two wall shoes, two legs, every screw, plate and bush. 109 pieces, 17.6 kg with a leak tray not yet drawn, 20 in the weight list. The machine is unchanged; screen, stop and door stay free.
+- **New holder that stays on, road and parked (DEC-089):** four arms under the wheels' plates, eight tongues in the machine's base tubes, two bars, two wall shoes, two legs, every screw, plate and bush. 132 pieces, 17.9 kg with leak tray, rails and the drain valve's bracket, 20 in the weight list. The machine is unchanged; screen, stop and door stay free.
 - **Loads of SAF-08 with any one fixing open, factor 1.5:** every part under its limit, the hardest at 88% (leg's plate at a knee screw). SIMULATED with book values, nothing built.
 - **New check:** `cad/route/dosing_hold_fit.py` follows the pieces from the machine to floor and wall and stops when one hangs in the air. No overlaps in a copy of draft 12.
-- **Read twice by a separate reader:** nine faults, then smaller ones, all worked in or named in the report. The mends after the second look are read by their author only.
+- **Read twice by a separate reader:** nine faults, then smaller ones, all worked in or named in the report. The mends after the second look, the leak tray and the valve's bracket are read by their author only.
+- **Leak tray starts at y 257, not 75:** the wheel cover fills the rest; a strip leads drops into the tray, a bead round the cover is still to be agreed with the shell.
 - **Unproven:** the machine's own frame on the road, long life and shaking, the shell's plates for these forces. SAF-08 stays unmet.
 - **Next:** the next whole-house drawing takes in `models/dosing_hold.py` and calls `dosing_hold.work` after `shell_points.work`; shell confirms wall plate (1.5 kN a screw) and feet (3.1 kN, 2.51 in the floor drawing); the web demo follows the drawing.
 - **Files:** `reports/gate-3/dosing-hold.md`, `cad/route/dosing_hold.yaml`, `sim/dosing-hold/`. DEC-089 is taken.
