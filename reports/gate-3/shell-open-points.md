@@ -10,8 +10,8 @@
 - **The units' own feet are still unproven,** because the makers' papers are silent. **Until a trial shows them, travelling with the units mounted stays forbidden,** as it already is for the welds. Straps over the units were tried on paper and left: they slow a fall and let the unit slide.
 - **The garden's 25 L tank hangs on the walls;** its spreader in the floor is dropped, four plates in the walls take its place.
 - **The bar for the rinse bag, rail B with the garden rack, and the cupboard FP-14 with 40 kg have their fixings.** The first two need a block of stronger foam over the garden window; the cupboard's bolts move.
-- **Still open: the folded steps.** Their straps have rings, while what stops them sideways and lengthwise is still to be drawn.
-- **Weight: 3.3 kg in,** the steps' stops still to come. The garden floor's 26.9 kg are booked already.
+- **Folded steps, crates and the air exchanger's two cuts are counted (section 4b).** The step's stops hold on the ring plates, two new rings fit at x 4,575, both cuts hold with a lower upper edge on the far wall. **Still open: what keeps the crates from sliding.**
+- **Weight: 4.0 kg in,** the steps' stops and the crates' rings in interior's list. The garden floor's 26.9 kg are booked already.
 
 ## 1. Holes for pipes
 
@@ -102,8 +102,43 @@ All behind the **inner** skin, with threaded bushes flush with it, loads by hand
 - **Rinse bag:** the bar may bear at most 50 off the wall, and its own wall plate stands at z 2,320 to 2,370. Yes to the two inserts 45 above the window's hole.
 - **Rail B:** its end plate covers z 2,364 to 2,424 and so the rack's old bolt. The rack's bolt goes down to z 2,335, its pull rises by 2%. Above z 2,400 the end plate stands on the inside angle: 2 mm of packing below it. Climate's condition stays: the strip above the garden's rear end is closed round the rail, and the slot at z 612 to 674 keeps 430 cm² free.
 - **Entrance cupboard FP-14 with 40 kg inside and 16 of its own: 1.72 kN, only 1.45 allowed at its old places,** because the bath ladder's plate lies 5 beside it (`fixing_points.py`). **Its bolts move to x 1,335 and 1,535, same heights: 1.75 kN of 1.80.** The list has counted 40 kg all along.
-- **Folded steps, 100 kg with everything on them. Rings: yes. Stops: still to be drawn.** The four load rings FP-59 move to **x 2,440 and 3,884, y 1,090 and 1,420,** plates as listed. There 4.05 kN are allowed; a ring gets 3.9 if one ring is open and all act as one stiff body, 1.5 with one strap lost. The new places also end the front ring's clash with floor plates 1 and 2. Rings lie flush, as they stand in the way out.
-- **The two straps run lengthwise and almost upright, so they hold the packet down and hardly stop it from sliding.** SAF-08 asks for **1.2 kN lengthwise and 0.74 kN sideways,** with 11 mm of room to the garden's foot and the refrigerator. **Interior draws a frame or stops for that,** bolted into the rings' plates, and counts their weight. Until then the steps' ride in the aisle stays unmet against SAF-08. The crates on top, up to z 600, need the same.
+- **Folded steps, 100 kg with everything on them. Rings: yes. Stops: drawn by interior, counted in section 4b.** The four load rings FP-59 move to **x 2,440 and 3,884, y 1,090 and 1,420,** plates as listed. There 4.05 kN are allowed; a ring gets 3.9 if one ring is open and all act as one stiff body, 1.5 with one strap lost. The new places also end the front ring's clash with floor plates 1 and 2. Rings lie flush, as they stand in the way out.
+- **The two straps run lengthwise and almost upright, so they hold the packet down and hardly stop it from sliding.** SAF-08 asks for **1.2 kN lengthwise and 0.74 kN sideways,** with 11 mm of room to the garden's foot and the refrigerator. **Interior has drawn two stop bars for that,** bolted into the rings' plates; section 4b counts them. With them the steps weigh 60 kg and the crates ride behind them. SAF-08 stays unmet there until the pull test.
+
+## 4b. Stop bars, crates' rings and the exchanger's cuts
+
+Interior's page `reports/gate-2/plan-5-places.md` (gate2/plan-5-places 3a2c6977) and climate's larger slots (gate3/climate-leak-paper 2f2bdfe3) asked for these.
+
+**Rings.** `sim/fixings/aisle_rings.py`: loads by hand (CALCULATED), foam and skins by model (SIMULATED, 30 mm). Steps 60 kg, crates 50 kg, 1.5 in every load, any one ring open. The floor carries the push downward, so only the upward pull counts here.
+
+| Asked | Answer | Upward on the hardest ring, kN | Left for tightening the straps, all on one ring |
+| --- | --- | --- | --- |
+| Stop bar in front, 0.74 more | **Yes** | 1.17 + 0.74 = 1.91 of 4.05 | 2.1 |
+| Stop bar at the rear, 0.76 more, and the crates' straps on the same rings | **Yes** | 1.64 + 0.76 = 2.40 of 4.05 | **1.6, two straps share it** |
+| 2.1 along the floor on the plate's M8 | **Yes** | glue between plate and skin 0.19 MPa; the bolts thread into the plate's own bushes | |
+| New rings at x 4,610 | **No:** the plate would end at x 4,690, the wall begins at 4,676, its inside angle at 4,636. **Yes at x 4,575,** y 1,090 and 1,420, in plates x 4,470 to 4,630, 25 off their middle | 0.98 of 2.5 | 1.5 |
+
+- **Straps are tightened by hand to at most 0.7 kN each** (70 kg of pull). A ratchet reaches several times that and would use up the rear ring alone. Interior chooses a strap with a buckle pulled by hand, or one that shows its tension.
+- Counted the older, harder way, 4 g downward taken as if it pulled, the rear ring gets 4.04 of 4.05 kN, with nothing left for tightening.
+- **The model reads low:** one ring at 5.3 kN, full load by the table, gives 0.78 of the foam's allowed stress. Against that 0.78, the rear ring at 4.04 uses 0.62, the front one at 3.07 uses 0.47. A new ring at 4.0 uses 0.97, so its limit is 3.2, and 2.5 with its neighbour beside it.
+- **New rings:** plates 160 x 160 x 8, y as the rings, all flush. A ring's cup is 60 wide, x 4,545 to 4,605; the crates end at x 4,544. **Crates 5 forward, x 3,945 to 4,539,** gives room and still clears the stop's foot (x 3,944).
+- **The strap across the crates has no place on these four rings,** which lie under the crates. Interior names its own points, then shell counts them.
+- **Those straps hold the crates down and leave them free to slide: SAF-08 asks for 0.59 kN forward, 0.37 rearward and sideways.** Forward they would lean on the folded steps' rear bar, which is sized for the steps alone. **Interior draws a stop for the crates.** The glass door is 132 behind them.
+
+**Two cuts in the side walls.** `sim/deck-shell/air_cuts.py`: whole shell on its frame, every road and storm case, glue whole and gone, cells of 100 mm and smaller at the cuts, SIMULATED. Both skins and the foam are taken out over the whole cut, more than the ducts need.
+
+| Cut, final | x | z | Skin beside it, of 75 MPa | Foam's shear beside it, of 0.10 MPa |
+| --- | --- | --- | --- | --- |
+| **Outlet, sun wall: yes as asked, larger** | 50 to 190 | **1,980 to 2,250** | 14 (12 without the cut) | 0.014 |
+| **Intake, far wall: yes up to z 2,395 only** | **90 to 310** | **2,215 to 2,395** | 55 (26 without) | 0.059 |
+
+- **Slots in the outer skin:** outlet z 1,980 to 2,110, intake z 2,215 to 2,325: climate's 130 and 110 high, both top edges 25 lower than before.
+- **Why the far cut stops at z 2,395:** from z 2,400 the inside angle glues the roof to the wall. A cut to 2,440 holds in the model (50 MPa), and it would open that glue joint over 250 mm at a corner where rain and wind work. **So the flat duct comes in 31 lower and 30 farther forward: x 90 to 310, z 2,299 to 2,395 at the wall.**
+- **50 mm of wall stay between intake and the hood's opening (x 360), the hardest spot.** One cell across it reads 40 MPa, three cells 55 at the lower corner, and a sharper look would read more. **So a strip of glass fibre 2 thick is glued on the inner skin there, x 310 to 360, z 2,190 to 2,395,** beside its 0.8 (its help is left out of the figures). If interior has the room, x 60 to 280 is kinder: 32 in place of 40 MPa on the same coarse cells.
+- The hood flap's frame and the box's glue share those 50 mm: 25 for each. CAD checks it.
+- The rest of the shell stays as it was: against the same cells without cuts, with all glue gone, bed windows, door and hatch keep their figures within 0.02, the bath window goes from 2.58 to 2.46. The lowest anywhere is the bed window on the sun side, 1.61 with all glue gone, the same with and without the cuts; coarser cells give 2.0 there.
+- **How to build it:** corners rounded, 20 or more; a glass-fibre box 2 thick in each cut, glued to foam and both skins, so wet air stays out of the foam; its floor falls outward. The inner skin is cut only where a duct comes in, the outer only at the slot. The old holes (sun x 860 to 1,010, far x 120 to 340 at z 2,355) go.
+- **Weight:** two boxes 0.85, glue 0.2, foam out 0.3: +0.7 kg. Interior's 2.1 kg for the new rings and plates cover the plates' 1.1.
 
 ## 5. Weight, line by line
 
@@ -121,26 +156,30 @@ CALCULATED from sizes unless marked.
 | Block of stronger foam over the garden window | +0.4 | hard points |
 | Shared plate for rail B and the rack, 0.21, in place of two single ones | 0 | hard points |
 | Rings FP-59 and cupboard FP-14 moved | 0 | |
-| Stops for the folded steps | open | interior |
-| **All** | **+3.3** | |
+| Boxes in the exchanger's two cuts, less foam | +0.7 | hard points |
+| Stops for the folded steps; two rings and plates for the crates | in interior's list | interior |
+| **All** | **+4.0** | |
 
 **Garden floor plates: 26.9 kg as drawn with bushes and strip** against 25.4 in shell's older sum. Revision 28 booked the 26.9, so nothing is left to book. **The garden's and the bar's plates may already hide in the 42 kg for hard points (ASSUMED there):** shared numbers decides.
 
 ## 6. Lists
 
 - **CAD:** sleeves and holes of section 1 (as in its table, with the slot), plate 3 without the drain's hole, roof panel 4 from y 160; posts 20 x 3, plug with stud, pin, low nut; both foam blocks; half pad as drawn; plates of section 4 (the garden tank's four wait for garden's 3D check); FP-14 and FP-59 at their new places, FP-32 and FP-44 cut.
+- **CAD and interior, from section 4b:** outlet cut x 50 to 190, z 1,980 to 2,250; intake cut x 90 to 310, z 2,215 to 2,395; strip of glass fibre beside the intake; new rings x 4,575, y 1,090 and 1,420, plates x 4,470 to 4,630; crates 5 forward.
 - **Climate:** your foot joint stays, the post brings a pinned stud; travel with mounted units only after the feet's trial.
 - **Plumbing:** holes 42 for pipes of 32; the front tank's two vents through one slot; heater's drain at x 67 in place of 65, cut 50.
 - **Garden:** four plates; rack's bolt at z 2,335 with a bracket that does not pry; rail B's packing.
-- **Interior:** bar's lever at most 50; stops for the steps; cupboard's bolts at x 1,335 and 1,535.
+- **Interior:** bar's lever at most 50; a stop and a cross strap's points for the crates, straps tightened to 0.7 kN at most; cupboard's bolts at x 1,335 and 1,535.
 - **Trailer:** overflow's second hole at 4,330/180, cut 42, and the heater's hole at 67/1,690, cut 50.
-- **Fixing list (`interfaces/fixing-points.yaml`):** the plates of section 4 as new lines, FP-14 and FP-59 to their new places; FP-32 and FP-44 cut beside the heater's hole; FP-06's old point at x 4,596 goes, it meets the garden tank's strip and garden's rack page has that shelf end at x 4,190.
+- **Fixing list (`interfaces/fixing-points.yaml`):** two new rings at x 4,575, y 1,090 and 1,420, plate floor 160 with its middle at x 4,550, 2.5 kN with tightening; FP-59 with 4.0 kN, tightening in it; the holes of exchanger outlet and bed air intake at section 4b's places; the plates of section 4 as new lines, FP-14 and FP-59 to their new places; FP-32 and FP-44 cut beside the heater's hole; FP-06's old point at x 4,596 goes, it meets the garden tank's strip and garden's rack page has that shelf end at x 4,190.
 - **Shared numbers:** the table of section 5; PT-56 with the foam block; a trial of one unit's feet beside PT-55, as a condition for travelling with mounted units. Open and unmet stay: SAF-08 until the pull tests, the welds' long life (PT-55), the units' feet.
 
 ## 7. Files
 
-`sim/deck-shell/floor_holes.py`, `sim/rear-units/small_parts.py`, `unit_arms.py`, `unit_posts.py`, `wall.py`, `sim/fixings/garden_floor.py`, results beside them, `tests/test_rear_units.py`. All runs were made in the cloud.
+`sim/deck-shell/floor_holes.py`, `air_cuts.py`, `sim/fixings/aisle_rings.py`, `sim/rear-units/small_parts.py`, `unit_arms.py`, `unit_posts.py`, `wall.py`, `sim/fixings/garden_floor.py`, results beside them, `tests/test_rear_units.py`. All runs were made in the cloud.
 
 ## 8. Readers
 
 First version: refused by a fresh separate reader with ten findings: straps that cannot hold a unit, a weld that softens the stud, the middle wall bolt left out of the foam run, FP-14 over its plate, folded steps free to slide, the stub's edge over yield on the road, the rack's prying bolt, the garden stand's own stop sign, one floor hole left out, small wording. All ten are worked in above. Second version, another fresh reader: refused until three points were mended (a nut lock that climate had already struck out, two floor plates under the heater's hole, a pin called visible that a tray hides), and six smaller ones. They asked for places and words, no new simulation, and are worked in; **these last mends are read by their author only,** and so are the two openings over the front dirty tank, added after that.
+
+Section 4b: a further fresh reader accepted it with seven mends (strap tension, a ring under the crates, a finer run beside the intake and smaller ones). All are worked in, with new runs for the ring and the wall, **read by their author only.**
