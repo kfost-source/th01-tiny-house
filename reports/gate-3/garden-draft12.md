@@ -16,7 +16,7 @@
 
 Measure: x from the front wall, y from the sun wall, z over the lower floor, mm.
 
-**Tried in the house's 3D model:** @@FIT@@
+**Tried in the house's 3D model:** joined with plumbing's newest branch (c4c540ad): 1,891 parts of the house, 134 pieces of plumbing, 73 pieces of ours: **PASS, 0 overlaps; all eight ways for hands and parts free.** Plumbing's own check on the same state, without our tank: PASS, 0 overlaps. Both know house draft 12 only.
 
 ## 1. The 25 L tank
 
@@ -95,7 +95,22 @@ It is the garden's feed tank, T-501: drinking water falls into it through open a
 - **Root tray 3 mm to the rear,** x 2,126 to 3,101: pan, liner, flat bar, ribs, eight packers, baskets, hold-down bars and both outlets. Then 4.4 mm to the leaf tray and 4.4 to the rack's rear uprights, drawn sizes. Two soft pads of 3 mm at each end, at y 80 and 700, keep the pans apart on the road.
 - **Catch tray x 2,775 to 3,122:** 15 and 12 mm past the bag. Hose 16 inside, 19 outside, 10 mm clear of it: (3,084, 549, 1,630), (3,142, 560, 1,600), (3,142, 560, 500), (3,128, 560, 440), down to z 115, so that it ends inside the floor tray. 3.7 L, 0.5 kg with the hose, summed.
 
-**Still open from before:** what holds bag and catch tray (27 kg full), and the 25 L catch for water that has rinsed off acid. **Until that one has a place, acid aboard is forbidden (SAF-46).**
+**What holds rinse bag and catch tray:** the interior thread's bar over the garden window, one end on the sun wall, the other in a shoe on the garden front's upper rail (`reports/gate-2/plan-5-places.md`, branch gate2/plan-5-places). **Yes from the garden, with conditions:**
+
+- **The front goes from 1.71 to 1.66 times to yield, 1.5 asked.** Our two runs of the frame gave 1.71 with 7.3 kg on the rail and 1.55 with 13.7; 1.9 kg more lie between them (CALCULATED by a straight line, the frame still to be run again). The front post's floor bolt pulls about 0.1 kN more: the hardest pair in the floor comes to about 5.6 of 6.3 kN. Full, only when parked, the rail carries 155 N.
+- **That uses up what the rail may take on the road:** the next thing hung on it needs a new run. Bag empty and strapped up, as the interior thread asks.
+- **The way is free past our parts in the model:** the vines' top rail lies 7 above the bar, the lift-out panel's channel 5 ahead of its end. Strings and the lamps' rods keep clear of x 2,900 to 3,000.
+- Until the front has been weighed, 1.66 is a figure on paper: a front 6 kg heavier on its rail would use up the rest.
+
+**Where the caught rinse water goes.** It may hold the whole bottle: 1 L of 1 N acid, 1 mole. The folding tub of 36 L catches the 22.5 L. It follows the same rule as the [can for rejected plant food](dosing-rejects.md): **only at pH 7 or more, by hand, into the rear dirty tank.**
+
+1. **The person comes first:** rinse for 15 minutes, get medical help. The tub can wait. Everybody else stays off, window open or fan on.
+2. Goggles and gloves on. **120 g of baking soda, dissolved in half a litre of water, slowly into the tub.** The whole bottle needs 84 g. Up to 24 L of carbon dioxide come out: face away, air moving.
+3. Stir, wait an hour, stir, dip a clear cup, test with a strip. **Under 7: once more 120 g and an hour. Under 7 again: it stays in the tub, lid of the bottle shut, and nobody pours it anywhere;** then it goes into closed cans for a collection point for chemicals.
+4. **7 or more:** read the rear dirty tank, 25 L have to be free. Pump it with the hand pump of section 2 through the capped funnel beside the dosing machine, 1.4 m away. Close the cap. Rinse tub and pump with clean water, the same way.
+5. While the tub stands full, the bottle stays shut and the machine off.
+
+The soda goes in after the rinse, so nobody rinses in soda water. **Still to be tried: bar, tub, blind walk, 15 minutes of water from a 22.5 L bag (1.5 L a minute), and these steps with thinned acid. Until then acid aboard is forbidden (SAF-46).**
 
 ## 4. Floor under the garden
 
@@ -149,6 +164,7 @@ Plate 3 needs its drain hole no longer; a plate already drawn with it holds as w
 - **Wiring:** line 910 and P-501 to the rear corner, P-501, UV-501 and XV-104 on KSPK1 and KSPK2, tape in the common wire, the switches of HV-106 and HV-107 in series on wire HV6.
 - **Control program:** a delivery begins at 24 L instead of 23; top-up twice without a delivery: call.
 - **Shell:** plates with threaded bushes behind the inner skin for ledge, rear plate, tie and straps, sizes in DEC-083. The floor needs no spreader any more.
+- **Interior:** yes to the shoe on the upper rail, section 3. The rinse tub needs a line on the acid card.
 - **Layout and interior:** a white column 220 wide, 235 deep up to z 1,615 beside the glass door, on top of the water cabinet; reach by mock-up.
 - **Shared numbers:** line "garden floor tray, feed tank's stand, hand pump" 3.59 instead of 3.86 kg, and whether the list held D5, D8 and the two posts; rack 95.8 kg; feed tank at x 4,526, y 116, z 1,280; floor tray 60 L at 1°; `tank_catch` is a feed tank for drinking water until a laboratory clears the water from the air.
 - **Trials to come:** tank filled for a week, tray filled for 24 hours, pump priming, one litre a minute over the lip, reach.

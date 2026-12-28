@@ -44,6 +44,8 @@ The machine's simulator forgets acid that is pumped while nothing flows. We let 
 
 **So it takes two slips at once after a fault: soda forgotten and the test skipped.** The weak point is pressing OK again and again without fresh soda. That is why the soda is ticked off on the card before every OK.
 
+**Water from the eye rinse** follows the same rule from its own folding tub: [steps](garden-draft12.md#3-root-tray-spout-catch-tray).
+
 ## Emptying, every day, about five minutes
 
 At the latest every second day, and always before the machine runs again after three idle days, because it then flushes 8 L.
