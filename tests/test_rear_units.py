@@ -90,3 +90,11 @@ def test_unit_step_at_the_cross_bolt_bends_the_arm_as_a_cantilever():
     import unit_posts as UP
     S, P = UP.solve("arm", 6); near = (abs(P[:, 0] - 12) < 7) & (P[:, 2] > UP.B / 2 - 1e-6)          # 1 kN up at 244 from the clamp
     assert abs(S[7][near][:, :, :].mean(1)[:, :3]).max() < 1.35 * 1000 * 232 / (RU.tube(40, 40, 3)["Iy"] / 20)
+
+
+def test_rings_in_the_aisle_carry_steps_crates_and_stops():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "sim/fixings"))
+    import aisle_rings as AR
+    front, both, new = AR.lift()
+    assert both + AR.STOP["rear"][0] + 2 * .7 < 4.05 and front + AR.STOP["front"][0] + .7 < 4.05 and new + .7 < 2.5          # kN, straps tightened to 0.7; 4.05 from fixing_points.py
+    assert all(x1 <= 4636 for x0, x1, y0, y1 in AR.plates(AR.FAR)) and AR.shear()["glue"] < 1          # clear of the wall's inside angle
