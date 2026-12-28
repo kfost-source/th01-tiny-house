@@ -34,10 +34,11 @@ A climate unit hangs above it, and its gas can burn. <!-- climate, SAF-25 -->
 **Every year**
 
 - [ ] Take power and battery from one alarm box: the other must chirp.* <!-- climate, SAF-41 -->
-- [ ] Go through the list of protections: test each one, replace what is past its date.† <!-- SAF-41, M-49 -->
-- [ ] Bolts between house and frame: mark still in line? <!-- SAF-37 -->
+- [ ] Go through the list of protections: test each, replace what is past its date.† <!-- SAF-41, M-49 -->
+- [ ] Bolts between house and frame: mark in line? <!-- SAF-37 -->
 - [ ] Relief valves. The air in both water pressure tanks: **twice a year.*** <!-- SAF-34 -->
 - [ ] **Twice a year, an electrician:** each 24 V supply off in turn, diodes, pause timers. Hob on, one hob alarm, reset: the hob has to stay off; then the other alarm.* <!-- electrical, SAF-41 -->
+- [ ] **Electrician, twice a year:** cold switches unplugged in turn, cold tap runs; garden floats lifted: filling stops, high one shuts all taps, reset. **Yearly, twin stop wires:** one off, units run; both off, they stop. Rear boxes: bar, padlock.* <!-- electrical, water, SAF-41 -->
 - [ ] **Twice a year, plumber and electrician, once hot water is allowed:** house valve unplugged, hot tap open: nothing may run. The pump's pressure switch unplugged, hot tap open: hot has to stop.* <!-- water, electrical, SAF-18 -->
 - [ ] [Steps at the doors](21-living-with-the-steps.md): play in the plastic sleeves at the pivots, slings, bolts.* <!-- SAF-40 -->
 
