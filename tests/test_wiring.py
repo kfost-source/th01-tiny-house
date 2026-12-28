@@ -599,6 +599,20 @@ def test_garden_feed_rests_at_gas_wet_floor_and_open_drain():
     assert not {"GARDENPUMPS", "DOSING"} & W.running().set(GTAPE=False).run
 
 
+def test_garden_top_up_ends_by_float_by_time_and_by_the_high_float():
+    """Asked by the garden: one float alone could send 165 L outdoors."""
+    h = W.running().set(FEEDT=False); assert "XV104" not in h.run and "IN_FEED_OK" not in h.run and {"WATERPUMP", "XV101"} <= h.run; h.set(FEEDT=True); assert "XV104" not in h.run and "XV104" in h.set(LEAKR=True).set(LEAKR=False).run      # the timer lets go with the valve, the latch stays
+    full = W.running().set(LS502=False); assert not {"XV101", "XV102", "WATERPUMP", "XV104"} & full.run and W.UNITS <= full.run
+    assert "WATERPUMP" not in full.set(LS502=True).run and {"WATERPUMP", "XV104"} <= full.set(LEAKR=True).set(LEAKR=False).run
+    assert "IN_GARDEN_LEVEL_OK" in W.running().run and "IN_GARDEN_LEVEL_OK" not in W.running().set(LS502=False).run
+    name = lambda k, n: f"{k} {n}"; high = lambda f: W.running().fault(**f).set(LS501=False, LS502=False).run      # looked at without XV-104, which may be the part that sticks open
+    left = {name(k, n) for k, n, f in W.single_faults() if {"WATERPUMP", "XV102"} <= high(f)}; assert left == {"frozen LS502"}, left      # only the float itself
+    def runs_on(f): h = W.running().fault(**f).set(FEEDT=False); g = h.copy().set(FEEDT=True); return "XV104" in h.run or "XV104" in g.run
+    late = {name(k, n) for k, n, f in W.single_faults() if runs_on(f)}      # five minutes over: goes on, or starts anew
+    assert late == {"frozen FEEDT", "stuck KFE", "weld ('910', 'KFE')", "weld ('928', 'FEEDT')", "weld ('928', 'KFE')", "weld ('928', 'LEAKR.5')"}, late
+    for k, n, f in W.single_faults(): assert not {"XV104"} <= high(f) or name(k, n) in ("weld ('910', 'LS501')", "frozen LS501"), n
+
+
 def test_the_tank_overflow_is_warmed_in_frost_only():
     assert "OVERFLOWWARM" not in W.running().run and "OVERFLOWWARM" in W.running().set(TOV=True).run
 
@@ -753,10 +767,10 @@ def test_what_the_night_sum_leaves_out_has_its_contact():
 
 
 def test_relays_that_can_hang_on_half_a_at_night():
-    """The bedtime sum counts 62 W, cold relays KOC1 and KOC2 included; 62.2 since KSPK1 and KSPK2 carry the garden's feed too, 3 Wh a night of the 80 to spare: everything held in, less what only half B can feed."""
+    """The bedtime sum counts 62 W, cold relays KOC1 and KOC2 included; 62.6 since KSPK1 and KSPK2 carry the garden's feed too and KFE holds, 9 Wh a night of the 77 to spare: everything held in, less what only half B can feed."""
     h = W.modes()["night on battery, both units"].set(OUT10=True); P = W.C["parts"]; only_b = {"L48B", "STOPB1", "STOPB2", "BUSB", "V24B", "INVB"}
     names = [r for r in W.COILS if r in h.on and not {f for i in W.MADE[r] for f in W.LINES[i]["from"]} <= only_b]
-    assert 59 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 62.25
+    assert 59 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 62.62
 
 
 def test_roof_edge_by_hand():
