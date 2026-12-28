@@ -55,3 +55,11 @@ def test_the_closing_check_starts_from_the_same_count_and_the_page_shows_it():
     assert len(r) == 150 and all(abs(x.grams - f["shared drying" + (", on top" if x.reading == "on top" else ""), x.outside_power, x.site]) < .2 for x in first.itertuples())
     m = r[r.change == "all four"].groupby(["reading", "outside_power"]).grams.mean(); a, b = "up to 12 kWh a day", "up to 4 kWh a day"; line = next(x for x in (ROOT / "reports/gate-2/plan-5-food.md").read_text(encoding="utf-8").splitlines() if x.startswith("| **All four**"))
     assert [int(x.strip(" *")) for x in line.split("|")[2:7]] == [int(m[k] + .5) for k in (("on top", a), ("on top", b), ("inside", a), ("inside", b), ("inside", "none"))]
+
+
+def test_food_on_the_renewed_household_list_and_the_pages():
+    r = pd.read_csv(ROOT / "garden/new_household_food.csv"); h = pd.read_csv(ROOT / "electronics/household/list.csv"); a, b = "up to 12 kWh a day", "up to 4 kWh a day"; n = r[r.change == "new list"]
+    assert len(r) == 75 and all(abs(x.household_kwh - h["hookup_kwh" if x.outside_power == a else "normal_kwh"].sum()) < .01 for x in n.itertuples())      # the list, once
+    m = n.groupby(["reading", "outside_power"]).grams.mean(); want = [str(int(m[k] + .5)) for k in (("on top", a), ("on top", b), ("inside", a), ("inside", b), ("inside", "none"))]
+    for f in ("reports/gate-2/plan-5-food.md", "reports/gate-1/food-choices.md"):
+        page = (ROOT / f).read_text(encoding="utf-8").splitlines(); cells = [x.split("**")[1] for t in ("| **Food if the post", "| **Food if only") for x in next(x for x in page if x.startswith(t)).split("|")[2:5] if "**" in x]; assert cells == want, f

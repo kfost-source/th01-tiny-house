@@ -1,0 +1,76 @@
+change,reading,outside_power,site,household_kwh,grams,outside_kwh_year,outside_kwh_day_worst,lamps_kwh,full_garden_months,in_band
+new list,inside,up to 12 kWh a day,Denver,15.17,253.5,5047.5,17.3,3.9,8.0,93.6
+new list,inside,up to 12 kWh a day,Minneapolis,15.17,174.0,5839.1,24.5,2.5,4.0,95.8
+new list,inside,up to 12 kWh a day,Seattle,15.17,183.7,5766.7,20.6,2.6,4.0,99.8
+new list,inside,up to 12 kWh a day,Phoenix,15.17,228.2,4785.1,14.2,3.3,6.0,91.9
+new list,inside,up to 12 kWh a day,Atlanta,15.17,170.7,5045.6,15.9,2.3,1.0,99.6
+new list,inside,up to 4 kWh a day,Denver,12.79,159.8,2766.3,15.1,2.2,0.0,91.6
+new list,inside,up to 4 kWh a day,Minneapolis,12.79,159.8,4448.4,22.3,2.2,0.0,95.8
+new list,inside,up to 4 kWh a day,Seattle,12.79,159.8,4238.8,18.3,2.2,0.0,99.8
+new list,inside,up to 4 kWh a day,Phoenix,12.79,159.8,2626.2,9.9,2.2,0.0,88.8
+new list,inside,up to 4 kWh a day,Atlanta,12.79,159.8,3737.0,13.5,2.2,0.0,99.6
+new list,inside,none,Denver,12.79,0.5,1918.2,12.1,0.1,,
+new list,inside,none,Minneapolis,12.79,0.1,3270.6,18.7,0.0,,
+new list,inside,none,Seattle,12.79,0.1,2854.7,13.6,0.1,,
+new list,inside,none,Phoenix,12.79,0.2,1850.0,7.5,0.1,,
+new list,inside,none,Atlanta,12.79,0.1,2560.1,10.0,0.0,,
+new list,on top,up to 12 kWh a day,Denver,15.17,358.8,6824.6,24.9,6.3,12.0,98.6
+new list,on top,up to 12 kWh a day,Minneapolis,15.17,312.3,8839.7,26.3,5.4,10.0,92.7
+new list,on top,up to 12 kWh a day,Seattle,15.17,328.5,9499.5,28.7,5.8,12.0,98.9
+new list,on top,up to 12 kWh a day,Phoenix,15.17,363.9,6856.1,21.6,6.6,12.0,95.6
+new list,on top,up to 12 kWh a day,Atlanta,15.17,350.9,8976.0,27.5,6.2,12.0,95.9
+new list,on top,up to 4 kWh a day,Denver,12.79,248.1,4073.0,15.1,3.8,8.0,93.5
+new list,on top,up to 4 kWh a day,Minneapolis,12.79,175.9,4929.7,22.3,2.5,4.0,95.8
+new list,on top,up to 4 kWh a day,Seattle,12.79,203.4,5197.3,18.3,3.0,4.0,99.8
+new list,on top,up to 4 kWh a day,Phoenix,12.79,213.7,3451.4,10.8,3.2,5.0,91.0
+new list,on top,up to 4 kWh a day,Atlanta,12.79,169.0,4081.3,13.5,2.3,3.0,99.6
+relays 37 W less,inside,up to 12 kWh a day,Denver,14.28,273.8,4971.1,16.4,4.4,8.0,94.0
+relays 37 W less,inside,up to 12 kWh a day,Minneapolis,14.28,184.3,5685.5,23.5,2.7,5.0,95.8
+relays 37 W less,inside,up to 12 kWh a day,Seattle,14.28,189.7,5540.3,19.7,2.8,5.0,99.8
+relays 37 W less,inside,up to 12 kWh a day,Phoenix,14.28,253.2,4804.4,14.3,3.8,9.0,92.9
+relays 37 W less,inside,up to 12 kWh a day,Atlanta,14.28,171.9,4884.8,14.9,2.4,5.0,99.6
+relays 37 W less,inside,up to 4 kWh a day,Denver,11.9,164.0,2605.2,14.1,2.2,0.0,91.6
+relays 37 W less,inside,up to 4 kWh a day,Minneapolis,11.9,159.8,4096.6,21.4,2.2,0.0,95.8
+relays 37 W less,inside,up to 4 kWh a day,Seattle,11.9,160.1,3935.0,17.4,2.2,0.0,99.8
+relays 37 W less,inside,up to 4 kWh a day,Phoenix,11.9,163.1,2452.2,8.9,2.3,2.0,89.2
+relays 37 W less,inside,up to 4 kWh a day,Atlanta,11.9,159.8,3383.8,12.5,2.2,0.0,99.6
+relays 37 W less,inside,none,Denver,11.9,4.3,1611.1,11.2,0.3,,
+relays 37 W less,inside,none,Minneapolis,11.9,0.3,2934.6,17.8,0.1,,
+relays 37 W less,inside,none,Seattle,11.9,0.1,2534.3,12.6,0.1,,
+relays 37 W less,inside,none,Phoenix,11.9,4.3,1534.4,6.5,0.2,,
+relays 37 W less,inside,none,Atlanta,11.9,0.1,2218.8,9.0,0.1,,
+relays 37 W less,on top,up to 12 kWh a day,Denver,14.28,358.8,6471.8,23.9,6.3,12.0,98.6
+relays 37 W less,on top,up to 12 kWh a day,Minneapolis,14.28,312.2,8487.9,25.3,5.4,10.0,92.7
+relays 37 W less,on top,up to 12 kWh a day,Seattle,14.28,328.4,9146.0,27.7,5.8,12.0,98.9
+relays 37 W less,on top,up to 12 kWh a day,Phoenix,14.28,364.0,6502.5,20.6,6.6,12.0,95.6
+relays 37 W less,on top,up to 12 kWh a day,Atlanta,14.28,350.9,8622.7,26.6,6.2,12.0,95.9
+relays 37 W less,on top,up to 4 kWh a day,Denver,11.9,248.1,3720.1,14.1,3.8,8.0,93.5
+relays 37 W less,on top,up to 4 kWh a day,Minneapolis,11.9,175.9,4577.0,21.4,2.5,4.0,95.8
+relays 37 W less,on top,up to 4 kWh a day,Seattle,11.9,203.4,4845.5,17.4,3.0,4.0,99.8
+relays 37 W less,on top,up to 4 kWh a day,Phoenix,11.9,213.8,3097.4,9.8,3.2,5.0,91.0
+relays 37 W less,on top,up to 4 kWh a day,Atlanta,11.9,169.0,3727.8,12.5,2.3,3.0,99.6
+warm trays and tank mats,inside,up to 12 kWh a day,Denver,15.17,248.0,5266.8,19.9,3.8,7.0,93.3
+warm trays and tank mats,inside,up to 12 kWh a day,Minneapolis,15.17,174.5,6200.6,27.7,2.4,3.0,95.8
+warm trays and tank mats,inside,up to 12 kWh a day,Seattle,15.17,183.5,5833.9,20.9,2.6,4.0,99.8
+warm trays and tank mats,inside,up to 12 kWh a day,Phoenix,15.17,226.7,4765.3,14.2,3.4,6.0,91.8
+warm trays and tank mats,inside,up to 12 kWh a day,Atlanta,15.17,170.2,5109.0,16.6,2.3,1.0,99.6
+warm trays and tank mats,inside,up to 4 kWh a day,Denver,12.79,159.8,3056.8,17.6,2.2,0.0,91.6
+warm trays and tank mats,inside,up to 4 kWh a day,Minneapolis,12.79,159.8,4830.5,25.6,2.2,0.0,95.8
+warm trays and tank mats,inside,up to 4 kWh a day,Seattle,12.79,159.8,4308.2,18.6,2.2,0.0,99.8
+warm trays and tank mats,inside,up to 4 kWh a day,Phoenix,12.79,159.8,2632.9,9.9,2.2,0.0,88.8
+warm trays and tank mats,inside,up to 4 kWh a day,Atlanta,12.79,159.8,3804.5,14.2,2.2,0.0,99.6
+warm trays and tank mats,inside,none,Denver,12.79,0.4,2207.2,14.7,0.1,,
+warm trays and tank mats,inside,none,Minneapolis,12.79,0.1,3651.9,22.0,0.0,,
+warm trays and tank mats,inside,none,Seattle,12.79,0.1,2924.1,13.9,0.1,,
+warm trays and tank mats,inside,none,Phoenix,12.79,0.2,1856.6,7.5,0.1,,
+warm trays and tank mats,inside,none,Atlanta,12.79,0.1,2627.4,10.6,0.0,,
+warm trays and tank mats,on top,up to 12 kWh a day,Denver,15.17,347.8,6909.1,23.9,6.0,12.0,97.7
+warm trays and tank mats,on top,up to 12 kWh a day,Minneapolis,15.17,300.5,8952.8,27.7,5.2,9.0,92.4
+warm trays and tank mats,on top,up to 12 kWh a day,Seattle,15.17,323.5,9452.8,28.7,5.7,12.0,98.9
+warm trays and tank mats,on top,up to 12 kWh a day,Phoenix,15.17,363.9,6862.8,21.6,6.6,12.0,95.6
+warm trays and tank mats,on top,up to 12 kWh a day,Atlanta,15.17,348.9,8948.0,27.0,6.1,12.0,95.9
+warm trays and tank mats,on top,up to 4 kWh a day,Denver,12.79,241.5,4240.8,17.6,3.7,6.0,93.0
+warm trays and tank mats,on top,up to 4 kWh a day,Minneapolis,12.79,175.5,5281.2,25.6,2.5,3.0,95.8
+warm trays and tank mats,on top,up to 4 kWh a day,Seattle,12.79,203.1,5262.0,18.6,3.0,4.0,99.8
+warm trays and tank mats,on top,up to 4 kWh a day,Phoenix,12.79,213.4,3455.8,10.8,3.2,5.0,91.0
+warm trays and tank mats,on top,up to 4 kWh a day,Atlanta,12.79,168.5,4143.2,14.2,2.3,3.0,99.6
