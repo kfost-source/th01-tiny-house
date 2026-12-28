@@ -107,7 +107,8 @@
 - **A second cold pressure switch, PS-104:** one stuck switch leaves the cold taps running by day and opens no hot valve without cold. Hot water stays forbidden.
 - **One bar over both lockable switches at the rear wall,** for work on units and trays (mock-up planned); inside the boxes the feeds stay live; a stuck KHW, KZS or PS-101 shows by lights.
 - **The garden's 25 L tank** gets a five-minute limit and a high float that shuts the whole house's water.
-- **Weight +1.9 kg,** likely sum 5,640.9 of 5,670, middle 5,727.9. The tray cables stand in revision 29 already.
+- **Taps rest at 75% of the front dirty tank's grey side,** by wire; the tape in the heater's sump is in the leak chain.
+- **Weight +1.95 kg,** likely sum 5,641 of 5,670, middle 5,727.9. The tray cables stand in revision 29 already.
 - Still to be copied to Kurt's computer.
 
 ## Climate: refrigerant leak at the rear wall, what paper can settle (2026-12-28)
