@@ -4,18 +4,18 @@
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains, legs and the tie points in the bed are still to be settled.
 
-**All weights are provisional.*** Only two people ride.
+**All weights provisional.*** Only two people ride.
 
 ## The truck, about 1,065 lb (483 kg)
 
-**Provisional: heights, rear axle to be checked again. Weigh first.*** <!-- guides, SAF-38 -->
+**Heights provisional.* The rear axle has little to spare: weigh first.*** <!-- guides, SAF-38 -->
 
 ![Truck bed from above](../../sim/loading/truck-with-steps.svg)
 
 **The day before**
 
 - [ ] Your things: 205 lb (94 kg) at most. Hard ones into four closed boxes, at most: B 37 lb (17 kg), D and E 29 (13) each, F 20 (9). **B tins; D, F tools; E food, cups.*** <!-- guides -->
-- [ ] Soft ones, clothes, bedding, into six bags of 15 lb (7 kg) at most. <!-- SAF-08, guides -->
+- [ ] Clothes and bedding into six bags of 15 lb (7 kg) at most. <!-- SAF-08, guides -->
 
 **Part 1: everybody up and out for good, BEFORE the truck backs under the house**
 
@@ -39,11 +39,11 @@
 
 | Place | Most |
 | --- | --- |
-| Aisle, rear end, on the folded steps: two crates: sport things, laptops in steel box; in frost tins, jars. Two chairs on top | 67 lb (30.5 kg) |
+| Aisle, rear end, on the folded steps: two crates: sport things, laptops in steel box; in frost tins, jars. Two chairs | 67 lb (30.5 kg) |
 | Entrance cupboard: books, pots, bedding | 79 lb (36 kg) |
 | Kitchen row; food drawers | 33 lb (15 kg); 9 lb (4 kg) |
 | Stairs | 28 lb (12.5 kg) |
-| Linen cabinet | 13 lb (6 kg) |
+| Linen cabinet; refrigerator | 13 lb (6 kg); 33 lb (15 kg) |
 | **At the front wall, and over the truck on bed deck or shelf** | **nothing** |
 
 - [ ] **Only these.** Hitch too heavy: empty the stairs first.* <!-- sway, SAF-38 -->

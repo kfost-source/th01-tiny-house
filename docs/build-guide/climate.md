@@ -96,9 +96,9 @@ Two small climate units, fresh air and steam extraction. **The diesel heater is 
 * [Multimeter, insulation tester and earth resistance meter]{Qty: 1, Cat: tool}
 
 1. Only after the second high-voltage test (E5) and with every alarm and protection tried (K6). Then unlock the units' breakers, after the gas is in and no leak is found.
-2. Only when the gas fans at both units, the free space round them and the wired alarm work, the test with a harmless gas has passed, and SAF-25 has been accepted in writing. **Today it is unmet.**
+2. Only when the gas fans at both units, the free space round them and the wired alarm work, the test with a harmless gas has passed, every other alarm is shown blind to the refrigerant (PT-74), and SAF-25 has been accepted in writing. **Today it is unmet.**
 3. The technician opens the valves and looks for leaks at every joint and at both sleeve ends.
-4. Pull one gas fan's wire: the compressors stop and the fault is shown. At the refrigerant alarm the gas fans keep running, the garden's fan stops and its flap shuts. At battery gas or smoke all fans stop.
+4. Pull one gas fan's wire: the compressors stop and the fault is shown. At the refrigerant alarm the gas fans keep running, each unit's own fan stops with its compressor, the garden's fan stops and its flap shuts. At battery gas or smoke all fans stop.
 5. Look again at the garden's floor gap and flap after step G6, with plants in, and at the joints after the first 80 km.
 6. Every 120 V wire added since step E5 gets its earth and insulation test before it is switched on.
 

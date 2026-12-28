@@ -1,0 +1,121 @@
+# A refrigerant leak at the rear wall: what paper can settle, and what only the gas test can answer
+
+2026-12-28, floor plan 5, main c2ab1f71. Answers the three points the [legal page](legal-page-finish.md) leaves with climate, and the vent question of [plumbing](plumbing-open-points.md). Decision: [DEC-088](../../decisions/DEC-088.md). Design stage: CALCULATED by hand (`sim/moisture/leak_paper.py`) from mostly ASSUMED inputs; trials come next. Sizes in mm.
+
+**SAF-25 stays UNMET, with or without the valves proposed here. With every fan off, nothing on paper brings the gas under a person's face or onto the garden tank's lid below its limit.**
+
+| Question | Answer |
+| --- | --- |
+| Person under the rooms' unit | **Settled as a rule only:** a service place, unit off, gas fans seen running, short visits. The danger itself stays |
+| A better way than the rule | **Shut-off valves outdoors that leave most of the gas there while a unit rests.** After a regular stop pump and lamp then stay at roughly 6 to 12% of what burns in place of 141; after a power cut or an alarm the gain is small. Proposed as the next design step, maker and technician first |
+| Rear landing | **No flame, smoking or grill within 3 m at least of the outdoor units, landing included; engines 10 m from the house, as SAF-23 says. At a gas alarm the rear door is no way out:** the trays reach over both its sides |
+| Order of the gas fans | **Stays as written, provisional,** with a condition: every other alarm is shown to be blind to this gas before a valve is opened. **New: the unit's own fan stops with its compressor** |
+| Garden's rear post | Strength and the shared wall plate belong to shell and garden. For the gas only two things count, section 4 |
+| Dirty tank's vent against our air intakes | **4.59 and 4.14 m level, 3.05 asked: fits.** The front tank's vent has no place yet; section 5 says where it may stand |
+| Damp air in Minneapolis | Garden lamps at 80% there: 95.3% of the hours, 95 asked, about 18 g of food a day less |
+
+## 1. A person under the rooms' unit
+
+**Every fan off, share of the burnable limit, average / middle of the stream:**
+
+| Leak | Person's face | Garden tank's lid | Pump and lamp | Floor |
+| --- | --- | --- | --- | --- |
+| All 0.49 kg in one minute (SAF-25) | 375 / 525% | 429 / 601 (246 / 344 if it leaves through four holes) | 101 / 141 | 31 / 43 |
+| 10 kg an hour, the fastest the [product standard](https://www.wko.at/sbg/gewerbe-handwerk/sanitaer-heizung-lueftung/info-nr.-46c-2--iec-60335-2-40-rlv--formeluebersicht--03.12..pdf) expects in one of its sums | 237 / 331 | 283 / 396 | 52 / 73 | 15 / 21 |
+| 60 g a minute, the faster rate of a [Japanese trial](https://jsrae.or.jp/committee/binensei/1.6Imamura.pdf) | 139 / 195 | 172 / 240 | 27 / 38 | 8 / 11 |
+| 10 g a minute, its slower rate | 48 / 67 | 61 / 85 | 8 / 12 | 2 / 3 |
+
+- **Even a slow leak can burn within an arm's length under a unit.** At the face 4 g a minute already reach 25% on average. **The formula is made for a point far above the place;** the tray's holes are spread over 580 mm, so face and lid lie too near and the pump only one and a half lengths away. Read face and lid as "far over" and the pump's figures as rough.
+- **With the rooms' unit's gas fans running and all gas caught** the middle of the stream has 33% in the one-minute leak, 41 with one fan dead, 9 to 17 in the two slower ones. The garden's unit has 41, 56 with one fan dead. **With the unit's own fan on the gas leaves ahead of the tray: 58% on "high", about 78 on "medium", 96 on the slow step** ([garden-dryer.md](garden-dryer.md)). Whether the tray catches the gas is the open question.
+- **Breathing limit, found:** [29,000 ppm, 74 g/m³](https://codes.ohio.gov/assets/laws/administrative-code/rules/4101/2/4101$2-11-01_eff_10_15_25.pdf) in Ohio's code table of 2025, a quarter of the burnable limit. Older prints say 19,000 ppm, 49 g/m³; [ASHRAE's addendum of 2022](https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/34_2022_a_20221230.pdf) corrected such figures and seems to hold both. Read through a page reader. **We take the stricter one, 16% of the burnable limit,** until the standard itself is read. So SAF-25 really allows 16%, below its own 25, and the stream under the running fans holds two to three times that in a fast leak. Whoever stands there leaves at once.
+- **The product standard is milder than our rule:** up to 1.82 kg of this gas it sets no room size (same table). Ours is 0.49 kg a unit. **This eases nothing:** the standard counts on a unit as sold, over open floor, and ours hangs over a person, a pump and a lamp.
+
+**Ways compared**
+
+| Way | What it gives, every fan off | Costs | |
+| --- | --- | --- | --- |
+| **Rule: service place, unit off, fans seen running** | nothing; it makes the meeting of person and leak rare | 0 | **counts now** |
+| Technician pumps the gas outdoors before long work or repairs there | the same as the next row, for that day | a visit; a known step in [such manuals](https://www.manualslib.com/manual/2277152/Lg-Ls243hlv3.html?page=69) | **before planned repairs under a tight unit.** Leak known or suspected: compressor stays off, the technician takes the gas out with their own machine, because a pump-down can draw air into the pipes |
+| **Two valves outdoors that shut without power, compressor empties the indoor side at each stop** | **after a regular stop:** 4 to 10 g left indoors; middle of the stream at pump and lamp 6 to 12%, face 35 to 67, lid 45 to 85. **After a power cut, the red switch or an alarm** the emptying fails: about 200 g may stay, pump 82%, face 361. **While it runs: nothing for a fast leak,** the valves come too late | about 2 kg and $600 for both units (ASSUMED); it changes a listed machine, so only with its maker | **next design step** |
+| The same valves without emptying | about 200 g may stay indoors as liquid (ASSUMED): pump 59 / 82%, face 258 / 361 | the same | out |
+| Unit in another place | the rear wall is the only one | | out ([gas-leak-fix.md](gas-leak-fix.md)) |
+| Smaller charge | pump and lamp bear about 50 g in a minute on average, 30 in the middle; no unit on sale comes near | | out |
+
+- **What the valves change:** a cracked pipe on the road, or while the unit rests after a regular stop, finds a few grams to let out. The units heat or dry many hours, nights included, and then the whole charge is there. The product standard knows such valves and asks that they shut by themselves without power. Gas that leaks past them, the maker's yes and a heat pump that runs both ways are open. The control has to leave the compressor off at a refrigerant alarm: no emptying then.
+- **Nobody opens or shuts a service valve but the technician.** Pumping down for too long ruins the compressor, says the same manual.
+
+**Sign at the machine's screen and beside the pump, in both build pages and the handbook:** "GAS UNIT ABOVE YOU. Both climate units off at the panel. Gas sensor quiet. See the gas fans of both turn; one stands still: no work here. Glass door open. No flame. Keep it short. Hiss, smell of oil or alarm: walk out by the front door, touch nothing." The same rules stand in the [weekly routine](../../handbook/routines/4-weekly.md).
+
+## 2. The rear landing
+
+The landing's holders end 65 beside the outdoor units, the plate itself perhaps 40; the garden pair's screwed joint sits 557 from the door's opening, at a person's head height.
+
+- **At the joint, at head height, calm air:** 0.4 m below it a one-minute leak gives 280% of the burnable limit, 10 kg an hour 164 (rough, too near for the formula). It can burn there.
+- **In calm air a one-minute leak at the units gives 63% of the burnable limit on the ground under the lower unit, 31 under the upper one, on average** (middle 1.4 times that, 89 and 44); with 10 kg an hour 32 and 16. Wind thins it: about 3% at 1 m/s if it mixes over half a metre by two (ASSUMED), with richer streaks in it. **In calm air the gas can also gather on the ground:** the whole charge in a layer of 0.1 m at a quarter of the limit reaches about 6.4 m from the house.
+- **Rule: at least 3 m around the outdoor units, landing and steps included, stay free of flame, smoking, grill and heater, at all times.** The figure is ASSUMED and unproven until PT-47; the pool above reaches farther. Engines stay 10 m from the house (SAF-23). **At a hiss or an alarm the 40 m of card 6 count.**
+- **At a gas alarm the way out is the front door, or a bed window.** Both leak trays reach over the rear doorway, 109 and 123, and leave 528 between them: whoever goes out there passes under one. This fits [card 6](../../handbook/cards/6-refrigerant-leak.md), and the rear door is outside the count of ways out anyway. **A sign on the inside of the glass door, at eye height:** "GAS ALARM: USE THE FRONT DOOR. In bed: the bed window. Touch no switch. Front way blocked: leave here at once, upright, without stopping." **Outside, beside the door:** "Gas units here. No flame, no smoking within 10 ft (3 m). Gas alarm: go 130 ft (40 m) away."
+- **The wet steps stay unmet** (5,400 ohm of 24,000). That is work for trailer and wiring. Climate adds one thing: with a dead tray cable melt water can spill there, so that alarm also means "keep off the rear steps".
+- Only the test and a technician can say whether gas from an outdoor joint comes in through the open door.
+
+## 3. Order of the gas fans
+
+| What sounds | Gas fans | Why |
+| --- | --- | --- |
+| Refrigerant alone, warning or alarm | **run on; the unit's own fan stops with its compressor** | they thin the gas: 33% in place of 141 at pump height, if the tray catches it. The unit's own fan would blow it past the tray: 58 to 96% |
+| Smoke, battery gas, unknown gas or carbon monoxide, alone | **stop** | together they push 266 L/s from the ceiling to the floor. In 30 s that is 29% of the rooms' air, in 60 s 57%: people would lose the clear air near the floor |
+| **Two at once, refrigerant among them** | **stop** | a fire is the likelier and faster killer. **The price is high:** in a fast leak then 141% at the pump, 525 at the face, 601 on the lid, and pump, lamp and machine may still have power, because the warning takes up to a minute and the alarm up to 30 s. So people leave at the first sound, whichever it is |
+| Dead sensor, dead gas fan | the others run on; compressors, hob and machines stop | as wired |
+
+Looked at: refrigerant always wins (fans would stir a real fire's smoke), and stopping a minute late (costs the clear air just while people leave). Both out. **This is the order wiring and interface sheet already hold; it stays provisional until a fire engineer agrees.**
+
+**Its weak point is a false second alarm.** A burst pipe throws a mist of oil and cold fog, and a smoke alarm may take it for smoke (ASSUMED). Then the fans stop in the very leak they are there for. So, **before a gas valve is opened, a new trial: each smoke, battery gas, unknown gas and carbon monoxide detector is held in the real refrigerant,** by the technician, outdoors, in a small bag, first at 25% of the burnable limit, then richer, mixed with nitrogen so that it has no air to burn with (our sums go over 100%). It stays silent and still answers to its own test gas afterwards; smoke alarms get a puff of oil mist too. One that answers is replaced. No smoke alarm hangs within 2 m of a climate unit (ASSUMED, fire thread decides).
+
+## 4. The garden's rear post
+
+It holds on paper, 1.71 times to yield. What is left is a wall plate for rail B and the rack's bolt, and both rails' ends: shell and garden draw them. For the gas only this counts: the strip above the garden's rear end stays closed round the rail, and the slot at z 612 to 674 keeps 430 cm² free. The post touches neither.
+
+## 5. Tank vents and our air
+
+The hole called "bed air intake" (far wall, x 120 to 340) is meant to feed the fresh-air exchanger: the flat duct over the stairs starts there ([quiet-air.md](../gate-2/quiet-air.md)). **The piece from its end (y 1,612) to the exchanger (y 853) is undrawn,** and "fresh air intake" would be the better name. The second hole that draws air in is the hood's flap (x 360 to 860).
+
+| Level distance, m | Fresh air intake | Hood's flap | Asked |
+| --- | --- | --- | --- |
+| Rear tank's vent, 4,376 / 104 (plumbing's newest way) | 4.59 | 4.14 | 3.05: **fits** |
+| Our own used air, exchanger's outlet on the other long side | 2.49 | 2.42 | 3 (SAF-14, [order sheet](../../manufacturing/order-sheets/06-air.md)): **misses.** Over the roof the way is about 2.95. The outlet has to go rearward, x 2,113 or more for 3 m level from the intake, or the maker's sheet allows less: layout |
+| Hood's outlet | 3.59 | 3.07 | 3: fits |
+
+- **Front dirty tank's vent: no place found in plan or plumbing file.** The tank lies right under the intake. To keep 3.05 m level from both holes the vent has to leave the roof **at x 2,946 or more at the sun side's edge (y 60), 3,658 in the middle, 3,902 at the door side.** For plumbing.
+- **Battery gas mouth, 1.33 m from the tank vent:** with the fire review. Climate's fans stop at battery gas; both intakes then draw nothing.
+
+## 6. Damp air in Minneapolis
+
+Run again today (`garden/drying_no_duct.py`, SIMULATED, plants' real light, night limits in): lamps full **93.1%** of the hours in the band, the food page's own reading 93.4; **lamps at 80%: 95.3%,** 95 asked. **Chosen: the garden's lamps get a setting for damp places, 80%, used there.** It costs about 18 g of food a day and no weight. Three tenths of a point are thin: plants that give a quarter more water, a dead unit or silent nights still miss it. A second exchanger with a drain (17.7 kg) has neither place nor weight.
+
+## 7. What only the heavy-gas test can answer
+
+Trials PT-47 (plywood copy) and PT-20 (finished house), before any gas valve is opened:
+
+1. Does the tray catch the gas, with the unit's fan off and on, one gas fan dead, the louvre in heating?
+2. What does a person breathe at the machine's screen, and what stands on the garden tank's lid?
+3. Does gas get into the boxes over the door, or through the slot into the garden?
+4. How strong is it in the rear doorway and on the landing, door open? **New for PT-47.**
+5. What is left with every fan off? Our sums say it fails there.
+
+**If the valves outdoors become real:** the same test with 10 g let out in a minute, for the unit at rest.
+
+**The garden's new tank stand** (branch gate3/garden-tank-stand, 0f1714e8): **yes, provisional, on the conditions of [climate-draft12.md](climate-draft12.md), section 6.** The lid at 287 under the fan is better than 257: with every fan off about 215% of the burnable limit on it in place of 246, counted for a leak through four holes; from one place the table above gives 429 at the older height. Still far over. The top-up valve (x to 4,511, z to 1,725) stands 5 ahead of the fan's box, 36 to its sun side and 145 under it, the suction line 3 ahead and about 221 under it: both at the stream's edge, so they take little of its air (judged by eye, the air contact of that fan shows it). Kept free: everything under the box between lid and fans, x 4,516 to 4,676, y 80 to 660. The gas test reads at the valve too.
+
+## 8. For the others
+
+- **Shared numbers:** the blind-detector trial of section 3 as a new test; the doorway and landing as places of PT-47; SAF-25's text stays. Lamps' setting for damp places.
+- **Guides:** the daily routine asks for the unit off and a quiet sensor; both units off and "gas fans seen running" are missing there. Card 6 lets the rooms unit's own fan run on in a leak: it has to stop, the gas fans run on. "Keep off the rear steps" at the tray alarm. Sign on the glass door.
+- **Plumbing:** the front tank's vent.
+- **Wiring and control program:** the units' own fans stop with their compressors at refrigerant; ICD-07 left that to climate.
+- **Layout:** exchanger's outlet and the undrawn piece of its duct.
+- **Fire:** order of the fans, places of the smoke alarms.
+- **Buying:** ask first for a unit whose maker allows shut-off valves outdoors.
+- **Weight:** 0 now; about 2 kg if the valves come.
+
+## 9. Reader
+
+One fresh separate reader (Claude): "not yet", twelve findings, worked in above. The worst: the reason for stopping the fans claimed that all sparks are off by then; pumping down lacked a stop for a leaking unit; the joint at head height was left out of the landing's sum; "no engine within 3 m" would have allowed one at 4. **These mends are read by their author only.**

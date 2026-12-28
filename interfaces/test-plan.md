@@ -1,5 +1,7 @@
 # Test plan for the connections, Gate 3
 
+**2026-12-28: read this page with the newer decisions.** Diesel heater, separate dryer, mushroom box, wet-pad fan and water zones are out of the design (DEC-058, DEC-061, DEC-076); a step or row that tries one of them falls away. Limits for cold, wind and battery come from the requirements and [ICD-13](ICD-13-cold-night-alarm.md), whatever a row here says. No test on this page has been run on hardware.
+
 **DRAFT**, 2026-12-24. Run so far, all in part: IT-07 with assumed loops, IT-12 for the scheme, IT-16 as a table, IT-24 for dead pipes, first sums of IT-41, IT-42 and IT-44, hand sums of IT-45, IT-46, IT-47, IT-48, IT-49 and IT-50. See [first tests](first-tests.md) and [dead pipes](dead-pipes.md). It says how each connection (ICD-02 to ICD-07) and each safety point will be proven **by simulation or check**. Tests on real parts belong to a later gate and are only named. Trailer, body and positions are left out until the trailer is chosen; a test that needs them is marked **waits for the body**.
 
 **Pass limits** come from the requirement named beside them. Where no requirement gives one, our own value is marked PROPOSED and needs its owner's yes.

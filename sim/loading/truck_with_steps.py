@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Picture and weights of the truck bed with the front steps in it, for the owners' packing page: plan.yaml with the changes of front_steps.py (DEC-084). Provisional until the shared numbers have counted the truck's rear axle again.
+"""Picture and weights of the truck bed with the front steps in it, for the owners' packing page: plan.yaml with the changes of front_steps.py (DEC-084). Rear axle counted on 2026-12-28, about 4,050 of 4,100 lb (reports/gate-4/loading-plan.md); heights stay provisional until measured on a real truck.
   python sim/loading/truck_with_steps.py
 Writes truck-with-steps.svg."""
 import sys
