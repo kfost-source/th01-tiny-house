@@ -4,6 +4,7 @@ Gas law at one temperature, gauge pressures in bar. Water's growth from the usua
 import json, math
 from itertools import combinations, product
 from pathlib import Path
+import yaml
 import caught_water as W, empties as C
 HERE = Path(__file__).parent; D = C.load(); B = D["behind_house_valve"]; ATM = 1.013
 GROWTH = {(10, 30): .0040, (20, 10): -.0015, (8, 65): .0195, (43, 20): -.0072}      # share of the volume
@@ -30,15 +31,15 @@ def house_valve():
         night_from_the_tank_l=[round(8.0 - gas(8.0, B["AC-101"]["gas_bar"], a), 1) for a in (start, stop)])
 
 
-FAULTS = ("none", "PS-102 stuck on 'cold water there'", "PS-102 stuck on 'wanted'", "PS-103 stuck on 'wanted'", "PS-103 dead", "XV-102 stuck shut", "XV-102 stuck open", "lamp dead", "light sensor stuck on 'lit'", "relay 'wanted' stuck in", "XV-105 stuck open", "XV-106 stuck open")
+FAULTS = ("none", "PS-102 stuck on 'cold water there'", "PS-102 stuck on 'wanted'", "PS-104 stuck on 'cold water there'", "PS-104 stuck on 'wanted'", "PS-103 stuck on 'wanted'", "PS-103 dead", "XV-102 stuck shut", "XV-102 stuck open", "lamp dead", "light sensor stuck on 'lit'", "relay 'wanted' stuck in", "XV-105 stuck open", "XV-106 stuck open")
 
 
-def hot_without_cold(guard=True):
-    """A hot tap stands open: in which states can hot water reach the mixer while no cold water does? Every single dead part, with water ahead of XV-102 and without it, before the lamp is lit and after. guard False: hot valves open at all times, as lines 907 and 908 stand today."""
+def hot_without_cold(guard=True, pair=True):
+    """A hot tap stands open: in which states can hot water reach the mixer while no cold water does? Every single dead part, with water ahead of XV-102 and without it, before the lamp is lit and after. guard False: hot valves open at all times, as lines 907 and 908 stand today; pair False: PS-102 alone, without PS-104."""
     bad = []
     for f, supply, late in product(FAULTS, (True, False), (False, True)):
-        called = f != "PS-103 dead" or f in ("PS-102 stuck on 'wanted'", "relay 'wanted' stuck in"); lit = f == "light sensor stuck on 'lit'" or late and called and f != "lamp dead"; house = f == "XV-102 stuck open" or f != "XV-102 stuck shut" and called and lit; cold = supply and house
-        there = f == "PS-102 stuck on 'cold water there'" or cold and f != "PS-102 stuck on 'wanted'"; relay = not guard or called and lit and there; hot = (relay or f == "XV-105 stuck open") and (relay or f == "XV-106 stuck open")
+        called = f != "PS-103 dead" or f in ("PS-102 stuck on 'wanted'", "PS-104 stuck on 'wanted'", "relay 'wanted' stuck in"); lit = f == "light sensor stuck on 'lit'" or late and called and f != "lamp dead"; house = f == "XV-102 stuck open" or f != "XV-102 stuck shut" and called and lit; cold = supply and house
+        there = all(f == f"{s} stuck on 'cold water there'" or cold and f != f"{s} stuck on 'wanted'" for s in (("PS-102", "PS-104") if pair else ("PS-102",))); relay = not guard or called and lit and there; hot = (relay or f == "XV-105 stuck open") and (relay or f == "XV-106 stuck open")
         if hot and not cold: bad.append(f"{f}{'' if supply else ', no water ahead of XV-102'}{'' if late else ', lamp still dark'}")
     return bad
 
@@ -51,10 +52,10 @@ def rear_tank():
 
 
 def boxes():
-    o = {n: v["body"] for n, v in D["places"]["water_bay"].items() if isinstance(v, dict)}; w = D["caught_water"]; x, y = w["own_hole"]["at"]; f = w["own_hole"]["rim_z"]; o["rooms funnel"] = [x - 25, x + 25, y - 25, y + 25, f - 35, f]
+    o = {n: v["body"] for n, v in (D["places"]["water_bay"] | D["places"]["cold_switches"]).items() if isinstance(v, dict)}; w = D["caught_water"]; x, y = w["own_hole"]["at"]; f = w["own_hole"]["rim_z"]; o["rooms funnel"] = [x - 25, x + 25, y - 25, y + 25, f - 35, f]
     for i, (a, b) in enumerate(zip(w["hoses"]["rooms unit"][2:], w["hoses"]["rooms unit"][3:])): o[f"rooms hose {i}"] = [min(a[0], b[0]) - 7, max(a[0], b[0]) + 7, min(a[1], b[1]) - 7, max(a[1], b[1]) + 7, min(a[2], b[2]), min(max(a[2], b[2]), 1000)]
     o["cold riser with foam"] = [4386, 4414, 6, 34, 85, 1000]; h = D["heater_bay"]; c = h["coil"]; mx, my = c["middle"]; r = c["across"] / 2
-    return {"water bay": o, "heater bay": {"tank 25 L": h["tank_25_l"]["box"], "heater's box": [10, 690, 1642, 2142, 50, 380], "coil": [mx - r, mx + r, my - r, my + r, *c["z"]], "third tread": [238, 500, 1640, 2144, 669, 689], "its front": [473, 488, 1640, 2144, 462, 667], "fourth front": [223, 238, 1640, 2144, 691, 897], "mixer group": [240, 468, 1890, 2085, 385, 665]}}
+    return {"water bay": o, "heater bay": {"buttons": h["buttons"]["box"], "heater's box": [10, 690, 1642, 2142, 50, 380], "coil": [mx - r, mx + r, my - r, my + r, *c["z"]], "third tread": [238, 500, 1640, 2144, 669, 689], "its front": [473, 488, 1640, 2144, 462, 667], "fourth front": [223, 238, 1640, 2144, 691, 897], "mixer group": [240, 468, 1890, 2085, 385, 665]} | {f"{n} with rod": [x - 20, x + 20, y - 20, y + 20, z, D["heater_outlet"]["rods"]["to_z"]] for n, (x, y, z) in D["heater_outlet"]["valves"].items()} | {f"entry pipe {n}": b for n, z in (("cold", h["entry"]["cold"][2]), ("hot", h["entry"]["hot"][2])) for b in ([6, 34, 1640, 1760, z - 14, z + 14],)} | {"relief funnel": h["relief_funnel"]["box"], "entry pipes to the bay": [6, 235, 1746, 1774, 381, 435]}}
 
 
 def reach():
@@ -65,6 +66,18 @@ def reach():
     top = max(v[5] for k, v in b.items() if k.startswith("suction") and v[0] < x + 25 and v[1] > x - 25) + 1; out = [x - 25, x + 25, y - 25, 320]
     ways = {"funnel, 50 wide": [*out, top, top + tall], "flap, 50 wide": [*out, top, top + flap], "tube or flat fingers, 70 wide and 38 high, to the rim": [x - 48, x + 22, y, 320, 152, 190]}
     return {n: [k for k, v in b.items() if all(w[i] < v[i + 1] and v[i] < w[i + 1] for i in (0, 2, 4))] for n, w in ways.items()}
+
+
+def vent():
+    """SAF-46 as DEC-078 reads it: the vent's end against every opening of the plan. 3 m, or 0.92 m over the top of a door or a window that opens; 3.048 m, measured level, from every air intake (legal thread, 2026-12-28). Fixed glass, outlets and holes in the floor are left out."""
+    p = yaml.safe_load((HERE.parent.parent / "cad/route/plans/gooseneck-7400.yaml").read_text(encoding="utf-8")); v = D["rear_tank_vent"]; x, y = v["way"][-1][:2]; z = v["top_z"]; o = {}; W = {"sun": -137, "far": 2283, "rear": 4813}
+    for q in p["openings"]:
+        if q["side"] not in W or q.get("opens") == "fixed" or "outlet" in q["name"] or "pipes" in q["name"]: continue
+        c = lambda t, r: min(max(t, r[0]), r[1]); near = (W["rear"], c(y, q["u"]), c(z, q["v"])) if q["side"] == "rear" else (c(x, q["u"]), W[q["side"]], c(z, q["v"])); m = math.dist((x, y, z), near) / 1000; level = math.dist((x, y), near[:2]) / 1000; over = (z - q["v"][1]) / 1000
+        o[q["name"]] = dict(m=round(m, 2), level_m=round(level, 2), over_its_top_m=round(over, 2), ok=q["kind"] in ("door", "window") and (m >= 3 or over >= .92) or level >= 3.048)
+    x, y, X, Y, h, r = 4884, 215, 41, 105, 4140, 2640      # mouth of the battery's gas pipes, x 4,843 to 4,925, y 110 to 320, up at home and down on the road (gooseneck-7400.yaml, house_changes.yaml)
+    vx, vy = v["way"][-1][:2]; o["battery gas mouth"] = {n: round(math.dist((vx, vy, z), (x - X, min(max(vy, y - Y), y + Y), t)) / 1000, 2) for n, t in (("at home", h), ("on the road", r))} | {"ok": False}      # 2.3 m asked round a possible flame, sim: gas-in-wind.md
+    return o
 
 
 def overflow():
@@ -88,11 +101,13 @@ def tail():
     t = D["rear_tank_overflow"]["warm_tail"]; r = D["rear_tank_overflow"]["outside_mm"] / 2; return dict(open_down_to_c=round(-t["heat_w"] * math.log((r + t["foam_mm"]) / r) / (2 * math.pi * .035 * t["metres"])))
 
 
-def clash(): return [f"{g}: {a} / {b}" for g, o in boxes().items() for (a, p), (b, q) in combinations(o.items(), 2) if all(p[i] < q[i + 1] and q[i] < p[i + 1] for i in (0, 2, 4))]
-def weight(): k = D["kg_open_points"]; return dict(added_kg=round(sum(k.values()), 2), likely_sum_before_kg=5668, limit_kg=5670, could_come_out_kg=round(sum(q["kg"] for q in D["could_come_out"]), 2))
+def clash():
+    meant = lambda a, b: a.startswith("entry") and b.startswith("entry") or "heater's box" in (a, b) and (a + b).count("with rod")      # one pipe run; the wool leaves the rods their corner
+    return [f"{g}: {a} / {b}" for g, o in boxes().items() for (a, p), (b, q) in combinations(o.items(), 2) if not meant(a, b) and all(p[i] < q[i + 1] and q[i] < p[i + 1] for i in (0, 2, 4))]
+def weight(): k = D["kg_open_points"]; return dict(draft_13_kg=round(sum(D["kg_draft13"].values()), 2), added_kg=round(sum(k.values()), 2), likely_sum_before_kg=5668, limit_kg=5670, could_come_out_kg=round(sum(q["kg"] for q in D["could_come_out"]), 2))
 
 
-def main(): r = dict(behind_the_house_valve=house_valve(), hot_without_cold={"hot valves wait for the cold side": hot_without_cold(), "as wired today": hot_without_cold(False)}, rear_tank=rear_tank(), overflow=overflow(), overflow_end=tail(), pressure_to_spare_bar=hot_side(), in_the_way_to_the_rooms_funnel=reach(), clash=clash(), weight=weight()); (HERE / "plumbing_points.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
+def main(): r = dict(behind_the_house_valve=house_valve(), hot_without_cold={"hot valves wait for the cold side": hot_without_cold(), "as wired today": hot_without_cold(False)}, rear_tank=rear_tank(), overflow=overflow(), overflow_end=tail(), vent=vent(), pressure_to_spare_bar=hot_side(), in_the_way_to_the_rooms_funnel=reach(), clash=clash(), weight=weight()); (HERE / "plumbing_points.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
 
 
 if __name__ == "__main__": print(json.dumps(main(), indent=1))

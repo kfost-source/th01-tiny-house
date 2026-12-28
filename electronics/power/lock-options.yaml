@@ -48,3 +48,13 @@ key-each-time:
   add:
     - {n: 124, from: [V12G1], row: [F1, KBS1, /KBO$h1, [[KEY.$h1, KAK$h1, /KS$h], [KPM$h1, [[/KRN$h1], [/KS$h, KR1$h]]]]], to: [KPM$h1]}
     - {n: 125, from: [V12G2], row: [F1, KBS2, /KBO$h2, [[KEY.$h2, KAK$h2, /KSC$h], [KPM$h2, [[/KRN$h2], [/KSC$h, KR1$h]]]]], to: [KPM$h2]}
+no-proof:
+  title: "The key for every start, and no proof from the maker at all: the lock reads only the box's 'allowed' contacts and our own relays (2026-12-28)"
+  drop: [113, 114, 124, 125, 127, 128, 131, 132, 133, 134, 135, 136]
+  add:
+    - {n: 113, from: [STOP$h1], row: [[[[[START.$h1], [OUTS.$h1, /PARK.$h3]], KPM$h1, KARM$h, TW.$h, /KAD$h, /KAC$h], [KS$h, KPM$h1, TF.$h1], [KS$h, KBO$h1], [KS$h, KR1$h, [[KAD$h], [KAC$h]]]]], to: [KS$h]}
+    - {n: 114, from: [STOP$h2], row: [[[[[START.$h2], [OUTS.$h2, /PARK.$h4]], KPM$h2, KARM$h, TW.$h, /KAD$h, /KAC$h], [KSC$h, KPM$h2, TF.$h2], [KSC$h, KBO$h2], [KSC$h, KR1$h, [[KAD$h], [KAC$h]]]]], to: [KSC$h]}
+    - {n: 124, from: [V12G1], row: [F1, KBS1, /KBO$h1, [[KEY.$h1, KAK$h1, /KS$h], [KPM$h1, [[/KAD$h, /KAC$h], [/KS$h, KR1$h]]]]], to: [KPM$h1]}
+    - {n: 125, from: [V12G2], row: [F1, KBS2, /KBO$h2, [[KEY.$h2, KAK$h2, /KSC$h], [KPM$h2, [[/KAD$h, /KAC$h], [/KSC$h, KR1$h]]]]], to: [KPM$h2]}
+    - {n: 127, from: [STOP$h1], row: [KS$h, KR1$h, VEQ.$h1, KBS1, [[[[BOXB.$h1], [BOXO.$h1]], KPM$h1], [KBO$h1, TB.$h1, /KAL$h1]]], to: [KBO$h1]}
+    - {n: 128, from: [STOP$h2], row: [KSC$h, KR1$h, VEQ.$h2, KBS2, [[[[BOXB.$h2], [BOXO.$h2]], KPM$h2], [KBO$h2, TB.$h2, /KAL$h2]]], to: [KBO$h2]}

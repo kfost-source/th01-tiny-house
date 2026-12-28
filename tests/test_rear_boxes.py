@@ -4,6 +4,7 @@ import math
 from itertools import combinations
 from pathlib import Path
 
+import pytest
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -33,6 +34,16 @@ def test_devices_fit_low_enough_to_reach():
         assert y[0] > t and all(b - a > d[1] for a, b in zip(y, y[1:])) and y[-1] + d[1] < wide - t and all(len(s[u][r]) <= len(y) for r in ("low", "high"))
     assert B["x"][1] - B["x"][0] > d[0] + 2 * t + 20 and s["z"]["low"] + d[2] < s["z"]["high"] and s["z"]["high"] + d[2] < high - t
     assert B["z"][0] + s["z"]["low"] + d[2] / 2 <= 2000
+
+
+def test_one_bar_holds_both_lockable_switches():
+    """Middle of the first low slot in each box; the bar reaches past both handles, stays over the boxes and off the units' free space."""
+    s, b, r = B["slots"], B["bar"], B["bar"]["reach_y"]
+    for u in ("rooms", "garden"):
+        assert "locks this feed" in s[u]["low"][0]; mid = B["y"][u][0] + s["y"][u][0] + s["device"][1] / 2
+        assert abs(mid - b["handles"][u]) <= 1 and r[0] <= mid - 18 and mid + 18 <= r[1]
+    assert B["y"]["rooms"][0] <= r[0] and r[1] <= B["y"]["garden"][1] and abs(B["z"][0] + s["z"]["low"] + s["device"][2] / 2 - b["handles"]["z"]) <= 1 and b["handles"]["z"] - 30 > H["door_top"]
+    assert b["kg"] == pytest.approx(b["size"][0] * b["size"][1] * (r[1] - r[0]) * 7.85e-6 + .056, abs=.01)      # the flat, and 56 g of hinges
 
 
 def test_glands_have_room_between_the_rows():

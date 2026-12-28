@@ -106,6 +106,7 @@
 1. Run three days with plain water. Cut the power in the middle of a batch.
 2. **No acid before the rinse of step D5 has passed.** Fill and try it again the same day, with a second person beside it. Goggles and gloves on. Only then fill the stocks and the acid.
 3. Feed one loop, measure by hand, then the others.
+4. **A climate unit with gas that can burn hangs over the machine's screen.** Before work there: both climate units off, gas sensor quiet, gas fans of both seen running (one stands still: no work), glass door open, no flame, short visits. Hiss, smell of oil or alarm: out by the front door, touch nothing. A sign says so at the screen, at the water pump and on the glass door (DEC-088).
 
 **Hold point:** Stop on fault and a second measurement. **Limit:** Everything off within 1 s of a power cut. Hand meter agrees within the machine's own limits. (Source: ICD-01)
 

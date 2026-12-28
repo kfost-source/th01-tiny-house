@@ -26,7 +26,7 @@ Start 07:00, one person, with a helper there for ladders, climb and pull tests (
 | 50 miles | 17:29 (22:24) | 16:33 (21:12) |
 | 100 miles | 19:05 (00:00) | 18:09 (22:48) |
 
-Extra time from the table above, about half an hour, comes on top. A tired person at 22:00 who still has to test anchors is the danger. **So for one person: anchors waiting at the new place, about 50 miles, and only if it ends in daylight.** With the remote pull of option C the extra time is 45 to 75 minutes instead of 30. Otherwise pack one day, sleep elsewhere, drive the next. Where the empty house may stand that night is still to be settled.
+Extra time from the table above, about half an hour, comes on top, and since 2026-12-28 another 40 minutes for the steps at both doors (70 if slow, [moving day](moving-day.md)). **Hanging and taking off the steps stays with two people** until one alone has tried it. A tired person at 22:00 who still has to test anchors is the danger. **So for one person: anchors waiting at the new place, about 50 miles, and only if it ends in daylight.** With the remote pull of option C the extra time is 45 to 75 minutes instead of 30. Otherwise pack one day, sleep elsewhere, drive the next. Where the empty house may stand that night is still to be settled.
 
 ## What stays with two people
 

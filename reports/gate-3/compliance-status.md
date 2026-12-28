@@ -1,16 +1,18 @@
 # The house as it now stands against the rules
 
+**Newest, 2026-12-28: [lamps, tank vent, handrail and the five points of floor plan 5](legal-page-finish.md).**
+
 2026-12-25, for the shorter gooseneck (7.4 m body, bed over the truck). **Newest: what the [second floor plan](plan-2-against-rules.md) changes, and eight points for layout.** Public sources and our own reports only. Nobody was contacted. Updated later the same day with the [draft papers](inspection-papers.md): labels, build record, photos, drawings, serial number. **Nothing here says that the house is road legal, certified, insurable or safe.** "Met on paper" means only that our own plans or sums fit the rule as we read it.
 
 ## Result
 
-The [compliance matrix](../../requirements/compliance-matrix.csv) now has 57 lines, 14 of them new, each with a result, a reason and its source.
+The [compliance matrix](../../requirements/compliance-matrix.csv) now has 59 lines, 16 of them new, each with a result, a reason and its source.
 
 | Result | Lines | What it means |
 | --- | --- | --- |
 | Met on paper | 9 | Size, height, length, private trips, waste into tanks. Some only for the states named |
 | **Unmet** | **6** | Battery, refrigerant, heater exhaust, load in the truck; fire barrier and stair headroom, both only for a dwelling permit |
-| **Unknown** | **34** | Standard still to be read, part not chosen or drawn, still to be shown to work, or it depends on the state |
+| **Unknown** | **36** | Standard still to be read, part not chosen or drawn, still to be shown to work, or it depends on the state |
 | Does not apply | 8 | For example the manufactured-home rules while the body stays under 8 ft |
 
 Battery, refrigerant and heater exhaust miss **our own** safety rules. The outside rules for them were read only in part, so whether those are broken is unknown.
@@ -24,7 +26,7 @@ Battery, refrigerant and heater exhaust miss **our own** safety rules. The outsi
 | Length | Extra side lamps from 30 ft overall | About 7.8 m, 25.6 ft: not needed |
 | Raised deck | Two paths outside from each sleeping area | A window on each side, large enough on paper. Ladders are still to be finished, 60 seconds unmet with one window |
 | Rear glass door | Second way out must be in another wall than the main door | Designed on paper (PR 67) and drawn in the [second floor plan](plan-2-against-rules.md), but without its steps. No sample |
-| Lamps | Clearance lamps front and rear near the top, three red lamps in the middle at the rear, and more (CM-48) | No lamp plan |
+| Lamps | Clearance lamps front and rear near the top, three red lamps in the middle at the rear, and more (CM-48) | Lamps drawn, heights fit; two rear reflectors missing, three lamps partly hidden ([page](legal-page-finish.md)) |
 | Outdoor units, rear bar | States decide; no private-trailer text found | One unit under the deck, one behind the rear wall. About 7.8 m in all. Only 9 mm a side is left for side lamps, hinges and ladder holders |
 | Diesel heater | Exhaust not under the vehicle, not close under a front deck, 0.9 m from powered air intakes | Newest plan: ahead of the wheels, out to the sun side. About 1.6 m from the bath window; our rule is 3 m. **No good place found yet** |
 | Load in the truck | May not come loose | 429 kg by the loading plan. No known tie points in the bed; the soft bags in the cab have one belt or none |

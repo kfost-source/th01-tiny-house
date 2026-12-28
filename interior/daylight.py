@@ -31,7 +31,7 @@ def build(name):
     r = "".join((wall("wall", f, (0, X0), (ZD, H)) if X0 else "") + wall("wall", f, (X0, L), (0, H)) for f in ("y0", "yD")) + wall("wall", "x0", (0, D), (ZD, H)) + (wall("wall", "xs", (0, D), (0, ZD)) if X0 else "") + wall("wall", "xL", (0, D), (0, H)) + wall("ceiling", "zH", (0, L), (0, D)) + wall("floor", "z0", (X0, L), (0, D))
     r += Y.quad("floor", "deck", [(0, 0, ZD), (X0, 0, ZD), (X0, D, ZD), (0, D, ZD)]) if X0 else ""; boxes = {}
     for k, x in c["boxes"].items():
-        if x["box"][5] <= 0 or x.get("outside") or "inside" in x or x.get("later") or x["kind"] in ("bath", "rail") or k in ("garden tanks", "drinking water", "water treatment", "catch tank"): continue
+        if x["box"][5] <= 0 or x.get("outside") or "inside" in x or x.get("later") or x.get("mode") == "road" or x["kind"] in ("bath", "rail") or k in ("garden tanks", "drinking water", "water treatment", "catch tank"): continue
         q = m3(x["box"])
         if k.startswith(("garden top", "garden rear end")): continue      # clear film; the front one is part of the pane below, which runs to the ceiling
         if k == "garden glass front":      # glass, already drawn as the pane at the trays' edge; here only its frames: 4 posts 60 wide, a rail at the top, sizes ASSUMED

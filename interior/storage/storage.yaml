@@ -1,80 +1,74 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # What two people own, and where it lives. litres, kg. Everything ASSUMED unless a line says otherwise. Read by storage.py.
 # A thing: [litres when put away, kg, home when parked, place on the road, litres on the road if different]
-limit: {all: 270, truck: 120, house: 150}      # params/th01.yaml, DEC-040, reports/gate-4/loading-plan.md
+# Places of floor plan 5 with DEC-084 (reports/gate-2/plan-5-places.md): shelf over the bath and shelf over the rear door are gone, the dryer is out of the entrance cupboard, box A and the boxes under the front steps shrank.
+limit: {all: 250, truck: 120, house: 130}      # DEC-040, DEC-065
 things:
   clothes:
     clothes of this season, two people: [100, 18, clothes cupboard, truck bags]
-    clothes of the other season: [80, 12, shelf over the bath, truck bags]
+    clothes of the other season: [80, 12, truck bags, truck bags]      # stay in two of the soft bags; fetched twice a year
     "coats and rain things, four": [60, 6, hooks in the bath, truck bags]
     "shoes in use, four pairs": [40, 4, stairs, stairs]
-    "boots and other shoes, four pairs": [40, 4.5, shelf over the bath, stairs]
+    "boots and other shoes, four pairs": [40, 4.5, truck boxes, stairs]
     laundry of five days: [40, 0, clothes cupboard, none]       # its weight is in the clothes
   bedding:
-    "duvet, pillows, sheets in use": [0, 5, on the bed, cleaning cupboard, 80]
-    "spare sheets, one blanket": [40, 4, clothes cupboard, linen cabinet]
-    "towels and cloths": [35, 5, linen cabinet, truck bags]
+    "duvet, pillows, sheets in use": [0, 5, on the bed, entrance cupboard, 80]
+    "spare sheets, one blanket": [40, 4, clothes cupboard, entrance cupboard]
+    "towels and cloths": [35, 5, entrance cupboard, truck bags]
   kitchen:
-    "pots, pans, lids": [35, 7, kitchen, truck boxes]
-    "plates, cups, cutlery": [30, 6, kitchen, truck boxes]
+    "pots, pans, lids": [35, 7, pots pull-out, entrance cupboard]
+    "cups and everyday plates": [12, 2.4, kitchen, truck boxes]
+    "other plates, cutlery": [18, 3.6, kitchen, food drawers]
     "knives, bowls, storage boxes, foil": [40, 5, kitchen, kitchen]
-    "kettle, pressure cooker, blender": [35, 5, cleaning cupboard, kitchen]
+    "kettle, pressure cooker, blender": [35, 5, pots pull-out, kitchen]
   food:
-    "bought food, dry and tins": [60, 30, food pull-out, truck boxes]      # about 30 days at the 1,015 g a day of the garden study's menu
+    "tins, jars, dry food in the drawers": [32, 16, food drawers, truck boxes]      # with the next line about 30 days at the 1,015 g a day of the garden study's menu
+    "rest of the dry food": [28, 14, kitchen, truck boxes]
     fresh food in the fridge: [0, 15, fridge, fridge]
   bath and cleaning:
     "wash things, medicine, first aid": [25, 5, linen cabinet, linen cabinet]
-    toilet and kitchen paper: [30, 3, shelf over the bath, food pull-out]
-    "vacuum cleaner, mop, bottles": [35, 8, cleaning cupboard, cleaning cupboard]
-    folding rack to dry laundry: [15, 2, shelf over the bath, kitchen]
+    toilet paper: [12, 1, linen cabinet, linen cabinet]
+    kitchen paper and reserve: [8, 1, kitchen, kitchen]      # 10 L less than before: buy less at a time
+    "vacuum cleaner, mop, bottles": [35, 8, entrance cupboard, entrance cupboard]
+    rinse tub, folded: [13, 0, entrance cupboard, on the steps]      # its 1.2 kg are furniture; on the road flat on the folded rear steps. DEC-084
   work and papers:
-    "two laptops, screen, cables, camera": [30, 8, shelf over the rear door, aisle crates]
+    "two laptops, screen, cables, camera": [30, 8, entrance cupboard, aisle crates]      # top shelf, in a lidded steel box, never charging there
+    lidded steel box for the laptops: [0, 1.5, entrance cupboard, aisle crates]
     "papers, passports, in a lockable box": [10, 4, stairs, stairs]
-    books: [15, 8, stairs, truck boxes]
+    books: [15, 8, entrance cupboard, entrance cupboard]
   tools and garden:
     "house tools, screws, spare parts": [40, 18, stairs, truck boxes]
-    "garden scissors, pots, seeds": [20, 3, cleaning cupboard, kitchen]
-    "straw for mushrooms, four bags": [30, 4, cleaning cupboard, cleaning cupboard]
-    spare filters: [10, 1, shelf over the rear door, kitchen]
+    "garden scissors, pots, seeds": [20, 3, entrance cupboard, kitchen]
+    "straw for mushrooms, four bags": [30, 4, entrance cupboard, entrance cupboard]
+    spare filters: [10, 1, entrance cupboard, kitchen]      # garden and house together
   free time:
     "sport, walking, hobby": [75, 15, truck boxes, aisle crates]
     two folding chairs for outside: [30, 6, truck bed, on the aisle crates]
-    empty bags: [30, 3, shelf over the bath, food pull-out]
+    empty bags: [30, 3, truck cab, truck cab]
   waste:
-    clean packaging for recycling: [35, 0, cleaning cupboard, none]        # emptied before a move
+    clean packaging for recycling: [35, 0, entrance cupboard, none]        # emptied before a move
     bin for the rest: [15, 0, kitchen, none]
-places:                      # litres usable; kg on the plan's own label (interior/short/plan.py, gate2/interior-short, 374a64e); height of the bottom above the floor
+places:                      # litres usable; kg on the label; height of the bottom above the floor. Litres of floor plan 5's blocks by the plan's own share, unless a line says otherwise
   clothes cupboard:          {l: 192, kg: 10, at: 1063, note: "over the truck: empty on the road"}
-  shelf over the bath:       {l: 374, kg: 25, at: 2100, note: "over head height, in the bath's damp air: closed boxes"}
-  linen cabinet:             {l: 77, kg: 15, at: 0, note: "101 less the strip of 60 mm for the shower's pipes, C by the reviewer"}
-  stairs:                    {l: 110, kg: 60, at: 0, note: "about 270 L under the treads less water heater 80 and catch tank 40, 0.73 usable, A. The plan's 243 forgot heater, tank and the treads' slope"}
-  cleaning cupboard:         {l: 176, kg: 20, at: 0, note: "shares its place with the mushrooms"}
-  kitchen:                   {l: 134, kg: 80, at: 0, note: "new row of 1,300 mm: 795 beside the fridge x 500 x 750 mm, 0.45 usable, A"}
-  shelf over the rear door:  {l: 52, kg: 10, at: 2110}
+  linen cabinet:             {l: 41, kg: 15, at: 0, note: "245 x 500 x 450 x 0.75, after the closed strip of 60 mm for the pipes"}
+  stairs:                    {l: 102, kg: 60, at: 0, note: "heater and catch tank taken off"}
+  entrance cupboard:         {l: 250, kg: 50, at: 0, note: "about 440 L clear without the closed box behind the grab bar, 0.57 usable, A; the plan's factor gives 391. Fixing FP-14 counted with 40 kg inside"}
+  kitchen:                   {l: 131, kg: 65, at: 0, note: "hob block 67 and kitchen 64"}
+  pots pull-out:             {l: 100, kg: 12, at: 240, note: "closed metal case, hardly burning things only"}
+  food drawers:              {l: 34, kg: 17, at: 985, note: "tins, glass and china only. Label 17 kg ASSUMED"}
 road:                        # what each place takes on the road
   truck bags: {l: 282, kg: 42}
-  truck boxes: {l: 215, kg: 78}
+  truck boxes: {l: 144, kg: 63}
   aisle crates: {l: 120, kg: 50}      # 60 L each, A
-  stairs: {l: 110, kg: 20}
-  linen cabinet: {l: 77, kg: 15}
-  cleaning cupboard: {l: 176, kg: 20}
-  kitchen: {l: 134, kg: 55}
-  food pull-out: {l: 61, kg: 30}
-boxes:                       # the truck's closed boxes: outside mm, kg of belongings (sim/loading/plan.yaml), what goes in: [litres, kg]. Box C has the two seats
+  stairs: {l: 102, kg: 20}
+  linen cabinet: {l: 41, kg: 15}
+  entrance cupboard: {l: 250, kg: 40}
+  kitchen: {l: 131, kg: 55}
+  food drawers: {l: 34, kg: 17}
+boxes:                       # the truck's closed boxes beside and under the front steps (sim/loading/front_steps.py): outside mm, kg of belongings, what goes in: [litres, kg]. Boxes A and C are gone
   wall: 9                    # mm of plywood
-  A: {out: [780, 780, 95], kg: 15, has: {books: [15, 8], "plates, cups, cutlery": [18, 3.6]}}
-  B: {out: [850, 315, 400], kg: 28, can: 10, has: {"pots, pans, lids": [35, 7], "bought food, dry and tins": [40, 20]}}      # can: litres lost to the 8 L water can, A
+  B: {out: [850, 315, 232], kg: 28, can: 10, has: {"tins, jars, dry food in the drawers": [32, 16], "rest of the dry food": [2, 1]}}      # can: litres lost to the 8 L water can, A
   D: {out: [500, 480, 175], kg: 13, has: {"house tools, screws, spare parts": [28, 12.6]}}
-  E: {out: [800, 310, 200], kg: 13, has: {"bought food, dry and tins": [20, 10], "plates, cups, cutlery": [12, 2.4]}}
-  F: {out: [250, 400, 300], kg: 9, has: {"house tools, screws, spare parts": [12, 5.4]}}
-gone:                        # in the first plan, lost with the new kitchen row
-  wall cupboards: 114
-  hob cupboard: 30
-  shelf over the kitchen window: 32
-entrance:                    # new: food pull-out against the power bay's side, below the breaker panel. 405 mm are free between door frame and bay
-  box: [230, 550, 1300]
-  inside: [170, 500, 1200]
-  usable: .6
-  own_kg: 14                 # 1.9 m2 of board at 5.95 and 2.7 for slides, A
-  moving_kg: 6               # of these, what slides with the food, A
+  E: {out: [800, 310, 200], kg: 13, has: {"rest of the dry food": [20, 10], "cups and everyday plates": [12, 2.4]}}
+  F: {out: [250, 400, 300], kg: 9, has: {"house tools, screws, spare parts": [12, 5.4], "rest of the dry food": [6, 3]}}
 heavier: 1.3                 # a household with 30% more, A
