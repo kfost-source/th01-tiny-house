@@ -2,6 +2,16 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Connection sheets, brought up to main (2026-12-28)
+
+- **What changed:** `interfaces/` follows main c2ab1f71 (decisions up to DEC-078). Start with [who answers what](../interfaces/owed.md); where each point stands: [disagreements-status.md](../interfaces/disagreements-status.md). **15 of 55 newer and 12 of 61 older disagreements are open.**
+- **New:** the sway study asks for emptier tanks on the road (4, 3 and 2 L) than SAF-05, SAF-48 and the READY lamp (N-55). Until settled the smaller numbers count.
+- **Corrected:** the cold night sums used a larger battery than the one aboard. At -15 °C with one half carrying all, an aged battery gives about 1.5 hours, less than the 2 hours for leaving: everybody leaves at the first sound (ICD-13, CALCULATED).
+- **Also open, found by the separate reader:** the program and the drawn green lamps fall short of the 90% that SYS-006 asks at bedtime (N-48); card 3, SAF-21 and the program give different limits for heat (N-32, N-46). Until settled the stricter one counts.
+- **Settled:** card 4 and ICD-13 name the same marks (N-49); 29 mm between battery and guard are accepted, to be measured with the batteries hung (ICD-14, CALCULATED).
+- **Review:** one separate reader, 20 findings, worked in, corrections still to be read again; battery gas left out.
+- **Unproven:** everything here is on paper. 30 of 59 loads have a gap. The fixing points are still to be read against house draft 12. Left out: branches that were unmerged on 2026-12-28.
+
 ## Ten failure rows for hot water, drains and the rear boxes (2026-12-28)
 
 - **Failure table: 140 rows, 77 of them can alone hurt somebody or stop something needed; SYS-006 stays unmet** (`reports/gate-3/failure-analysis.md`). New: hot water that waits for cold (FM-W39 to W42), the rooms unit's drain flap (W43), the rear tank's overflow and vent (W44, W47), vessels without gas (W45), loose metal at the frost valves (W46).

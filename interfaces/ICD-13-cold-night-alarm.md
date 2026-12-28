@@ -1,12 +1,12 @@
 # ICD-13: the alarm that wakes people on a cold night
 
-2026-12-27, seventh version: nobody stays aboard at 3 °C or colder until the warm trays outdoors have passed their cold test (SAF-22). **DRAFT on paper. No part is chosen, bought or tested; every number not marked otherwise is ASSUMED.** It starts from electrical's shore-loss alarm (`reports/gate-3/electrical-safety.md` section 10, branch `gate1/solar-safety`). Cold rules: climate's repeat review, as passed on by the project lead at 04:00 UTC, provisional; its text was not seen here. Card 4 and SYS-006 are older (**N-27, N-48**). **Where two texts differ, the stricter one governs people.** Sums: `sim/interfaces/cold_night.py`.
+2026-12-28, eighth version, brought up to main c2ab1f71: nobody stays aboard at 3 °C or colder until the warm trays outdoors have passed their cold test (SAF-22). **DRAFT on paper. The parts are still to be chosen, bought and tested; every number not marked otherwise is ASSUMED.** Electrical's side is on the wiring sheets (`reports/gate-3/wiring-plans.md`, `wiring-night-water.md`, DEC-069), the program's words in `software/control/`. The rules come from SYS-006 and card 4, and **card 4, SYS-006 and this sheet now name the same lines and marks. The program and the drawn green lamps still fall short of them (N-48, section 2).** **Where two texts differ, the stricter one governs people.** Sums: `sim/interfaces/cold_night.py`.
 
 **The rule it guards, for every night with a forecast low under 10 °C, called a cold night here:**
 
 - **Until the warm trays under the outdoor units have passed their cold test: nobody, on any supply, when 3 °C (37 °F) or colder is measured or forecast before the next morning.** Their thaw water could freeze on the rear steps ([tray page](../reports/gate-3/tray-fit.md)). This line wins over the ones below. **After the test the trays hold to a real -3 °C in strong wind; this alarm has no wind meter, so -3 °C is then its coldest line on every night,** a forecast low of +2 °C.
-- **On shore power** people may sleep down to a forecast low of **0 °C with both climate units, +5 °C with one,** until an air test allows -5 and +2 (SYS-006 and DEC-058 on gate2/no-heater-rules 677c5636; it was -15 and -5), **and only with 90% in both halves of the battery at bedtime.** No electric heater at night on a 30 A post for now.
-- **On battery, or with the garden unit alone: nobody.** Later perhaps down to 2 °C with both units and 5 °C with the room unit alone, once lamps, dehumidifier and water heater are locked off at night by wire. Electrical has drawn that lock (second version, waiting, review still due); until it is reviewed and built this line stays.
+- **On shore power** people may sleep down to a forecast low of **0 °C with both climate units, +5 °C with the rooms' unit alone,** really no colder than -5 and 0 (SYS-006, DEC-058), **and only with 90% in both halves of the battery at bedtime.** Any loose electric heater is forbidden, day and night, on any supply (SAF-23).
+- **On battery, or with the garden unit alone: nobody on a cold night.** Every other battery night needs 95% at bedtime and the night switch in its battery position, which rests water, server and dish (DEC-069). The switch is drawn and still to be built, so today every night on battery is refused.
 - **Shore power gone, a half at 80%, a unit stopped, too cold at the bed: get up at once and leave.** Do not wait to see whether the battery lasts.
 
 **In one line:** five watches, two separate chains, one test each evening. **Unless both green lamps at the bed are lit, nobody sleeps there on a cold night.** Smoke, battery gas, refrigerant and carbon monoxide always come first: out at once.
@@ -18,17 +18,17 @@ Each watch is a relay that must be **held in** to keep the sirens quiet. A broke
 | Watch | Sounds when | How it is sensed, without server or network | Still to be settled |
 | --- | --- | --- | --- |
 | **Shore power gone** | Off for 2 minutes | A relay for each chain, held in by shore power itself, behind the main breaker (electrical's drawing), **and one more behind each half's own feed.** Either half without shore counts as shore power gone | The relays behind the halves are new: half B can lose shore through its own 24 A relay while the main breaker is live, and would run on battery for hours under green lamps |
-| **Battery at 80%** | Either half at 80% or less, or its meter dead | A charge meter for each half with its own relay, not the controls' figure; a second relay on low **voltage** later, in case the meter reads too high | Meter still to be chosen. On shore power a half falls to 80% only when its charging has failed, so this watch also finds a half that lost shore by itself. Lithium's voltage hardly changes from full to 40%, so voltage cannot be the first watch |
+| **Battery at 80%, on battery at 40%** | Either half at the mark or under it, or its meter dead. The night switch picks the mark | A charge meter for each half with its own relay, not the controls' figure; a second relay on low **voltage** later, in case the meter reads too high | Meter still to be chosen. On shore power a half falls to 80% only when its charging has failed, so this watch also finds a half that lost shore by itself. Lithium's voltage hardly changes from full to 40%, so voltage cannot be the first watch |
 | **Climate unit stopped,** a lamp for each | Supply gone for 2 minutes, own fault signal, or its air less than 5 K warmer than the room for 20 minutes while asked to heat. Stopped by smoke or another lock, or not asked for 20 minutes with the bed under 18 °C: counts as stopped | Relay on its supply, thermometer in the air it blows out, contact "asked to heat". 20 minutes, because a healthy unit pauses to melt its ice: another maker stops at 15 | Longest pause of our units is unknown; whether an "asked to heat" contact exists |
 | **Colder outside than the line** | **3 °C or colder, in both positions of the switch, until the trays' cold test has passed.** The marks for afterwards are set then: at the coldest a real -3 °C with both units, 0 °C with ROOM UNIT ONLY | An outdoor thermometer for each chain, out of sun and exhaust | Place |
-| **Too cold at the bed** | 15 °C or less for 20 minutes, or 13 °C at once (climate, review still due) | A thermometer for each chain at pillow height, away from lamp and wall. Dead counts as cold | 16 to 17 °C there is normal near the line, so the 16 °C of card 4 is withdrawn (**N-49**) |
+| **Too cold at the bed** | 15 °C or less for 20 minutes, or 13 °C at once | A thermometer for each chain at pillow height, away from lamp and wall. Dead counts as cold | 16 to 17 °C there is normal near the line. **Card 4, the wiring sheets and this sheet have the same two marks: N-49 is settled** |
 
-**Two more inputs to the same sirens, not cold watches and never muted by the key of the empty house** (climate, 789397e, 05:33 UTC, provisional):
+**Two more inputs to the same sirens, not cold watches and never muted by the key of the empty house** (climate, provisional):
 
 | Input | Sounds when | How | Still to be settled |
 | --- | --- | --- | --- |
-| **No air at the bed** | Both bed fans without air for 2 minutes; 10 at the very latest | The airflow contacts themselves, own alarm battery | Who draws it: electrical. A second bed fan is in no parts list seen here |
-| **Refrigerant at a climate unit** | The house's own sensor beside each unit trips, or is dead | A relay stops both compressors; the gas fan of 110 L/s at each unit runs all the time anyway, on a supply that saving power never cuts, and its loss of air sounds here too (SAF-25). **No 120 V unit was found that states a sensor of its own** | Still to be chosen, still to be weighed: climate says what it must do, electrical the board, controls the program |
+| **No air at the bed** | The bed fan without air for 2 minutes; 10 at the very latest | The airflow contact itself, own alarm battery | Electrical has the bed fan's watch on its sheets; trial to come |
+| **Refrigerant at a climate unit** | The house's own sensor beside each unit trips, or is dead | A relay stops both compressors; the gas fans at each unit run all the time anyway, on a supply that saving power never cuts, and its loss of air sounds here too (SAF-25). **No 120 V unit was found that states a sensor of its own** | Sensors still to be chosen; relays drawn, words in the program |
 
 **The bed thermometer is the watch behind the others;** it also finds what nobody thought of. **Is it early enough if both units die at -15 °C outside and no other watch works? Early enough to get up and out; not in every house enough to stay 2 hours.** CALCULATED, two stores of heat as in the house model:
 
@@ -41,40 +41,29 @@ Each watch is a relay that must be **held in** to keep the sirens quiet. A broke
 
 A thermometer that reads 2 K too warm calls after 118, 68, 45 and 26 minutes. SYS-006 asks for 10 °C during 60 minutes: the last two rows do not hold that. **So at COLD AT THE BED people first dress and go to the warm vehicle, then pack in turns.** Not in the sum: an open window, a stopped bed fan, wind.
 
-**A switch with two positions: BOTH UNITS, ROOM UNIT ONLY.** The second leaves out the garden unit's watch and sets the stricter line. **The new rule needs no further position:** both lines are for shore power, and nothing on the switch can allow a cold night on battery. Only when the lock by wire exists would a position ON BATTERY make sense, and then only if the lock's own contact is part of the green lamp. **Kurt wants to live off the grid, so this is now the next thing to draw:** sums and proposal in [disagreements-to-close.md](disagreements-to-close.md), list C.
+**A switch with two positions: BOTH UNITS, ROOM UNIT ONLY.** The second leaves out the garden unit's watch and sets the stricter line. **The new rule needs no further position:** both lines are for shore power, and nothing on the switch can allow a cold night on battery. A position for cold nights on battery would make sense only once the night switch is built and the trays are tested, and then only with the switch's own contact in the green lamp's line. Sums for such nights: [disagreements-to-close.md](disagreements-to-close.md).
 
-**How it fits electrical's night switch** (four positions, no software; their page was not seen here, only the project lead's summary):
+**How it fits electrical's night switch** (no software in it):
 
 | Position of the night switch | On a cold night | What this alarm watches |
 | --- | --- | --- |
 | Awake | Nobody lies down. No green lamp | All watches; no green lamp can light |
-| Sleep, no post | **Forbidden under 10 °C.** No green lamp | All watches, so it sounds: shore power is missing |
+| Sleep on battery | **Forbidden under 10 °C.** Refused on every night until the switch is built | Battery at 40%, both units, bed and outdoor thermometers. The shore watch rests in this position (wiring line 804). **Still to be drawn: under 10 °C forecast no green lamp may light here** |
 | Sleep on post, climate units | Allowed by the rule above, both halves 90% at bedtime | Shore at **both** halves, both climate units or the room unit alone |
-| **Falls away: no electric heaters in the design any more** (climate, 05:22 UTC). Was: sleep on post, heaters: 1,000 and 1,250 W, climate units off, half B off the post on purpose | **Forbidden for now:** no electric heater at night on a 30 A post, and nobody has given a lowest outdoor temperature for it. No green lamp | All watches, so **it sounds** within minutes: half B without shore, climate units stopped |
 
-**So for now the alarm does not tell "half B lost shore" from "half B is off on purpose", and it should not.** Both sound. A bypass is a second fault waiting to happen, and today no allowed night needs one. **None is fitted.**
-
-**If the heater position is allowed one day,** each chain needs its own way to know it:
-
-1. **The proof is the switch's own contact, not the open feed.** A feed that has tripped looks just like one that is open on purpose. If only the feed were checked, a contact welded shut would pass the evening test and then hide the real loss at 03:00.
-2. **It mutes three watches: half B's shore and both climate units.** Two heater watches take their place. Each mute is proved open by itself in the climate position, in the test and all night; when that proof is lost the siren sounds, not only the lamp goes dark.
-3. Half A's shore watch, both battery watches at 80% and the bed thermometer are never muted. Half A lost there means all heat is gone: up and out.
-4. The evening test opens half B's real feed, not only its relay. A mute needs power to stay on; a broken wire, or a switch between two positions, means that everything is watched.
-5. Bedtime charge: half A 90%, half B 95%.
+**So for now the alarm does not tell "half B lost shore" from "half B is off on purpose", and it should not.** Both sound. A bypass is a second fault waiting to happen, and no allowed night needs one. **None is fitted.** No electric heater is in the design, so the switch has no position for one.
 
 **Two switches, one rule:** the night switch says what may run, the alarm's own switch says which climate units count. If they do not fit each other, or one stands between positions: all watches on, the stricter line of +5 °C, no green lamp.
 
-**95% for half B would be just enough:** it loses 7 to 13% a night, so 95% ends at 82 to 88%, above the 80% that wakes. If the 13% are meant for a new battery, an aged one with 80% of its charge left loses 16% and ends at 79%: people would be woken shortly before morning, on the safe side but for nothing. Electrical should say which is meant.
+On a 20 or 15 A outlet only one inverter can be on the post, because it cannot be set under 9.5 A. **So on such an outlet nobody sleeps there on a cold night:** the climate position needs both.
 
-**Heaters or climate units, never both.** On a 20 or 15 A outlet only one inverter can be on the post, because it cannot be set under 9.5 A. **So on such an outlet nobody sleeps there on a cold night:** the climate position needs both.
-
-**It arms itself in two ways, either is enough:** the evening test, for 14 hours, and a cold thermostat outdoors at 10 °C or colder, one for each chain; a broken wire arms. No software can switch it off. **Electrical's first version armed only with a shore heater on; its second night switch arms it in both sleeping positions (waiting, review still due, N-47).**
+**It arms itself in two ways, either is enough:** the evening test, for 14 hours, and a cold thermostat outdoors at 10 °C or colder, one for each chain; a broken wire arms. No software can switch it off. **The night switch arms it in both sleeping positions as well (N-47): drawn, still to be built and tried.**
 
 **HOUSE EMPTY,** the key of SAF-22 outside the door, mutes **only the cold sound,** never gas, refrigerant or no-air; lamps and phone message stay. Without it a parked house would sound on every cold night until its alarm batteries are flat. So: it turns only with the door locked from outside; turning it sounds both sirens for 2 minutes before anything changes, and a wired button SOMEBODY INSIDE, at the bed and at the door, cancels the key.
 
 ## 2. The green lamps
 
-**NIGHT OK 1 belongs to chain 1, NIGHT OK 2 to chain 2. What lives hang on: a dead or untested chain must not be able to light its lamp, or to keep it lit.** No circuit is drawn yet; these are the conditions for one.
+**NIGHT OK 1 belongs to chain 1, NIGHT OK 2 to chain 2. What lives hang on: a dead or untested chain must not be able to light its lamp, or to keep it lit.** A first circuit is drawn (wiring sheet E7). **It still misses condition 3: its lamps light with both halves above 80%, and 90% at bedtime is read by eye.** Until that is mended a person reads both meters as well.
 
 1. **The lamp takes its power through its own chain:** battery, fuse, then the wire to the sirens. Its charger is cut off from the lamp and during the load test, so that a charger cannot hide a dead battery.
 2. **A watching current runs through each siren and sounder all night,** and must lie **between a low and a high mark:** too little means a broken wire, too much a short. The contact that switches the siren on is doubled, each one tested by itself.
@@ -104,10 +93,10 @@ A thermometer that reads 2 K too warm calls after 118, 68, 45 and 26 minutes. SY
 
 | Outside -15 °C, 1,400 W, CALCULATED | New battery | Aged | Aged, and the house loses half as much heat again |
 | --- | --- | --- | --- |
-| From 50% to 35%, first unit off | 3.4 h | 2.7 h | 2.1 h |
-| From 80% to 35% | 10.2 h | 8.2 h | 6.2 h |
+| From 50% to 35%, first unit off | 2.6 h | 2.1 h | 1.6 h |
+| From 80% to 35% | 7.8 h | 6.3 h | 4.8 h |
 
-**Do not count on this table: it takes only 500 W for all other machines and a warm battery.** With 1,000 W more, about what lamps, dehumidifier and water heater take when nothing locks them off, a new battery lasts 2.0 hours from 50% and 5.9 hours from 80%. Climate finds much the same: less than 2 hours from half full, about 6 from full. **That is why the marks are 90% at bedtime and 80% to wake,** and my earlier proposal of 60 and 40% is withdrawn. In the last column's house with those machines on, an aged battery still gives 4.0 hours from 80%, against the 2 hours for leaving, **but only if both halves share the load; about 2.0 hours if one half carries it all, which leaves no margin.** Nothing else heats.
+**Do not count on this table: it takes only 500 W for all other machines and a warm battery.** With 1,000 W more, about what garden lamps, drying and water heater take when nothing locks them off, a new battery lasts 1.5 hours from 50% and 4.5 hours from 80%. **That is why the marks are 90% at bedtime and 80% to wake.** In the last column's house with those machines on, an aged battery still gives 3.1 hours from 80%, against the 2 hours for leaving, **but only if both halves share the load. If one half carries it all, about 1.5 hours are left, less than the 2 hours: so everybody gets up at the first sound and leaves at once, and packing is dropped if one half is dark.** These sums use the 23.6 kWh aboard since DEC-055; the older ones took 30.7 and were too kind by a quarter. Nothing else heats.
 
 ## 5. Silencing and coming back
 
@@ -122,7 +111,7 @@ About 3 minutes, by whoever goes to bed last; tell the others first. When the fo
 
 1. **Read the forecast low. 3 °C or colder, colder than the line, unknown, or no shore power: nobody sleeps there, whatever the lamps show.** The lamps know only the cold of now. Set the switch, let each unit heat until warm air has come.
 2. **Lie down at the bed, door as it will be at night, and press TEST.** Both lamps must be dark. Each chain drops **the supply of one relay after the other,** so a welded relay is found, and must sound its own siren; the second sounder at the bed is tried by itself. **The calls come in random order and with random pauses, with two or more silent turns; the person presses once for each call heard.** Missed a call, or pressed in a silent turn: the test fails. That catches people who press by habit. It ends by itself after 5 minutes; a real gas or no-air alarm breaks in at any time.
-3. **A green lamp lights** only if all conditions of section 2 hold for that chain, each unit that counts blew warm air within the hour, and each half has 90%, by its meter.
+3. **A green lamp lights** only if all conditions of section 2 hold for that chain, each unit that counts blew warm air within the hour, and each half has 90%, by its meter. **As drawn today the lamp proves only 80%, so read both meters.**
 4. **Both green and the forecast not under the line: sleep. One or none: nobody sleeps there on a cold night.**
 
 **Monthly and after every move** (SAF-41): open the main shore breaker and wait for the 2 minutes; switch each unit off and wait the 20; a cold pack on each thermometer; set each meter's mark above the present charge; pull each chain's fuse: **its lamp goes dark and the other sounds;** unplug each siren: the same; loudness at the pillow with each chain alone, and with all other alarms on at once.
@@ -133,7 +122,7 @@ About 3 minutes, by whoever goes to bed last; tell the others first. When the fo
 
 | Part | Electrical | Controls | Climate |
 | --- | --- | --- | --- |
-| Shore watch | Arms it by test **or** cold thermostat, no longer by the heater switch | Reads it, changes nothing | |
+| Shore watch | Arms it by test **or** cold thermostat | Reads it, changes nothing | |
 | Battery watch | A meter with relay for each half, fed by its own half, contact open when dead; the low-voltage relay | May warn earlier | Confirms what the house takes at the line |
 | Unit watch | Relay on each unit's supply, contacts to both chains, the switch | Reads it. Never stops a unit on a cold night to save power without first waking people | Fault contact, "asked to heat", warm-air mark, longest pause |
 | Thermometers | Relays; two marks at the bed, 15 °C with 20 minutes and 13 °C at once | Compares them with its own and reports a difference | Places |
@@ -180,11 +169,10 @@ None run. Every row of section 8, and nights walked through one by one, first in
 
 ## Open points
 
-- **No diesel heater any more** (DEC-058). The key starts no heater. The key now only mutes the cold sound, which makes it less dangerous, not harmless. **After both climate units stop there is no heat at all.**
+- **No burner aboard** (DEC-058). HOUSE EMPTY starts no heat, it only mutes the cold sound, which makes it less dangerous, not harmless. **After both climate units stop there is no heat at all.**
 - **People who are awake:** on battery under 10 °C the thermostat would sound at them all evening, and an alarm that cries at supper gets its fuse pulled. It needs a wired button WE ARE AWAKE: quiet for 2 hours, once an evening, only for shore and battery, only before the evening test, never a green lamp; then it sounds again. Still to be drawn, review still due.
 - **Does a battery that rests on shore power stay above 90%?** Electrical expects yes, held by the maker's float voltage; no figure was read, so it is unproven until tested. If not, the lamps stay dark on good nights.
-- **Heater position: falls away with the electric heaters** (climate, 05:22 UTC); the switch then needs one sleeping line only, electrical redraws it. Was open: a lowest outdoor temperature, how a heater's failure is noticed while its thermostat switches it on and off, and whether electric heaters may run over sleepers at all. Climate, electrical, fire.
-- **N-47** the arming: electrical's second night switch does it (waiting, review still due). **N-48** SYS-006 now has these lines; on battery its alarm mark is 40%. **N-49** 15 °C for 20 minutes or 13 °C at once is climate's judgement, review still due; card 4 says the same.
+- **N-47** arming and **N-48** charge marks: SYS-006, card 4 and this sheet agree (90% on shore power, 95% on battery; wake at 80% and 40%). **Open:** the program asks for the 90% only with a forecast under 0 °C and uses 40% instead of 80 on shore power above 0 °C; the drawn lamps prove only 80%. The night switch and the meters with their contacts are still to be built and tried. **N-49 is settled on both sides:** card 4 says 59 °F (15 °C) for 20 minutes or 55 °F (13 °C) at once, as this sheet does. Whether these two marks are right is climate's judgement, to be tried with sleepers (section 9).
 - **HOUSE EMPTY** is the most dangerous part. Safety and controls must judge it together with SAF-22: a second person may still be asleep behind a locked door.
 - One dead alarm battery sounds "leave now" for a mere fault. A spare battery aboard would spare people a night outside.
 

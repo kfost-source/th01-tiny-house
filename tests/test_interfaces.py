@@ -73,10 +73,11 @@ def test_split_and_renamed_rows(monkeypatch):
 def test_first_tests_by_hand():
     F = own_name("first_tests")
     s = F.survive(); assert s["half A lost"]["tap water"] is False and s["half B lost"]["fresh air"] is True and s["all house power lost"]["alarms"] is True
-    assert (("overflow of T-501",), "T-501", ["drying coils"], "valve XV-104") in F.backflow()
-    assert any(set(f) == {"overflow of T-501", "level switch T-501"} and "nothing" in left for f, _, _, left in F.backflow()) and s["half B lost"]["hot water"] is False
-    fixed = {**F.VESSELS, "T-501": {**F.VESSELS["T-501"], "in": {k: v or ["coil drain valve"] for k, v in F.VESSELS["T-501"]["in"].items()}}}      # coils drained away when the tank is full
-    assert not any(len(f) == 1 and v == "T-501" for f, v, *_ in F.backflow(fixed))
+    assert not any(len(f) == 1 and v == "T-501" for f, v, *_ in F.backflow())      # no coil water runs in any more
+    assert any(set(f) == {"overflow of T-501", "level switch T-501"} and "nothing" in left for f, _, _, left in F.backflow()) and s["half B lost"]["hot water"] is True and s["half A lost"]["heating"] is False and s["half B lost"]["plants watered"] is False
+    coils = {**F.VESSELS, "T-501": {**F.VESSELS["T-501"], "in": {**F.VESSELS["T-501"]["in"], "drying coils": None}}}      # the older scheme: one blocked overflow was enough
+    assert (("overflow of T-501",), "T-501", ["drying coils"], "valve XV-104") in F.backflow(coils)
+    assert not {"dehumidifier", "dryer", "backup_heater", "mushrooms"} & {l["id"] for l in F.LOADS} and not any("diesel" in l["n"].lower() or "dehumid" in l["n"].lower() for l in F.LOADS)
     same = [{**l, "half": "B", "shed": 0} if "tap water" in l["does"] else l for l in F.LOADS]; r = F.survive(same); assert r["half A lost"]["tap water"] and r["charge below 12%"]["tap water"]   # one half, never shed
 
 
@@ -87,11 +88,11 @@ def test_load_list_is_complete_or_says_so():
     for d in {tuple(x) for v in F.VESSELS.values() for x in v["drops"]}: assert any(l[0] == d[0] and l[1] == d[1] and (l[2].get("gap") or l[2].get("breaker")) for l in F.load("water/system.yaml")["links"] if len(l) > 2), d
 
 
-def test_status_of_the_54_disagreements_counts_right():
+def test_status_of_the_55_disagreements_counts_right():
     text = (ROOT / "interfaces/disagreements-status.md").read_text(encoding="utf-8")
     groups = {name: re.findall(r"^\| N-(\d\d) ", part, re.M) for name, part in re.findall(r"\| \*\*(Closed|Decided|Open)[^*]*\*\* \| \| \|\n(.*?)(?=\| \| \*\*|\n\n)", text, re.S)}
-    assert {k: len(v) for k, v in groups.items()} == {"Closed": 2, "Decided": 30, "Open": 22}
-    assert sorted(int(n) for v in groups.values() for n in v) == list(range(1, 55))
+    assert {k: len(v) for k, v in groups.items()} == {"Closed": 26, "Decided": 14, "Open": 15}
+    assert sorted(int(n) for v in groups.values() for n in v) == list(range(1, 56))
     reg = yaml.safe_load((ROOT / "interfaces/mismatches.yaml").read_text(encoding="utf-8"))
     still = {k for k, m in reg.items() if m["status"] == "open"}
     assert still == set(re.findall(r"M-\d\d", text.split("## The older list")[1])) and f"{len(reg)} points: {len(still)} open" in text
@@ -124,12 +125,6 @@ def test_cold_night_alarm_shows_its_sums():
     assert all(m in marks for m in re.findall(r"SAF-\d\d|SYS-\d{3}", text))
 
 
-def test_every_open_point_is_sorted_once_into_the_closing_lists():
-    text = (ROOT / "interfaces/disagreements-to-close.md").read_text(encoding="utf-8"); found = set(re.findall(r"\b[MN]-\d\d\b", text))
-    register = yaml.safe_load((ROOT / "interfaces/mismatches.yaml").read_text(encoding="utf-8"))
-    assert found == {k for k, m in register.items() if m["status"] == "open"} | {f"N-{i:02d}" for i in range(1, 55)}
-
-
 def test_nights_off_the_grid_show_their_sums():
     import importlib.util as U
     spec = U.spec_from_file_location("cold_night", ROOT / "sim/interfaces/cold_night.py"); N = U.module_from_spec(spec); spec.loader.exec_module(N)
@@ -140,8 +135,8 @@ def test_nights_off_the_grid_show_their_sums():
 def test_every_line_still_owed_names_its_threads_and_no_open_point_is_missing():
     text = (ROOT / "interfaces/owed.md").read_text(encoding="utf-8"); status = (ROOT / "interfaces/disagreements-status.md").read_text(encoding="utf-8")
     register = yaml.safe_load((ROOT / "interfaces/mismatches.yaml").read_text(encoding="utf-8"))
-    closed = set(re.findall(r"^\| (N-\d\d) ", status.split("**Closed on paper")[1].split("**Decided")[0], re.M))
-    want = {k for k, m in register.items() if m["status"] == "open"} | {f"N-{i:02d}" for i in range(1, 55)} - closed
+    closed = set(re.findall(r"^\| (N-\d\d) ", status.split("| **Closed on paper")[1].split("## ")[0], re.M))
+    want = {k for k, m in register.items() if m["status"] == "open"} | {f"N-{i:02d}" for i in range(1, 56)} - closed
     want |= {k for k, m in register.items() if re.search(r"TO CHECK|STILL SAID|NOT ", str(m["decision"]))}
     assert want <= set(re.findall(r"\b[MN]-\d\d\b", text)) and not closed & set(re.findall(r"\bN-\d\d\b", text))
     names = set(re.findall(r"\*\*(\w+)\*\* = ", text))

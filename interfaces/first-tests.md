@@ -1,24 +1,24 @@
 # First tests of the connections
 
-Made by `python interfaces/first_tests.py --write`; do not edit. CALCULATED as tables of logic from today's designs, before the owners' corrections. Nothing was simulated or measured here.
+Made by `python interfaces/first_tests.py --write`; do not edit. CALCULATED as tables of logic from the designs in main. Nothing was simulated or measured here.
 
 ## IT-16, in part: what survives
 
-Before anybody touches a switch. The charge rows take **both** halves as equally low; in the house each half sheds by its own charge. Heating counts the backup heater too: with it alone, its battery lasts 16 to 30 hours. **?** = a load it needs has no half or step yet (`loads.yaml`). "Works" says only that every load on the list has power.
+Before anybody touches a switch. The charge rows take **both** halves as equally low; in the house each half sheds by its own charge. **Heating is the rooms' unit alone:** no burner and no electric heater is aboard, so with it lost everybody leaves (ICD-13). The gas fans carry a battery of their own on top. **?** = a load it needs has no half or step yet (`loads.yaml`). "Works" says only that every load on the list has power.
 
-| | tap water | plants watered | nutrient feed | fresh air | air at the bed | refrigerator | escape lights | alarms | hot water | cooling | drying | heating | remote messages | plants lit | flush | cooking | frost | garden cooling |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| half A lost | **lost** | works | ? | works | ? | works | works | works | **lost** | **lost** | works | works | **lost** | works | ? | works | works | works |
-| half B lost | **lost** | **lost** | **lost** | works | ? | **lost** | works | works | **lost** | works | **lost** | works | works | works | **lost** | **lost** | works | **lost** |
-| 24 V supply A lost | **lost** | works | ? | works | ? | works | works | works | **lost** | works | works | works | **lost** | works | ? | works | works | works |
-| 24 V supply B lost | **lost** | **lost** | **lost** | works | ? | **lost** | works | works | **lost** | works | works | works | works | works | **lost** | works | works | works |
-| inverter A lost | works | works | ? | works | ? | works | works | works | **lost** | **lost** | works | works | works | works | works | works | works | works |
-| inverter B lost | works | works | ? | works | ? | works | works | works | works | works | **lost** | works | works | works | works | **lost** | works | **lost** |
-| all house power lost | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** | works | works | **lost** | **lost** | **lost** | works | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** |
-| charge below 45% | ? | works | ? | works | works | works | works | works | ? | works | works | works | works | works | ? | works | works | works |
-| charge below 35% | **lost** | **lost** | **lost** | works | works | works | works | works | **lost** | works | **lost** | works | works | **lost** | **lost** | works | works | **lost** |
-| charge below 25% | **lost** | **lost** | **lost** | works | works | works | works | works | **lost** | **lost** | **lost** | works | works | **lost** | **lost** | **lost** | works | **lost** |
-| charge below 12% | **lost** | **lost** | **lost** | works | works | works | works | works | **lost** | **lost** | **lost** | works | **lost** | **lost** | **lost** | **lost** | works | **lost** |
+| | tap water | plants watered | nutrient feed | fresh air | air at the bed | refrigerator | escape lights | alarms | hot water | cooling | drying | heating | remote messages | plants lit | flush | cooking | frost | garden cooling | gas fans | thaw water |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| half A lost | **lost** | works | ? | works | works | works | works | works | **lost** | **lost** | works | **lost** | **lost** | works | **lost** | works | works | works | works | works |
+| half B lost | works | **lost** | **lost** | works | works | **lost** | works | works | works | works | works | works | works | works | works | **lost** | works | **lost** | works | **lost** |
+| 24 V supply A lost | **lost** | works | ? | works | works | works | works | works | **lost** | works | works | works | **lost** | works | **lost** | works | works | works | works | works |
+| 24 V supply B lost | works | **lost** | **lost** | works | works | **lost** | works | works | works | works | works | works | works | works | works | works | works | works | works | works |
+| inverter A lost | works | works | ? | works | works | works | works | works | **lost** | **lost** | works | **lost** | works | works | works | works | works | works | works | works |
+| inverter B lost | works | works | ? | works | works | works | works | works | works | works | works | works | works | works | works | **lost** | works | **lost** | works | **lost** |
+| all house power lost | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** | works | works | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** |
+| charge below 45% | works | works | ? | works | works | works | works | works | works | works | works | works | works | works | works | works | works | works | works | works |
+| charge below 35% | works | works | **lost** | works | works | works | works | works | works | works | works | works | works | **lost** | **lost** | works | works | **lost** | works | **lost** |
+| charge below 25% | works | works | **lost** | works | works | works | works | works | **lost** | **lost** | **lost** | **lost** | works | **lost** | **lost** | **lost** | works | **lost** | works | **lost** |
+| charge below 12% | works | **lost** | **lost** | works | works | works | works | works | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** | **lost** | works | **lost** | works | **lost** |
 
 **Not in this table:** the hand switches (panel to the other inverter, plug-in links), lights in lux, opening the exits, and the eight modes.
 
@@ -28,12 +28,11 @@ First the drops that guard drinking water, then the others. **Floods only if** t
 
 | Fault | Vessel | Filled by | What is left |
 | --- | --- | --- | --- |
-| overflow of T-501 | T-501, garden feed tank | drying coils | valve XV-104 |
-| overflow of T-501 and level switch T-501 | T-501, garden feed tank | XV-104 top-up, drying coils | **nothing: open path when the pressure is lost** |
-| overflow of T-501 and valve XV-104 | T-501, garden feed tank | XV-104 top-up, drying coils | **nothing: open path when the pressure is lost** |
+| overflow of T-501 and level switch T-501 | T-501, garden feed tank | XV-104 top-up | **nothing: open path when the pressure is lost** |
+| overflow of T-501 and valve XV-104 | T-501, garden feed tank | XV-104 top-up | **nothing: open path when the pressure is lost** |
 | overflow of T-402 and level switch T-402 | T-402, flush cup | XV-103 top-up | **nothing: open path when the pressure is lost** |
 | overflow of T-402 and valve XV-103 | T-402, flush cup | XV-103 top-up | **nothing: open path when the pressure is lost** |
-| none, only a full tank | T-401, waste tank | toilet | open drops AG-10 and AG-4 |
+| none, only a full tank | T-401, waste tank | toilet, can, poured in by a person | open drops AG-10 and AG-4 |
 | overflow of T-101 | T-101, drinking tank | fill hose | same water on both sides; the hose lies in tank water |
 | overflow of KITW | KITW, kitchen sink | tap left open | tap ends 25 mm above the rim |
 | overflow of BASW | BASW, basin | tap left open | tap ends 25 mm above the rim |
@@ -44,52 +43,39 @@ First the drops that guard drinking water, then the others. **Floods only if** t
 
 ## M-13: the load list
 
-53 loads, **43 with a gap**; 28 without watts, 25 without a half.
+59 loads, **30 with a gap**; 8 without watts, 7 without a half.
 
-The 20 loads with watts and hours add up to 20.7 kWh/day at full run. That is a ceiling for these, not a day's use: lamps rarely run at their full figure, and the dosing machine's 36 W is an average for a garden of 40 m².
+The 40 loads with watts and hours add up to 19.7 kWh/day at full run. That is a ceiling for these, not a day's use: lamps rarely run at their full figure, and the dosing machine's 36 W is an average for a garden of 40 m². **It says nothing about battery nights:** those have their own sums.
 
 | Owner | Load | Missing |
 | --- | --- | --- |
-| climate | Frost heaters for tanks and battery | hours; 1.4 kWh/day in a cold month, up to 4.0 in the coldest days |
-| climate | Room mini-split | hours; start of the chosen unit |
-| climate | Garden mini-split | hours; start of the chosen unit |
-| climate | Fresh-air fan 1 | W at 15 and at 7.5 L/s (M-03); Travel |
-| climate | Fresh-air fan 2 | as fan 1 |
-| climate | Bed supply fan, 10 L/s of room air (20 with a bed door) | everything; which half, so that it is not on the same one as a lost air fan |
-| climate | Kitchen hood 95 L/s | watts; lock with the backup heater (M-01) |
-| climate | Shower fan 25 L/s | everything; lock with the backup heater (M-01) |
-| climate | Doorway fan 150 L/s | watts, half; must survive a lost inverter |
-| climate | Fans in the garden and to the room | everything |
-| climate | Refrigerant sensor in the garden | everything (M-02) |
-| climate | Coil water pumps | everything, also whether they are needed |
-| climate | Garden outdoor damper | watts, half |
-| climate | Backup diesel heater | start |
-| controls | Small controllers | real list of boards, screens and valves |
-| controls | Smoke, carbon monoxide, carbon dioxide and heat alarms | watts; charger |
-| electrical | Charger for the backup heater's battery | watts, half |
+| climate | Rooms' climate unit | hours; start of the chosen unit |
+| climate | Garden's climate unit | hours; start of the chosen unit |
+| climate | Warm tray, lower outdoor unit | hours; cold test still to come |
+| climate | Warm tray, upper outdoor unit | hours; cold test still to come |
+| climate | Exchanger's preheater | hours |
+| climate | Hood's outdoor flap | its end contact is still to be read by the program |
+| climate | Shower fan 25 L/s | climate has it out, the exchanger draws through the bath; the wiring list still has it |
+| electrical | Cooker socket | hours |
 | electrical | Kitchen sockets | hours |
 | electrical | Room lights | hours |
-| electrical | Two escape lights on their own battery | watts; which battery |
-| electrical | Power bay fan 71 L/s | watts, half; also runs on gas alarm |
-| electrical | Gas detector in the battery box | not chosen |
-| electrical | Smoke and heat sensor in the power bay | everything |
-| electrical | Shore contactor | watts |
+| electrical | Escape lights, a battery in each lamp | lamp still to be chosen (SYS-006) |
+| electrical | Smoke, gas, cold and heat alarms, two chains | watts of the chosen parts |
+| electrical | Chargers of the alarm batteries | hours |
+| electrical | Warning sensors at the battery | still to be chosen and placed (ICD-14) |
+| electrical | Smoke and heat sensors in the power bay | watts of the chosen parts |
+| electrical | Shore contactor | hours |
 | electrical | Solar ground-fault device and roof shutdown units | everything |
 | electrical | Levelling jacks, slide or awning motors | waits for the trailer; hand cranks need nothing |
-| garden | Dosing machine | average for 6 m2; its screen computer |
-| garden | Nutrient loop pumps (three) | watts, start, how many on the road |
-| garden | Loop level, pH, salt and temperature sensors | not designed (M-04) |
-| garden | Nutrient water cooling or heating | not designed (M-18) |
-| garden | Mushroom box fan and mist | everything |
-| water | Drinking pump P-101 | start; curve is for the 12 V type |
-| water | Drinking water lamps UV-101 | half, start, voltage |
-| water | Zone valves | watts; four or five (M-21) |
-| water | Top-up valves XV-103 and XV-104 | watts, half |
-| water | Water heater E-101 | which wattage; shut off when empty (M-23) |
-| water | Flush pump P-402 | pump not chosen |
+| garden | Dosing machine | average for 4.11 m2 |
+| garden | Nutrient loop pumps | how many on the road |
+| garden | Loop level, pH, salt and temperature sensors | still to be designed (M-04) |
+| garden | Nutrient water cooling or heating | still to be designed (M-18) |
+| garden | Garden lamps | Electrical's system.yaml still says 760 W |
+| water | Drinking pump P-101 | start is assumed as three times the run |
+| water | Flush pump P-402 | pump still to be chosen |
 | water | Shower loop pump P-201 (locked off) | half, start |
 | water | Shower loop heater E-201 (locked off) | half, own ground-fault breaker; electrical refuses it on battery (answer of 2026-12-24) |
 | water | Shower loop lamps UV-201 (locked off) | half |
-| water | Water level, flow, salt and leak sensors | watts, half |
-| water | Garden feed pump P-501 | pump not chosen |
-| water | Garden feed lamp UV-501 | watts, half; does it treat standing water? |
+| water | Warm mats of the dirty tanks | hours; the figure still holds the older battery box |
+| water | Garden feed pump P-501 with its lamp UV-501 | pump still to be chosen |
