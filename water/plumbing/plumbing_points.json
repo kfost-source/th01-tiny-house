@@ -124,6 +124,53 @@
  "overflow_end": {
   "open_down_to_c": -31
  },
+ "vent": {
+  "bath window": {
+   "m": 3.34,
+   "over_its_top_m": 0.88,
+   "ok": true
+  },
+  "bed window sun side": {
+   "m": 5.53,
+   "over_its_top_m": 0.71,
+   "ok": true
+  },
+  "rear glass door": {
+   "m": 1.22,
+   "over_its_top_m": 0.97,
+   "ok": true
+  },
+  "bed window door side": {
+   "m": 5.71,
+   "over_its_top_m": 0.71,
+   "ok": true
+  },
+  "front door": {
+   "m": 3.37,
+   "over_its_top_m": 0.85,
+   "ok": true
+  },
+  "bay hatch": {
+   "m": 2.61,
+   "over_its_top_m": 0.55,
+   "ok": false
+  },
+  "bed air intake": {
+   "m": 4.61,
+   "over_its_top_m": 0.5,
+   "ok": true
+  },
+  "hood air flap": {
+   "m": 4.18,
+   "over_its_top_m": 0.6,
+   "ok": true
+  },
+  "battery gas mouth": {
+   "at home": 1.33,
+   "on the road": 0.53,
+   "ok": false
+  }
+ },
  "pressure_to_spare_bar": {
   "at_rest_over_opening": 0.5,
   "one_tap_of_6_l_min_over_opening": 0.04,
@@ -138,6 +185,7 @@
  },
  "clash": [],
  "weight": {
+  "draft_13_kg": 1.39,
   "added_kg": 1.81,
   "likely_sum_before_kg": 5668,
   "limit_kg": 5670,
