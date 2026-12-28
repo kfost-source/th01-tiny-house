@@ -40,7 +40,7 @@ Not in it, because others count them: mattress, table and stools, water, garden 
 | Food drawers | 34 L, 17 kg (ASSUMED) | 32 L, 16 kg: tins, jars | 18 L, 3.6 kg: plates |
 | **Clothes cupboard at the bed** | 192 L, **10 kg** | 180 L, **22 kg:** clothes, spare sheets, laundry | **empty** |
 | Hooks in the bath | four | four coats; wet ones drip | empty |
-| Aisle, two crates on the folded steps | 120 L (ASSUMED), 50 kg | nothing | 105 L, 24.5 kg: sport, laptops and screen, padded. The two outside chairs strapped on top |
+| Aisle, two crates on the floor behind the folded steps | 120 L (ASSUMED), 30 kg | nothing | 105 L, 24.5 kg: sport, laptops and screen, padded. The two outside chairs strapped on top |
 | Truck: six soft bags in the cab | 282 L, 42 kg | 80 L, 12 kg: clothes of the other season | 275 L, 41 kg: clothes, coats, towels |
 | Truck: four closed boxes | 144 L, 63 kg | 115 L, 19.5 kg: sport, boots | 112 L, 50.4 kg: see below |
 
@@ -61,7 +61,7 @@ The rule: **heavy and small goes into the truck, light and bulky stays in the ho
 About a fifth of the room stays empty, because cups and tins never pack tight. Whether each thing fits comes out in a trial.
 
 - **What it costs the owners:** before every move food, cups and tools go out to the truck, and back in on arrival, 50 kg of hard things by hand and 41 in bags. Pots, plates and books stay in the house and only change their place.
-- **In frost** tins and jars may freeze and burst in the open bed: swap them with the sport things in the crates, and leave the water can empty.
+- **In frost** tins and jars may freeze and burst in the open bed: swap them with the sport things in the crates, 30 kg at most there, and leave the water can empty.
 
 ## The gap: clothes by weight
 

@@ -13,7 +13,7 @@ def items():
     """The load as plan.yaml writes it, with what front_steps.py takes out and puts in."""
     old = {k: v for k, v in L.P["truck_items"].items() if k not in F.GONE}
     old = {{"closed box D, on box C": "closed box D, on the rest of the strap gear"}.get(k, k): v for k, v in old.items()}
-    return {k: {"kg": kg, "at": at, "size": size} for k, (at, size, kg) in F.NEW.items()} | old
+    return {k: {"kg": kg, "at": at, "size": size} for k, (at, size, kg) in F.NEW.items()} | {k: {"kg": kg, "place": "roof"} for k, kg in F.RACK.items()} | old
 
 
 def total(): return sum(v["kg"] for v in items().values())
