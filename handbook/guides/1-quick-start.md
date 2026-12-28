@@ -11,8 +11,8 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 | Missing | So |
 | --- | --- |
 | Coupler, chains, breakaway switch, legs, jacks | **Stay parked** |
-| Anchor places on the frame, chosen anchors; steps at both doors (joints still to be designed), ladders at the windows; battery gas judged by a fire engineer | **Nobody sleeps here** |
-| A way to clean the pipes after draining | Bottled water only, no shower |
+| Anchor places on the frame, chosen anchors; steps at both doors (load test ahead), ladders at the windows; battery gas judged by a fire engineer | **Nobody sleeps here** |
+| A way to clean drained pipes; hot water's trial | Bottled water only, no shower, no hot water |
 | Wake-up alarm for lost heat | **Nobody sleeps here in frost** |
 
 ## The week before
@@ -28,14 +28,14 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 
 7. Truck, provisional: single rear wheels, rating at most 13,500 lb, sticker's payload at least 4,500 lb, rear axle rating less its weighed empty load at least 4,100 lb. **Weigh it.*** Do all of [Before driving off](../routines/2-before-driving-off.md), with [Hitching](../routines/7-hitching.md). How long: [clock](../routines/10-moving-day-sheet.md).* <!-- guides -->
 8. At most 55 mph (88 km/h), **wet road 35 (56), its bends 30 (48).*** Nobody rides in the house. **Something in the road: brake, hold your lane. Wind, corners, swaying, burst tyre: card 10.***† <!-- SAF-03, SAF-30, guides, M-45 -->
-9. **Arrive at least 5½ hours before sunset,** one with a helper 6½. <!-- guides -->
+9. **Arrive at least 6 hours before sunset,** one with a helper 7. <!-- guides -->
 10. Do [Unhitching](../routines/6-unhitching.md) and [Arriving](../routines/1-arriving.md), two people. [Anchors](../routines/16-anchors.md) **before** anyone goes in.*† <!-- guides, SAF-17, M-45 -->
 11. Too late, dark, rain or wind? Stay hitched, sleep elsewhere.*† <!-- SAF-17, M-45 -->
 
 ## The first evening
 
 12. **[First evening](../cards/12-first-evening.md), aloud.** Then the evening part of [Every day](../routines/3-every-day.md). <!-- guides -->
-13. Stay awake until all ten lines are a yes. <!-- NO RULE -->
+13. Stay awake until all ten are a yes. <!-- NO RULE -->
 14. Every second day water in, waste out: power off first as on [Anchors](../routines/16-anchors.md).* <!-- guides -->
 
 ## The next morning
@@ -51,7 +51,7 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 | --- | --- |
 | Gusts forecast over 18 mph (8 m/s)* | Sleep elsewhere. Card 8 |
 | A door without its steps hung, locked and stepped on; somebody needs help on steps; a dry lawn; no tested wake-up alarm for lost heat, in frost* | Sleep elsewhere |
-| Fewer than six straps on, or a bed window without its ladder; thunderstorm; soaked, soft or steep ground, ice, packed snow, slick mud* | Sleep elsewhere |
+| Fewer than six straps on, a bed window without its ladder; thunderstorm; soaked, soft or steep ground, ice, packed snow, slick mud* | Sleep elsewhere |
 | A real gust of 27 mph (12 m/s), or a storm watch* | Everybody leaves now. Card 8 |
 | The bed fan is dead, a wheel's heat sensor is silent, or no wind meter whose alarm wakes you* | Sleep elsewhere |
 | Battery gas pipe blocked or folded, or any battery sensor silent* | Nobody stays aboard, also awake |

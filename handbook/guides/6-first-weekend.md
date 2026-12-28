@@ -22,7 +22,7 @@ The electrician has made sure: unplugged, battery, inverters, solar off. <!-- el
 | 6 | Hang the ladders by [Arriving](../routines/1-arriving.md). **Ladder or posts missing, load test missing, any doubt: nobody climbs**† <!-- SAF-40, M-53 --> | Latches, pins, hard pull, foot plate, posts |
 | 7 | Window open: climb **up and down from outside** first. Then out from inside, one hand always on post or ladder. Helper beside the ladder, always clear of the space below it† <!-- SAF-40, M-53 --> | Both can. **Whoever fails sleeps elsewhere** |
 | 8 | From the bed to the window's flap, eyes shut, windows shut. To the front door: eyes open on the stairs, hand on the rail <!-- SAF-40, NO RULE --> | Hand finds both at once |
-| 9 | Drill: one shouts "fire". Out by the front door, meet, count, say the address <!-- NO RULE --> | Nothing carried, nobody back in |
+| 9 | Drill, after the steps' load test: one shouts "fire". Out by the front door, meet, count, say the address <!-- NO RULE --> | Nothing carried, nobody back in |
 
 ## Sunday: with the electrician
 
@@ -34,8 +34,8 @@ The electrician has made sure: unplugged, battery, inverters, solar off. <!-- el
 | 11 | The electrician switches on: post tester, then a reading after **each** source. You touch nothing <!-- electrical, FM-P25 --> | Under the limit each time; that is no proof |
 | 12 | 30, 20 or 15 A outlet? No adapters <!-- electrical --> | On 20 or 15 only the room unit runs |
 | 13 | Ground-fault breakers, test button, **leave the water heater's alone** <!-- SAF-41 --> | Clicks off. On again |
-| 14 | Every alarm's test button; the sensor itself stays untested† <!-- SAF-41, M-49, M-34 --> | Heard at the bed, door shut. **One silent: stop** |
-| 15 | Reset. Windows shut, one fan at a time, paper at its vent <!-- SAF-14 --> | Moves, and stops with that fan |
+| 14 | Every alarm, [once its test switch works](../routines/20-testing-an-alarm.md)† <!-- SAF-41, M-49, M-34 --> | Heard at the bed, door shut. **One silent: stop** |
+| 15 | Windows shut, one fan at a time, paper at its vent <!-- SAF-14 --> | Moves, and stops with that fan |
 | 16 | Taps shut, water breaker on, look under sinks and in both bays. Then each cold tap <!-- water --> | Pump runs, stops, 2 minutes silent, dry |
 | 17 | Climate units: heat, then cool <!-- climate --> | Warm, then cold air |
 | 18 | **Climate units off.** Extinguisher in hand; none, no hob. Practise lid on, keep water away. Then boil **bottled** water <!-- SAF-12, NO RULE, M-53 --> | Still burning: everybody out |
