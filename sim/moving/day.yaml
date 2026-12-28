@@ -3,21 +3,21 @@
 # people: 2 = needs two people by today's rules. together: two people, one drives and one guides, no quicker than one. both: true = two people do it in half the time. needs: steps that must be over first.
 start: "07:00"
 evening:    # the evening before, by daylight; two people share it. The day's own work gets shorter by it
-  - {id: boxes, min: [40, 60, 100], text: "Belongings weighed and boxed; table, boxes A, B and F in the truck, two straps each"}
+  - {id: boxes, min: [40, 60, 100], text: "Belongings weighed and boxed; boxes B and F in the truck, two straps each"}
   - {id: panels, min: [14, 24, 40], src: "sim/service S15", text: "Ground panels in while they are DRY: in the morning there is dew"}
   - {id: machine, min: [20, 35, 60], text: "Dosing machine and its can emptied, no acid left aboard; its two legs and diagonal on (eight bolts, 15 minutes)"}
   - {id: crop, min: [10, 20, 40], text: "Ripe things picked, vines tied, mushrooms harvested or cooled"}
   - {id: latches, min: [10, 15, 30], text: "House packed by the loading plan, latches shut"}
   - {id: tanks, min: [8, 13, 20], src: "sim/service J05", text: "Waste tanks empty; after the last shower the water heater's breaker off, so that it cools"}
 leave:
-  - {id: look, min: [5, 10, 20], needs: [], text: "Meter inside over 12 V direct or 5 V alternating: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), and [card 10](../cards/10-sway-or-burst-tyre.md). Else stay"}
+  - {id: look, min: [5, 10, 20], needs: [], text: "Meter inside over 12 V direct or 5 V alternating: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), [card 10](../cards/10-sway-or-burst-tyre.md). Else stay"}
   - {id: garden, min: [15, 20, 30], needs: [look], src: "garden study: 15 to 20 minutes", text: "Lamps off; garden tanks down to 12, 8, 5 L"}
   - {id: bring, min: [5, 10, 18], needs: [look], text: "Bedding, seats to the truck"}
   - {id: outside, min: [6, 12, 20], needs: [bring], text: "Post breaker off, shore lead in; screens in"}
   - {id: lids, min: [3, 6, 12], needs: [garden], text: "Garden lids, plugs, pump pulses; sink washed"}
   - {id: water, min: [20, 38, 60], needs: [lids], src: "service study: whole drain about 38 minutes", text: "Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md)"}
-  - {id: inside, min: [6, 10, 20], needs: [water, bring], text: "Climate units, hob off; latches, windows; 12 L water to cab. **All out for good**"}
-  - {id: power, min: [3, 6, 12], needs: [inside, outside], text: "Red switch, roof solar off, one minute; insulated steps up"}
+  - {id: inside, min: [6, 10, 20], needs: [water, bring], text: "Climate units, hob off; latches, windows; 12 L to cab. **All out but one**"}
+  - {id: power, min: [15, 26, 47], needs: [inside, outside], people: 2, text: "Red switch, roof solar off, one minute, measure; [steps up](19-steps-at-the-doors.md)"}      # 3, 6, 12 before the steps were drawn (DEC-073): two flights of 55 kg folded by two people, landing rails, foot panels, one flight strapped in the aisle, one in the truck: 12, 20, 35 more, ASSUMED
   - {id: waste, min: [8, 13, 20], needs: [power], src: "sim/service J05", text: "Both waste tanks empty"}
   - {id: ladders, min: [8, 15, 25], needs: [power, waste], people: 2, text: "Window ladders onto the rack, tied"}
   - {id: straps, min: [2, 4, 8], needs: [ladders], text: "House straps off. Somebody stays here now"}
@@ -36,7 +36,7 @@ road:       # ASSUMED: average speed with a limit of 55 mph; stop every 2 hours,
   stop: 20
   nuts: 10
 arrive:     # minutes from stopping until ready for the night: [quick, likely, slow]. Middles from reports/gate-4/faster-anchors.md and fast-setup.md on gate4/anchor-stand-in-plan (f7df8ef), its working choice: battery driver, stand, anchors before anybody goes in, 8 minutes for power off and volts included. Two people: 222 new, 185 waiting. alone = one works, one only watches: that branch gives 335 with today's machine; less 54 for the driver (204 - 150) is 281, less 110 for anchors that wait (204 - 94) is 225, CALCULATED here. Only six places can exist. Quick and slow: 0.78 and 1.29 of the middle, as in fast-setup.md
-  extra: [5, 10, 20]        # not in those pages: ladders down from the rack, 5 L into each garden tank. ASSUMED
+  extra: [15, 30, 55]       # not in those pages: ladders down from the rack, 5 L into each garden tank (5, 10, 20); both doors' steps and landing rails hung by two people before anybody goes in (10, 20, 35). ASSUMED
   six, new ground:       {two: [173, 222, 286], alone: [219, 281, 362]}
   six, waiting in the ground: {two: [144, 185, 239], alone: [176, 225, 290]}
 bed_time: "22:00"

@@ -20,6 +20,10 @@ In strong sun that can take only 15 minutes.* <!-- SAF-21, climate -->
 
 **Leave well before night, and keep away from the bed.** In hot places the rooms can pass 40 °C (104 °F).* No room in this house is cooled another way.† <!-- climate, M-31 -->
 
+## Only one climate unit is out
+
+**Hissing, an oily smell or a gas alarm: out, [card 6](6-refrigerant-leak.md).** Else the rear dirty tank may be full, the kitchen sink or the thin hose outside blocked. Look at the hose, hands off. **Empty the tank today: everybody out, power off as on [Anchors](../routines/16-anchors.md).** None of these is the reason: out, card 6. Until then the other unit cools on. Shades shut until both run. Over 82 °F (28 °C): as above, leave.* <!-- water, climate, SAF-21 -->
+
 ## Hot battery
 
 | Hottest cell* | Do |
