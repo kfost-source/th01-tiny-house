@@ -1,9 +1,9 @@
 <!-- made by sim/interfaces/fixing_points.py from fixing-points.yaml, do not edit -->
 # Every fixing point in walls, floor and roof
 
-2026-12-25. **FIRST LIST, on paper only. Plates are glued in while the panels are made, so nothing on this list can be added later.** Loads CALCULATED by hand sums or taken from the owners' pages; plates from the shell thread, CALCULATED, not reviewed, never pulled. Places from their owners or set here, **checked against floor plan 5** (gate2/interior-short f9ed123d), the one CAD builds.
+2026-12-28. **FIRST LIST, on paper only. Plates are glued in while the panels are made, so nothing on this list can be added later.** Loads CALCULATED by hand sums or taken from the owners' pages; plates from the shell thread, CALCULATED, not reviewed, never pulled. Places from their owners or set here, **checked one by one against floor plan 5. What later decisions withdrew or moved is corrected; the full check against house draft 12 is still to come.**
 
-**81 things, 253 points, about 81 kg of plates. 9 things have no place at all, 18 ask more than their plate may carry, 20 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
+**79 things, 249 points, about 80 kg of plates. 9 things have no place at all, 16 ask more than their plate may carry, 20 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
 
 x runs from the inside of the front wall to the rear, y from the sun wall to the door wall, z up from the house floor, mm. Load: kN on one point, 1.5 counted in, one neighbour open. Allowed: shell's table with a factor of 2 inside, less near a hole, and less near another plate by how hard that one is pulled.
 
@@ -17,7 +17,6 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | FP-15 | Power bay, wall | 2.24 | wall | 1.43 |
 | FP-16 | Power bay, wall under the hatch | 2.24 | wall | 1.72 |
 | FP-18 | Control cabinet with home server | 2.83 | wall 160 | 1.65 |
-| FP-33 | Catch tank under the stairs, front | 8.37 | wall | 2.40 |
 | FP-48 | Kitchen block, wall | 1.95 | wall | 1.33 |
 | FP-49 | Kitchen block, floor | 1.95 | floor | 1.94 |
 | FP-50 | Hob block and worktops, wall | 2.02 | wall | 1.36 |
@@ -26,7 +25,6 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | FP-59 | Load rings in the aisle for the road | 4.60 | floor 160 | 2.65 |
 | FP-66 | Bed ladder door side, four plates of two bolts | 2.40 | bed ladder | 1.90 |
 | FP-67 | Bed ladder sun side, four plates of two bolts | 2.40 | bed ladder | 1.90 |
-| FP-81 | Catch tank under the stairs, side | 8.37 | wall | 2.38 |
 | FP-91 | Long garden tanks, wall side | 2.90 | wall, if it is one | 2.40 |
 | FP-93 | Long floor plate 1, x 1,430 to 2,400 | 5.75 | long 1 | 5.30 |
 
@@ -38,13 +36,13 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | --- | --- | --- | --- | --- | --- |
 | FP-19 | Two boxes for alarm batteries and barriers | Electrical | 8 | 0.17 | must stand where battery gas does not come; weight ASSUMED for both |
 | FP-21 | Gas sensor and relay at each climate unit | Climate | 4 | 0.04 | not chosen, not weighed (05:33 UTC). **Each unit also needs a gas fan of 110 L/s that always runs (SAF-25); plan 5 has none and its weight is not in here**; kg ASSUMED |
-| FP-22 | Dehumidifier | Climate | 4 | 0.36 | no box in the plan |
 | FP-55 | Extinguisher at the rear glass door | Layout | 2 | 0.18 | fire asks: side away from the gas pipes, z 800 and 1,050, reachable from the threshold, not over the hob, not behind the open door. Only 126 mm of wall lie there between door hole and kitchen block |
 | FP-71 | Spare fan with two dampers | Air | 2 | 0.32 | weight assumed, count is a guess; needs an intake of its own |
 | FP-80 | Eye and skin rinse | Interior | 2 | 1.59 | new in plan 4: 27 kg full, empty on the road, over the garden trays at x 3,240 to 3,560, y 250 to 550, z 1,700 to 2,100. In front of the window, so nothing there to screw it to |
 | FP-82 | Alarm panel by the entrance door | Controls | 2 | 0.18 | not in the cabinet: a person going out has to see it (network thread, 06:08 UTC). Weight and count ASSUMED, already in the 35 kg of the cabinet |
 | FP-91 | Long garden tanks, wall side | Plumbing | 2 | 2.90 | how their back edge is held down is not solved |
 | FP-96 | Bed door, post and hinges | Windows | 2 | 0.35 | plan 5 has the post at x -30 to 0, y 2,106 to 2,146; the bed wall's last points are at y 1,520 |
+| FP-97 | Feed tank T-501 in the rear sun-side corner | Garden, Plumbing | 4 | 0.59 | its stand and filter overlap other parts in the joined 3D model and wait for a redesign (DEC-076); weight full, ASSUMED |
 
 ## Plates that meet something
 
@@ -53,7 +51,7 @@ Under 20 mm to a hole is listed: there a plate loses up to a fifth of its value,
 | Thing | Where | What |
 | --- | --- | --- |
 | Dosing machine, two wall shoes | sun, 3,776/238 | behind the wheel cover |
-| Power bay, feet of its frame | floor, 2,205/1,640 | plate lies 7 mm in the hole of the battery lead A plus |
+| Power bay, feet of its frame | floor, 2,205/1,640 | plate lies 19 mm in the hole of the battery lead A plus |
 | Bed ladder door side, four plates of two bolts | door, -1,700/1,270 and -1,450/1,270 and -1,200/1,270 and -950/1,270 | plate ends 0 mm from the hole of the bed window door side |
 | Bed ladder sun side, four plates of two bolts | sun, -1,950/1,270 and -1,700/1,270 and -1,450/1,270 and -1,200/1,270 | plate ends 0 mm from the hole of the bed window sun side |
 | Bath ladder, two bars of four bolts | sun, 830/810 | plate ends 0 mm from the hole of the bath window |
@@ -101,7 +99,6 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-19 | Two boxes for alarm batteries and barriers | Electrical | open | ? | ? | ? | 8 | 0.17 | wall, if it is one, 2.40 | open | must stand where battery gas does not come; weight ASSUMED for both |
 | FP-20 | Climate unit at the door side of the rear wall | Climate | rear | 4,676 | 1,487, 2,016 | 2,070, 2,230 | 4 | 0.43 | wall, 1.56 | set | box x 4,476 to 4,676, y 1,387 to 2,116, z 1,998 to 2,290 (coordinator, 06:38 UTC); 10.8 kg by its sheet, points set here inside the box |
 | FP-21 | Gas sensor and relay at each climate unit | Climate | open | ? | ? | ? | 4 | 0.04 | wall, if it is one, 2.40 | open | not chosen, not weighed (05:33 UTC). **Each unit also needs a gas fan of 110 L/s that always runs (SAF-25); plan 5 has none and its weight is not in here**; kg ASSUMED |
-| FP-22 | Dehumidifier | Climate | open | ? | ? | ? | 4 | 0.36 | wall, if it is one, 2.40 | open | no box in the plan |
 | FP-23 | Air exchanger over the bath | Air | ceiling | 610, 1,090 | 300, 800 | 2,440 | 4 | 0.43 | roof, 0.77 | set | Air says yes, 05:44 UTC, on paper. Soft hangers; its door swings down, so nothing may hang below it |
 | FP-24 | Preheater 1 kW | Air | ceiling | 65, 237 | 1,360, 1,530 | 2,440 | 4 | 0.13 | roof, 0.71 | set | box of plan 4, y 1,300 to 1,592; four points, because two on one line let it swing down with one open. Weight assumed |
 | FP-25 | Silencer to the bed | Air | ceiling | 50, 140 | 150, 500, 850 | 2,440 | 6 | 0.05 | roof, 0.70 | set | box of plan 4, x 5 to 185, y 0 to 1,000; soft, about 1 kg and its straight duct, assumed |
@@ -111,7 +108,6 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-30 | Water treatment vessels | Plumbing | floor | 3,414 | 355, 680 | 0 | 2 | 2.93 | shared 2 | set | Garden's places, Plumbing has to say yes |
 | FP-31 | Water treatment vessels, back | Plumbing | sun | 3,310, 3,550 | 0 | 370 | 2 | 2.93 | wall 200, 3.05 | drawn | the same; two plates of 200 x 200 instead of three points |
 | FP-32 | Water heater under the stairs | Plumbing | floor | 160, 625 | 1,750, 2,080 | 0 | 4 | 0.70 | floor, 1.89 | set | 10.4 kg and its water, rounded up, ASSUMED |
-| FP-33 | Catch tank under the stairs, front | Plumbing | front | ? | 1,720, 2,070 | 430 | 2 | 8.37 | wall, 2.40 | set | Plumbing's proposal, Layout has to confirm; 4 kg and 30 L. **Held at two walls only, with one point open it hangs on almost one line, so full it asks far too much** (about 1 kN empty): it needs a shelf or foot at its free corner. Whether it rides empty is not written |
 | FP-34 | Toilet | Plumbing | floor | 140, 460 | 1,070, 1,390 | 0 | 4 | 1.50 | floor, 3.27 | set | a person who sways, ASSUMED |
 | FP-35 | Grab bar in the shower | Interior | sun | 80, 360 | 0 | 950 | 2 | 1.67 | wall 160, 2.00 | set | 1,112 N with 1.5, level |
 | FP-36 | Level grab bar under the bath window | Anchors | sun | 880, 1,080 | 0 | 680 | 2 | 1.35 | wall, 1.38 | drawn | 0.9 kN with 1.5. Ladder page e84be5b1: clear of the ladder's upper bar; whether a hand reaches it over the sill is assumed, to be tried |
@@ -154,7 +150,6 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-78 | Climate unit at the sun side of the rear wall | Climate | rear | 4,676 | 130, 659 | 2,070, 2,230 | 4 | 0.43 | wall, 1.56 | set | box y 30 to 759, the same heights; as the other one |
 | FP-79 | Pots pull-out | Interior | door | 2,330, 2,550 | 2,146 | 300, 780 | 4 | 1.74 | wall, 1.94 | set | new in plan 4: 14 kg and 30 of contents, x 2,216 to 2,616 |
 | FP-80 | Eye and skin rinse | Interior | open | ? | ? | ? | 2 | 1.59 | wall, if it is one, 2.40 | open | new in plan 4: 27 kg full, empty on the road, over the garden trays at x 3,240 to 3,560, y 250 to 550, z 1,700 to 2,100. In front of the window, so nothing there to screw it to |
-| FP-81 | Catch tank under the stairs, side | Plumbing | door | 120, 400 | 2,146 | 430 | 2 | 8.37 | wall, 2.38 | set | the same tank |
 | FP-82 | Alarm panel by the entrance door | Controls | open | ? | ? | ? | 2 | 0.18 | wall, if it is one, 2.40 | open | not in the cabinet: a person going out has to see it (network thread, 06:08 UTC). Weight and count ASSUMED, already in the 35 kg of the cabinet |
 | FP-91 | Long garden tanks, wall side | Plumbing | open | ? | ? | ? | 2 | 2.90 | wall, if it is one, 2.40 | open | how their back edge is held down is not solved |
 | FP-92 | Narrow garden tank, rings | Plumbing | floor | 2,020, 2,062 | 235, 775 | 0 | 4 | 1.13 | shared 1 | set | gate3/garden-safe-food 6a13fd25; stops at both ends, their bolts are not drawn yet |
@@ -162,6 +157,7 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-94 | Long floor plate 2, x 2,480 to 3,841 | Garden, Shell | floor | 3,160.5 | 588.5 | 0 | 1 | 5.20 | long 2, 5.30 | drawn | rear post and dosing foot together. **The drain at x 3,800, y 400 goes through this plate:** Garden's drawing does not know it. It needs a hole or a notch, 11 mm of plate stay behind it; a shorter plate does not work, the dosing foot's bolts stand at x 3,741. Shell has to run it. **If the nearest bolts count and not the middles, seven groups on both plates pass even the 8.0 of an 8 mm plate, the worst 10.2** (Garden's own rule, all pulls nearer than 250 mm added): shell has to say. Blind bolts only, the battery is below |
 | FP-95 | Mixing fans under the ceiling | Climate | ceiling | 2,150, 2,850 | 1,175, 1,295 | 2,440 | 4 | 0.06 | roof, 0.85 | set | strip of plan 5, x 2,100 to 2,900, y 1,135 to 1,335; four fans, none chosen |
 | FP-96 | Bed door, post and hinges | Windows | open | ? | ? | ? | 2 | 0.35 | wall, if it is one, 2.40 | open | plan 5 has the post at x -30 to 0, y 2,106 to 2,146; the bed wall's last points are at y 1,520 |
+| FP-97 | Feed tank T-501 in the rear sun-side corner | Garden, Plumbing | open | ? | ? | ? | 4 | 0.59 | wall, if it is one, 2.40 | open | its stand and filter overlap other parts in the joined 3D model and wait for a redesign (DEC-076); weight full, ASSUMED |
 
 ## Outside: no plate and no value yet
 
@@ -169,21 +165,22 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 
 | Thing | Owner | Where |
 | --- | --- | --- |
-| Rear outdoor unit, 25 kg | Climate | x 4,823 to 5,193, y 1,500 to 2,220, floor height; whether on the frame or the wall is not said |
+| Two outdoor climate units, one over the other | Shell, Climate | on two uprights at the rear wall, six wall bolts with plates and bushes behind the skin (shell-rear-units.md, house draft 12). The house travels with them only after the shaker test PT-55; pull test PT-56 |
 | Two battery gas pipes, never joined: clamps every 0.5 m, folding joint at the roof edge, a catch for the folded top | Gas, Pack, Build | sun-side rear corner, x 4,960 and 5,095, to 1.5 m over the roof panels. Raised, one pipe: 57 N and 43 Nm in a 22 m/s gust, 241 N and 180 Nm at 45 (floor-battery-duct.md). Road shake not counted |
 | Bed ladder's hook plates on the outside | Anchors | flat steel of 5 mm is too weak (420 N/mm²); thicker or folded, not sized |
 | Post beside each bed and bath window, two sockets each, 1.5 kN in any direction | Anchors | x -810 (door side) and -1,060 (sun side), and 1,200 at the bath window; at sill height and 0.8 m higher. **Possible clash:** at the beds the lower socket comes close to the front edge of the rear grab bar's plate |
 | Pads for the bath ladder's legs, 1.5 kN push each | Anchors | 0.75 m under its plates |
 | Sun rollers at the garden window and the skylight, side rails | Windows, Shell | 1.2 kN a screw was assumed for an insert glued into the outer skin; nobody has a value. Windows proposes a solid glass-fibre strip in the hole's side edges, or screws into the window's frame. Until then the rollers stay in above 10 m/s, about 60 N a screw. The framed screens sit on the window leaves and need no plate |
-| Insulated entry steps at both doors: hooks that carry steps, rail and a person | Layout, Build | front door and rear glass door, about 16 kg each, ASSUMED; no load on the hooks known. The rail stands on the lower part of the steps, not on the door frame |
+| Steps at both doors: landings, hooks, folding flights | Trailer, Shell | hung on the frame (DEC-062, DEC-073, door-steps.md); the rail stands on the landing. Joints on paper, tests to come |
 | Tail lamps, marker lamps, dish, sensors | Trailer, Network | lamp place clashes with the gas pipes |
 | Two roof anchor plates 600 x 160 x 8, ten M8 each, 22.2 kN | Shell | 900 and 3,500 mm behind the pin; solved in deck-shell.md |
 | Roof panels on glass-fibre strips | Air | glued on the outside, no plate (roof-panel-mounts.md) |
 
 ## Holes that are known to be missing here
 
-- Steel sleeves for the six holes of the battery leads and signals. Plan 5 has the holes, Electrical, Pack and Shell have not said yes (ICD-14).
+- Steel sleeves for the six holes of the battery leads and signals. Electrical and shell agree on places and 32 mm; fire still has to (ICD-14).
 - A hole or notch where the rear tank's drain at x 3,800, y 400 meets long floor plate 2 (Garden, Plumbing, Shell).
+- Garden floor by the newest shell sum: plates 1 and 2 of 6 mm, a third of 4 mm under the dosing machine's rear, foam strip over the rail (shell-rear-units.md). The third plate is drawn in house draft 12 and still missing in the sums here.
 
 ## Small things, a nut without a plate
 
@@ -197,5 +194,5 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 
 - A stiff body on equal springs, SAF-08 as settled on 2026-12-25: 3 g bump, 0.8 g forward, 0.5 g rearward, 0.5 g sideways, each by itself and always with gravity (so 4 g down, 2 g up), then all together at 60%; times 1.5, each point open in turn. **The rule is passed on by the coordinator; the requirements file does not have it yet.** Loads taken from Garden's shelf page still add all three in full, the careful side. Real things bend and rest on the floor or wall, which mostly helps. **Things without a place are counted as an even share: a lower bound.** Loads taken from owners' pages follow their rules.
 - The weight list has no line of its own for the plates; a cupboard's plate takes two nuts 50 mm apart; small screw nuts, glue and the panels' foam that falls away are not counted.
-- **Not in it:** windows and doors (own frames), glue and bolts between house and frame (ICD-09), tanks and battery under the floor (on the frame), wall cupboards that plan 3 no longer has, Wall heater (no electric heaters since 05:22 UTC), third mushroom box (not in the first build), refrigerant troughs, side wall 2, the outdoor unit and boxes hung on the neck.
+- **Not in it:** windows and doors (own frames), glue and bolts between house and frame (ICD-09), tanks and battery under the floor (on the frame), wall cupboards that plan 3 no longer has, Wall heater (no electric heaters), mushroom boxes (first build), dryer, refrigerant troughs, side wall 2, the outdoor unit and boxes hung on the neck.
 - Every plate is aluminium in a glass-fibre wall. **Whether one that joins hand and frame counts as live metal is for electrical** (the ladder plates do).

@@ -1,5 +1,7 @@
 # Test procedures, part 1: the tests that protect people
 
+**2026-12-28: read this page with the newer decisions.** Diesel heater, separate dryer, mushroom box, wet-pad fan and water zones are out of the design (DEC-058, DEC-061, DEC-076); a step or row that tries one of them falls away. Limits for cold, wind and battery come from the requirements and [ICD-13](ICD-13-cold-night-alarm.md), whatever a row here says. No test on this page has been run on hardware.
+
 **DRAFT,** 2026-12-24. Written steps for the first five tests of the [test plan](test-plan.md), all by simulation or calculation. Nothing here is tested on real parts, and **a pass never means "safe"**. Some steps ran today and are marked **RAN**; no test is finished. [Part 2](test-procedures-2.md) has refrigerant, empty heater and hot water.
 
 **Limits:** the safety review on branch `gate3/safety-review` makes several of them stricter and is still to be merged. Rows marked **in review** come from there; test against them already.

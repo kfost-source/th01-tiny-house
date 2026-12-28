@@ -1,5 +1,7 @@
 # Test plan, part 2: ICD-08 to ICD-11 and the climate sequences
 
+**2026-12-28: read this page with the newer decisions.** Diesel heater, separate dryer, mushroom box, wet-pad fan and water zones are out of the design (DEC-058, DEC-061, DEC-076); a step or row that tries one of them falls away. Limits for cold, wind and battery come from the requirements and [ICD-13](ICD-13-cold-night-alarm.md), whatever a row here says. No test on this page has been run on hardware.
+
 Continues [test-plan.md](test-plan.md). **Draft**, planned, none run. Written for the shorter gooseneck.
 
 | Test | Proves | Check | Input needed | Tool | Pass | When |
