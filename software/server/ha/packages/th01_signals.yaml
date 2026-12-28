@@ -503,7 +503,8 @@ mqtt:
     payload_off: SAY s_storm OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: 'Ground level to 1 degree and firm: no soaked, soft, slick or loose place, ice, snow, peat, fill. Straps set: every painted loop straight'
+  - name: 'Ground level to 1 degree and firm: no soaked, soft, slick or loose place, ice, snow, peat, fill, nothing that can flood. Straps set: every painted loop
+      straight'
     unique_id: th01_s_ground
     state_topic: th01/house/said/s_ground
     command_topic: ask/mode
@@ -515,7 +516,8 @@ mqtt:
     payload_off: SAY s_ground OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: 'Under the house and 5 ft round it: no dry grass, leaves, mulch or wood. Any lawn is short and green'
+  - name: 'Under the house and 5 ft round it: no dry grass, leaves, mulch, wood, stored things, skirt or cloth wheel covers. Any lawn is short and green. No dead
+      tree or branch in reach'
     unique_id: th01_s_around
     state_topic: th01/house/said/s_around
     command_topic: ask/mode
@@ -587,8 +589,7 @@ mqtt:
     payload_off: SAY s_steps OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: 'Both bed windows: both ladders measured and tagged, each of us climbed one by day, both windows opened once and fully shut again. Ways out, air vents clear,
-      free of snow'
+  - name: Ladders at both bed windows measured and tagged. Each of us has climbed down both by day, without help, somebody beside the ladder
     unique_id: th01_s_ways
     state_topic: th01/house/said/s_ways
     command_topic: ask/mode
@@ -598,6 +599,18 @@ mqtt:
     default_entity_id: switch.th01_s_ways
     payload_on: SAY s_ways ON
     payload_off: SAY s_ways OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: Both bed windows opened once and fully shut again. Ways out and air vents clear, free of snow. No deep snow on the roof
+    unique_id: th01_s_exits
+    state_topic: th01/house/said/s_exits
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_exits
+    payload_on: SAY s_exits ON
+    payload_off: SAY s_exits OFF
     state_on: 'ON'
     state_off: 'OFF'
   - name: Everybody here can climb out alone. No child sleeps or plays in the bed over the truck, guests included
@@ -909,7 +922,7 @@ mqtt:
     mode: box
     unit_of_measurement: °F
     device_class: temperature
-  - name: Highest temperature today and tomorrow
+  - name: Highest temperature yesterday, today and tomorrow
     unique_id: th01_s_high
     state_topic: th01/house/said/s_high
     command_topic: ask/mode

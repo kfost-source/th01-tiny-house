@@ -6,7 +6,7 @@ F=ghcr.io/home-assistant/home-assistant; I=localhost/th01-ha; R=${TH01_ROOT:-}; 
 age() { [ -e "$ALIVE" ] && echo $(( $(date +%s) - $(stat -c %Y "$ALIVE") )) || echo 999999; }
 rests() { [ -e "$REST" ] || return 1; a=$(( $(date +%s) - $(stat -c %Y "$REST" 2>/dev/null || echo 0) )); [ $a -lt 60 ] && [ $a -gt -60 ]; }
 up() { # Home Assistant says ALIVE every 30 s through its automations and the broker. A page alone proves nothing: it is there in recovery mode too. Two signs, at most 5 minutes
-  i=0; n=0; last=$(stat -c %Y "$ALIVE" 2>/dev/null || echo 0); while [ $i -lt 60 ]; do sleep "$STEP"; now=$(stat -c %Y "$ALIVE" 2>/dev/null || echo 0); [ "$now" = "$last" ] || { n=$((n+1)); last=$now; }; [ $n -lt 2 ] || return 0; i=$((i+1)); done; return 1; }
+  rested=; i=0; n=0; last=$(stat -c %Y "$ALIVE" 2>/dev/null || echo 0); while [ $i -lt 60 ]; do sleep "$STEP"; ! rests || rested=1; now=$(stat -c %Y "$ALIVE" 2>/dev/null || echo 0); [ "$now" = "$last" ] || { n=$((n+1)); last=$now; }; [ $n -lt 2 ] || return 0; i=$((i+1)); done; return 1; }
 start() { systemctl start mosquitto th01-bridge th01-ha; }
 newest() { ls -1 "$B"/house-*.bak | tail -1; }
 owners() { chown -R root:root "$H"; chown -R mosquitto:mosquitto "$H/broker"; chown root:th01-bridge "$H/secrets" "$H/secrets/broker-gateway.pw"; chmod 750 "$H/secrets"; chmod 640 "$H/secrets/broker-gateway.pw"; }
@@ -30,7 +30,7 @@ case "${1:-}" in
   update) # new program, with a way back: a backup first, and back by itself when it is not really working in five minutes
     podman pull "$F:$2"; systemctl start th01-backup.service; newest > "$B/before-update"; podman tag $I:now $I:before; podman tag "$F:$2" $I:now; systemctl restart th01-ha
     if up; then echo "runs. Look at the screens. Not happy: th01-server back"
-    elif rests; then echo "The house rests this server in the middle of the trial. The new program stays in; look at the screens in the morning. Not happy: th01-server back" >&2; exit 1
+    elif [ -n "$rested" ] || rests; then echo "The house rests this server in the middle of the trial. The new program stays in; look at the screens in the morning. Not happy: th01-server back" >&2; exit 1
     else echo "does not work, going back" >&2; "$0" back; exit 1; fi;;
   back) podman image exists $I:before || { echo "there is no program from before" >&2; exit 1; }; b=$(cat "$B/before-update"); put_back "$b"; podman tag $I:before $I:now; start; up && echo "the old one runs again, as it was at $b";;
   restore) put_back "$2"; v=$(cat "$H/ha/.HA_VERSION")      # the program must not be older than its data

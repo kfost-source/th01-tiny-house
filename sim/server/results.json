@@ -7,20 +7,20 @@
   "network/gate.py": "a0d2c0a6d11d2e4d",
   "network/messages.py": "39098f6d42a01c83",
   "server/backup.py": "0101efd05979e782",
-  "server/bridge.py": "51e7fd53873da08f",
+  "server/bridge.py": "b74dc1908a916fd2",
   "server/ha/blind.js": "ec8001a26454ce95",
   "server/ha/configuration.yaml": "fdab5da715c73d19",
   "server/ha/http.json": "7d32ed3746f0aa0a",
   "server/ha/packages/house.yaml": "6884d678ef5f0c67",
   "server/ha/packages/people.yaml": "cc2fbb8522c2940a",
-  "server/ha/packages/th01_signals.yaml": "0a0396d39b392027",
+  "server/ha/packages/th01_signals.yaml": "a88ac2066279b7a1",
   "server/ha/secrets.example.yaml": "34d3238b4525cd26",
-  "server/ha/ui-lovelace.yaml": "a02316b46d9dd130",
+  "server/ha/ui-lovelace.yaml": "b0df32a46b06e642",
   "server/install.sh": "912faa8e7b7aebec",
   "server/limits.py": "5d9fcca14c4c43ce",
   "server/link.py": "8a50cf01e3474a14",
   "server/make.py": "47f92e2e6f3b5594",
-  "server/may_we.py": "4ad82d33f1e83109",
+  "server/may_we.py": "47769adfdef3a9b2",
   "server/setup_ha.py": "b3e7f1e56164ba9f",
   "server/signals.yaml": "58c4f8de359eb5e0",
   "server/system/90-th01.rules": "d714b940f5cbfd8f",
@@ -34,18 +34,18 @@
   "server/system/th01-ha.service": "f401796ca419e56e",
   "server/system/th01-look.service": "2fee3b138208ddb2",
   "server/system/th01-offline.service": "0f0c1440dea60538",
-  "server/system/th01-server": "5dfc8bf9fe01fd0c",
+  "server/system/th01-server": "76f686e86d21d331",
   "server/system/th01-watch.service": "88f672392e7466c6",
   "server/todo.py": "3ee2b4d8047cc118"
  },
  "seen": {
   "first start, seconds": [
    true,
-   3.1
+   3.0
   ],
   "all signals reach the screens, seconds": [
    true,
-   7.6
+   8.6
   ],
   "two residents with accounts of their own, no rights over the server": [
    true,
@@ -73,11 +73,11 @@
   ],
   "leak: on the screens, seconds": [
    true,
-   1.0
+   2.0
   ],
   "smoke: red line with the card, seconds": [
    true,
-   1.5
+   1.0
   ],
   "the card opens without internet": [
    true,
@@ -97,7 +97,7 @@
   ],
   "internet back, bridge killed in between: messages go out and are confirmed, seconds": [
    true,
-   24.5
+   12.5
   ],
   "they arrive, danger included": [
    true,
@@ -107,7 +107,7 @@
     "**SMOKE. Everyone out now** Follow the card. Go back in only",
     "ALARM in the house: smoke, gas, carbon monoxide, bad air or ",
     "Leak found. Water is shut off. 2 times.",
-    "Mode changed. It began 2 min ago; the message was held up."
+    "Mode changed."
    ]
   ],
   "all over: red is gone, seconds": [
@@ -138,7 +138,7 @@
   ],
   "a forecast that lies, 68 \u00b0F tonight while it is 54 \u00b0F outside: No": [
    true,
-   "[{\"title\": \"The forecast is wrong: it is already 12 \u00b0C (53.6 \u00b0F), colder than its low of 20 \u00b0C (68 \u00b0F)\", \"do\": \"Look up a new one. In the morning, look for the "
+   "[{\"title\": \"Lowest temperature until morning: the forecast is wrong, the house has measured 12 \u00b0C (53.6 \u00b0F)\", \"do\": \"Look it up and type it in below.\", \"card\": "
   ],
   "a weather service with a forecast from the day before yesterday: not taken": [
    true,
@@ -196,17 +196,17 @@
     "[]",
     [
      [],
-     40630.0
+     40385.0
     ]
    ]
   ],
   "the roof measures 31 mph, the forecast says 12: No, seconds": [
    true,
-   1.5
+   1.0
   ],
   "arrived: the answers for the trip are gone, seconds": [
    true,
-   1.0
+   1.5
   ],
   "and it did the same as its twin all the time, steps that differ": [
    true,
@@ -222,7 +222,7 @@
   ],
   "server goes on: uncovered, seconds": [
    true,
-   "5.1"
+   "4.9"
   ],
   "server killed: covered, seconds": [
    true,
@@ -230,15 +230,15 @@
   ],
   "server back: uncovered, seconds": [
    true,
-   "2.6"
+   "2.9"
   ],
   "bridge hangs 45 s: the gateway never waits, longest write ms": [
    true,
-   0.29
+   0.25
   ],
   "what the wire could not hold is thrown away, reports": [
    true,
-   168
+   169
   ],
   "the screens say unknown, not the last value": [
    true,
@@ -259,7 +259,7 @@
   "killed 12 times at random moments: always back, slowest s": [
    true,
    [
-    19.1,
+    18.6,
     "ha"
    ]
   ],
@@ -269,7 +269,7 @@
   ],
   "backup while running, tried at once": [
    true,
-   "backup: 87 files, tried, 2.2 MB"
+   "backup: 88 files, tried, 2.3 MB"
   ],
   "one changed bit is noticed": [
    true,
@@ -277,13 +277,13 @@
   ],
   "restored: old password works, screens right again, seconds": [
    true,
-   14.7
+   14.2
   ],
   "restored: history is there, rows before and after": [
    true,
    [
-    3282,
-    3400
+    3710,
+    3829
    ]
   ],
   "nothing installed that calls a company outside": [
@@ -295,7 +295,7 @@
   ],
   "house with a dying server and its twin without one: steps that differ": [
    true,
-   "0 of 1572"
+   "0 of 1507"
   ],
   "rest: the screens follow the other house, seconds": [
    true,
@@ -308,7 +308,7 @@
   "rest: a calm forecast typed on the page reaches the control program, which says the word, seconds": [
    true,
    [
-    11.0,
+    11.2,
     3.58,
     true,
     [
@@ -319,7 +319,7 @@
   "rest: phones are told first, then Home Assistant has ended by itself; seconds after the word, of 300": [
    true,
    [
-    12.8,
+    12.3,
     19,
     0
    ]
@@ -328,7 +328,7 @@
    true,
    [
     [
-     "2026-12-28 22:21:54.157172",
+     "2026-12-28 23:11:20.355217",
      0
     ],
     []
@@ -336,27 +336,27 @@
   ],
   "rest: outside power comes back before the cut: the screens are right again by themselves, seconds": [
    true,
-   27.2
+   27.8
   ],
   "rest: once more, Home Assistant down in seconds, then the control program cuts the power": [
    true,
    [
     15,
-    18.8
+    14.5
    ]
   ],
   "rest: power back, screens right again, seconds": [
    true,
-   17.9
+   17.0
   ],
   "rest: history whole, rows before and after": [
    true,
    [
-    4079,
-    4197,
+    4515,
+    4634,
     [
      [
-      "2026-12-28 22:22:45.245200",
+      "2026-12-28 23:12:11.312858",
       0
      ],
      []

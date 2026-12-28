@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """May we sleep here tonight? May we tow today? Advice for two pages of the screens. There are only two answers, "No" and "No reason found against it", and never a yes.
-Whatever is missing, too old or not believable counts as no. Nothing here reaches the house: no lamp, no alarm, no switch. The limits come from the handbook (limits.py).
+Whatever is missing, too old or not believable counts as no. Ticks and weights stay here. The three numbers of the forecast go on to the controllers (bridge.py, forecast), whose alarms count with them. The limits come from the handbook (limits.py).
 What the house cannot know a person tells it on the page. Such an answer is kept in memory only and has an age by a clock that nobody can set: a restart forgets it all."""
 import math
 import todo as T
@@ -16,14 +16,15 @@ WIND_MIN = 10              # ASSUMED: minutes within the last hour that the wind
 # key: page, question, hours it counts (ASSUMED, but for the 14 hours of ICD-13), and for numbers the smallest, the largest, the unit
 TICKS = {
     "s_storm": ("sleep", "No thunderstorm, storm or snowstorm forecast, no watch; solid building within 15 minutes named; vehicle, water, phone ready", 8),
-    "s_ground": ("sleep", "Ground level to 1 degree and firm: no soaked, soft, slick or loose place, ice, snow, peat, fill. Straps set: every painted loop straight", 8),
-    "s_around": ("sleep", "Under the house and 5 ft round it: no dry grass, leaves, mulch or wood. Any lawn is short and green", 8),
+    "s_ground": ("sleep", "Ground level to 1 degree and firm: no soaked, soft, slick or loose place, ice, snow, peat, fill, nothing that can flood. Straps set: every painted loop straight", 8),
+    "s_around": ("sleep", "Under the house and 5 ft round it: no dry grass, leaves, mulch, wood, stored things, skirt or cloth wheel covers. Any lawn is short and green. No dead tree or branch in reach", 8),
     "s_dry": ("sleep", "The ground's surface is dry: free of dew, and no rain until 9 in the morning", 8),
     "s_straps": ("sleep", "Buried lines marked. Six straps set, on anchors pull-tested here", 168),
     "s_placed": ("sleep", "Unhitched, legs locked, prop under the neck, wheels chocked on both sides", 168),
     "s_volts": ("sleep", "Meter inside read, frame to ground, after plugging in or switching on: at most 12 V direct and at most 5 V alternating", 8),
     "s_steps": ("sleep", "Steps at both doors hung, locked, pins seen on both sides, stepped on by an adult today; 9¼ ft clear behind the house; nobody here needs help on steps", 8),
-    "s_ways": ("sleep", "Both bed windows: both ladders measured and tagged, each of us climbed one by day, both windows opened once and fully shut again. Ways out, air vents clear, free of snow", 8),
+    "s_ways": ("sleep", "Ladders at both bed windows measured and tagged. Each of us has climbed down both by day, without help, somebody beside the ladder", 8),
+    "s_exits": ("sleep", "Both bed windows opened once and fully shut again. Ways out and air vents clear, free of snow. No deep snow on the roof", 8),
     "s_people": ("sleep", "Everybody here can climb out alone. No child sleeps or plays in the bed over the truck, guests included", 8),
     "s_hubs": ("sleep", "An hour has passed since the drive, and no wheel hub is hotter than the rest", 168),
     "s_gas": ("sleep", "Both battery gas pipes raised, locked, looked at, blown through; no battery sensor silent", 24),
@@ -48,13 +49,13 @@ TICKS = {
     "t_walk": ("tow", "Walked round: nobody and no animal inside; windows, doors, vents, skylight shut and latched; I see the READY lamp lit", 4),
     "t_dry": ("tow", "Road dry, and no rain on the way", 3)}
 NUMBERS = {
-    "s_low": ("sleep", "Lowest temperature until 9 in the morning", 8, -76, 122, "°F"), "s_last": ("sleep", "Lowest temperature last night", 8, -76, 122, "°F"), "s_high": ("sleep", "Highest temperature today and tomorrow", 8, -76, 140, "°F"),
+    "s_low": ("sleep", "Lowest temperature until 9 in the morning", 8, -76, 122, "°F"), "s_last": ("sleep", "Lowest temperature last night", 8, -76, 122, "°F"), "s_high": ("sleep", "Highest temperature yesterday, today and tomorrow", 8, -76, 140, "°F"),
     "s_gust": ("sleep", "Strongest gust until 9 in the morning, in mph", 8, 0, 200, "mph"),
     "t_gust": ("tow", "Strongest gust on the whole way today, in mph", 3, 0, 200, "mph"),
     "t_total": ("tow", "Whole house on the scale, wheels and hitch together, in lb", 24, 1000, 30000, "lb"), "t_hitch": ("tow", "Hitch weight on the scale, house level, in lb", 24, 50, 10000, "lb")}
 NET = {"n_low": ("", "", 6, -60, 50, "°C"), "n_gust": ("", "", 6, 0, 200, "mph")}      # from a weather service, only when the owner has added one. It can only make an answer worse: a person must still type the forecast
 COLD_TICKS, WIND_TICKS, SPEED_TICKS = ("s_post", "s_room", "s_garden", "s_lamps"), ("s_dry", "s_straps"), ("t_dry",)
-CARD = {"s_gas": "1-arriving", "s_hubs": "1-arriving", "s_placed": "16-anchors", "s_straps": "16-anchors", "s_dry": "16-anchors", "s_ground": "16-anchors", "s_steps": "1-arriving", "s_around": "3-every-day", "s_volts": "13-voltage-or-moved", "s_people": "12-first-evening", "s_fans": "3-every-day", "s_past": "0-which-card", "s_ways": "1-arriving", "s_alarms": "1-arriving", "s_boxes": T.GAS, "s_heater": T.COLD, "s_storm": T.STORM, "t_packed": "8-packing-the-truck", "t_hitched": "7-hitching", "t_storm": T.STORM}
+CARD = {"s_gas": "1-arriving", "s_hubs": "1-arriving", "s_placed": "16-anchors", "s_straps": "16-anchors", "s_dry": "16-anchors", "s_ground": "16-anchors", "s_steps": "1-arriving", "s_around": "3-every-day", "s_volts": "13-voltage-or-moved", "s_people": "12-first-evening", "s_fans": "3-every-day", "s_past": "0-which-card", "s_ways": "1-arriving", "s_exits": "1-arriving", "s_alarms": "1-arriving", "s_boxes": T.GAS, "s_heater": T.COLD, "s_storm": T.STORM, "t_packed": "8-packing-the-truck", "t_hitched": "7-hitching", "t_storm": T.STORM}
 LEAVE, WIND = "2-before-driving-off", "10-sway-or-burst-tyre"
 # alarms that begin like this are a nuisance and no reason to sleep elsewhere. Every other alarm is one, also one that nobody has thought of yet. For towing there is no such list
 CALM = ("home server and dish rest", "waste tank 80%", "waste tank full", "grey tank full", "garden tank low", "top up the garden water", "the garden refill never ends", "water goes to the garden", "loops low", "garden too hot", "PLANTS WITHOUT WATER: garden pump stopped", "main meter reads low")
@@ -65,7 +66,18 @@ mph = lambda ms: ms / .44704
 
 class Said:
     """What people have told the pages. `now` is always the clock that only counts up."""
-    def __init__(self): self.d = {}
+    def __init__(self): self.d = {}; self.out = {}      # out: {hour: (coldest, warmest)} outdoors, as the house itself has measured it. It stays when the house moves: it is the house that was cold or hot
+    def seen(self, now, out, gust):
+        """What the roof has just measured. An answer that this proves wrong counts no longer, also when the wind has dropped or the afternoon has cooled: d[k] gets a third entry, the worst that was measured, until somebody types a new one."""
+        if out is not None: h = int(now // HOUR); a, b = self.out.get(h, (out, out)); self.out[h] = min(a, out), max(b, out); self.out = {k: x for k, x in self.out.items() if h - 48 < k <= h}
+        for k, x, bad, f in (("s_low", out, lambda a, x: x < a - WRONG_C, min), ("s_high", out, lambda a, x: x > a + WRONG_C, max), ("s_gust", gust, lambda a, x: x > a + WRONG_MPH, max), ("t_gust", gust, lambda a, x: x > a + WRONG_MPH, max)):
+            if k in self.d and x is not None and bad(self.d[k][0], x): self.d[k] = (*self.d[k][:2], f(x, *self.d[k][2:], x))
+    def worst(self, now, k):
+        """What the house has measured against an answer that it has proved wrong, for as long as the answer would have counted, else None."""
+        return self.d[k][2] if len(self.d.get(k, ())) > 2 and 0 <= self.age(now, k) <= NUMBERS[k][2] else None
+    def felt(self, now, hours, f):
+        """The coldest (min) or warmest (max) that the house has measured outdoors in so many hours, else None."""
+        return f((y for k, x in self.out.items() if k >= now // HOUR - hours for y in x), default=None)
     def hear(self, now, words):
         """"SAY s_low -3.5", "SAY s_storm ON", "SAY s NEW". True when it was understood; nothing else changes anything."""
         p = words.split(" ")
@@ -88,11 +100,11 @@ class Said:
     def age(self, now, k): return (now - self.d[k][1]) / HOUR if k in self.d else None
     def get(self, now, k):
         """The answer while it counts, else None."""
-        a = self.age(now, k); return self.d[k][0] if a is not None and 0 <= a <= {**TICKS, **NUMBERS, **NET}[k][2] else None
+        a = self.age(now, k); return self.d[k][0] if a is not None and len(self.d[k]) == 2 and 0 <= a <= {**TICKS, **NUMBERS, **NET}[k][2] else None
     def show(self, now, k):
         """What goes back to the box or the number on the screen."""
         x = self.get(now, k); return ("ON" if x else "OFF") if k in TICKS else "None" if x is None else f"{round(x * 1.8 + 32, 1) if {**TICKS, **NUMBERS}[k][-1] == '°F' else x:.9g}"
-    def why(self, now, k): return "still to be told" if k not in self.d else f"told {self.age(now, k):.0f} hours ago, too old"
+    def why(self, now, k): return "still to be told" if k not in self.d else f"the forecast is wrong, the house has measured {(wind if k.endswith('gust') else deg)(self.d[k][2])}" if len(self.d[k]) > 2 else f"told {self.age(now, k):.0f} hours ago, too old"
 
 
 class Page:
@@ -101,7 +113,7 @@ class Page:
     def no(self, rank, title, do="", card=""): self.why.append((rank, {"title": title[:200], "do": do[:200], "card": card or ""}))
     def number(self, k, name, card=""):
         x = self.said.get(self.now, k)
-        if x is None: self.no(UNTOLD, f"{name}: {self.said.why(self.now, k)}", "Look it up and type it in below." if k.endswith(("low", "high", "gust")) else "Weigh and type it in below.", card)
+        if x is None: self.no(FIRM if len(self.said.d.get(k, ())) > 2 else UNTOLD, f"{name}: {self.said.why(self.now, k)}", "Look it up and type it in below." if k.endswith(("low", "last", "high", "gust")) else "Weigh and type it in below.", card)
         return x
     def ticks(self, leave_out=()):
         mine = [k for k, t in TICKS.items() if t[0] == self.page]
@@ -148,7 +160,7 @@ def gusts(p, v, sources, measured):
         p.facts.append(f"Strongest wind on the roof in the {minutes} minutes watched: {wind(most)}")
         for x, words in told:
             if most > x + WRONG_MPH: p.no(FIRM, f"The forecast is wrong: it says {wind(x)}, the roof has had {wind(most)}", "Look up a new one.", T.STORM)
-    return max([x for x, _ in told] + ([] if most is None else [most]), default=None)
+    return max([x for x, _ in told] + [x for x in (most, *(p.said.worst(p.now, k) for k, _ in sources if k in NUMBERS)) if x is not None], default=None)      # with what the roof has measured against a wrong forecast, also after the wind has dropped
 
 
 def sleep(v, said, now, L, measured=None):
@@ -172,14 +184,14 @@ def sleep(v, said, now, L, measured=None):
         p.facts.append(f"Outside now: {deg(out)}")
         for x, _ in told:
             if out < x - WRONG_C: p.no(FIRM, f"The forecast is wrong: it is already {deg(out)}, colder than its low of {deg(x)}", "Look up a new one. In the morning, look for the low of the coming night.", T.COLD)
-    last = p.number("s_last", "Lowest temperature last night", T.COLD); line = L["low_c"] if TRAY_TESTED else TRAY_C
+    last = p.number("s_last", "Lowest temperature last night", T.COLD); last = min((x for x in (last, said.felt(now, 24, min)) if x is not None), default=None); line = L["low_c"] if TRAY_TESTED else TRAY_C
     if last is not None and (last < line or last == line and not TRAY_TESTED): p.no(FIRM, f"Last night was too cold: {deg(last)}, the line is {deg(line)}", "It counts on the day after too. Sleep in a warm building.", T.COLD)
-    high = p.number("s_high", "Highest temperature today and tomorrow", T.HOT)
+    high = p.number("s_high", "Highest temperature yesterday, today and tomorrow", T.HOT)
     if high is not None and out is not None and out > high + WRONG_C: p.no(FIRM, f"The forecast is wrong: it is already {deg(out)}, warmer than its high of {deg(high)}", "Look up a new one.", T.HOT)
-    high = max((x for x in (high, out) if x is not None), default=None)
+    high = max((x for x in (high, out, said.felt(now, 36, max)) if x is not None), default=None)
     if high is not None and high > L["high_c"]: p.no(FIRM, f"Too hot: {deg(high)}, the line is {deg(L['high_c'])}", "Stay elsewhere, today and on the day before.", T.HOT)
     if shore is None: p.no(UNKNOWN, "The house keeps silent about outside power", "Read the panel by the door.")
-    low = min([x for x, _ in told] + ([] if out is None else [out]), default=None)
+    low = min([x for x, _ in told] + [x for x in (out, said.worst(now, "s_low")) if x is not None], default=None)
     if low is not None and low <= TRAY_C and not TRAY_TESTED: p.no(FIRM, f"Nobody stays aboard at {deg(TRAY_C)} or colder", f"Counted: {deg(low)}. The warm trays at the rear door still have to pass their cold test: thaw water could freeze on the steps. Sleep in a warm building.", T.COLD)
     if low is not None and low < L["battery_c"]:                             # a cold night, by card 4 and ICD-13
         have = lambda k: said.get(now, k); line = L["both_c"] if have("s_garden") else L["room_c"]; windy = (top is None or top >= TRAY_WIND_MPH) and line < TRAY_WIND_C; line = TRAY_WIND_C if windy else line      # in strong wind the warm trays at the rear hold less frost

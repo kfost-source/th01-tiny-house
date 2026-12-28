@@ -11,14 +11,14 @@ Decision: [DEC-054](../../decisions/DEC-054.md). Files: `software/server/may_we.
 | From | Sleep | Tow |
 | --- | --- | --- |
 | **The house measures** | mode, alarms, wind on the roof, outdoor and bed temperature, outside power, battery, strict saver | mode, alarms, wind, tanks, what is missing for the READY lamp, burner |
-| **A person types** | lowest temperature and strongest gust until 9 in the morning, highest temperature of today and tomorrow | strongest gust on the way, weight on the scale, hitch weight |
+| **A person types** | lowest temperature and strongest gust until 9 in the morning, highest temperature of yesterday, today and tomorrow, lowest of last night | strongest gust on the way, weight on the scale, hitch weight |
 | **A person looks and ticks** | storm watch, ground firm, ground dry, six straps set, legs, prop and chocks, wheel hubs after the drive, battery gas pipes, ladders and ways out, alarms tested, nothing with a flame; on a cold night 30 A post, climate units, both green lamps seen | storm watch, ice, packed, truck weighed, wheels, hitched, walked round with READY lit; dry road (only the speed) |
 | **The handbook** | every limit | every limit and the speeds |
 
 - **Missing, too old or not believable counts as No.** The page says which, what to do, and which card to take. An order to leave stands first.
 - **Answers grow old by a clock that nobody can set:** 3 to 8 hours, the green lamps 14, weights a day, the place a week (ASSUMED, but for the 14 hours of ICD-13). All are gone when the knob goes to or from Travel, when the house was not heard for 5 minutes, and when the server restarts.
 - **Limits are read, not copied.** New numbers on a card reach the page by themselves. Changed words stop the build. A new or changed line anywhere in the handbook with "nobody sleeps", "do not tow" and the like makes both pages say No until a person has compared it with the rules (`python3 software/server/read_handbook.py --read`).
-- **It lights nothing.** What people type stays in the server. The green lamps and the READY lamp are looked at by a person, who ticks that they are lit.
+- **It lights nothing.** Ticks and weights stay in the server. **The three numbers of the forecast also go to the controllers** (DEC-086), whose alarms count with them, and the page says so. The green lamps and the READY lamp are looked at by a person, who ticks that they are lit.
 
 ## Ground, straps, wind
 
@@ -49,7 +49,7 @@ Since 2026-12-25 card 8 has two tables, and the page reads both (handbook 682912
 
 **A weather service over the internet is prepared and off.** It would learn where the house stands, so the owner decides. Even then it can only make an answer worse, never replace the typing.
 
-**Every forecast is held against the house's own thermometer and wind meter.** 1 °C colder or 5 mph windier than the forecast says is possible, and it is not believed (ASSUMED). A forecast that is wrong only later in the night cannot be found this way.
+**Every forecast is held against the house's own thermometer and wind meter.** 1 °C colder or 5 mph windier than the forecast says is possible, and it is out until somebody types a new one, also when the wind has dropped again (ASSUMED). The hottest hour of the last 36 and the coldest of the last 24 count too, as the house has measured them. A forecast that is wrong only later in the night cannot be found this way.
 
 ## How it was tried
 
@@ -60,18 +60,18 @@ Limit set before the run: no answer but "No" in any bad case, and not one step i
 | Try | Result |
 | --- | --- |
 | As delivered, every box ticked and a good forecast | No: anchors, ladders and legs are still to come |
-| The same with the unsettled points taken out for the test | no reason found, after 0.5 s; for towing 1.0 s |
+| The same with the unsettled points taken out for the test | no reason found, after 1.0 s; for towing 1.0 s |
 | Forecast of 68 °F while it is 54 °F outside | No: the forecast is wrong |
-| Forecast of 12 mph, the roof measures 31 mph | No, after 1.5 s |
+| Forecast of 12 mph, the roof measures 31 mph | No, after 1.0 s |
 | Weather service with a forecast from two days ago | not taken |
 | Weather service, fresh, -20 °C and 10 km/h, screens in °F and mph | No, with the right numbers |
 | Forecast and ticks left alone for 8 hours (run fast) | No, the boxes go out by themselves |
 | Server restarted; trip over | every answer forgotten |
-| **Words that reached the house from the sleep page; steps in which the house differed from its twin** | **0; 0 of 1,507** |
+| **Words that asked the house for anything from the sleep page; steps in which the house differed from its twin** | **0; 0 of 1,507** |
 
 For the test the server's ten minutes of watching the wind were cut to none; they are tried in the test file.
 
-`tests/test_may_we.py`, 67 tests: each value taken away, each answer grown old or dated in the future, every limit from both sides, clock set back and standing still, spoiled files, and 30,000 random evenings against a second plain reading of the rules. Whenever the page found no reason, every rule held.
+`tests/test_may_we.py`, 102 tests: each value taken away, each answer grown old or dated in the future, every limit from both sides, clock set back and standing still, spoiled files, and 30,000 random evenings against a second plain reading of the rules. Whenever the page found no reason, every rule held.
 
 ## Separate review
 
@@ -96,18 +96,28 @@ Steps at both doors and the least hitch weight (2,360 lb, read from page 2 and h
 4. **The voltage question asked half the rule.** Now a box of its own: at most 12 V direct and 5 V alternating, after plugging in.
 5. **A scale under the wheels alone, or a weight in kilograms, passed.** Under 11,200 lb (ASSUMED) the answer is No. A heavy house weighed without its hitch still passes above that.
 6. Asked now: no child in the bed over the truck, no engine within 33 ft, no flame within 10 ft, eye rinse tub empty, bed fan every evening, last night's low, faults left from before, garden window fogged, outdoor units' frame, tanks as fast as ever.
-7. **Boxes repeat numbers of the handbook, and a change there went unseen.** 21 such sentences now stop the build when they change (`ASKED` in `read_handbook.py`).
+7. **Boxes repeat numbers of the handbook, and a change there went unseen.** 30 such sentences now stop the build when they change (`ASKED` in `read_handbook.py`).
 
-Six more unsettled points of the handbook keep the answer at No: gas test for drying, the way to test every alarm, main switch and start lock, starting the battery, rear anchors, tie points in the truck bed. **The page now has 17 boxes, four more on a cold night, and four numbers. Four boxes count for a week. That is long; people have to try it.**
+Six more unsettled points of the handbook keep the answer at No: gas test for drying, the way to test every alarm, main switch and start lock, starting the battery, rear anchors, tie points in the truck bed. **The page now has 18 boxes, four more on a cold night, and four numbers. Four boxes count for a week. That is long; people have to try it.**
 
-The mends were read by another reader, who found three more (last night's low, axles alone, the rest's own notice counted as an alarm). Those last mends are read by their author only.
+The mends were read by another reader, who found three more (last night's low, axles alone, the rest's own notice counted as an alarm). **A third reader went through all mends of that day, a fourth through the third's: 12 and 4 findings.** The worst, now mended:
 
-**Still to be asked on the tow page:** cans with the water of an eye rinse in the truck keep the house parked (page 22, new on 2026-12-28). It goes into the box "Packed by the loading plan" with the next long run.
+1. **A forecast proved wrong was believed again** once the roof had cooled or the wind had dropped for an hour: 68 °F typed, 100 measured, no reason found the same evening.
+2. Yesterday's heat was asked for nowhere. Now the question names yesterday, and the house's own thermometer counts for 36 hours.
+3. Three texts said that typed numbers stay on the page, though the forecast goes to the house's alarms.
+4. The ladder question asked for one ladder. Now everybody has climbed down both.
+5. Tow page: five more places of the handbook keep the answer at No until each is settled; steps at the doors one more on the sleep page. **23 open points now.**
+6. Asked now: things stored under the house, ground that can flood, dead trees, deep snow on the roof.
+7. Misprints in one of two units on page 2 stop the build.
+
+The mends of the fourth reader's points are read by their author only, each with a test.
+
+**Still to be asked on the tow page:** cans with the water of an eye rinse in the truck keep the house parked (page 22, new on 2026-12-28). The handbook's next batch (08bd5320) adds: aisle empty and floor rings flat before anybody sleeps, no steps or crates in the aisle on the road. All go into the boxes with the next long run.
 
 ## What this cannot show
 
 - **People can tick what is not so.** Then the page is wrong and does not know it.
-- Rules are compared line by line only when a line forbids sleeping, staying or towing. A rule in other words stays unseen, but for the 21 sentences above.
+- Rules are compared line by line only when a line forbids sleeping, staying or towing. A rule in other words stays unseen, but for the 30 sentences above.
 - A house towed with the knob on another place than Travel keeps its week-old answers. Card and page ask for Travel.
 - The wind on the roof, the bed thermometer and the outside power are not on the controllers' bus yet, and the sensor may sit in a lee. Without them the answer is No.
 - Nobody has used the pages. Whether "No reason found against it" is read as a yes must be tried with people.
