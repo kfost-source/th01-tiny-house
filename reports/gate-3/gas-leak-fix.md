@@ -1,5 +1,7 @@
 # A refrigerant leak above the dosing machine: three fixes compared
 
+**Newer, 2026-12-28: [rear-wall-leak.md](rear-wall-leak.md)** has the breathing limit, the landing, the order of the fans and valves outdoors as the next way.
+
 **Newer, 2026-12-27: [climate-draft12.md](climate-draft12.md) adds** the garden's tank under one leak fan (47% in the middle with it, 67 with one fan dead), the joints' places and more points for the gas test.
 
 **Newer on damp air, 2026-12-25: [garden-dryer.md](garden-dryer.md) wins.** The owner asked to keep looking for a dryer. The climate units and the fresh-air exchanger dry the house with a better control and full garden lamps; garden fan 60 L/s. **The units' fans then run far more often, so the leak with the fan on (table below) is everyday running and must be tested first.** The dryer section below is history. The trays stand as written.
