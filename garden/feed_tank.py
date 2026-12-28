@@ -7,22 +7,40 @@ import rack
 G, PE, AL = 9.81, .94e-6, 2.7e-6                                                # m/s2; kg per mm3 of polyethylene (from memory) and aluminium
 
 # 1. Feed tank T-501, upright in the rear corner over the water bay, beside the dosing machine
-TANK = {"box": (4420, 4632, 6, 226, 955, 1610), "wall": 5}                      # stands on its spill pan; walls and floor 5, an opaque lid lies on the rim
-PAN = (4417, 4635, 5, 227, 922, 954)                                            # spill pan of 1 mm aluminium, rim 30, outlet of its own into the down pipe
-# stand: two posts in front down to the floor, a rail across them, a ledge angle on the sun wall; the pan lies on rail and ledge. Under the tank all stays open between the posts
-POSTS = [(4417, 4437, 221, 241, 4, 902), (4614, 4634, 221, 241, 4, 902)]        # square tube 20 x 1.5, feet of 4 on the floor
-RAIL = (4417, 4634, 221, 241, 902, 922)
-LEDGE = [(4417, 4635, 1, 4, 897, 922), (4417, 4635, 4, 14, 919, 922)]           # angle 25 x 13 x 3
-STRAPS = (1020, 1160, 1350)                                                     # z of three straps round the tank, each end on an insert of its own in the sun wall, x 4,411 and 4,641
-DOWN = [(4429, 101, 922), (4429, 101, 505), (4515, 101, 420), (4515, 101, 210), (4515, 122, 180), (4515, 122, 112), (4556, 122, 88), (4556, 122, -60)]      # down pipe 22 outside, 19 inside, for overflow, spill pan and drain valve: through the frost drains' hole of 60 at 4,560/110, ends under every frost valve's mouth
-OVER = [(4436, 101, 1573), (4436, 101, 922)]                                    # standpipe of the overflow, 22 outside, through the floors of tank and pan in sealed collars, then 7 to the front into the down pipe
+TANK = {"box": (4423, 4633, 6, 226, 955, 1612), "wall": 5}                      # stands on its spill pan; walls and floor 5, an opaque lid lies on the rim
+PAN = (4419, 4635, 5, 227, 922, 954)                                            # spill pan of 1 mm aluminium, rim 30, outlet of its own into the down pipe
+# stand, second version (DEC-079): hangs on both walls, nothing of it below z 880. The pan lies on a ledge at the sun wall and on a front rail; the rail ends in a plate on the rear wall and hangs at its other end on a flat tie to the sun wall
+RAIL = (4419, 4673, 221, 241, 902, 922)                                         # square tube 20 x 1.5, welded to its plate
+PLATE = (4673, 4676, 211, 251, 872, 952)                                        # on the rear wall, two bolts above each other at y 231, z 887 and 937, bushes in a plate behind the skin (shell, DEC-083)
+LEDGE = [(4419, 4635, 1, 4, 897, 922), (4419, 4635, 4, 14, 919, 922)]           # angle 25 x 13 x 3, four inserts
+STRUT = (4416, 4419, 1, 241, 902, 922)                                          # flat bar 20 x 3 from the ledge's end to the rail's end: takes the push of the tie
+TIE = [(4417, 231, 912), (4417, 6, 1250)]                                       # flat bar 20 x 2 on edge, 5 from the tank's side; tab on the wall, bolts at x 4,427, z 1,225 and 1,275
+TAB = (4417, 4437, 1, 3, 1210, 1290)
+STRAPS = (1020, 1160, 1350)                                                     # z of three straps round the tank; screwed to the sun wall behind it at x 4,445 and 4,610, flat heads, 5 are free there; buckle in front
+DOWN = [(4431, 101, 922), (4431, 101, 548), (4470, 101, 536), (4470, 101, 446), (4515, 101, 400), (4515, 101, 210), (4515, 122, 180), (4515, 122, 112), (4556, 122, 88), (4556, 122, -60)]      # down pipe 22 outside, 19 inside, for overflow, spill pan and both drain valves: through the frost drains' hole of 60 at 4,560/110, ends under every frost valve's mouth
+FLAP = (4448, 4492, 79, 123, 450, 530)                                          # dry flap in it, as in the rooms unit's drain: keeps cold air and insects out, opens under a few mm of water
+OVER = [(4440, 101, 1579), (4440, 101, 922)]                                    # standpipe of the overflow, 22 outside, through the floors of tank and pan in sealed collars, then 9 to the front into the down pipe
 FROST = [(4540, 90), (4600, 150), (4560, 170)]                                # DV-102, 104, 106 of plumbing: bodies 24 round, z 40 to 90, ASSUMED
-DRAIN = (4416, 4442, 137, 163, 878, 920)                                        # hand valve HV-106 of 12 bore with its switch, under a second collar at 4,429/150; joins the down pipe at z 860. The pan's own outlet, 12, joins there too
-FEED = {"pump P-501": (4225, 4305, 5, 105, 1580, 1760), "air inlet VB-501": (4320, 4370, 15, 65, 1710, 1770), "filter F-501": (4310, 4380, 5, 80, 1290, 1490), "lamp UV-501": (4225, 4285, 5, 65, 1290, 1470), "hand valve HV-105": (4422, 4457, 4, 36, 1670, 1720), "top-up valve XV-104": (4462, 4517, 4, 44, 1665, 1725)}
-LINES = {"suction": [(4520, 180, 968), (4520, 180, 1650), (4306, 180, 1650), (4306, 106, 1650)], "feed": [(4306, 40, 1700), (4345, 40, 1700), (4345, 40, 1495)], "link": [(4345, 40, 1285), (4345, 40, 1275), (4255, 35, 1275), (4255, 35, 1285)], "last piece": [(4255, 35, 1480), (4297, 20, 1490), (4297, 20, 885)], "top-up": [(4400, 20, 1684), (4540, 20, 1692), (4540, 80, 1692), (4540, 80, 1640)]}      # the pump stands over the water and the suction line only climbs to it, with a foot valve; an air inlet valve at the top of the feed line. So neither a torn suction hose nor a torn feed hose lets the tank run out by itself. The top-up branch falls 6% back to the riser
+DRAIN = (4417, 4443, 137, 163, 834, 876)                                        # hand valve HV-106 of 12 bore under a second collar at 4,431/150; joins the down pipe at z 795. The pan's own outlet, 12, joins there too
+FEEDDRAIN = (4330, 4356, 85, 111, 845, 887)                                     # hand valve HV-107 at the feed line's lowest point: empties filter, lamp and line, air comes in at VB-501
+TAILS = [(4431, 150, 921), (4431, 150, 877)], [(4431, 150, 833), (4431, 150, 808), (4431, 101, 795)], [(4343, 46, 915), (4343, 98, 900), (4343, 98, 888)], [(4343, 98, 844), (4343, 98, 832), (4343, 150, 826), (4431, 150, 812)]
+SWITCH = (4420, 4442, 166, 188, 840, 870), (4332, 4354, 114, 134, 852, 882)      # end switches of HV-106 and HV-107, in front of each, in series on wire HV6: "shut" only with the handle fully shut; signal current only
+# what has to stay free for hands and parts, x, y, z (plumbing, 2026-12-28)
+FREE = {"way to the rooms unit's funnel": (4392, 4465, 85, 320, 100, 205), "pump P-101 comes out forward": (4422, 4528, 118, 320, 215, 445), "bowl and body of filter F-101 come out forward": (4529, 4651, 93, 320, 118, 457), "pressure tank AC-101 comes out forward": (4444, 4650, 10, 320, 560, 895), "hand to HV-106": (4417, 4443, 189, 320, 834, 876), "hand to HV-107": (4330, 4356, 135, 320, 845, 887), "filter F-501 comes out forward": (4308, 4378, 81, 300, 1290, 1490), "tank vent (plumbing)": (4378, 4410, 88, 120, 260, 1720)}
+FEED = {"pump P-501": (4225, 4305, 5, 105, 1580, 1760), "air inlet VB-501": (4320, 4370, 15, 65, 1710, 1770), "filter F-501": (4308, 4378, 5, 80, 1290, 1490), "lamp UV-501": (4313, 4373, 5, 65, 1040, 1220), "hand valve HV-105": (4422, 4457, 4, 36, 1670, 1720), "top-up valve XV-104": (4462, 4517, 4, 44, 1665, 1725)}
+LINES = {"suction": [(4520, 180, 968), (4520, 180, 1650), (4306, 180, 1650), (4306, 106, 1650)], "feed": [(4306, 40, 1700), (4343, 40, 1700), (4343, 40, 1495)], "link": [(4343, 40, 1289), (4343, 40, 1221)], "last piece": [(4343, 40, 1039), (4343, 40, 881)], "top-up": [(4400, 20, 1684), (4540, 20, 1692), (4540, 80, 1692), (4540, 80, 1640)]}      # the pump stands over the water and the suction line only climbs to it; behind it everything falls, so one valve empties it; an air inlet valve at the top of the feed line. So neither a torn suction hose nor a torn feed hose lets the tank run out by itself. The top-up branch falls 6% back to the riser
 SUCK = 8                                                                        # mm from the tank's floor to the strainer's slots; as much water again before it draws air (ASSUMED)
 STOP, START, EDGE = 25.0, 24.0, 26.0                                           # L: top-up shuts; a batch may begin; overflow edge
 BATCH = 22.5                                                                    # L that a delivery of 20 L draws, SIMULATED (garden-interfaces.md)
+
+
+def prime(l_min=5.0, part=.5): d = 10; w = LINES["suction"]; litres = pi * d * d / 4 * sum(sqrt(sum((a - b) ** 2 for a, b in zip(p, q))) for p, q in zip(w, w[1:])) / 1e6; return dict(suction_litres=round(litres, 2), primes_s=round(litres / (l_min * part) * 60, 1))      # a diaphragm pump on air at half its flow, ASSUMED; the machine waits 8 s
+
+
+def hang(f):
+    """Rail, tie, strut and plate under f newtons on the pan, half of it on the rail."""
+    q = f / 2; span = RAIL[1] - TIE[0][0]; end = q / 2; dy, dz = TIE[0][1] - TIE[1][1], TIE[1][2] - TIE[0][2]; z20 = (20 ** 4 - 17 ** 4) / 12 / 10; pull = end * sqrt(dy ** 2 + dz ** 2) / dz; push = end * dy / dz; euler = pi ** 2 * 69000 * (20 * 3 ** 3 / 12) / (STRUT[3] - STRUT[2]) ** 2
+    return dict(rail_mpa=round(q * span / 8 / z20), tie_n=round(pull), tie_mpa=round(pull / ((20 - 7) * 2), 1), wall_down_n=round(end), wall_out_n=round(push), strut_n=round(push), strut_buckles_n=round(euler), rear_plate_n=round(end))
 
 
 def tank():
@@ -31,7 +49,7 @@ def tank():
     bend = lambda b, e: .0284 * p * b ** 4 / (e * w ** 3)                         # clamped strip between the edges, middle, all at the floor's pressure
     dead = 2 * SUCK * a / 1e6; f = full * G * 3 * 1.5; z_pan = 1.6 * 30 ** 2 / 6; m = 220 / 8 / 2 / z_pan      # pan: two side rims with a strip of floor, ASSUMED 1.6 times the bare rim, span 220 between ledge and front rail
     return dict(litres_to_the_rim=round(a * high / 1e6, 1), z_start=z(START), z_stop=z(STOP), z_edge=z(EDGE), cannot_be_drawn=round(dead, 2), left_after_a_batch=round(START - dead - BATCH, 1), shell_kg=round(shell, 2), bulge_mm=round(bend(b, 800) / 2, 1), bulge_in_years_mm=round(bend(b, 300) / 2, 1), wall_mpa=round(.5 * p * (b / w) ** 2, 1),      # bulge halved for the three straps, ASSUMED: a filled trial decides
-                full_kg=round(full, 1), pan_mpa_road_full=round(f * m), pan_mpa_standing=round(full * G * m), post_mpa=round(f / 2 / (4 * 18.5 * 1.5), 1), ledge_screw_n=round(f / 2 / 2), top_under_fan_mm=1870 - (z1 + 3))
+                full_kg=round(full, 1), pan_mpa_road_full=round(f * m), pan_mpa_standing=round(full * G * m), **hang(f), ledge_screw_n=round(f / 2 / 2), top_under_fan_mm=1870 - (z1 + 3))
 
 
 def pipe_flow(head, d=19): return .6 * pi * d * d / 4 * sqrt(2 * G * 1000 * head) * 60e-6      # L/min through an opening under a head in mm
@@ -91,15 +109,15 @@ def catch(): x0, x1, y0, y1, z0, z1 = CATCH; return dict(past_the_bag=(BAG[0] - 
 # 5. Weight against house draft 12, kg
 def weight():
     """In; out for certain, from lines the garden summed itself; out likely, plumbing's drains, which the weight list names nowhere by themselves; out if the list ever held it."""
-    f, c = tray(), catch(); tube = 4 * 18.5 * 1.5 * AL; stand = (sum(q[5] - q[4] for q in POSTS) + 217) * tube + 218 * 35 * 3 * AL + .10
+    f, c = tray(), catch(); bar = lambda b: (b[1] - b[0]) * (b[3] - b[2]) * (b[5] - b[4]) * AL; stand = (RAIL[1] - RAIL[0]) * 4 * 18.5 * 1.5 * AL + sum(bar(b) for b in [PLATE, TAB, STRUT, *LEDGE]) + 430 * 20 * 2 * AL + 7 * .02      # seven bolts; bushes and plates in the wall are shell's
     # leak tape and the feed tank's spill pan stand in water/parts.yaml already ("leak sensors, drip pans, ... spill pan of the feed tank: 5.0"); tank, pump, filter and lamp too (7.5)
-    inn = {"floor tray, sheet welded": f["sheet_kg"], "its front angle, x 1,655 to 2,600": f["front_angle_kg"], "seals at its bolts, two sleeves": .35, "hand pump with flat foot and hose": .50, "feed tank's stand: posts, rail, ledge, feet": round(stand, 2), "three straps, six inserts": .22, "down pipe, overflow, collars": .25, "suction and feed line, foot valve, air inlet valve, plugs": .40, "root tray: lip folded down, four soft pads": .04}
+    inn = {"floor tray, sheet welded": f["sheet_kg"], "its front angle, x 1,655 to 2,600": f["front_angle_kg"], "seals at its bolts, two sleeves": .35, "hand pump with flat foot and hose": .50, "feed tank's stand: rail, plate, ledge, strut, tie, seven bolts": round(stand, 2), "three straps, six screws": .22, "down pipe, overflow, collars": .25, "dry flap, insect screen": .08, "suction and feed line, air inlet valve, hand valve HV-107, plug": .42, "root tray: lip folded down, four soft pads": .04}
     sure = {"rack: liners 1.0 mm instead of 1.59 (rack.py: 98.45 before)": round(98.45 - rack.total(), 2), "covers before the tanks 0.6 mm instead of 1": round(3 * 516 * 415 * .4 * AL, 2), "catch tray and hose, summed instead of about 1": round(1 - c["kg"], 2)}
     likely = {"garden drain D5: 1.7 m of heavy pipe": round(1.7 * .655, 2), "its hand valve, trap and backwater valve": .70, "small tank's old drain D8: pipe, trap, backwater valve": .50}
     return inn, sure, likely, {"two posts with rail under the small tank": 1.40}
 
 
 if __name__ == "__main__":
-    print("feed tank", tank(), overflow()); print("hitch", hitch(), "kg"); print("floor tray", tray()); print("root tray, room at both ends", room(), film()); print("catch tray", catch()); W = weight()
+    print("feed tank", tank(), overflow()); print("suction", prime()); print("hitch", hitch(), "kg"); print("floor tray", tray()); print("root tray, room at both ends", room(), film()); print("catch tray", catch()); W = weight()
     for n, q in zip(("in", "out for certain", "out likely", "out if the list ever held it"), W): print(n, round(sum(q.values()), 2)); [print(f"   {v:5.2f}  {k}") for k, v in q.items()]
     a, b, c, _ = (sum(q.values()) for q in W); print("difference, kg: certain", round(a - b, 2), "likely", round(a - b - c, 2))
