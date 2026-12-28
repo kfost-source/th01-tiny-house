@@ -2,11 +2,16 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
+## After an alarm, a drive or a power loss
+
+Alarm for gas, smoke, carbon monoxide or fire outside, a gas fan that stands, the knob on Travel, or either battery half off: **no tap until the reset. Then run each tap for a minute,** and use it as usual.* The steps below are for the next list. <!-- SAF-12, water -->
+
+## Water that may be bad
+
 **Any of these: stop using the taps.**
 
 - The panel says the ultraviolet lamp failed, or that there is salt in the water.* <!-- controls -->
 - The drinking tank was above 25 °C (77 °F) for a day. <!-- SAF-12 -->
-- A gas, smoke or carbon monoxide alarm has just been, or both halves were off: **no tap until the reset, then run each tap for a minute.*** <!-- SAF-12, water -->
 - Odd taste, smell or colour. Flood water or sewage was near the tank. <!-- NO RULE -->
 
 **Do**
