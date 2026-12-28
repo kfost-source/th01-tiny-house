@@ -6,7 +6,7 @@
 
 - **Clean stop (DEC-086):** at the control program's word `server_rests` the phones get a message and Home Assistant ends by itself, 19 s of the 300 in simulation, history whole. When the word goes away the screens come back by themselves (27 s). SIMULATED with the real Home Assistant.
 - **The forecast people type now reaches the controllers** through the gateway: three numbers inside fixed ranges. Before, no night could count as calm and the server would have run all night.
-- **"May we sleep here tonight?"** asks for the steps at both doors, voltage, children in the high bed, engines near by, last night's low; it refuses with the knob on Away, Arrival or Maintenance, on a hot day, and drops the forecast at 9 in the morning. **"May we tow today?"** checks the least hitch weight. As delivered both still say No, for 17 unsettled points of the handbook.
+- **"May we sleep here tonight?"** asks for the steps at both doors, voltage, children in the high bed, engines near by, last night's low; it refuses with the knob on Away, Arrival or Maintenance, on a hot day, and drops the forecast at 9 in the morning. **"May we tow today?"** checks the least hitch weight. As delivered both still say No, for 18 unsettled points of the handbook.
 - **Two separate readers, 26 findings,** worked in; the last mends are read by their author only.
 - **Unproven:** a real server computer, its real time to stop, phones, people using 17 to 21 boxes in the evening, a heavy house weighed without its hitch.
 - **Files:** `software/server/`, `software/network/gate.py`, `sim/server/`, `reports/gate-5/home-server.md`, `may-we.md`. **Next:** join the control program's round 8 (new alarm texts), then one more long run; people try the pages.

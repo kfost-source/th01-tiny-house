@@ -19,8 +19,13 @@
 ## The rear landing and the climate units outside
 
 - [ ] **No flame, smoking, grill or heater within 10 ft (3 m) of the outdoor units, landing and steps included, at any time.** Their gas can burn. The distance is assumed, a gas trial comes. Engines stay 33 ft (10 m) from the house.* <!-- climate, SAF-25, SAF-23 -->
-- [ ] **Hissing, an oily smell or a gas alarm: out by the front door or a bed window,** [card 6](../cards/6-refrigerant-leak.md). The rear door stays shut: both leak trays reach over it. A sign on the glass door is planned.* <!-- climate, SAF-25 -->
+- [ ] **Hissing, an oily smell or a gas alarm: out by the front door or a bed window,** [card 6](../cards/6-refrigerant-leak.md). Both leak trays reach over the rear door: only when the front way is blocked, then at once, upright, without stopping.* <!-- climate, SAF-25 -->
 - [ ] **Alarm of an outdoor tray in frost: keep off the rear steps.** Melt water freezes there.* <!-- climate, SAF-40 -->
+
+**Two signs at the rear glass door (planned)**
+
+- Inside, at eye height: "GAS ALARM: USE THE FRONT DOOR. In bed: the bed window. Touch no switch. Front way blocked: leave here at once, upright, without stopping." <!-- climate, SAF-25 -->
+- Outside, beside the door: "Gas units here. No flame, no smoking within 10 ft (3 m). Gas alarm: go 130 ft (40 m) away." <!-- climate, SAF-25 -->
 
 ## Something has changed
 

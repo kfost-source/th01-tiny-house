@@ -128,9 +128,9 @@ views:
               - {entity: switch.th01_s_boxes, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "The bed fan blows. The refrigerator runs on battery half B"}
               - {entity: switch.th01_s_fans, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "All settled from before: leaking climate unit mended, cause of a carbon monoxide alarm put right, battery looked at by a professional after a lift under it"}
+              - {type: section, label: "All settled from before: leaking climate unit mended, cause of a carbon monoxide alarm put right, battery looked at by a professional after a lift under it, eye rinse tub empty"}
               - {entity: switch.th01_s_past, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "No flame, no diesel heater, no electric heater, all night. No engine or generator within 33 ft (10 m), the neighbours' too. The bed door stands open by itself"}
+              - {type: section, label: "No flame, smoking, diesel or electric heater in the house or 10 ft round it, all night. No engine or generator within 33 ft, neighbours' too. The bed door stands open by itself"}
               - {entity: switch.th01_s_heater, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Cold night: plugged into a 30 A post, road cleared, a warm building in walking distance"}
               - {entity: switch.th01_s_post, name: I have looked, icon: mdi:eye-check-outline}

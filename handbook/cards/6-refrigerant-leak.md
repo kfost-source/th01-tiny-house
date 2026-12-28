@@ -8,7 +8,7 @@
 
 **Signs:** hissing or an oily smell in the garden or at a climate unit, or a unit stops for no reason.† <!-- NO RULE, M-34 -->
 
-1. Everybody out. In bed: by the bed window. Else by the front door, or a bed window if the way past the garden is doubtful. Leave it open.† **The rear glass door stays out of use:** both leak trays reach over it, and you would pass under one.* <!-- SAF-44, M-50, climate -->
+1. Everybody out. In bed: by the bed window. Else by the front door, or a bed window if the way past the garden is doubtful. Leave it open.† **The rear glass door only when the front way is blocked:** both leak trays reach over it. Then at once, upright, without stopping.* <!-- SAF-44, M-50, climate -->
 2. **On the way out touch no switch, plug, hob or flame.** <!-- NO RULE, M-02 -->
 3. Do not go into the garden or under a climate unit. Stay on your feet. <!-- SAF-25, M-02 -->
 4. Leave the red switch alone.† <!-- M-39 -->
