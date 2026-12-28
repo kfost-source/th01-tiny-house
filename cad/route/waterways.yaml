@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Pipes, sump, vents, overflow and the small parts of water bay and heater bay. Every place comes from water/plumbing/plumbing.yaml; here stands only what the drawing had to choose, mm, plan axes. Read by models/waterways.py. DESIGN STAGE, outlines where no product is chosen.
+plan: gooseneck-7400
+blocks: {}
+parts_of: {}
+tank_top: -148       # lids of both dirty tanks
+roof: [2440, 2562]   # inside and outside face at the vent
+frost: {od: 45, bore: 40, flange: [76, 2], start: 2.1, mouth: [53.6, 49.6, -65], z: [-200, -210.5, -222], strap: [25, 1.5], hang: [[4560, -30, -139.25], [4400, -100, -141.25]]}      # rear corner outlet: fall 5% on both runs; mouth: wide top of 53.6 by 49.6 down to z -65, so that the garden tank's down pipe ends inside it; two straps, x, y and the floor's underside there, chosen
+bend: 24             # radius on a pipe's middle, 32 mm pipes
+foam: 13
+sheet: 1.5           # sump, funnel, tray, covers
+metal: {t: 1.5, z: [40, 110], clamp: 12}
+roof_end: {t: 1, flange: [80, 2]}
+grille: 1
+valve: {across: 40, high: 75}
+frost_valves: {across: 24, z: [40, 90]}
+bracket: 3
+kg: {pump: 1.6, filter: 1.9, lamp: 0.7, house valve: 0.6, meters: 0.25, vessel: 0.204, switch: 0.1, frost valve: 0.15, heater valve: 0.3, coil: 0.65, mixer group: 1.4, buttons: 0.3, flap: 0.1, tape: 0.03, gauge: 0.1}      # ASSUMED but the vessel (maker's sheet)
+undrawn:
+  - ["Pipes between the parts of water bay and heater bay that have no way in plumbing.yaml, elbows, tees, clips, seals, heating cables, hoses laid on arrival", "still to be drawn"]

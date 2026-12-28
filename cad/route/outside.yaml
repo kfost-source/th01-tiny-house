@@ -2,6 +2,7 @@
 # What one sees from outside: roof panels with their mounts, wheels, lamps, number plate, frame of the garden window. mm, plan axes. Read by models/outside.py.
 # Outer sizes are the plan's blocks (floor plan 5). Every size without a source word is ASSUMED. Bought things are our own simplified drawings. Nothing here is shown to be strong, tight or legal.
 plan: gooseneck-7400
+moved: {"roof panel rear, crosswise": [3675, 4767, 160, 2214, 2600, 2635]}      # 114 toward the door side: room for the tanks' vent, reports/gate-3/shell-open-points.md
 blocks:              # last read from floor plan 5, 5844de14; the plan file wins when it is there
   roof panel far 1: [-2516, -462, 1143, 2235, 2600, 2635]
   roof panel far 2: [-452, 1602, 1143, 2235, 2600, 2635]

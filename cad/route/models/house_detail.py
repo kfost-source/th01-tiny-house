@@ -8,11 +8,12 @@ import os
 import yaml
 from spec import HERE, Model
 from build123d import Location
-from models import bath, bed, ceiling_water, door_steps, dosing_hold, dosing_machine, electric_places, fixtures, floor_battery, garden, garden_fittings, garden_pipes, house, kitchen, ladder_parts, living, openings, outdoor_units, outside, shell_points, stairs, trailer
+from models import bath, bed, ceiling_water, door_steps, dosing_hold, dosing_machine, electric_places, feed_tank, fixtures, floor_battery, garden, garden_fittings, garden_pipes, hardware, house, kitchen, ladder_parts, living, openings, outdoor_units, outside, shell_points, stairs, trailer, undercarriage, waterways
 TAKES = ("root trays, vines above", "stacked shelves", "low shelves", "garden glass front", "dosing machine", "machine mount bars", "rear guard bar", "garden tanks", "garden tanks 2", "can for rejected batches")
-LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside, outdoor_units, door_steps, ceiling_water)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
+LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside, outdoor_units, door_steps, ceiling_water, hardware, undercarriage, waterways, feed_tank)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
 BAY = 45                                   # mm from the outside of the power bay to the block of its equipment
 LESS = ("TH01-GRW-LED-3301-A", "TH01-GRW-SUN-3411-A", "TH01-GRW-SUN-3412-A")      # the rack's outline of the lamps, which garden_fittings draws, and its two plain pipes, which garden_pipes draws
+LESS += ("TH01-WAT-FRS-3661-A",)      # the small dish in the water bay: one tray under all parts takes its place
 LESS += outside.LESS      # outlines of the wheels and of the garden window's frame
 
 
@@ -69,6 +70,12 @@ def model(p):
         own = [q.shape.moved(a) for q in more for a in q.at if a is not None and q.number[5:14] in ("WAT-FRS-3", "CLI-HPM-3") and q.number[13:15] == "36"]
         for q in keep:
             if (n := q.description) in ("shelf over the bath", "water treatment"): q.shape = max(house.minus(q.shape, ceiling_water.shelf_cuts() if n.startswith("shelf") else own).solids(), key=lambda s: s.volume)
+        for q in keep:                               # the heater's wool box leaves its corner to both frost drains
+            if q.description == "water heater": q.shape = house.minus(q.shape, [waterways.heater_corner()])
+        vent = [q.shape.moved(a) for q in more if q.number.endswith(("WST-4306-A", "WST-4310-A")) for a in q.at]
+        for q in keep:                               # the shelf over the bath lets the front tank's vent pass
+            if q.description == "shelf over the bath": q.shape = max(house.minus(q.shape, [*vent, waterways.shelf_way()]).solids(), key=lambda s: s.volume)
+        feed_tank.around_feet(keep, more)            # the sheet under the garden, cut out round what stands on the floor
         for q in more:                               # the shower's two sheets open inside the box of the front corner's frost valves
             if b_ := ceiling_water.sheet_cuts().get(q.number[9:17]): o = tuple(q.at[0].position); q.shape = house.minus(q.shape, [[v - o[i // 2] for i, v in enumerate(b_)]])
         places_ = electric_places.model(p).parts; electric_places.work(keep, places_); more += places_ + shell_points.work(p, keep, more)

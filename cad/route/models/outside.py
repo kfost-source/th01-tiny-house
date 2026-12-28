@@ -84,6 +84,6 @@ def covers(g):
 
 
 def model(p):
-    B, _ = places(D); H, body, _ = holes.openings(openings.D); floor = 845; sh = lambda k: p["shell"][k]["value"]; top = 2440 + sh("roof_core") + sh("roof_skin_outside" if "roof_skin_outside" in p["shell"] else "wall_skin_outside") + sh("roof_skin_inside" if "roof_skin_inside" in p["shell"] else "wall_skin_inside")
+    B, _ = places(D); B.update({n: list(v) for n, v in D["moved"].items()}); H, body, _ = holes.openings(openings.D); floor = 845; sh = lambda k: p["shell"][k]["value"]; top = 2440 + sh("roof_core") + sh("roof_skin_outside" if "roof_skin_outside" in p["shell"] else "wall_skin_outside") + sh("roof_skin_inside" if "roof_skin_inside" in p["shell"] else "wall_skin_inside")
     P, F, S = (Group(s) for s in ("PWR", "CHA", "SHL")); roof(P, B, top); lights(F, B, body["length"]); covers(S); wheels(F, floor); rear(F, B); window(S, p)
     return Model("outside", P.parts + F.parts + S.parts, ("travel", "home"))

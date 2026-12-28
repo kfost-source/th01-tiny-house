@@ -41,7 +41,7 @@ def test_trays_and_boot_keep_five_from_the_uprights():
 
 def test_trays_are_climates():
     T = pytest.importorskip("tray_fit"); t = D["tray"]; assert (tuple(t["x"]), tuple(t["y"])) == (T.OUT["x"], T.OUT["y"]) and (t["side"], t["fall"], t["sheet"]) == (T.SIDE, T.FALL, T.SHEET) and tuple(D["levels"][0] + v for v in t["rim"]) == T.RIM and tuple(t["notch"]["x"]) == T.NOTCH["x"] and 240 + t["notch"]["z"] == T.NOTCH["z"] and D["levels"][0] + t["under"] == T.FLOOR and D["levels"][1] - D["levels"][0] == T.UP
-    for k in U.NAMES: assert (t["tongue_x"], t["x"][0], *t["tongue"][k]) == T.TONGUE[k] and tuple(t["spout"][k]) == T.SPOUT[k] and [tuple(v) for v in D["cord"][k][2:]] == T.CABLE[k][-len(D["cord"][k][2:]):]
+    for k in U.NAMES: assert (t["tongue_x"], t["x"][0], *t["tongue"][k]) == T.TONGUE[k] and tuple(t["spout"][k]) == T.SPOUT[k] and [tuple(v) for v in D["cord"][k][4:]] == T.CABLE[k][-len(D["cord"][k][4:]):]; assert D["cord"]["lower"][:4] == U.C12["cord_lower_start"]
     assert (t["collar"]["d"], 240 + t["collar"]["z"]) == (T.COLLAR["d"], T.COLLAR["z"]) and {(x, y) for x, y in U.posts()} == set(T.COLLAR["at"])
     for k in U.WHO: assert [tuple(v) for v in D["pipes"][k]][:5] == T.ROUTES[k][:5]
     for k in U.NAMES: assert min(T.levels(.03, k)[v] for v in ("rim", "collar")) > 0
@@ -78,7 +78,7 @@ def test_drain_falls_all_the_way_and_meets_the_sink_as_the_kitchen_draws_it():
 
 
 def test_refrigerant_pipes_fall_to_the_outside_and_stay_in_one_piece():
-    for k in U.WHO: q = D["pipes"][k]; assert q[1][2] < q[0][2]
+    for k in ("rooms", "garden to coil"): q = U.C12["ways"][k]["points"]; assert q[1][2] < q[0][2]
     for n in ("HPM-4281", "HPM-4283", "HPM-4285", "HPM-4287"): assert len(M[n].shape.solids()) == 1
     g = box(M["HPM-4295"]); assert g[2] <= 696 and g[3] >= 1460      # over the whole door's hole
     foam = solids("HPM-4286", "HPM-4288"); assert min(s.distance_to(M["HPM-4295"].shape) for s in foam) >= 1
@@ -127,16 +127,16 @@ def test_leak_fans_blow_down_freely_and_boxes_stand_off_the_bowl():
 
 
 def test_units_lift_off_their_studs():
-    """Nut off over the stud with room under the housing; then a lift of 24 frees the foot, before the lower unit meets the upper arms."""
-    s, n = M["HPM-4224"], M["HPM-4226"]; hous = {round(box(M["HPM-4101"], a)[4]) for a in M["HPM-4101"].at}; assert hous == {370, 1035}
-    for a, b in zip(s.at, n.at): top = box(s, a)[5]; nut = box(n, b); h = min(z for z in hous if z > top - 1); assert top + nut[5] - nut[4] - D["joint"]["lock"] <= h - .3 and top - (h - D["unit"]["foot"]["high"]) <= 24      # the nut turns clear of the stud
-    assert D["levels"][1] - 40 - D["unit"]["z"][0][1] >= 24 + 4
+    """Nut off over the stud with room under the housing; then a lift of 25 frees the foot, before the lower unit meets the upper arms."""
+    s, n = M["HPM-4224"], M["HPM-4226"]; hous = {round(box(M["HPM-4101"], a)[4]) for a in M["HPM-4101"].at}; assert hous == {369, 1034}
+    for a, b in zip(s.at, n.at): top = box(s, a)[5]; nut = box(n, b); h = min(z for z in hous if z > top - 1); assert top + nut[5] - nut[4] <= h - .3 and top - (h - D["unit"]["foot"]["high"]) <= 25      # the nut turns clear of the stud
+    assert D["levels"][1] - 40 - D["unit"]["z"][0][1] >= 25 + 4
 
 
 @pytest.mark.parametrize("k,t,f", [("lower", "HPM-4240", "HPM-4241"), ("upper", "HPM-4250", "HPM-4251")])
 def test_trays_slide_out_to_the_rear(k, t, f):
-    """Units and posts off, sleeve up by 20 (upper tray: boot pipe off as well): the tray moves out by 60 past uprights, boot and wall pipe."""
-    b = D["boot"]["sleeve"]; still = solids("HPM-4201", "HPM-4202", "HPM-4271", "HPM-4298", "HPM-4295", "HPM-4296") + (solids("HPM-4261", "HPM-4262", "HPM-4263") + [M["HPM-4264"].shape.translate((0, 0, b["slide"]))] if k == "lower" else [])
+    """Units and posts off, sleeve, boot and cable up by 20 (upper tray: boot pipe off as well): the tray moves out by 60 past uprights, boot and wall pipe."""
+    up = D["boot"]["slide"]; still = solids("HPM-4201", "HPM-4202", "HPM-4271", "HPM-4298", "HPM-4295", "HPM-4296") + (solids("HPM-4261") + [M[n].shape.translate((0, 0, up)) for n in ("HPM-4262", "HPM-4264", "HPM-4263")] if k == "lower" else [])
     for d in (3, 10, 20, 40, 60):
         for q in (t, f):
             s = M[q].shape.translate((d, 0, 0))
@@ -145,7 +145,7 @@ def test_trays_slide_out_to_the_rear(k, t, f):
 
 def test_boot_pipe_hangs_on_the_trays_collar_and_the_sleeve_slides():
     p, c, s = box(M["HPM-4261"]), box(M["HPM-4250"]), box(M["HPM-4264"]); assert p[5] - c[4] > -1 and M["HPM-4250"].shape.distance_to(M["HPM-4261"].shape) < .3; low = (M["HPM-4250"].shape & straight((4857, 2070, 900), (4857, 2070, 924), 14)).bounding_box().min.Z; assert p[5] - low >= 10
-    assert s[4] == 298 and s[5] - p[4] - D["boot"]["sleeve"]["slide"] >= 8; assert shared(M["HPM-4264"].shape.translate((0, 0, 20)), M["HPM-4262"].shape) < 1
+    assert s[4] == 298 and s[5] - p[4] - D["boot"]["slide"] >= 8; b = box(M["HPM-4262"]); assert b[5] + D["boot"]["slide"] < D["levels"][1] and M["HPM-4264"].shape.distance_to(M["HPM-4262"].shape) < .1      # boot and sleeve go up together, the soft ring over them comes out first
 
 
 def test_wall_holes_are_filled():
@@ -156,7 +156,7 @@ def test_wall_holes_are_filled():
 
 def test_gutter_coil_and_boot_are_held():
     assert box(M["HPM-4295"])[0] - D["skin_x"] <= .15 and {"HPM-4294", "HPM-4297", "HPM-4298", "HPM-4311", "HPM-4312", "HPM-4313"} <= set(M) and len(M["HPM-4311"].at) == 4
-    coil = solids("HPM-4292"); assert min(a.distance_to(b) for a in solids("HPM-4297") for b in coil) < .8 and all(a.distance_to(M["HPM-4262"].shape) < .5 for a in solids("HPM-4298"))
+    loop = solids("HPM-4282", "HPM-4284"); assert all(min(a.distance_to(b) for b in loop) < .8 for n in ("HPM-4297", "HPM-4290", "HPM-4292") for a in solids(n)) and all(a.distance_to(M["HPM-4262"].shape) < .5 for a in solids("HPM-4298"))
 
 
 @pytest.mark.parametrize("m", [S, E], ids=["hard points", "wiring"])
