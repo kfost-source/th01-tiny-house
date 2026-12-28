@@ -19,12 +19,12 @@
 | Bedding and towels; what lies on the bed counts in kilograms only | 75 | 14 |
 | Pots, dishes, three small machines | 140 | 23 |
 | Bought food for about 30 days of the garden study's menu, a full fridge | 60 | 45 |
-| Bath, medicine, paper, cleaning, folded rinse tub (its weight is furniture) | 93 | 15 |
+| Bath, medicine, paper, cleaning, folded rinse tub and two folding cans (their weight is furniture) | 99 | 15 |
 | Laptops, papers, books | 55 | 21.5 |
 | Tools, garden tools, mushroom straw, filters | 100 | 26 |
 | Sport and hobby, two outside chairs, bags | 135 | 24 |
 | Packaging and bin, emptied before a move | 50 | 0 |
-| **Sum** | **1,068** | **213.0** |
+| **Sum** | **1,074** | **213.0** |
 
 Not in it, because others count them: mattress, table and stools, water, garden salts and acids (outside box), anchors, spare wheel, ladders. The drying rack is out: the pull-up rack over the shower takes its place.
 
@@ -34,7 +34,7 @@ Not in it, because others count them: mattress, table and stools, water, garden 
 | --- | --- | --- | --- |
 | Stairs | 102 L, 60 kg | 90 L, 26 kg: shoes in use, tools, papers | 90 L, 12.5 kg: all shoes, papers |
 | Linen cabinet | 41 L, 15 kg | 37 L, 6 kg: wash things, medicine, toilet paper | the same |
-| **Entrance cupboard** | **250 L** (ASSUMED, of 440 clear), 50 kg, 40 on the road | 223 L, 38.5 kg: vacuum cleaner, straw, garden things, towels, books, packaging, **laptops and filters**, rinse tub | 235 L, 36 kg: vacuum cleaner, straw, books, **pots,** duvet, pillows, spare sheets |
+| **Entrance cupboard** | **250 L** (ASSUMED, of 440 clear), 50 kg, 40 on the road | 229 L, 38.5 kg: vacuum cleaner, straw, garden things, towels, books, packaging, **laptops and filters**, rinse tub | 235 L, 36 kg: vacuum cleaner, straw, books, **pots,** duvet, pillows, spare sheets |
 | Kitchen row | 131 L, 65 kg | 121 L, 26 kg: plates, cups, knives, storage boxes, half of the food, bin | 113 L, 15 kg: knives, storage boxes, small machines, garden scissors, filters |
 | Pots pull-out | 100 L, 12 kg | 70 L, 12 kg: pots, small machines | empty |
 | Food drawers | 34 L, 17 kg (ASSUMED) | 32 L, 16 kg: tins, jars | 18 L, 3.6 kg: plates |
