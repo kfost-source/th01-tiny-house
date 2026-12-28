@@ -37,9 +37,9 @@ The buttons: under the main switch, bath wall (planned). <!-- electrical -->
 
 **1. Everybody out, 130 ft (40 m) away.** On the road: stop at the first safe place, then the same. <!-- electrical, SAF-01 -->
 
-**2. Back in only when for one hour nobody has seen, smelled or heard anything, and no alarm sounds.*** A guess. After smoke, fire or a gas alarm: only when the fire service or a qualified technician says so. <!-- electrical, SAF-45 -->
+**2. Back in only when for one hour nobody has seen, smelled or heard anything, and no alarm sounds.*** A guess. After smoke, fire or gas: only when the fire service or a qualified technician says so. <!-- electrical, SAF-45 -->
 
-**3. The number of flashes decides.** They stop after 10 minutes. **Number unknown: this half stays off.*** <!-- electrical -->
+**3. The number of flashes decides.** They stop after 10 minutes; nobody waits. **Number unknown: this half stays off.*** <!-- electrical -->
 
 | Flashes* | Means | Do |
 | --- | --- | --- |

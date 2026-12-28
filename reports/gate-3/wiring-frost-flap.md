@@ -2,6 +2,8 @@
 
 2026-12-26, on main 4c0f777d. Answers [the plumbing page](plumbing-three-points.md) and the wiring list of climate's garden flap (`reports/gate-3/garden-flap.md` on branch `gate3/garden-flap`, 83584bc). Sheets E1, E4, E5 and E9 in `electronics/power/wiring/`, made from `electronics/power/wiring.yaml`. **Design stage: the logic is SIMULATED on the plan as written, trial on real machines still to come.**
 
+**Newer, 2026-12-28:** the proof that the battery box is open is a condition for buying it: [wiring-last-points.md](wiring-last-points.md), section 3.
+
 **Result:**
 
 1. **While it is over 10 °C outdoors, a full drain or a cut wire stops one climate unit. Under 10 °C no drain can take a unit's power, so the heating stays.** Then the program alone ends cooling and drying. Heat comes before a dry floor: the worst case in the cold is up to 1 L of water an hour in the water bay or the sink cupboard, with the leak tape speaking.

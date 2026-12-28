@@ -4,7 +4,7 @@
 
 ## After an alarm, a drive or a power loss
 
-Alarm for gas, smoke, carbon monoxide or fire outside, a gas fan that stands, the knob on Travel, or either battery half off: **no tap until the reset. Then run each tap for a minute,** and use it as usual.* The steps below are for the next list. <!-- SAF-12, water -->
+Alarm for gas, smoke, carbon monoxide or fire outside, a gas fan that stands, the knob on Travel, both battery halves off, or a 24 V supply gone: the water lamp is kept dark. **No tap until that alarm is cleared as its card says and the water is reset. Then run each cold tap for a minute,** and use it as usual. Either half off alone counts the same. Unsure why the lamp is dark: treat it as failed, next list.* [Why](../routines/11-water.md) <!-- SAF-12, water, electrical -->
 
 ## Water that may be bad
 
@@ -27,7 +27,7 @@ Alarm for gas, smoke, carbon monoxide or fire outside, a gas fan that stands, th
 
 ## The green lamp at the shower is dark
 
-The hot tank has been too cool, and germs can grow. No shower and no hot water until the lamp is green.† **The hot water has shut itself off: touch no tap,** [water page](../routines/11-water.md). <!-- SAF-12, controls, M-48 -->
+The hot tank has been too cool, and germs can grow. No shower and no hot water until the lamp is green.† **Today hot water is forbidden also with a green lamp,** until a trial at the tap has passed.* **The hot water has shut itself off: touch no tap,** [water page](../routines/11-water.md). <!-- SAF-12, controls, M-48 -->
 
 ---
 \* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-16, M-42 and M-48 in the [list](../../interfaces/mismatches.md).

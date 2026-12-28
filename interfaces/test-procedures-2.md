@@ -1,5 +1,7 @@
 # Test procedures, part 2: refrigerant, empty heater, hot water
 
+**2026-12-28: read this page with the newer decisions.** Diesel heater, separate dryer, mushroom box, wet-pad fan and water zones are out of the design (DEC-058, DEC-061, DEC-076); a step or row that tries one of them falls away. Limits for cold, wind and battery come from the requirements and [ICD-13](ICD-13-cold-night-alarm.md), whatever a row here says. No test on this page has been run on hardware.
+
 **DRAFT,** 2026-12-24. Rules, evidence folder and places to run are those of [part 1](test-procedures.md). Nothing here is tested on real parts, and a pass never means "safe". Limits come from `main`; rows marked **in review** come from branch `gate3/safety-review`, still to be merged. Most of those are stricter. **The one for hot water is softer,** so H shows both.
 
 | | Test | Can start now | Must wait | First answer |

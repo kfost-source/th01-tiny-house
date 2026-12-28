@@ -20,7 +20,14 @@ boxes:                      # aluminium sheet, closed on all sides, soft seal un
     rooms: {low: [switch that locks this feed, 5 mA switch of the rooms unit], high: [5 mA switch of the lower tray, fuses and terminals]}
     garden: {low: [switch that locks this feed, 5 mA switch of the garden unit, 5 mA switch of the upper tray], high: [fuses, relay KYR, terminals]}
   glands: {z: 2063.5, x: [4590, 4615, 4640], nut: 22, note: "all in the free band between both rows; outer side three to the unit, tray, eyes; inner side feed and KYR's cable across the 162 between the boxes. Outside the cables turn down to the strip"}
-  label: "Units and trays have TWO feeds. Lock BOTH switches, then test."      # on both lids and outdoors beside the units
+  bar:                      # steel flat, painted red, on two hinges fixed to the BODIES of both boxes, so it stays when a lid comes off; swung by hand, no wire, no power. ASSUMED, to be proven on a mock-up: hinge line, screws, and that a handle at ON really stops it. One switch locked and the other forgotten would leave KYR, its cable and the lower tray live
+    size: [2, 20]           # thick, high
+    reach_y: [885, 1185]    # past both handles
+    handles: {rooms: 906, garden: 1163, z: 1999}      # middle of each lockable switch
+    kg: 0.15
+    how: "Parked it lies over one screw of each lid. A cut-out over each handle fits it lying at off; a handle at on stands across and stops the bar. Down, one padlock through an eye on a box's body holds it. Whoever works on UNITS OR TRAYS puts the own padlock there, then tests for voltage"
+    inside_a_box: "THE FEEDS STAY LIVE AHEAD OF BOTH SWITCHES, bar down or up. Work inside a box only with both feeds cut and locked at the power bay, then test. A finger-safe cover lies over the incoming clamps"
+  label: "Units and trays have TWO feeds. Both switches off, bar down, own lock, then test. INSIDE THESE BOXES THE FEEDS STAY LIVE: lock both at the power bay."      # on both lids and outdoors beside the units
 cables:                     # outer width, kg a metre; every hole carries its own unit only
   power: {d: 10, kg_m: 0.13, what: "3 x 2.5 mm2, rubber, for the open and for frost"}
   tray: {d: 7, kg_m: 0.055, what: "3 x 0.75 mm2, the same kind"}

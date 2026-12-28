@@ -56,6 +56,8 @@ SAF-21, SAF-22 and SYS-006 stay unmet. The bans on sleeping aboard and on starti
 
 ## 4. The 26 alarm wires
 
+**Newer, 2026-12-28:** they become twin wires, [wiring-last-points.md](wiring-last-points.md), section 1.
+
 Each belongs to the watch for smoke, gas, fire outside, parking or air at the gas fans. A broken wire counts as the alarm, so both units stop.
 
 | Way | What it gives | Costs | Verdict |
@@ -68,6 +70,8 @@ Each belongs to the watch for smoke, gas, fire outside, parking or air at the ga
 **How long the house stays above 5 °C then,** from 18 °C: about 6 hours at -5 outdoors, 3 at -20 (CALCULATED, heat loss and store ASSUMED as in `freeze.py`, the garden's water left out). The boards sound at once. Both units dead means leave, as the rules say already. The frost valves empty the pipes without power.
 
 ## 5. The converters' draw at rest
+
+**Newer, 2026-12-28:** 28 W of 32 with the battery box, [wiring-last-points.md](wiring-last-points.md), section 2.
 
 - **The maker's public sheet for the DDR-480C-24 gives no value for it.** It gives 91% at full load. A test report of the maker exists on its Indian site; that site could not be opened from here.
 - For comparison: Victron states under 80 mA, about 4 W, for its 48/24 V converters of up to 380 W (S, [sheet](https://ussolarsupplier.com/cdn/shop/files/SPEC_ORI124838120_USSS.pdf)).

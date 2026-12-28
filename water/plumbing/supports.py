@@ -6,7 +6,6 @@ from pathlib import Path
 import empties as C
 HERE = Path(__file__).parent; D = C.load(); G = 9.81; STOP, SIDE, DOWN, UP = .8, .5, 3.0, 2.0      # up: 3 g less the weight itself
 WEB = dict(kg=.5, wll_n=3114, src="Lift-All ratchet strap 1 in, 15 ft, hooks, 700 lb, 1.1 lb, L446A101, SOURCED (https://airgas.com/product/Tools-and-Hardware/MRO-%26-Plant-Maintenance/Material-Handling-Pulling-Lifting-%26-Leveling/p/L446A101); the page also says 1k load, so ask which it is")
-CATCH = {"front wall": [(0, 1720), (0, 2070)], "door-side wall": [(120, 2146), (400, 2146)], "posts on the floor": [(100, 1665), (380, 1665)]}      # x, y of what carries the small tank under the stairs (x 10 to 470, y 1,650 to 2,140, bottom z 440, 30 L); two posts stand in the wool of the heater's box, clear of the pipes at x 440 and 600
 TIES, STRAPS = (2270, 2590, 2890), ((2330, 2430), (2840, 2940))
 def feet_up():
     """N up on each cross tie's end, the worst of every way to lose one strap of each pair. Equal pull at both ends of a strap; the long beam taken as cut over the middle tie; the tank's weight not taken off."""
@@ -14,12 +13,6 @@ def feet_up():
     for s in STRAPS[0]:
         for r in STRAPS[1]: now = {a: e * (b - s) / (b - a), b: e * (s - a) / (b - a) + e * (c - r) / (c - b), c: e * (r - b) / (c - b)}; most = {k: max(v, now[k]) for k, v in most.items()}
     return most
-def catch_tank():
-    """Stiff shelf on six points, only straight down: the largest force on one of them at 3 g and 1.5 with any one lost (SAF-08), full. It rides empty; the points are sized full all the same."""
-    import numpy as np; p = [q for v in CATCH.values() for q in v]; f = 34 * G * DOWN * 1.5; worst = 0
-    for lost in range(-1, len(p)):
-        q = np.array([s for i, s in enumerate(p) if i != lost], float); a = np.c_[np.ones(len(q)), q - (240, 1895)].T; r = a.T @ np.linalg.solve(a @ a.T, [f, 0, 0]); worst = max(worst, abs(r).max())
-    return dict(full_kg=34, largest_on_one_point_n=round(worst), along_n=round(34 * G * STOP * 1.5), across_n=round(34 * G * SIDE * 1.5), post_foot_mpa=round(worst / (4 * 37 * 3), 1), kg=1.4)      # two posts of angle 40 x 40 x 3 and a rail between them, 0.6 kg a metre, feet; kg ASSUMED
 
 
 LONG = (D["water_tanks"]["drinking"]["x"][1] - D["water_tanks"]["drinking"]["x"][0]) / 1000; FULL = D["water_tanks"]["drinking"]["litres"] + 17      # m; kg with tank and tray
@@ -81,9 +74,8 @@ def main():
     # Narrow garden tank (51 kg): two U-shaped strips 60 x 8 under it, turned up 80 mm at both ends, x 1,970 to 2,158; push taken 50 mm up, one strip lost
     u_kg = 2 * (.188 + 2 * .08) * .06 * .008 * 2700; u_mpa = round(51 * G * STOP * 1.5 * 50 / (60 * 8 ** 2 / 6))
     o["garden tanks"] = dict(full_kg=180, webs=4, up_n=round(180 * G * UP), strap_end_n=round(strap_end(180 * .284 / .389, 1)), web_share=round(strap_end(180 * .284 / .389, 1) / WEB["wll_n"], 2), stop_n=round(180 * G * STOP), side_n=round(180 * G * SIDE), kg=round(4 * WEB["kg"] + 8 * .06 + 6 * .1 + u_kg, 1), narrow_tank_stop_mpa=u_mpa, narrow_tank_along_n=round(51 * G * STOP * 1.5), narrow_tank_across_n=round(51 * G * SIDE * 1.5)); o["vessels, feed tank, flush cup"] = dict(kg=.8, treatment_kg=48, treatment_along_n=round(48 * G * STOP * 1.5), treatment_across_n=round(48 * G * SIDE * 1.5))
-    o["catch tank under the stairs"] = catch_tank()
     straps = round(sum(v["kg"] for v in o.values()), 1)
-    dr = {q["id"]: round(q["m"] * (THIN if q.get("thin") else PIPE)[q["size"]], 2) for q in D["used"]}; dr |= {"three vents, two and two joined at the ceiling, two through the roof": round(7.2 * VENT, 2), "six dry traps": 1.2, "capped funnel": .2, "backwater valve and two hand valves": .8, "hose to pump the garden low": .3, "fittings": .8, "caps and hose ends": .5}
+    dr = {q["id"]: round(q["m"] * (THIN if q.get("thin") else PIPE)[q["size"]], 2) for q in D["used"]}; dr |= {"three vents, two and two joined at the ceiling, two through the roof": round(7.2 * VENT, 2), "six dry traps": 1.2, "capped funnel": .2, "backwater valve and hand valve of the kitchen": .4, "hose to pump the garden low": .3, "fittings": .8, "caps and hose ends": .5}
     old = round(6.8 * PIPE["1 1/2 in"] + 2.1 * PIPE["1 1/4 in"] + .62, 1); drains = round(sum(dr.values()), 1)
     out = dict(loads=o, front_tank_walls_mpa=walls_mpa(), straps_kg=straps, straps_kg_before=15, drains=dr, drains_kg=drains, drains_kg_before=11, first_drawing_pipe_kg=old, tanks_kg=dict(front=kf, front_before=14, rear=kr, rear_before=8.4, second_dump_valve=.8),
                net_kg=round(straps - 15 + drains - 11 + kf - 14 + kr - 8.4 + .8, 1)); (HERE / "supports.json").write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")

@@ -1,0 +1,43 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Order inside the power bay, and the places of the small devices round the house. mm, plan axes: x from the front, y from the sun side, z from the floor. For CAD to draw. Checked by tests/test_power_bay.py. PROVISIONAL: sizes ASSUMED but where S stands; an electrician still has to judge it.
+bay: [2229, 3321, 1581, 2101, 1385, 2375]      # free inside, as house draft 12 draws its equipment block
+hatch: {x: [2243, 3049], z: [1447, 2353]}      # outdoors, door side
+panels: {x: [2184, 3054]}                      # room side, come off only with the power off; from 3,054 on the strip is fixed
+plate: [2229, 3321, 1932, 1940, 1385, 2375]    # one plate across the bay carries both faces; it is the "Rack" of 8 kg
+boxes:                                         # [x0, x1, y0, y1, z0, z1], free: mm to keep free above and below
+  hatch side:
+    inverter A:            {box: [2340, 2617, 1942, 2090, 1660, 2238], free: 100}      # S, 277 x 578 x 148; 100 at the sides too
+    inverter B:            {box: [2717, 2994, 1942, 2090, 1660, 2238], free: 100}
+    capacitor rows:        {box: [2240, 3045, 1945, 2095, 1395, 1555]}
+    "bus bars, large fuses, charge meters' shunts": {box: [3105, 3315, 1945, 2095, 1395, 2300]}      # beside the hatch's edge: a hand reaches 60 to 270 sideways
+  room side:
+    "contactors for 120 V, 23 pieces": {box: [2240, 3275, 1840, 1930, 1395, 1525], each: 45, coils: [ac, pair]}
+    "contactors for direct current, 10 pieces": {box: [2240, 3090, 1850, 1930, 1535, 1655], each: 85, coils: [dc], less: 2}      # less: K1A and K1B sit with the battery's list
+    "fuses and terminals of the 24 and 12 V branches": {box: [2240, 3310, 1850, 1930, 1665, 1745]}
+    24 V converter A:      {box: [2240, 2326, 1801, 1930, 1790, 1916], free: 40}       # S, 85.5 x 125.2 x 129.2; free space A
+    24 V converter B:      {box: [2346, 2432, 1801, 1930, 1790, 1916], free: 40}
+    24 to 12 V converters: {box: [2452, 2540, 1830, 1930, 1790, 1916], free: 40}
+    24 V supply of the post: {box: [2560, 2660, 1801, 1930, 1790, 1916], free: 40}
+    truck charger:         {box: [2680, 2866, 1860, 1930, 1788, 1918], free: 40}
+    filling converters:    {box: [2886, 3000, 1830, 1930, 1790, 1916], free: 40}
+    solar controller 1:    {box: [2240, 2426, 1860, 1930, 2020, 2150], free: 100}
+    solar controller 2:    {box: [2446, 2632, 1860, 1930, 2020, 2150], free: 100}
+    solar controller 3:    {box: [2652, 2838, 1860, 1930, 2020, 2150], free: 100}
+    solar controller, large: {box: [2860, 3110, 1835, 1930, 2020, 2205], free: 100}
+relay_leaves:              # two leaves behind the room's panels: small relays and timers, the hob's too. Relays face the room; each leaf tips forward on hinges at its LOWER edge, held by two straps, to reach the plate behind. A side hinge is out: the leaf would strike the water channel over the aisle after about 23 degrees
+  boxes: [[2235, 2632, 1590, 1715, 1390, 2240], [2640, 3037, 1590, 1715, 1390, 2240]]
+  hinge: [1590, 1390]      # y, z
+  tips: 50                 # degrees from upright, where both straps are tight; the garden's sliding stiles would be struck at about 62. One leaf at a time. The plate behind is then reached from beside the leaf, up to 400 sideways: ASSUMED, to be tried on a mock-up
+  in_the_way: {rail over the panels: [1536, 1551, 2339, 2420], water channel over the aisle: [1362, 1437, 2272, 2360], garden's sliding doors: [804, 846, 583, 1902]}      # y, z as house draft 12 draws them; the channel falls along the house, its lowest edge over the leaves counts
+  rails: {rows: 7, pitch: 120, long: 385}
+  fixed: {box: [3054, 3310, 1590, 1715, 1390, 2370], rows: 8, long: 250}      # behind the fixed strip beside the leaves: 0.5 m of relays, the ones least looked after; reached sideways, 260 deep at most
+  width: {relay4: 27, relay6: 35, timer: 22.5, slow: 35, watch: 22.5}      # with holder, A
+  more: {FILT and RINT: [2, 22.5]}
+  elsewhere: {tray: "KYR sits in the box over the rear door, rear_boxes.yaml"}
+devices:                   # places round the house
+  hob_buttons:             {box: [4425, 4545, 2106, 2145.9, 1230, 1330], from: drawn, why: "179 mm from the hob's end, over the sink's end: a hand reaches END without passing the pan. Tight against spray (IP65)"}
+  kitchen_frost_sensor:    {box: [4635, 4656, 2088, 2096, 81, 89], from: drawn, why: "lowest cold corner of the sink cupboard"}
+  outdoor_thermostat_1:    {box: [4560, 4600, 700, 730, -199.3, -139.3], from: drawn, why: "shade under the house, 300 from the tank overflow's 4 W cord"}
+  outdoor_thermostat_2:    {box: [-1500, -1460, 1990, 2020, 1021, 1081], from: new, why: "shade under the raised front part, between two brackets, 1 m over the ground. Leaves the side wall: there it stood 30 proud and in the sun"}
+  fill_and_rinse_buttons:  {box: [402, 460, 1652, 1740, 610, 650], from: new, why: "parked in a clip in the valve space under the stairs, reached like the valves by the lifted third tread. A hand-held box on 1.5 m of cable, taken out to be pressed: the coil under it can scald after a trip, so nobody presses in there. One hand holds the by-pass handle HV-102, the other the box. Tight against water (IP67), 58 x 88 x 40 with its button heads (ASSUMED)"}
+  alarm_wires: "field leads of the lines in wiring.yaml, twin"

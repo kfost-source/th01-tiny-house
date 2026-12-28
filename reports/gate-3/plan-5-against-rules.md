@@ -1,5 +1,7 @@
 # Floor plan 5: rules check and separate reading
 
+**2026-12-28: where the five points stand now is in [legal-page-finish.md](legal-page-finish.md), section 4.**
+
 ## The frozen plan, read again
 
 **2026-12-25, `gate2/interior-short` at fffbbb7e.** Only what changed, the first seven points below, and dangers to people. Same limits as below: hand sums and reading, nobody has checked this in turn. **Nothing here says that the house is safe.**

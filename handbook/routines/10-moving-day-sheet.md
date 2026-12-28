@@ -8,42 +8,42 @@
 
 **Days before**
 
-- [ ] New ground: land owner's yes, **buried lines marked 3 working days ahead, six anchors with plates delivered there.*** <!-- SAF-17, guides -->
+- [ ] New ground: land owner's yes, **buried lines marked 3 working days ahead, six anchors there.*** <!-- SAF-17, guides -->
 - [ ] [Old acid](14-plant-food.md) handed in. <!-- dosing -->
-- [ ] Two evenings before: feed the garden last. <!-- food -->
+- [ ] Two evenings before: last feed. <!-- food -->
 
 **The evening before, by daylight: 2 h 50 of work**
 
-- [ ] Ground panels, if any are out, in **while dry.** <!-- SAF-09, guides -->
-- [ ] Pick, tie vines, mushrooms out. Dosing machine and its can empty, its two legs and diagonal on, no acid travels. <!-- food, dosing -->
-- [ ] Belongings boxed; table, boxes A, B, F into the [truck](8-packing-the-truck.md). <!-- guides -->
-- [ ] Waste tanks empty. Last shower over: water heater's breaker off. **Its water still scalds next morning.** <!-- SAF-34, guides -->
+- [ ] Ground panels, if out, in **while dry.** <!-- SAF-09, guides -->
+- [ ] Pick, tie vines, mushrooms. Dosing machine and its can empty, its two legs and diagonal on, no acid travels. <!-- food, dosing -->
+- [ ] Belongings boxed; boxes B, F into the [truck](8-packing-the-truck.md). <!-- guides -->
+- [ ] Waste tanks empty. Last shower over: water heater's breaker off. **It still scalds next morning.** <!-- SAF-34, guides -->
 - [ ] **Ladders, prop, anchors stay tonight.** <!-- SAF-16, SAF-17, SAF-40 -->
 
 **The day**
 
 | Two people | Who | Alone | Step |
 | --- | --- | --- | --- |
-| 07:00-07:10 | A | 07:00-07:10 | Meter inside over 12 V direct or 5 V alternating: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), and [card 10](../cards/10-sway-or-burst-tyre.md). Else stay |
+| 07:00-07:10 | A | 07:00-07:10 | Meter inside over 12 V direct or 5 V alternating: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), [card 10](../cards/10-sway-or-burst-tyre.md). Else stay |
 | 07:10-07:30 | B | 07:10-07:30 | Lamps off; garden tanks down to 12, 8, 5 L |
 | 07:10-07:20 | A | 07:30-07:40 | Bedding, seats to the truck |
 | 07:20-07:32 | A | 07:40-07:52 | Post breaker off, shore lead in; screens in |
 | 07:30-07:36 | B | 07:52-07:58 | Garden lids, plugs, pump pulses; sink washed |
 | 07:36-08:14 | A | 07:58-08:36 | Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) |
-| 08:14-08:24 | B | 08:36-08:46 | Climate units, hob off; latches, windows; 12 L water to cab. **All out for good** |
-| 08:24-08:30 | A | 08:46-08:52 | Red switch, roof solar off, one minute; insulated steps up |
-| 08:30-08:43 | B | 08:52-09:05 | Both waste tanks empty |
-| 08:43-08:58 | both | 09:05-09:20 **helper** | Window ladders onto the rack, tied |
-| 08:58-09:02 | A | 09:20-09:24 | House straps off. Somebody stays here now |
-| 09:02-09:08 | B | 09:24-09:30 | Caps on the six anchors; they stay |
-| 09:08-09:14 | A | 09:30-09:36 | Neck prop out, rear jacks up |
-| 09:14-09:24 | both | 09:36-09:56 | Rest of packing part 1 |
-| 09:24-09:59 | both | 09:56-10:31 | [Hitching](7-hitching.md), every test |
-| 09:59-10:09 | A | 10:31-10:41 | **Both battery gas pipes folded, caught.** Tyres, wheel nuts |
-| 09:59-10:14 | B | 10:41-10:56 | Packing part 2 |
-| 10:14-10:26 | A | 10:56-11:08 | Chocks back in. [Battery on](18-starting-the-battery.md), chocks out, strapped |
-| 10:26-10:31 | B | 11:08-11:13 | **House's own scale read, every box of [Before driving off](2-before-driving-off.md) ticked?** Else stay parked. Go |
-| 10:31-11:01 | A | 11:13-11:43 | Public scale, second check. Over a limit: stop there |
+| 08:14-08:24 | B | 08:36-08:46 | Climate units, hob off; latches, windows; 12 L to cab. **All out but one** |
+| 08:24-08:50 | both | 08:46-09:12 **helper** | Red switch, roof solar off, one minute, measure; [steps up](19-steps-at-the-doors.md) |
+| 08:50-09:03 | A | 09:12-09:25 | Both waste tanks empty |
+| 09:03-09:18 | both | 09:25-09:40 **helper** | Window ladders onto the rack, tied |
+| 09:18-09:22 | A | 09:40-09:44 | House straps off. Somebody stays here now |
+| 09:22-09:28 | B | 09:44-09:50 | Caps on the six anchors; they stay |
+| 09:28-09:34 | A | 09:50-09:56 | Neck prop out, rear jacks up |
+| 09:34-09:44 | both | 09:56-10:16 | Rest of packing part 1 |
+| 09:44-10:19 | both | 10:16-10:51 | [Hitching](7-hitching.md), every test |
+| 10:19-10:29 | A | 10:51-11:01 | **Both battery gas pipes folded, caught.** Tyres, wheel nuts |
+| 10:19-10:34 | B | 11:01-11:16 | Packing part 2 |
+| 10:34-10:46 | A | 11:16-11:28 | Chocks back in. [Battery on](18-starting-the-battery.md), chocks out, strapped |
+| 10:46-10:51 | B | 11:28-11:33 | **House's own scale read, every box of [Before driving off](2-before-driving-off.md) ticked?** Else stay parked. Go |
+| 10:51-11:21 | A | 11:33-12:03 | Public scale, second check. Over a limit: stop there |
 
 - [ ] **Over 86 °F (30 °C) forecast: start two hours earlier, stop by noon.** Garden glass covered.* <!-- food, climate -->
 - [ ] Wheel nuts after 50 miles. Every 2 hours: stop, chocks, [garden](9-garden-on-the-road.md) pumps 10 minutes. <!-- SAF-31, food -->
@@ -52,16 +52,16 @@
 
 | | Two | Alone, helper for pull tests |
 | --- | --- | --- |
-| Anchors done, people may go in | 173 | 215 |
-| Water in, leak test, Home | 196 | 248 |
-| **Ready to sleep: six new anchors** | 232 | 291 |
-| Six waiting in the ground | 195 | 235 |
+| Anchors done, people may go in | 193 | 235 |
+| Water in, leak test, Home | 216 | 268 |
+| **Ready to sleep: six new anchors** | 252 | 311 |
+| Six waiting in the ground | 215 | 255 |
 
 **[Anchors](16-anchors.md) first, every night.** <!-- SAF-17 -->
 
-**Arrive 5½ hours before sunset and by 16:45. One with a helper: 6½ hours, by 15:30.*** **Rain, ice, dark, gusts over 13 mph: stay hitched.** <!-- guides -->
+**Arrive 6 hours before sunset and by 16:15. One with a helper: 7 hours, by 15:00.*** **Rain, ice, dark, gusts over 13 mph: stay hitched.** <!-- guides -->
 
-**Too late, something missing?** Sleep elsewhere.† <!-- SAF-17, M-45 -->
+**On top: nineteen alarm tests, by day, 3¾ hours.* Too late, something missing? Sleep elsewhere.**† <!-- SAF-17, M-45 -->
 
 ---
 \* provisional, may still change. † rests on something nobody has designed yet: see M-45 in the [list](../../interfaces/mismatches.md). Sums: [clock](../../sim/moving/results.md).
