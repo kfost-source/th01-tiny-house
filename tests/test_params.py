@@ -38,8 +38,8 @@ def test_first_budget_matches_the_brief():
 
 
 def test_live_masses_add_up_and_stay_under_the_cap():
-    # chassis 1696, shell 972, raised part 57, windows 353, battery 546, solar 87, wiring 186, climate 164, water 201, bathroom 60, garden 370,
-    # interior 468, automation 42, safety 65, rear guard 34, small items 149; then travel water 27 and cargo 100. The likely weight of the mild plan, DEC-040
+    # chassis 1696, shell 974, raised part 57, windows 353, battery 546, solar 87, wiring 186, climate 164, water 201, bathroom 60, garden 370,
+    # interior 465, automation 42, safety 65, rear guard 34, small items 150; then travel water 27 and cargo 100. The likely weight of the mild plan, DEC-040
     p = load(); s = lambda k: sum(v["value"] for v in p[k].values())
     assert s("mass_budget") == 5450 and s("mass_budget") + s("load_budget") == 5577 <= p["limits"]["loaded_mass"]["value"]
 
@@ -52,7 +52,7 @@ def test_weight_limit_is_12500_lb_and_the_drawn_frame_is_only_good_for_less():
 
 def test_hitch_load_lies_between_its_limits():
     p = load(); s = sum(v["value"] for k in ("mass_budget", "load_budget") for v in p[k].values()); t = p["layout"]["tongue_load"]
-    assert round(t["value"] / s, 3) == .207 and p["limits"]["tongue_fraction_min"]["value"] * s <= t["value"] <= t["max"] == 1250
+    assert round(t["value"] / s, 3) == .209 and p["limits"]["tongue_fraction_min"]["value"] * s <= t["value"] <= t["max"] == 1250
 
 
 def test_body_fits_between_pin_and_rear():

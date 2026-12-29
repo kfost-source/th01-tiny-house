@@ -16,7 +16,7 @@
 4. **Both lit: half A. BOX flashes 8 times after you switched off yourselves: tap once.** Other number: hands off. **Then hold BOX for 2 seconds:** lamp stays lit, this half runs. From the first press you have 60 seconds, then it locks.* <!-- electrical -->
 5. **Meter, frame to stake ([Anchors](16-anchors.md)). Then half B the same way,** within ten minutes of FULL.* <!-- electrical -->
 
-**Somebody stopped a filling halfway: wait 45 minutes before the next START.*** <!-- electrical -->
+**Somebody stopped a filling halfway, or switched off because of a fault: wait 45 minutes before the next START.*** <!-- electrical -->
 
 ## At home: from inside only
 

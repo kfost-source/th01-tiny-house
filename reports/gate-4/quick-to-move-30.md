@@ -81,7 +81,7 @@ Now and target: likely minutes of hands, leaving / arriving. Weight: change in t
 | **Alarms** | 0 / 228 | 0 / 8 | 0 | not known | **OPEN** SAF-41, SAF-45, below |
 | Public scale | 30 | 0 | 0 | 0 | After the house's own scale is proven and with an unchanged load: rule owner |
 
-**Weight by the newest shared list, revision 35: likely 5,577, middle 5,665 kg, 5 under the limit of 5,670** (51% really under it, 26% pass the departure check), hitch 1,157 kg, 20.7% ([line by line](../gate-1/gooseneck-weight.md)). The garden's way outdoors, the rails' fire boards and the steps' small parts are in it. The table below keeps the state of revision 34 for the comparison.
+**Weight by the newest shared list, revision 35: likely 5,577, middle 5,664 kg, 6 under the limit of 5,670** (52% really under it, 26% pass the departure check), hitch 1,166 kg, 20.9% ([line by line](../gate-1/gooseneck-weight.md)). The garden's way outdoors, the rails' fire boards and the steps' small parts are in it. The table below keeps the state of revision 34 for the comparison.
 
 | kg | Likely | Middle | To 5,670 | Hitch |
 | --- | --- | --- | --- | --- |
@@ -91,8 +91,8 @@ Now and target: likely minutes of hands, leaving / arriving. Weight: change in t
 | The second row with powered legs | 5,593 | 5,684 | 14 over | 1,197 |
 
 - **The room hangs on 30.5 kg of belongings that ride in the truck.** Before this design the list read 5,544 and 5,628, with them aboard. Like for like the quicker house is about 40 kg heavier.
-- **Still without weight:** coupler, stronger rear jacks, self-testing alarms. Of the 30 of revision 34, 5 are left.
-- **The hitch:** 1,176 at 5,670 kg, 49 under the 1,225 the scale may show, since 55 kg ride farther to the rear ([loading plan](loading-plan.md)).
+- **Still without weight:** coupler, stronger rear jacks, self-testing alarms. Of the 30 of revision 34, 6 are left.
+- **The hitch:** 1,185 at 5,670 kg, 40 under the 1,225 the scale may show, since 33 kg ride farther to the rear ([loading plan](loading-plan.md)).
 - **Table and stools ride in the truck,** 3:30 of one person ([loading plan](loading-plan.md)); that is in the leaving times and falls into a gap.
 
 **Parts together about $8,800** (4,900 to 16,300), ASSUMED, **where the owner's card said $3,400.** The two glass-fibre flights make most of the difference; the card counted a bought metal step. One price is SOURCED: [a sheet of 1 inch laminate, 24 by 24 inches, $521](https://www.zoro.com/usa-industrials-g-10fr4-garolite-sheet-1-thick-x-24-wide-x-24-long-bulk-cs-gfr4-23/i/G7917592/), about one for each door. Design, a shop's work, tests, the place, the garden's line outdoors, coupler, jacks and alarms are outside it.

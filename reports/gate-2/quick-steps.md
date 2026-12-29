@@ -136,7 +136,7 @@ Two people, 2 kN each, no further factor, worse side. All CALCULATED.
 | Rear flight and beam; stops, straps and loops | | 54.9; 9.1 |
 | Sleeves on the frame; their stronger plates | | 17.4; 5.7 |
 | Stay that holds the front leaf, ASSUMED; the glass door's second bar | 2.5 | 0.3 |
-| Two load rings and straps for the water canisters | 1.3 | |
+| Two load rings and straps for water canisters: withdrawn, the water rides in the truck | 1.3 | |
 | Stop bars of the folded steps; two load rings; one stool | | 5.5; 2.1; 4.0 |
 | **House** | **113.0** | **99.0** |
 

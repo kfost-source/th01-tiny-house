@@ -31,7 +31,7 @@
 
 ### Weight toward the rear wall, for the hitch
 
-`sim/loading/rear_load.py`, CALCULATED from the ASSUMED household. The trailer's sums ask for about 20 kg less on the hitch, by moving about 40 kg toward the rear. This moves 55 kg and takes **20 kg off the hitch:**
+`sim/loading/rear_load.py`, CALCULATED from the ASSUMED household. The trailer's sums ask for about 20 kg less on the hitch, by moving about 40 kg toward the rear. This moves 33 kg and takes **11 kg off the hitch.** The last row is withdrawn:
 
 | What | kg | From | To | Off the hitch |
 | --- | --- | --- | --- | --- |
@@ -40,12 +40,12 @@
 | Papers in their locked box | 4 | stairs | ride there | 2.8 |
 | Pots, pans, lids | 7 | entrance cupboard, on the road | stay in their pull-out, x 2,416 | 1.3 |
 | Kettle, cooker, blender; kitchen paper | 6 | hob block | pull-out and food drawers, to make the room | -1.8 |
-| **Drinking water for the road, two canisters of 10 L** | 21.6 | x about 2,200 | **on the floor in the rear corner, sun side: x 4,230 to 4,630, y 240 to 540, up to z 300** | 8.6 |
+| **WITHDRAWN: drinking water for the road, two canisters of 10 L. It rides in the truck (SAF-43), and the weight list counts none of it in the house** | 21.6 | truck | on the floor in the rear corner, sun side: x 4,230 to 4,630, y 240 to 540, up to z 300 | none |
 
-- **Minutes:** the things that live at the rear cost none, and pots stay where they are. Papers and canisters about 1 minute more, ASSUMED.
-- **Tied down:** the canisters with two straps to two rings, each strap alone enough (SAF-08), 1.3 kg. They stand beside the lying rear flight, 330 from its beam, outside the doorway, clear of the machine's can and the water treatment. **First thing out at a stop,** because one stands there to use the machine's screen.
+- **Minutes:** the things that live at the rear cost none, and pots stay where they are. Papers about half a minute more, ASSUMED.
+- **Tied down, had they stayed:** the canisters with two straps to two rings, each strap alone enough (SAF-08), 1.3 kg. They stand beside the lying rear flight, 330 from its beam, outside the doorway, clear of the machine's can and the water treatment. **First thing out at a stop,** because one stands there to use the machine's screen.
 - **Kitchen base and hob block then hold 130 of 131 L and 29 of 55 kg, the pull-out 70 of 100 L and 12 of 12 kg:** full. A household with more puts the rest into the truck.
-- **The last metre at the rear wall:** 74 kg before, 30.5 out, about 36 in: about 80 of 134 allowed.
+- **The last metre at the rear wall:** 74 kg before, 30.5 out, about 14 in: about 58 of 134 allowed.
 - Nothing goes to the raised part. **The scale decides on every trip.**
 
 **Result: on paper nearly everything has a place, the spare wheel included. The push pole and the driver's bar of the pull test have no place yet. **The house anchors do not ride along** (coordinator, 2026-12-25, provisional): they are 1.22 or 1.52 m long and fit nowhere, so each place keeps its own set with its side plates. The rest fits, with nothing hard behind people and no kilogram more in the house, if the two window ladders ride on a rack over the truck's cab.** Hard things lie in the bed of an 8 ft truck, under a limit of 43 cm. In the cab, bench in, ride six soft bags of 7 kg and 12 L of sealed water in soft pouches. Only two people travel. Everything is still to be tried; most sizes are ASSUMED.

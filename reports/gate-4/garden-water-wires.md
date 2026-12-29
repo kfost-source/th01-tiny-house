@@ -13,7 +13,7 @@
 ## 1. How a person uses it
 
 1. Hose on, with the shore plug out (plumbing's page).
-2. Indoors: selector on LEAVES, SUN WALL, ROOTS, or SUN WALL AND ROOTS. Press WATER OUT.
+2. **A pH strip by hand in the loop's water: 5 or more. Under 5, or no strip: no WATER OUT** (FM-W60, the pH contact exists once only). Then indoors: selector on LEAVES, SUN WALL, ROOTS, or SUN WALL AND ROOTS. Press WATER OUT.
 3. The loop's valve turns, its pump runs until the loop is empty. Clean water poured in for rinsing starts the pump again while the 20 minutes run.
 4. Selector to 0. The valve turns back by its spring, the pump feeds the plants again.
 5. For the machine's can: selector on CAN, press. The lamp at the port burns: the hand pump may work. Soda, stirring and a strip at 7 or more come first, as always.

@@ -28,7 +28,7 @@ Prices: read on 2026-12-25, SOURCED from the page linked, before tax and shippin
 2. **Four of the ten share a feed with what they watch** (P-53, P-71, P-04, P-12). Proposal for the electrical thread: each fan has its own relay on the feed of its own half, **resting at "run"**, and a sounder with its own battery reports a dead feed, because the smoke stop is lost with it. The stop of the compressors rests at "stop". A small battery with a regulated 24 V output (the relay read takes 26.4 V at most) carries the rest, because the red switch takes both halves away at once. Each relay has its own fuse; the feeds never meet in one joint. The relay with a hand reset is not for fans: after a short dip it would stay off.
 3. **Tests with gas are real work.** Breathing or a button shows the horn, not the sensor. A yearly test by a professional must be planned for P-03, P-04 and P-12.
 
-## All 51 in order
+## All 53 in order
 
 **A, can kill sleeping people without a warning, last barrier:** P-68, P-69, P-53, P-71, P-03, P-04, P-05, P-12, P-60, P-07, P-30, P-11, P-70, P-26, P-25, P-65.
 

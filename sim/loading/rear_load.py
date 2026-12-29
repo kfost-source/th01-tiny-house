@@ -11,7 +11,7 @@ MOVE = {"books": ("entrance cupboard", "kitchen"), "vacuum cleaner, mop, bottles
         "kitchen paper and reserve": ("hob block", "food drawers"), "pots, pans, lids": ("entrance cupboard", "pots pull-out"), "kettle, pressure cooker, blender": ("hob block", "pots pull-out")}
 
 
-WATER = (20, 1.6, 2200, 4430)      # drinking water for the road, two canisters of 10 L: litres, kg of both canisters, from, to: rear corner on the sun side, x 4,230 to 4,630, y 240 to 540, up to z 300
+WATER = (20, 1.6, 2200, 4430)      # WITHDRAWN 2026-12-29: this water rides in the truck (SAF-43) and is counted there, so only the 11 kg of the belongings hold. Was: drinking water for the road, two canisters of 10 L: litres, kg of both canisters, from, to: rear corner on the sun side, x 4,230 to 4,630, y 240 to 540, up to z 300
 
 
 def things(): return {n: v for g in S["things"].values() for n, v in g.items() if n not in TRUCK and not str(v[3]).startswith("truck") and v[3] != "none"}
