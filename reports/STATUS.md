@@ -24,7 +24,7 @@
 - **Two dangers entered on 2026-12-29:** on its legs without straps the house holds a real gust of 13 m/s on dry ground, 13.5 before (shell, deep cold); the forecast limit of 6 stays, with nothing to spare. And bare axle hangers lead a battery fire's heat past the fire floor: 9 minutes instead of 30 (SAF-01, unmet).
 - **Known, for the next count:** wiring about 2 kg lighter (two solar controllers in place of four, not taken off yet, so the list is on the careful side); 5 kg for the fire floor at the hangers' knees; build steps F1 and R2 follow the battery's new drawing (packer 10, bolts from the inside); outdoor units 60 mm toward the sun side, and with them new rear steps.
 - **Next:** leaving in about 1½ hours, the owner's newest choice (DEC-094); control program's round 8; house draft 13.
-- **Next free numbers:** DEC-096 (085 and 087 are free again; 081 controls, 094 leaving fast and 095 its trailer parts are given out), HZ-77, SAF-52, SYS-020, P-79, FM-P37, FM-C40, FM-W54, FM-K28, PT-77.
+- **Next free numbers:** DEC-096 (085 and 087 are free again; 081 controls, 094 leaving fast and 095 its trailer parts are given out), HZ-77, SAF-52, SYS-020, P-80, FM-P37, FM-C40, FM-W54, FM-K28, PT-77.
 - Still to be copied to Kurt's computer.
 
 ## Climate: the battery mark on a frost night, and the outlet's drip (2026-12-29)
@@ -78,7 +78,7 @@
 - **Weight: 5,739 kg in the middle, 69 over 5,670; the likely weights add up to 5,650, 20 under.** 9 of 10 draws lie between 5,477 and 6,006; 33% under the limit, 14% through the departure check. 11.8 kg came in, most of it for the folded steps' stops and shell's plates ([line by line](gate-1/gooseneck-weight.md)). **Hitch 1,167 kg at 5,670, 11 less,** because the crates ride behind the folded steps; about 70 kg stand in the last metre at the rear wall, 134 allowed. Truck 1,945 kg, 97 to spare. CALCULATED from mostly ASSUMED weights.
 - **Failure table: 148 rows, 81 can alone hurt somebody or stop something needed; 11 of them only stop the tap water.** New: ice at the fresh-air outlet (FM-C39), which can fall on somebody or hold a window shut in deep frost, and the second way of the heater's drain (FM-W53). 74 protections, 48 without a part. SYS-006 stays unmet.
 - **75 real tests:** PT-75 is new, windows and ladders beside that outlet after three nights at -20 °C. Until it has passed neither window on that wall counts as a sure way out in frost (SAF-40).
-- **Household power renewed:** relays draw 74 W, so outside power is needed on 187 to 272 days a year without a garden (SIMULATED), where 129 to 203 stood. The food runs still use the older list.
+- **Household power renewed:** relays draw 74 W, so outside power is needed on 187 to 272 days a year without a garden (SIMULATED), where 129 to 203 stood; 182 to 278 since the third pair of panels is fixed on half A (section above). The food runs still use the older list.
 - **Unmet and open:** a stop for the crates and the size of every strap in the aisle, so nobody drives with steps or crates there, and crates stay at home (SAF-08); who opens the steps' pins while two people hold 55 kg, so no flight is taken off until a trial; a place for the front handrail's posts and the foot panels; axle hangers.
 - **Merged** as pull request 124. The newer state stands in the section on revision 32.
 
@@ -104,7 +104,7 @@
 ## Household list renewed, off-grid days counted again (2026-12-28)
 
 - **Replaces the off-grid table of 25 December for quoting** (`reports/gate-2/household-power.md`, `electronics/household/`). SIMULATED from a list that is mostly ASSUMED.
-- **Without a garden, no hookup, 23.6 kWh, six roof panels:** outside power needed on 187 days a year in Denver, 272 Minneapolis, 252 Seattle, 250 Phoenix, 269 Atlanta (was 129, 197, 203, 174, 187). With the garden's pumps, dosing machine and fan 208 to 293.
+- **Newer days stand under "Wiring with solar panels on the roof only". Without a garden, no hookup, 23.6 kWh, six roof panels:** outside power needed on 187 days a year in Denver, 272 Minneapolis, 252 Seattle, 250 Phoenix, 269 Atlanta (was 129, 197, 203, 174, 187). With the garden's pumps, dosing machine and fan 208 to 293.
 - **Why:** relays 74 W day and night where the table had 12, then the converters' draw at rest and a fuller list.
 - **4 kWh a day from outside:** 118, 165, 163, 86, 109 days still short. **Hookup:** 2,800 to 4,550 kWh a year from the post without a garden.
 - **Wins most without new panels:** relays at half their draw 21 to 40 days, shorter showers 15 to 31, converters that rest at 5 W 6 to 19. Eight ground boards 98 to 206, forbidden for now.
