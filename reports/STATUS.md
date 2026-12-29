@@ -5,11 +5,13 @@
 ## Quick to move, the trailer's part (2026-12-29)
 
 - **Chains hang from the frame's pin beam,** with reach rods of 1.15 m and a soft link in each; hung on the coupler they would leave with it. Chain, eyes and links for 110 kN are still to be found or designed.
-- **New steps fit the frame on paper:** front treads under the floor on two side plates, 17.3 kg for 23.1; rear step on hooks over the guard bar. Brackets behind the bar would fail the crash rule's push.
-- **Open:** the neck prop stays under SAF-16; rear jacks may need 49 kN instead of 28; the fixed tread should end at the guard bar; one chain alone lets the house reach the cab if the coupler breaks off; the crush tube's press test carries every guard figure. A separate reader looked twice; the last sizes of hook and cable came after that.
+- **New steps, form E, fit the frame on paper:** front on two fixed arms, 11.1 kg for 23.1, that also carry the shell's struts; rear leans on the guard bar only while parked, so the crash guard stays bare on the road.
+- **Rear jacks of 28 kN are enough without snow while the tires stay on the ground** (SIMULATED), 1.4 instead of 2 in the worst snow case. Front legs of 52 kN miss the factor of 2 at 3% of slope (1.9) and under full snow (1.4, about 1.0 with one leg gone).
+- **Axles stay planned at 5,610,** the front end of what the battery ring allows; a hitch too heavy is cured by moving about 40 kg to the rear wall.
+- **Open:** the neck prop stays under SAF-16; one chain alone lets the house reach the cab if the coupler breaks off; the crush tube's press test carries every guard figure.
 - **Storm strap on the door side: frame x 3,305,** clear of the front step.
-- **Weight: about 3 kg more,** CALCULATED and ASSUMED, before coupler, rear jacks and eyes.
-- **Files:** [page](gate-4/quick-move-trailer.md), `sim/gooseneck/quick_move.*`, DEC-095. **Next:** interior's loads, then frame file and CAD; the crush tube's crash run. Still to be copied to Kurt's main folder.
+- **Weight: about 3 kg less,** CALCULATED and ASSUMED, before coupler and eyes; interior's sum already holds the arms.
+- **Files:** [page](gate-4/quick-move-trailer.md), `sim/gooseneck/quick_move.*`, DEC-095. `legs_rear.txt`, `steps_form_e` in `chassis/frame-v1.yaml`. **Next:** CAD; the crush tube's crash run. Still to be copied to Kurt's main folder.
 
 ## Axle hangers get knee braces against sideways shake (2026-12-28)
 

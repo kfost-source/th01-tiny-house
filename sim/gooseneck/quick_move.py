@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Trailer's part of the design that leaves in about 1 1/2 hours: arms and hooks for the two new steps, guard bar in a crash with them on it, chains, legs, hubs. HAND SUMS from ASSUMED sections.
+"""Trailer's part of the design that leaves in about 1 1/2 hours: arms for the steps that turn over into the house, guard bar in a crash, chains, legs, hubs. HAND SUMS from ASSUMED sections.
 Run with the toolset loaded: python sim/gooseneck/quick_move.py [prop]     writes quick_move.txt; prop also solves the frame parked on its legs"""
 import sys
 from math import cos, dist, exp, pi, radians, sin, sqrt
@@ -7,38 +7,50 @@ from pathlib import Path
 import yaml
 import guard_and_clamps as GC
 HERE = Path(__file__).resolve().parent; Q = yaml.safe_load((HERE / "quick_move.yaml").read_text(encoding="utf-8")); g = 9.81
-box = lambda s, t: (s ** 4 - (s - 2 * t) ** 4) / 6 / s
+Z = lambda b, h, t: (b * h ** 3 - (b - 2 * t) * (h - 2 * t) ** 3) / 6 / h      # of a box, bent up and down
 
 
-def front(share=None, more=0.):
-    """Side plates for treads under the floor: everything hangs out from the rail's web."""
-    q = Q["steps"]["front"]; p, f, w, fl = q["plate"], q["foot"], q["web"], q["flange"]; M = q["people"] * (share or q["worse_side"]) * (q["edge_y"] - q["web_y"]) / 1e3 + more; bolt = M * 1e6 / f["rows"] / 2; a, b = fl["from"]
-    web = lambda d: .8 * 2 * bolt * w["lever"] / (w["wide"] * (w["t"] ** 2 + d * d) / 6); r = [("front: side plate at its weld", M * 1e6 / (p["t"] * p["high"][0] ** 2 / 6), p["beside_weld"]), ("front: foot plate between plate and bolt", bolt * f["bolt_from_rib"] / (f["works"] * f["t"] ** 2 / 6), p["beside_weld"]), ("front: rail's web with a doubler", web(w["doubler"]), w["yield"]), ("front: rail's flanges, bent sideways by the twist", M * 1e6 / fl["apart"] * a * b / (a + b) / (fl["t"] * fl["b"] ** 2 / 6), w["yield"])]
-    each = p["t"] * sum(p["high"]) / 2 * (p["out"] - q["web_y"] - f["t"]) * 2.7e-6 + f["wide"] * f["high"] * f["t"] * 2.7e-6 + q["small_kg"]; return r, 2 * each + q["cross_tube_kg"] + 300 * 280 * w["doubler"] * 2.7e-6, M, bolt / 1e3, web(0)
+def endless(q, kN_per_MPa):
+    """Load at 1 g, kN, that uses up the weld's life in the asked number of lives: random shake, ranges by Rayleigh, two slopes and no damage under the cut-off."""
+    n = q["hz"] * q["km"] / q["kmh"] * 3600 * q["lives"]; m1, m2 = q["slopes"]; D = q["kind"] * (2 / 5) ** (1 / m1); cut = D * (5 / 100) ** (1 / m2)
+    def damage(V):
+        rms = V / kN_per_MPa * q["shake"] * q["more"]; d = 0; step = .01
+        for i in range(1, 1000): r = i * step; S = 2 * r * rms; d += 0 if S < cut else n * r * exp(-r * r / 2) * step / (5e6 * (D / S) ** (m1 if S > D else m2))
+        return d
+    lo, hi = 0., 50.
+    for _ in range(40): V = (lo + hi) / 2; lo, hi = (V, hi) if damage(V) < 1 else (lo, V)
+    return lo
+
+
+def front(more=0.):
+    """Fixed arm for the flight's pad and shell's strut: push inward, friction at the pad in the worst direction, weight of people on the strut."""
+    q = Q["steps"]["front"]; a, p, w, fl = q["arm"], q["plate"], q["web"], q["flange"]; b, h, t = a["wide"], a["high"], a["t"]; free = q["end_y"] - q["web_y"] - p["t"]; N = (q["push"] + more) * 1e3; V = q["strut"] * 1e3; A = b * h - (b - 2 * t) * (h - 2 * t)
+    fr = q["friction"] * N * free; at = V * (q["strut_y"] - q["web_y"] - p["t"]); arm = N / A + max((at + fr) / Z(b, h, t), at / Z(b, h, t) + fr / Z(h, b, t)); e = (w["clear"] - h - a["gussets"]) / 2; share = p["t"] ** 3 / (p["t"] ** 3 + w["t"] ** 3); M = V * (q["strut_y"] - q["web_y"]); bolt = M / p["rows"] / 2
+    plate = (N / 2 * e + fr / w["clear"] * e) * share / (p["wide"] * p["t"] ** 2 / 6) + bolt * p["bolt_from_rib"] / (p["works"] * p["t"] ** 2 / 6); T = N * 275 + M; c, d = fl["from"]; flange = T / fl["apart"] * c * d / (c + d) / (fl["t"] * fl["b"] ** 2 / 6); web = .8 * 2 * bolt * 29.5 / (240 * w["t"] ** 2 / 6)
+    r = [("front: arm at its weld", arm, a["beside_weld"]), ("front: plate on the rail's web", plate, a["beside_weld"]), ("front: rail's web beside the bolts, no doubler", web, w["yield"]), ("front: rail's flanges, bent sideways by the twist", flange, w["yield"])]
+    kg = 2 * (A * free * 2.7e-6 + p["wide"] * p["high"] * p["t"] * 2.7e-6 + 2 * 8 * a["gussets"] / 2 * 60 * 2.7e-6 + q["small_kg"]); life = endless(q["life"], Z(b, h, t) / (q["strut_y"] - q["web_y"] - p["t"]) / 1e3)
+    return r, kg + q["seats_kg"], T / 1e6, life
 
 
 def rear():
-    q = Q["steps"]["rear"]; b, c, h = GC.G["bar"], GC.G["crush"], q["hook"]; T = q["twist_kNm"] * 1e6; Am = (b["along"] - b["wall"]) * (b["high"] - b["wall"]); F = q["couple_kNm"] * 1e3 / (h["pivot"][1] - h["pad_z"]); arm = T + 2 * q["down"] * 1e3 * 178
-    roll = F * (h["pivot"][1] - h["contact_z"]) - q["down"] * (7444 - h["pivot"][0]); at = (h["toe"] + h["bar_radius"]) / 2; toe = roll / (72 - at); W = lambda d: h["plates"] * h["t"] * d * d / 6
-    r = [("rear: guard bar, twist", 3 ** .5 * T / 2 / Am / b["wall"], b["yield"]), ("rear: one crush tube takes all of the twist and the load down", arm / box(c["side"], c["wall"]), c["yield"]), ("rear: arm plate 12 x 100 at the rail's end, all on one arm", arm / (12 * 100 ** 2 / 6), 355.),
-         ("rear: hook's front leg, held by its toe", (toe * (h["front"] / 2 + at) + F * (635 - h["contact_z"])) * 1e3 / W(h["front"]) + toe * 1e3 / (h["plates"] * h["t"] * h["front"]), 355.), ("rear: hook's toe at its root", toe * 1e3 * at / W(h["toe_high"]), 355.), ("rear: hook over the bar's top", roll * 1e3 / W(h["top"]) + F * 1e3 / (h["plates"] * h["t"] * h["top"]), 355.)]
-    bolts = (arm + 2 * q["down"] * 1e3 * (q["lever_to_arm"] - 178)) / (4 * 132) / 1e3 + 2 * q["down"] / 4; steel = h["plates"] * h["t"] * (h["front"] * (h["top"] + 100 + h["toe_high"]) + 72 * h["top"] + 70 * 30 + h["toe"] * h["toe_high"]); return r, F, bolts, 2 * (steel * 7.85e-6 + .5), toe
+    q = Q["steps"]["rear"]; b, c, m, st = GC.G["bar"], GC.G["crush"], q["member"], q["strap"]; l = GC.G["arms_at"]; y1, y2 = q["y"]
+    def beam(P, l): R = sum(P * (l + y) for y in q["y"]) / 2 / l; return R, max(R * (l - y2), (2 * P - R) * (l + y1))
+    R, M = beam(q["push"], l); S, K = beam(q["strut"], m["half"]); T = 2 * q["push"] * q["below_middle"]; Am = (b["along"] - b["wall"]) * (b["high"] - b["wall"]); zz = Z(m["b"], m["d"], m["t"]); up = radians(st["up_from_ground"]); A = m["b"] * m["d"] - (m["b"] - 2 * m["t"]) * (m["d"] - 2 * m["t"])
+    r = [("rear: guard bar, bent toward the house and twisted", sqrt((M * 1e3 / GC.bar()[0]) ** 2 + 3 * (T * 1e3 / 2 / Am / b["wall"]) ** 2), b["yield"]), ("rear: last cross-member under the struts", K * 1e3 / zz, m["yield"]), ("rear: the same with a storm strap at its limit", K * 1e3 / zz + st["pull"] * 1e3 * (cos(up) / A + sin(up) * st["aside"] / zz), m["yield"])]
+    return r, R, M / 1e3
 
 
 def crash():
     """Guard bar when the pushing block meets something that stands out behind it. Bending against all of the section yielding."""
-    l = GC.G["arms_at"]; L = GC.G["bar"]["length"]; ze, zp = GC.bar(); full = 700 * zp / 1e6; first = 700 * ze / 1e6; y = Q["steps"]["rear"]["y"]; peak = 2 * GC.G["crush"]["peak"]
+    l = GC.G["arms_at"]; L = GC.G["bar"]["length"]; ze, zp = GC.bar(); full = 700 * zp / 1e6; first = 700 * ze / 1e6; y = (-183, 357); peak = 2 * GC.G["crush"]["peak"]
     even = lambda P, at: P * (l * l / L - (L / 2 - l) ** 2 / L - at * at / L) / 2 / 1000 + P * ((L / 2 - l) ** 2 / L / 2 - (L / 2 - l) ** 2 / L / 2) / 1000
     mid = lambda P: GC.bending(P)[0]; at = lambda P, q: mid(P) - P / L * q * q / 2 / 1000
     def two(P):
         left = sum(P / 2 * (l - q) for q in y) / 2 / l; return max(left * (q + l) - sum(P / 2 * (q - p) for p in y if p < q) for q in y) / 1000
     weld = .8 * full; I = ze * 36; soft = 48 * 210 * I / (2 * l) ** 3; out = []
-    for n, stand in (("nothing on the rear face: hooks from the front (proposed)", 0), ("a clip of 6 round the rear face", 6), ("brackets 23 out behind the bar, as first drawn", 23)):
+    for n, stand in (("nothing on the rear face, as with form E on the road", 0), ("a cover of 3 on the rear face, counted as hard", 3), ("a clip of 6 round the rear face", 6), ("brackets 23 out behind the bar, first drawing", 23)):
         out.append((n, stand * soft, *[full / (two(min(P, stand * soft)) + mid(P - min(P, stand * soft))) for P in (350, peak)]))
-    t = Q["tread_push"]; one = lambda P: P * (l + t["y"]) * (l - t["y"]) / 2 / l / 1000 - P * t["wide"] / 8 / 1000
-    lo = 0
-    while one(lo) + mid(peak - lo) < full: lo += .5
-    return out, lo, (at(peak, min(map(abs, y))), weld, at(350, min(map(abs, y))), full)
+    return out, (at(peak, min(map(abs, y))), weld, at(350, min(map(abs, y))), full)
 
 
 def turn(p, yaw, pit, rol):
@@ -69,7 +81,7 @@ def soft(e, n, drop, truck=None):
 
 
 def cable():
-    k = Q["chains"]["cable"]; (_, a, z), (_, b, w), L = k["eye"], k["anchor"], k["long"]; dz = z - w; return L - chain(k, 0)[0], sqrt(L * L - (a - b) ** 2) - dz, sqrt(L * L - dz * dz - (a - b) ** 2)
+    k = Q["chains"]["cable"]; (p, a, z), (o, b, w), L = k["eye"], k["anchor"], k["long"]; dz = z - w; flat = sqrt(L * L - dz * dz - (a - b) ** 2); near = min(abs(p * cos(t) * b - (p * sin(t) + a) * o) / max(dist((p * cos(t), p * sin(t) + a), (o, b)), 1) if t else o for t in (0., pi / 4, pi / 2)); return L - chain(k, 0)[0], sqrt(L * L - (a - b) ** 2 - (p - o) ** 2) - dz, flat + p - o, near
 
 
 def reach():
@@ -96,18 +108,17 @@ def prop():
 def main():
     out = ["HAND SUMS by quick_move.py, CALCULATED from ASSUMED sections. Design stage: tests with real parts come next.", ""]; say = out.append; ask = Q["steps"]["asked"]
     row = lambda n, s, lim: say(f"  {n}: {s:.0f} of {lim:.0f} N/mm2, {lim / s:.2f} times, {ask} asked" + ("" if lim / s >= ask else "   MISSES"))
-    f, kf, M, bolt, bare = front(); r, F, slip, kr, toe = rear(); say("NEW STEPS, two people of 2 kN on the lowest edge, worse side"); [row(*q) for q in f + r]
-    say(f"  front: {M:.2f} kNm into the rail on the worse side, {bolt:.1f} kN on a bolt; web without a doubler {240 / bare:.2f} times; with all 4 kN on one side the weakest is {min(l_ / s_ for _, s_, l_ in front(1)[0]):.2f}, with a push on the handrail as well as the split {min(l_ / s_ for _, s_, l_ in front(None, Q['steps']['front']['rail_kNm'])[0]):.2f}"); say(f"  rear: hook and pad {F:.1f} kN, toe under the bar {toe:.1f}; worst of four M16 at one arm {slip:.1f} of 22 kN before it slips, {22 / slip:.2f} times")
-    say(f"  kg: two side plates with foot, cross tube and one doubler {kf:.1f}, in place of 17.4 for the sleeves, 5.7 for stronger plates and 6.3 for interior's arms; two hooks on the bar {kr:.1f}, in place of interior's 3.1")
-    c, tread, w = crash(); say(f"\nGUARD BAR IN THE RULE'S SLOW PUSH, all of the section yielding against the moment, 1.0 asked: at the rule's 350 kN, and at the first peak ASKED of both crush tubes, {2 * GC.G['crush']['peak']} kN. That peak still has to be shown on a press: a plain tube reaches 380 and bends the bar")
+    f, kf, T, life = front(); r, R, M = rear(); say("NEW STEPS, form E, two people of 2 kN on the lowest edge, worse side"); [row(*q) for q in f]; [row(n + ", with a push on the handrail as well", *q) for n, *q in front(Q["steps"]["front"]["rail_push"])[0][:2]]; [row(*q) for q in r]
+    say(f"  front: each arm turns the rail by {T:.2f} kNm, 3.21 with the steps of version 2; three lives of road shake allow {life:.1f} kN on the strut at 1 g, the shell finds {Q['steps']['front']['strut_on_the_road']}"); say(f"  rear: {M:.1f} kNm in the guard bar, at most {R:.1f} kN on a crush tube that is asked to fold at {GC.G['crush']['peak']}")
+    say(f"  kg: two arms with interior's pads {kf:.1f}, in place of 17.4 for the sleeves and 5.7 for stronger plates")
+    c, w = crash(); say(f"\nGUARD BAR IN THE RULE'S SLOW PUSH, all of the section yielding against the moment, 1.0 asked: at the rule's 350 kN, and at the first peak ASKED of both crush tubes, {2 * GC.G['crush']['peak']} kN. That peak still has to be shown on a press: a plain tube reaches 380 and bends the bar")
     [say(f"  {n}: {a:.2f}; {b:.2f}" + ("" if b >= 1 else "   MISSES AT THE PEAK") + ("" if a >= 1 else "   FAILS THE RULE")) for n, p, a, b in c]; say(f"  a weld across the bar at a bracket: {w[1] / w[2]:.2f}; {w[1] / w[0]:.2f}" + ("" if w[1] >= w[0] else "   MISSES AT THE PEAK"))
-    say(f"  fixed tread behind the bar: whatever pushes on it may bring {int(tread)} kN at most to the bar while the tubes are at their peak")
     q = Q["chains"]; say(f"\nCHAINS, truck turns {q['turn']} and tilts {q['tilt']} degrees; mm of chain, and how far the house runs before it is tight. House brakes counted as dead")
     for n, e in q["eyes"].items():
         L, a, b = chain(e); say(f"  {n}: {L:.0f}; forward {a}, back {b}; jerk on both chains without a soft link {jerk(a, 1):.0f} to {jerk(a, 10):.0f} kN, both break at {2 * q['breaks']:.0f}")
     e = next(iter(q["eyes"].values())); L = chain(e)[0]; say(f"  room to lift the coupler off the ball with these chains on: {sqrt(L * L - (e['eye'][1] - e['anchor'][1]) ** 2) - e['eye'][2] + e['anchor'][2]:.0f}, 90 wanted")
     for n, d, m in [(n, d, m) for n in (2, 1) for d in q["nose_drops"] for m in (q["masses"][1], q["loaded_truck"])]: a, st, W = soft(e, n, d, m); say(f"  soft links that give at {q['soft']} kN, {'both chains share' if n == 2 else 'one chain does it all'}, nose {d} lower, truck {m}: house runs {a:.0f} of {q['room']['cab']} to the cab" + ("" if a < q["room"]["cab"] else "   REACHES IT") + f"; link stretches {st:.0f} and takes {W:.1f} kJ")
-    a = cable(); say(f"  breakaway cable {q['cable']['long']} long: {a[0]:.0f} loose in the tightest turn, {a[1]:.0f} of lift with it on, 90 wanted, pulls after {a[2]:.0f}")
+    a = cable(); say(f"  breakaway cable {q['cable']['long']} long: {a[0]:.0f} loose in the tightest turn, {a[1]:.0f} of lift with it on, 90 wanted, pulls after {a[2]:.0f}; its line passes the coupler's middle at {a[3]:.0f} or more, 90 is the tube's corner")
     h, d = reach(); say(f"\nREACH: person outside the house's edge, shoulder at y {Q['reach']['shoulder']}, hand at y {h[0]}, z {h[1]}: rod of {d:.0f} with its grip")
     F, top, J, s, T = legs(); say(f"\nLEGS: both carry {F:.1f} kN on the ball, {top:.1f} in the lift test; {J:.1f} kJ at the driver, {J / 3.6:.1f} Wh, {s:.0f} s under load at {Q['legs']['driver_W']} W; torque if one leg takes all of it {T:.0f} Nm (screw and gear ASSUMED)")
     k = hubs(); say(f"\nHUBS: one hour after the stop {k[1]:.0%} to {k[0]:.0%} of a hub's extra heat is left: a hub 30 hotter at the stop is {30 * k[1]:.0f} to {30 * k[0]:.0f} hotter then")
