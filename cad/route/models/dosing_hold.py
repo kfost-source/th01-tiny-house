@@ -7,7 +7,7 @@ Fitting, in this order: shoes on the wall; bars onto the machine in the open; a 
 work() takes the room of screws, plates and bushes out of the shell. Not drawn: strips and shims on the tongues, welds (sizes: the report). The floor's plates and bushes are the shell's (models/shell_points.py).
 """
 import yaml
-from build123d import Align, Box, Cone, Cylinder, Location, Plane, Pos, Rectangle, Rot, loft
+from build123d import Align, Box, Cone, Cylinder, Location, Plane, Pos, Rectangle, Polygon, Rot, Vector, extrude, loft
 from spec import HERE, Model, Part, corner
 from models import places
 from models import shapes as _finishes  # noqa: F401  (brings in the finishes)
@@ -55,7 +55,7 @@ def pieces():
     def screw(d, S, a_, b_, q): return one(rod(S["head"][0], a_ - S["head"][1], a_, q, "x") + rod(d, a_ - 1, b_ + S["nut"][1] + 1, q, "x") + rod(S["nut"][0], b_, b_ + S["nut"][1], q, "x"))
     P["knee screw"] = [screw(k["bolt"], S8, g, ot, q) for q in k["at"]]; P["sheet screw"] = [screw(A["bolt"], S6, out - A["t"], ot, (A["bolt_y"], z)) for z in A["at"]]
     T, q, c = s["t"], s["play"], s["grip"] + s["back"]; bx, bz, ex, ez = s["plate"]; pl = box((uc + bx[0] - ex, uc + bx[1] + ex), (0, s["back"]), (mid + bz[0] - ez, max(mid + bz[1], hi + q + T) + ez)); ring = box((g - q - T, out + q + T), (0, c), (lo - q - T, hi + q + T)) - box((g - q, out + q), (s["back"], c + 1), (lo - q, hi + q))
-    v, n = s["lead"]; m1, m2 = (Plane(origin=(uc, y, mid), x_dir=(1, 0, 0), z_dir=(0, -1, 0)) * Rectangle(W + 2 * q + 2 * o, H + 2 * q + 2 * o) for y, o in ((c + .01, v), (c - n, 0))); ring -= loft([m1, m2])      # the mouth opens, so that a bar that comes a little low slides in
+    v, n = s["lead"]; m1, m2 = (Plane(origin=(uc - o / 2, y, mid - o / 2), x_dir=(1, 0, 0), z_dir=(0, -1, 0)) * Rectangle(W + 2 * q + o, H + 2 * q + o) for y, o in ((c + .01, v), (c - n, 0))); ring -= loft([m1, m2])      # the mouth opens, so that a bar that comes a little low slides in
     shoe = pl + ring + rod(R["boss"][0], 1, s["back"] + R["boss"][1], (uc, mid), "y") - rod(R["d"], s["back"] - 2 + .5, 99, (uc, mid), "y"); wb = [(uc + i, mid + j) for i in bx for j in bz]
     v = D["shoe_cut"]; shoe -= Pos(out + q + T, s["back"], hi + q + T) * Rot(0, 45, 0) * Pos(0, 50.02, 0) * Box(2 ** .5 * v, 100, 2 ** .5 * v)
     for v in wb: shoe -= rod(s["thread"] + .5, -1, 9, v, "y")
@@ -80,7 +80,8 @@ def small(add, al, ss):
     add(2157, "Screw M6 that hangs a rail from the sheet, its nut fixed in the rail", rod(S["head"][0], lip + A["t"] + FIT, lip + A["t"] + S["head"][1], (0, sy), "z") + rod(6, low + .3, lip + A["t"] + 1, (0, sy), "z") + rod(S["nut"][0], low + k + FIT, low + k + S["nut"][1], (0, sy), "z"), ss, at)
     strip = box((x0 + 5, x1 - 5), (240, y0 + 8), (cover, cover + 1))
     for x in T["rail_x"]: strip -= box((x - w / 2 - .4, x + w / 2 + .4), (0, 999), (0, 999))
-    for i, s in enumerate(sorted(strip.solids(), key=lambda q: q.center().X)): add(2158 + i if i < 2 else 2150, f"Drip strip on the wheel cover's edge, part {i + 1}", s, pe)
+    for i, s in enumerate(sorted(strip.solids(), key=lambda q: q.center().X)): add(2158 + i if i < 2 else 2150, f"Drip strip glued on the wheel cover's edge, part {i + 1}", s, al)
+    add(2168, "Block glued under the leak tray beside a rail", box((-5, 5), (-20, 20), (z0 - 5, z0 - FIT)), al, [Location((T["rail_x"][0] + i * (w / 2 + 5.3), 450, 0)) for i in (-1, 1)])
     (a, b), (c0, c1), z, t, e = V["x"], V["y"], V["z"], V["t"], V["lip"]; m = (a + b) / 2; zz = z + t - FIT; hang = lip - FIT; r = c1
     s = box((a, b), (c0, r), (z, zz)) + box((a, a + t), (c0, r), (z, z + e)) + box((b - t, b), (c0, r), (z, z + e)) + box((a, b), (r - t, r), (z, hang)) + box((a, b), (r - t, A["y"]), (hang - t, hang)); q = [(m + i * 20, 705) for i in (-1, 1)]; u = [(m, v) for v in (545, 619)]
     for v in q: s -= rod(5.5, hang - 9, hang + 1, v, "z")
@@ -97,6 +98,21 @@ def small(add, al, ss):
     try: s = G.tube("_sleeve", L[3], pts)
     finally: del G.D["tubes"]["_sleeve"]
     s = s & box(n["x"], (0, 60), (380, 460)); add(2165, "Sleeve round the garden's return pipe over the front shoe", max(s.solids(), key=lambda v: v.volume), pe)
+
+    e, k = T["t"], D["liner"]; dr = G.lines()["drain"][3]; L_ = (dr[0][1][1], dr[1][1][1]), dr[1][1][2]; i = e + FIT; a, b, c, d = x0 + i, x1 - i, y0 + i, y1 - i; f = z0 + e + FIT
+    q, h = D["flap"], z1 + FIT; liner = box((a, b), (c, d), (f, z1 - FIT)) - box((a + k, b - k), (c + k, d - k), (f + k, z1 + 1)) + box((a, a + k), (c, d), (f, h + k / 2))
+    side = Plane(origin=(0, c, 0), x_dir=(1, 0, 0), z_dir=(0, -1, 0)) * Polygon((a + k, h), (a + k, h + k), (q["to_x"], h + k + q["rise"]), (q["to_x"], h + q["rise"]), align=None)
+    add(2166, "Sheet lying in the leak tray against scratches, with a flap under the outlets", (liner + extrude(side, -(d - c))).clean(), pe)
+    q = D["tape"]; w, o, f = q["wide"], q["inset"], f + k + FIT; g = f + q["thick"]; a, b, c, d = a + o, b - o, c + o, d - o; y = (c + d) / 2
+    add(2167, "Leak tape in the tray, one length; wiring chooses it", box((a, b), (c, d), (f, g)) - box((a + w, b - w), (c + w, d - w), (f - 1, g + 1)) + box((a + 1, b - 1), (y - w / 2, y + w / 2), (f, g)), pe)
+    q = D["outer_hose"]; o, i = q["tube"]; A, B = L_[0]; C = L_[1]; u = Vector(*B) - Vector(*A); s0 = Vector(*A) + u * q["from"]; last = Vector(*B) + (Vector(*C) - Vector(*B)) * ((q["to_x"] - B[0]) / (C[0] - B[0])); own = G.D["tubes"]["feed"][0]
+    G.D["tubes"]["_outer"] = (o, i)
+    try: add(2171, "Second hose round the drain's upper part, ends over the leak tray", G.tube("_outer", G.D["bend"], [tuple(s0), B, tuple(last)]), pe)
+    finally: del G.D["tubes"]["_outer"]
+    ring = lambda r, r1, at, way, n: Plane(origin=at, z_dir=way) * (Cylinder(r, n, align=MID) - Pos(0, 0, -1) * Cylinder(r1, n + 2, align=MID)); r1 = own / 2 + FIT
+    add(2172, "Plug between drain and second hose, closes it above", ring(i / 2 - FIT, r1, s0, u, q["plug"]), ("FIN-QO-SEAL", "rubber")); way = last - Vector(*B); n = 6; at = last - way.normalized() * 12; P_ = Plane(origin=at, z_dir=way)
+    star = P_ * (Cylinder(i / 2 - FIT, n, align=MID) & (Cylinder(r1 + 1.2, n, align=MID) + Box(i + 2, 3, n, align=MID) + Box(3, i + 2, n, align=MID))) - P_ * Pos(0, 0, -1) * Cylinder(r1, n + 2, align=MID)
+    add(2173, "Star that keeps the second hose off the drain and lets water pass", star, ("FIN-QO-SEAL", "rubber"))
 
 
 def model(p):
@@ -124,7 +140,7 @@ def model(p):
     small(add, al, ss)
     v = p["shell"]["wall_skin_inside"]["value"] + .02; q = D["wall_plate"]; (wx, wz, wt), B = q["size"], q["bush"]; cd, ct = B["collar"]; mid = P["_"]["mid"]; at = []
     for n, w, (x, d) in zip((4232, 4231), ("front", "rear"), E):
-        W = [(x + d * u, z) for u, z in P["_"]["wall_bolts"]]; c = sum(i for i, _ in W) / 4; s = box((c - wx / 2, c + wx / 2), (-v - wt, -v), (mid - wz / 2, mid + wz / 2)); at += [Location((i, 0, k)) for i, k in W]
+        W = [(x + d * u, z) for u, z in P["_"]["wall_bolts"]]; c = sum(i for i, _ in W) / 4; s = box((c - wx / 2, c + wx / 2), (-v - wt, -v), q["z"]); at += [Location((i, 0, k)) for i, k in W]
         for i in W: s -= rod(B["d"] + .1, -30, 1, i, "y")
         add(n, f"Plate behind the wall's inner skin, dosing machine, {w} end, provisional", s, al, g="SHL-WLL")
     s = rod(B["d"], -v - B["long"], -v, (0, 0), "y") + rod(cd, -v - wt - ct - .05, -v - wt - .05, (0, 0), "y") - rod(8, -40, 1, (0, 0), "y"); add(4241, "Bush M8 with a collar in a wall plate of the dosing machine, provisional", s, ss, at, g="SHL-WLL")
