@@ -5,8 +5,8 @@ deck: {skins: [1.2, 1.2], core: 65, why: "shell thread, sim/deck-shell/house.yam
 blocks:              # new places or names of blocks that the plan has
   24 V switch of the machine: {boxes: [[3150, 3186, 844.2, 864.2, 1100, 1200]], why: "on the garden's post, 5 closer: it hung in the air"}
   "eye rinse, hose and head": {boxes: [[3104.8, 3149.8, 844.2, 904.2, 1000, 1200]], why: "beside it on the same post"}
-  "outdoor unit, rear": {boxes: [[4919, 5189, 1560, 2280, 340, 835]], why: "reports/gate-3/tray-fit.md: rooms unit, over its warm tray"}
-  "outdoor unit, rear, upper": {boxes: [[4919, 5189, 1560, 2280, 1005, 1500]], why: "same page: garden unit"}
+  "outdoor unit, rear": {boxes: [[4919, 5189, 1500, 2220, 340, 835]], why: "reports/gate-3/tray-fit.md: rooms unit, over its warm tray"}
+  "outdoor unit, rear, upper": {boxes: [[4919, 5189, 1500, 2220, 1005, 1500]], why: "same page: garden unit"}
   "drip tray, lower unit": {boxes: [[4867, 5193, 1560, 2280, 240, 317]], why: "same page: warm tray"}
   "drip tray, upper unit": {boxes: [[4867, 5193, 1560, 2280, 905, 982]], why: "same page: warm tray"}
 gone:                # blocks of the plan that are not drawn

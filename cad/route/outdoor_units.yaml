@@ -2,18 +2,19 @@
 # The two outdoor climate units with their mount, warm trays, drain, refrigerant pipes and drip cap. mm, plan axes. Read by models/outdoor_units.py. PROVISIONAL, design stage.
 # "shell": reports/gate-2/shell-rear-units.md section 6. "trays": reports/gate-3/tray-fit.md and sim/moisture/tray_fit.py; tests/test_outdoor_units_cad.py holds the numbers together. "chosen": ASSUMED, chosen here for the drawing.
 plan: gooseneck-7400
+# 2026-12-29: units, feet, uprights and bolts 60 toward the sun side, inside the road width: shell-open-points.md, section 4f
 blocks:              # last read from floor plan 5; house_changes.yaml moves them to the places drawn here
   "outdoor unit, rear": [4823, 5193, 1560, 2280, 0, 495]
   "outdoor unit, rear, upper": [4823, 5193, 1560, 2280, 645, 1140]
   "drip tray, lower unit": [4823, 5193, 1560, 2280, -30, -5]
   "drip tray, upper unit": [4823, 5193, 1560, 2280, 600, 630]
-unit: {x: [4919, 5189], y: [1560, 2280], z: [[339, 834], [1004, 1499]], kg: 24.8, fan: 210, foot: {high: 30, t: 4, wide: 52, side: 4}}      # trays: x, y, z. 24.8 kg SOURCED (reports/gate-1/climate-units.md, an example type); fan and foot chosen; foot 52 wide, so that the washer of 40 lies in it
+unit: {x: [4919, 5189], y: [1500, 2220], z: [[339, 834], [1004, 1499]], kg: 24.8, fan: 210, foot: {high: 30, t: 4, wide: 52, side: 4}}      # trays: x, y, z. 24.8 kg SOURCED (reports/gate-1/climate-units.md, an example type); fan and foot chosen; foot 52 wide, so that the washer of 40 lies in it
 levels: [240, 905]   # upper faces of the arms, shell
 skin_x: 4813         # rear wall's weather side; the floor's edge angle stands 2.0 proud of it up to z 60, the corner's 1.5
-upright: {x: [4815.2, 4855.2], y: [1671, 2125], z: [35, 905], side: 40, t: 3, cap: 10}      # shell; 0.2 more than its 4,815, as in sim/moisture/meltwater_fit.py
+upright: {x: [4815.2, 4855.2], y: [1655, 2109], z: [35, 905], side: 40, t: 3, cap: 10}      # shell; 0.2 more than its 4,815, as in sim/moisture/meltwater_fit.py
 wall_bolt: {z: [60, 480, 760], hole: 9, d: 8, long: 55, washer: [16, 1.5], head: [13, 5.3], sleeve: [12, 34], pad: [40, 60, 2]}      # shell; washer and head chosen
-arm: {to_x: 5190, stub_y: [2145, 2190], strut: {size: [40, 20, 2], ends: [[4910, -20], [4835, -115]]}}      # shell; strut's ends as x and height against the arm's upper face
-post: {x: [4949, 5159], y: [1671, 2169], d: 20, t: 3, below: 40, above: 90, ring: [25, 3], hole: 20.5, bolt: {d: 8, long: 60, hole: 8.5, below: 30}}      # shell
+arm: {to_x: 5190, stub_y: [1590, 1635], strut: {size: [40, 20, 2], ends: [[4910, -20], [4835, -115]]}}      # shell; strut's ends as x and height against the arm's upper face
+post: {x: [4949, 5159], y: [1611, 2109], d: 20, t: 3, below: 40, above: 90, ring: [25, 3], hole: 20.5, bolt: {d: 8, long: 60, hole: 8.5, below: 30}}      # shell
 joint: {plate: [40, 3], plug: 25, rubber: 9, washer: 3, nut: 4, over: 4.5, split: [2, 16, 2], sleeve: [11, 8.4], hat: [40, 2, 4], pin: {d: 3, down: 20}, stud_down: 24}      # pin through post, plug and stud, stud 24 deep: reports/gate-3/shell-open-points.md section 2. trays, section 5; plate's thickness, plug, sleeve chosen. A stud with a low nut on top in place of the page's bolt: under the housing a bolt has no room to come out, chosen; hat: across, thick, above the collar
 tray:                # trays, section 1
   x: [4867, 5193]
@@ -45,7 +46,7 @@ tee: {at: [4340, 1635], sink: [4456, 1851, 250, 200, 50], z: [87, 133], d: 56, d
 end_board: {hole: 40, at: [1851, 243.9]}      # in the sink cupboard's end board, y and z
 pipes:               # refrigerant, trays section 4: middle of each pair; both ends for the valves led level, chosen
   sizes: {gas: 9.52, liquid: 6.35, wall: 0.8, wrap: 9, apart: 14}      # bends, ways of both pairs and the loop over the upper unit: climate_draft12.yaml
-  valves: {x: [4950, 5180], y: [2280.2, 2345], z: [[400, 570], [1065, 1235]]}
+  valves: {x: [4950, 5180], y: [2220.2, 2285], z: [[400, 570], [1065, 1235]]}
   plug: {plate: 10, t: 1, bush: [1.2, 3]}      # foam in both wall holes round pipes and cables, places: electronics/power/rear_boxes.yaml; bush: its wall and how much longer than the plate is thick, chosen
   clip: {t: 1.2, wide: 20, garden_z: [1720, 1480], coil_y: 1794, rooms_z: [1700, 1400, 1000], rooms_y: [1000, 1400]}      # chosen
 gutter: {y: [680, 1480], x: [4813.1, 4866], back: 16, z: 1962, deep: 14, fall: 0.02, t: 1}      # under the pipes over the rear door, falls to the corner side; back: flange higher on the wall, screwed and sealed; chosen. The door's hole ends at y 1,460

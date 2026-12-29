@@ -30,4 +30,5 @@ hanger:              # plate welded round the axle tube, final shape of the trai
   outline: [[225, 684], [225, 540], [180, 420], [170, 300], [120, 195]]
   tube: {half: 51, corner: 19, z: [230, 382], room: 0.05}
   knee: {bolt: 16, grip_nut: 13, head: 10, across: 24, ear_back: 22}      # outlines, chosen: head and nut thick, over flats, ear beyond the bolt. Everything else: chassis/frame-v1.yaml axles.knees and sim/gooseneck/axle_hanger.yaml, knee
+  fire: {ends: [25, 18], over_ears: [25, 13], sleeve: 70, kg: {jacket: 0.65, cap: 0.2}}      # jackets and caps, sizes in sim/floor-pack/dec-055.yaml, fire_floor_at_the_rear_knees; pairs front, rear: wool beyond the foot toward the rail angle is 18 at the front; over the ears 13 at the rear. kg: a quarter of the page's 2.6 and 0.8
   undrawn: "weld, the hangers' own bolts with their holes, washers of 30, shims under battery tubes"

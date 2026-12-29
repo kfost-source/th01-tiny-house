@@ -9,6 +9,7 @@ from models.ceiling_water import cube, one, slope, straight
 from models.shapes import Group, at_z, box, group, pipe, rod, soft
 D = group("outdoor_units"); A0 = (0, 0, 0); NAMES = ("lower", "upper"); WHO = ("rooms", "garden")
 U, P, T, J = D["upright"], D["post"], D["tray"], D["joint"]
+STUB = 0 if D["arm"]["stub_y"][0] < U["y"][0] else 1      # the upright whose posts stand in stubs beside its arms
 C12 = group("climate_draft12")      # what climate asked after draft 12
 
 
@@ -43,25 +44,25 @@ def mount(g):
     """Two welded uprights with arms and struts, bolts, pads, sleeves, caps, eight posts with their bolts: shell's list, items 1 to 5."""
     (X0, X1), (z0, z1), s, t = U["x"], U["z"], U["side"] / 2, U["t"]; a, b, bo = D["arm"], D["wall_bolt"], P["bolt"]; (h, w, st), (e1, e0) = a["strut"]["size"], a["strut"]["ends"]; levels = D["levels"]
     for i, y in enumerate(U["y"]):
-        m = tube([X0, X1, y - s, y + s, z0, z1], t, "z"); corner = i == 1
+        m = tube([X0, X1, y - s, y + s, z0, z1], t, "z"); stubbed = i == STUB
         for L in levels:
             m = m + tube([X1, a["to_x"], y - s, y + s, L - 2 * s, L], t, "x")
             u, v = Vector(e1[0], y, L + e1[1]), Vector(e0[0], y, L + e0[1]); d = (v - u).normalized(); pl = Plane(origin=u - d * 60, x_dir=(0, 1, 0), z_dir=d); l = (v - u).length + 120
             outer, inner = (extrude(pl * make_face(Polyline((-p, -q), (p, -q), (p, q), (-p, q), close=True)), l) for p, q in ((h / 2, w / 2), (h / 2 - st, w / 2 - st))); m = m + ((outer - inner) & cube([X1, a["to_x"], y - s - 1, y + s + 1, L - 400, L - 2 * s]))
-            if corner:
+            if stubbed:
                 for x in P["x"]: m = m + tube([x - s, x + s, a["stub_y"][0], a["stub_y"][1], L - 2 * s, L], t, "y")
         for z in b["z"]: m -= rod(b["hole"] / 2, 60, (X0 - 5, y, z), "x")
         for x, py in posts():
-            if (py > 2000) != corner: continue
-            for L in levels: m -= rod(P["hole"] / 2, 2 * s + 10, (x, py, L - 2 * s - 5)); m -= rod(bo["hole"] / 2, 60, (x - 30, py, L - bo["below"]), "x") if corner else rod(bo["hole"] / 2, 60, (x, py - 30, L - bo["below"]), "y")
-        g.add(f"HPM-420{i + 1}", f"Upright of the outdoor units with two arms and struts, welded, {('door side', 'corner side, with four stubs')[i]}, provisional", one(m), [A0], "FIN-QO-ALU", "aluminium")
+            if (py == P["y"][1]) != (i == 1): continue
+            for L in levels: m -= rod(P["hole"] / 2, 2 * s + 10, (x, py, L - 2 * s - 5)); m -= rod(bo["hole"] / 2, 60, (x - 30, py, L - bo["below"]), "x") if stubbed else rod(bo["hole"] / 2, 60, (x, py - 30, L - bo["below"]), "y")
+        g.add(f"HPM-420{i + 1}", f"Upright of the outdoor units with two arms and struts, welded, {('door side', 'corner side')[i]}{', with four stubs' if stubbed else ''}, provisional", one(m), [A0], "FIN-QO-ALU", "aluminium")
     W = wall_bolts(); (wd, wt), (hd, hh), (sd, sl) = b["washer"], b["head"], b["sleeve"]; g.add("HPM-4203", "Wall bolt of an upright, M8 x 55, with washer", rod(b["d"] / 2, b["long"], (-b["long"], 0, 0), "x") + rod(wd / 2, wt, (-wt, 0, 0), "x") + hexagon(hd, hh, A0, "x"), [(X1 + wt, y, z) for y, z in W], "FIN-QO-STEEL", "stainless", points={"tip": (-b["long"], 0, 0)})
     c = U["cap"]; g.add("HPM-4204", "Sleeve in an upright round a wall bolt", rod(sd / 2, sl, axis="x") - rod(b["hole"] / 2, sl + 2, (-1, 0, 0), "x"), [(X0 + t, y, z) for y, z in W], "FIN-QO-STEEL", "stainless", points={"end": A0})
     pw, ph, pt = b["pad"]; pad = lambda lo, hi: box(pt, pw, hi - lo, (0, -pw / 2, lo)) - rod(b["hole"] / 2, 9, (-3, 0, 0), "x"); x = D["skin_x"] + .1; y = U["y"][0]; g.add("HPM-4205", "Plastic pad behind an upright at a wall bolt", pad(-ph / 2, ph / 2), [(x, y, z) for z in b["z"][1:]], "FIN-QO-LID", "polyethylene"); g.add("HPM-4206", "Plastic pad behind an upright over the floor's edge angle", pad(.2, ph / 2), [(x, y, b["z"][0])], "FIN-QO-LID", "polyethylene")
-    i = s - t - .1; plug = box(2 * i, 2 * i, c, (-i, -i, 0)); level = levels[0] - s, levels[1] - s; g.add("HPM-4207", "Plastic cap in the end of upright, arm or stub", plug, [(X0 + s, y, z) for y in U["y"] for z in (z0, z1 - c)] + [Location((a["to_x"] - c, y, z), (0, 90, 0)) for y in U["y"] for z in level] + [Location((x, a["stub_y"][1] - c, z), (-90, 0, 0)) for x in P["x"] for z in level], "FIN-QO-BLACK", kg=.011, label="ASSUMED")
+    i = s - t - .1; plug = box(2 * i, 2 * i, c, (-i, -i, 0)); level = levels[0] - s, levels[1] - s; g.add("HPM-4207", "Plastic cap in the end of upright, arm or stub", plug, [(X0 + s, y, z) for y in U["y"] for z in (z0, z1 - c)] + [Location((a["to_x"] - c, y, z), (0, 90, 0)) for y in U["y"] for z in level] + [Location((x, a["stub_y"][0] + c, z), (90, 0, 0)) if STUB == 0 else Location((x, a["stub_y"][1] - c, z), (-90, 0, 0)) for x in P["x"] for z in level], "FIN-QO-BLACK", kg=.011, label="ASSUMED")
     # posts: own zero at the arm's upper face
     r, (rd, rt), (pd, pt) = P["d"] / 2, P["ring"], J["plate"]; top = P["above"]; post = rod(r, P["below"] + top - pt, (0, 0, -P["below"])) - rod(r - P["t"], P["below"] + top - pt - J["plug"] + 1, (0, 0, -P["below"] - 1)) + (rod(rd / 2, rt) - rod(r - 1, rt + 2, (0, 0, -1))) + rod(pd / 2, pt, (0, 0, top - pt)) - rod(bo["d"] / 2 + .05, 60, (0, 0, top - 27)) - rod(J["pin"]["d"] / 2 + .05, 60, (-30, 0, top - J["pin"]["down"]), "x")
-    for n, y, ax, words in ((4211, P["y"][0], "y", "door side"), (4212, P["y"][1], "x", "corner side")):
+    for n, y, ax, words in ((4211, P["y"][0], "yx"[STUB == 0], "door side"), (4212, P["y"][1], "yx"[STUB == 1], "corner side")):
         at = [(x, y, L) for x in P["x"] for L in levels]; lo = tuple(-30 if k == ax else -bo["below"] if k == "z" else 0 for k in "xyz"); g.add(f"HPM-{n}", f"Post under a foot of an outdoor unit, with ring, plate and plug, {words}", post - rod(bo["hole"] / 2, 60, lo, ax), at, "FIN-QO-STEEL", "stainless")
         L_, half = bo["long"], U["side"] / 2; off = lambda v: tuple(v if k == ax else -bo["below"] if k == "z" else 0 for k in "xyz"); s1 = rod(bo["d"] / 2, L_, off(-half - 1.6), ax) + rod(8, 1.5, off(-half - 1.6), ax) + hexagon(13, 5.3, off(-half - 6.9), ax) + rod(8, 1.5, off(half + .1), ax) + hexagon(13, 8, off(half + 1.6), ax); g.add(f"HPM-{n + 2}", f"Bolt M8 x 60 across a post, with nut and washers, {words}", s1, at, "FIN-QO-STEEL", "stainless")
 
