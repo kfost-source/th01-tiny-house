@@ -1,0 +1,13 @@
+Swing left after three cycles at 88 km/h, limit 5%: long bed / short bed / short bed with soft springs
+5100 kg, planned: hitch 1063 kg = 20.8%: 0.2% / 0.2% / 0.6%
+5100 kg, 18% on the hitch: hitch 918 kg = 18.0%: 1.1% / 0.9% / 2.2%; of 1,024 sets of varied inputs pass 97% with normal, 87% with soft springs
+5100 kg, 1250 kg on the hitch: hitch 1250 kg = 24.5%: 0.1% / 0.1% / 0.2%
+5100 kg, 18%, axles 5.59: hitch 918 kg = 18.0%: 0.9% / 1.0% / 2.2%
+5100 kg, 18%, axles 5.63: hitch 918 kg = 18.0%: 1.1% / 0.9% / 2.1%
+5670 kg, planned: hitch 1183 kg = 20.9%: 0.1% / 0.1% / 0.4%; of 1,024 sets of varied inputs pass 100% with normal, 100% with soft springs
+5670 kg, 18% on the hitch: hitch 1021 kg = 18.0%: 0.9% / 0.8% / 1.8%; of 1,024 sets of varied inputs pass 98% with normal, 89% with soft springs
+5670 kg, 1250 kg on the hitch: hitch 1250 kg = 22.0%: 0.1% / 0.1% / 0.3%
+5670 kg, 18%, axles 5.59: hitch 1021 kg = 18.0%: 0.9% / 0.8% / 1.8%
+5670 kg, 18%, axles 5.63: hitch 1021 kg = 18.0%: 0.9% / 0.9% / 1.7%
+WARNING CASE 5951 kg, planned: hitch 1242 kg = 20.9%: 0.1% / 0.1% / 0.4%
+WARNING CASE 5951 kg, 18%: hitch 1071 kg = 18.0%: 0.9% / 0.9% / 2.0%

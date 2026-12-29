@@ -1,0 +1,2722 @@
+{
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|340 m|all brakes work": {
+  "g": 0.0948503228869556,
+  "radius": 340.21366798399964,
+  "rear_before": 0.08743407190308972,
+  "hitch": -0.22134266274309766,
+  "rear": -0.18024328457278216,
+  "angle": 0.9794301225155936,
+  "wheel": 0.7214902496211819,
+  "seconds": 4.84,
+  "metres": 50.36618315599264,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.19205897807819383,
+   0.21645785620228253,
+   0.22134266274309766
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|340 m|one axle failed": {
+  "g": 0.0948503228869556,
+  "radius": 340.21366798399964,
+  "rear_before": 0.08743407190308972,
+  "hitch": -0.31045192513226993,
+  "rear": -0.2616815697015227,
+  "angle": 0.9702815952715085,
+  "wheel": 0.7635610024357538,
+  "seconds": 6.49,
+  "metres": 67.4121249657975,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.31045192513226993,
+   0.30922737894570673,
+   0.2784831178383911
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|340 m|one outer wheel failed": {
+  "g": 0.0948503228869556,
+  "radius": 340.21366798399964,
+  "rear_before": 0.08743407190308972,
+  "hitch": -0.18980906946467258,
+  "rear": -0.1363103622880999,
+  "angle": 0.7214266921668121,
+  "wheel": 0.7353767287731084,
+  "seconds": 5.5600000000000005,
+  "metres": 57.846612494813556,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.12097515326064467,
+   0.11987747755296141,
+   0.18980906946467258
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|340 m|one inner wheel failed": {
+  "g": 0.0948503228869556,
+  "radius": 340.21366798399964,
+  "rear_before": 0.08743407190308972,
+  "hitch": -0.532068364526026,
+  "rear": -0.4311521478504119,
+  "angle": 1.2377645440180582,
+  "wheel": 0.7410412156847597,
+  "seconds": 5.529999999999999,
+  "metres": 57.413569239385495,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.532068364526026,
+   0.4062519034072807,
+   0.30963588987140156
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|340 m|all house brakes failed": {
+  "g": 0.0948503228869556,
+  "radius": 340.21366798399964,
+  "rear_before": 0.08743407190308972,
+  "hitch": -0.6025464334046546,
+  "rear": -0.5421229475973632,
+  "angle": 0.9083509042481838,
+  "wheel": 0.8100842841678955,
+  "seconds": 9.95,
+  "metres": 103.25224740414332,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.6025464334046546,
+   0.43389318919736297,
+   0.34110713823656624
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|340 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.0948503228869556,
+  "radius": 340.21366798399964,
+  "rear_before": 0.08743407190308972,
+  "hitch": -0.3265022837806555,
+  "rear": -0.23922034120579383,
+  "angle": 0.9506220201937445,
+  "wheel": 0.7353937113333299,
+  "seconds": 4.51,
+  "metres": 47.05200783412453,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3265022837806555,
+   0.28891838114645907,
+   0.2514801699379632
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|340 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.0948503228869556,
+  "radius": 340.21366798399964,
+  "rear_before": 0.08743407190308972,
+  "hitch": -0.2167703008702233,
+  "rear": 0.17381189139280195,
+  "angle": 0.934961172634682,
+  "wheel": 0.7396243141289732,
+  "seconds": 3.8599999999999994,
+  "metres": 40.2036216249566,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.2167703008702233,
+   0.21212860418830815,
+   0.20369938345578475
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|180 m|all brakes work": {
+  "g": 0.17479825762298512,
+  "radius": 181.7207921383016,
+  "rear_before": 0.18792387909198283,
+  "hitch": -0.4691087622632608,
+  "rear": -0.37501129116233756,
+  "angle": 1.8257556896273848,
+  "wheel": 0.6049438669920073,
+  "seconds": 4.9,
+  "metres": 51.279049213457945,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.4355010752729527,
+   0.4691087622632608,
+   0.4671907197833889
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|180 m|one axle failed": {
+  "g": 0.17479825762298512,
+  "radius": 181.7207921383016,
+  "rear_before": 0.18792387909198283,
+  "hitch": -0.6954089708221431,
+  "rear": -0.5589115927521391,
+  "angle": 1.8049932782119982,
+  "wheel": 0.6409374641172179,
+  "seconds": 6.52,
+  "metres": 67.90845243464383,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.6954089708221431,
+   0.6611138304849931,
+   0.5840011114810864
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|180 m|one outer wheel failed": {
+  "g": 0.17479825762298512,
+  "radius": 181.7207921383016,
+  "rear_before": 0.18792387909198283,
+  "hitch": -0.46145555475280275,
+  "rear": -0.364953473278689,
+  "angle": 1.5677539394383175,
+  "wheel": 0.6042579591709928,
+  "seconds": 5.640000000000001,
+  "metres": 59.031978276169156,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.2690159523643274,
+   0.39727258658237474,
+   0.46145555475280275
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|180 m|one inner wheel failed": {
+  "g": 0.17479825762298512,
+  "radius": 181.7207921383016,
+  "rear_before": 0.18792387909198283,
+  "hitch": -0.8398380159733563,
+  "rear": -0.6564306716162491,
+  "angle": 2.090523519847151,
+  "wheel": 0.6235980755462472,
+  "seconds": 5.550000000000001,
+  "metres": 57.81983649986005,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.8398380159733563,
+   0.7061055255585416,
+   0.5846976045153554
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|180 m|all house brakes failed": {
+  "g": 0.17479825762298512,
+  "radius": 181.7207921383016,
+  "rear_before": 0.18792387909198283,
+  "hitch": -1.2685581884673809,
+  "rear": -1.1374537701508132,
+  "angle": 1.699067699027635,
+  "wheel": 0.6696887499404194,
+  "seconds": 9.89,
+  "metres": 102.405703360602,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   1.2685581884673809,
+   0.9107702047074042,
+   0.7083703394203837
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|180 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.17479825762298512,
+  "radius": 181.7207921383016,
+  "rear_before": 0.18792387909198283,
+  "hitch": -0.4740163340340189,
+  "rear": -0.34076644493021035,
+  "angle": 1.9078378278694776,
+  "wheel": 0.6168083982691519,
+  "seconds": 4.57,
+  "metres": 47.78655911938819,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.4675758498413245,
+   0.4740163340340189,
+   0.45763194413964925
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|180 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.17479825762298512,
+  "radius": 181.7207921383016,
+  "rear_before": 0.18792387909198283,
+  "hitch": -0.3686932641335261,
+  "rear": 0.49438925479674367,
+  "angle": 1.98635703845485,
+  "wheel": 0.5834741785943001,
+  "seconds": 3.9499999999999993,
+  "metres": 41.4235124009008,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.4930472150321634,
+   0.49362987630840394,
+   0.49438925479674367
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|130 m|all brakes work": {
+  "g": 0.23718643882967436,
+  "radius": 130.9954457177568,
+  "rear_before": 0.30449205630088727,
+  "hitch": -0.7683174997495996,
+  "rear": -0.5937448940807997,
+  "angle": 2.528555075638209,
+  "wheel": 0.5066925772860887,
+  "seconds": 4.970000000000001,
+  "metres": 52.23054753638436,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.758275488418235,
+   0.7683174997495996,
+   0.739478124306828
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|130 m|one axle failed": {
+  "g": 0.23718643882967436,
+  "radius": 130.9954457177568,
+  "rear_before": 0.30449205630088727,
+  "hitch": -1.2209467425751086,
+  "rear": -0.9708609039155363,
+  "angle": 2.4704362656347416,
+  "wheel": 0.5357769664438379,
+  "seconds": 6.58,
+  "metres": 68.81176963663626,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   1.2209467425751086,
+   1.0774494990509709,
+   0.9228932907022909
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|130 m|one outer wheel failed": {
+  "g": 0.23718643882967436,
+  "radius": 130.9954457177568,
+  "rear_before": 0.30449205630088727,
+  "hitch": -0.7542305526843904,
+  "rear": -0.6079491700180029,
+  "angle": 2.280237793717726,
+  "wheel": 0.5097115130822476,
+  "seconds": 5.710000000000001,
+  "metres": 60.04455070180395,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.5585689108644374,
+   0.7157987132224548,
+   0.7542305526843904
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|130 m|one inner wheel failed": {
+  "g": 0.23718643882967436,
+  "radius": 130.9954457177568,
+  "rear_before": 0.30449205630088727,
+  "hitch": -1.2660591573826139,
+  "rear": -0.9854249945313427,
+  "angle": 2.7743735793104354,
+  "wheel": 0.5295010078925738,
+  "seconds": 5.6,
+  "metres": 58.5650174925689,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   1.2660591573826139,
+   1.0686701692761744,
+   0.8920607261659086
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|130 m|all house brakes failed": {
+  "g": 0.23718643882967436,
+  "radius": 130.9954457177568,
+  "rear_before": 0.30449205630088727,
+  "hitch": -2.0640317118976554,
+  "rear": -1.8813673157864912,
+  "angle": 2.3649483898640633,
+  "wheel": 0.5669339941263118,
+  "seconds": 9.89,
+  "metres": 102.65142535357988,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   2.0640317118976554,
+   1.4358790233217746,
+   1.1211227734093825
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|130 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.23718643882967436,
+  "radius": 130.9954457177568,
+  "rear_before": 0.30449205630088727,
+  "hitch": -0.5312526294816564,
+  "rear": 0.4402269754567669,
+  "angle": 2.9316256552920437,
+  "wheel": 0.5336355355636132,
+  "seconds": 4.6,
+  "metres": 48.10903313254839,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.43934309317307907,
+   0.44941588011377576,
+   0.5312526294816564
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|64 km/h|130 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.23718643882967436,
+  "radius": 130.9954457177568,
+  "rear_before": 0.30449205630088727,
+  "hitch": -0.4181834575668404,
+  "rear": 0.8182099867529473,
+  "angle": 3.4521734669731536,
+  "wheel": 0.4958982120885713,
+  "seconds": 4.02,
+  "metres": 42.32481811052897,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.8139605174577298,
+   0.8158536009518684,
+   0.8182099867529473
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|340 m|all brakes work": {
+  "g": 0.0727313955800335,
+  "radius": 339.8052864727119,
+  "rear_before": 0.05517570747286982,
+  "hitch": -0.12912674541513525,
+  "rear": -0.10430168779998894,
+  "angle": 0.9602209893592729,
+  "wheel": 0.7519206218727721,
+  "seconds": 4.1,
+  "metres": 38.06023717930903,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.1069767618234323,
+   0.12101267450833575,
+   0.12912674541513525
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|340 m|one axle failed": {
+  "g": 0.0727313955800335,
+  "radius": 339.8052864727119,
+  "rear_before": 0.05517570747286982,
+  "hitch": -0.17445830861811373,
+  "rear": -0.15251721270465168,
+  "angle": 0.9816939737282042,
+  "wheel": 0.7986311265925935,
+  "seconds": 5.51,
+  "metres": 51.09895562911994,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.16452910166066204,
+   0.17445830861811373,
+   0.16972277465902152
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|340 m|one outer wheel failed": {
+  "g": 0.0727313955800335,
+  "radius": 339.8052864727119,
+  "rear_before": 0.05517570747286982,
+  "hitch": -0.09598585191116626,
+  "rear": 0.07985547198416043,
+  "angle": 0.6726822841679941,
+  "wheel": 0.7733727940624299,
+  "seconds": 4.710000000000001,
+  "metres": 43.71452399715622,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.0798440686531876,
+   0.07984894626537198,
+   0.09598585191116626
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|340 m|one inner wheel failed": {
+  "g": 0.0727313955800335,
+  "radius": 339.8052864727119,
+  "rear_before": 0.05517570747286982,
+  "hitch": -0.3225648948059643,
+  "rear": -0.2533753375080323,
+  "angle": 1.2755736038857866,
+  "wheel": 0.7754967697186229,
+  "seconds": 4.6899999999999995,
+  "metres": 43.49659660239762,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3225648948059643,
+   0.2572720517085827,
+   0.20080124959991963
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|340 m|all house brakes failed": {
+  "g": 0.0727313955800335,
+  "radius": 339.8052864727119,
+  "rear_before": 0.05517570747286982,
+  "hitch": -0.34160327347433395,
+  "rear": -0.2977110015368112,
+  "angle": 0.9424722797191318,
+  "wheel": 0.8491998822205173,
+  "seconds": 8.46,
+  "metres": 78.47824129323607,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.34160327347433395,
+   0.2765295941196655,
+   0.22646254432663682
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|340 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.0727313955800335,
+  "radius": 339.8052864727119,
+  "rear_before": 0.05517570747286982,
+  "hitch": -0.18725946477405842,
+  "rear": -0.1345142130816157,
+  "angle": 0.9584678261810698,
+  "wheel": 0.7707813086051611,
+  "seconds": 3.8200000000000003,
+  "metres": 35.544942014084555,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.18725946477405842,
+   0.17113360437599567,
+   0.15409948486410485
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|340 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.0727313955800335,
+  "radius": 339.8052864727119,
+  "rear_before": 0.05517570747286982,
+  "hitch": -0.13719515164348195,
+  "rear": -0.09411862005475768,
+  "angle": 0.9379046210784673,
+  "wheel": 0.750861723704121,
+  "seconds": 3.2699999999999996,
+  "metres": 30.419189373519984,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.13719515164348195,
+   0.13305003882237543,
+   0.12758479866164407
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|180 m|all brakes work": {
+  "g": 0.1361963261127681,
+  "radius": 180.47832507059837,
+  "rear_before": 0.11786751307877807,
+  "hitch": -0.2646573351680104,
+  "rear": -0.2085496154946327,
+  "angle": 1.7986539663233247,
+  "wheel": 0.6667159759961303,
+  "seconds": 4.140000000000001,
+  "metres": 38.58735411097594,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.2329405870706296,
+   0.25419263807708603,
+   0.2646573351680104
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|180 m|one axle failed": {
+  "g": 0.1361963261127681,
+  "radius": 180.47832507059837,
+  "rear_before": 0.11786751307877807,
+  "hitch": -0.35967268624494864,
+  "rear": -0.3056600445889899,
+  "angle": 1.8456897439680253,
+  "wheel": 0.6985620272373868,
+  "seconds": 5.529999999999999,
+  "metres": 51.34536373294815,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.35137050311490725,
+   0.35967268624494864,
+   0.3436980045546534
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|180 m|one outer wheel failed": {
+  "g": 0.1361963261127681,
+  "radius": 180.47832507059837,
+  "rear_before": 0.11786751307877807,
+  "hitch": -0.24593197260233524,
+  "rear": -0.18308208740094756,
+  "angle": 1.5244196006182484,
+  "wheel": 0.6705080314337593,
+  "seconds": 4.76,
+  "metres": 44.374958286670164,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.16295830596237693,
+   0.18047778607780174,
+   0.24593197260233524
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|180 m|one inner wheel failed": {
+  "g": 0.1361963261127681,
+  "radius": 180.47832507059837,
+  "rear_before": 0.11786751307877807,
+  "hitch": -0.4721525397905282,
+  "rear": -0.3631451662180041,
+  "angle": 2.1401249727577016,
+  "wheel": 0.6791176740466104,
+  "seconds": 4.699999999999999,
+  "metres": 43.709146786972994,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.4721525397905282,
+   0.4123417191222529,
+   0.35404588237645385
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|180 m|all house brakes failed": {
+  "g": 0.1361963261127681,
+  "radius": 180.47832507059837,
+  "rear_before": 0.11786751307877807,
+  "hitch": -0.6917426749884044,
+  "rear": -0.597843876073938,
+  "angle": 1.7718885784469727,
+  "wheel": 0.737191342986052,
+  "seconds": 8.43,
+  "metres": 78.01280746422529,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.6917426749884044,
+   0.5576933512827793,
+   0.45119702908286285
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|180 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.1361963261127681,
+  "radius": 180.47832507059837,
+  "rear_before": 0.11786751307877807,
+  "hitch": -0.3047902507196625,
+  "rear": -0.2101506456424147,
+  "angle": 1.856495013435917,
+  "wheel": 0.6713302527652588,
+  "seconds": 3.869999999999999,
+  "metres": 36.05506110264285,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3047902507196625,
+   0.29443208180020974,
+   0.2786983731858186
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|180 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.1361963261127681,
+  "radius": 180.47832507059837,
+  "rear_before": 0.11786751307877807,
+  "hitch": -0.22498724689455685,
+  "rear": 0.3010333981735016,
+  "angle": 1.4271019800682154,
+  "wheel": 0.6581660169285029,
+  "seconds": 3.3200000000000003,
+  "metres": 30.96907392191694,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3005650642516571,
+   0.300763904988969,
+   0.3010333981735016
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|130 m|all brakes work": {
+  "g": 0.18615027126616918,
+  "radius": 130.7461716403393,
+  "rear_before": 0.1829600442884214,
+  "hitch": -0.394034508649014,
+  "rear": -0.30411135094067276,
+  "angle": 2.4831273263551283,
+  "wheel": 0.5898915600161244,
+  "seconds": 4.18,
+  "metres": 39.05818994809373,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3602151141004981,
+   0.3843688379698449,
+   0.394034508649014
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|130 m|one axle failed": {
+  "g": 0.18615027126616918,
+  "radius": 130.7461716403393,
+  "rear_before": 0.1829600442884214,
+  "hitch": -0.5531323006051707,
+  "rear": -0.45100897919078875,
+  "angle": 2.5423053099596458,
+  "wheel": 0.6235676175424036,
+  "seconds": 5.550000000000001,
+  "metres": 51.63581221298215,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.5531323006051707,
+   0.5457213641553835,
+   0.5113195597876938
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|130 m|one outer wheel failed": {
+  "g": 0.18615027126616918,
+  "radius": 130.7461716403393,
+  "rear_before": 0.1829600442884214,
+  "hitch": -0.38912230730676356,
+  "rear": -0.2957706271567986,
+  "angle": 2.218033695095453,
+  "wheel": 0.5896190674349887,
+  "seconds": 4.8100000000000005,
+  "metres": 44.96430548510354,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.26395289918576736,
+   0.32455609577499445,
+   0.38912230730676356
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|130 m|one inner wheel failed": {
+  "g": 0.18615027126616918,
+  "radius": 130.7461716403393,
+  "rear_before": 0.1829600442884214,
+  "hitch": -0.6391051516389155,
+  "rear": -0.4847053820092526,
+  "angle": 2.8353465292550895,
+  "wheel": 0.608139660833653,
+  "seconds": 4.720000000000001,
+  "metres": 43.986309732273014,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.6391051516389155,
+   0.5728185755495758,
+   0.5032370154007708
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|130 m|all house brakes failed": {
+  "g": 0.18615027126616918,
+  "radius": 130.7461716403393,
+  "rear_before": 0.1829600442884214,
+  "hitch": -1.045643457187225,
+  "rear": -0.9060846050859936,
+  "angle": 2.4413709020330274,
+  "wheel": 0.6503037794869889,
+  "seconds": 8.4,
+  "metres": 77.71431087422444,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   1.045643457187225,
+   0.8259972904474466,
+   0.6608066733813018
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|130 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.18615027126616918,
+  "radius": 130.7461716403393,
+  "rear_before": 0.1829600442884214,
+  "hitch": -0.3500463626976682,
+  "rear": -0.23754929574971584,
+  "angle": 2.6586186596141093,
+  "wheel": 0.6021502694494527,
+  "seconds": 3.8900000000000006,
+  "metres": 36.36871032713137,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3223865985559371,
+   0.34164127799516564,
+   0.3500463626976682
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|56 km/h|130 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.18615027126616918,
+  "radius": 130.7461716403393,
+  "rear_before": 0.1829600442884214,
+  "hitch": -0.2883538815305542,
+  "rear": 0.4728945300557257,
+  "angle": 1.8844848098867804,
+  "wheel": 0.5682006110019598,
+  "seconds": 3.369999999999999,
+  "metres": 31.581547542751583,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.47190447502597976,
+   0.47232546953733845,
+   0.4728945300557257
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|340 m|all brakes work": {
+  "g": 0.053402177480309086,
+  "radius": 339.80012561767427,
+  "rear_before": 0.02799259901047435,
+  "hitch": -0.06978380243884885,
+  "rear": -0.06242643541520465,
+  "angle": 0.9295338353681095,
+  "wheel": 0.7800203000321849,
+  "seconds": 3.369999999999999,
+  "metres": 27.504849385156007,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.058947132953392156,
+   0.06483534266834567,
+   0.06978380243884885
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|340 m|one axle failed": {
+  "g": 0.053402177480309086,
+  "radius": 339.80012561767427,
+  "rear_before": 0.02799259901047435,
+  "hitch": -0.09272253119780771,
+  "rear": -0.08737537566133824,
+  "angle": 0.9702140019348684,
+  "wheel": 0.8302999490879747,
+  "seconds": 4.539999999999999,
+  "metres": 37.03606229621853,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.08468354063904826,
+   0.09074779410758538,
+   0.09272253119780771
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|340 m|one outer wheel failed": {
+  "g": 0.053402177480309086,
+  "radius": 339.80012561767427,
+  "rear_before": 0.02799259901047435,
+  "hitch": -0.044222974486274325,
+  "rear": 0.047951607524453266,
+  "angle": 0.720843851028029,
+  "wheel": 0.8032199899624958,
+  "seconds": 3.869999999999999,
+  "metres": 31.58955938176747,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.04795050159805214,
+   0.04795096901841589,
+   0.047951607524453266
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|340 m|one inner wheel failed": {
+  "g": 0.053402177480309086,
+  "radius": 339.80012561767427,
+  "rear_before": 0.02799259901047435,
+  "hitch": -0.17482506512067175,
+  "rear": -0.13823752745469164,
+  "angle": 1.3031885002483836,
+  "wheel": 0.8067014209014248,
+  "seconds": 3.8599999999999994,
+  "metres": 31.513134723301732,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.17482506512067175,
+   0.1453987109805439,
+   0.11670322812017275
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|340 m|all house brakes failed": {
+  "g": 0.053402177480309086,
+  "radius": 339.80012561767427,
+  "rear_before": 0.02799259901047435,
+  "hitch": -0.1737260367256681,
+  "rear": -0.1533719164687568,
+  "angle": 0.969816432303913,
+  "wheel": 0.8834419800371247,
+  "seconds": 6.970000000000001,
+  "metres": 56.89240704572674,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.1737260367256681,
+   0.1545272370415205,
+   0.13776458953572046
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|340 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.053402177480309086,
+  "radius": 339.80012561767427,
+  "rear_before": 0.02799259901047435,
+  "hitch": -0.09575029544367908,
+  "rear": -0.07180673344095112,
+  "angle": 0.9555527779675683,
+  "wheel": 0.8023215084121951,
+  "seconds": 3.1400000000000006,
+  "metres": 25.662797048561465,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.09575029544367908,
+   0.0904623926661543,
+   0.08443389566878068
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|340 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.053402177480309086,
+  "radius": 339.80012561767427,
+  "rear_before": 0.02799259901047435,
+  "hitch": -0.07381259936329343,
+  "rear": -0.054393099816707036,
+  "angle": 0.9191588009603903,
+  "wheel": 0.7702174238018352,
+  "seconds": 2.6899999999999995,
+  "metres": 21.981382555158387,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.07381259936329343,
+   0.07233225023531986,
+   0.0704063282191214
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|180 m|all brakes work": {
+  "g": 0.10069904028832678,
+  "radius": 180.0020309349631,
+  "rear_before": 0.060064790223606224,
+  "hitch": -0.13991666143488146,
+  "rear": -0.12016463256333054,
+  "angle": 1.7454459693063857,
+  "wheel": 0.7131494980785253,
+  "seconds": 3.3900000000000006,
+  "metres": 27.744510763324666,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.1230421900808949,
+   0.1323659098372616,
+   0.13991666143488146
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|180 m|one axle failed": {
+  "g": 0.10069904028832678,
+  "radius": 180.0020309349631,
+  "rear_before": 0.060064790223606224,
+  "hitch": -0.18328161415794852,
+  "rear": -0.16949639770584213,
+  "angle": 1.8317121531388911,
+  "wheel": 0.7538313640747673,
+  "seconds": 4.539999999999999,
+  "metres": 37.08171778229109,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.172070138355366,
+   0.18126731773850224,
+   0.18328161415794852
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|180 m|one outer wheel failed": {
+  "g": 0.10069904028832678,
+  "radius": 180.0020309349631,
+  "rear_before": 0.060064790223606224,
+  "hitch": -0.12114352336061529,
+  "rear": -0.09707416391125889,
+  "angle": 1.4425451525210244,
+  "wheel": 0.7323890422978678,
+  "seconds": 3.8900000000000006,
+  "metres": 31.864929176363365,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.08790634876899617,
+   0.08790856001334646,
+   0.12114352336061529
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|180 m|one inner wheel failed": {
+  "g": 0.10069904028832678,
+  "radius": 180.0020309349631,
+  "rear_before": 0.060064790223606224,
+  "hitch": -0.2471351413471723,
+  "rear": -0.19911342031096524,
+  "angle": 2.1537497299509076,
+  "wheel": 0.7327090780327488,
+  "seconds": 3.8599999999999994,
+  "metres": 31.577823713520154,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.2471351413471723,
+   0.22225553664520703,
+   0.1956187768863913
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|180 m|all house brakes failed": {
+  "g": 0.10069904028832678,
+  "radius": 180.0020309349631,
+  "rear_before": 0.060064790223606224,
+  "hitch": -0.343655659882387,
+  "rear": -0.299601192795933,
+  "angle": 1.8325892139800055,
+  "wheel": 0.8002535232306207,
+  "seconds": 6.949999999999999,
+  "metres": 56.69823225806654,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.343655659882387,
+   0.30513794203150724,
+   0.26840415126045514
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|180 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.10069904028832678,
+  "radius": 180.0020309349631,
+  "rear_before": 0.060064790223606224,
+  "hitch": -0.168167402034328,
+  "rear": -0.12411861142263092,
+  "angle": 1.8181049011867898,
+  "wheel": 0.7262853396717686,
+  "seconds": 3.17,
+  "metres": 25.954404826834725,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.168167402034328,
+   0.16206571536906722,
+   0.15453537027372022
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|180 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.10069904028832678,
+  "radius": 180.0020309349631,
+  "rear_before": 0.060064790223606224,
+  "hitch": -0.1255843061625228,
+  "rear": 0.1367844675698393,
+  "angle": 1.47119988910395,
+  "wheel": 0.7369070100568395,
+  "seconds": 2.710000000000001,
+  "metres": 22.162930087529382,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.13656144839617923,
+   0.13665707998146104,
+   0.1367844675698393
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|130 m|all brakes work": {
+  "g": 0.13893179515144125,
+  "radius": 130.14006453509504,
+  "rear_before": 0.09294675964994781,
+  "hitch": -0.2026158000208227,
+  "rear": -0.16791126826970526,
+  "angle": 2.4078272595823997,
+  "wheel": 0.6632037289532877,
+  "seconds": 3.41,
+  "metres": 27.981406614506916,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.1813143807104609,
+   0.1932294061639368,
+   0.2026158000208227
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|130 m|one axle failed": {
+  "g": 0.13893179515144125,
+  "radius": 130.14006453509504,
+  "rear_before": 0.09294675964994781,
+  "hitch": -0.26541889403011965,
+  "rear": -0.24123408164174975,
+  "angle": 2.534144518099878,
+  "wheel": 0.6939711316272661,
+  "seconds": 4.550000000000001,
+  "metres": 37.200057769438864,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.25555763487491845,
+   0.26523230819847754,
+   0.26541889403011965
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|130 m|one outer wheel failed": {
+  "g": 0.13893179515144125,
+  "radius": 130.14006453509504,
+  "rear_before": 0.09294675964994781,
+  "hitch": -0.19069067503508563,
+  "rear": -0.15316657837016123,
+  "angle": 2.1090776411627745,
+  "wheel": 0.6709396676166932,
+  "seconds": 3.92,
+  "metres": 32.18266278583164,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.13307394423156893,
+   0.14832549129275208,
+   0.19069067503508563
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|130 m|one inner wheel failed": {
+  "g": 0.13893179515144125,
+  "radius": 130.14006453509504,
+  "rear_before": 0.09294675964994781,
+  "hitch": -0.31483467038728463,
+  "rear": -0.25194871525224016,
+  "angle": 2.846066520473015,
+  "wheel": 0.6757355728353711,
+  "seconds": 3.869999999999999,
+  "metres": 31.648075895941925,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.31483467038728463,
+   0.29168930324857456,
+   0.26593592316964987
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|130 m|all house brakes failed": {
+  "g": 0.13893179515144125,
+  "radius": 130.14006453509504,
+  "rear_before": 0.09294675964994781,
+  "hitch": -0.4971601130844192,
+  "rear": -0.42875968988693103,
+  "angle": 2.537658127693268,
+  "wheel": 0.7329138797031154,
+  "seconds": 6.93,
+  "metres": 56.46033347720965,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.4971601130844192,
+   0.44016015995214275,
+   0.3824613328764883
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|130 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.13893179515144125,
+  "radius": 130.14006453509504,
+  "rear_before": 0.09294675964994781,
+  "hitch": -0.20891960765914064,
+  "rear": -0.15599278911858505,
+  "angle": 2.5371627082147223,
+  "wheel": 0.667512436375725,
+  "seconds": 3.1899999999999995,
+  "metres": 26.158432440154193,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.20891960765914064,
+   0.20673363478707074,
+   0.20268810010438187
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.4|48 km/h|130 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.13893179515144125,
+  "radius": 130.14006453509504,
+  "rear_before": 0.09294675964994781,
+  "hitch": -0.16901066666346765,
+  "rear": 0.25473011760496433,
+  "angle": 1.8276607624468084,
+  "wheel": 0.6528295657618545,
+  "seconds": 2.74,
+  "metres": 22.474599934002782,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.2544575146094701,
+   0.25457460203483606,
+   0.25473011760496433
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|340 m|all brakes work": {
+  "g": 0.09468298416272104,
+  "radius": 340.39825531087143,
+  "rear_before": 0.08895264020526383,
+  "hitch": -0.25405697259759563,
+  "rear": -0.20013332972013131,
+  "angle": 0.9775352542599799,
+  "wheel": 0.7315970974252823,
+  "seconds": 4.960000000000001,
+  "metres": 51.73048769330481,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.25228321858162417,
+   0.25405697259759563,
+   0.24154157345884641
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|340 m|one axle failed": {
+  "g": 0.09468298416272104,
+  "radius": 340.39825531087143,
+  "rear_before": 0.08895264020526383,
+  "hitch": -0.3578212504472731,
+  "rear": -0.285623511194558,
+  "angle": 0.9564249187518333,
+  "wheel": 0.7686058364790712,
+  "seconds": 6.57,
+  "metres": 68.43803982729905,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3578212504472731,
+   0.3326458761875415,
+   0.28927949932460706
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|340 m|one outer wheel failed": {
+  "g": 0.09468298416272104,
+  "radius": 340.39825531087143,
+  "rear_before": 0.08895264020526383,
+  "hitch": -0.20832938473682816,
+  "rear": -0.15602196775120092,
+  "angle": 0.7346519050238887,
+  "wheel": 0.7452670026937371,
+  "seconds": 5.710000000000001,
+  "metres": 59.60669854005023,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.1213879176727346,
+   0.14594334406098142,
+   0.20832938473682816
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|340 m|one inner wheel failed": {
+  "g": 0.09468298416272104,
+  "radius": 340.39825531087143,
+  "rear_before": 0.08895264020526383,
+  "hitch": -0.5910334932867727,
+  "rear": -0.4806788810001308,
+  "angle": 1.202196312445881,
+  "wheel": 0.7471998801066522,
+  "seconds": 5.6,
+  "metres": 58.23291187527288,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.5910334932867727,
+   0.43698797102382514,
+   0.3239337467208543
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|340 m|all house brakes failed": {
+  "g": 0.09468298416272104,
+  "radius": 340.39825531087143,
+  "rear_before": 0.08895264020526383,
+  "hitch": -0.6100687395846194,
+  "rear": -0.5468352160345944,
+  "angle": 0.907162457271591,
+  "wheel": 0.8104586197641215,
+  "seconds": 9.95,
+  "metres": 103.24842262560604,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.6100687395846194,
+   0.4407701269218478,
+   0.3453929788582286
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|340 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.09468298416272104,
+  "radius": 340.39825531087143,
+  "rear_before": 0.08895264020526383,
+  "hitch": -0.3491785326556851,
+  "rear": -0.2619236202914976,
+  "angle": 0.9432521811141783,
+  "wheel": 0.741901050792682,
+  "seconds": 4.949999999999999,
+  "metres": 51.60828448008961,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3491785326556851,
+   0.3082778143579503,
+   0.26704124161818754
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|340 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.09468298416272104,
+  "radius": 340.39825531087143,
+  "rear_before": 0.08895264020526383,
+  "hitch": -0.26456739364289206,
+  "rear": 0.2647930075560794,
+  "angle": 1.1148929056385632,
+  "wheel": 0.7268852106954135,
+  "seconds": 4.24,
+  "metres": 44.315436853908786,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.26456739364289206,
+   0.26457886753155435,
+   0.2647930075560794
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|180 m|all brakes work": {
+  "g": 0.17357544588435472,
+  "radius": 181.8465057730192,
+  "rear_before": 0.1950631777455385,
+  "hitch": -0.5601419201088333,
+  "rear": -0.42104343221109275,
+  "angle": 1.8266542106352823,
+  "wheel": 0.6148137648703457,
+  "seconds": 5.050000000000001,
+  "metres": 52.95522018988112,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.5601419201088333,
+   0.5466644576986823,
+   0.5113276579128012
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|180 m|one axle failed": {
+  "g": 0.17357544588435472,
+  "radius": 181.8465057730192,
+  "rear_before": 0.1950631777455385,
+  "hitch": -0.8534253865772143,
+  "rear": -0.689702637311342,
+  "angle": 1.7635616116688269,
+  "wheel": 0.6483107710348308,
+  "seconds": 6.66,
+  "metres": 69.65503773934414,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.8534253865772143,
+   0.7343236554297619,
+   0.6194580556067706
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|180 m|one outer wheel failed": {
+  "g": 0.17357544588435472,
+  "radius": 181.8465057730192,
+  "rear_before": 0.1950631777455385,
+  "hitch": -0.49532298330248636,
+  "rear": -0.39679054380309253,
+  "angle": 1.59626985410391,
+  "wheel": 0.6165110646989601,
+  "seconds": 5.8100000000000005,
+  "metres": 60.987583749401814,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.30462373946195953,
+   0.44790140911237586,
+   0.49532298330248636
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|180 m|one inner wheel failed": {
+  "g": 0.17357544588435472,
+  "radius": 181.8465057730192,
+  "rear_before": 0.1950631777455385,
+  "hitch": -1.0337988685936068,
+  "rear": -0.8306284364163332,
+  "angle": 2.0148214541337066,
+  "wheel": 0.6382713896270292,
+  "seconds": 5.67,
+  "metres": 59.297043996329315,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   1.0337988685936068,
+   0.8055536740453135,
+   0.6309648079034389
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|180 m|all house brakes failed": {
+  "g": 0.17357544588435472,
+  "radius": 181.8465057730192,
+  "rear_before": 0.1950631777455385,
+  "hitch": -1.3589352414187772,
+  "rear": -1.2443916221955647,
+  "angle": 1.6995564722598617,
+  "wheel": 0.6739154469624622,
+  "seconds": 9.98,
+  "metres": 103.74717596865702,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   1.3589352414187772,
+   0.9405226674612379,
+   0.7354559914659831
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|180 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.17357544588435472,
+  "radius": 181.8465057730192,
+  "rear_before": 0.1950631777455385,
+  "hitch": -0.48580056111214276,
+  "rear": -0.36102674657297484,
+  "angle": 1.930740861205789,
+  "wheel": 0.6285154987212285,
+  "seconds": 5.0,
+  "metres": 52.28982990573533,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.44577012129954596,
+   0.48580056111214276,
+   0.4845803426111388
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|180 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.17357544588435472,
+  "radius": 181.8465057730192,
+  "rear_before": 0.1950631777455385,
+  "hitch": -0.3974184073709921,
+  "rear": 0.742207454615226,
+  "angle": 3.834425611903169,
+  "wheel": 0.6020870941893521,
+  "seconds": 4.34,
+  "metres": 45.619643433371216,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.7367100250938847,
+   0.7391466238236717,
+   0.742207454615226
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|130 m|all brakes work": {
+  "g": 0.23996443075683302,
+  "radius": 129.1293993581734,
+  "rear_before": 0.3474221723519122,
+  "hitch": -0.8986918801442414,
+  "rear": 0.6650126740253199,
+  "angle": 2.552056214837576,
+  "wheel": 0.5268113380160586,
+  "seconds": 5.119999999999999,
+  "metres": 53.91701703359402,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.8986918801442414,
+   0.8749612740109853,
+   0.8156787064934008
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|130 m|one axle failed": {
+  "g": 0.23996443075683302,
+  "radius": 129.1293993581734,
+  "rear_before": 0.3474221723519122,
+  "hitch": -1.4891278603727045,
+  "rear": -1.197640753268871,
+  "angle": 2.4405190735170503,
+  "wheel": 0.5488614529637044,
+  "seconds": 6.75,
+  "metres": 70.94152209602214,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   1.4891278603727045,
+   1.2372004947075936,
+   1.0155482961458233
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|130 m|one outer wheel failed": {
+  "g": 0.23996443075683302,
+  "radius": 129.1293993581734,
+  "rear_before": 0.3474221723519122,
+  "hitch": -0.8305609288366895,
+  "rear": -0.6751051520041074,
+  "angle": 2.4325567466843,
+  "wheel": 0.530577061410392,
+  "seconds": 5.91,
+  "metres": 62.3001080328632,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.6723128051732488,
+   0.8158164826487564,
+   0.8305609288366895
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|130 m|one inner wheel failed": {
+  "g": 0.23996443075683302,
+  "radius": 129.1293993581734,
+  "rear_before": 0.3474221723519122,
+  "hitch": -1.477664211579068,
+  "rear": -1.1430596133568827,
+  "angle": 2.7593842227059127,
+  "wheel": 0.5393043657706538,
+  "seconds": 5.73,
+  "metres": 60.15418661660751,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   1.477664211579068,
+   1.2107017878348216,
+   0.9814084493524433
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|130 m|all house brakes failed": {
+  "g": 0.23996443075683302,
+  "radius": 129.1293993581734,
+  "rear_before": 0.3474221723519122,
+  "hitch": -2.355654257241156,
+  "rear": -2.168398123975109,
+  "angle": 2.410545498793307,
+  "wheel": 0.5694828523265004,
+  "seconds": 10.030000000000001,
+  "metres": 104.57068435240092,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   2.355654257241156,
+   1.5677029717893731,
+   1.2022485034742374
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|130 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.23996443075683302,
+  "radius": 129.1293993581734,
+  "rear_before": 0.3474221723519122,
+  "hitch": -0.4464561562183178,
+  "rear": 0.7515952558443928,
+  "angle": 3.144175491873306,
+  "wheel": 0.5745586840313283,
+  "seconds": 5.01,
+  "metres": 52.22072933387477,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.7405223784935231,
+   0.7456851128055177,
+   0.7515952558443928
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|64 km/h|130 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.23996443075683302,
+  "radius": 129.1293993581734,
+  "rear_before": 0.3474221723519122,
+  "hitch": -0.3223160241226992,
+  "rear": 2.0820552825971674,
+  "angle": 13.442742828936867,
+  "wheel": 0.5368206680352242,
+  "seconds": 4.380000000000001,
+  "metres": 45.716056570323985,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   2.017725536065541,
+   2.049376384142647,
+   2.0820552825971674
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|340 m|all brakes work": {
+  "g": 0.07269712293844091,
+  "radius": 339.82310682846213,
+  "rear_before": 0.05610516671987398,
+  "hitch": -0.14573093452406738,
+  "rear": -0.11698901994913058,
+  "angle": 0.9693931787817948,
+  "wheel": 0.7607603262557918,
+  "seconds": 4.199999999999999,
+  "metres": 39.0650762285427,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.14321363377297303,
+   0.14573093452406738,
+   0.1436441691669188
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|340 m|one axle failed": {
+  "g": 0.07269712293844091,
+  "radius": 339.82310682846213,
+  "rear_before": 0.05610516671987398,
+  "hitch": -0.19319681563302993,
+  "rear": -0.16061697482228965,
+  "angle": 0.9748550242343625,
+  "wheel": 0.8028881313661027,
+  "seconds": 5.57,
+  "metres": 51.78024921574281,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.19319681563302993,
+   0.19044920969298573,
+   0.17744398553884366
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|340 m|one outer wheel failed": {
+  "g": 0.07269712293844091,
+  "radius": 339.82310682846213,
+  "rear_before": 0.05610516671987398,
+  "hitch": -0.10870236031365721,
+  "rear": 0.07892401501715085,
+  "angle": 0.6963585688907358,
+  "wheel": 0.7834712733619121,
+  "seconds": 4.83,
+  "metres": 44.97122830422913,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.07891120016580544,
+   0.0789165391545339,
+   0.10870236031365721
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|340 m|one inner wheel failed": {
+  "g": 0.07269712293844091,
+  "radius": 339.82310682846213,
+  "rear_before": 0.05610516671987398,
+  "hitch": -0.3584842007389284,
+  "rear": -0.2798939325321612,
+  "angle": 1.2504803244440392,
+  "wheel": 0.7804172819282591,
+  "seconds": 4.75,
+  "metres": 44.08065311577258,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3584842007389284,
+   0.27877164985000036,
+   0.21183606867487015
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|340 m|all house brakes failed": {
+  "g": 0.07269712293844091,
+  "radius": 339.82310682846213,
+  "rear_before": 0.05610516671987398,
+  "hitch": -0.34318642200179283,
+  "rear": -0.2978559289951477,
+  "angle": 0.9425705569841224,
+  "wheel": 0.8493081106783855,
+  "seconds": 8.46,
+  "metres": 78.47698354232489,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.34318642200179283,
+   0.2789728427495106,
+   0.22798280751237598
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|340 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.07269712293844091,
+  "radius": 339.82310682846213,
+  "rear_before": 0.05610516671987398,
+  "hitch": -0.202891182348651,
+  "rear": -0.15045819612635114,
+  "angle": 0.9529036692130024,
+  "wheel": 0.7760086523193899,
+  "seconds": 4.1899999999999995,
+  "metres": 38.99085092977417,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.202891182348651,
+   0.18431329874579205,
+   0.16497574245090618
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|340 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.07269712293844091,
+  "radius": 339.82310682846213,
+  "rear_before": 0.05610516671987398,
+  "hitch": -0.15583387767037493,
+  "rear": 0.16506208951676626,
+  "angle": 0.7458665199034584,
+  "wheel": 0.7666694620223268,
+  "seconds": 3.58,
+  "metres": 33.33257498868377,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.164923290577633,
+   0.16498333401312948,
+   0.16506208951676626
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|180 m|all brakes work": {
+  "g": 0.13576663833331706,
+  "radius": 180.6094530435192,
+  "rear_before": 0.12179167348941178,
+  "hitch": -0.2886411202572674,
+  "rear": -0.22676111055213255,
+  "angle": 1.8249454544768817,
+  "wheel": 0.6807346840005222,
+  "seconds": 4.25,
+  "metres": 39.676690654174514,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.28205669674557043,
+   0.2886411202572674,
+   0.2861656931432037
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|180 m|one axle failed": {
+  "g": 0.13576663833331706,
+  "radius": 180.6094530435192,
+  "rear_before": 0.12179167348941178,
+  "hitch": -0.41178150543677816,
+  "rear": -0.32911327440328364,
+  "angle": 1.832601639687291,
+  "wheel": 0.7056245441761203,
+  "seconds": 5.619999999999999,
+  "metres": 52.32471525705152,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.41178150543677816,
+   0.3941737902357829,
+   0.36180023153721663
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|180 m|one outer wheel failed": {
+  "g": 0.13576663833331706,
+  "radius": 180.6094530435192,
+  "rear_before": 0.12179167348941178,
+  "hitch": -0.2642895548348747,
+  "rear": -0.19863793422530307,
+  "angle": 1.5609143197569624,
+  "wheel": 0.6796097476723418,
+  "seconds": 4.9,
+  "metres": 45.768606387185066,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.17404283294314382,
+   0.20753809306714288,
+   0.2642895548348747
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|180 m|one inner wheel failed": {
+  "g": 0.13576663833331706,
+  "radius": 180.6094530435192,
+  "rear_before": 0.12179167348941178,
+  "hitch": -0.5587843324409505,
+  "rear": -0.43097209428103156,
+  "angle": 2.10372288866491,
+  "wheel": 0.68858357002531,
+  "seconds": 4.779999999999999,
+  "metres": 44.53314050814319,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.5587843324409505,
+   0.4644467089194677,
+   0.3807415641250884
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|180 m|all house brakes failed": {
+  "g": 0.13576663833331706,
+  "radius": 180.6094530435192,
+  "rear_before": 0.12179167348941178,
+  "hitch": -0.7214335564612497,
+  "rear": -0.6287321309919776,
+  "angle": 1.7674641736257444,
+  "wheel": 0.738844145286054,
+  "seconds": 8.45,
+  "metres": 78.35604794019517,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.7214335564612497,
+   0.5691104657273058,
+   0.4580324305374006
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|180 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.13576663833331706,
+  "radius": 180.6094530435192,
+  "rear_before": 0.12179167348941178,
+  "hitch": -0.3136705588132713,
+  "rear": -0.22840913403831564,
+  "angle": 1.8586191726825767,
+  "wheel": 0.6824620805377325,
+  "seconds": 4.24,
+  "metres": 39.49046935811825,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3136705588132713,
+   0.30969147929215524,
+   0.2970312161102129
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|180 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.13576663833331706,
+  "radius": 180.6094530435192,
+  "rear_before": 0.12179167348941178,
+  "hitch": -0.2577258410001093,
+  "rear": 0.39406461872076193,
+  "angle": 1.372518226381248,
+  "wheel": 0.6589640472695893,
+  "seconds": 3.66,
+  "metres": 34.22967915479255,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.39324456139669905,
+   0.3936015371727706,
+   0.39406461872076193
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|130 m|all brakes work": {
+  "g": 0.18530994329222916,
+  "radius": 130.6421812131028,
+  "rear_before": 0.1934484287851035,
+  "hitch": -0.45341760252776453,
+  "rear": -0.342056563009578,
+  "angle": 2.497688544899704,
+  "wheel": 0.5993471629133227,
+  "seconds": 4.3100000000000005,
+  "metres": 40.371371684833626,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.45341760252776453,
+   0.45066001322763327,
+   0.4368852534211385
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|130 m|one axle failed": {
+  "g": 0.18530994329222916,
+  "radius": 130.6421812131028,
+  "rear_before": 0.1934484287851035,
+  "hitch": -0.6931674355383279,
+  "rear": -0.5465159485501943,
+  "angle": 2.505231423814961,
+  "wheel": 0.6327796232997542,
+  "seconds": 5.67,
+  "metres": 53.03968134009882,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.6931674355383279,
+   0.6263837920858748,
+   0.5540596090899328
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|130 m|one outer wheel failed": {
+  "g": 0.18530994329222916,
+  "radius": 130.6421812131028,
+  "rear_before": 0.1934484287851035,
+  "hitch": -0.4195384510723841,
+  "rear": -0.3224300783420233,
+  "angle": 2.265693418165352,
+  "wheel": 0.6017324457088651,
+  "seconds": 4.960000000000001,
+  "metres": 46.519391259701635,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.30619732853878645,
+   0.3669159365912833,
+   0.4195384510723841
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|130 m|one inner wheel failed": {
+  "g": 0.18530994329222916,
+  "radius": 130.6421812131028,
+  "rear_before": 0.1934484287851035,
+  "hitch": -0.7840780370351013,
+  "rear": -0.5962937338406675,
+  "angle": 2.7850674416234296,
+  "wheel": 0.6233591162860195,
+  "seconds": 4.83,
+  "metres": 45.12189873568886,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.7840780370351013,
+   0.6635595965233847,
+   0.5542277759364254
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|130 m|all house brakes failed": {
+  "g": 0.18530994329222916,
+  "radius": 130.6421812131028,
+  "rear_before": 0.1934484287851035,
+  "hitch": -1.178705851495664,
+  "rear": -1.0450920340115317,
+  "angle": 2.4103595022053197,
+  "wheel": 0.6539890949235305,
+  "seconds": 8.49,
+  "metres": 78.88756976474303,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   1.178705851495664,
+   0.87517804208494,
+   0.6882396879896078
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|130 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.18530994329222916,
+  "radius": 130.6421812131028,
+  "rear_before": 0.1934484287851035,
+  "hitch": -0.35774999829789067,
+  "rear": 0.2714322988392439,
+  "angle": 2.7020004402574727,
+  "wheel": 0.6162568005066034,
+  "seconds": 4.26,
+  "metres": 39.728304244226734,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.27779294131127585,
+   0.3271068802057471,
+   0.35774999829789067
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|56 km/h|130 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.18530994329222916,
+  "radius": 130.6421812131028,
+  "rear_before": 0.1934484287851035,
+  "hitch": -0.305023817296302,
+  "rear": 0.742156872671984,
+  "angle": 3.3563079016234667,
+  "wheel": 0.5864647581352478,
+  "seconds": 3.710000000000001,
+  "metres": 34.7787501559119,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.7375469467915252,
+   0.7395806005804388,
+   0.742156872671984
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|340 m|all brakes work": {
+  "g": 0.05340287355145952,
+  "radius": 339.77147969517597,
+  "rear_before": 0.028497953888631855,
+  "hitch": -0.07844294725589407,
+  "rear": -0.06853691993688926,
+  "angle": 0.9484388824696842,
+  "wheel": 0.7876049136385207,
+  "seconds": 3.4499999999999993,
+  "metres": 28.195810500454137,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.0770871813371059,
+   0.07825641708035391,
+   0.07844294725589407
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|340 m|one axle failed": {
+  "g": 0.05340287355145952,
+  "radius": 339.77147969517597,
+  "rear_before": 0.028497953888631855,
+  "hitch": -0.09947783993521853,
+  "rear": -0.09162768767856733,
+  "angle": 0.9704736489703532,
+  "wheel": 0.8337007260806794,
+  "seconds": 4.58,
+  "metres": 37.42706939160381,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.09828177822976158,
+   0.09947783993521853,
+   0.0974988242787731
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|340 m|one outer wheel failed": {
+  "g": 0.05340287355145952,
+  "radius": 339.77147969517597,
+  "rear_before": 0.028497953888631855,
+  "hitch": -0.05142044141575752,
+  "rear": 0.04585773109283764,
+  "angle": 0.718716562813623,
+  "wheel": 0.8107662686526791,
+  "seconds": 3.960000000000001,
+  "metres": 32.415596514335675,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.04585664586403482,
+   0.045857105188815694,
+   0.05142044141575752
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|340 m|one inner wheel failed": {
+  "g": 0.05340287355145952,
+  "radius": 339.77147969517597,
+  "rear_before": 0.028497953888631855,
+  "hitch": -0.19143208238870102,
+  "rear": -0.14772837164633756,
+  "angle": 1.289140985465415,
+  "wheel": 0.8106014846139074,
+  "seconds": 3.9000000000000004,
+  "metres": 31.858990971992007,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.19143208238870102,
+   0.1567747949728755,
+   0.1234602985777542
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|340 m|all house brakes failed": {
+  "g": 0.05340287355145952,
+  "radius": 339.77147969517597,
+  "rear_before": 0.028497953888631855,
+  "hitch": -0.17388277377148142,
+  "rear": -0.15294577142395838,
+  "angle": 0.9704959458623464,
+  "wheel": 0.8834701117010008,
+  "seconds": 6.970000000000001,
+  "metres": 56.89207010414026,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.17388277377148142,
+   0.1551390118203244,
+   0.13805218375387085
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|340 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.05340287355145952,
+  "radius": 339.77147969517597,
+  "rear_before": 0.028497953888631855,
+  "hitch": -0.10514381159180175,
+  "rear": -0.08127708728596872,
+  "angle": 0.9511410094577559,
+  "wheel": 0.8069918794844244,
+  "seconds": 3.4399999999999995,
+  "metres": 28.14381908437296,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.10514381159180175,
+   0.0987610820712348,
+   0.09163466275697374
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|340 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.05340287355145952,
+  "radius": 339.77147969517597,
+  "rear_before": 0.028497953888631855,
+  "hitch": -0.08212032620758691,
+  "rear": 0.08814803069896016,
+  "angle": 0.7240694199848745,
+  "wheel": 0.806785723616388,
+  "seconds": 2.9299999999999997,
+  "metres": 23.96030947944486,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.08810019480483788,
+   0.08812079677301199,
+   0.08814803069896016
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|180 m|all brakes work": {
+  "g": 0.10062717923941948,
+  "radius": 180.02428756949206,
+  "rear_before": 0.06214185109260484,
+  "hitch": -0.15070834247848097,
+  "rear": -0.12707766598506964,
+  "angle": 1.784983224129261,
+  "wheel": 0.7235551270459116,
+  "seconds": 3.4800000000000004,
+  "metres": 28.50364897676067,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.14347797347923574,
+   0.14809070754404274,
+   0.15070834247848097
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|180 m|one axle failed": {
+  "g": 0.10062717923941948,
+  "radius": 180.02428756949206,
+  "rear_before": 0.06214185109260484,
+  "hitch": -0.19580481199719202,
+  "rear": -0.17615260083061912,
+  "angle": 1.8357423332801395,
+  "wheel": 0.7586985816275775,
+  "seconds": 4.6,
+  "metres": 37.65796124241318,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.19315039045534377,
+   0.19580481199719202,
+   0.192123460376024
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|180 m|one outer wheel failed": {
+  "g": 0.10062717923941948,
+  "radius": 180.02428756949206,
+  "rear_before": 0.06214185109260484,
+  "hitch": -0.13111848419629268,
+  "rear": -0.10427341920350841,
+  "angle": 1.477256412337006,
+  "wheel": 0.741381591801813,
+  "seconds": 4.01,
+  "metres": 32.8690240035472,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.09012616633600601,
+   0.09470011073770479,
+   0.13111848419629268
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|180 m|one inner wheel failed": {
+  "g": 0.10062717923941948,
+  "radius": 180.02428756949206,
+  "rear_before": 0.06214185109260484,
+  "hitch": -0.27330727306312497,
+  "rear": -0.21350868045738025,
+  "angle": 2.15038061171614,
+  "wheel": 0.7390351416749784,
+  "seconds": 3.92,
+  "metres": 32.03479190670503,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.27330727306312497,
+   0.24031671631101403,
+   0.20683625581108345
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|180 m|all house brakes failed": {
+  "g": 0.10062717923941948,
+  "radius": 180.02428756949206,
+  "rear_before": 0.06214185109260484,
+  "hitch": -0.3440993506247878,
+  "rear": -0.2976448761313577,
+  "angle": 1.8347799323999838,
+  "wheel": 0.8004817247917215,
+  "seconds": 6.949999999999999,
+  "metres": 56.6958055585377,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3440993506247878,
+   0.30744587994354333,
+   0.2693974392453242
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|180 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.10062717923941948,
+  "radius": 180.02428756949206,
+  "rear_before": 0.06214185109260484,
+  "hitch": -0.18074322036059698,
+  "rear": -0.13716241660168293,
+  "angle": 1.8138761972036876,
+  "wheel": 0.7328364440478983,
+  "seconds": 3.4700000000000006,
+  "metres": 28.434670701996623,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.18074322036059698,
+   0.1747607025896798,
+   0.16700387169566966
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|180 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.10062717923941948,
+  "radius": 180.02428756949206,
+  "rear_before": 0.06214185109260484,
+  "hitch": -0.1495916747880699,
+  "rear": 0.2073540643794729,
+  "angle": 1.3176641344516233,
+  "wheel": 0.7195367074137359,
+  "seconds": 2.9800000000000004,
+  "metres": 24.459811134163445,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.20717529738507778,
+   0.20725224087249217,
+   0.2073540643794729
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|130 m|all brakes work": {
+  "g": 0.13865546005738133,
+  "radius": 130.18690097122604,
+  "rear_before": 0.09754231342103026,
+  "hitch": -0.2186569630290478,
+  "rear": -0.17858600821574555,
+  "angle": 2.451881742884035,
+  "wheel": 0.6773853066861951,
+  "seconds": 3.51,
+  "metres": 28.805709340021735,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.21123917342197274,
+   0.2162681406892375,
+   0.2186569630290478
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|130 m|one axle failed": {
+  "g": 0.13865546005738133,
+  "radius": 130.18690097122604,
+  "rear_before": 0.09754231342103026,
+  "hitch": -0.2996360050260023,
+  "rear": -0.25624918924748386,
+  "angle": 2.533490286841286,
+  "wheel": 0.7007601946180433,
+  "seconds": 4.630000000000001,
+  "metres": 37.95165826499401,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.2996360050260023,
+   0.2945618375777599,
+   0.282824200238764
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|130 m|one outer wheel failed": {
+  "g": 0.13865546005738133,
+  "radius": 130.18690097122604,
+  "rear_before": 0.09754231342103026,
+  "hitch": -0.2028882955636675,
+  "rear": -0.16147161150553302,
+  "angle": 2.161406408216012,
+  "wheel": 0.6790859519766073,
+  "seconds": 4.039999999999999,
+  "metres": 33.21255478681141,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.1442999542150858,
+   0.16447279229569745,
+   0.2028882955636675
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|130 m|one inner wheel failed": {
+  "g": 0.13865546005738133,
+  "radius": 130.18690097122604,
+  "rear_before": 0.09754231342103026,
+  "hitch": -0.3709355029945982,
+  "rear": -0.2870447607253368,
+  "angle": 2.832594216426382,
+  "wheel": 0.6852591848228463,
+  "seconds": 3.9399999999999995,
+  "metres": 32.28942601179712,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3709355029945982,
+   0.3311598603387722,
+   0.2904396600552275
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|130 m|all house brakes failed": {
+  "g": 0.13865546005738133,
+  "radius": 130.18690097122604,
+  "rear_before": 0.09754231342103026,
+  "hitch": -0.5370483007375242,
+  "rear": -0.46648696439717696,
+  "angle": 2.525227143156489,
+  "wheel": 0.7343268338853328,
+  "seconds": 6.960000000000001,
+  "metres": 56.80785197870065,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.5370483007375242,
+   0.45813576216042406,
+   0.39132527954046736
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|130 m|anti-lock failed, 0.2 g, truck brakes fully": {
+  "g": 0.13865546005738133,
+  "radius": 130.18690097122604,
+  "rear_before": 0.09754231342103026,
+  "hitch": -0.21656406766294367,
+  "rear": -0.16850198404236494,
+  "angle": 2.53979180908015,
+  "wheel": 0.6787605502823019,
+  "seconds": 3.49,
+  "metres": 28.63053806194937,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.21469905575614234,
+   0.21656406766294367,
+   0.21572456234611082
+  ]
+ },
+ "gooseneck, battery behind the wheels|wet 0.35|48 km/h|130 m|anti-lock failed, 0.3 g, truck brakes fully": {
+  "g": 0.13865546005738133,
+  "radius": 130.18690097122604,
+  "rear_before": 0.09754231342103026,
+  "hitch": -0.19020906147619598,
+  "rear": 0.33459593739908655,
+  "angle": 1.7658045276042396,
+  "wheel": 0.6558343470461773,
+  "seconds": 3.0199999999999996,
+  "metres": 24.845955597052324,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3340995302793033,
+   0.33431411457712557,
+   0.33459593739908655
+  ]
+ },
+ "gooseneck, battery behind the wheels|dry|88 km/h|0.18 g|all brakes work": {
+  "g": 0.17981383350768324,
+  "radius": 341.1227764976284,
+  "rear_before": 0.20248446894510153,
+  "hitch": -0.4111246699586104,
+  "rear": -0.2719626324586102,
+  "angle": 1.092934503173808,
+  "wheel": 0.514528206545304,
+  "seconds": 4.119999999999999,
+  "metres": 56.802661313884194,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.2425149446485193,
+   0.33466709470252454,
+   0.4111246699586104
+  ]
+ },
+ "gooseneck, battery behind the wheels|dry|88 km/h|0.18 g|one axle failed": {
+  "g": 0.17981383350768324,
+  "radius": 341.1227764976284,
+  "rear_before": 0.20248446894510153,
+  "hitch": -0.5757210726650328,
+  "rear": -0.47618926972410236,
+  "angle": 1.102585676133542,
+  "wheel": 0.5768047592704879,
+  "seconds": 5.529999999999999,
+  "metres": 75.87614945509377,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.4098679386888193,
+   0.5662169105597172,
+   0.5757210726650328
+  ]
+ },
+ "gooseneck, battery behind the wheels|dry|88 km/h|0.18 g|one outer wheel failed": {
+  "g": 0.17981383350768324,
+  "radius": 341.1227764976284,
+  "rear_before": 0.20248446894510153,
+  "hitch": -0.40671510952262224,
+  "rear": 0.3485700208529465,
+  "angle": 1.8438342549204825,
+  "wheel": 0.5223982297799282,
+  "seconds": 4.74,
+  "metres": 65.33948068805378,
+  "stopped": true,
+  "folded": 0,
+  "ok": true,
+  "runs": 3,
+  "drivers": [
+   0.3485700208529465,
+   0.27198332489575705,
+   0.40671510952262224
+  ]
+ },
+ "gooseneck, battery behind the wheels|dry|88 km/h|0.18 g|one inner wheel failed": {
+  "g": 0.17981383350768324,
+  "radius": 341.1227764976284,
+  "rear_before": 0.20248446894510153,
+  "hitch": -0.6734357370206681,
+  "rear": -0.4880940732635395,
+  "angle": 1.588560688037393,
+  "wheel": 0.5393673130001382,
+  "seconds": 4.6899999999999995,
+  "metres": 64.39512077518623,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.6734357370206681,
+   0.6360237749364615,
+   0.5683473632448113
+  ]
+ },
+ "gooseneck, battery behind the wheels|dry|88 km/h|0.18 g|all house brakes failed": {
+  "g": 0.17981383350768324,
+  "radius": 341.1227764976284,
+  "rear_before": 0.20248446894510153,
+  "hitch": -1.2110671978089158,
+  "rear": -1.0092719204899936,
+  "angle": 0.8906878388114222,
+  "wheel": 0.6470501369978386,
+  "seconds": 8.56,
+  "metres": 117.18785098079618,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   1.2110671978089158,
+   0.9627421248152359,
+   0.754910321321347
+  ]
+ },
+ "gooseneck, battery behind the wheels|dry|88 km/h|0.30 g|all brakes work": {
+  "g": 0.28376989748050974,
+  "radius": 210.3957545536927,
+  "rear_before": 0.35370010171479294,
+  "hitch": -0.8532100440240526,
+  "rear": -0.616742478844543,
+  "angle": 1.712285164593645,
+  "wheel": 0.3533755664903757,
+  "seconds": 4.24,
+  "metres": 59.31707824241664,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.6757710740050697,
+   0.7966444457223645,
+   0.8532100440240526
+  ]
+ },
+ "gooseneck, battery behind the wheels|dry|88 km/h|0.30 g|one axle failed": {
+  "g": 0.28376989748050974,
+  "radius": 210.3957545536927,
+  "rear_before": 0.35370010171479294,
+  "hitch": -1.1983026798023673,
+  "rear": -0.9681073649021528,
+  "angle": 1.7291708192695843,
+  "wheel": 0.403510947063878,
+  "seconds": 5.619999999999999,
+  "metres": 78.0504189343421,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   1.116260622413165,
+   1.1983026798023673,
+   1.1368118324183172
+  ]
+ },
+ "gooseneck, battery behind the wheels|dry|88 km/h|0.30 g|one outer wheel failed": {
+  "g": 0.28376989748050974,
+  "radius": 210.3957545536927,
+  "rear_before": 0.35370010171479294,
+  "hitch": -0.8943886144751048,
+  "rear": -0.6333440561411123,
+  "angle": 2.59617615379348,
+  "wheel": 0.3508253883418825,
+  "seconds": 4.880000000000001,
+  "metres": 68.18159786462665,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   0.48384794972670875,
+   0.7201993631879589,
+   0.8943886144751048
+  ]
+ },
+ "gooseneck, battery behind the wheels|dry|88 km/h|0.30 g|one inner wheel failed": {
+  "g": 0.28376989748050974,
+  "radius": 210.3957545536927,
+  "rear_before": 0.35370010171479294,
+  "hitch": -1.3774549272162062,
+  "rear": -1.0364185063627644,
+  "angle": 2.167480861190365,
+  "wheel": 0.38853261109969245,
+  "seconds": 4.789999999999999,
+  "metres": 66.52593076278612,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   1.3774549272162062,
+   1.23469994914592,
+   1.0802637375510358
+  ]
+ },
+ "gooseneck, battery behind the wheels|dry|88 km/h|0.30 g|all house brakes failed": {
+  "g": 0.28376989748050974,
+  "radius": 210.3957545536927,
+  "rear_before": 0.35370010171479294,
+  "hitch": -2.502814937008509,
+  "rear": -2.2097331953587513,
+  "angle": 1.4542443970202306,
+  "wheel": 0.4592847340589686,
+  "seconds": 8.62,
+  "metres": 118.6812379112233,
+  "stopped": true,
+  "folded": 0,
+  "ok": false,
+  "runs": 3,
+  "drivers": [
+   2.502814937008509,
+   1.8764094785792338,
+   1.5310973294481585
+  ]
+ }
+}

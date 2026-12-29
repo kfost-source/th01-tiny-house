@@ -4,52 +4,66 @@
 
 **Weights:** the interior's parts lists (aa778ef) with their chassis rows replaced by the parts of the trailer study (cbc1202), each at its own place (`make_lists.py`): 5,404 kg, filled to 5,670 kg (12,500 lb), 270 kg of belongings in it. **The battery box and what goes with it (361 kg) stand behind the wheels,** clear of the front door. The chassis is expected to gain about another 100 kg.
 
-## Last check with the frozen house (2026-12-25)
+## Last check (2026-12-29): final frame, folding steps, solar on the roof only
 
-`plan5_check.py`, `layout_plan5.csv`, results `plan5_*`. Frame version 1 (gate1/neck-frame d4b363aa), floor plan 5 (fffbbb7e), weights of the shared numbers' revision 15 (17405af2), battery in the floor, axles 5.61 m behind the pin. **Where this section and the older text below differ, this section counts.** CALCULATED (hitch) and SIMULATED (the rest) from ASSUMED tyres, springs and trucks.
+`make_plan5.py` writes the list `layout_plan5.csv`, `plan5_check.py` runs it, results `plan5_*`. Frame with the final hangers and knees (gate2/hanger-reserve cb97d395), weights of the shared numbers' revision 34 (5,554 kg likely), folding steps lying inside, ground panels, crates' things and chairs out, outdoor units 60 mm toward the sun side, axles 5.61 m behind the pin. **Where this section and the older text below differ, this section counts.** CALCULATED (hitch) and SIMULATED (the rest) from ASSUMED tyres, springs, trucks and places.
 
-**Do today's tables still stand? Yes, except one row of the wind table, which gets slower:** in gusts of 10 to 12 m/s, 5 mph in every bend instead of 10. 55 mph, the dry and wet bend speeds and the other wind rows stay. Nothing was raised.
+**Do the tables still stand? Yes, every row, and the hitch scale range too; one wet braking case has no room left.** No row changes, nothing was raised. The last wind row keeps its 5 mph bends.
 
-**Line for the loading page: "The hitch scale must show 1,070 to 1,225 kg (2,360 to 2,700 lb), with the house level. Under or over: do not drive, move the load, weigh again. The whole house must weigh 5,670 kg (12,500 lb) or less."** This one range holds for every house up to 5,670 kg: 18.8% of it is 1,066 kg.
+**Line for the loading page, unchanged: "The hitch scale must show 1,070 to 1,225 kg (2,360 to 2,700 lb), with the house level. Under or over: do not drive, move the load, weigh again. The whole house must weigh 5,670 kg (12,500 lb) or less."**
 
-| 5,670 kg, axles 5.61 m | Hitch |
-| --- | --- |
-| As planned | **1,222 kg, 21.6%** (reader's own sum 1,216; weight study 1,217) |
-| 25 kg of the belongings at the front wall by mistake | 1,231 kg, **over** |
-| 25 kg of them on the bed deck | 1,239 kg, **over** |
-| 25 kg more, brought to the front wall / the deck | 1,235 / 1,243 kg, **over** |
-| Half the belongings at the front wall, the old packing rule | 1,249 kg, **over** |
-| All 150 kg in the aisle by the wheels | 1,212 kg |
-| All 150 kg at the rear wall | 1,166 kg |
-| Light house, 5,100 kg | 1,120 kg, 22.0% |
-| Warning case, 5,951 kg, never a pass | 1,283 kg, **over**, and too heavy |
+**Is moving load to the rear good? Yes, a little, for the hitch; for everything else it makes no difference that counts.** Two cases were run: as planned, and with 40 kg moved from room x 1,500 to 4,300. Interior's real list (gate2/plan-5-places 5fde5a52, 55 kg with two water canisters) takes 19.7 kg off the hitch and adds 208 kg m² of turning inertia; the case run here 20.0 and 203. So the case stands for the list (CALCULATED).
 
-- **New packing rule: nothing at the front wall or on the bed deck, belongings only in their marked places.** The old rule (half at either wall) is withdrawn for the front.
-- **The plan leaves 3 kg.** About every second house built to it would show too much. Aim for 1,150 to 1,200 kg: leave things out of the stairs first (30 kg there is 14 kg on the hitch). The axles can go no further forward than 5.61 m; each 20 mm back adds 14 kg.
+| Hitch, axles 5.61 m | As planned | 40 kg to the rear |
+| --- | --- | --- |
+| Heaviest house, 5,670 kg | **1,203 kg, 21.2%** (weight study 1,200; reader's own places 1,185) | **1,183 kg, 20.9%** |
+| Likely house, 5,554 kg | 1,178 kg | 1,158 kg |
+| Light house, 5,100 kg | 1,083 kg | 1,063 kg, **7 under the range** though its share of 20.8% is good |
+| 25 kg of the belongings at the front wall by mistake / on the bed deck | 1,210 / 1,218 kg | 1,190 / 1,198 kg |
+| All belongings at the front wall | 1,232 kg, **over** | 1,212 kg |
+| Warning case, 5,951 kg, never a pass | 1,262 kg, **over**, and too heavy | 1,242 kg, **over** |
 
-| Test, light 5,100 kg to heavy 5,670 kg | Result |
-| --- | --- |
-| Swing left at 55 mph, limit 5% | as planned 0.5%; at 18% on the hitch, axles 20 mm either way, 3.5% |
-| 1,024 sets of varied inputs, soft springs | as planned at 5,670 kg 100% pass; at 18% on the hitch 87% heavy, 80% light |
-| Pull that lifts a wheel | 0.475 g with 53 mm off centre (the light house; 41 mm loaded); bad case 0.44; several troubles 0.385 |
-| Water left over, 4 + 3 + 2 L, garden tanks open at 25 L | 4.9% at the lowest hitch the scale allows. **No room to spare.** At a true 18% the light house has 5.5%, which the 1,070 kg on the scale rules out |
-| The same tanks 2 degrees out of level (0.9 + 2 + 1.6 L) | 4.4% |
-| One wall in each garden tank | swing as if there were no water in them, at any rate from 0.8 to 1.75 Hz. Not covered: bouncing on rough roads |
-| Braking, wet: 30 mph in bends down to 130 m, 35 mph in a gentle one of 340 m; dry: 40 mph up to 0.15 g | in its lane in every case, also light and at 18% |
+- **Read these as 20 kg either way.** The heaviest house has 22 kg to spare as planned, 42 with the load moved. A scale that shows 2% too much still turns a house built to plan away; the move cures that.
+- **The older 1,222 kg was about 34 too high.** The nose wall was counted twice (22 kg) and the shell's middle was a rough one (12). The shell now stands in the list panel by panel.
+- **Packing rule stays: nothing at the front wall or on the bed deck, belongings only in their marked places.** It is stricter than these sums need.
 
-**Wind, several troubles at once, light house, what the lightest wheel keeps** (gust 1.3 times the forecast, 2% slope, the worse of two places where the wind presses, side 22.0 m² instead of 21.0):
+| Test, light 5,100 kg to heavy 5,670 kg | As planned | 40 kg to the rear |
+| --- | --- | --- |
+| Swing left at 55 mph, limit 5% | 0.5%; at 18% on the hitch, axles 20 mm either way, 2.2% | 0.6%; 2.2% |
+| 1,024 sets of varied inputs, soft springs | planned house of 5,670 kg 100% pass; at 18% on the hitch 89% heavy, 86% light | 100%; 89%, 87% |
+| Pull that lifts a wheel | 0.48 g as listed (56 mm off centre); bad case 0.45; several troubles 0.39 | the same |
+| Water left over, 4 + 3 + 2 L, garden tanks open at 25 L | 4.6% at the lowest hitch the scale allows; at a true 18% the light house has 5.7%, which the 1,070 kg rules out | the same |
+| The same tanks 2 degrees out of level (0.9 + 2 + 1.6 L) | 4.1% | the same |
+| One wall in each garden tank | 1.4% at most, at any rate from 0.8 to 1.75 Hz | the same |
+| Braking, wet: 30 mph in bends down to 130 m, 35 mph in a gentle one of 340 m; dry: 40 mph up to 0.15 g | in its lane in every case, also light and at 18%, **but one** (below) | the same |
+
+**Wind, several troubles at once, light house, what the lightest wheel keeps** (gust 1.3 times the forecast, 2% slope, the worse of two places where the wind presses, side 22.0 m²). With the 40 kg moved every cell is within 1 point:
 
 | Forecast gust | Straight | Bend | Street corner, 15 m |
 | --- | --- | --- | --- |
-| up to 6 m/s | 55 mph 29% | 40 mph 11% | 10 mph 39% |
-| up to 8 | 50 mph 11% (6% at 18% on the hitch) | 30 mph 10% | 10 mph 24% |
-| up to 9 | 45 mph 11% (7%) | 25 mph 7% | 10 mph 16%; at 12 m radius 5% |
-| up to 10 | 40 mph 13% | 25 mph, 0.10 g 12% | 8 mph 20% |
-| up to 12, only to shelter | 30 mph 13% | **10 mph, 0.10 g: 0%. So 5 mph** | 5 mph 17% |
+| up to 6 m/s | 55 mph 30% | 40 mph 12% | 10 mph 41% |
+| up to 8 | 50 mph 12% (7% at 18% on the hitch) | 30 mph 12% | 10 mph 26% |
+| up to 9 | 45 mph 11% (8%) | 25 mph 9% | 10 mph 17%; at 12 m radius 7% |
+| up to 10 | 40 mph 14% | 25 mph, 0.10 g 13% | 8 mph 22% |
+| up to 12, only to shelter | 30 mph 15% | **10 mph, 0.10 g: 0%. So 5 mph** | 5 mph 19% |
 
 At 5 mph a bend pulls no harder than the street corner in the same row.
 
-**Not done, on the list:** water swinging together with a wind gust (both near 0.5 Hz in the worst case); the trailer bouncing with the walled tanks; burst tyre, sway help and fatigue with the new house; the 5,951 kg house in wind.
+**The one braking case on the edge:** wettest road (grip 0.35), 30 mph, bend of 130 m, all house brakes failed, 5,670 kg with only 18% on the hitch. It swings 0.56 m out of its line and the lane leaves just 0.56, so the program counts it as out; the last check had 0.55. As planned it is 0.51. The scale's least of 1,070 kg means 18.5% or more, which by the same slope is about 0.55 (CALCULATED). **So the 30 mph stands with no room at all in that case, and tighter wet bends need less.**
+
+**Checked:** a separate reader summed the list again on their own and found no mistake that overturns it. Their open findings are in the list below. Nobody but the author has read the sway, wind, water and braking results of this run or this text. The towing tests pass; the full test suite was still running when this was pushed.
+
+### Next tasks, for whoever picks this up
+
+1. **House further off centre.** The bad cases stand 73 mm off, 17 more than the list. Run `tip` and `wind` with 90 mm (`BAD` and `MANY` in `plan5_check.py`); 40 kg carried across the house is enough for that. Until then nothing in the wind table may be raised.
+2. **Drinking water on the road: in the house or in the truck?** Interior's list puts two canisters, 21.6 kg, in the rear corner; the shared numbers (revision 34) count that water in the truck. In the house it adds its weight and takes only 16 kg off the hitch instead of 20.
+3. **Weights still to enter:** steps 7.5 kg, garden pipe 3.35, heat covers about 11. They change the hitch by a few kg; the limit of 5,670 kg is what they press on. Then run `make_plan5.py` and `plan5_check.py hitch` again.
+4. **Middle of the battery:** the shared numbers say room x 3,090, the plan's parts 3,233. That is 14 kg on the hitch. Electrical has to say which.
+5. **Rough places:** bed door, deck parts and kitchen are spread over their budget lines. Partly they cancel; the reader's own places give 17 kg less on the hitch. Take them from the drawing.
+6. **A light house may show less than 1,070 kg** with a good share. Then it is turned away for nothing, on the safe side. A rule by share needs the leftover-water runs again.
+7. **Never run:** water swinging together with a wind gust; the trailer bouncing with walled tanks; burst tyre, sway help and long life with this house; the 5,951 kg house in wind.
+8. **30 mph on a wet road in a 130 m bend** has no room with all house brakes failed. Run 25 mph and bends between 130 and 180 m, then decide whether the row gets stricter.
+9. **Measure first of all:** side stiffness of the trailer's tyres, the most likely number to change the sway result, then the real weights and the hitch on a scale.
 
 ## Answers (older house, 5.67 m)
 
@@ -356,7 +370,8 @@ The study's 0.20 g covers the neck and overlap. The rail over the front axle see
 9. A second person checked the corrected wind runs with their own model, written before reading the results. Force, signs and the worst direction hold. **The author's wind table was too loose:** no allowance for a gust above the forecast. Their stricter steps became the rule.
 10. A third reading with hand sums (`reports/gate-2/sway-second-reading.md`) found the balance rule wrong for added parts, too little left in three wind rows once the road slopes, no reserve for leftover water, and lifting figures that held only for a centred house. All changed here.
 11. A separate reader ran the corrected wind table (120 runs). It holds up to 10 m/s, straight and in bends, and the added 0.02 g is a fair stand-in for the slope, within 0.6 points. The shelter row, street corners and bends without a sign were too fast and are slower now.
-12. **A separate reader checked the last run** with their own sums and runs. The list, hitch and wind cells hold. They found the old front-wall packing rule over the limit, the side of the house 1 m² too small, the wind pressing too far forward for bends, a water sweep that stopped above the worst rate, and the light house further off centre. All taken over and run again. The second run and this text still need a second reading.
+12. **A separate reader checked the run of 2026-12-25** with their own sums and runs. The list, hitch and wind cells hold. They found the old front-wall packing rule over the limit, the side of the house 1 m² too small, the wind pressing too far forward for bends, a water sweep that stopped above the worst rate, and the light house further off centre. All taken over and run again. The second run and this text still need a second reading.
+13. **Another reader checked the list of 2026-12-29** and summed the hitch on their own: 1,185 to 1,203 kg at 5,670 kg against 1,203. They asked for runs further off centre, a settled battery middle and better places for four budget lines: next tasks 1, 4 and 5 of the last check.
 
 **Review still due:** the balance rule's kg m figures, the packing sum, the battery study cases, the runs on leftover water, track and tyre, and this text.
 
