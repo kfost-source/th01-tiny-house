@@ -37,16 +37,16 @@ arrive:
   - {id: water, min: [3, 5, 9], needs: [power], text: "Indoor valve opened, two-minute leak test, drinking tank starts to fill by itself; the garden waits for its acid, 5 L by hand into each tank by the next morning, lamps off"}
   - {id: alarms, min: [5, 8, 15], needs: [power], text: "Panel's own report on every alarm, then one press of each group, heard in every room; breakers tested; cards read"}
   - {id: hubs, min: [1, 1, 2], needs: [cool], text: "Panel's record of the hubs for the drive and the first hour read, without a gap; a hand near the hub is forbidden once the house is live"}
-garden:             # garden's answer (gate4/garden-always-ready c46c8887, reports/gate-4/quick-move-garden.md): 25 L all year is out, one button takes the tanks there; order and minutes as in its add(). Kept beside the list above, because garden/quick_move.py --times starts from that list
+garden:             # garden's answer (gate4/garden-water-outdoors a35980c1, reports/gate-4/quick-move-garden.md): 25 L all year is out, one button takes the tanks there, by a line of its own outdoors, past both dirty tanks (SAF-46); order and minutes as in its add(). Kept beside the list above, because garden/quick_move.py --times starts from that list
   change:
     acid: {min: [6, 11, 20], run: [2, 4, 8], text: "Goggles on, bottle closed, carried out in its lidded tub; can stirred, strip at pH 7 or more, emptied. The bottle stays behind only by the place's written yes and only if no collection point is open in time"}
     tanks: {min: [1, 1, 2], run: [9, 12, 20], needs: [measure]}
-    waste: {run: [4, 7, 12], needs: [acid, tanks, bag]}
+    waste: {run: [4, 7, 12], needs: [acid, bag]}
     out: {needs: [rooms, waste, plants]}
   add:
-    - {id: measure, min: [2, 3, 7], needs: [look], text: "Sewer valve open, front dirty tank low, strength and pH of three loops"}
+    - {id: measure, min: [2, 3, 7], needs: [look], text: "Outside line of the loops seen in place, strength and pH of three loops. LAYING AND TAKING OFF THE LINE IS OUTSIDE THESE SUMS: plumbing owes its minutes"}
     - {id: plants, min: [6, 10, 17], needs: [look], text: "Look and clips, ripe fruit off, trays tipped, lids, three plugs, 25 L feed tank run out"}
-    - {id: bag, min: [1, 1, 2], run: [3, 5, 8], needs: [acid, tanks], text: "Eye rinse bag runs out, after the acid has left"}
+    - {id: bag, min: [1, 1, 2], run: [3, 5, 8], needs: [acid], text: "Eye rinse bag runs out, after the acid has left"}
   bottles: {id: stock, min: [10, 15, 25], needs: [look], text: "Plant food into closed, labelled bottles, before the acid: today's rule; a shake trial could end it"}
 table: {id: table, min: [2.3, 3.5, 6.5], needs: [acid], text: "Table and stools into the truck, 3:30 for one, after the acid: until then the second person stays in the house (gate2/plan-5-places 70aa11f8, reports/gate-4/loading-plan.md)"}
 rules:              # which line leans on a rule that needs new wording, and what today's rule costs in its place. OPEN, nobody loosened anything
