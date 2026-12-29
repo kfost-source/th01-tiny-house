@@ -6,7 +6,8 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "electronics/power"))
 import lock_walk as K, roof_edge as E, size as S, three_days as D, wiring as W  # noqa: E402
 
-DANGER = [n for n in W.CASES if n != "Lamp switch at the bed"]
+ONE_ROW = ["Can of the dosing machine at 9 L", "The same can at 13 L", "Leak tray under the dosing machine wet", "The same can taken out"]      # one relay each, on purpose: a spill, tried once a month (wiring-post-and-relays.md, section 5)
+DANGER = [n for n in W.CASES if n not in ["Lamp switch at the bed", "Doorway fan, OFF pressed"] + ONE_ROW]
 OUT = ROOT / "electronics/power/wiring"
 
 
@@ -15,6 +16,8 @@ def faults(): return W.try_all()
 
 
 def test_every_event_works_with_all_parts_well(faults): assert not [n for n, r in faults.items() if r["plain"]]
+def test_spill_at_the_dosing_machine_waits_only_for_named_faults(faults):
+    for n in ONE_ROW: r = faults[n]; assert not r["cut"] and set(r["stuck"]) <= {"KCAN"} and {k[1].split(".")[0] for k in r["weld"]} <= {"KCAN", "CAN9", "CAN13", "DTAPE", "CANIN"}, n
 def test_no_single_fault_keeps_a_danger_running(faults): assert not {n: r for n, r in faults.items() if n in DANGER and (r["cut"] or r["weld"] or r["stuck"])}
 
 
@@ -508,8 +511,8 @@ def test_hob_and_units_together_only_past_a_mirror_contact():
 
 
 def test_one_24_volt_supply_carries_what_matters():
-    """By hand, B alone: bar 35.5 of coils and 159 of machines, 233.5 of its own without the dosing machine: 428 W, 17.8 A of 20. """
-    r = W.one_supply("supply A gone, B alone"); assert r["run"] == pytest.approx(35.5 + 159 + 233.5, abs=1); v = W.CONVERTER["v"]
+    """By hand, B alone: bar 35.5 of coils and 159 of machines, 234.5 of its own without the dosing machine: 429 W, 17.8 A of 20. """
+    r = W.one_supply("supply A gone, B alone"); assert r["run"] == pytest.approx(35.5 + 159 + 234.5, abs=1); v = W.CONVERTER["v"]
     for n in W.LOST24:
         r = W.one_supply(n); ok = r["run"] / v <= 1.02 * W.CONVERTER["amps"] and r["start"] / v <= W.CONVERTER["amps_5s"]; ok &= max(r["back"], r["then"]) / v <= (22 if "post" in n else W.CONVERTER["amps_5s"]); assert ok == ("KVA" not in n), n
         if "post" in n: assert r["start"] / v < 15
@@ -787,7 +790,8 @@ def test_gas_fans_run_in_a_refrigerant_leak_until_another_alarm(first):
 
 
 def test_pump_lamp_and_dosing_machine_hang_on_the_same_two_relays():
-    for n in W.UNDER: l, = [l for l in W.LINES if "=" + n in l["to"]]; assert all(k in l["live"] for k in ("KSPK1", "KSPK2")), n
+    def way(l): return l["live"] + [c for f in l["from"] if f in ("DMR", "DMW") for m in W.LINES if ">" + f in m["to"] for c in way(m)]      # the dosing machine and its valve share one feed, line 335
+    for n in W.UNDER: l, = [l for l in W.LINES if "=" + n in l["to"]]; assert all(k in way(l) for k in ("KSPK1", "KSPK2")), n
     assert W.UNDER <= W.House().start().run
 
 
@@ -822,7 +826,7 @@ def test_what_the_night_sum_leaves_out_has_its_contact():
 
 def test_relays_that_can_hang_on_half_a_at_night():
     """The bedtime sum counts 62 W, cold relays KOC1 and KOC2 included; 62.6 since KSPK1 and KSPK2 carry the garden's feed too and KFE holds, 9 Wh a night of the 77 to spare; the room heat boxes take 0.6 W more, 9 Wh again: everything held in, less what only half B can feed."""
-    h = W.modes()["night on battery, both units"].set(OUT10=True, RCC=False); P = W.C["parts"]; only_b = {"L48B", "STOPB1", "STOPB2", "BUSB", "V24B", "INVB"}
+    h = W.modes()["night on battery, both units"].set(OUT10=True, RCC=False); P = W.C["parts"]; only_b = {"L48B", "STOPB1", "STOPB2", "BUSB", "V24B", "INVB", "DFW", "DMW"}
     names = [r for r in W.COILS if r in h.on and not {f for i in W.MADE[r] for f in W.LINES[i]["from"]} <= only_b]
     assert 59 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 62.62
 

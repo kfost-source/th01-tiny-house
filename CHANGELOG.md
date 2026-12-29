@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Wiring (DEC-091, `reports/gate-3/wiring-post-and-relays.md`): busiest hour on a 30 A post with the full garden, 4.0 kW against 2.9, the rest from the batteries; garden lamps give way first, the garden unit is asked to help with the heating. Hatch with a sloping lid on the low power box. Holding circuit for small relays, 14 to 22 W, bench trial first. Doorway fan only after a press. Full can or wet leak tray darkens the dosing machine by wire. 0.8 kg.
 - Room heat alarm by wire (DEC-090, `reports/gate-3/wiring-heat-alarm.md`): "leave now" at 30 °C always and at 28 °C with cooling lost, from both alarm batteries, without the program. 1.5 kg.
 - Failure table 148 rows, 81 can alone hurt or stop something: ice at the exchanger's outlet (FM-C39) and the heater drain's second way into the front tank (FM-W53) are new. New real test PT-75, windows beside that outlet after three nights at -20 °C; 75 tests in all.
 - Exchanger's outlet and intake as flush slots (`reports/gate-3/rear-wall-leak.md`, section 5, `sim/moisture/outlet_slots.py`): string 3.055 m, slots too small for 45 L/s, frost beside two windows counted, trial and rule for frost.
