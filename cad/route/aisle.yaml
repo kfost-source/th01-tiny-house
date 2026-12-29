@@ -10,9 +10,10 @@ blocks:              # last read from the plan of DEC-084; models/shapes.py take
   "stop bar of the folded steps, rear": [3834, 3854, 864, 1541, 0, 60]
   "stop bar of the crates, front": [3925, 3945, 895, 1505, 0, 60]
   "stop bar of the crates, rear": [4607, 4627, 895, 1505, 0, 60]
-  handrail posts and tube of the rear steps: [3660, 4665, 870, 1065, 545, 645]
-  "stool, flat, on the plate holders": [3955, 4666, 1075, 1393, 545, 596]
-  "landing rail with post, rear door": [3655, 4665, 1200, 1290, 596, 641]
+  handrail posts and tube of the rear steps: [3650, 4655, 870, 1065, 495, 595]
+  "stool, flat, on the plate": [3944, 4655, 1075, 1393, 495, 546]
+  mat under the crates: [3945, 4539, 900, 1500, 0, 10]
+  "stay of the glass door, against the wall": [4815, 4843, 345, 865, 40, 70]
   bath curtain: [1181, 1209, 900, 1608, 20, 2050]
 rings:               # flush cups in plates under the floor's top skin
   at: [[2440, 1090], [2440, 1420], [3884, 1090], [3884, 1420], [4575, 1090], [4575, 1420]]
@@ -24,10 +25,11 @@ stops:
   corner: {long: 50, along: 30, t: 5, high: {front: 95, rear: 165}}
   foot: {side: 120, t: 8, rib: [8, 40]}
   crates: {along: 90, noses: [[985, 1005], [1235, 1255]], foot_from: 4541}      # rear bar: noses past the rings to the crates, y chosen; corners long enough to hold the crates sideways, chosen
-crates: {box: [3945, 4539, 900, 1500, 0, 400], t: 3, lid: 12, kg: 1.8}      # two side by side; empty weight ASSUMED, what lies in them is cargo in the list
+crates: {box: [3945, 4539, 900, 1500, 10, 400], t: 3, lid: 12, kg: 1.8}      # two side by side; empty weight ASSUMED, what lies in them is cargo in the list
 tub: {road: [3945, 4545, 900, 1200, 400, 470], kg: 1.2}
 cans: {road: [3945, 4245, 1202, 1502, 400, 468], kg: 0.4}
-straps: {wide: 25, t: 1.5, kg_m: 0.05, kg: 0.6, steps: [[2459, -8.2], [2461, 70], [2492, 200], [3832, 200], [3863, 70], [3865, -8.2]], crates: [[3905, -8.0], [3930, 402], [3933, 474], [4557, 474], [4559, 402], [4554, -8.0]]}      # x and z of their middle line; two laid as a cross over each load; cam buckle, tightened by hand to 0.6 kN at most
+stay: {wall: 4813, leaf: 4783, x: 4829, tube: [20, 2], y: [361, 849], z: 55, eye: 10, slide: 20, rail: [833, 1055], back: [2.05, 14]}      # steps-on-and-off.md: bar 488 long, eye 340 from the hinge line, slide 148 to 350 from it; the rest chosen. Wall bolts and a plate inside: shell still places them
+straps: {wide: 25, t: 1.5, kg_m: 0.05, kg: 0.6, steps: [[2459, -8.2], [2461, 70], [2492, 200], [3832, 200], [3863, 70], [3865, -8.2]], crates: [[3900, -8.2], [3930, 402], [3933, 474], [4557, 474], [4559, 402], [4559, -8.2]]}      # x and z of their middle line; two laid as a cross over each load; cam buckle, tightened by hand to 0.6 kN at most
 curtain: {rail: 12, t: 1.5, open: [1420, 1604], waves: 7, kg: {rail: 0.6, cloth: 1.0}}      # drawn open toward the rear; waves chosen
 slots:               # wall, x, cut in height, slot outside, duct inside. The cut's edges are closed by the house's own strip: that is the glued box
   exchanger outlet: {side: sun, x: [50, 190], cut: [1980, 2250], out: [1980, 2110], in: [2110, 2250]}
@@ -38,6 +40,7 @@ slots:               # wall, x, cut in height, slot outside, duct inside. The cu
   strip: {x: [310, 360], z: [2190, 2395], t: 2}
 undrawn:
   - ["Belt round the crates' heap and four loops round what lies on it", "steps-on-and-off.md; SAF-08 stays unmet in the aisle until shell has counted it and a pull test has passed"]
+  - ["Glass door's stay: spring bolt, lever at handle height, flat bar for 150 degrees, stop, wall plate", "door maker, shell"]
   - ["Buckles, boards for the flights' wheels, stand for taking the steps off", "later draft"]
   - ["Four plastic blocks of 58 under the folded steps' links, buckles, screws", "still to be drawn"]
   - ["Turns of both ducts inside the walls", "drawn as boxes in the walls; the ducts themselves: air_ducts.yaml"]

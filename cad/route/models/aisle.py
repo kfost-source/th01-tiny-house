@@ -59,11 +59,20 @@ def crate_stops(g, B):
 
 
 def on_top(g, B):
-    """What rides on the plate holders over the crates, outlines."""
+    """What rides on the glass door's plate over the crates, outlines, and the mat below them."""
     road = {"home": [None]}; b = B["handrail posts and tube of the rear steps"]; w, h, L = b[3] - b[2], b[5] - b[4], b[1] - b[0]; post = one(tube(L, 60, h - .1, 5)); a = [(b[0], b[2] + 1, b[4] + .05), (b[0], b[2] + 63, b[4] + .05)]
-    g.add("STR-4351", "Post of the rear steps' handrail, laid on the holders for the road, outline", post, a, "FIN-QO-LID", kg=3.6, label="ASSUMED", states={"home": [None, None]}, level="L1"); g.add("STR-4352", "Handrail tube of the rear steps, laid beside its posts for the road, outline", rod(25, L, axis="x") - rod(22, L + 2, (-1, 0, 0), "x"), [(b[0], b[2] + 150, b[4] + 25.05)], "FIN-QO-LID", kg=2.5, label="ASSUMED", states=road, level="L1")
-    b = B["stool, flat, on the plate holders"]; g.add("STR-4353", "Stool folded flat, on the holders for the road, outline", soft(box(b[1] - b[0], b[3] - b[2], b[5] - b[4] - .1), 12), [(b[0], b[2], b[4] + .05)], "FIN-QO-DARK", kg=4, label="ASSUMED", states=road, level="L1")
-    b = B["landing rail with post, rear door"]; g.add("STR-4354", "Landing rail with its post, on the stool for the road, outline", box(b[1] - b[0], 40, b[5] - b[4] - .1) + box(900, 41, b[5] - b[4] - .1, (0, 49, 0)) + box(40, 60, b[5] - b[4] - .1, (0, 20, 0)), [(b[0], b[2], b[4] + .05)], "FIN-QO-LID", kg=2.5, label="ASSUMED", states=road, level="L1")
+    g.add("STR-4351", "Post of the rear steps' handrail, laid on the plate for the road, outline", post, a, "FIN-QO-LID", kg=3.6, label="ASSUMED", states={"home": [None, None]}, level="L1"); g.add("STR-4352", "Handrail tube of the rear steps, laid beside its posts for the road, outline", rod(25, L, axis="x") - rod(22, L + 2, (-1, 0, 0), "x"), [(b[0], b[2] + 150, b[4] + 25.05)], "FIN-QO-LID", kg=2.5, label="ASSUMED", states=road, level="L1")
+    b = B["stool, flat, on the plate"]; g.add("STR-4353", "Stool folded flat, on the plate for the road, outline", soft(box(b[1] - b[0], b[3] - b[2], b[5] - b[4] - .1), 12), [(b[0], b[2], b[4] + .05)], "FIN-QO-DARK", kg=4, label="ASSUMED", states=road, level="L1")
+    b = B["mat under the crates"]; g.add("STR-4354", "Foam mat under the crates, road only", cube([*b[:4], .05, b[5] - .05]), A0, "FIN-FOAM-FIRM", kg=.2, label="ASSUMED", states=road)
+
+
+def stay(g):
+    """Bar that holds the glass door open, drawn with the door shut: level against leaf and wall."""
+    q = D["stay"]; x, z, w = q["x"], q["z"], q["wall"]; d, t = q["tube"]; (y0, y1), e, k = q["y"], q["eye"], q["slide"]; pin = lambda y: rod(4, d + 16, (x, y, z - d / 2 - 8))
+    eye = cube([w + 2.05, w + 6, y0 - 25, y0 + 25, z - 25, z + 25]) + cube([w + 5, x + 8, y0 - 8, y0 + 8, z - d / 2 - 6, z - d / 2 - 1]) + cube([w + 5, x + 8, y0 - 8, y0 + 8, z + d / 2 + 1, z + d / 2 + 6]) + pin(y0)
+    g.add("GRD-4061", "Eye of the glass door's stay on the wall with its pin", one(eye), A0, "FIN-QO-ZINC", "steel"); g.add("GRD-4062", "Bar of the glass door's stay", one(rod(d / 2, y1 - y0 + 16, (x, y0 - 8, z), "y") - rod(d / 2 - t, y1 - y0 - 16, (x, y0 + 8, z), "y") - pin(y0) - pin(y1)), A0, "FIN-QO-ZINC", "steel")
+    a, b = q["rail"]; leaf, th = q["back"]; r = cube([w + leaf, w + leaf + 2, a, b, z - 32, z + 32]) + cube([w + leaf, w + leaf + 9, a, b, z - 32, z - 28]) + cube([w + leaf, w + leaf + 9, a, b, z + 28, z + 32]) + cube([q["leaf"] + .05, w + leaf + 1, a, a + 20, z, z + 32]) + cube([q["leaf"] + .05, w + leaf + 1, b - 20, b, z, z + 32]); g.add("GRD-4063", "Rail along the foot of the glass door for the stay's slide", one(r), A0, "FIN-QO-STEEL", "stainless")
+    s = cube([w + leaf + 2.05, w + leaf + 3.8, y1 - k, y1 + k, z - 27.9, z + 27.9]) + cube([w + leaf + 3, x + 8, y1 - 8, y1 + 8, z - d / 2 - 6, z - d / 2 - 1]) + cube([w + leaf + 3, x + 8, y1 - 8, y1 + 8, z + d / 2 + 1, z + d / 2 + 6]) + pin(y1); g.add("GRD-4064", "Slide of the glass door's stay with its pin", one(s), A0, "FIN-QO-STEEL", "stainless")
 
 
 def tube(L, w, h, t): return box(L, w, h) - box(L + 2, w - 2 * t, h - 2 * t, (-1, t, t))
@@ -71,7 +80,7 @@ def tube(L, w, h, t): return box(L, w, h) - box(L + 2, w - 2 * t, h - 2 * t, (-1
 
 def load(g, B):
     q = D["crates"]; x0, x1, y0, y1, z0, z1 = q["box"]; w = (y1 - y0) / 2 - 1; t, l = q["t"], q["lid"]; L = x1 - x0; pick = lambda e: abs((e @ 1 - e @ 0).normalized().Z) > .999
-    s = soft(box(L, w, z1 - z0 - l), 18, pick) - box(L - 2 * t, w - 2 * t, z1, (t, t, t)); at = [(x0, y0, .05), (x0, y1 - w, .05)]; g.add("STR-4331", "Crate behind the folded steps, road only", s, at, "FIN-QO-LINER", kg=q["kg"], label="ASSUMED", states={"home": [None, None]}); g.add("STR-4332", "Lid of a crate, road only", soft(box(L, w, l - .2), 18, pick), [(x, y, z1 - l + .05) for x, y, _ in at], "FIN-QO-PALE", kg=.4, label="ASSUMED", states={"home": [None, None]})
+    s = soft(box(L, w, z1 - z0 - l), 18, pick) - box(L - 2 * t, w - 2 * t, z1, (t, t, t)); at = [(x0, y0, z0 + .05), (x0, y1 - w, z0 + .05)]; g.add("STR-4331", "Crate behind the folded steps, road only", s, at, "FIN-QO-LINER", kg=q["kg"], label="ASSUMED", states={"home": [None, None]}); g.add("STR-4332", "Lid of a crate, road only", soft(box(L, w, l - .2), 18, pick), [(x, y, z1 - l + .05) for x, y, _ in at], "FIN-QO-PALE", kg=.4, label="ASSUMED", states={"home": [None, None]})
     a, h = D["tub"], B["rinse tub, folded"]; r = a["road"]
     flat = soft(box(r[1] - r[0], r[3] - r[2], r[5] - r[4] - .1), 12); stand = lambda b: Location((b[0], b[2], b[5]), (0, 90, 0)); g.add("STR-4333", "Rinse tub, folded; at home on edge in the entrance cupboard, on the road flat on the crates", flat, [(r[0], r[2], r[4] + .05)], "FIN-QO-TANKTYPED", kg=a["kg"], label="ASSUMED", states={"home": [stand(h)]})
     a, h = D["cans"], B["folding cans for rinse water"]; r = a["road"]; t = (r[5] - r[4]) / 2; can = soft(box(r[1] - r[0], r[3] - r[2], t - .1), 8); g.add("STR-4334", "Folding can for rinse water, folded, used once", can, [(r[0], r[2], r[4] + .05 + i * t) for i in (0, 1)], "FIN-QO-LINER", kg=a["kg"], label="ASSUMED", states={"home": [stand([h[0] + i * t, 0, h[2], 0, 0, h[5] - 1.95]) for i in (0, 1)]})
@@ -103,4 +112,4 @@ def slots(g):
 
 
 def model(p):
-    B, _ = places(D); g, s = Group("INT"), Group("SHL"); rings(g); stops(g, B); crate_stops(g, B); on_top(g, B); load(g, B); curtain(g, B["bath curtain"]); slots(s); return Model("aisle", g.parts + s.parts, ("travel", "home"))
+    B, _ = places(D); g, s, c = Group("INT"), Group("SHL"), Group("CHA"); rings(g); stops(g, B); crate_stops(g, B); on_top(g, B); stay(c); load(g, B); curtain(g, B["bath curtain"]); slots(s); return Model("aisle", g.parts + s.parts + c.parts, ("travel", "home"))

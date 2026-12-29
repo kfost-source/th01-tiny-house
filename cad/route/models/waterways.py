@@ -84,7 +84,7 @@ def water_bay(g):
     m = D["metal"]; t, (z0, z1) = m["t"], m["z"]; e = 2.05; wall = 4676 - e;      # over the inside angle in the corner, 2 thick
     (x2, y2, _), (x4, y4, _), (x6, y6, _) = (B[n] for n in ("DV-102", "DV-104", "DV-106")); s = cube([x2 - t / 2, wall, e, e + t, z0, z1]) + cube([x2 - t / 2, x2 + t / 2, e, y2 - r - .05, z0, z1]) + cube([wall - t, wall, e, y6 + 5, z0, z1]) + cube([x4 + r + .05, wall, y4 - 5 - t / 2, y4 - 5 + t / 2, z0, z1]) + cube([x6 + r + .05, wall, y6 - 1 - t / 2, y6 - 1 + t / 2, z0, z1]); g.add("FRS-4329", "Metal from the walls to the three frost valves", one(s), A0, *AL)
     q = P["gauge_valves"]["AC-101"]["plate"]; g.add("FRS-4330", "Plate with the filling valves of both vessels", one(cube(q) + cube([4535, 4559, 217.85, q[2] + 1, 652, q[5]])), A0, "FIN-QO-ALU", kg=k["gauge"], label="ASSUMED")
-    w = [tuple(p) for p in P["places"]["suction_way"]]; sx, sy, sz = w[-1]; px, py, pz = P["places"]["water_bay"]["P-101"]["port"]; s = tube([*w, (x6 - r - .6, y6 + 2, D["frost_valves"]["z"][1] - 14)], 19, 15, 16) + tube([(sx, sy, sz + 1), (px, py, sz + 32), (px, py, pz - .05)], 19, 15, 16)      # to the frost valve and up to the pump's port
+    w = [tuple(p) for p in P["places"]["suction_way"]]; sx, sy, sz = w[-1]; px, py, pz = P["places"]["water_bay"]["P-101"]["port"]; s = tube([*w, (x6 - r - 1.6, y6 + 2, D["frost_valves"]["z"][1] - 14)], 19, 15, 16) + tube([(sx, sy, sz + 1), (px, py, sz + 32), (px, py, pz - .05)], 19, 15, 16)      # to the frost valve and up to the pump's port
     g.add("FRS-4331", "Suction pipe, last piece in the water bay, to the pump and its frost valve", one(s), A0, *PE)
 
 

@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # Ducts and silencers round the air exchanger on the shelf over the bath, hollow, in place of the plan's blocks. mm, plan axes. Read by models/air_ducts.py.
-# Places and outside sizes: the blocks of the same name in cad/route/plans/gooseneck-7400.yaml (interior 018b0330, accepted by climate e2dc8d7d). Marked "chosen": ASSUMED, chosen here for the drawing. The weights are the plan's.
+# Places and outside sizes: the blocks of the same name in cad/route/plans/gooseneck-7400.yaml (interior d06ae4a8, accepted by climate e2dc8d7d). Marked "chosen": ASSUMED, chosen here for the drawing. The weights are the plan's.
 plan: gooseneck-7400
 blocks:              # last read from floor plan 5; the plan file wins when it is there
   straight duct: [187, 373, 1002, 1300, 2250, 2400]
@@ -20,7 +20,7 @@ gap: 0.05
 shell: 25            # soft wall of a silencer; climate counts with 25 of wool
 neck: 10             # straight end of a taper in front of the exchanger, chosen: it clears the rim of the tray under the exchanger (5 out, up to z 2,148)
 port: {z: [2152, 2389]}      # the exchanger's faces are free between tray rim and lid; ports themselves to be read from the maker's sheet
-lining: {t: 25, x: [186, 853]}      # soft, air may touch it: ahead of the bed-side silencer (climate, rear-wall-leak.md section 5). It asks for 1.2 m, about 0.67 is straight and drawn; the rest goes round the two turns
+lining: 25           # soft, air may touch it: the wall of the fresh air duct and both its turns ahead of the bed-side silencer; 160 outside, 110 free inside (interior d06ae4a8, climate rear-wall-leak.md section 5). Sheet 0.3 outside it, drawn as thick as the other walls
 rest: {t: 4.9, x: [[200, 230], [480, 510], [800, 830]]}      # strips that carry the upper duct on the lower one, chosen
 shelf: 10            # the shelf's board under everything, chosen; the ducts deeper than its top are let into it
 stands:              # blocks of firm foam between shelf and ducts, chosen; clear of the hatch under the exchanger
@@ -33,6 +33,5 @@ stands:              # blocks of firm foam between shelf and ducts, chosen; clea
   - [385, 545, 700, 730, 2290, 2292]
   - [385, 545, 350, 380, 2110, 2130]
 undrawn:
-  - ["Lining round both turns of the fresh air duct, 0.5 m", "to be cut on site"]
   - ["Maker's round collars of 6 or 8 in, filters, dampers, clamps, insulation of the cold duct", "climate still chooses them"]
   - ["Duct from the bed-side silencer into the bed room with its grille", "interior and climate"]
