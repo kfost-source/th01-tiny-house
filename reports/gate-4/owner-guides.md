@@ -164,7 +164,7 @@ Branch `gate5/owner-guides-2`, on main c2ab1f71 and on the interior's branch `ga
 | Hot water | Forbidden until the trial at the tap: water page, arriving, quick start, card 7, pages 3, 4, 15, guide 5. The heater stays empty | `../gate-3/wiring-hot-lock.md` |
 | No tap until the reset | Card 7 and the water page name every state in which the water lamp is kept dark | the same |
 | Plumbing's nine places | Six were in. New: both hoses in summer too, drip water at the site, one climate unit out (card 3, with the gas leak first, because a stopped unit is also its sign) | `../gate-3/plumbing-three-points.md` |
-| Packing page | Rear axle counted again, about 4,050 of 4,100 lb (CALCULATED); **heights provisional** until measured on a real truck: front steps, arms, table in the bed, boxes A and C gone; landing rails, front beam and two folding stools on the cab's rack, 66.8 of 75 kg; nothing on the folded steps in either place, crates on the floor behind the rear ones. New picture `sim/loading/truck-with-steps.svg`; `plan.yaml`, `truck.svg` and `house.svg` still hold the load before. Leg pads beside the jack, rinse tub and two folding cans on the crates. Crates and chairs weigh 30.5 kg; the page said 25 and had left the chairs out | `../gate-2/plan-5-places.md`, `../gate-2/storage.md`, DEC-084 |
+| Packing page (**first state; newest in the section "The stand for the steps" below**) | Rear axle counted again, about 4,050 of 4,100 lb (CALCULATED); **heights provisional** until measured on a real truck: front steps, arms, table in the bed, boxes A and C gone; landing rails, front beam and two folding stools on the cab's rack, 66.8 of 75 kg; nothing on the folded steps in either place, crates on the floor behind the rear ones. New picture `sim/loading/truck-with-steps.svg`; `plan.yaml`, `truck.svg` and `house.svg` still hold the load before. Leg pads beside the jack, rinse tub and two folding cans on the crates. Crates and chairs weigh 30.5 kg; the page said 25 and had left the chairs out | `../gate-2/plan-5-places.md`, `../gate-2/storage.md`, DEC-084 |
 | Dosing machine | Pages 3, 14 and 17 say it at the start: both climate units off, gas fans seen running. **The sign at the machine's screen is for the dosing owner** | legal's finding of 2026-12-28, branch `compliance/legal-page-finish`, still to be merged |
 | Gas leak at the rear wall | Card 6: the units' own fans stop, the gas fans run on; way out by front door or bed window, the rear glass door only when the front way is blocked. Both signs for that door. Page 21: flames 3 m from the outdoor units (ASSUMED), rear steps empty at the tray alarm. Pages 3, 4, 14, 17: both units off, short visits | climate's `rear-wall-leak.md`, section 8, branch `gate3/climate-leak-paper` 1f9fbabc, still to be merged |
 | Electrician's checks | Page 4: cold switches and garden floats twice a year, twin stop wires every year, bar and own padlock at the rear boxes | wiring's `wiring-last-points.md`, branch `gate3/wiring-last-points` 4f9cab82, still to be merged |
@@ -194,3 +194,26 @@ Branch `gate5/owner-guides-2`, on main c2ab1f71 and on the interior's branch `ga
 14. **Steps, interior, from the reader of 2026-12-28:** who opens pins and latches while two people hold 55 kg; how one person at each end gets the flight over a sill 0.85 m up; whether the four blocks can come out before it; whether both feet of the front stop bar can be reached with the packet in place; a place for the front handrail's posts and all foot panels. Page 23 forbids taking a flight off until a trial has shown the first.
 15. **Garden, settled 2026-12-28:** page 22 rinses tub and pump with twice half a litre, at most 12.5 L go into each can, and the cans go out one at a time with shut caps, the empty tub first. New from the garden's reader: a pH strip before pumping, a tray under the filling cans, a loose rain cover outdoors. The strip reads 6 or more, with no upper limit, because spare baking soda alone gives a little over 8 (from memory; the garden agrees). The sheet under the cans: 0.5 mm polyethylene, about 900 x 500, 0.2 kg (ASSUMED), inside the folded tub.
 
+## The stand for the steps (2026-12-29)
+
+On `gate3/collect-after-124` 094eb6be, after the interior's DEC-092 (`../gate-2/steps-on-and-off.md`). **The stop stays, for hanging as well as for taking off:** nobody does either until the stand has passed trials 1 to 7, the front flight trial 8 too, and shell has said yes. The pages show the order those trials will test.
+
+| Page | What it says now |
+| --- | --- |
+| 23, taking off | A stand with a winch takes 42 kg before a latch opens; strip of paper as the sign, cords clipped on last, blocks, belts, painted mark. Crates between two stop bars, two belts, four loops, straps at 60 kg of pull at most, 20 mm free to the rear wall. Both people outside; one goes in by the front door |
+| 19, hanging | The stand carries, two long boards under the wheels, hook 1 opens only when every wheel stands. Handrail named |
+| 8, packing | 531 kg (1,172 lb); rack 74.2 of 75 kg; rear axle 4,160 lb left at least, weighed with a full tank; highest places one by one; ground boards on the front steps |
+| 6, 7, 10, 21 | Front steps out of the truck only after boxes and boards; the two long ladders are the slide and go on the rack last; box F goes in after the steps; push the glass door until its stay clicks |
+
+**A separate reader (Claude, a second program run, no person): 15 findings, worst a height limit up to 6 cm too generous on the packing page, ladders on the rack while they are needed as a slide, and a hook that opened before the wheels stood.** Worked in or listed here; the mends are read by their author only.
+
+**Open, for the interior**
+
+1. **Crates at home: the rear handrail (1,005 long, x 3,650 to 4,655) then lies 400 lower and runs about 184 mm into the folded steps.** `steps-on-and-off.md` lays it straight on the floor; it has no place in that case. CALCULATED from its own figures.
+2. How hands take boards and foot panels off, and put blocks and belts on, while the flight hangs on the stand: the pages say from the side, winch at rest.
+3. Can the one on the ground reach the rear stop bar at x 3,834, about 0.8 m inside the door?
+4. Where the two stand while the flight is turned in the truck's bed.
+5. The stand's minutes: set up, used twice, taken apart, bars and belts. The clock of 18:16 leaves them out, and its page says so.
+6. The rear door's loose plate (9 kg on the crates) against plate and flight as one piece: still two answers, point 11 above.
+
+Points 4, 12 and 14 above are answered on paper by the stand, apart from the trial.

@@ -3,7 +3,7 @@
 # people: 2 = needs two people by today's rules. together: two people, one drives and one guides, no quicker than one. both: true = two people do it in half the time. needs: steps that must be over first.
 start: "07:00"
 evening:    # the evening before, by daylight; two people share it. The day's own work gets shorter by it
-  - {id: boxes, min: [40, 60, 100], text: "Belongings weighed and boxed; boxes B and F in the truck, two straps each"}
+  - {id: boxes, min: [40, 60, 100], text: "Belongings weighed and boxed; box B in the truck, two straps; the others beside it"}
   - {id: panels, min: [14, 24, 40], src: "sim/service S15", text: "Ground panels in while they are DRY: in the morning there is dew"}
   - {id: machine, min: [20, 35, 60], text: "Dosing machine and its can emptied, no acid left aboard; its two legs and diagonal on (eight bolts, 15 minutes)"}
   - {id: crop, min: [10, 20, 40], text: "Ripe things picked, vines tied, mushrooms harvested or cooled"}
@@ -16,14 +16,14 @@ leave:
   - {id: outside, min: [6, 12, 20], needs: [bring], text: "Post breaker off, shore lead in; screens in"}
   - {id: lids, min: [3, 6, 12], needs: [garden], text: "Garden lids, plugs, pump pulses; sink washed"}
   - {id: water, min: [20, 38, 60], needs: [lids], src: "service study: whole drain about 38 minutes", text: "Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md)"}
-  - {id: inside, min: [6, 10, 20], needs: [water, bring], text: "Climate units, hob off; latches, windows; 12 L to cab. **All out but one**"}
-  - {id: power, min: [15, 26, 47], needs: [inside, outside], people: 2, text: "Red switch, roof solar off, one minute, measure; [steps up](23-taking-the-steps-off.md)"}      # 3, 6, 12 before the steps were drawn (DEC-073): two flights of 55 kg folded by two people, landing rails, foot panels, one flight strapped in the aisle, one in the truck: 12, 20, 35 more, ASSUMED
+  - {id: inside, min: [6, 10, 20], needs: [water, bring], text: "Climate units, hob off; latches, windows; 12 L to cab. **All out**"}
+  - {id: power, min: [15, 26, 47], needs: [inside, outside], people: 2, text: "Red switch, roof solar off, one minute, measure; [steps up](23-taking-the-steps-off.md)"}      # 3, 6, 12 before the steps were drawn (DEC-073): two flights of 55 kg folded by two people, landing rails, foot panels, one flight strapped in the aisle, one in the truck: 12, 20, 35 more, ASSUMED. The stand of DEC-092, its set-up, two uses and taking apart, the stop bars and belts have no minutes yet: its trial gives them
   - {id: waste, min: [8, 13, 20], needs: [power], src: "sim/service J05", text: "Both waste tanks empty"}
-  - {id: ladders, min: [8, 15, 25], needs: [power, waste], people: 2, text: "Window ladders onto the rack, tied"}
+  - {id: ladders, min: [8, 15, 25], needs: [power, waste], people: 2, text: "Window ladders down, long ones beside the truck"}
   - {id: straps, min: [2, 4, 8], needs: [ladders], text: "House straps off. Somebody stays here now"}
   - {id: anchors, min: [3, 6, 12], needs: [straps], text: "Caps on the six anchors; they stay"}
   - {id: prop, min: [3, 6, 12], needs: [anchors], text: "Neck prop out, rear jacks up"}
-  - {id: bed, min: [10, 20, 35], needs: [prop], both: true, text: "Rest of packing part 1"}
+  - {id: bed, min: [10, 20, 35], needs: [prop], people: 2, both: true, text: "Packing part 1, long ladders last"}
   - {id: hitch, min: [20, 35, 60], needs: [bed], together: true, text: "[Hitching](7-hitching.md), every test"}
   - {id: tyres, min: [6, 10, 16], needs: [hitch], src: "sim/service J14", text: "**Both battery gas pipes folded, caught.** Tyres, wheel nuts"}
   - {id: part2, min: [10, 15, 25], needs: [hitch], text: "Packing part 2"}

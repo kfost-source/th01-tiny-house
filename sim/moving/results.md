@@ -41,7 +41,7 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 
 | Step | Quick | Likely | Slow | From |
 | --- | --- | --- | --- | --- |
-| Belongings weighed and boxed; boxes B and F in the truck, two straps each | 40 | 60 | 100 | our guess |
+| Belongings weighed and boxed; box B in the truck, two straps; the others beside it | 40 | 60 | 100 | our guess |
 | Ground panels in while they are DRY: in the morning there is dew | 14 | 24 | 40 | sim/service S15 |
 | Dosing machine and its can emptied, no acid left aboard; its two legs and diagonal on (eight bolts, 15 minutes) | 20 | 35 | 60 | our guess |
 | Ripe things picked, vines tied, mushrooms harvested or cooled | 10 | 20 | 40 | our guess |
@@ -58,14 +58,14 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | Post breaker off, shore lead in; screens in | 6 | 12 | 20 | our guess |
 | Garden lids, plugs, pump pulses; sink washed | 3 | 6 | 12 | our guess |
 | Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) | 20 | 38 | 60 | service study: whole drain about 38 minutes |
-| Climate units, hob off; latches, windows; 12 L to cab. **All out but one** | 6 | 10 | 20 | our guess |
+| Climate units, hob off; latches, windows; 12 L to cab. **All out** | 6 | 10 | 20 | our guess |
 | Red switch, roof solar off, one minute, measure; [steps up](23-taking-the-steps-off.md) | 15 | 26 | 47 | our guess |
 | Both waste tanks empty | 8 | 13 | 20 | sim/service J05 |
-| Window ladders onto the rack, tied | 8 | 15 | 25 | our guess |
+| Window ladders down, long ones beside the truck | 8 | 15 | 25 | our guess |
 | House straps off. Somebody stays here now | 2 | 4 | 8 | our guess |
 | Caps on the six anchors; they stay | 3 | 6 | 12 | our guess |
 | Neck prop out, rear jacks up | 3 | 6 | 12 | our guess |
-| Rest of packing part 1 | 10 | 20 | 35 | our guess |
+| Packing part 1, long ladders last | 10 | 20 | 35 | our guess |
 | [Hitching](7-hitching.md), every test | 20 | 35 | 60 | our guess |
 | **Both battery gas pipes folded, caught.** Tyres, wheel nuts | 6 | 10 | 16 | sim/service J14 |
 | Packing part 2 | 10 | 15 | 25 | our guess |
