@@ -53,6 +53,14 @@
 - **Storm strap on the door side: frame x 3,305,** clear of the front step.
 - **Weight: about 3 kg more,** CALCULATED and ASSUMED, before coupler, rear jacks and eyes.
 - **Files:** [page](gate-4/quick-move-trailer.md), `sim/gooseneck/quick_move.*`, DEC-095. **Next:** interior's loads, then frame file and CAD; the crush tube's crash run. Still to be copied to Kurt's main folder.
+## Leaving in about an hour and a half: wiring's four answers (2026-12-29)
+
+- [The page](gate-3/quick-to-move-wiring.md), on paper, sums CALCULATED on ASSUMED resistances. **Today's bans stay until an electrician has said yes.**
+- **Power with six ground straps on:** on the house's own power with the cord out, a list of conditions is ready for the electrician. **On a post only with a device that also opens the post's earth wire;** makers have announced such devices, we found none to buy.
+- **Front step in glass fibre, hanging clear of the ground.** A metal step standing on the ground makes a hand on a live door frame deadly.
+- **Both halves fill together in about 3 minutes** with a converter of 8 A each (+0.7 kg); a dead short is still found. To try on a bench.
+- **Six contacts for the folded steps,** two of them say "down and locked".
+- One separate reader, ten findings worked in, mends read by their author only. Still to be copied to Kurt's computer.
 
 ## Making the house quick to move, a proposal (2026-12-29)
 
