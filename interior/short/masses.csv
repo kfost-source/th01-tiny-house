@@ -148,7 +148,6 @@ rear_guard_tape,"front side reflector, door side",0.1,-72,2289,1065,95
 rear_guard_tape,"rear side lamp and reflector, sun side",0.1,4738,-143,1065,95
 rear_guard_tape,"rear side lamp and reflector, door side",0.1,4738,2289,1065,95
 rear_guard_tape,"stay of the glass door, against the wall",1.6,4826,636,925,23
-solar,ground panels,110,2365,1163,1445,2050
 power_wiring,wiring,63,2038,1073,2745,4676
 climate,ducts,13.7,2038,1073,2745,4676
 interior,"floor, wall and ceiling finishes, trim, lamps",81,2038,1073,2745,4676
@@ -169,8 +168,6 @@ solar,roof panel far 1,14,-1489,1689,3435,2054
 solar,roof panel far 2,14,575,1689,3435,2054
 solar,roof panel sun 1,14,-1489,482,3435,2054
 solar,roof panel sun 2,14,575,482,3435,2054
-solar,roof panel far 3,14,2639,1689,3435,2054
-solar,"roof panel rear, crosswise",14,4221,1073,3435,2054
 trailer_extras,escape ladder at the bath window,4,1125,685,1795,100
 battery,"rest of the weight list, battery",83,3070,829,498,653
 shell,"rest of the weight list, shell",8,2038,1073,2745,4676
@@ -194,7 +191,6 @@ small_items,Heated covers for the two tanks under the floor,12.0,4105,1094,622,6
 small_items,Dosing machine base and road mounts,20.0,3704,355,1560,997
 small_items,Side walls of the dosing machine bay,12.0,3704,355,1560,997
 small_items,Dosing machine parts chosen in December,5.0,3704,355,1560,997
-small_items,Outside storage for the ground panels,8.0,2365,1163,1445,2050
 small_items,Baffle in the drinking tank,3.0,2642,400,1190,945
 small_items,Tank and pump for caught water,4.0,240,1895,1370,460
 small_items,Ladder at the bed window,4.0,-1300,1946,2094,500

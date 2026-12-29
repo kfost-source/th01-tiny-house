@@ -30,7 +30,6 @@ TH01-PWR-BAT-0001-A,"Battery box, closed, wall as one block of tray, foam and ba
 TH01-PWR-BAT-0002-A,"Battery pack 5.12 kWh, EG4 LifePower4 V2",6,45.2000,SOURCED,bought,none,L1,EG4,battery
 TH01-PWR-INV-0002-A,"Inverter/charger 48 V, 3 kVA, 120 V",2,19.0000,SOURCED,bought,none,L1,Victron,power_wiring
 TH01-PWR-SOL-0001-A,"Roof solar panel 430 W with mount, space 35 mm high",6,14.0000,ASSUMED,bought,none,L1,none,solar
-TH01-PWR-SOL-0101-A,Ground solar panel 430 W with backing,8,13.8000,ASSUMED,bought,none,L1,none,solar
 TH01-WAT-FRS-0001-A,Drinking water tank 200 L with baffle,1,17.0000,ASSUMED,bought,none,L1,none,water_system
 TH01-WAT-FRS-0002-A,"Water treatment and pumps, reserved space",1,48.0000,ASSUMED,bought,none,L1,none,water_system
 TH01-WAT-GRY-0001-A,Greywater tank 120 L,1,8.4000,ASSUMED,bought,none,L1,none,water_system

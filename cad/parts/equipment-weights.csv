@@ -36,4 +36,3 @@ TH01-PWR-SOL-0001-A,"Roof solar panel 430 W with mount, space 35 mm high",6,84.0
 TH01-PWR-BAT-0001-A,"Battery box, closed, wall as one block of tray, foam and barrier",1,45.0,44.8,0.2,"typed, ASSUMED",battery line less six packs,
 TH01-PWR-BAT-0002-A,"Battery pack 5.12 kWh, EG4 LifePower4 V2",6,271.2,271.2,0.0,"typed, SOURCED",battery line,EG4 product page
 TH01-PWR-INV-0002-A,"Inverter/charger 48 V, 3 kVA, 120 V",2,38.0,38,0.0,"typed, SOURCED","part of the 85 kg power bay row, DEC-024",maker's sheet
-TH01-PWR-SOL-0101-A,Ground solar panel 430 W with backing,8,110.4,110.0,0.4,"typed, ASSUMED",solar: ground panels,"panel 7.3 SOURCED + backing 6.5 ASSUMED, savings.yaml"
