@@ -30,8 +30,8 @@
 - [ ] **All outside work first:** pump, filter, drinking water in from the truck; all drain knobs and the tank's lever SHUT; tank filled, hose away, ground dry. <!-- controls, SAF-11, electrical -->
 - [ ] [Shore power](12-shore-power.md): which outlet, test, plug in, read the volts **inside. From then on nobody outside touches the house.** Over the limit: its step 4.*† <!-- FM-P25, M-46, electrical -->
 - [ ] Knob to Arrival. <!-- controls -->
-- [ ] By day: [every alarm tested](20-testing-an-alarm.md), every ground-fault breaker too.* <!-- SAF-41, SAF-34, SAF-45 -->
-- [ ] [Garden](9-garden-on-the-road.md): clean water in, moving in every loop, no puddle? **Today.*** <!-- controls -->
+- [ ] By day: [every alarm tested](20-testing-an-alarm.md), ground-fault breakers too.* <!-- SAF-41, SAF-34, SAF-45 -->
+- [ ] [Garden](9-garden-on-the-road.md) (**once filled, the house stays**): clean water in, moving, no puddle? **Today.*** <!-- controls -->
 - [ ] [Filling again](11-water.md). **[Tap water after a move](15-water-after-a-move.md): bottled water only, no shower,** until a laboratory has found it clean.* **Hot water is forbidden for now, its breaker stays off:** [Water](11-water.md).† <!-- SAF-12, SAF-34, M-48 -->
 - [ ] Taps shut: 2-minute leak test. <!-- controls, water -->
 - [ ] Two 15 L (4 gal) canisters full; **one always stays full.***† <!-- M-42 -->

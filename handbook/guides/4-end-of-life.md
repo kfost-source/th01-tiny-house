@@ -8,7 +8,7 @@
 
 1. Park it, legs down, wheels chocked, anchors set. Nobody lives in it any more. <!-- SAF-16, SAF-17 -->
 2. **Refrigerant:** a technician with the proper licence empties both climate units and the refrigerator. Letting the gas out on purpose is against US law, and this gas can burn. Cut no pipe before that. <!-- guides, SAF-25 -->
-3. **Water:** heater breaker off first, then drain. Waste tank to a dump station. <!-- SAF-34, SAF-22 -->
+3. **Water:** heater breaker off first, then drain. Waste tank to a dump station. **Garden's loops: [every drain is forbidden](../routines/9-garden-on-the-road.md); a water specialist takes that water.*** <!-- SAF-34, SAF-22 -->
 4. **Electricity:** an electrician disconnects shore, solar and battery. Solar panels stay live in daylight. Leave opening the battery box to an electrician. <!-- SAF-09, NO RULE -->
 5. **Battery:** ask the maker or the installer where it goes. Household waste is forbidden for it. Swollen, wet, hot or once in a fire: leave it where it is, call the fire service. <!-- guides, SAF-02 -->
 6. **Chemicals:** acid and plant food go to the hazardous-waste collection, each in its own closed container. Keep them apart and out of every drain. <!-- SAF-15, NO RULE -->

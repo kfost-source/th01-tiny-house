@@ -16,7 +16,7 @@
 **Inside**
 
 - [ ] Climate units, hob off, plugs out. <!-- controls -->
-- [ ] **[Garden](9-garden-on-the-road.md) first:** tanks at 25 L (7 gal), **roots wet.*** <!-- controls, guides -->
+- [ ] **[Garden](9-garden-on-the-road.md) loops filled: stay parked.** Empty: garden pumps off.* <!-- controls, guides -->
 - [ ] Knob to Travel. **Water heater's breaker off the evening before; its water still scalds. House water: mild all the way, [page 15](15-water-after-a-move.md), else [page 11](11-water.md).** **Drinking tank and both waste tanks: waste tanks rinsed, house level to 1° (17 mm in a metre), valve open at least 3 minutes and until one minute after the last run, then shut. Waste tanks after the red switch.** **Slower than before? A blocked hole: clear it, or stay parked.*** <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
 - [ ] Dosing machine: can empty, holder on, both legs tight, no acid aboard, tray dry. Refrigerator stays on. <!-- dosing, SAF-15, controls -->
 - [ ] Every latch, vent, skylight, **window and door shut.*** <!-- SAF-05, windows -->

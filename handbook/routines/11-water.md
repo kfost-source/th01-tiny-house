@@ -16,18 +16,18 @@ One person in gloves, by hand sums: 8½ to 14 minutes. **No single handle.** No 
 4. Heater bay, two cups of water: one into the door side must arrive outdoors, one into the funnel must stay away. **Else leave the heater full.** Lever for both drains: one second, look, then fully.* **Shower, front corner: two more. Kitchen sink: two more.*** <!-- water -->
 5. Open kitchen, basin and shower taps. Leave them open. <!-- water -->
 6. Clip the toilet's flush open. Pull the three rinse valves' levers.* <!-- water -->
-7. **Garden's feed tank, rear corner: open both valves, undo the pump's plug.** Then the toilet: block the flap open.* <!-- water -->
+7. **Garden's feed tank (clean water), rear corner: open both valves, undo the pump's plug.** Then the toilet: block the flap open.* <!-- water -->
 8. Shower: once the corner has stopped running, bail and wipe the pan dry. <!-- water -->
 9. Water bay: pump and filter out, into the truck.* <!-- water -->
 10. From the side: every outlet has run and stopped. Hang up the EMPTY tag. <!-- water -->
 
-In frost without heat empty garden and waste tanks too: about 38 minutes in all.* **People first: if anybody is in danger, leave the water.** Keep off the wet ground: ice. <!-- water, SAF-22, guides -->
+In frost without heat empty both waste tanks too. **Garden loops stay full, [every drain is forbidden](9-garden-on-the-road.md) for them.*** **People first: if anybody is in danger, leave the water.** Keep off the wet ground: ice. <!-- water, SAF-22, guides -->
 
 **Away three days or more:** drain; standing water is forbidden.* <!-- water, SAF-12 -->
 
 ## Filling again
 
-1. **After any drain: bottled water only, no tap, no shower.** See [Tap water after a move](15-water-after-a-move.md).*† <!-- SAF-12, water, M-16 -->
+1. **After any drain: bottled water only, no tap, no shower.** See [page 15](15-water-after-a-move.md).*† <!-- SAF-12, water, M-16 -->
 2. **Heater breaker still off.** Pump and filter in, **tank's lever SHUT,** all drain knobs shut, fill the tank, then the frost lock reset. Water breaker on. <!-- water -->
 3. **Until hot water is allowed the valve before the heater stays shut.** Later: its hand vent open until water comes, then shut. Each cold tap until no air comes; stand back, off mouth and skin. Only then, if allowed, the heater breaker.* <!-- water, SAF-34 -->
 4. Button FILL (planned): only once hot water is allowed, heater breaker off. One press, 4 minutes of pump, **every hot tap shut within 10.*** <!-- water, electrical, SAF-18 -->

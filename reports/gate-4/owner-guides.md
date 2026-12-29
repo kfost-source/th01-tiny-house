@@ -283,3 +283,25 @@ Read by their author only.
 ## After a fire (2026-12-29)
 
 SAF-45's new sentence (provisional, shared numbers): **after any fire nobody tows the house or sleeps in it until an engineer has looked at the frame's rails,** since this aluminium stays weaker after it has cooled. It stands on card 1 behind going back in, and on top of the page before driving off. The pages say "any fire" and leave out the rule's 150 °C, because nobody at the house can tell how hot a rail was. The time the heat needs past the fire floor (5 to 6 minutes, CALCULATED elsewhere) stands on no page: every handbook page was searched, and none gives minutes to stay.
+
+## Garden water out of every drain (2026-12-29)
+
+**In force at once (SAF-46, HZ-77): water from the garden's three loops is forbidden in every drain, so a house whose loops are filled stays where it is.** The older pages pumped that water into the kitchen sink on moving morning. Found and changed:
+
+| Page | Was | Now |
+| --- | --- | --- |
+| 9, garden on the road | three tanks into the kitchen sink | box at the top: forbidden, stays in the loops, house stays; whoever wants to move leaves the loops empty |
+| 10 and `sim/moving/day.yaml` | "garden tanks down to 12, 8, 5 L", "sink washed" | "forbidden today"; the minutes are kept for the later way outdoors |
+| 2, before driving off | tanks at 25 L | loops filled: stay parked |
+| 11 and card 4, frost without heat | garden tanks emptied by hand | only the waste tanks; the loops stay full and may freeze |
+| 14, 4, the dosing machine's cleaning and "new water" | tub emptied through the funnel | stopped, because the tub may hold garden water; **plumbing and dosing have to say whether the can's rule (pH 7 or more, rear tank) covers the tub** |
+| Card 14 | acid in a drain | garden water in a drain: the same, everybody out (the guides' own strict reading) |
+| Guide 4, end of life | | loops: a water specialist takes that water |
+
+**A separate reader (Claude, a second program run, no person) had eight findings, all worked in, read by their author only. The worst: the weekly page still asked for 20 L of garden water to be changed.** Now the change is forbidden there too; the page on the first day says that a filled house stays; card 0 leads garden water in a drain to card 14; spills go into a closed bucket; the clock for dry taps is ruled out at a leak, bad water, salt, any alarm or after the hot water has shut itself off; adapters give way to a cord for each outlet.
+
+**Open:** the loops' overflow pipes end above the garden's floor tray by `../gate-3/garden-interfaces.md`, while ICD-02 calls it still to be designed. How the loops are changed when they are due: today they have no way out, so nobody should fill them who cannot keep them.
+
+## The post's amperes and dry taps (2026-12-29)
+
+Wiring's words (`wiring-program-wires.md`, da71a300, `gate3/wiring-program-wires`), planned: page 12 says that the panel is told the outlet's number, again after every power cut, and that nobody else sets amperes; 12 A for half A alone on 20 or 15, 14 and 10 A on 30. Card 7 names the wind-up clock in the water bay for dry taps after the control program stopped: leak first, and with a dark water lamp no tap.

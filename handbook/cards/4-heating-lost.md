@@ -35,10 +35,10 @@
 
 1. **Water heater's breaker off first.** Empty, it burns.† <!-- SAF-34, M-23 -->
 2. Everybody 2 m (7 ft) away, then [drain the water](../routines/11-water.md).† <!-- water, SAF-22, M-52 -->
-3. By hand: garden, both waste tanks.† <!-- water, M-52 -->
+3. By hand: both waste tanks.† **Garden loops stay full.*** <!-- water, M-52 -->
 4. Drained water: ice. <!-- water, SAF-22 -->
 
-**Back in:** cause fixed, rooms warm, alarms silent.* Water heater's breaker: only once its tank is full.† <!-- M-41, M-23 -->
+**Back in:** cause fixed, rooms warm, alarms silent.* Water heater's breaker: only once full.† <!-- M-41, M-23 -->
 
 ---
 \* provisional, may still change. † still to be designed, or rules disagree: M-23, M-36, M-52: [list](../../interfaces/mismatches.md).

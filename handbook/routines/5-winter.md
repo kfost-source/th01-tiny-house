@@ -26,7 +26,7 @@
 - [ ] **Night under 50 °F (10 °C) on a post: showers, once allowed, over by 16:00; dishes done by 19:00; hob 30 minutes at most, off by 19:30; 17:00 to 22:00 no hair dryer or big tool.*** <!-- climate -->
 - [ ] **Forecast low under your line on [card 4](../cards/4-heating-lost.md): nobody sleeps here. Both battery halves at 90%: a half short at 20:00, leave then; 22:00, hot water done, read again, short: leave. Nobody in bed before. Bed door open, bed fan running, climate units on high all night, thermometer at bed.** Warm vehicle at hand. [Shore power](12-shore-power.md).* <!-- climate, electrical, M-36, SAF-43 -->
 - [ ] **No night in the raised bed until its door closes itself and has been tried.*** <!-- climate, SAF-10 -->
-- [ ] Whoever needs help to leave, every pet: always with company.* <!-- SYS-006 -->
+- [ ] Helpless people, pets: always with company.* <!-- SYS-006 -->
 
 **After snow**
 
@@ -41,7 +41,7 @@
 
 **Leaving the house for the winter**
 
-- [ ] Water heater's breaker off first. [Drain all water](11-water.md); a plumber blows the pipes out, house warm.* Empty every tank. Dosing machine, bottles and probes to a room above 41 °F (5 °C).† <!-- water, dosing, SAF-22, SAF-34, M-52 -->
+- [ ] Water heater's breaker off first. [Drain](11-water.md); a plumber blows the pipes out, house warm.* Waste tanks too. **Garden loops [stay full](9-garden-on-the-road.md).*** Dosing machine, bottles and probes to a room above 41 °F (5 °C).† <!-- water, dosing, SAF-22, SAF-34, M-52 -->
 - [ ] **Battery: an electrician pulls both service plugs.** With only the main switch off, relays, sensors and gas fans empty it in about three weeks, and both halves lock.* <!-- electrical -->
 - [ ] Anchors stay fitted. <!-- SAF-17 -->
 
