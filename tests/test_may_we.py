@@ -377,3 +377,7 @@ def test_the_battery_counts_from_ten_in_the_evening():
     for h in (None, 9, 12, 19, 21): x = cold(h); assert x["answer"] == W.NO and x["count"] == 1 and "Not yet" in text(x) and "Read it again at 22:00" in text(x), h
     assert "Not yet" in text(cold(19, soc_shunt_a=60)); x = text(cold(20, soc_shunt_a=60)); assert "leave now" in x and "Not yet" not in x and all("leave now" in text(cold(h, soc_bms_b=88)) for h in (20, 21, 22, 2)); assert sleep(hour=19)["answer"] == W.NONE
     b, put, _, _ = bridge(); b.data(0, report(t_out=6)); tell(b, {**NIGHT, "s_low": 5, "s_gust": 8}); b.tick(1, 19); assert "Not yet" in text(page(put)); b.data(2, report(t_out=6)); b.tick(2, 22); assert "Not yet" not in text(page(put))
+
+
+def test_the_rear_steps_out_of_use_refuse_the_night_whatever_is_ticked():
+    [x] = [o for o in L["open"] if "rear steps are out of use" in o[1]]; assert x[0] == "sleep"; y = sleep(L={**SETTLED, "open": [x]}); assert y["answer"] == W.NO and y["count"] == 1 and "rear steps are out of use" in text(y)
