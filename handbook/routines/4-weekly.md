@@ -26,7 +26,7 @@ A climate unit hangs above it, and its gas can burn. <!-- climate, SAF-25 -->
 - [ ] **A gas fan is missing or stands still: no work here, and the climate units stay off.*** <!-- climate, SAF-25 -->
 - [ ] **Scrubbing, hoses, an electronics box open:** unplug the machine first, at the plug outside the gas area.* <!-- climate, dosing -->
 - [ ] **With power, electronics boxes shut, touch no plug:** calibration, safety test, probes, "new water", pouring in cleaner and pressing Start.* <!-- climate, dosing -->
-- [ ] **Cleaning cycle, about 35 minutes:** shut the machine's doors, watch the [tub](17-rejected-food-can.md) all the time from the aisle toward the front door, 7 ft (2 m) from the climate units. The glass door may be shut. Only when it is over 37 °F (3 °C) outside.* <!-- climate, dosing -->
+- [ ] **Cleaning cycle, about 35 minutes:** shut the machine's doors, watch the [tub](14-plant-food.md) all the time from the aisle toward the front door, 7 ft (2 m) from the climate units. The glass door may be shut. Only when it is over 37 °F (3 °C) outside.* <!-- climate, dosing -->
 - [ ] **Calibration** may stop after each probe, for pH after both cups. All probes back in place before "Finish". Left in a hurry: probes back first, only then OK. **Safety test:** in one go, 5 minutes. Start a few days before a probe is due.* <!-- climate, dosing -->
 - [ ] **Gas warning: out by the front door, touch nothing,** [card 6](../cards/6-refrigerant-leak.md). The machine loses its power by itself (planned).* <!-- climate, SAF-25 -->
 - [ ] Finished: climate units on again. <!-- NO RULE -->

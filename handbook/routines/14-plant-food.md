@@ -37,6 +37,18 @@
 
 **What the machine throws away** may hold acid. It goes into its own can, emptied every day: [the can](17-rejected-food-can.md). Water in the machine's own tray too: by jug into the can.* <!-- dosing, SAF-15 -->
 
+## Cleaning the machine, or telling it that the water is new
+
+**[Gas rules](4-weekly.md) first.** <!-- climate, SAF-25 -->
+
+**Up to 11 gal (40 L): into a 16 gal (60 L) tub. Somebody watches it all the time.** Tub, fittings: still to be built.* <!-- dosing -->
+
+- [ ] **Empty the rear dirty tank first:** 12 gal (45 L) must be free. <!-- dosing, water -->
+- [ ] **Hose, both floats to the tub, cleaning: acid bottle out;** then soda in, mixed as for [the can](17-rejected-food-can.md). <!-- dosing -->
+- [ ] **Cleaning:** After an acid alarm only when an ordinary drain into the can tested 7 or more. <!-- dosing -->
+- [ ] **New water:** the acid bottle stays in, so nobody leaves the room. <!-- dosing -->
+- [ ] Afterwards stir and test with the **hand meter,** cleaner bleaches strips. 7 or more: jug by jug through the funnel behind the machine. <!-- dosing, water -->
+
 ## Acid and a move
 
 **Acid stays off the house on every move, in any weather, also out of the shower.** The can travels empty. A new bottle waits at the new place.* <!-- water, SAF-15 -->

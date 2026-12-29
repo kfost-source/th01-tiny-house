@@ -35,7 +35,7 @@
 **The next morning**
 
 - [ ] **No acid aboard yet, so no feeding and no "new water":** [Plant food](14-plant-food.md).† <!-- SAF-15, M-55 -->
-- [ ] Once acid may come aboard: waste tank nearly empty, 160 L (42 gal) of water at hand. Tell the dosing machine the water is new: [tub, soda first](17-rejected-food-can.md). Feed all three loops, then lamps on. <!-- food, dosing -->
+- [ ] Once acid may come aboard: waste tank nearly empty, 160 L (42 gal) of water at hand. Tell the dosing machine the water is new: [tub, soda first](14-plant-food.md). Feed all three loops, then lamps on. <!-- food, dosing -->
 
 **After the first drive, then once a year: the pipe behind the dosing machine**
 
