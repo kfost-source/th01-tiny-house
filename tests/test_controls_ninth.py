@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Control program, ninth round. Everything here is SIMULATED."""
 import pytest
 from test_controls_ready import H, L, says, words
