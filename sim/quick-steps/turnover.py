@@ -26,11 +26,11 @@ def beam(d):
     return out
 
 
-def points(d): return [p for t in treads(d) for p in t] + beam(d) + [tuple(p) for p in T[d]["plate"]["outline"]]
+def points(d): return [(y, z) for a, b, z in T[d].get("ribs", []) for y in (a, b)] + [p for t in treads(d) for p in t] + beam(d) + [tuple(p) for p in T[d]["plate"]["outline"]]
 def turn(p, a): c, s = math.cos(math.radians(a)), math.sin(math.radians(a)); x, z = p[0] - PV[0], p[1] - PV[1]; return PV[0] + x * c - z * s, PV[1] + x * s + z * c
 
 
-def plate_kg(d): o = T[d]["plate"]["outline"]; return abs(sum(x1 * z2 - x2 * z1 for (x1, z1), (x2, z2) in zip(o, o[1:] + o[:1]))) / 2 * T["plate"]["t"] * P["steel"]["kg_m3"] * 2e-9
+def plate_kg(d): o = T[d]["plate"]["outline"]; return abs(sum(x1 * z2 - x2 * z1 for (x1, z1), (x2, z2) in zip(o, o[1:] + o[:1]))) / 2 * T["plate"]["t"] * T[T["plate"]["of"]]["kg_m3"] * 2e-9
 
 
 def lying(d):
@@ -46,6 +46,7 @@ def passing(d):
     if d == "rear":
         near = 1e9
         o = q["plate"]["outline"]; b = beam(d); shapes = [[(t[0], t[1]), (t[2], t[3]), (t[0], t[2]), (t[1], t[3])] for t in treads(d)] + [[(b[0], b[1]), (b[2], b[3]), (b[0], b[2]), (b[1], b[3])], list(zip(o, o[1:] + o[:1]))]
+        shapes += [[((a, -204), (a, z)), ((a, z), (b, z)), ((b, z), (b, -204))] for a, b, z in q.get("ribs", [])]
         for sh in shapes:
             for (x1, z1), (x2, z2) in sh:
                 for k in range(41):
@@ -56,25 +57,53 @@ def passing(d):
     return r
 
 
+def sink(d, one, down, edge):
+    """How far the lowest edge goes down because the plate bends, mm; plate cut into five straight pieces, beam and pads not counted."""
+    z = T[d]["arm_z"] + 25; p = [tuple(PV), (-150, 40), (-120, -25), (19, -25), (60, -100), (67 if d == "front" else 240, z)]; s = 0
+    for (a, b), (c, e) in zip(p, p[1:]):
+        y, v = (a + c) / 2, (b + e) / 2; h = T["plate"]["strip"] if e > -60 else T["plate"]["down"]; s += abs(down * (y - PV[0]) - one * (PV[1] - v)) * math.hypot(c - a, e - b) / (T["laminate"]["E"] * T["plate"]["t"] * h**3 / 12) * (edge - y)
+    return s
+
+
+def joint(d): s, u, n = line(d); m = (T["first"] + T["go"] + T["deep"] / 2, T[d]["tops"][1] - 15); return [(m[0] + k * u[0], m[1] + k * u[1]) for k in T[d]["joint"]]
+
+
+def thin_tread():
+    """First rear tread, 8 thick with two ribs, one foot of 2 kN in the middle of it, carried by one rib alone: breaking factor and sink."""
+    L = gap("rear") - 40 - 2 * T["plate"]["t"]; a, b, z = T["rear"]["ribs"][0]; t, h = b - a, -204 - z; m = T["laminate"]; return m["break_mpa"] / (2000 * L / 4 / (t * h**2 / 6)), 2000 * L**3 / 48 / m["E"] / (t * h**3 / 12), L
+
+
+def bolts_inside(d):
+    """Least distance of a joint bolt from the plate's outline, mm; negative when outside."""
+    o = T[d]["plate"]["outline"]; r = []
+    for y, z in joint(d):
+        inside = False; near = 1e9
+        for (a, b), (c, e) in zip(o, o[1:] + o[:1]):
+            if (b > z) != (e > z) and y < (c - a) * (z - b) / (e - b) + a: inside = not inside
+            k = max(0, min(1, ((y - a) * (c - a) + (z - b) * (e - b)) / ((c - a)**2 + (e - b)**2))); near = min(near, math.hypot(y - a - k * (c - a), z - b - k * (e - b)))
+        r.append(near if inside else -near)
+    return min(r)
+
+
 def forces(d, N=4000):
     """Two people on the lowest edge. The plate's strip over the sill is summed at its own middle, z -25, at both ends; its leg at the arm."""
-    q = T[d]; edge = T["first"] + 2 * T["go"] + T["deep"] - 50; s = .5 + P["load"]["off_middle"] / gap(d); lever = PV[1] - q["arm_z"]; push = N * (edge - PV[0]) / lever; one, down = push * s, N * s; pl = T["plate"]; Y = P["steel"]["yield_mpa"]
+    q = T[d]; edge = T["first"] + 2 * T["go"] + T["deep"] - 50; s = .5 + P["load"]["off_middle"] / gap(d); lever = PV[1] - q["arm_z"]; push = N * (edge - PV[0]) / lever; one, down = push * s, N * s; pl = T["plate"]; Y = T[pl["of"]]["break_mpa"]
     m = lambda y, z: abs(down * (y - PV[0]) - one * (PV[1] - z)); strip = max(m(y, -25) for y in (-120, 10)) / (pl["t"] * pl["strip"]**2 / 6) + one / pl["t"] / pl["strip"]; leg = m(67 if d == "front" else 240, q["arm_z"] + 25) / (pl["t"] * pl["down"]**2 / 6) + down / pl["t"] / pl["down"]
     over = m(150, -100) / (pl["t"] * 100**2 / 6) + one / pl["t"] / 100 if d == "rear" else 0
-    sec = B.box(P["beam"]["b"], P["beam"]["h"], P["beam"]["t"]); sl = line(d)[0]; first_bolt = T["first"] + T["go"] + T["deep"] / 2 + T[d]["joint"][1] * math.cos(sl); arm = edge - first_bolt; w = B.box(*P["cross"]["light"][:1] * 2, P["cross"]["light"][1])["w"]; ew = ({"plate_over_bar": Y / over} if over else {}) | dict(edge=edge, pedestal_knm=one * (PV[1]) / 1e6, seat_all=push / 1e3, one_side=one / 1e3, pivot_down=down / 1e3, plate_over_sill=Y / strip, plate_down=Y / leg, beam=P["glass"]["break_mpa"] / (down * arm / sec["w"]), tread_tube=P["glass"]["break_mpa"] / (P["load"]["person"] * gap(d) / 4 / w))
+    sec = B.box(P["beam"]["b"], P["beam"]["h"], P["beam"]["t"]); sl = line(d)[0]; first_bolt = T["first"] + T["go"] + T["deep"] / 2 + T[d]["joint"][1] * math.cos(sl); arm = edge - first_bolt; w = B.box(*P["cross"]["light"][:1] * 2, P["cross"]["light"][1])["w"]; ew = ({"plate_over_bar": Y / over} if over else {}) | dict(edge=edge, pin_bearing=T["laminate"]["break_mpa"] * pl["pin"] * pl["t"] / math.hypot(one, down), pin_tears_out=T["laminate"]["shear_mpa"] * 2 * (pl["strip"] / 2 - pl["pin"] / 2) * pl["t"] / math.hypot(one, down), sink=sink(d, one, down, edge), pedestal_knm=one * (PV[1]) / 1e6, seat_all=push / 1e3, one_side=one / 1e3, pivot_down=down / 1e3, plate_over_sill=Y / strip, plate_down=Y / leg, beam=P["glass"]["break_mpa"] / (down * arm / sec["w"]), tread_tube=P["glass"]["break_mpa"] / (P["load"]["person"] * gap(d) / 4 / w))
     j = B.joint(B.F, down, arm); return ew | dict(bolt_kn=j["bolt_kn"], bearing=j["bearing"], lowest=P["floor_over_ground"] + min(z for _, z in points(d)))
 
 
 def weights(d):
     g, st, al = (P[k]["kg_m3"] * 1e-9 for k in ("glass", "steel", "alu")); a = B.box(40, 80, 6)["a"]; b = beam(d); L = max(math.dist(b[0], b[1]), math.dist(b[2], b[3])); tb = lambda k: B.box(P["cross"][k][0], P["cross"][k][0], P["cross"][k][1])["a"]; pl = T["plate"]
-    w = {"three treads": 3 * T["deep"] * T[d]["wide"] * 1e-6 * P["grating_kg_m2"], "their cross tubes": (2 * tb("light") + 4 * tb("strong")) * (T[d]["wide"] + 40) * g, "two beams with doublers and bolts": 2 * L * a * g + 2 * 4 * 300 * 74 * 6 * g + .9, "two steel plates from pivot to seat": plate_kg(d), "cross bar at the seats": gap(d) * 576 * st,
-         "pivots, cranks, pedestals on the floor, bolts": 2 * (6 * 80 * 200 * st + 1.8), "handrail that lifts off": 6.0, "gas springs, dampers, covers, lever": 5.0, "catches in use and lying, contacts": 1.8, "sleeves, pads, sill lips, mat": 2.2}
+    w = {"three treads": 3 * T["deep"] * T[d]["wide"] * 1e-6 * P["grating_kg_m2"], "their cross tubes": (2 * tb("light") + 4 * tb("strong")) * (T[d]["wide"] + 40) * g, "two beams with doublers and bolts": 2 * L * a * g + 2 * 4 * 300 * 74 * 6 * g + .9, "two laminate plates from pivot to seat": plate_kg(d), "cross bar at the seats": gap(d) * B.box(60, 60, 6)["a"] * g,
+         "pivots, cranks, pedestals on the floor, bolts": 2 * (6 * 80 * 200 * al + 1.8), "handrail that lifts off": 5.0, "gas springs, dampers, covers, lever": 5.0, "catches in use and lying, contacts": 1.8, "covers, skirts, sleeves": 1.1, "pads, sill lips, mat, red bar": 2.8}
     return w
 
 
 def gravity(d):
     w = weights(d); t = treads(d); mid = (sum((q[0][0] + q[1][0]) / 2 for q in t) / 3, sum(q[0][1] - 30 for q in t) / 3); b = beam(d); o = T[d]["plate"]["outline"]; cr = [(x1 * z2 - x2 * z1, x1 + x2, z1 + z2) for (x1, z1), (x2, z2) in zip(o, o[1:] + o[:1])]; A = sum(k[0] for k in cr) * 3
-    at = {"three treads": mid, "their cross tubes": mid, "two beams": (sum(p[0] for p in b) / 4, sum(p[1] for p in b) / 4), "two steel plates": (sum(k[0] * k[1] for k in cr) / A, sum(k[0] * k[2] for k in cr) / A), "cross bar": (T[d]["plate"]["outline"][9][0] + 20, T[d]["arm_z"])}
+    at = {"three treads": mid, "their cross tubes": mid, "two beams": (sum(p[0] for p in b) / 4, sum(p[1] for p in b) / 4), "two laminate plates": (sum(k[0] * k[1] for k in cr) / A, sum(k[0] * k[2] for k in cr) / A), "cross bar": (T[d]["plate"]["outline"][9][0] + 20, T[d]["arm_z"])}
     ms = [(v, at[a]) for k, v in w.items() for a in at if k.startswith(a)]; kg = sum(v for v, _ in ms); c = (sum(v * p[0] for v, p in ms) / kg - PV[0], sum(v * p[1] for v, p in ms) / kg - PV[1]); full = lying(d)[0]
     return kg, [(a, kg * G * (c[0] * math.cos(math.radians(a)) - c[1] * math.sin(math.radians(a))) / 1e3) for a in (full * i / 20 for i in range(21))], math.dist((T["first"] + 2 * T["go"] + T["deep"], T[d]["tops"][2]), PV) / 1e3
 
@@ -97,11 +126,16 @@ def springs(d):
     return best
 
 
+def road(d):
+    """Lying on the floor, SAF-08 with 1.5 on top, kN on the whole flight; two catches at the foot, one open."""
+    w = gravity(d)[0] * G * 1.5 / 1e3; return dict(up=2 * w, forward=.8 * w, sideways=.5 * w, one_catch_up=w)
+
+
 def report():
     L = []; nums = lambda e: ", ".join(f"{k} {v:.2f}" for k, v in e.items())
     for d in ("front", "rear"):
         a, r = lying(d); z = [0] + T[d]["tops"] + [-P["floor_over_ground"]]; kg, t, arm = gravity(d); L.append(f"{d.upper()}: rises {[i - k for i, k in zip(z, z[1:])]}; lying after {a} degrees, along {r[0]} to {r[1]}, z {r[2]} to {r[3]}; room on the turn: {nums(passing(d))}"); L.append(f"  one person: {nums(forces(d, 2000))}"); L.append(f"  two people: {nums(forces(d))}")
-        w = weights(d); L.append(f"  weight {sum(w.values()):.1f} kg: " + ", ".join(f"{k} {v:.1f}" for k, v in w.items())); s = springs(d); L.append(f"  turning {kg:.1f} kg, bare hand {max(abs(m) for _, m in t) / arm:.0f} N; " + (f"two gas springs of {s[0]:.0f} N, anchor {s[1]}, crank {s[2]} at {s[3]}, {s[4][0]:.0f} to {s[4][1]:.0f} long: hand {s[5]:.0f} N at most, {s[6]:.0f} Nm hold it in use, {s[7]:.0f} lying; with the lever from outside {s[5] * arm / T['lever'] * 1e3:.0f} N at most" if s else "NO SPRINGS FOUND"))
+        w = weights(d); L.append(f"  weight {sum(w.values()):.1f} kg: " + ", ".join(f"{k} {v:.1f}" for k, v in w.items())); s = springs(d); L.append(f"  joint bolts {bolts_inside(d):.0f} inside the plate's edge; {gap(d) - 40 - 2 * T['plate']['t']:.0f} free between the plates" + ("; first tread, one foot on one rib: %.1f to breaking, sinks %.1f" % thin_tread()[:2] if d == "rear" else "")); L.append(f"  lying, on the road: {nums(road(d))}"); L.append(f"  turning {kg:.1f} kg, bare hand {max(abs(m) for _, m in t) / arm:.0f} N; " + (f"two gas springs of {s[0]:.0f} N, anchor {s[1]}, crank {s[2]} at {s[3]}, {s[4][0]:.0f} to {s[4][1]:.0f} long: hand {s[5]:.0f} N at most, {s[6]:.0f} Nm hold it in use, {s[7]:.0f} lying; with the lever from outside {s[5] * arm / T['lever'] * 1e3:.0f} N at most" if s else "NO SPRINGS FOUND"))
     return "\n".join(L) + "\n"
 
 

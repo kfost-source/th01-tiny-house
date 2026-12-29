@@ -1,20 +1,31 @@
 # Two steps that stay on the house
 
-> 2026-12-29. Design stage, on paper, for DEC-094 and [its briefs](../gate-4/quick-to-move-briefs.md#interior). Chosen form: `sim/quick-steps/turnover.yaml`, sums `turnover.py`, results `turnover.txt`. Forms dropped on the way: `steps.py`, `under.py`. **CALCULATED by hand from ASSUMED sections;** load tests and trials with people come next. Until then nobody relies on these steps. mm, house axes, floor 845 over level ground.
+> 2026-12-29. Design stage, on paper, for DEC-094 and [its briefs](../gate-4/quick-to-move-briefs.md#interior). Chosen form: `sim/quick-steps/turnover.yaml`, sums `turnover.py`, results `turnover.txt`. Forms dropped on the way: `steps.py`, `under.py`. **CALCULATED by hand from ASSUMED sections;** load tests, the electrician's wet test and trials with people come next. Until then nobody relies on these steps. mm, house axes, floor 845 over level ground.
 
-**Result: one stiff flight, nearly the same at both doors. It turns on two pivots over the sill and lies on the floor inside for the road.** Nobody lifts it, nothing touches the ground, nothing hangs in road spray or on the crash guard. **A step that is up leaves its door free to open,** and one person tips it out from inside. The lowest part stays 162 above the ground. Together the two weigh 20 kg more than what they replace, which leaves about 3 kg to the limit in the middle case.
+**Result: one stiff flight, nearly the same at both doors. It turns on two pivots over the sill and lies on the floor inside for the road.** Nobody lifts it, nothing touches the ground, nothing hangs in road spray or on the crash guard. **A step that is up leaves its door free to open,** and one person tips it out from inside. The lowest part stays 162 above the ground. All that carries outside the wall is glass fibre.
 
-**The separate reader refused the first drawing of this form:** its steel plates would have gone through the floor and the rear flight was wider than its door. This is the second drawing, with pivots 125 above the floor; their second look follows.
+**Weight: 16 kg more than what they replace,** with the trailer's arms, the shell's hidden beams, covers and skirts. **The stand on wheels (DEC-092) is no longer needed,** nor are holders, arms and landing rails in the truck.
 
-**The stand on wheels (DEC-092) is no longer needed,** nor are holders, arms and landing rails in the truck.
+**Read twice by a separate reader:** the first drawing was refused (plates through the floor, rear flight wider than its door), the second and third accepted after mends. The mends of the third look are read by their author only.
 
-## The three early checks
+## The early checks
 
 | Asked | Answer |
 | --- | --- |
-| **Ways out as good as today** | **Step up or stuck: as today with the steps off.** The door opens, the flight lies on the floor like today's rear steps, outside is a drop of 845. New and better: from inside one person can tip it out in seconds. **Step down: somewhat worse than today:** rises 196 to 217 against 196, treads 240 against 255, no landing of 372, and narrower: 548 and 436 against 605. A trial with people decides |
+| **Ways out as good as today** | **Step up: the door opens, as today with the steps off,** outside is a drop of 845. The flight lies on the floor and has to be climbed over, up to 0.38 high. New: from inside one person can tip it out. **One fault is worse than today: a flight stuck upright fills the doorway.** Its release is drawn in words only and needs its trial. **Step down: narrower and somewhat worse than today,** see below. A trial with people decides |
 | **Nothing outside the allowed 2,438 of width** | **Yes.** On the road everything lies inside behind shut doors |
-| **One person, without lifting** | **On paper yes.** Two gas springs carry it on both sides of upright: at most 88 N at the foot, also at -20 °C and on a hot day. Without springs 146 and 142 N. **From outside, at the front,** the foot is out of reach: a hand lever of 0.5 m plugs into the pivot at the sill and asks up to 189 N, for one strong person |
+| **One person, without lifting** | **On paper yes.** Two gas springs carry it on both sides of upright: at most 54 N at the foot, also at -20 °C and on a hot day. Without springs 131 N. **From outside, at the front,** the foot is out of reach: a glass-fibre hand lever of 0.5 m plugs in at the sill and asks up to 128 N |
+
+**Step down, against today:**
+
+| | Today | New front | New rear |
+| --- | --- | --- | --- |
+| Rises | 196 | 211 | 196, then 216 |
+| Tread depth | 255 | 240 | 240 |
+| Width of the treads; between the plates at the sill | 605 | 550; **526** | 426; **399** |
+| Landing in front of the door | 372 | none | none |
+
+**A hurt or carried person:** today a helper can stand on the landing. On the new flights somebody who can walk goes down backwards, holding the rail, one at a time. **Somebody carried has to be handed down:** one helper sits them on the sill, another stands on the ground. At the front that is slower than today, at the rear clearly harder, because 399 is about shoulder width. **So a hurt person goes out by the front whenever it is free.**
 
 ## Forms compared
 
@@ -31,45 +42,53 @@
 
 | | Front | Rear |
 | --- | --- | --- |
-| Rises | 211, 211, 211, 212 | 196, 216, 217, 216 |
-| Treads, glass-fibre grating | three, 240 deep, 548 wide, laps of 10 | the same, **436 wide**; the first is an 8 mm plate, because it passes over the guard bar |
-| Middles of the side beams, glass fibre 80 x 40 x 6 | x 1,243 and 1,851 | y 893 and 1,386 |
+| Treads, glass-fibre grating | three, 240 deep, 550 wide, the first 516 | three, 240 deep, 426 wide; the second has 19 cut from each side over its inner 180, where the plates' feet pass. The first is an 8 mm sheet 389 wide with two ribs, because it passes over the guard bar; one foot sinks it 2 |
+| Middles of the side beams, glass fibre 80 x 40 x 6 | x 1,243 and 1,853 | y 898 and 1,381 |
 | Pivots, 125 above the floor on pedestals at the doorway's sides | y 2,076 | x 4,616 |
-| In use, below the floor | steel plates 8 thick with a cross bar lean on the frame's two arms, y 2,262, z -300 | the same plates lead over the guard bar and lean on its rear face, x 5,012, z -290 |
+| **Plates over the sill, solid glass-fibre sheet 22 thick (G10/FR4)** | lean on the frame's two arms, y 2,262, z -300 | lead over the guard bar and lean on its rear face, x 5,012, z -290 |
 | In use, ends at | y 2,990 | x 5,530 |
 | Lying after a turn of | 220 degrees | 215 |
 | **Lying on the floor** | y 869 to 2,121, up to z 346 | x 3,418 to 4,660, up to z 381 |
-| Tightest place on the turn | 41 past the floor's edge; 0 to the bath wall's line, 23 to the door frame | 5 over the guard bar, 46 past the floor's edge; **0 and 0 to the aisle's edge and the clear door width: no play left** |
-| Turning weight; two gas springs | 28 kg; 465 N each | 27 kg; 429 N each |
+| Tightest place on the turn | 41 past the floor's edge; 5 to the bath wall, 21 to the door frame | 5 over the guard bar, 46 past the floor's edge, 5 on each side |
+| Turning weight; two gas springs | 24 kg; 512 N each | 23 kg; 508 N each |
 
-- **While the flight turns, the leaf stands past 90 degrees,** at its second stop: 150 for the glass door, 135 at least at the front. At 90 the push bar would be in the way. Stuck at 90 the flight cannot be tipped out, so the second stop must give way to a push.
-- **The plates cross the sill in slots,** two a door, about 30 wide and 60 deep in the floor's edge, y or x 150 inward, with rubber lips. The leaf shuts over them. It is a cold spot.
-- **Between the plates about 590 stay free at the front and 470 at the rear.** The pedestals are a place to trip: bright caps.
-- **Springs** stand at both sides of the doorway inside, anchors about 1.0 m above the floor, cranks of 110 on the pivots. They need covers against fingers, and dampers for the last part both ways. Their exact place comes with the drawing.
-- **Catches:** two for lying, two that hold it down in use, a contact each. In use only about 20 Nm press it down without a catch, so the catches count.
-- **Rear, on the road nothing of the step is at the guard bar.** In use it only pushes the bar toward the house. The number plate can stay where it is if it lies below z -200 and ahead of x 5,007, or beside the step.
-- **What passes under the lying flight:** the way through the aisle and to the door. A person inside steps over a part up to 0.38 high and 1.2 long, today's folded rear steps are 0.2 high and 1.3 long.
-- **Stuck halfway, upright,** it fills the doorway. That is the one fault that shuts the door: dampers and springs must not be able to seize it there. Then the other door and the windows are the ways out.
-- **Dirt:** a mat with a rim under each flight, about 1 kg, washed with the floor.
+- **While the flight turns, the leaf stands past 90 degrees,** at its second stop: 150 for the glass door, 135 at least at the front. That stop gives way to a push.
+- **The plates cross the sill in slots,** two a door, 30 wide, 60 deep in the floor's edge, about 155 long, with rubber lips. The leaf shuts over them.
+- **Springs** at both sides of the doorway, anchors 1.0 m above the floor and at least 150 inside the wall's face: y 1,903 and x 4,483. Covers against fingers, dampers for the last part both ways.
+- **Catches:** two for lying, two that hold it down in use, the magnet of each switch on its bolt, and one switch more that closes only when the flight is fully down and locked. READY asks for "lying and locked". A red handle at the sill, in reach from outside, frees the catches for lying. In use only about 23 Nm press the flight down by itself, so the catches count.
+- **Against a flight stuck upright,** the one fault that would shut the door: each pivot turns on two surfaces, pin in plate and pin in pedestal, so one that seizes leaves the other. One red cord pulls the clips of both gas springs, for one hand. The flight then falls to the side it is pushed to, with 131 N at most. **A trial with each part blocked decides.** Until then: the other door, then the windows.
+- **A person inside** steps over the lying flight, up to 0.38 high and 1.2 long. Today's folded rear steps are 0.2 high and 1.3 long.
+- **On the road** (SAF-08, 1.5 on top): 0.7 kN up, 0.3 forward, 0.2 sideways for the whole flight; one catch alone holds 0.35. The rear flight ends 178 behind the table's tray, and the crates are gone.
+- **Dirt:** a mat with a rim under each flight, washed with the floor.
 
-**Handrail, one lift-off piece of 6 kg a door,** in two sockets on the flight's beam, latch side. It goes on after the flight is down and before a second person steps.
+**Handrail, one lift-off piece a door,** glass fibre from end to end, about 5 kg, in two sockets on the flight's beam, latch side. It goes on after the flight is down and before a second person steps.
 
-- Front: its tube stands outside the leaf's sweep, x 1,940, with an end piece pinned into the door frame.
-- Rear: the outdoor units now begin at y 1,500 and the leaf's edge passes at 1,460, too narrow for a rail. So the rail begins behind the units, x 5,215, y 1,480. Up to there the units close that side. They keep all their air and can be reached from behind once the rail is lifted off.
-- **Still missing:** a grip for the first step at both doors, and the rail's own sums at its new sockets.
+- Front: its tube stands outside the leaf's sweep, x 1,940. The end piece sits in the door frame with its pin in a plastic sleeve under a cap.
+- Rear: the outdoor units begin at y 1,500 and the leaf's edge passes at 1,460, too narrow for a rail. So the rail begins behind the units, x 5,215, y 1,480. Up to there the units close that side. They keep all their air and can be reached from behind once the rail is lifted off.
+- **Outside handle and release** of the catches: described, their drawing comes with CAD.
+- **Still missing:** a grip for the first step at both doors, and the rail's sums at its new sockets.
+
+## Against electric shock
+
+From wiring's answer (`reports/gate-3/quick-to-move-wiring.md`, section 2, branch `gate4/quick-to-move-wiring`) on this form: metal only in single pins and catches; two rubber skirts of 40 on every beam and rail, just past the plates; fixed covers on the metal that stays in reach (arms, guard bar, frame rail, door edge, handle, slot lips). **Tipping from outside only with the house dead and unplugged.** The electrician's test: wet, salted cloths wherever a hand reaches, 122 V through 1,000 ohm, 5 mA at most, 2.5 when new, 5 with any one skirt torn off.
 
 ## What it holds
 
-Two people of 2 kN each on the lowest tread's outer edge, 165 to one side. Asked: 1.5 to yield for metal, 2.5 to breaking for glass fibre.
+Two people of 2 kN each on the lowest tread's outer edge, 165 to one side. Asked: 2.5 to breaking for glass fibre.
 
-| Part | Front | Rear |
+| Part, factor to breaking | Front | Rear |
 | --- | --- | --- |
-| Side beam, to breaking, holes not counted | 3.4 | 4.9 |
-| Steel plate over the sill; lower down, to yield | 2.3; 2.5 | 2.1; 3.4 |
-| Bolts between beam and steel: bearing on the glass fibre, to breaking | 4.0 | 5.4 |
-| Tube under a tread, 2 kN in its middle, to breaking | 2.9 | 3.6 |
+| Side beam, holes not counted | 3.4 | 4.9 |
+| Plate over the sill; lower down (240 N/mm², ASSUMED) | 4.3; 4.6 | 3.8; 6.2 |
+| **Plate's sharpest corner, rounded with 30** (reader's estimate) | **3.4** | **3.0** |
+| Pivot pin 20 in the plate: bearing; tearing out | 15; 11 | 14; 10 |
+| Bolts between beam and plate: bearing on the beam | 4.0 | 5.4 |
+| Tube under a tread, 2 kN in its middle | 2.9 | 3.6 |
+| Lowest edge sinks through the plates at most (reader: 6, and 9 or 3 more through the beam) | 17 | 19 |
 
-**Still without a sum:** the pedestals and the floor under them, plates bent sideways, handrail and its sockets, catches, the road loads lying, long life.
+**Every inner corner of the plates gets a radius of 30,** 20 at the very least: with 10 the rear plate falls to 2.0. Notches of the second tread move its cross tubes back.
+
+**Still without a sum:** pedestals, plates bent sideways, handrail and its sockets, catches, a tread's own 8 mm sheet between the ribs, long life.
 
 ## Loads for the others
 
@@ -77,25 +96,28 @@ Two people, 2 kN each, no further factor, worse side. All CALCULATED.
 
 | Who | Where | kN |
 | --- | --- | --- |
-| **Shell** | Front pivots, x 1,243 and 1,851, y 2,076, 125 above the floor | **6.3 toward the door, 3.1 down,** and 0.78 kNm that tips the pedestal (12.0 kN in form C) |
-| **Shell** | Rear pivots, y 893 and 1,386, x 4,616, 125 above the floor | **7.0 toward the door, 3.3 down,** and 0.87 kNm |
-| Shell | Two spring anchors a door, at the doorway's sides, z about 1,000 | 0.5 each |
-| Shell | Lying flight on the road, 28 kg, 3 g and 1.5 on top | 1.7 down, 0.8 up on pivots and catches together |
-| **Trailer** | Two front arms, x 1,243 and 1,851 in place of 1,213 and 1,773, end y 2,262, z -300, slippery pad | **6.3 inward each** (12.0 before); both people at one edge about 6.7 |
-| **Trailer** | Guard bar's rear face, y 893 and 1,386, z -290, only while parked | **7.0 toward the house each side,** no hooks, no brackets |
-| Doors | second stop at 135 to 150; flush socket for the front rail | |
+| **Shell** | Front pivots, x 1,243 and 1,853, y 2,076, 125 above the floor | **6.3 toward the door, 3.1 down,** 0.78 kNm that tips the pedestal |
+| **Shell** | Rear pivots, y 898 and 1,381, x 4,616, 125 above the floor | **7.0 toward the door, 3.4 down,** 0.88 kNm |
+| Shell | 890 N at the handrail, 900 above the lowest tread, by hand: outward; sideways at the flight's end | 1.4 more on one pivot; 1.3 to 1.6 more along the floor, one pivot out, one in, and 0.9 sideways on both |
+| Shell | Two spring anchors a door, z 1,000 | 0.6 each |
+| **Trailer** | Two front arms, x 1,243 and 1,853, end y 2,262, z -300, slippery pad; its own sum: yes, 2.1 to yield | **6.3 inward each;** both people at one edge 6.7 |
+| **Trailer** | Guard bar's rear face, y 898 and 1,381, z -290, pads 40 x 60 of plastic, nothing fastened; its own sum: yes | **7.0 toward the house each side,** only while parked |
+| Doors | second stop at 135 to 150; socket for the front rail; number plate ahead of the guard bar's rear face | |
+
+**Shell's answer (SIMULATED and by hand):** the floor alone is too weak; it holds with a hidden beam under each pedestal that stands on the frame, 5.2 kg for both doors. Lower pivots would ease it; the plates need about 125 to lie flat. **Trailer's covers on the guard bar** stay off the two strips where the plates pass: only 5 are free there.
 
 ## Weight
 
 | kg | In | Out |
 | --- | --- | --- |
-| Front flight; arms on the frame, trailer's figure | 48.6; 11.2 | |
-| Rear flight | 47.2 | |
+| Front flight; arms on the frame, trailer's figure | 43.7; 11.1 | |
+| Rear flight | 43.0 | |
+| Hidden beams, shell's figure | 5.2 | |
 | Rear flight and beam; stops, straps and loops | | 54.9; 9.1 |
 | Sleeves on the frame; their stronger plates | | 17.4; 5.7 |
-| **House** | **106.9** | **87.1** |
+| **House** | **103.0** | **87.1** |
 
-**20 kg more than today.** By the brief's count the middle case becomes about 5,667 kg, 3 under the limit of 5,670: **as good as no reserve.** Form C would have been 15 lighter, with a door that a folded step shuts. **Truck:** both landing rails, front flight, arms, holders, boards and the stand stay out.
+**16 kg more than today.** On the newest base, about 5,642 with fire floor and fast hitching, the middle case becomes about 5,659 kg with the table's tray, **11 under the limit of 5,670.** If the rule asked for one person on the lowest tread instead of two, thinner plates would save about 7 kg more; the rule stays as it is. **Truck:** both landing rails, front flight, arms, holders, boards and the stand stay out.
 
 ## Window ladders: quicker, with the same proof
 
@@ -147,13 +169,13 @@ Nobody stands within 1.3 m in front of the door while it tips.
 ## OPEN, for their judges
 
 - **Fire engineer, SAF-40:** is a door that opens onto a drop of 845, with the flight lying inside it, enough when somebody is aboard by mistake? Contacts and the evening list ask for both flights down before anybody sleeps.
-- **Electrician, SAF-09:** pivots, plates and cross bar are house metal; treads and beams are glass fibre. Nothing reaches the ground, but a person standing there can touch the beam: the wet, salted test decides.
-- **Controls, SAF-05, SAF-50:** a contact for each catch.
+- **Electrician, SAF-09:** everything a hand reaches on the step is glass fibre, nothing reaches the ground; covers and skirts do the rest. The wet, salted test decides.
+- **Controls, SAF-05, SAF-50:** a contact for each catch and one for "fully down and locked".
 - **House drops more than 162,** for example off its front legs: the front flight strikes the ground and counts as lost, as today.
 
 ## Next
 
-1. Shell on pivots and spring anchors; trailer on the arms' new places and the push on the guard bar; doors on the second stop and the slots.
+1. Third look by the separate reader; doors on the second stop and the slots.
 2. Handrail, grips, catches and the sums still missing.
 3. CAD draws both states and the turn.
 4. Mock-up in wood: tipping, stepping over it, steps in the dark.

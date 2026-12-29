@@ -57,7 +57,7 @@ def test_springs_leave_the_step_down():
 
 
 def test_page_and_results_are_current():
-    E = turnover(); F, R = (sum(E.weights(d).values()) for d in ("front", "rear")); assert f"| {F:.1f}; 11.2 |" in TEXT and f"| {R:.1f} | |" in TEXT and f"**{F + R + 11.2:.1f}**" in TEXT
+    E = turnover(); F, R = (sum(E.weights(d).values()) for d in ("front", "rear")); assert f"| {F:.1f}; 11.1 |" in TEXT and f"| {R:.1f} | |" in TEXT and f"**{F + R + 16.3:.1f}**" in TEXT
     assert (S.HERE / "results.txt").read_text(encoding="utf-8") == S.report() and (S.HERE / "turnover.txt").read_text(encoding="utf-8") == E.report()
 
 
@@ -70,8 +70,9 @@ def test_flight_that_turns_over():
     E = turnover(); assert E.forces("front")["seat_all"] == pytest.approx(8.13, abs=.01)
     for d in ("front", "rear"):
         f, s, (a, room) = E.forces(d), E.springs(d), E.lying(d); assert min(E.passing(d).values()) > -.5 and E.passing(d)["floor"] > 15 and room[2] >= 8 and room[3] < 400 and f["lowest"] > 150
-        assert min(f["beam"], f["bearing"], f["tread_tube"]) >= 2.5 and min(f["plate_over_sill"], f["plate_down"]) >= 1.5 and s and s[5] <= 89 and s[6] >= 20 and s[7] >= 20
-    assert E.passing("rear")["guard_bar"] >= 5
+        assert min(f["beam"], f["bearing"], f["tread_tube"]) >= 2.5 and min(f["plate_over_sill"], f["plate_down"]) >= 2.5 and s and s[5] <= 89 and s[6] >= 20 and s[7] >= 20
+    assert E.passing("rear")["guard_bar"] >= 5 and E.passing("rear")["one_side"] >= 5 and E.thin_tread()[0] >= 2.5 and E.thin_tread()[1] < 5
+    assert all(E.bolts_inside(d) >= 25 and E.springs(d)[1][0] <= -287 and min(E.forces(d)[k] for k in ("pin_bearing", "pin_tears_out")) > 2.5 for d in ("front", "rear"))      # bolts in the plate, springs 150 inside the wall
 
 
 def test_treads_that_fold_away_swing_and_stay_above_the_lowest_parts():

@@ -6,9 +6,9 @@
 
 - **[Page](gate-2/quick-steps.md), files `sim/quick-steps/`, branch `gate2/plan-5-places`.** Answers interior's brief of DEC-094. **Chosen: one stiff flight a door that turns over into the house and lies on the floor for the road.** A step that is up leaves its door free; one person tips it out from inside. Lowest part 162 above the ground.
 - **Dropped:** a flight that stands in the doorway (shuts the door), treads on links under the floor (reader: clash with the frame, ice). Their sums stay in the folder.
-- **Weight: 20 kg more than what they replace,** with the trailer's lighter arms; middle case about 5,667 of 5,670 kg.
+- **Weight: 16 kg more than what they replace,** arms, hidden beams, covers and skirts counted; middle case about 5,659 of 5,670 kg. Plates over the sill are solid glass fibre, as wiring asks.
 - **Today's rear steps stay out of use:** the outdoor units moved to y 1,500, so landing rail and stand of DEC-092 clash there. The stand falls away with the new flights.
-- **Next:** shell on pivots (6.3 to 7.0 kN a side, 125 above the floor), trailer on arms at x 1,243 and 1,851, doors on a second stop and slots in the sill; then handrail, catches, drawing, wooden mock-up. No step counts as a way out before its trial.
+- **Next:** trailer and shell say yes (shell with a hidden beam under each pedestal); read three times, accepted after mends; next doors on second stop and slots; then handrail, catches, drawing, wooden mock-up. No step counts as a way out before its trial.
 
 ## Making the house quick to move, a proposal (2026-12-29)
 
