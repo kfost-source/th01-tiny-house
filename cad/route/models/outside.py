@@ -55,6 +55,13 @@ def rear(g, B):
     q = D["marker"]; b = B["rear marker lamps"]; x, w, h = q["size"]; ys = [b[2], b[3] - w] + [(b[2] + b[3] - w) / 2 + d for d in (-250, 0, 250)]; g.add("GRD-4021", "Red marker lamp at the rear", soft(box(x, w, h), 6, lambda e: abs((e @ 0).X - x) < 1e-4 and abs((e @ 1).X - x) < 1e-4), [(b[0], y, b[4] + 1) for y in ys], "FIN-QO-LENSRED", kg=.06, label="ASSUMED")
 
 
+def rear_marks(g, B):
+    """Red reflectors beside the tail lamps and the white strips round both upper corners."""
+    q = D["rear_marks"]; r = q["reflector"]; x = B["tail lamp, sun side"][0] - 2.95; g.add("GRD-4051", "Red reflector facing the rear, beside a tail lamp", rod(r["d"] / 2, r["t"], axis="x"), [(x, y, r["z"]) for y in r["y"]], "FIN-QO-LENSRED", kg=.05, label="ASSUMED")
+    T = 137; w = q["white"]; y0, y1 = -T + w["in"], D["body"]["width"] + T - w["in"]; g.add("GRD-4052", "White reflecting strip at an upper rear corner, lying", box(w["t"], w["long"], w["wide"]), [(w["x"], y, w["lying_z"]) for y in (y0, y1 - w["long"])], "FIN-QO-CERAMIC", kg=.01, label="ASSUMED")
+    g.add("GRD-4053", "White reflecting strip at an upper rear corner, standing", box(w["t"], w["wide"], w["long"]), [(w["x"], y, w["standing_z"]) for y in (y0, y1 - w["wide"])], "FIN-QO-CERAMIC", kg=.01, label="ASSUMED")
+
+
 def lights(g, B, _):
     """Flat lamps and reflectors on the long sides, 6 proud, and two clearance lamps on the front wall, which the plan does not have as blocks."""
     q = D["side_lights"]; both = lambda n: [B[f"{n}, {s} side"] for s in ("sun", "door")]; pill = lambda b, h: soft(box(b[1] - b[0], b[3] - b[2], h), 1.5, lambda e: abs((e @ 1 - e @ 0).Y) > b[3] - b[2] - .01); at = lambda bs, z=0: [(b[0], b[2], b[4] + z) for b in bs]
@@ -96,5 +103,5 @@ def covers(g):
 
 def model(p):
     B, _ = places(D); B.update({n: list(v) for n, v in D["moved"].items()}); H, body, _ = holes.openings(openings.D); floor = 845; sh = lambda k: p["shell"][k]["value"]; top = 2440 + sh("roof_core") + sh("roof_skin_outside" if "roof_skin_outside" in p["shell"] else "wall_skin_outside") + sh("roof_skin_inside" if "roof_skin_inside" in p["shell"] else "wall_skin_inside")
-    P, F, S = (Group(s) for s in ("PWR", "CHA", "SHL")); roof(P, B, top); lights(F, B, body["length"]); covers(S); wheels(F, floor); rear(F, B); pads(F); window(S, p)
+    P, F, S = (Group(s) for s in ("PWR", "CHA", "SHL")); roof(P, B, top); lights(F, B, body["length"]); covers(S); wheels(F, floor); rear(F, B); rear_marks(F, B); pads(F); window(S, p)
     return Model("outside", P.parts + F.parts + S.parts, ("travel", "home"))

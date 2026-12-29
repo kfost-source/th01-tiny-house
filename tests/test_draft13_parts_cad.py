@@ -161,3 +161,16 @@ def test_the_doors_stay_reaches_its_wall_bolts():
     w = importlib.import_module("models.shell_points").D["door_stay"]; a = importlib.import_module("models.aisle").D["stay"]; y = [b[0] for b in w["bolts"]]
     assert sum(y) / 2 == a["y"][0] and all(b[1] == a["z"] for b in w["bolts"]) and a["x"] - a["wall"] <= 25 and a["y"][1] - a["y"][0] == 448
     hinge = 700; assert hinge + 448 - 280 == a["y"][1] and a["rail"][0] <= a["y"][1] - a["slide"] and abs(280 ** 2 + 350 ** 2 - 448 ** 2) < 448 and a["rail"][1] >= hinge + 350 + a["slide"]
+
+
+def test_rear_end_as_the_legal_page_asks():
+    """Two red reflectors at one height between 381 and 1,524 over the road, white strips at least 75 from a red lens, middle lamps in view from 15 degrees below while the gas pipes are folded."""
+    m = group("outside"); red = by(m, "GRD-4051"); white = by(m, "GRD-4052") + by(m, "GRD-4053"); lamps = by(m, "GRD-4021"); assert len(red) == 2 and len(white) == 4 and len(lamps) == 5
+    z = {round(r.center().Z + 845, 1) for r in red}; assert len(z) == 1 and 381 <= z.pop() <= 1524 and min(w.distance_to(v) for w in white for v in lamps) >= 75 - .5
+    import math; pipes = [q.shape.moved(a).bounding_box() for q in group("fastenings").parts if q.number[9:17] == "BAT-4302" for a in q.at]; top = max(b.max.Z for b in pipes); out = max(b.max.X for b in pipes); face = max(v.bounding_box().max.X for v in lamps); low = min(v.bounding_box().min.Z for v in lamps)
+    assert math.degrees(math.atan2(low - top, out - face)) > 30
+
+
+def test_low_box_lid_covers_its_hatch_and_opens_into_the_free():
+    E = importlib.import_module("models.electric_places"); m = group("electric_places"); lid = by(m, "DST-4405")[0].bounding_box(); (x0, x1), (z0, z1) = E.LOW["hatch"]["x"], E.LOW["hatch"]["z"]
+    assert lid.min.X < x0 and lid.max.X > x1 and lid.min.Z < z0 and lid.max.Z > z1 and lid.min.X > E.LOW["ice"][1] and lid.max.X < E.LOW["window"][0]
