@@ -18,6 +18,7 @@ JOBS = {"cold house": {}, "rails burned": dict(wide=50), "rails burned, 200 wide
         "soft foam under the glue": dict(give=GIVE), "soft foam, rails burned": dict(wide=50, give=GIVE), "soft foam, rails burned 200 wide, middle open": dict(wide=100, open=FOAM, give=GIVE), "soft foam, rails burned 200 wide, middle open, half its foam lost": dict(wide=100, open=half(67) / Q / D ** 2, half=67, give=GIVE),
         "inner skin over the rails burned through too": dict(wide=50, through=True, give=GIVE), "inner skin burned through 200 wide, middle open": dict(wide=100, through=True, open=FOAM, give=GIVE),
         "wheel boxes burned too": dict(wide=50, give=GIVE, boxes=True), "wheel boxes burned too, inner skin burned through 200 wide, middle open": dict(wide=100, through=True, open=FOAM, give=GIVE, boxes=True),
+        **{f"ends of the middle, {c} mm of foam left{n}": dict(wide=100, through=True, give=GIVE, ends=c, **k) for c in (110, 70, 40) for n, k in ((", gap whole", {}), (", gap's lower skin gone too", dict(open=FOAM)))},
         "rails themselves gone, battery on the ground, strip burned": dict(wide=50, give=GIVE, norail=True), "rails gone, battery on the ground, strip burned 200 wide, middle open": dict(wide=100, open=FOAM, give=GIVE, norail=True)}
 
 
@@ -27,7 +28,9 @@ def build(q, **kw):
         pts = list(pts); more = (a, b, *g) if H.P["nose"] in pts and H.P["rear"] in pts else [s * (yr + d) for s in (-1, 1) for d in (-w, w)] if -H.P["side"] in pts and w else ()
         return own(pts + [v for v in more if not H.near(v, pts, 12)], h, **k)
     base = H.lean(); hot = lambda s, t: w and a < s < b and abs(abs(t) - yr) < w; mid = lambda s, t: q.get("open") and g[0] < s < g[1] and abs(t) < yr - w
+    end = lambda s, t: q.get("ends") and a < s < b and not g[0] < s < g[1] and abs(t) < yr - w          # middle strip ahead of and behind the fire floor's gap: lower skin gone, 'ends' mm of foam left
     def extra(p, s, t):
+        if p == "floor" and end(s, t): return (half(q["ends"]) / Q / D ** 2 - 1.2, 0)
         # "through": the leaves have to be thinner by far than ALONE, because two leaves 136 apart are stiff (reader's finding: 0.0005 was twice as stiff as the whole skin)
         if p == "floor" and hot(s, t): return (1e-7 - 1.2, 1e-7 - 3) if q.get("through") else (ALONE - 1.2, 0)
         if p == "floor" and mid(s, t): return (q["open"] - 1.2, 0)
@@ -54,7 +57,7 @@ def build(q, **kw):
         m.bm = [(n1, n2, {k: v * (1e-4 if k in ("EA", "EIs", "EIw", "GJ") else 1) for k, v in s.items()} if name == "rail" and a < (m.xyz[n1][0] + m.xyz[n2][0]) / 2 < b else s, up, name) for n1, n2, s, up, name in m.bm]
     if new: m.change(new)
     if q.get("norail"): m.assemble()
-    c = q.get('half', 135); m.pull = c * XPS / half(c); m.hot = hot; m.mid = mid; m.span = (a, b); return m
+    m.foam = lambda s: q['ends'] if q.get('ends') and not g[0] < s < g[1] else q.get('half', 135); m.hot = hot; m.mid = lambda s, t: mid(s, t) or end(s, t); m.span = (a, b); return m
 
 
 def report(m, name, u, f):
@@ -80,7 +83,7 @@ def report(m, name, u, f):
         s = np.abs(S[hot][:, 3:5]).max(1); bd = 6 * np.abs(S[hot][:, 11:13]).max(1) / 9; j = (s + bd).argmax(); e = [m.el[i][5] for i in np.where(hot)[0]]; t = np.abs(S[hot][:, 5]).max(); V = np.hypot(*(S[hot][:, 6:8] * np.array([q.d for q in e])[:, None]).T).max()
         out.append(f"     inner skin alone over the rails: stretch {s[j]:.1f} + bending {bd[j]:.1f} MPa of 150 at x {c[hot][j][0] - ZERO:.0f}, y {c[hot][j][1] + 1073:.0f}; shear in its plane {t:.1f} of 70; it passes {V:.1f} N/mm across; pressed at most {-S[hot][:, 3:5].min():.1f}")
     if mid.any():
-        M = np.abs(S[mid][:, 11:13]).max(1); j = M.argmax(); V = np.hypot(*(S[mid][:, 6:8] * D).T).max(); out.append(f"     open middle: bending {M[j]:.0f} Nmm/mm at x {c[mid][j][0] - ZERO:.0f}, y {c[mid][j][1] + 1073:.0f}: foam pulled {M[j] * m.pull:.3f} MPa if it shares, or skin alone {6 * M[j] / 9:.0f} MPa; foam shear {V / 135:.3f}")
+        C_ = np.array([m.foam(p[0]) for p in c[mid]]); M = np.abs(S[mid][:, 11:13]).max(1); T = M * C_ * XPS / half(C_); V = np.hypot(*(S[mid][:, 6:8] * D).T) / C_; j, i = T.argmax(), V.argmax(); out.append(f"     middle without its lower skin: foam pulled {T[j]:.3f} MPa at x {c[mid][j][0] - ZERO:.0f}, y {c[mid][j][1] + 1073:.0f} ({C_[j]} mm of foam left); bending {M.max():.0f} Nmm/mm, skin alone would see {6 * M.max() / 9:.0f} MPa; foam shear {V[i]:.3f} at x {c[mid][i][0] - ZERO:.0f}")
     low = sorted(((v[0], k, v[1]) for k, v in R.items()), key=lambda r: r[0])[:6]; out.append("     lowest safeties: " + "; ".join(f"{k[0]} {k[1]} {v:.2f} at {w[0] - ZERO:.0f}/{w[1] + 1073:.0f}/{w[2]:.0f}" if len(np.shape(w)) and len(w) == 3 and k[1] != "kN each" else f"{k[0]} {v:.2f}" for v, k, w in low))
     out.append("     rail metal: " + ", ".join(f"{k[0]} {v[0]:.1f} ({v[2]:.0f} MPa)" for k, v in R.items() if k[0] == "rail" and k[1] == "metal yields") + "; feet, kN: " + ", ".join(f"{n} {q[2] / 1e3:.1f}" for n, _, q in m.reactions(u) if n != "tiny" and "axle" not in n and not n.startswith("anchor")))
     return out
@@ -90,8 +93,8 @@ def struts():
     """Cold house on the road at 1 g: how far the floor's edge at the doors moves against the frame below it, and what a tight strut there would carry."""
     m = build({}); f = H.cases(m)[0]["1 g"][0]; u = m.solve(f); U = u.reshape(-1, 6); out = []; sh = lambda x, y: min((i for i, p in enumerate(m.xyz[:m.nshell]) if abs(p[2] - H.P["floor"]) < 1), key=lambda i: np.hypot(m.xyz[i][0] - x - ZERO, m.xyz[i][1] + 1073 - y)); st = lambda x, y: min((i for k, i in m.index.items() if k[0] == "steel" and abs(k[3] - H.F["rail"]["z"]) < 1), key=lambda i: np.hypot(m.xyz[i][0] - x - ZERO, m.xyz[i][1] + 1073 - y))
     for word, x, y, fx, fy in (("front", 1243, 2090, 1243, 1823), ("front", 1853, 2090, 1853, 1823), ("rear", 4640, 898, 4663, 898), ("rear", 4640, 1381, 4663, 1381)):
-        i, j = sh(x, y), st(fx, fy); arm = m.xyz[i] - m.xyz[j]; base = lambda V: V[j][2] + V[j][3] * arm[1] - V[j][4] * arm[0]; p = np.zeros_like(u); m.push(p, i, (0, 0, -1000)); m.push(p, j, (0, 0, 1000), (arm[0], arm[1], 0)); V = m.solve(p).reshape(-1, 6); gap = U[i][2] - base(U); soft = V[i][2] - base(V)
-        out.append(f"  {word} x {x}, y {y}: floor moves {gap:+.3f} mm against the frame at 1 g; 1 kN closes {-soft:.3f} mm; a tight strut with a stiff arm carries {gap / soft:+.2f} kN at 1 g")
+        i, j = sh(x, y), st(fx, fy); arm = m.xyz[i] - m.xyz[j]; base = lambda V: V[j][2] + V[j][3] * arm[1] - V[j][4] * arm[0]; p = np.zeros_like(u); m.push(p, i, (0, 0, -1000)); m.push(p, j, (0, 0, 1000), (arm[0], arm[1], 0)); V = m.solve(p).reshape(-1, 6); gap = U[i][2] - base(U); soft = V[i][2] - base(V); p = np.zeros_like(u); m.push(p, i, (0, 0, -1000)); V = m.solve(p).reshape(-1, 6); share = (V[i][2] - base(V)) / soft
+        out.append(f"  {word} x {x}, y {y}: floor moves {gap:+.3f} mm against the frame at 1 g; 1 kN closes {-soft:.3f} mm; a tight strut with a stiff arm carries {gap / soft:+.2f} kN at 1 g, and {share:.2f} of a load that stands on the floor over it")
     return "\n".join(["== struts of the folding steps, cold house on its wheels"] + out)
 
 

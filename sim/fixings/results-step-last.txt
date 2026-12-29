@@ -1,0 +1,21 @@
+last front, floor keeps its part, mesh 30: plate 0.14 at 1264, 2066, 134; foam 1.64 at 1264, 2095, 127; top 0.17 at 1228, 2037, 138; bot 0.17 at 1264, 2119, 1
+last rear, floor keeps its part, mesh 30: plate 0.09 at 904, 4341, 134; foam 1.00 at 1132, 4665, 18; top 0.24 at 918, 4265, 138; bot 0.06 at 1323, 4665, 1
+last front, floor keeps its part, no slots, mesh 30: plate 0.14 at 1256, 2066, 134; foam 1.44 at 1230, 2095, 127; top 0.17 at 1230, 2037, 138; bot 0.11 at 1489, 1863, 1
+last front, foot 140 x 180, mesh 30: plate 0.11 at 1249, 2095, 134; foam 1.13 at 1249, 2119, 127; top 0.21 at 1249, 2065, 138; bot 0.16 at 1264, 2119, 1
+last rear, mesh 30: plate 0.13 at 904, 4341, 134; foam 1.23 at 870, 4140, 127; top 0.26 at 883, 4265, 138; bot 0.06 at 1323, 4665, 1
+last front, foot 180 x 260, mesh 30: plate 0.12 at 1249, 2096, 134; foam 1.14 at 1249, 2119, 127; top 0.23 at 1249, 2067, 138; bot 0.15 at 1264, 2119, 1
+last front, firm foam 200 x 260, mesh 30: plate 0.13 at 1249, 1885, 134; foam 1.48 at 1278, 1859, 18; top 0.21 at 1228, 1686, 138; bot 0.19 at 1278, 1859, 1; firm 0.88 at 1264, 2065, 127
+last rear without slots, mesh 30: plate 0.12 at 910, 4341, 134; foam 1.23 at 870, 4140, 127; top 0.24 at 886, 4265, 138; bot 0.05 at 1132, 4660, 1
+last front, foot 140 x 180 on firm foam, mesh 30: plate 0.12 at 1249, 1885, 134; foam 1.49 at 1278, 1859, 18; top 0.21 at 1228, 1686, 138; bot 0.19 at 1278, 1859, 1; firm 0.65 at 1249, 2065, 127
+last rear, nine tenths on the strut, mesh 30: plate 0.13 at 904, 4341, 134; foam 1.23 at 870, 4140, 127; top 0.26 at 883, 4265, 138; bot 0.06 at 1323, 4665, 1
+last front, strut glued through, foot 140 x 180, mesh 30: plate 0.08 at 1228, 2051, 134; foam 0.98 at 1278, 1862, 18; top 0.17 at 1249, 2024, 138; bot 0.15 at 1264, 2121, 1; firm 0.06 at 1228, 2112, 134
+last front, strut glued through, mesh 30: plate 0.13 at 1264, 2024, 134; foam 1.09 at 1264, 1996, 127; top 0.18 at 1249, 2024, 138; bot 0.18 at 1264, 2121, 1; firm 0.08 at 1228, 2112, 134
+last front, firm foam to the rail, mesh 30: plate 0.11 at 1249, 1786, 134; foam 0.86 at 1556, 2196, 134; top 0.23 at 1228, 1686, 138; bot 0.20 at 1328, 1863, 1; firm 0.88 at 1264, 2066, 127
+last front, firm foam to the rail, foot 140 x 180, mesh 30: plate 0.11 at 1228, 1786, 134; foam 0.87 at 1558, 2196, 134; top 0.22 at 1228, 1686, 138; bot 0.21 at 1326, 1862, 1; firm 0.64 at 1249, 2065, 127
+last front, mesh 30: plate 0.09 at 1249, 1786, 134; foam 0.86 at 1591, 2196, 134; top 0.17 at 1228, 1686, 138; bot 0.09 at 1562, 1863, 1
+last front without slots, mesh 30: plate 0.08 at 1230, 1786, 134; foam 0.89 at 1636, 2199, 134; top 0.16 at 1230, 1686, 138; bot 0.07 at 1548, 1863, 1
+last front, nine tenths on the strut, mesh 30: plate 0.08 at 1249, 1786, 134; foam 0.86 at 1591, 2196, 134; top 0.17 at 1228, 1686, 138; bot 0.10 at 1562, 1863, 1
+last rear, inner plate 180 x 240 on firm foam, mesh 30: plate 0.16 at 918, 4310, 134; foam 0.89 at 1152, 4665, 18; top 0.15 at 918, 4665, 138; bot 0.06 at 1323, 4665, 1; firm 0.74 at 870, 4165, 127
+last rear, inner plate 140 x 260, mesh 30: plate 0.16 at 918, 4324, 134; foam 1.16 at 870, 4146, 127; top 0.18 at 870, 4146, 138; bot 0.06 at 1323, 4665, 1
+last rear, inner plate 140 x 160 on firm foam, mesh 30: plate 0.11 at 904, 4343, 134; foam 0.89 at 1132, 4665, 18; top 0.27 at 918, 4265, 138; bot 0.06 at 1323, 4665, 1; firm 0.81 at 870, 4220, 127
+last rear, inner plate 180 x 260, mesh 30: plate 0.16 at 918, 4324, 134; foam 1.16 at 870, 4146, 127; top 0.18 at 870, 4146, 138; bot 0.06 at 1323, 4665, 1
