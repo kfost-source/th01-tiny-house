@@ -81,7 +81,7 @@ Now and target: likely minutes of hands, leaving / arriving. Weight: change in t
 | **Alarms** | 0 / 228 | 0 / 8 | 0 | not known | **OPEN** SAF-41, SAF-45, below |
 | Public scale | 30 | 0 | 0 | 0 | After the house's own scale is proven and with an unchanged load: rule owner |
 
-**Weight by the newest shared list, revision 35: likely 5,577, middle 5,664 kg, 6 under the limit of 5,670** (52% really under it, 26% pass the departure check), hitch 1,166 kg, 20.9% ([line by line](../gate-1/gooseneck-weight.md)). The garden's way outdoors, the rails' fire boards and the steps' small parts are in it. The table below keeps the state of revision 34 for the comparison.
+**Weight by the newest shared list, revision 35: likely 5,582, middle 5,669 kg, 1 under the limit of 5,670** (50% really under it, 25% pass the departure check), hitch 1,166 kg, 20.9% ([line by line](../gate-1/gooseneck-weight.md)). The garden's way outdoors, the rails' fire boards and the steps' small parts are in it. The table below keeps the state of revision 34 for the comparison.
 
 | kg | Likely | Middle | To 5,670 | Hitch |
 | --- | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ Now and target: likely minutes of hands, leaving / arriving. Weight: change in t
 | The second row with powered legs | 5,593 | 5,684 | 14 over | 1,197 |
 
 - **The room hangs on 30.5 kg of belongings that ride in the truck.** Before this design the list read 5,544 and 5,628, with them aboard. Like for like the quicker house is about 40 kg heavier.
-- **Still without weight:** coupler, stronger rear jacks, self-testing alarms. Of the 30 of revision 34, 6 are left.
+- **Still without weight:** coupler, stronger rear jacks, self-testing alarms. Of the 30 of revision 34, 1 is left.
 - **The hitch:** 1,185 at 5,670 kg, 40 under the 1,225 the scale may show, since 33 kg ride farther to the rear ([loading plan](loading-plan.md)).
 - **Table and stools ride in the truck,** 3:30 of one person ([loading plan](loading-plan.md)); that is in the leaving times and falls into a gap.
 

@@ -23,7 +23,7 @@ def study():
     before = {n: v[2] for n, v in at.items()}; off = {}
     for n, (a, b) in MOVE.items(): assert at[n][2] == a, (n, at[n][2]); at[n][2] = b; off[n] = at[n][1] * (X[b] - X[a]) / 5610
     rear = [v for v in at.values() if v[2] in KITCHEN]; pull = [v for v in at.values() if v[2] == "pots pull-out"]
-    return dict(off=off, belongings=sum(off.values()), water=(WATER[0] + WATER[1]) * (WATER[3] - WATER[2]) / 5610, together=sum(off.values()) + (WATER[0] + WATER[1]) * (WATER[3] - WATER[2]) / 5610, moved_kg=sum(at[n][1] for n in MOVE) + WATER[0] + WATER[1], house_kg=sum(v[1] for v in at.values()), middle_before=sum(at[n][1] * X.get(p, 1388) for n, p in before.items()) / sum(v[1] for v in at.values()), middle_after=sum(v[1] * X[v[2]] for v in at.values()) / sum(v[1] for v in at.values()),
+    return dict(off=off, belongings=sum(off.values()), water_withdrawn=(WATER[0] + WATER[1]) * (WATER[3] - WATER[2]) / 5610, together=sum(off.values()), moved_kg=sum(at[n][1] for n in MOVE), house_kg=sum(v[1] for v in at.values()), middle_before=sum(at[n][1] * X.get(p, 1388) for n, p in before.items()) / sum(v[1] for v in at.values()), middle_after=sum(v[1] * X[v[2]] for v in at.values()) / sum(v[1] for v in at.values()),
                 kitchen=(sum(v[0] for v in rear), sum(KITCHEN.values()), sum(v[1] for v in rear), KITCHEN_KG), pull_out=(sum(v[0] for v in pull), PULL_OUT[0], sum(v[1] for v in pull), PULL_OUT[1]))
 
 
