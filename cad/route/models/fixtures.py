@@ -16,7 +16,7 @@ def cupboard(g, b):
     G = q["gap"]; w = W - 2 * G; lo = z0 + 12; r = q["roller"]; h = z1 - lo - G; shut = box(w, r["slat"], h)
     for i in range(1, int(h // r["pitch"]) + 1): shut -= box(w + 2, 1.5, 3, (-1, -1, i * r["pitch"]))
     g.add("STR-4105", "Rolling front of the entrance cupboard, runs up over the top shelf; no swinging leaf beside the main switch", shut - box(120, 4, 16, ((w - 120) / 2, -1, 30)), [Location((x1 - G, y1, lo), BACK)], "FIN-QO-PALE", kg=round(w * h * 1e-6 * r["kg_m2"], 1), label="ASSUMED")
-    g.add("STR-4106", "Roller for the front, wound size only a guess", rod(r["d"] / 2, w - 2 * t, axis="x"), [(x0 + G + t, y1 - d - r["d"] / 2 - 3, z1 - t - r["d"] / 2 - 3)], "FIN-QO-ZINC", kg=1, label="ASSUMED", points={"middle": (0, 0, 0)})
+    g.add("STR-4106", "Roller for the front, wound size only a guess", rod(r["d"] / 2, w - 2 * t, axis="x") + rod(6, w - 2 * t + 2 * G - .1, (.05 - G, 0, 0), "x"), [(x0 + G + t, y1 - d - r["d"] / 2 - 3, z1 - t - r["d"] / 2 - 3)], "FIN-QO-ZINC", kg=1, label="ASSUMED", points={"middle": (0, 0, 0)})
 
 
 def cabinet(g, b):

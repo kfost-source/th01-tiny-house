@@ -8,6 +8,11 @@ blocks:              # last read from the plan of DEC-084; models/shapes.py take
   bar over the garden window: [2931, 2969, 40, 800, 2355, 2393]      # drawn by undercarriage.py with the whole rinse
   "stop bar of the folded steps, front": [2470, 2490, 894, 1511, 0, 60]
   "stop bar of the folded steps, rear": [3834, 3854, 864, 1541, 0, 60]
+  "stop bar of the crates, front": [3925, 3945, 895, 1505, 0, 60]
+  "stop bar of the crates, rear": [4607, 4627, 895, 1505, 0, 60]
+  handrail posts and tube of the rear steps: [3660, 4665, 870, 1065, 545, 645]
+  "stool, flat, on the plate holders": [3955, 4666, 1075, 1393, 545, 596]
+  "landing rail with post, rear door": [3655, 4665, 1200, 1290, 596, 641]
   bath curtain: [1181, 1209, 900, 1608, 20, 2050]
 rings:               # flush cups in plates under the floor's top skin
   at: [[2440, 1090], [2440, 1420], [3884, 1090], [3884, 1420], [4575, 1090], [4575, 1420]]
@@ -18,10 +23,11 @@ stops:
   tube: 3
   corner: {long: 50, along: 30, t: 5, high: {front: 95, rear: 165}}
   foot: {side: 120, t: 8, rib: [8, 40]}
+  crates: {along: 90, noses: [[985, 1005], [1235, 1255]], foot_from: 4541}      # rear bar: noses past the rings to the crates, y chosen; corners long enough to hold the crates sideways, chosen
 crates: {box: [3945, 4539, 900, 1500, 0, 400], t: 3, lid: 12, kg: 1.8}      # two side by side; empty weight ASSUMED, what lies in them is cargo in the list
 tub: {road: [3945, 4545, 900, 1200, 400, 470], kg: 1.2}
 cans: {road: [3945, 4245, 1202, 1502, 400, 468], kg: 0.4}
-straps: {wide: 19, t: 1.5, kg_m: 0.06, steps: [[2440, -6], [2492, 200], [3832, 200], [3879, -6]], crates: [[3889, -6], [3942, 473], [3964, 548], [4337, 548], [4549, 473], [4575, -6]]}      # x and z of their middle line; tightened by hand to 0.7 kN at most
+straps: {wide: 25, t: 1.5, kg_m: 0.05, kg: 0.6, steps: [[2440, -6], [2492, 200], [3832, 200], [3879, -6]], crates: [[3889, -6], [3930, 402], [3933, 474], [4557, 474], [4559, 402], [4575, -6]]}      # x and z of their middle line; two laid as a cross over each load; cam buckle, tightened by hand to 0.6 kN at most
 curtain: {rail: 12, t: 1.5, open: [1420, 1604], waves: 7, kg: {rail: 0.6, cloth: 1.0}}      # drawn open toward the rear; waves chosen
 slots:               # wall, x, cut in height, slot outside, duct inside. The cut's edges are closed by the house's own strip: that is the glued box
   exchanger outlet: {side: sun, x: [50, 190], cut: [1980, 2250], out: [1980, 2110], in: [2110, 2250]}
@@ -31,6 +37,7 @@ slots:               # wall, x, cut in height, slot outside, duct inside. The cu
   blade: {t: 1.5, deep: 24, pitch: 18, close: 6.5, snow: 26}      # blades inside the slot, nothing stands proud of the wall; close ones on the intake's upper 26 against blown snow (climate, 2026-12-28)
   strip: {x: [310, 360], z: [2190, 2395], t: 2}
 undrawn:
-  - ["Stop and cross strap of the two crates", "interior still names them; until then SAF-08 stays unmet for the load in the aisle"]
+  - ["Belt round the crates' heap and four loops round what lies on it", "steps-on-and-off.md; SAF-08 stays unmet in the aisle until shell has counted it and a pull test has passed"]
+  - ["Buckles, boards for the flights' wheels, stand for taking the steps off", "later draft"]
   - ["Four plastic blocks of 58 under the folded steps' links, buckles, screws", "still to be drawn"]
-  - ["Square ducts of the air exchanger", "blocks as the plan has them; 160 in place of 140 comes with interior's next page"]
+  - ["Square ducts of the air exchanger", "plain blocks at the plan's places and sizes; tapers and turns inside the walls still to be drawn"]

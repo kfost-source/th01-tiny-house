@@ -1,0 +1,50 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What joins things to the house that hung in the air in draft 12: found by cad/route/afloat.py. mm, plan axes. Read by models/fastenings.py.
+# PROVISIONAL: all sizes chosen here for the drawing, ASSUMED. They show that a fastening is due and where it fits; strength and screws are still to be worked out by each part's owner.
+plan: gooseneck-7400
+blocks:
+  battery gas pipes: [4843, 4925, 110, 320, -456, 2640]
+  "battery gas pipes, upper part on the road": [4843, 4925, 330, 1830, 2200, 2410]
+air: 0.05
+gas:                 # outside 82, wall 1, middle x and y from cad/route/floor_battery.yaml
+  r: 41
+  wall: 1
+  x: 4884
+  y: [160, 270]
+  low: -459.95       # on the pipe under the floor; the joint is still to be designed
+  road: {y: [330, 1830], z: [2241.5, 2363.5]}
+  clamp: {t: 3, wide: 25, foot: 12, wall_x: 4813, z: [150, 1100, 2100], y: [450, 1080, 1700]}
+  kg: {riser: 5.7, upper: 3.7, clamp: 0.1}      # together the plan's 12 and 8
+boxes:               # packers between the floor's underside with its edge angle and the two boxes under the front of the floor
+  top: -153
+  angle: -141.2
+  skin: -139.2
+  wide: 30
+  sun: {x: [180, 990], y: [-137, 213], angle_to: -77}
+  far: {x: [150, 560], y: [1933, 2283], angle_to: 2223}
+tank:                # drinking tank: three ties across the floor and two long beams, places of the ties from interfaces/fixing-points.yaml row 83
+  ties: [2270, 2725, 3055]
+  y: [385, 640]
+  tie: [60, 12]
+  tube: [40, 3]
+  beam_x: [2180, 3105]
+  under: 175
+treads:              # battens under the treads: x where a tread begins, underside, back of the front below its nose
+  rows: [[738.1, 209.8, 973], [488.1, 439.6, 723], [238.1, 669.4, 473], [30, 899.2, 223]]
+  batten: [18, 18]
+  from: 12
+  walls: [1638, 2146]
+heater: {box: [10, 690, 1642, 2142, 50, 380], wall: 2146, x: [60, 640], z: [[110, 140], [300, 330]]}
+bay: {x: [[2184, 2199], [3351, 3366]], y: [2104, 2146], z: [[1440, 1480], [2200, 2240]]}      # brackets between the power bay's housing and the wall
+buffers:             # rubber stops of 2 behind fronts and doors: [x, y, z, axis]
+  r: 4
+  long: 2
+  at: [[2191.5, 1551, 2400, y], [2191.5, 1551, 2352, y], [3358, 1551, 2400, y], [3358, 1551, 1500, y], [2191.5, 1551, 1700, y], [2400, 1551, 1347, y], [2750, 1551, 1347, y], [-345, 942, 1500, x], [-345, 52, 1500, x], [4253.5, 1601, 150, y], [4657, 1601, 150, y]]
+drawers: {t: 1.5, high: 20, x: [3897, 4233], rows: [[1605, 1876, 140], [1605, 2080, 401], [1605, 2080, 663]]}      # inner rails on the drawer boxes: y from, to, z
+fans: {x: [1610, 2040], y: [837, 855], z: [[2192, 2200], [2340, 2348]]}      # rails that hold the three garden fans in their box
+sheet: {x: [0, 38.8], y: [[480, 510], [760, 790]], z: [1200, 1980]}      # strips behind the shower's wall sheet on the step's side
+pressure_tank: {x: [4540, 4554], y: [0, 1.5], z: [[560, 600], [840, 880]]}
+hatch: {inner: 24, t: 2, deep: 34, room: 12.2}      # frame inside the bay hatch's opening for its rubber to press on
+undrawn:
+  - ["Screws, inserts and glue of all these", "each part's owner"]
+  - ["Joint between the gas pipes under the floor and the risers", "still to be designed; drawn pipe on pipe"]

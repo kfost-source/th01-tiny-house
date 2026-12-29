@@ -125,9 +125,9 @@ def judge(found, known):
 
 def main():
     a = argparse.ArgumentParser(); a.add_argument("model"); a.add_argument("--gap", type=float, default=1.0); a.add_argument("--out"); o = a.parse_args(); m = importlib.import_module(f"models.{o.model}").model(spec.load()); found = find(m, o.gap); known = yaml.safe_load(KNOWN.read_text(encoding="utf-8"))["known"] if KNOWN.exists() else []; new, old = judge(found, known)
-    rows = [(s, len(n), n[0], w, "" if math.isinf(d) else round(d, 1), near, " ".join(str(round(v)) for v in box)) for s, n, w, d, near, box in found]
+    rows = [(s, len(n), n[0], w, "" if math.isinf(d) else round(d, 1), near, " ".join(str(round(v)) for v in box), " ".join(n)) for s, n, w, d, near, box in found]
     if o.out:
-        with open(o.out, "w", newline="", encoding="utf-8") as f: w = csv.writer(f, lineterminator="\n"); w.writerow(["state", "parts", "first", "what", "air_mm", "nearest", "box"]); w.writerows(rows)
+        with open(o.out, "w", newline="", encoding="utf-8") as f: w = csv.writer(f, lineterminator="\n"); w.writerow(["state", "parts", "first", "what", "air_mm", "nearest", "box", "all"]); w.writerows(rows)
     for s, n, w, d, near, box in new: print(f"HANGS {s}: {n[0]} {w[:60]}, {len(n)} parts, {'nothing within 400' if math.isinf(d) else f'{d:.1f} mm of air to'} {near[:70]}  at {[round(v) for v in box]}")
     for k in old: print(f"OUT OF DATE in afloat.yaml, hangs no more: {k['parts']}")
     print(f"afloat {'FAIL' if new or old else 'PASS'}   {len(found)} islands at a gap of {o.gap:g} mm, {len(found) - len(new)} with a reason, {len(new)} without, {len(old)} reasons out of date"); return 1 if new or old else 0

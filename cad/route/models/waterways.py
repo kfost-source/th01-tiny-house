@@ -58,9 +58,9 @@ def heater_bay(g):
     p = HB["parts_space"]; q = HB["heater_side"]; plate = cube([p[0] + 5, p[1], 1890, p[3], top + .1, top + 4])
     for n in ("XV-105", "TMV-4", "HV-102", "FL-101"): plate += rod(17, 60, (*q[n], top + 3))
     g.add("HOT-4324", "First hot valve, mixer, by-pass and flow switch on their plate, outline", one(plate), A0, "FIN-QO-ZINC", kg=k["mixer group"], label="ASSUMED", level="L1")
-    b = HB["buttons"]["box"]; g.add("HOT-4325", "Hand-held box with the buttons FILL and RINSE, parked under the third tread", cube(b), A0, "FIN-QO-DARK", kg=k["buttons"], label="ASSUMED", level="L1"); g.add("HOT-4326", "Holder of the hand-held box", cube([b[1] - 30, b[1], b[2] - 8, b[2] - .05, b[4] - 20, b[5]]) + cube([b[1] - 30, b[1], b[2] - 8, b[3], b[4] - 3, b[4] - .05]), A0, *AL)
+    b = HB["buttons"]["box"]; g.add("HOT-4325", "Hand-held box with the buttons FILL and RINSE, parked under the third tread", cube(b), A0, "FIN-QO-DARK", kg=k["buttons"], label="ASSUMED", level="L1"); g.add("HOT-4326", "Holder of the hand-held box", cube([b[1] - 30, b[1], 1638.05, b[2] - .05, b[4] - 20, b[5]]) + cube([b[1] - 30, b[1], b[2] - 8, b[3], b[4] - 3, b[4] - .05]), A0, *AL)
     e = HB["entry"]
-    for i, (n, d, w) in enumerate((("cold", 15.9, 12.07), ("hot", 12.7, 8.89))): z = e[n][2]; way = [(e[n][0], e[n][1], z), (e[n][0], 1760, z), (p[0], 1760, z)]; g.add(f"HOT-{4327 + i}", f"{n.capitalize()} pipe from the bath into the heater bay", tube(way, d, w, 24), A0, *PE)
+    for i, (n, d, w) in enumerate((("cold", 15.9, 12.07), ("hot", 12.7, 8.89))): z = e[n][2]; way = [(e[n][0], 1638.05, z), (e[n][0], 1760, z), (p[0], 1760, z)]; g.add(f"HOT-{4327 + i}", f"{n.capitalize()} pipe from the bath into the heater bay", tube(way, d, w, 24), A0, *PE)
 
 
 def water_bay(g):
@@ -83,7 +83,7 @@ def water_bay(g):
     for i, n in enumerate(("DV-102", "DV-104", "DV-106")): x, y, _ = B[n]; g.add(f"FRS-{4326 + i}", f"Frost valve {n}, outline", rod(r, z1 - z0, (x, y, z0)), A0, "FIN-QO-ZINC", kg=k["frost valve"], label="ASSUMED", level="L1")
     m = D["metal"]; t, (z0, z1) = m["t"], m["z"]; e = 2.05; wall = 4676 - e;      # over the inside angle in the corner, 2 thick
     (x2, y2, _), (x4, y4, _), (x6, y6, _) = (B[n] for n in ("DV-102", "DV-104", "DV-106")); s = cube([x2 - t / 2, wall, e, e + t, z0, z1]) + cube([x2 - t / 2, x2 + t / 2, e, y2 - r - .05, z0, z1]) + cube([wall - t, wall, e, y6 + 5, z0, z1]) + cube([x4 + r + .05, wall, y4 - 5 - t / 2, y4 - 5 + t / 2, z0, z1]) + cube([x6 + r + .05, wall, y6 - 1 - t / 2, y6 - 1 + t / 2, z0, z1]); g.add("FRS-4329", "Metal from the walls to the three frost valves", one(s), A0, *AL)
-    q = P["gauge_valves"]["AC-101"]["plate"]; g.add("FRS-4330", "Plate with the filling valves of both vessels", cube(q), A0, "FIN-QO-ALU", kg=k["gauge"], label="ASSUMED")
+    q = P["gauge_valves"]["AC-101"]["plate"]; g.add("FRS-4330", "Plate with the filling valves of both vessels", one(cube(q) + cube([4535, 4559, 217.85, q[2] + 1, 652, q[5]])), A0, "FIN-QO-ALU", kg=k["gauge"], label="ASSUMED")
     w = [tuple(p) for p in P["places"]["suction_way"]]; g.add("FRS-4331", "Suction pipe, last piece in the water bay", tube(w, 19, 15, 16), A0, *PE)
 
 

@@ -7,7 +7,7 @@ import math
 from build123d import Location, Pos, Rot
 from models import places, shapes, trailer
 from models.hardware import cube, one
-from models.shapes import Group, box, pipe, rod
+from models.shapes import Group, box, pipe, rod, soft
 from spec import Model
 D = shapes.group("undercarriage"); PIN, MIDDLE = 2437, 1073      # hitch pin ahead of the plan's zero, middle line in the plan's y
 
@@ -32,7 +32,7 @@ def hubs(g):
     # drawn on the door side about the tube's middle: x to the rear, y outward, z up
     rs = q["spindle"] / 2; b = q["bar"]; end = Y - 20; bar = Rot(0, -turn, 0) * cube(-b / 2, b / 2, a["pivot"] - q["rubber_long"], a["pivot"] + 1, -b / 2, b / 2)
     arm = rod(r0, y1 - a["pivot"], (0, a["pivot"], 0), "y") + rod(r1, a["t"], (dx, y0, dz), "y") + Rot(0, -turn, 0) * cube(0, long, y0, y1, -r1, r1) + rod(rs, end - y1 + 1, (dx, y1 - 1, dz), "y") + bar
-    wall = trailer.C["axle_wall"]; hx, hz = t["box_x"] / 2 - wall - .2, (t["z"][1] - t["z"][0]) / 2 - wall - .2; rubber = cube(-hx, hx, t["y"][1] - q["rubber_long"] + 5, t["y"][1] - 2, -hz, hz) - Rot(0, -turn, 0) * cube(-b / 2 - .1, b / 2 + .1, 0, 2000, -b / 2 - .1, b / 2 + .1)
+    wall = trailer.C["axle_wall"]; hx, hz = t["box_x"] / 2 - wall - .2, (t["z"][1] - t["z"][0]) / 2 - wall - .2; rubber = soft(cube(-hx, hx, t["y"][1] - q["rubber_long"] + 5, t["y"][1] - 2, -hz, hz), trailer.D["hanger"]["tube"]["corner"] - wall, lambda e: abs((e @ 1 - e @ 0).normalized().Y) > .999) - Rot(0, -turn, 0) * cube(-b / 2 - .1, b / 2 + .1, 0, 2000, -b / 2 - .1, b / 2 + .1)
     # drum and back plate about the hub: own z points away from the house, zero in the wheel's middle
     top = 12; R = d["od"] / 2; low = top - d["deep"]; drum = rod(R, d["deep"], (0, 0, low)) - rod(R - d["wall"], d["deep"] - d["disc"], (0, 0, low - .01)) + rod(d["hub"] / 2, d["deep"], (0, 0, low)) - rod(d["recess"] / 2, 60, (0, 0, -d["floor"])) - rod(rs + .1, 200, (0, 0, -d["floor"] - 190 - 11.7))
     W = shapes.group("outside")["wheel"]

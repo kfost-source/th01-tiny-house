@@ -20,7 +20,7 @@ def model(p):
     k = c["hook"]; hl, hw, hh = k["size"]; pz = R + k["pin"] / 2 + .3; hook = box(hl, hw, hh, (0, -hw / 2, -k["under"])) - box(hl + 2, c["rail"] + .4, 99, (-1, -R - .2, 0)) - rod(R + .2, hl + 2, (-1, 0, 0), "x") - rod(k["pin"] / 2 + .1, 60, (hl / 2, -30, pz), "y"); ends = [Location((ox, y1 - 12, zr)), Location((x1 - 12, oy, zr), (0, 0, 90))]
     g.add("SHW-4021", "Open hook for the curtain rail's end, on the wall", hook, ends, "FIN-QO-DARK", kg=.03, label="ASSUMED"); g.add("SHW-4022", "Pin over the curtain rail in its hook", rod(k["pin"] / 2, hw + 8, (hl / 2, -hw / 2 - 4, pz), "y"), ends, "FIN-QO-STEEL", kg=.005, label="ASSUMED")
     n = c["waves"] * 16; pts = [(c["pitch"] * i / 16, c["wave"] * sin(2 * pi * i / 16)) for i in range(n + 1)]      # narrow flat strips: every program gets exactly the same cloth
-    cloth = extrude(make_face(Polyline(*pts, *[(a, b + c["t"]) for a, b in pts][::-1], close=True)), zr - R - 2 - c["from_floor"])
+    cloth = extrude(make_face(Polyline(*pts, *[(a, b + c["t"]) for a, b in pts][::-1], close=True)), zr - R - .05 - c["from_floor"])
     long = pts[-1][0]; g.add("SHW-4006", "Shower curtain, drawn aside", cloth, [Location((ox + 20, y1 - 12, c["from_floor"])), Location((x1 - 12, oy + 20, c["from_floor"])) * Location((0, 0, 0), (0, 0, 90))], "FIN-QO-CURTAIN", kg=.6, label="ASSUMED")
     m = D["mixer"]; bl, bd = m["body"]; mix = soft(rod(bd / 2, bl, axis="x"), 3) + rod(10, 40, (55, 0, 0), "y") + rod(10, 40, (bl - 55, 0, 0), "y") + rod(8, 24, (bl / 2, 0, -bd / 2 - 20)); face = y0 + an
     g.add("SHW-4011", "Shower mixer", mix, [Location((m["x"] + bl, face + 40.2, m["z"])) * Location((0, 0, 0), (0, 0, 180))], "FIN-QO-STEEL", kg=1.6, label="ASSUMED")

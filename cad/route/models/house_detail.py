@@ -8,9 +8,9 @@ import os
 import yaml
 from spec import HERE, Model
 from build123d import Location
-from models import aisle, bath, bed, ceiling_water, door_steps, dosing_hold, dosing_machine, electric_places, feed_tank, fixtures, floor_battery, garden, garden_fittings, garden_pipes, hardware, house, kitchen, ladder_parts, living, openings, outdoor_units, outside, power_bay, shell_points, stairs, trailer, undercarriage, waterways
+from models import aisle, bath, bed, ceiling_water, door_steps, dosing_hold, dosing_machine, electric_places, fastenings, feed_tank, fixtures, floor_battery, garden, garden_fittings, garden_pipes, hardware, house, kitchen, ladder_parts, living, openings, outdoor_units, outside, power_bay, shell_points, stairs, trailer, undercarriage, waterways
 TAKES = ("root trays, vines above", "stacked shelves", "low shelves", "garden glass front", "dosing machine", "machine mount bars", "rear guard bar", "garden tanks", "garden tanks 2", "can for rejected batches")
-LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside, outdoor_units, door_steps, ceiling_water, hardware, undercarriage, waterways, feed_tank, aisle)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
+LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside, outdoor_units, door_steps, ceiling_water, hardware, undercarriage, waterways, feed_tank, aisle, fastenings)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
 LESS = ("TH01-GRW-LED-3301-A", "TH01-GRW-SUN-3411-A", "TH01-GRW-SUN-3412-A")      # the rack's outline of the lamps, which garden_fittings draws, and its two plain pipes, which garden_pipes draws
 LESS += ("TH01-WAT-FRS-3661-A",)      # the small dish in the water bay: one tray under all parts takes its place
 LESS += outside.LESS      # outlines of the wheels and of the garden window's frame
@@ -50,16 +50,18 @@ def model(p):
     bay_kg = next(b for b in plan["blocks"] if b["name"] == "power bay")["kg"]["power_wiring"]      # the kitchen group draws the housing, power_bay what stands in it with this weight
     if "control cabinet" in gone:                    # the same: its electronics stay as a block inside, with the weight the drawn housing does not have
         q = next(b for b in plan["blocks"] if b["name"] == "control cabinet"); v = q["boxes"][0]; own = sum((k.mass if k.mass is not None else k.shape.volume * 1e-9 * p["materials"][k.material]["density"]["value"]) * len(k.at) for k in fixtures.model(p).parts if "AUT-CTL" in k.number)
-        plan["blocks"].append({**q, "name": "control cabinet, electronics", "number": q["number"].replace("CTL-2001", "CTL-2101"), "kg": {k: round(w - own, 1) for k, w in q["kg"].items()}, "boxes": [[v[0] + 60, v[1] - 60, v[2] + 60, v[3] - 60, v[4] + 60, v[5] - 60]]})
+        plan["blocks"].append({**q, "name": "control cabinet, electronics", "number": q["number"].replace("CTL-2001", "CTL-2101"), "kg": {k: round(w - own, 1) for k, w in q["kg"].items()}, "boxes": [[v[0] + 60, v[1] - 60, v[2] + 4, v[3] - 60, v[4] + 60, v[5] - 60]]})
     plan["blocks"] = [b for b in plan["blocks"] if b["name"] not in gone]
     for q in plan["blocks"]:
         if "inside" in q: q["inside"] = [i for i in q["inside"] if i not in gone]
     b = house.assemble(p, plan); names = list(openings.D["openings"])
     keep = [q for q in b.parts if not any(f"({n})" in q.description for n in names) or q.description.startswith("Strip closing the wall's edge")]
-    more = openings.model(p).parts + ladder_parts.model(p).parts + garden.model(p).parts + dosing_hold.model(p).parts ; states = ("travel", "home"); machine = dosing_machine.model(p).parts; up = Location((0, 0, dosing_hold.D["raised"]))
+    more = openings.model(p).parts + ladder_parts.model(p).parts + garden.model(p).parts + (held := dosing_hold.model(p).parts); states = ("travel", "home"); machine = dosing_machine.model(p).parts; up = Location((0, 0, dosing_hold.D["raised"]))
     for q in machine: q.states = {**q.states, "home": list(q.at)}; q.at = [up * a for a in q.at]      # on the road the holder's ramps lift it off its wheels
     more += machine + garden_pipes.model(p).parts
     if not os.environ.get("TH01_PLAIN"): more = [q for q in more if q.number not in LESS] + [q for g in LIBRARY for q in g.model(p).parts if q.number not in LESS] + power_bay.model(p, bay_kg).parts
+    for q in more:                                   # the rear steps' posts and rail ride on the plate holders now (models/aisle.py), no longer in the packet
+        if q.number[5:14] == "INT-STP-4" and 4373 <= int(q.number[13:17]) <= 4379: q.states = {**q.states, "home": q.states.get("home", list(q.at))}; q.at = [None] * len(q.at)
     lead = [q.shape.moved(q.at[0]) for q in more if q.number[5:12] in ("GRW-DOS", "WAT-FRS") and q.number[13:15] == "35"]
     for q in keep:                                   # side wall 1 is a plain block: what goes through it takes its room
         if q.description.startswith("side wall 1"): q.shape = max(house.minus(q.shape, lead).solids(), key=lambda v: v.volume)      # without the cores of the hollow pipes
@@ -79,6 +81,7 @@ def model(p):
         for q in more:                               # the shower's two sheets open inside the box of the front corner's frost valves
             if b_ := ceiling_water.sheet_cuts().get(q.number[9:17]): o = tuple(q.at[0].position); q.shape = house.minus(q.shape, [[v - o[i // 2] for i, v in enumerate(b_)]])
         places_ = electric_places.model(p).parts; electric_places.work(keep, places_); more += places_ + shell_points.work(p, keep, more)
+        dosing_hold.work(keep, held)      # room for its plates, bushes and screws in wall and floor
         for q in keep + more:                        # rings and their plates under the floor's top skin
             if q.number[5:12] == "SHL-FLR" and any(w in q.description for w in ("firm top foam", "top skin", "Floor foam", "Strip of PVC foam")) and q.shape.bounding_box().max.X > 2400: q.shape = max(house.minus(q.shape, aisle.floor_room()).solids(), key=lambda v: v.volume)
         for q in list(more):

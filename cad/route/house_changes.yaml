@@ -3,8 +3,9 @@
 # When a new plan file has an item, take it out here. An unknown name stops the drawing.
 deck: {skins: [1.2, 1.2], core: 65, why: "shell thread, sim/deck-shell/house.yaml: 67.4 instead of the lower floor's thickness, top stays; the neck beams end 9 mm under it"}
 blocks:              # new places or names of blocks that the plan has
+  24 V switch of the machine: {boxes: [[3150, 3186, 844.2, 864.2, 1100, 1200]], why: "on the garden's post, 5 closer: it hung in the air"}
+  "eye rinse, hose and head": {boxes: [[3104.8, 3149.8, 844.2, 904.2, 1000, 1200]], why: "beside it on the same post"}
   24 V switch of the machine: {boxes: [[3150, 3186, 849, 869, 1100, 1200]], why: "coordinator, 2026-12-25: 5 clear of the garden front's rear post"}
-  battery gas pipes, upper part on the road: {home: false, why: "stands on the risers at home, interior/short/plan.py; drawn below"}
   "outdoor unit, rear": {boxes: [[4919, 5189, 1560, 2280, 340, 835]], why: "reports/gate-3/tray-fit.md: rooms unit, over its warm tray"}
   "outdoor unit, rear, upper": {boxes: [[4919, 5189, 1560, 2280, 1005, 1500]], why: "same page: garden unit"}
   "drip tray, lower unit": {boxes: [[4867, 5193, 1560, 2280, 240, 317]], why: "same page: warm tray"}
@@ -18,6 +19,7 @@ gone:                # blocks of the plan that are not drawn
   kitchen frost pipe under the floor, forward: "same"
   eye and skin rinse: "drawn as a bag on a bar, models/undercarriage.py, from reports/gate-2/plan-5-places.md"
   grab bar at the bath window: "old outline; the bar sunk into the bath wall takes its place, ladder_parts.yaml"
+  closed strip beside the linen cabinet: "drawn board by board in the bath's group"
   strap ring 1: "drawn flush in plates under the floor's skin, models/aisle.py"
   strap ring 2: "same"
   strap ring 3: "same"
@@ -50,5 +52,4 @@ openings:            # new sizes of holes that the plan has
   battery lead signals B: {v: [1746, 1770], why: same}
 new:                 # blocks that the plan does not have
   - {name: alarm box 2, kind: space, number: TH01-AUT-CTL-2004-A, boxes: [[-485, -265, 2016, 2146, 1875, 2125]], kg: {automation: 3}, label: ASSUMED, why: "reports/gate-3/wiring-plans.md gives x and z on the bed's door-side wall; its depth and weight are taken from alarm box 1"}
-  - {name: battery gas pipes upright at home, kind: space, number: TH01-PWR-BAT-2039-A, boxes: [[4843, 4925, 110, 320, 900, 2400]], travel: false, home: [0, 0, 1740], kg: {battery: 0.01}, label: ASSUMED, why: "1.5 m over the panels, interior/short/plan.py; a plain box over both risers. Its 8 kg are booked with the folded place"}
   - {name: outside switch box, kind: space, number: TH01-PWR-DST-2010-A, boxes: [[-199, -139, -100, 160, 355, 655]], kg: {power_wiring: 2}, label: ASSUMED, why: "wiring plans 32a577f: on the lower front wall, red switch at y 30 z 555, start buttons under a locked flap below; weight chosen here; 2 off the wall, on the corner angle. Not drawn: two plates 120 x 120 x 5 behind the outer skin, middles at y 90, z 415 and 595 (1d69341)"}
