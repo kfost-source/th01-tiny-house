@@ -41,7 +41,7 @@ frame under the power bay,interior,7,12,18,ASSUMED,strength of the cupboards' en
 "rear dirty tank moved, mat, spare pump, drain handles",water,4,8,14,ASSUMED,drawing of the pipes
 chemicals and their box,garden,12,17,22,"ASSUMED, a reviewer's judgement",list the bottles; decide if they travel
 capacitors in the power bay,electrical,9,12,18,ASSUMED,choose them
-"bars, flap and brackets at the bed windows",interior,14,18.2,23,"all hardware of both bed windows by house draft 13, CALCULATED, 22.8 with the bath window's where 15.8 stood; part of it may be in the windows' 204 too, up to 3",draw them
+"bars, flap and brackets at the bed windows",interior,14,18.6,23,"all hardware of both bed windows by house draft 13, CALCULATED, 23.3 with the bath window's where 15.8 stood; part of it may be in the windows' 204 too, up to 3",draw them
 front door,interior,30,33,38,"DEC-049, PR 67",choose the door
 two roof anchors for a person,shell,9,12,17,"CALCULATED plates, rest ASSUMED",draw them; pull test
 "two arms on the frame for the front step, less the old sleeves",trailer,-9,-6.3,-2,"arms 11.1, sleeves 17.4 of the frame's list out (DEC-097); the old stronger plates, 5.7, are out",goes into the frame's own list with its next version

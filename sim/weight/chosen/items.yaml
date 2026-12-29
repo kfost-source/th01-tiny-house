@@ -69,7 +69,7 @@ items:
   "quicker hitching: rods, soft links, stronger chains, camera, adapters, hub sensors": [trailer, 6, 8.8, 13, "ASSUMED (reports/gate-4/quick-move-trailer.md, DEC-095); coupler, stronger rear jacks and eyes still to be weighed", "buy or draw them"]
   "fire board behind the hob, food drawers": [interior, 12, 18, 26, "layout version 3, ASSUMED; the 12 for rear steps are in their own line", "draw them"]
   "capacitors in the power bay": [electrical, 9, 12, 18, "ASSUMED", "choose them"]
-  "bars, flap and brackets at the bed windows": [interior, 14, 18.2, 23, "all hardware of both bed windows by house draft 13, CALCULATED, 22.8 with the bath window's where 15.8 stood; part of it may be in the windows' 204 too, up to 3", "draw them"]
+  "bars, flap and brackets at the bed windows": [interior, 14, 18.6, 23, "all hardware of both bed windows by house draft 13, CALCULATED, 23.3 with the bath window's where 15.8 stood; part of it may be in the windows' 204 too, up to 3", "draw them"]
   "gas sensors, gas fans, garden fan, mixing fans, alarm boxes": [climate, 10.2, 14.2, 22.2, "flap on a rubber seat 0.2 more (reports/gate-3/garden-flap.md); gas fans with their trays at both units 5.3, garden fan in its flat box with flap 3.4 (reports/gate-3/drying-duct.md), fans under the ceiling 2, sensors and boxes 3.5; ASSUMED, no product chosen", "makers' sheets"]
   "rear dirty tank moved, mat, spare pump, drain handles": [water, 4, 8, 14, "ASSUMED", "drawing of the pipes"]
   "one lift-out wall in each garden tank": [garden, 0.6, 0.9, 1.4, "three polyethylene walls of 5 mm, CALCULATED (water/plumbing/garden_walls.py), provisional until a shaking trial", "weigh them"]
