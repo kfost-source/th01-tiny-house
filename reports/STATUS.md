@@ -2,6 +2,24 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## A house that leaves quickly: shared numbers revision 34 (2026-12-29)
+
+- **Weight: 5,640 kg in the middle, 30 under 5,670; the likely weights add up to 5,554, 116 under.** 9 of 10 draws lie between 5,385 and 5,901; 57% under the limit, 31% through the departure check. **The margins of 10 and 7% stay unmet.** CALCULATED from mostly ASSUMED weights ([line by line](gate-1/gooseneck-weight.md)).
+- **Hitch 1,176 kg at the likely weight, 49 under the most the scale may show; 1,200 at 5,670, 25 under.** With everything 100 mm further forward it is over. The axles can go to the rear only from the planned 5,610, so load moved to the rear wall is the cure; pieces and places are still to be named.
+- **Truck 1,882 kg, 159 to spare at a sticker of 4,500 lb;** its rear axle takes 3,858 lb, the buying rule of 4,160 stays.
+- **Decisions joined:** leaving in about 1½ hours (DEC-094) with its trailer part (DEC-095), cold evenings on a post (DEC-096), folding steps that stay on the house (DEC-097), water by hand on a clock (DEC-098). **Every safety rule stays in force word for word;** six carry a proposed new wording, marked OPEN.
+- **Failure table 150 rows, 81 can alone hurt somebody or stop something needed.** New: the panel's contact in the main valve's line (FM-P37) and the wind-up water clock (FM-P38), tested by P-80 and P-81. **New hazard HZ-77:** the garden's loop water in a waste tank lets gas out; it stays out of every drain (SAF-46) until plumbing's way outdoors is judged.
+- **Next free numbers:** DEC-099 (081 controls; 085 and 087 are free again), HZ-78, SAF-52, SYS-020, P-82, FM-P39, FM-C40, FM-W54, FM-K28, PT-77.
+- **Next:** mock-ups of both steps, a timed trial of a departure, the control program's eighth round. Still to be copied to Kurt's computer.
+
+## Wires the control program asked for (2026-12-29)
+
+- **A leak that only the program or the panel sees now shuts the main water valve by wire** ([the page](gate-3/wiring-program-wires.md)). A stopped program leaves the taps dry; a wind-up clock gives water for 15 minutes and stays behind leak tapes, road lock and water lamp. On paper; an electrician still has to judge it.
+- **Seventeen new signal lines** for water lock, rinse, garden tank, drains, front corner and alarm test. 1.4 kg more (ASSUMED).
+- **A confirmed 30 A post is shared 14 A for half A and 10 for half B:** frost nights at or under 80% fall from 83 to 26 a year in Minneapolis, 39 to 2 in Denver, good post (SIMULATED). Without the person's word 12 and 12 stay.
+- **Next:** the program takes over the new names; a smoke alarm with a contact for its own sensor is to be found; travel places' contacts, `box_cool_1` and a tilt sensor are still to be drawn. Hot water and starting a battery half stay forbidden.
+- Still to be copied to Kurt's computer.
+
 ## The garden and a quick move (2026-12-29)
 
 - **25 L all year is out** ([page](gate-4/quick-move-garden.md)): with the refill stopped the first tank is too low after 11 hours, 8 in July (CALCULATED), and the unchanged dosing machine starts no delivery under 19.4 L of room (SIMULATED). **Chosen: today's levels, one button pumps them to 25 L in about 11 minutes** into the shower, at a sewer.
@@ -26,9 +44,9 @@
 
 - **[Page](gate-2/quick-steps.md), files `sim/quick-steps/`, branch `gate2/plan-5-places`.** Answers interior's brief of DEC-094. **Chosen: one stiff flight a door that turns over into the house and lies on the floor for the road.** A step that is up leaves its door free; one person tips it out from inside. Lowest part 162 above the ground.
 - **Dropped:** a flight that stands in the doorway (shuts the door), treads on links under the floor (reader: clash with the frame, ice). Their sums stay in the folder.
-- **Weight: 16 kg more than what they replace,** arms, hidden beams, covers and skirts counted; middle case about 5,659 of 5,670 kg. Plates over the sill are solid glass fibre, as wiring asks.
+- **Weight: 6.5 kg more than what they replace,** arms, hidden beams, covers, skirts and a stay for the front door counted. Table, stools, the crates' things and the chairs ride in the truck, 30.5 kg less in the house ([DEC-097](../decisions/DEC-097.md), [load list](gate-4/loading-plan.md)): middle case about 5,625 of 5,670 kg by the shared numbers.
 - **Today's rear steps stay out of use:** the outdoor units moved to y 1,500, so landing rail and stand of DEC-092 clash there. The stand falls away with the new flights.
-- **Next:** trailer and shell say yes (shell with a hidden beam under each pedestal); read three times, accepted after mends; next doors on second stop and slots; then handrail, catches, drawing, wooden mock-up. No step counts as a way out before its trial.
+- **Next:** trailer and shell say yes (shell with a hidden beam under each pedestal); read three times, accepted after mends; both doors pass with the leaf held at 93 degrees; next the parts list for CAD and the wooden mock-up. No step counts as a way out before its trial.
 
 ## Outdoor climate units inside the road width (2026-12-29)
 
@@ -94,7 +112,7 @@
 - **Two dangers entered on 2026-12-29:** on its legs without straps the house holds a real gust of 13 m/s on dry ground, 13.5 before (shell, deep cold); the forecast limit of 6 stays, with nothing to spare. And bare axle hangers lead a battery fire's heat past the fire floor: 5 to 6 minutes instead of 30, and less than three times the slowest way out (SAF-01, SAF-10, unmet; no minute is time to stay).
 - **Known, for the next count:** wiring about 2 kg lighter (two solar controllers in place of four, not taken off yet, so the list is on the careful side); 5 kg for the fire floor at the hangers' knees; build steps F1 and R2 follow the battery's new drawing (packer 10, bolts from the inside); outdoor units 60 mm toward the sun side, and with them new rear steps.
 - **Next:** leaving in about 1½ hours, the owner's newest choice (DEC-094); control program's round 8; house draft 13.
-- **Next free numbers:** DEC-098 (085 and 087 are free again; 081 controls and 097 the folding steps are given out), HZ-78, SAF-52, SYS-020, P-80, FM-P37, FM-C40, FM-W54, FM-K28, PT-77.
+- **Next free numbers:** see the first section.
 - Still to be copied to Kurt's computer.
 
 ## Climate: the battery mark on a frost night, and the outlet's drip (2026-12-29)
