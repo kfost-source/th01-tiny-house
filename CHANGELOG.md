@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- House draft 13 (`reports/gate-2/house-draft-v13.md`): the last house model of the archive, 1,485 part numbers, 0 overlaps; handles, latches, hangers, fire floor, water treatment, check for hanging parts (`cad/route/afloat.py`), weight table and light model for the web demo as programs.
 - Controls, version 3, ninth round (simulated, DEC-081, `reports/gate-1/controls.md`): main valve by wire, 30 A told each time, quiet first night hour, step latches, garden water in a dirty tank called, newest handbook words; fault cases still those of round 8.
 - Towing checked again with the final frame, folding steps and solar on the roof only (`reports/gate-2/sway-88.md`, `sim/towing/make_plan5.py`, `plan5_check.py`): all rows of the speed and wind tables and the hitch scale range of 1,070 to 1,225 kg stand; hitch 1,203 kg at 5,670 kg, 1,183 with 40 kg moved to the rear. Next tasks are listed there.
 - Garden's answers for its water outdoors by wire (`reports/gate-4/garden-water-controls.md`): place for the relay box in the entrance cupboard, selector on the garden's beam, float at 4 L and a mark for the move in each loop, pH relay that keeps the reading of the start, a flow switch in each loop.

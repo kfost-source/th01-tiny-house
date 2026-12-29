@@ -4,6 +4,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## House draft 13, the last house model (2026-12-29)
+
+- **The whole house is drawn once more, with all that the walk through the web demo missed** ([the page](gate-2/house-draft-v13.md)): 0 overlaps on the road and parked, every part inside the road width, no part hanging without a reason.
+- **Failures stay listed there:** eight tests, four odd shapes in the match of the three programs, two known clashes of the rear steps with the outdoor units. Strength, tightness, water, frost, safety and legality are unproven.
+- **Files:** `cad/freecad`, `cad/step` and `cad/blender` in the project folder, outside the repository; drawing sources in `cad/route`.
+- **Next:** draft 14, list with sources at the end of the page. Fire boards of the frame rail come first.
+
 ## Control program, ninth and last round (2026-12-29)
 
 - **What it is:** the program that runs water, power, climate and garden in a simulated house. **A simulation only, away from people.** Page with the next tasks in order: [controls.md, ninth round](gate-1/controls.md), decision DEC-081.
