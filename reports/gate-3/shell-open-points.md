@@ -10,7 +10,7 @@
 - **The units' own feet are still unproven,** because the makers' papers are silent. **Until a trial shows them, travelling with the units mounted stays forbidden,** as it already is for the welds. Straps over the units were tried on paper and left: they slow a fall and let the unit slide.
 - **The garden's 25 L tank hangs on the walls;** its spreader in the floor is dropped, four plates in the walls take its place.
 - **The bar for the rinse bag, rail B with the garden rack, and the cupboard FP-14 with 40 kg have their fixings.** The first two need a block of stronger foam over the garden window; the cupboard's bolts move.
-- **Folded steps, crates and the air exchanger's two cuts are counted (section 4b).** The step's stops hold on the ring plates, two new rings fit at x 4,575, both cuts hold with a lower upper edge on the far wall. **Still open: what keeps the crates from sliding.**
+- **Folded steps, crates and the air exchanger's two cuts are counted (section 4b).** The step's stops hold on the ring plates, two new rings fit at x 4,575, both cuts hold with a lower upper edge on the far wall. **Interior has since drawn a stop for the crates; it holds on paper (section 4d).** The garden rack's rear bolts and the dosing machine's mount hold too (section 4c).
 - **Weight: 5.2 kg in,** the steps' stops and the crates' rings in interior's list. The garden floor's 26.9 kg are booked already.
 
 ## 1. Holes for pipes
@@ -94,8 +94,8 @@ All behind the **inner** skin, with threaded bushes flush with it, loads by hand
 | Garden tank, second strap strip | sun | x 4,590 to 4,630, z 1,000 to 1,370, 3 thick | x 4,610, same heights | 0.07 | 1.2 |
 | **Rinse bag's bar** | sun, over the garden window | x 2,860 to 3,040, z 2,305 to 2,395, 4 thick | two, x 2,900 and 3,000, z 2,345 | 0.40 full, 0.43 on the road, 1.24 in the trial with 100 kg | trial at 0.47 of the allowed, with the block below |
 | **Rail B and the rack's end frame, one plate** | sun | **x 3,085** to 3,235, z 2,305 to 2,425, 5 thick | rail B x 3,129 and 3,209, z 2,394; **rack x 3,117, z 2,335,** straight through its upright | rack 1.4, rail 0.2 | 0.57 to 0.61 of the allowed, with the block below |
-| **Rack's lower bolt, vine gutter** | sun, under the window | **x 3,000 to 3,235, z 590 to 790, 5 thick** | rack x 3,117, z 690; gutter x 3,050, z 705 | 2.7 | 0.7 to 0.8, section 4c |
-| **Dosing machine's two shoes** | sun | **x 3,129 to 3,379 and 4,048 to 4,298, z 190 to 530, 5 thick** | four M8 each, x 3,227 and 3,281, 4,146 and 4,200, z 306 and 383 | 1.46, one of four open | 0.8, section 4c |
+| **Rack's lower bolt, vine gutter** | sun, under the window | **x 3,000 to 3,235, z 590 to 790, 5 thick** | rack x 3,117, z 690; gutter x 3,050, z 705 | 2.7 | 0.8 to 0.9, section 4c |
+| **Dosing machine's two shoes** | sun | **x 3,135 to 3,385 and 4,042 to 4,292, z 190 to 530, 5 thick** | four M8 each, x 3,233 and 3,287, 4,140 and 4,194, z 306 and 383 | 1.46, one of four open | 0.9, section 4c |
 
 - **Block of the stronger foam over the garden window's rear end: x 2,850 to 3,300, z 2,300 to 2,440, full depth.** Both plates sit in it. In plain foam rack and rail use 1.47 of the allowed at the hole's corner. `garden_floor.py "over the garden"`, 20 mm mesh, SIMULATED; for the mesh add about a tenth, which puts the prying case at its limit: garden has since put the bolt straight through the upright, so it pulls 1.4 kN without prying.
 - **Garden tank:** the places are garden's newest (branch gate3/garden-tank-stand, 10 mm off the sun wall). **CAD draws tank and plates only once garden's 3D check of that stand has passed.**
@@ -146,19 +146,42 @@ Interior's page `reports/gate-2/plan-5-places.md` (gate2/plan-5-places 3a2c6977)
 
 Asked by garden (gate3/garden-tank-stand 5755752c, [its page](garden-draft12.md), section 6) and by the machine's holder (gate3/machine-hold a5ed6229, DEC-089). `sim/fixings/garden_wall.py`, SIMULATED with every neighbour pulling too. The wall's lower edge over the wheel cover (z 172, x under 4,153) counts as free.
 
-| Asked | Answer | Share of the allowed |
-| --- | --- | --- |
-| Rack, upper plate from x 3,085, bolt at x 3,117 | **Yes** | 0.57, 0.61 on 14 mm cells; garden has 0.66 on 10 |
-| Rack, new lower plate x 3,000 to 3,235, z 590 to 790 | **Yes, if the tray rail's plate below gives way** | 0.70 alone; 0.76 to 0.80 is the hardest place with the front shoe beside it |
-| Dosing machine's wall plates 250 x 370 x 5, 1.5 kN on one screw with one of four open | **Yes, cut to 340 high, z 190 to 530.** With 370 the lower edge ends at z 160, below the wall's own edge at 172 | 0.77 to 0.80, also on 13 mm cells |
-| Each foot 3.1 kN, sum of its screws | **Yes** | front 0.59 in the foam, rear 0.83 to 0.87 with plate 3 of 4 mm |
-| 2.6 kN on one floor screw | **Yes, and that is the limit** | front 0.61; rear 0.90 to 0.96 with 4 mm, **0.53 to 0.56 with 6: plate 3 goes back to 6 mm** |
+The model reads low by about 12%, as in `shell-rear-units.md`, so the last column has **1.12 in it.**
 
+| Asked | Answer | Model | **With 1.12** |
+| --- | --- | --- | --- |
+| Rack, upper plate from x 3,085, bolt at x 3,117 | **Yes.** It ends 5 above the window's hole, inside the stronger foam; the hole is in the run | 0.57 to 0.61, garden 0.66 | **0.74** |
+| Rack, new lower plate x 3,000 to 3,235, z 590 to 790 | **Yes.** It ends 10 below the hole, in the run | 0.70 to 0.74 | **0.83** |
+| Dosing machine's wall plates, 1.5 kN on one screw with one of four open | **Yes, as 250 x 340 x 5, z 190 to 530,** middles x 3,260 and 4,167. The holder drew 370, z 178 to 548; 340 keeps 18 to the wall's lower edge and 60 to the rack's plate | 0.76 to 0.80 | **0.90** |
+| Each foot 3.1 kN, sum of its screws | **Yes, with plate 3 of 6 mm** | front 0.61; rear 0.53 to 0.56 | **0.68; 0.63** |
+| 2.6 kN on one floor screw | **Yes, and that is the limit** | front 0.65; rear 0.56 with 6 mm, 0.96 with 4 | **0.73; 0.63.** With 4 mm it would be 1.08, **unmet: plate 3 goes back to 6 mm** |
+
+- With every garden pull at once the strip of stronger foam under the drinking tank is the hardest place of plate 2: 0.75, 0.84 with 1.12. Plate 3 ends 7 beside the overflow's hole (4,330/500), and that hole is in the runs.
+- Along the wall (by hand): a shoe's 2.9 kN puts 0.03 MPa on its plate's glue and 7 MPa in the skin, the rack's 1.78 kN 0.04 and 6.
 - **The limit is a plate's, so 2.4 kN a screw is withdrawn here.** Wall: 1.5 kN on one screw and 1.0 on two others at once, straight out. Floor: 2.6 on one screw, 3.1 on a foot.
-- **The tray rail (z 543) stands in the way:** its 120 plate would reach up to z 603, 13 into the rack's lower plate. **Its last plate becomes x 2,990 to 3,110, z 485 to 585, bolt at x 3,050.** Counted with 0.73 kN. The list still has plan 4's points at x 3,164 and 3,540, and the first of them would also lie in the dosing machine's front plate. Garden confirms the rail's new bolts.
-- 60 mm of plain foam stay between the rack's plate and the front shoe's; both pull in the runs.
+- **The tray rail (z 543) stands in the way:** its 120 plate would reach up to z 603, 13 into the rack's lower plate. **Its last plate becomes x 2,990 to 3,110, z 485 to 585, bolt at x 3,050, z 530.** Counted with 0.73 kN. Garden agrees (1d37fa42): six bolts at x 1,640, 1,922, 2,204, 2,486, 2,768 and 3,050, all z 530; plan 4's places go.
+- **Side wall 1's point** (FP list x 3,621, z 800, plan 4): if it moves forward with the wall, its own plate would meet the rack's. Garden names its place; a small bolt may go into the rack's plate.
+- Rack, tray rail and front shoe pull together in the runs.
 - `garden/floor_points.py` and `garden_floor.py` now hold 3.1 kN a foot; the drawing's rules still pass (6.0 kN with the front foot's neighbours, 6.8 at the glass front's rear post, 7.3 allowed).
+- **Leak tray's two keepers and drip strip on the wheel cover (gate3/machine-hold 609c2e44): yes, glued only.** Near y 208 to 265, x 3,305 to 4,125. The lid is 40 of plain foam under 0.8 of glass fibre, so every screw or hole there is forbidden. The tray with 7.8 L presses about 35 N on each hook, 0.01 MPa on the foam of 0.30 (by hand). **The hooks carry the tray only: nobody stands or sets the machine down on them.** Keepers need a glued foot of 40 x 40 or more, skin sanded, epoxy. The thin bead along the cover's other edges: yes, on top of the finished inside angles, about 5 high, open only toward the tray.
 - Weight: rack's lower plate 0.63, upper 0.03, plate 3 0.5: +1.2 kg. The shoes' plates stand in DEC-089's 2.58 kg and lose 0.2.
+
+## 4d. Crates and steps tied down as interior drew them
+
+Interior's page `reports/gate-2/steps-on-and-off.md` (gate2/plan-5-places 018b0330). `sim/fixings/aisle_loads.py`, CALCULATED: steps (60 kg taken, 43 now) and crates (66.5 kg) as two stiff bodies, straps tightened to 0.6 kN that only pull, bars and floor that only push, 1 of play, floor without friction. One strap, loop or ring open in turn. The bars' stiffness is a hand sum (290 N/mm at an end); webbing and corners are ASSUMED. Webbing, bars and corners were run at half and twice, play at 0 and 3.
+
+| Pull on the hardest ring plate, straps, loops and stop together, kN | One load at a time | **All together at 60%** | Allowed |
+| --- | --- | --- | --- |
+| x 2,440 | 1.2 to 1.4 | 1.0 | 4.05 |
+| **x 3,884** | **2.2 to 2.7** | **1.7 to 1.8** | 4.05 |
+| x 4,575 | 1.4 to 1.5 | 0.9 to 1.0 | 2.5 |
+
+- **The rings and plates hold on paper.** Interior's 3.6 kN by hand adds a strap's tightening on top of its load; in the model the load first uses the tightening up.
+- **All together at 60% is milder than one at a time everywhere,** so the bar's 1.47 beside a weld stays its lowest factor, 1.5 already in the load.
+- **One strap of a cross lost, 3 g bump: the load rolls about the other strap.** One side of the crates lifts by 26 mm (13 to 49 by the webbing), the steps by 28 (15 to 55). The corners of the stops, 95 high, still catch both. **The crates' top leans 28 sideways (15 to 54), the steps' 6 (4 to 11, and 6 are free to the refrigerator, 5 to the garden's foot).** So in that one case the steps may touch their neighbours; both cross straps are checked before every drive. The blow on landing is still without a sum, for the pull test and the shaking trial.
+- **This counts crates and what lies on them as one body. The rail posts lie at y 870 to 1,065, beside the straps' y 1,090 to 1,420, and hang on the belt alone:** 0.3 kN upward for 9.7 kg. **So the belt goes round crates and load together, and there are two of it,** one at each end. Interior draws them.
+- **What lies on the crates, 34 kg, ends 10 before the rear wall.** With one loop of a pair lost it moves about 7 mm rearward in 0.5 g, 14 in softer webbing (by hand). **Interior ends it 20 or more before the wall, or puts a pad there.**
+- **SAF-08 stays unmet in the aisle until the pull test.**
 
 ## 5. Weight, line by line
 
@@ -186,22 +209,24 @@ CALCULATED from sizes unless marked.
 ## 6. Lists
 
 - **CAD:** sleeves and holes of section 1 (as in its table, with the slot), plate 3 without the drain's hole, roof panel 4 from y 160; posts 20 x 3, plug with stud, pin, low nut; both foam blocks; half pad as drawn; plates of section 4 (the garden tank's four wait for garden's 3D check); FP-14 and FP-59 at their new places, FP-32 and FP-44 cut.
-- **CAD, from section 4c:** rack's two plates, tray rail's last plate, dosing machine's wall plates 250 x 340 with z 190 to 530, floor plate 3 of 6 mm.
+- **CAD, from section 4c:** rack's two plates, tray rail's last plate, dosing machine's wall plates 250 x 340, middles x 3,260 and 4,167, z 360, floor plate 3 of 6 mm.
 - **CAD and interior, from section 4b:** outlet cut x 50 to 190, z 1,980 to 2,250; intake cut x 90 to 310, z 2,215 to 2,395; strip of glass fibre beside the intake; new rings x 4,575, y 1,090 and 1,420, plates x 4,470 to 4,630; crates 5 forward.
 - **Climate:** your foot joint stays, the post brings a pinned stud; travel with mounted units only after the feet's trial.
 - **Plumbing:** holes 42 for pipes of 32; the front tank's two vents through one slot; heater's drain at x 67 in place of 65, cut 50.
 - **Garden:** four plates; rack's bolts at x 3,117, z 690 and 2,335; the tray rail's last plate (section 4c); rail B's packing.
-- **Interior:** bar's lever at most 50; a stop and a cross strap's points for the crates, straps tightened to 0.7 kN at most; cupboard's bolts at x 1,335 and 1,535.
+- **Interior:** bar's lever at most 50; two belts round crates and load, what lies on the crates ends 20 or more before the rear wall, straps tightened to 0.6 kN at most; cupboard's bolts at x 1,335 and 1,535.
 - **Trailer:** overflow's second hole at 4,330/180, cut 42, and the heater's hole at 67/1,690, cut 50.
-- **Fixing list (`interfaces/fixing-points.yaml`):** FP-03's rear points x 3,595 become x 3,117, z 690 (2.7 kN) and x 3,117, z 2,335 (1.4 kN); the rail FP-01 loses x 3,164 and 3,540, garden names its new ones; dosing machine's wall shoes to section 4c's places; two new rings at x 4,575, y 1,090 and 1,420, plate floor 160 with its middle at x 4,550, 2.5 kN with tightening; FP-59 with 4.0 kN, tightening in it; the holes of exchanger outlet and bed air intake at section 4b's places; the plates of section 4 as new lines, FP-14 and FP-59 to their new places; FP-32 and FP-44 cut beside the heater's hole; FP-06's old point at x 4,596 goes, it meets the garden tank's strip and garden's rack page has that shelf end at x 4,190.
+- **Fixing list (`interfaces/fixing-points.yaml`):** FP-03's rear points x 3,595 become x 3,117, z 690 (2.7 kN) and x 3,117, z 2,335 (1.4 kN); the rail FP-01 moves to garden's six new bolts, z 530; dosing machine's wall shoes to section 4c's places; two new rings at x 4,575, y 1,090 and 1,420, plate floor 160 with its middle at x 4,550, 2.5 kN with tightening; FP-59 with 4.0 kN, tightening in it; the holes of exchanger outlet and bed air intake at section 4b's places; the plates of section 4 as new lines, FP-14 and FP-59 to their new places; FP-32 and FP-44 cut beside the heater's hole; FP-06's old point at x 4,596 goes, it meets the garden tank's strip and garden's rack page has that shelf end at x 4,190.
 - **Shared numbers:** the table of section 5; PT-56 with the foam block; a trial of one unit's feet beside PT-55, as a condition for travelling with mounted units. Open and unmet stay: SAF-08 until the pull tests, the welds' long life (PT-55), the units' feet.
 
 ## 7. Files
 
-`sim/deck-shell/floor_holes.py`, `air_cuts.py`, `sim/fixings/aisle_rings.py`, `garden_wall.py`, `sim/rear-units/small_parts.py`, `unit_arms.py`, `unit_posts.py`, `wall.py`, `sim/fixings/garden_floor.py`, results beside them, `tests/test_rear_units.py`. All runs were made in the cloud.
+`sim/deck-shell/floor_holes.py`, `air_cuts.py`, `sim/fixings/aisle_rings.py`, `garden_wall.py`, `aisle_loads.py`, `sim/rear-units/small_parts.py`, `unit_arms.py`, `unit_posts.py`, `wall.py`, `sim/fixings/garden_floor.py`, results beside them, `tests/test_rear_units.py`. All runs were made in the cloud.
 
 ## 8. Readers
 
 First version: refused by a fresh separate reader with ten findings: straps that cannot hold a unit, a weld that softens the stud, the middle wall bolt left out of the foam run, FP-14 over its plate, folded steps free to slide, the stub's edge over yield on the road, the rack's prying bolt, the garden stand's own stop sign, one floor hole left out, small wording. All ten are worked in above. Second version, another fresh reader: refused until three points were mended (a nut lock that climate had already struck out, two floor plates under the heater's hole, a pin called visible that a tray hides), and six smaller ones. They asked for places and words, no new simulation, and are worked in; **these last mends are read by their author only,** and so are the two openings over the front dirty tank, added after that.
 
 Section 4b: a further fresh reader accepted it with seven mends (strap tension, a ring under the crates, a finer run beside the intake and smaller ones). All are worked in, with new runs for the ring and the wall, **read by their author only.**
+
+Sections 4c and 4d: another fresh reader accepted with eight mends (shoe bolts 6 mm off, stiffness of the bars, the model's low reading, movement sideways, the posts beside the straps and smaller ones). All are worked in with new runs, **read by their author only.**
