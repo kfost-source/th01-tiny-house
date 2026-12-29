@@ -84,7 +84,7 @@ groundanchors: {name: "Ground anchors with side plates and straps; one test stan
 neckprop: {name: "Screw prop under the neck", qty: 1, note: "Stands there whenever somebody sleeps over the pin. Not designed"}
 chains: {name: "Safety chains and breakaway switch", qty: 2}
 roadkit: {name: "Lamps, reflectors, tape, rear bar, tyre and hub sensors, labels"}
-holdbars: {name: "Rear hold-down bars, steel, 100 x 8 mm", qty: 2, note: "500 mm long, about 3 kg each. 8 to 10 bolts each"}
+holdbars: {name: "Rear hold-down bars, steel, 100 x 8 mm", qty: 2, note: "500 mm long, about 3 kg each. 12 bolts each (shell, reports/gate-3/floor-after-fire.md)"}
 frontlegs: {name: "Front legs under the risers", qty: 2, note: "52 kN (11,700 lb) each, 130 mm of lift for the battery. Read by no engineer. Not chosen"}
 roofanchor: {name: "Roof anchor plate with eye, 600 x 160 x 8 mm", qty: 1, note: "Aluminium, ten M8 inserts, about 12 kg in all. A leash for one person, never against a fall"}
 sleeves: {name: "Gas-tight sleeves for refrigerant pipes", note: "Drawn on paper, DEC-035"}

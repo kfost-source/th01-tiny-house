@@ -253,7 +253,7 @@ roadkit:
     Description: "No type chosen yet. See bom/parts.csv in the repository."
 holdbars:
     Name: "Rear hold-down bars, steel, 100 x 8 mm"
-    Description: "500 mm long, about 3 kg each. 8 to 10 bolts each"
+    Description: "500 mm long, about 3 kg each. 12 bolts each (shell, reports/gate-3/floor-after-fire.md)"
 frontlegs:
     Name: "Front legs under the risers"
     Description: "52 kN (11,700 lb) each, 130 mm of lift for the battery. Read by no engineer. Not chosen"
