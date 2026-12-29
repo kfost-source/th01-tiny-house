@@ -32,7 +32,7 @@ Also after three idle days, before a restart, and before every new acid bottle. 
 4. Press OK, let it drain into the can. Test and empty once more, fresh soda in: acid may have waited inside. <!-- dosing -->
 5. Both pumps stood still and the can showed 7 or more: only now the bottle goes back. <!-- dosing -->
 
-**Power cut in a batch:** three cans may come. Fresh soda each time.* <!-- dosing -->
+**Power cut in a batch:** three cans may come. Fresh soda each time. Lamp on after a blackout: look at can, tray, then reset.* <!-- dosing -->
 
 **Cleaning the machine, or telling it that the water is new:** with a tub, [page 14](14-plant-food.md). <!-- dosing -->
 
@@ -40,7 +40,7 @@ Also after three idle days, before a restart, and before every new acid bottle. 
 
 - [ ] Can empty. **The machine's holder stays on, always. Look: both legs, sheet, paint marks.* Taking a leg off is forbidden until a table carries the machine.** <!-- dosing, SAF-08 -->
 
-**Every month:** rinse the can with water, chlorine forbidden. Lift both floats: machine stops?* <!-- dosing -->
+**Every month:** rinse the can with water, chlorine forbidden. Then [five tries](20-testing-an-alarm.md).* <!-- dosing -->
 
 ---
 \* provisional, may still change. No chemist has read it. Source: branch `gate3/garden-safe-food`.

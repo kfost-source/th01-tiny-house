@@ -26,7 +26,7 @@
 
 1. **With straps on, today nobody switches on. Alone: forbidden.** All outside work first. Insulated steps hung at both doors, else no plug, no main switch. Door open, air for 10 minutes with everything off.* <!-- electrical, M-46 -->
 2. **Smoke or gas alarm has sounded? Nobody goes in.** Carbon monoxide meter under 9 at the door.* <!-- electrical, SAF-23 -->
-3. Door fastened open, main switch off. One person inside, the other stays away outside. Cord in, through the surge guard, off wet ground; the plug alone already joins house and post. Then the post breaker on. **From the plug on, nobody outside touches house or truck.*** <!-- electrical -->
+3. Door fastened open, main switch off. One person inside, the other stays away outside. Ice above: [broom first](5-winter.md). Cord in, through the surge guard, off wet ground; hatch (planned) shut at once, both catches; the plug alone already joins house and post. Then the post breaker on. **From the plug on, nobody outside touches house or truck.*** <!-- electrical -->
 4. Inside: main switch on, shore reset, read the meter. Half A with its roof panels, read; half B, read ([how](18-starting-the-battery.md)). By daylight again. **Over 12 V direct or 5 V alternating: switch off inside, wait a minute, read again. The board should cut shore itself (planned). Still over: stay inside, touch no outside metal, no window, nobody pulls the plug; the site's operator cuts the supply: [card 13](../cards/13-voltage-or-moved.md).*** <!-- electrical, FM-P25 -->
 5. **Fire: get out at once, the normal way,** card 1. Short steps for the first 10 ft (3 m); touch no strap, chain or leg.* <!-- electrical -->
 6. The first time: only with the electrician.* <!-- electrical -->
@@ -41,13 +41,13 @@
 ## On a 20 or 15 A outlet
 
 - [ ] Only one inverter may be on the post.* <!-- electrical -->
-- [ ] Cooking comes from the other battery half, about 8% of it a day. Look at it every day.* <!-- electrical -->
+- [ ] Cooking comes from the other battery half, about 8% of it a day. Look daily.* <!-- electrical -->
 - [ ] Hot water and the room climate unit: only one at a time.* <!-- electrical -->
 
 ## The post fails
 
 - [ ] **A night under 50 °F (10 °C): everybody up at once, dress, into the vehicle, leave.** [Card 4](../cards/4-heating-lost.md).* <!-- climate -->
-- [ ] Otherwise: breaker off at the post, look at the battery, find out why before you switch on again. Trips twice: electrician. <!-- NO RULE -->
+- [ ] Otherwise: post breaker off, look at the battery, find out why first. Trips twice: electrician. <!-- NO RULE -->
 
 ## Unplugging
 
