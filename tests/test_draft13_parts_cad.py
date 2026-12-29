@@ -182,7 +182,15 @@ def test_the_doors_stay_reaches_its_wall_bolts():
     """Eye round the middle of the two bolts, at most 25 off the wall; bar 448; the slide stays in its rail from shut to open."""
     w = importlib.import_module("models.shell_points").D["door_stay"]; a = importlib.import_module("models.aisle").D["stay"]; y = [b[0] for b in w["bolts"]]
     assert sum(y) / 2 == a["y"][0] and all(b[1] == a["z"] for b in w["bolts"]) and a["x"] - a["wall"] <= 25 and a["y"][1] - a["y"][0] == 448
-    hinge = 700; assert hinge + 448 - 280 == a["y"][1] and a["rail"][0] <= a["y"][1] - a["slide"] and abs(280 ** 2 + 350 ** 2 - 448 ** 2) < 448 and a["rail"][1] >= hinge + 350 + a["slide"]
+    import math
+    pin = HW.D["hinge"]["pin"]; hy = H["rear glass door"]["u"][0] + pin[0]; hx = a["wall"] - pin[1]; off = a["x"] - hx; long = 448
+
+    def slide(deg):      # place of the slide along the leaf from the hinge pin, the leaf open by deg; the slide stands `off` outside the pin's line
+        c, s_ = math.cos(math.radians(deg)), math.sin(math.radians(deg)); lo, hi = 0, 700
+        gap = lambda v: math.hypot(hx + v * s_ + off * c - a["x"], hy + v * c - off * s_ - a["y"][0]) - long
+        for _ in range(60): lo, hi = ((lo + hi) / 2, hi) if gap((lo + hi) / 2) < 0 else (lo, (lo + hi) / 2)
+        return hi
+    assert abs(hy + slide(0) - a["y"][1]) < 1 and a["rail"][0] <= a["y"][1] - a["slide"]; assert all(hy + slide(d) + a["slide"] <= a["rail"][1] for d in range(0, 91, 5)) and slide(90) > 385
 
 
 def test_rear_end_as_the_legal_page_asks():
@@ -210,3 +218,31 @@ def test_pressure_tank_sits_on_its_feet_and_is_held_from_all_sides():
     sheet = by(m, "FRS-4332")[0]
     for n in ("FRS-4344", "FRS-4345"): b = by(m, n)[0].bounding_box(); assert by(m, n)[0].distance_to(sheet) < .1 and b.min.Y < 113 - 40 and b.max.Y > 113
     assert len(by(m, "FRS-3658")) == 2 and all(s.distance_to(sheet) < .6 for s in by(m, "FRS-3658")) and len(by(m, "FRS-4341")) == len(by(m, "FRS-4342")) == len(by(m, "FRS-4343")) == 4
+
+
+def test_no_list_names_a_thing_twice():
+    """YAML keeps the last of two equal names without a word; a mend of draft 13 was lost that way."""
+    import yaml
+
+    class Strict(yaml.SafeLoader): pass
+
+    def table(loader, node, deep=False):
+        k = [loader.construct_object(a, deep=True) for a, _ in node.value]; assert len(k) == len(set(map(str, k))), [v for v in k if k.count(v) > 1]
+        return yaml.SafeLoader.construct_mapping(loader, node, deep)
+    Strict.add_constructor("tag:yaml.org,2002:map", table)
+    for f in sorted((spec.ROOT / "cad/route").rglob("*.yaml")): yaml.load(f.read_text(encoding="utf-8"), Strict)
+
+
+WAITING = ("CLI-HPM-4283", "CLI-HPM-4284", "CLI-HPM-4287", "CLI-HPM-4288", "CLI-HPM-4291", "CLI-HPM-4299")      # outdoor units' valves and pipes round the corner, up to 53 over: climate and shell look for new places (2026-12-29). They come off this list with them
+
+
+def test_every_part_keeps_inside_the_road_width():
+    """2,438 with lamps and everything that stands out, half to each side of the house's middle, which is y 0 in the whole house."""
+    from models import house_detail
+    top = P["limits"]["travel_width"]["value"] / 2; mid = 0; bad = {}
+    for q in house_detail.model(P).parts:
+        for a in q.at:
+            if a is None: continue
+            b = q.shape.moved(a).bounding_box(); over = max(b.max.Y - mid, mid - b.min.Y) - top
+            if over > .1: bad[q.number[5:17]] = round(over, 1)
+    assert {k: v for k, v in bad.items() if k not in WAITING} == {}

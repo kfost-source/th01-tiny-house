@@ -15,7 +15,7 @@ grille: 1
 valve: {across: 40, high: 75}
 frost_valves: {across: 24, z: [40, 90]}
 holder:            # what the drawing chose for water_bay_holder of plumbing.yaml
-  {bolt: {d: 6, washer: 12, head: 10}, lugs: [4469, 4622], shoulder: 40, rubber: 1.3, band_front: 217.85, switch_band: 80, spacers: [117, 192]}      # shoulder: roundness of the outlined tank
+  {bolt: {d: 6, washer: 10.9, head: 10, into_wall: 8}, sun_bolts: [4440, 4600], lugs: [4469, 4622], shoulder: 40, rubber: 1.3, band_front: 217.85, switch_band: 80, spacers: [117, 192]}      # sun_bolts: shell moved the rear ones from 4,610 to 4,600 (shell-open-points.md, section 4), 5.5 from rib 2, so washers of the small row; shoulder: roundness of the outlined tank
 kg: {pump: 1.6, filter: 1.9, lamp: 0.7, house valve: 0.6, meters: 0.25, vessel: 0.204, switch: 0.1, frost valve: 0.15, heater valve: 0.3, coil: 0.65, mixer group: 1.4, buttons: 0.3, flap: 0.1, tape: 0.03, gauge: 0.1}      # ASSUMED but the vessel (maker's sheet)
 undrawn:
   - ["Pipes between the parts of water bay and heater bay that have no way in plumbing.yaml, elbows, tees, clips, seals, heating cables, hoses laid on arrival", "still to be drawn"]

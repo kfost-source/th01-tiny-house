@@ -66,7 +66,7 @@ def heater_bay(g):
 
 def holders(g):
     """What holds the water treatment in the rear corner: cradle of the pressure tank with bands and straps, sheet of pump, lamp and house valve, angle of the filter. Boxes: water_bay_holder in plumbing.yaml."""
-    W, H = P["water_bay_holder"], D["holder"]; Q = {k: cube(v) for k, v in W["pieces"].items()}; pc = W["pieces"]; e = .05; G = W["groups"]; tank, low, filt = G.values(); m6 = H["bolt"]
+    W, H = P["water_bay_holder"], D["holder"]; Q = {k: cube(v) for k, v in W["pieces"].items()}; pc = W["pieces"]; e = .05; G = W["groups"]; tank, low, filt = G.values(); tank, low = ({**v, "a": H["sun_bolts"]} for v in (tank, low)); m6 = H["bolt"]; deep = m6["into_wall"]
     def holes(q, y0, y1): return [rod(m6["d"] / 2 + .25, y1 - y0 + 2, (a, y0 - 1, z), "y") for a in q["a"] for z in q["z"]]
     s = sum((Q[k] for k in pc if "pressure tank" in k or "upright" in k), start=Q["sheet of the pressure tank"]); b = P["places"]["water_bay"]["AC-101"]["body"]; cx, cy, r = (b[0] + b[1]) / 2, (b[2] + b[3]) / 2, (b[1] - b[0]) / 2; face = pc["sheet of the pressure tank"][3]; ends = H["lugs"]
     for x, side in zip(ends, (1, -1)):
@@ -91,7 +91,7 @@ def holders(g):
     for h in holes(low, .1, back): s = s - h
     g.add("FRS-4313", "Sheet on the sun wall with the pump's arm and the tongue of the cold switches", one(s), A0, *AL); B_ = P["places"]["water_bay"]
     for i, n in enumerate(("UV-101", "XV-102", "AC-103")):
-        q = B_[n]["body"]; m = (q[0] + q[1]) / 2; z = (q[4] + q[5]) / 2; g.add(f"FRS-{(4317, 4319, 4337)[i]}", f"Clip that holds {n} to that sheet, outline", cube([m - 12, m + 12, back + e, q[2] - e, z - 20, z + 20]), A0, *AL)
+        q = B_[n]["body"]; m = (q[0] + q[1]) / 2; z = (q[4] + q[5]) / 2; g.add(f"FRS-{(4317, 4319, 4337)[i]}", f"Clip that holds {n} to that sheet, outline", cube([m - 12, m + 12, back + e, q[2] - e, z - 18, z + 18]), A0, *AL)
     p = B_["P-101"]["body"]; pb = pc["pump's back plate"]; g.add("FRS-4338", "Rubber foot of the pump", rod(6, p[2] - pb[3] - 2 * e, (0, 0, 0), "y"), [(x, pb[3] + e, z) for x in (pb[0] + 12, pb[1] - 12) for z in (pb[4] + 15, pb[5] - 25)], "FIN-QO-SEAL", "rubber")
     sw = P["places"]["cold_switches"]; a, b2 = sw["PS-102"]["body"], sw["PS-104"]["body"]; tg = pc["tongue over the two cold switches"]; x = (a[0] + a[1]) / 2; y = H["switch_band"]; ring = cube([a[0] - 1, a[1] + 1, y, y + 12, b2[4] - 1, tg[4] - e]); c = [((q[0] + q[1]) / 2, (q[4] + q[5]) / 2, (q[1] - q[0]) / 2 + e) for q in (a, b2)]
     ring = ring - cube([a[0] - .5, a[1] + .5, y - 1, y + 13, b2[4] - .5, tg[4] - .55]) + cube([x - 1, x + 1, y, y + 12, a[5] - 1, tg[4] - e]) + cube([x - 1, x + 1, y, y + 12, b2[5] - 1, a[4] + 1])
@@ -103,10 +103,10 @@ def holders(g):
         for z in filt["z"]: s = s - rod(m6["d"] / 2 + .25, 9, (k[0] - 2, a, z), "x")
     g.add("FRS-4315", "Angle on the rear wall with two fingers over the filter's head", one(s), A0, *AL); f = B_["F-101"]["body"]; fx = (f[0] + f[1]) / 2; fing = pc["filter's angle, finger 1"]
     g.add("FRS-4340", "Spacer between the filter's head and a finger, its screw by the chosen filter", rod(7, fing[4] - f[5] - 2 * e, (0, 0, f[5] + e)), [(fx, y, 0) for y in H["spacers"]], *AL)
-    # bolts, heads and the part in the sheet; the rest goes into the bushes of the wall plates, which wait for shell
-    def bolt(t): return rod(m6["d"] / 2, t, (0, 0, 0), "y") + rod(m6["washer"] / 2, 1.6, (0, t, 0), "y") + rod(m6["head"] / 2, 6, (0, t + 1.6, 0), "y")
-    for n, q, t in (("FRS-4341", tank, face), ("FRS-4342", low, back)): g.add(n, f"Bolt M6 of the {'pressure tank' if q is tank else 'pump and lamp'}'s sheet, up to the wall's skin", one(bolt(t - .15)), [(a, .1 + e + .05, z) for a in q["a"] for z in q["z"]], *ST)
-    t = k[1] - k[0]; g.add("FRS-4343", "Bolt M6 of the filter's angle, up to the wall's skin", one(rod(m6["d"] / 2, t, (0, 0, 0), "x") + rod(m6["washer"] / 2, 1.6, (-1.6, 0, 0), "x") + rod(m6["head"] / 2, 6, (-7.6, 0, 0), "x")), [(k[0] - e, a, z) for a in filt["a"] for z in filt["z"]], *ST)
+    # bolts, heads and the part in the sheet; and in the bushes of the wall plates (shell_points.yaml)
+    def bolt(t): return rod(m6["d"] / 2, t + deep, (0, -deep, 0), "y") + rod(m6["washer"] / 2, 1.6, (0, t, 0), "y") + rod(m6["head"] / 2, 6, (0, t + 1.6, 0), "y")
+    for n, q, t in (("FRS-4341", tank, face), ("FRS-4342", low, back)): g.add(n, f"Bolt M6 of the {'pressure tank' if q is tank else 'pump and lamp'}'s sheet, in its bush", one(bolt(t - .15)), [(a, .1 + e + .05, z) for a in q["a"] for z in q["z"]], *ST)
+    t = k[1] - k[0]; g.add("FRS-4343", "Bolt M6 of the filter's angle, in its bush", one(rod(m6["d"] / 2, t + deep, (0, 0, 0), "x") + rod(m6["washer"] / 2, 1.6, (-1.6, 0, 0), "x") + rod(m6["head"] / 2, 6, (-7.6, 0, 0), "x")), [(k[0] - e, a, z) for a in filt["a"] for z in filt["z"]], *ST)
 
 
 def hull(p):
