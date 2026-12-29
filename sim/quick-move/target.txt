@@ -8,21 +8,21 @@ LEAVING, two people, minutes: quick / likely / slow, from deciding to rolling, n
   today without the public scale, every step likely: 5:06; first round 3:02
   hands, likely: 87
 ARRIVING, two people, minutes, until ready for the night
-  target design, rules reworded                                        64 / 92 / 158   drawn: middle 101, 8 of 10 91 to 111; within 30: 0%, within 60: 0%
-  and quick filling of the battery: THE LOWEST                         64 / 84 / 149   drawn: middle 94, 8 of 10 85 to 104; within 30: 0%, within 60: 0%
-  the same with powered legs                                           64 / 82 / 146   drawn: middle 92, 8 of 10 82 to 102; within 30: 0%, within 60: 0%
-  a calm night without straps, SAF-17 reworded                         64 / 66 / 120   drawn: middle 76, 8 of 10 68 to 84; within 30: 0%, within 60: 0%
-  target design, every eye pulled, as today's rule asks              125 / 152 / 219   drawn: middle 162, 8 of 10 152 to 173
-  and today's rule: every alarm tested with its own listening time   345 / 372 / 439   drawn: middle 382, 8 of 10 372 to 392
-  in THE LOWEST: what each step is worth, likely minutes if it fell away: park 5, cool -1, unhitch 11, away 0, jacks 5, straps 18, gas 4, ladders 18, steps 1, hoses 1, inside 2, start 4, water 0, alarms 3, hubs 0, drive 2
+  target design, rules reworded                                        64 / 94 / 162   drawn: middle 103, 8 of 10 93 to 114; within 30: 0%, within 60: 0%
+  and quick filling of the battery: THE LOWEST                         64 / 86 / 153   drawn: middle 97, 8 of 10 87 to 107; within 30: 0%, within 60: 0%
+  the same with powered legs                                           64 / 84 / 150   drawn: middle 94, 8 of 10 85 to 104; within 30: 0%, within 60: 0%
+  a calm night without straps, SAF-17 reworded                         64 / 68 / 124   drawn: middle 78, 8 of 10 70 to 87; within 30: 0%, within 60: 0%
+  target design, every eye pulled, as today's rule asks              125 / 154 / 223   drawn: middle 164, 8 of 10 154 to 175
+  and today's rule: every alarm tested with its own listening time   345 / 374 / 443   drawn: middle 384, 8 of 10 374 to 394
+  in THE LOWEST: what each step is worth, likely minutes if it fell away: park 5, cool -1, unhitch 11, away 0, jacks 7, straps 18, gas 4, ladders 20, steps 1, hoses 1, inside 2, start 4, water 0, alarms 3, hubs 0, drive 2
 WEIGHT, kg
                                                   likely  middle to 5,670 under it may leave  hitch  share
   revision 33 as it stands                          5535    5619       51      63%       36%   1144  20.7%
   with the axle hangers' 19 kg                      5554    5643       27      57%       30%   1144  20.6%
-  today's rear flight out, nothing in its place     5464    5553      117      77%       51%   1154  21.1%
-  TARGET DESIGN, legs by cordless driver            5533    5625       45      61%       34%   1162  21.0%
-  the same with powered legs                        5568    5665        5      51%       26%   1182  21.2%
-COST, $, likely (low to high): front step 1,000 (600 to 1,800); rear step 800 (400 to 1,500); drivers 400 (250 to 600); buttons 1,200 (700 to 2,200); together 3,400 (1,950 to 6,100)
+  today's rear flight out, nothing in its place     5447    5536      134      80%       55%   1149  21.1%
+  TARGET DESIGN, legs by cordless driver            5538    5631       39      60%       33%   1168  21.1%
+  the same with powered legs                        5573    5670       -0      50%       25%   1189  21.3%
+COST, $, likely (low to high): front step 1,000 (600 to 1,800); rear step 800 (400 to 1,500); trailer 1,100 (600 to 2,000); front side plates 400 (200 to 800); buttons 1,200 (700 to 2,200); together 4,500 (2,500 to 8,300)
 NIGHTS A YEAR WITHOUT STRAPS: forecast gust up to 3 m/s, or 6 on ground dry until morning; airport wind, gust 1.86 times the mean, forecast error 3.5 (twin study's file, unreviewed); in brackets those on which the wind alarm at a real 8 then sends people out
   Denver: 37 (12.3); nights with a real gust under 8: 88
   Minneapolis: 26 (9.9); nights with a real gust under 8: 69
