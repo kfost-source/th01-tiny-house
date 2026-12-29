@@ -46,7 +46,6 @@ parts:
 built:
   battery: {pack_n: TH01-PWR-BAT-0002-A, box: battery box, box_kg: 45, pack_kg: 45.2}       # params battery line; pack from the EG4 product page, SOURCED
   inverters: {n: TH01-PWR-INV-0002-A, from: electronics/power/system.yaml}                  # maker's sheet, SOURCED, DEC-024
-  ground_panels: {n: TH01-PWR-SOL-0101-A, count: 8, kg: 13.8, why: "panel 7.3 SOURCED + backing 6.5 ASSUMED, savings.yaml"}      # size of the stack: panel_stack in layout/layouts.yaml
 
 to_be_updated:            # decided or changing after this drawing: [part, new figure]. Redraw when the interior plan has it
   - [Waste tank, "120 L, 600 x 1,180 x 185 mm clear inside; drawn as 100 L"]
