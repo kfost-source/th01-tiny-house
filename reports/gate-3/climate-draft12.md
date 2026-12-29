@@ -2,6 +2,18 @@
 
 2026-12-27, second state, with house draft 12 and the newest wiring, plumbing and garden. Answers [wiring's question](wiring-hot-lock.md), climate's points in [draft 12](../gate-2/house-draft-v12.md) the open point of the control program's seventh round and [the garden's questions](garden-draft12.md). Wins over [tray-fit.md](tray-fit.md) where they differ. Sizes for CAD in `cad/route/climate_draft12.yaml`, sums in `sim/moisture/climate_draft12.py`. **Design stage: CALCULATED from mostly ASSUMED inputs, trials on real parts still to come. SAF-22 and SAF-25 stay unmet.**
 
+**2026-12-29, sums run again on house draft 13** (units 60 nearer to the sun side, `python sim/moisture/climate_draft12.py`, CALCULATED). Draft 13 draws boot, cord and pipes as this page asks, and every limit holds. The tables below keep draft 12's places; these figures changed:
+
+| | On draft 12's places | On draft 13 |
+|---|---|---|
+| Drain ice-free in the worst draught, lower / upper part, 12 W/m²K | -11.4 / -9.7 °C | -11.4 / -11.1 °C |
+| The same in strong wind, 25 W/m²K | -8.0 / -5.7 °C | -8.0 / -6.6 °C |
+| Lower tray's coldest floor at -5 °C / at -3 °C in strong wind | 3.1 / 0.2 °C | 3.1 / 0.2 °C: **thin, 0.15 to spare** |
+| Foot: sideways moment, the sleeve lifts at 8.6 Nm | 8.3 Nm | 7.6 Nm, because the squeezed ring is 9 high |
+| Room left when the foot's nut comes off | 1.5 mm | 1.5 mm, just the limit set |
+| Shortest straight pipe between bends | 50 mm | 50 mm |
+| Refrigerant pipes, rooms pair / garden's last part | 3.44 / 1.17 m | 3.39 / 1.14 m; weight line kept |
+
 | Asked | Answer |
 | --- | --- |
 | Boxes over the rear door, 240 mm from the rooms unit's pipe hole | **Yes to drawing and building them there.** The hole itself leaks nothing; a joint can, and each stays about 400 from the boxes. **The gas valves stay shut and no gas is added until every condition of step C5 is met: heavy-gas test passed, SAF-25 accepted in writing (today unmet), second high-voltage test, every alarm and protection tried, gas fans at both units running with the space round them free, wired alarm working.** The heavy-gas test runs with boxes in place |
