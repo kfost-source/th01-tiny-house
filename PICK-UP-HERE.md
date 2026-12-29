@@ -81,6 +81,8 @@ Rules and pages behind each line stand in the status page. No rule is loosened t
 
 ## Next tasks, in this order
 
+**First of all run the whole test set:** `python -m pytest tests -q`. The owner had the long runs stopped on 2026-12-29. On the joined state 30 of 179 test files ran: 1,769 tests passed, 1 failed (`test_cad_route.py`, only for a user with root rights). The other files last ran on earlier states of the same collection and passed there; [the table](reports/STATUS.md#tests-at-the-archive-run-the-whole-set-first) says which.
+
 1. **Take weight out on paper.** `sim/weight/chosen/`, `params/th01.yaml`, [what comes out first](reports/gate-1/gooseneck-weight.md).
 2. **Fire under the floor.** Draw the rails' fire boards (`rail_fire_boards` in `sim/floor-pack/dec-055.yaml`), then the nine tasks at the end of [this page](reports/gate-3/rail-heat-at-the-hangers.md).
 3. **Control program.** Open faults and next tasks stand in order in the section [Ninth round](reports/gate-1/controls.md#ninth-round-calls-for-what-nobody-noticed-the-main-valve-by-wire-the-first-night-hour) of its page. Round 9 has had no fault run yet: the known figures (306 of 43,220 cases fail, 14 silent) belong to round 8. The mends of round 9's last twenty findings were read by their author only. So: a fresh reader, then the fault run (`sim/controls/rerun_failed.py`).
