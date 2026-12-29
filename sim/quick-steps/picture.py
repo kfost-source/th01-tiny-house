@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Side view of the turning flight in use, upright and lying, and the release of its gas springs, from turnover.yaml. Writes turnover.svg."""
 import importlib.util
 from pathlib import Path

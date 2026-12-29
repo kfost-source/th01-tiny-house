@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: CERN-OHL-S-2.0
+# SPDX-License-Identifier: GPL-3.0-or-later
 """What the turning flights still needed (rest.yaml): pedestals, catches, handrail, plates bent sideways, long life, a flight stuck upright, doors. CALCULATED by hand formulas from ASSUMED sizes. Two people on the lowest edge unless said. Factors: metal to yield, 1.5 asked; glass fibre to breaking, 2.5 asked."""
 import importlib.util, math
 from pathlib import Path
