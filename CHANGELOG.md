@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Garden and dosing water get a way of their own through the sun wall, past both dirty tanks (`reports/gate-3/garden-water-out.md`, `water/plumbing/garden_gas.py`): hydrogen sulfide sums, funnel with four open mouths, pan, port for a hand pump; the floor funnel for the machine's can is withdrawn.
 - Shell, floor after a fire over the hangers (`reports/gate-3/floor-after-fire.md`, `sim/deck-shell/floor_burned.py`): it stays up empty on four legs; it needs the middle strip's foam.
 - Shared numbers revision 34: folding steps on the house, parts for leaving fast, crates' things in the truck; likely 5,554 kg, middle 5,640, hitch 1,176, truck 1,882. Failure rows FM-P37 and FM-P38, protections P-80 and P-81, hazard HZ-77.
 - Garden's part of leaving in about 1½ hours (DEC-094, `reports/gate-4/quick-move-garden.md`, `garden/quick_move.py`, `garden/level_unit/small_batches.cpp`): 25 L all year is out, tanks keep 49 to 109 L and one button pumps them to 25 L in about 11 minutes, by a way of their own outdoors that plumbing draws (loop water is forbidden in every house drain, SAF-46); leaving 1:53 with the garden's missing steps, 2:12 with plant food in bottles. Rules unchanged.

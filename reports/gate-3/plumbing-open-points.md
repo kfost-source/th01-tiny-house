@@ -2,6 +2,8 @@
 
 **Wiring has drawn lines 905 to 923 anew by section 4 and names all places of section 5, 2026-12-27: [wiring-hot-lock.md](wiring-hot-lock.md). Hot water stays forbidden until the trial there has passed.**
 
+**Since 2026-12-29 garden and dosing water go into no dirty tank: [their own way outdoors](garden-water-out.md) counts before every line here that says otherwise, the floor plug D9 included.**
+
 2026-12-27, floor plan 5, shared numbers revision 27. Design stage: CALCULATED on paper, tried against the 3D model; trials with water and frost come next. It follows [DEC-066](../../decisions/DEC-066.md) and counts before [three plumbing points](plumbing-three-points.md) where the two differ.
 
 **Result:**
