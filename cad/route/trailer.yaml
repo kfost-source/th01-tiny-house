@@ -25,8 +25,9 @@ chosen:
   ear: {low: 375, hole: 30}
   axle_wall: 9.53      # 3/8 in; trailer thread, 2026-12-28
 wheel: {od: 780, wide: 235, rim: 406, kg: 40}      # tyre ST235/80R16: od from the wheel's height under load, ASSUMED
-hanger:              # plate welded round the axle tube, trailer thread's shape of 2026-12-28; evidence run still going, so thickness stands here alone. x from the tube's middle, z over the road
+hanger:              # plate welded round the axle tube, final shape of the trailer thread (cb97d395, DEC-074), checked against sim/gooseneck/axle_hanger.yaml when it is drawn. x from the tube's middle, z over the road
   t: {front: 10, rear: 10}
   outline: [[225, 684], [225, 540], [180, 420], [170, 300], [120, 195]]
   tube: {half: 51, corner: 19, z: [230, 382], room: 0.05}
-  undrawn: "knee braces with their forks and feet, weld, bolts, shims: wait for the trailer's commit"
+  knee: {bolt: 16, grip_nut: 13, head: 10, across: 24, ear_back: 22}      # outlines, chosen: head and nut thick, over flats, ear beyond the bolt. Everything else: chassis/frame-v1.yaml axles.knees and sim/gooseneck/axle_hanger.yaml, knee
+  undrawn: "weld, the hangers' own bolts with their holes, washers of 30, shims under battery tubes"
