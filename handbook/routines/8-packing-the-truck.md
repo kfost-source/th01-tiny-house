@@ -4,7 +4,7 @@
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains, legs and the tie points in the bed are still to be settled.
 
-## The truck, about 1,116 lb (506 kg)*
+## The truck, about 1,129 lb (512 kg)*
 
 **Rear axle, weighed with a full tank: at least 4,160 lb left.*** <!-- guides, SAF-38 -->
 

@@ -63,7 +63,7 @@ items:
   "reflecting mats for the garden glass": [climate, 0.8, 1.3, 2, "ASSUMED", "buy them"]
   "stops of the folded steps, two more load rings with plates": [interior, 6.0, 7.6, 10.0, "two bars 4.6, bolts 0.4, blocks 0.5, CALCULATED (sim/loading/step_stops.py); two rings with floor plates at x 4,575 2.1, ASSUMED (reports/gate-2/plan-5-places.md, DEC-084)", "weigh a set"]
   "stops for the crates, straps, one stool in the aisle, glass door's stay": [interior, 11.4, 14.7, 19.0, "two straight straps more, 1.2 (reports/gate-2/steps-on-and-off.md); stops 3.0, four straps 2.4, four loops 1.6, bolts and blocks 0.4, belt 0.3, mat 0.2, stay 1.6, one stool 4.0 back from the truck, CALCULATED and ASSUMED (reports/gate-2/steps-on-and-off.md, DEC-092)", "weigh them"]
-  "rear steps, ride in the aisle, with the beam of their landing rail": [interior, 52, 60.6, 73, "foot panels 4.4 and the two plate holders 5.0 ride in the truck now (DEC-092); before that: the landing rail's beam 3.5 rides here instead of in the truck (DEC-084); flight with plate and rail 54.6, two holders 10.8, sleeves for the landing's rail 1.1, CALCULATED from ASSUMED sections (reports/gate-2/door-steps.md, DEC-062, DEC-073); range ASSUMED", "draw them, weigh the first set"]
+  "rear steps, ride in the aisle, with the beam of their landing rail": [interior, 47, 54.9, 66, "foot panels 4.4 and the two plate holders, 10.7 with their sleeves, ride in the truck now (DEC-092); before that: the landing rail's beam 3.5 rides here instead of in the truck (DEC-084); flight with plate and rail 54.6, two holders 10.8, sleeves for the landing's rail 1.1, CALCULATED from ASSUMED sections (reports/gate-2/door-steps.md, DEC-062, DEC-073); range ASSUMED", "draw them, weigh the first set"]
   "stronger plates on the frame for the front steps": [trailer, 4.5, 5.7, 7.5, "plate on the rail 2.3, thicker base plates 3.4, CALCULATED (DEC-062); newer than the chassis line above", "goes into the frame's own list with its next version"]
   "front steps, with plate, two arms and the landing rails of both doors": [interior, 76, 88.4, 105, "the same flight 54.6, two arms 23.9, sleeves 1.1, landing rails 8.7 without the rear door's beam, which rides in the house, CALCULATED from ASSUMED sections (DEC-062, DEC-073); range ASSUMED", "draw them, weigh the first set"]
   "fire board behind the hob, food drawers": [interior, 12, 18, 26, "layout version 3, ASSUMED; the 12 for rear steps are in their own line", "draw them"]
@@ -121,9 +121,9 @@ rows:                                # name: [steps, known frame?]
   the same, body half a metre shorter:                  [[aluminium, corner bolts, ducts, controls, body half], false]
   only the body half a metre shorter:                   [[body half], false]
 
-# 532: everything named is added up by sim/loading/front_steps.py, 506 with 94 of belongings, here with the booked 120 (DEC-092). The ground panels' anchors, 11, are out (DEC-093); their leads, up to 6, still stand in the shore cord's line
+# 538: everything named is added up by sim/loading/front_steps.py, 512 with 94 of belongings, here with the booked 120 (DEC-092). The ground panels' anchors, 11, are out (DEC-093); their leads, up to 6, still stand in the shore cord's line
 # Before that, 509.5: sim/loading/results.txt 439, less two seats and other things 21 as before, less boxes A and C 11 (DEC-084), plus table and two stools 14, front steps 80 and landing rails 9 without the rear door's beam. Mostly ASSUMED
-truck: {people: 150, hitch kit: 60, load: 532, sticker_lb: 4500}     # 4,200 until the front steps grew; SAF-05 asks 4,500 for the same reason
+truck: {people: 150, hitch kit: 60, load: 538, sticker_lb: 4500}     # 4,200 until the front steps grew; SAF-05 asks 4,500 for the same reason
 hitch: {limit: 1225, least_share: .188}      # as shown on the scale, reviewed figures told on 2026-12-25; the frame that has to carry them is not proven
 
 # Open, not in the numbers

@@ -65,9 +65,9 @@
 
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
-| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Still to be shown:** 5,624 kg in the middle of the estimates, 46 under the limit; about 6 estimates in 10 are under it. The margin asked on paper, 10%, fails. The scale decides, and things come out until it passes | Weight |
+| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Still to be shown:** 5,618 kg in the middle of the estimates, 52 under the limit; about 6 estimates in 10 are under it. The margin asked on paper, 10%, fails. The scale decides, and things come out until it passes | Weight |
 | Frame, neck joint, axles, coupler and tyres carry the load | SAF-06 | **Fails:** the neck joint is too weak and is being redesigned; the axle hangers miss their long life, 1.02 of the limit, 1.37 with the code's factor (DEC-074), redesign and shaker test to come | Trailer |
-| The hitch carries its right share, measured before each trip | SAF-38 | **Still to be shown:** about 1,170 kg planned, 55 under the most a scale may show; no scale chosen | Sway, weight |
+| The hitch carries its right share, measured before each trip | SAF-38 | **Still to be shown:** about 1,172 kg planned, 53 under the most a scale may show; no scale chosen | Sway, weight |
 | A stone, a kerb or a misplaced jack does not reach the battery under the floor | SAF-51 | **Still to be shown:** the guard's 3 mm sheet holds in simulation, at a slot's edge just at the edge of the mesh rule; the press test PT-54 comes before it is built, and nothing tells the driver of a blow | Structures, fire |
 | The READY lamp stays dark in strong wind, with straps or steps on, with a dead fire board, a warm battery cell or any alarm | SAF-50 | **Fails:** the control program checks none of these but by asking a person | Controls |
 | Dirty tanks are proven empty, every part of them | SAF-48 | **Still to be shown:** no strips drawn, and the controls know one level for each tank | Plumbing, controls |

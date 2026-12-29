@@ -39,9 +39,9 @@ def test_first_budget_matches_the_brief():
 
 def test_live_masses_add_up_and_stay_under_the_cap():
     # chassis 1680, shell 967, raised part 57, windows 345, battery 533, solar 87, wiring 187, climate 164, water 196, bathroom 60, garden 370,
-    # interior 452, automation 42, safety 65, rear guard 34, small items 145; then travel water 27 and cargo 130. The likely weight of the mild plan, DEC-040
+    # interior 446, automation 42, safety 65, rear guard 34, small items 145; then travel water 27 and cargo 130. The likely weight of the mild plan, DEC-040
     p = load(); s = lambda k: sum(v["value"] for v in p[k].values())
-    assert s("mass_budget") == 5384 and s("mass_budget") + s("load_budget") == 5541 <= p["limits"]["loaded_mass"]["value"]
+    assert s("mass_budget") == 5378 and s("mass_budget") + s("load_budget") == 5535 <= p["limits"]["loaded_mass"]["value"]
 
 
 def test_weight_limit_is_12500_lb_and_the_drawn_frame_is_only_good_for_less():

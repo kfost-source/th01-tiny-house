@@ -38,7 +38,7 @@ Also after three idle days, before a restart, and before every new acid bottle. 
 
 ## Before a drive
 
-- [ ] Can empty. **The machine's holder stays on; look at both legs.* A leg off is forbidden without a table underneath.** <!-- dosing, SAF-08 -->
+- [ ] Can empty. **The machine's holder stays on, both legs.* One off is forbidden without a table underneath.** <!-- dosing, SAF-08 -->
 
 **Every month:** rinse the can with water, chlorine forbidden. Then [five tries](20-testing-an-alarm.md).* <!-- dosing -->
 

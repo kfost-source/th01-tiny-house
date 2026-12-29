@@ -24,7 +24,7 @@
 - The frame's 80,000 km rest on a ride of 0.20 g that is itself modelled as 0.17 to 0.23.
 - The open hitch beam first drawn for the gooseneck failed in twist; a closed box replaces it, review still due.
 - **The axle hangers miss their long life on paper:** 1.02 of the limit at the bolts, 1.37 with the code's factor.
-- On paper the house weighs 5,624 kg in the middle of the estimates, 46 under the 5,670 kg (12,500 lb) limit; the likely weights add up to 5,541. The label weight and every rating have next to no reserve.
+- On paper the house weighs 5,618 kg in the middle of the estimates, 52 under the 5,670 kg (12,500 lb) limit; the likely weights add up to 5,535. The label weight and every rating have next to no reserve.
 - The rear guard holds 350 kN only if its crush tubes start to fold at 215 kN or less each.
 - Chains have no sum at all. No burst-tyre run exists.
 

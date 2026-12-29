@@ -5,15 +5,15 @@ One bar across the aisle at each end of the packet: tube 60 x 20 x 3 on edge, tw
 import math
 BARE = 43      # kg, what the flight weighs without posts, rail and foot panels, with its blocks (sim/door-steps/handling.py)
 PACKET = 60                      # kg; without posts, rail and foot panels it is 42 (handling.py), 60 is kept
-CRATES = 59                      # kg behind it: two crates 24.5, chairs 6, plate 9, beam 3.5, tub and cans 2, stool 4, the rear flight's posts and tube 9.7. Shell counted 66.5, with plate holders and landing rail, which now ride in the truck
+CRATES = 50                      # kg behind it: two crates 24.5, chairs 6, beam 3.5, tub and cans 2, stool 4, the rear flight's posts and tube 9.7. Shell counted 66.5, with plate holders and landing rail, which now ride in the truck, and a loose plate that is part of the flight
 G = {"forward": .8, "rearward": .5, "sideways": .5}; load = lambda way, kg=PACKET: kg * 9.81 * G[way] * 1.5
 YIELD = {"aluminium": 110, "steel": 235}      # aluminium beside its welds
 FRONT = dict(way="forward", z=84, corner="aluminium", ends=(894, 1511), high=95)      # landing plate's inner edge
 REAR = dict(way="rearward", z=138, corner="steel", ends=(864, 1541), high=165)        # links' ends, z 113 to 163
 CRATE_FRONT = dict(way="forward", z=60, corner="aluminium", ends=(895, 1505), high=95, kg=CRATES, on_rear_feet=True)      # second bar on the packet's rear feet, x 3,925 to 3,945
 CRATE_REAR = dict(way="rearward", z=60, corner="aluminium", ends=(895, 1505), high=95, kg=CRATES)      # x 4,607 to 4,627, behind the rings at 4,575, with two noses of the same tube, 66 long, that reach past the rings to the crates
-UPPER = 26.5      # kg of it on top of the crates
-HEAP = dict(high=355, long=594, half=274)      # middle of the crates' heap over the floor; its foot; the shorter way from its middle to the foot's side, posts taken 26 off
+UPPER = 19.2      # kg of it on top of the crates
+HEAP = dict(high=301, long=594, half=271)      # middle of the crates' heap over the floor; its foot; the shorter way from its middle to the foot's side, posts taken 29 off
 STRAP = 2200                     # N, working load to buy, on the strap's own label: 25 mm webbing, cam buckle pulled by hand
 TIGHT = 600                      # N, tightened at most; shell allows 700, 600 leaves the loops something
 FEET = (1090, 1420); MIDDLE = 1202.5; FOOT = 120; LEVER = 80; BOLTS = 90      # foot's middle along y, its side, bolts to its far edge, bolts apart
