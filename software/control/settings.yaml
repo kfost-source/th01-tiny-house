@@ -101,7 +101,6 @@ power:                   # state of charge at which each stage of shedding start
   full_hours: [13, 22]
   count_s: 172800        # two meters that differ: for so long the energy counted since they agreed tells which one is right. ASSUMED
   pack_warm_c: 26        # outdoor thermometer and forecast silent: a pack under the floor this warm means that no frost stands outside. ASSUMED
-  awake_room_c: 26       # or rooms this warm. ASSUMED
   night_out: 0.20        # and here everybody goes. In the worst case 1.3 to 1.4 h lie between the two
   night_cold_c: 10       # a night counts as cold below this outdoors, or when nobody knows. ASSUMED
   last: 0.05             # the voltage relay opens a half's contactor here (DEC-024)

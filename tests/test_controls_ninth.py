@@ -197,3 +197,40 @@ def test_an_emptied_dirty_tank_hides_no_garden_water_right_after():
     T = H.TANK; h = day(); h.level.update(garden=.9, grey=.9, waste=.5); h.run(60, 5); h.level.update(grey=.02, waste=.02); h.run(30, 5)
     for i in range(8): h.level["garden"] -= 1 / T["garden"]; h.level["grey"] += 1 / T["grey"]; h.run(30, 5)
     assert says(h, "GARDEN WATER RUNS INTO A DIRTY TANK"), words(h)
+
+
+# 8. mends after the last two readers
+def test_a_live_frame_at_night_keeps_everybody_inside():
+    h = cold(hour=23.0, out=8.0, soc=.92, shore=True); h.run(1500, 5); h.frame_v = 230.0
+    for _ in range(30): h.run(30, 5); assert not says(h, "SHORE POWER IS GONE") and not says(h, "STILL GET OUT"), words(h)
+    assert says(h, "THE FRAME IS LIVE: stay inside"), words(h)
+
+
+def test_thirty_amperes_are_told_again_after_a_dark_house_or_a_silent_panel():
+    h = day(); h.shore = True; h.run(20, 2); push(h, "post_30"); h.run(20, 2); assert amps(h) == (14, 10)
+    h.faults = {"PNL": "unplugged"}; h.shore = False; h.run(600, 5); h.shore = True; h.faults = {}; h.run(60, 2); assert amps(h) == (12, 12), "silent panel"
+    h = day(); h.shore = True; h.run(20, 2); push(h, "post_30"); h.run(20, 2); h.shore = False; h.on = {"a": False, "b": False}; h.run(600, 2); h.shore = True; h.run(10, 2); h.on = {"a": True, "b": True}; h.run(60, 2); assert amps(h) == (12, 12), "dark house"
+
+
+def test_a_leak_beside_a_broken_salt_meter_and_the_hand_clock_opens_the_tap_lock():
+    h = day(); h.faults = {"salt_us_cm": None}; h.run(60, 2); assert h.out["WTR"]["taps"]
+    h.hand = {"main_valve": True, "pump": True, "zone_kitchen": True}; h.run(20, 2); h.faults = {"salt_us_cm": None, "hidden_leak": True}; h.leak = {"kitchen": 4.0}; h.run(120, 2); assert h.out["WTR"]["taps"] is False and says(h, "do not drink"), words(h)
+
+
+def test_a_full_can_with_a_wet_floor_sends_everybody_out():
+    h = day(); h.can = 16; h.faults = {"can_13": True, "can_9": True, "wet_doser": True}; h.run(60, 2); assert says(h, "ACID MAY BE ON THE FLOOR") and h.act["danger"], words(h)
+
+
+def test_a_step_latch_that_opens_on_the_road_warns_the_cab():
+    h = trip(); h.run(60); h.km_h = 70; h.run(30); h.is_so["step_latch_4"] = False; h.run(30); assert says(h, "STOP. No longer true", "latch"), words(h)
+
+
+def test_ice_words_beside_smoke_leave_the_rear_door_open_as_the_second_way():
+    from test_controls_warm_trays import frost, run
+    h = frost(t_out=-4); h.faults = {"cable_low": "dead"}; run(h, 7200); h.smoke = True; run(h, 100); assert says(h, "ICE CAN FORM", "Only if the front is blocked") and not says(h, "front door only"), words(h)
+
+
+def test_a_silent_battery_meter_delays_no_call_for_heat():
+    h = cold(hour=22.0, out=0.0, soc={"a": .5, "b": .95}); h.run(600, 10); h.faults = {k: None for k in ("soc_shunt_a", "load_w_a", "charge_w_a", "cap_kwh_a")}
+    while not says(h, "HEAT WILL NOT LAST") and h.charge_of["a"] > .3: h.run(60, 10)
+    assert says(h, "HEAT WILL NOT LAST") and h.charge_of["a"] >= .385, h.charge_of

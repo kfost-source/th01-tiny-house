@@ -313,7 +313,7 @@ def test_the_home_servers_screens_hold_the_same_errands_back(what):
 def test_power_cuts_and_a_dead_thermometer_send_nobody_out_beside_a_live_frame():
     h = post(H.House(hour=12, t_out=2, soc=1.0)).run(60); h.cut = True
     for _ in range(4): h.on = {"a": False, "b": False}; run(h, 60); h.on = {"a": True, "b": True}; run(h, 120)
-    press(h); h.faults = {"t_out": None, "pipe_t": 1.0}; run(h, 100); assert says(h, "look at plug", "read another one", "drain them"); h.frame_v = 230.0; run(h, 100); assert says(h, "THE FRAME IS LIVE") and not count(h, "look at plug", "read another", "nobody stays aboard", "drain them"), words(h)
+    press(h); h.faults = {"t_out": None, "pipe_t": 1.0}; run(h, 100); assert says(h, "look at plug", "read another one", "Drain only"); h.frame_v = 230.0; run(h, 100); assert says(h, "THE FRAME IS LIVE") and not count(h, "look at plug", "read another", "nobody stays aboard", "Drain only"), words(h)
 
 
 @pytest.mark.parametrize("knob, soc", (("SAVER", .6), ("HOME", .5), ("HOME", .42)))

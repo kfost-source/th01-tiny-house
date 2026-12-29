@@ -166,7 +166,8 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("NOBODY ALONE HERE", SOON, "Take pets and anybody who needs help with you.", HOT),
     ("FROST IS FORECAST", SOON, "Before you go: breakers of water heater and water off, shore plug out, only then drain the water by the page.", "11-water"),
     ("GARDEN WATER RUNS INTO A DIRTY TANK", DANGER, "Everyone out now by the front door, leave it open. Stay out of the bath, touch no pump and no valve. The gas can stun without a smell.", None),
-    ("WAIT WITH SLEEPING", SOON, "Stay up and turn off what you can. Both battery halves must fill first. From 23 h on the siren sounds if one goes on falling.", None),
+    ("ACID MAY BE ON THE FLOOR", DANGER, "Everybody out now by the front door. Step in nothing wet, touch no pump and no tank.", "14-acid-in-a-drain"),
+    ("WAIT WITH SLEEPING", SOON, "Stay up and turn off what you can. Both battery halves must fill first. From half past ten on the siren sounds if one goes on falling.", None),
     ("SHORE POWER IS GONE", DANGER, "Get up. Look at plug and post from the door. If it stays away, pack and leave while the battery still heats.", COLD),
     ("the garden's water is low", HINT, "Leave it: no garden loop is filled until its water has a way of its own outdoors. Water the plants by hand.", "9-garden-on-the-road"),
     ("the main valve stands open", SOON, "Shut the lever at the drinking tank by hand. Have the valve and its relay looked at.", None),
@@ -272,7 +273,8 @@ def hold_back(do, live, go, lv=SOON, alarm=""):
     """The advice as it may stand beside a live frame or a call to leave: errands and windows wait, as on the panel."""
     if "away from the smoke" in do: return do      # the way for people whom the smoke holds inside
     if (live or go) and "drain it outside" in do: return "This waits: first follow the other alarm."      # a leak of water is the smaller danger, at any level
-    if (live or go) and lv != DANGER and OUTDOORS.search(do): return "Keep off the rear steps. Out by the front door; in bed by the bed window." if "ICE CAN FORM" in alarm and not live else ACID if "DOSING CAN IS FULL" in alarm else "This waits: first follow the other alarm."
+    if (live or go) and "SHORE POWER IS GONE" in alarm: return "This waits: first follow the other alarm."
+    if (live or go) and lv != DANGER and OUTDOORS.search(do): return "Keep off the rear steps." if "ICE CAN FORM" in alarm and not live else ACID if "DOSING CAN IS FULL" in alarm else "This waits: first follow the other alarm."
     if go and lv != DANGER and re.search(r"(?i)\b(open|latch) (a|the) (bed |rear )?window", do): return "This waits: first follow the other alarm."
     return no_plug(do) if live else do
 
