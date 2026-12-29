@@ -41,7 +41,7 @@ shore_a: 30
 hot_water_kwh: 1.7                                       # a day, DEC-023, short 12 L showers; 2.2 with the loop shower. Used until params/th01.yaml has it
 # most each inverter may take from the inlet, A. Set with a knob on the inverters' own hand panel, no computer needed
 shore_limits:
-  "30 A post, both inverters":    {post: 30, A: 12, B: 12}
+  "30 A post, both inverters":    {post: 30, A: 14, B: 10}     # was 12 and 12: hot water, sockets, heating and most relays meet on half A in the evening (reports/gate-3/cold-evenings.md). 9.5 A is the least. Stored in the inverters: 12 and 12; the program raises them only while the panel has been told 30 A and half B has power from the post, and a loss of the post takes it back
   "30 A post, one inverter":      {post: 30, A: 24, B: 0}
   "20 A outlet, post or truck":   {post: 20, A: 16, B: 0}     # one inverter only, either one: 9.5 A is the least a 3,000 VA unit can be set to with battery support (S, maker's manual, configuration)
   "15 A outlet, post or truck":   {post: 15, A: 12, B: 0}
@@ -144,6 +144,7 @@ mass_kg:                       # now: budget of DEC-016. new: this design. S whe
   "Sockets, boxes, bonding":               {now: 10, new: 10}
   "Shore cord and surge guard":            {now: 6, new: 7.5}
   "Rack":                                  {now: 8, new: 8}
+  "Signal wires for the control program": {now: 0, new: 1.4}        # A, lines 931 to 946: 200 m of single 0.25 mm2 wire at 3.5 g, two input boxes 0.3, dial with handset 0.25, wind-up clock 0.1, float and thermostat 0.05
 
 # What the house uses in a day beyond heating, cooling, drying and frost, without garden lamps, plants and garden pumps. The one table for the yearly run (no_garden.py, roof_only.py). The 72-hour saver sum in size.py keeps its own lines; a test holds the two within 0.15 kWh. Not in it: the exchanger's frost preheater, 8 kWh a year in Denver, 78 in Minneapolis (gate2/daily-power).
 # w: watts at the machine all day, or kwh a day. a: share on half A. now: today's design. saving: gate2/daily-power's products and the water study's foam jacket. saver: the 72-hour mode, garden lamps off; missing = as now. offgrid: the normal life without a post: savings, one tank of hot water a day from the sun, dish 4 h, devices charged by day (PROPOSED). indoors: share that warms the rooms.
