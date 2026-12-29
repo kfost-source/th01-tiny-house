@@ -240,6 +240,14 @@
 - **Glass door's stay:** its eye holds with two through-bolts and a plate 240 x 160 x 6 in the wall (0.92 of our limit, eye at y 420). **A third strap over crates and steps** keeps both down when one is lost; without it the floor would be over our limit where they land (page, section 4e).
 - **Weight: 6.1 kg in,** line by line in [the page](gate-3/shell-open-points.md); the garden floor's 26.9 kg are booked already.
 - **Next:** CAD, fixing list, shared numbers. Pull test PT-56 with the foam block. SAF-08 stays unmet. Still to be copied to Kurt's computer.
+## Battery's fire floor makes room for the hangers' knees (2026-12-29)
+
+- **Answer: a notch only at the two rear knees, and only in the loose edge strip.** The front knees end 69 mm ahead of the fire floor. The main board moves its edges 90 mm inward (y 480 to 1,666) and stays whole; a removable closing piece fills the place at each rear knee.
+- **Found on the way:** with the old edge a hanger's upper bolts had 10 mm to go in from the inside and need 90. And a knee's foot left bare lets the rail's web pass 200 °C after about 10 minutes at 800 °C, against 15 behind its board. Cure: a jacket of 25 mm wool on all four knees and a 10 mm cap on the hangers' tops. CALCULATED, hand sums, partly ASSUMED inputs.
+- **Still unmet, and now with a number:** the bare hanger below the rail leads heat round the fire floor. The metal at the rail's top, where the house floor is glued on, passes 75 °C after about 9 minutes at 800 °C (8 before the knees); 30 are asked. With the hangers covered below the rail about 19. Trailer and fire study have to find the cure together.
+- **Axles 20 forward and 15 back fit,** tightest 3 mm at the front rail angles; more than 4 back and the rear hanger is cut at x 3,748.
+- **Files:** [page](gate-3/fire-floor-at-the-knees.md), `sim/floor-pack/dec-055.yaml`, `knee_notch.py`, DEC-055. **Unproven:** everything about fire; the fire study still has to read it. About 5 kg more, ESTIMATED, still to go into the shared numbers. A separate reader found nine things, all worked in; these mends are read by the author only. **Next:** the house drawing; cover for the hangers below the rail.
+
 ## Axle hangers get knee braces against sideways shake (2026-12-28)
 
 - **What a reader found:** the long-life sums had left out the shake from side to side. With it welded plates of 10 mm alone stand at 1.4 of their life limit in front and 2.6 at the rear.
