@@ -2,6 +2,12 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Climate: the battery mark on a frost night, and the outlet's drip (2026-12-29)
+
+- **Proposal, 80% still in force:** on a post in frost wake people at 70% in either half, once the garden unit helps with the heating ([the page](gate-3/post-night-alarm.md)). SIMULATED: 12 false calls a year in Minneapolis in place of 83. After a dead charger at least 2.0 h of heat are left with one further fault in a leaky house (80%: 2.5), 1.8 with two. A first proposal of 60% fell through with the separate reader.
+- **The exchanger's outlet drips at x 90 to 95,** clear of the new hatch and the red switch.
+- **Next:** yes or no from control program and wiring; then program, wired relay, SYS-006, card 4 and ICD-13 change together. Still to be copied to Kurt's computer.
+
 ## Shared numbers revision 32 (2026-12-29)
 
 - **In:** stand on wheels for the steps, crates' stops, glass door's stay (DEC-092), heat alarm at 28 °C (DEC-090), dosing machine's holder (DEC-089), shell's last plates (DEC-083), food on the renewed household list, climate's ducts, garden, owners' pages. **All of it is on paper, nobody sleeps aboard or tows yet.**
@@ -13,6 +19,16 @@
 - **Next:** control program's round 8, axle hangers, wiring on a 30 A post (DEC-091).
 - **Next free numbers:** DEC-093 (085 and 087 are free again; 081 controls and 091 wiring are given out), HZ-77, SAF-52, P-79, FM-P36, FM-C40, FM-W54, FM-K28, PT-77.
 - Still to be copied to Kurt's computer.
+
+## Wiring: the busiest hour on a 30 A post, hatch, relays (2026-12-29)
+
+- **The full garden's busiest hour asks 4.0 kW, 3.8 in weather for people; the post gives 2.9** ([the page](gate-3/wiring-post-and-relays.md), [DEC-091](../decisions/DEC-091.md)). The batteries give the rest. The garden lamps' light gives way first.
+- **Control program next:** the garden unit helps with the heating while half A is behind. In the calculation heat then stays on in all five cities, on a weak post too.
+- **Low power box:** one small hatch between ice and window ladder, its lid a sloping roof with a rim. For CAD to draw.
+- **Relays:** a switching circuit at each small coil saves 14 to 22 W of 80, on paper; bench trial first. Read a 24 V converter at rest before that.
+- **Doorway fan** runs only after a press on ON; before, it ran day and night. **Dosing machine:** a full can or a wet leak tray darkens it by wire.
+- **Open:** the 80% mark on a post would wake people on up to 106 frost nights a year in Minneapolis, 83 with that help, though the heat holds. Control program and climate look at it.
+- **Weight +0.8 kg.** Still to be copied to Kurt's computer.
 
 ## Wiring: a hot room says "leave now" (2026-12-28)
 

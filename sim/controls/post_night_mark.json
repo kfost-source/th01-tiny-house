@@ -1,0 +1,3666 @@
+{
+ "false_calls": {
+  "Denver, 120 V, rooms unit alone": {
+   "biggest_fall_in_30_min_points": 6.4,
+   "80%": {
+    "all_frost": 63,
+    "down_to_minus_10": 47,
+    "down_to_minus_5": 18
+   },
+   "70%": {
+    "all_frost": 18,
+    "down_to_minus_10": 9,
+    "down_to_minus_5": 1
+   },
+   "65%": {
+    "all_frost": 2,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 1,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 63,
+    "down_to_minus_10": 47,
+    "down_to_minus_5": 18
+   },
+   "70% or fall": {
+    "all_frost": 18,
+    "down_to_minus_10": 9,
+    "down_to_minus_5": 1
+   },
+   "65% or fall": {
+    "all_frost": 2,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 1,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 1,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Denver, 120 V, garden unit helps": {
+   "biggest_fall_in_30_min_points": 3.2,
+   "80%": {
+    "all_frost": 39,
+    "down_to_minus_10": 29,
+    "down_to_minus_5": 11
+   },
+   "70%": {
+    "all_frost": 1,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65%": {
+    "all_frost": 1,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 39,
+    "down_to_minus_10": 29,
+    "down_to_minus_5": 11
+   },
+   "70% or fall": {
+    "all_frost": 1,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65% or fall": {
+    "all_frost": 1,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Denver, 120 V, rooms unit alone, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 6.1,
+   "80%": {
+    "all_frost": 105,
+    "down_to_minus_10": 89,
+    "down_to_minus_5": 47
+   },
+   "70%": {
+    "all_frost": 61,
+    "down_to_minus_10": 46,
+    "down_to_minus_5": 17
+   },
+   "65%": {
+    "all_frost": 40,
+    "down_to_minus_10": 29,
+    "down_to_minus_5": 11
+   },
+   "60%": {
+    "all_frost": 30,
+    "down_to_minus_10": 21,
+    "down_to_minus_5": 7
+   },
+   "50%": {
+    "all_frost": 10,
+    "down_to_minus_10": 4,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 105,
+    "down_to_minus_10": 89,
+    "down_to_minus_5": 47
+   },
+   "70% or fall": {
+    "all_frost": 61,
+    "down_to_minus_10": 46,
+    "down_to_minus_5": 17
+   },
+   "65% or fall": {
+    "all_frost": 40,
+    "down_to_minus_10": 29,
+    "down_to_minus_5": 11
+   },
+   "60% or fall": {
+    "all_frost": 31,
+    "down_to_minus_10": 22,
+    "down_to_minus_5": 7
+   },
+   "50% or fall": {
+    "all_frost": 22,
+    "down_to_minus_10": 12,
+    "down_to_minus_5": 2
+   }
+  },
+  "Denver, 120 V, garden unit helps, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 3.7,
+   "80%": {
+    "all_frost": 80,
+    "down_to_minus_10": 64,
+    "down_to_minus_5": 29
+   },
+   "70%": {
+    "all_frost": 33,
+    "down_to_minus_10": 24,
+    "down_to_minus_5": 9
+   },
+   "65%": {
+    "all_frost": 11,
+    "down_to_minus_10": 6,
+    "down_to_minus_5": 1
+   },
+   "60%": {
+    "all_frost": 2,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 80,
+    "down_to_minus_10": 64,
+    "down_to_minus_5": 29
+   },
+   "70% or fall": {
+    "all_frost": 33,
+    "down_to_minus_10": 24,
+    "down_to_minus_5": 9
+   },
+   "65% or fall": {
+    "all_frost": 11,
+    "down_to_minus_10": 6,
+    "down_to_minus_5": 1
+   },
+   "60% or fall": {
+    "all_frost": 2,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Denver, 108 V, rooms unit alone": {
+   "biggest_fall_in_30_min_points": 6.6,
+   "80%": {
+    "all_frost": 100,
+    "down_to_minus_10": 84,
+    "down_to_minus_5": 43
+   },
+   "70%": {
+    "all_frost": 42,
+    "down_to_minus_10": 30,
+    "down_to_minus_5": 12
+   },
+   "65%": {
+    "all_frost": 25,
+    "down_to_minus_10": 17,
+    "down_to_minus_5": 5
+   },
+   "60%": {
+    "all_frost": 10,
+    "down_to_minus_10": 4,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 2,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 100,
+    "down_to_minus_10": 84,
+    "down_to_minus_5": 43
+   },
+   "70% or fall": {
+    "all_frost": 42,
+    "down_to_minus_10": 30,
+    "down_to_minus_5": 12
+   },
+   "65% or fall": {
+    "all_frost": 25,
+    "down_to_minus_10": 17,
+    "down_to_minus_5": 5
+   },
+   "60% or fall": {
+    "all_frost": 10,
+    "down_to_minus_10": 4,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 3,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 0
+   }
+  },
+  "Denver, 108 V, garden unit helps": {
+   "biggest_fall_in_30_min_points": 4.1,
+   "80%": {
+    "all_frost": 77,
+    "down_to_minus_10": 61,
+    "down_to_minus_5": 26
+   },
+   "70%": {
+    "all_frost": 21,
+    "down_to_minus_10": 13,
+    "down_to_minus_5": 3
+   },
+   "65%": {
+    "all_frost": 3,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 1,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 77,
+    "down_to_minus_10": 61,
+    "down_to_minus_5": 26
+   },
+   "70% or fall": {
+    "all_frost": 21,
+    "down_to_minus_10": 13,
+    "down_to_minus_5": 3
+   },
+   "65% or fall": {
+    "all_frost": 3,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 1,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Denver, 108 V, rooms unit alone, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 6.9,
+   "80%": {
+    "all_frost": 114,
+    "down_to_minus_10": 98,
+    "down_to_minus_5": 56
+   },
+   "70%": {
+    "all_frost": 94,
+    "down_to_minus_10": 78,
+    "down_to_minus_5": 37
+   },
+   "65%": {
+    "all_frost": 70,
+    "down_to_minus_10": 54,
+    "down_to_minus_5": 21
+   },
+   "60%": {
+    "all_frost": 53,
+    "down_to_minus_10": 39,
+    "down_to_minus_5": 13
+   },
+   "50%": {
+    "all_frost": 34,
+    "down_to_minus_10": 23,
+    "down_to_minus_5": 6
+   },
+   "80% or fall": {
+    "all_frost": 114,
+    "down_to_minus_10": 98,
+    "down_to_minus_5": 56
+   },
+   "70% or fall": {
+    "all_frost": 94,
+    "down_to_minus_10": 78,
+    "down_to_minus_5": 37
+   },
+   "65% or fall": {
+    "all_frost": 70,
+    "down_to_minus_10": 54,
+    "down_to_minus_5": 21
+   },
+   "60% or fall": {
+    "all_frost": 55,
+    "down_to_minus_10": 41,
+    "down_to_minus_5": 14
+   },
+   "50% or fall": {
+    "all_frost": 51,
+    "down_to_minus_10": 38,
+    "down_to_minus_5": 14
+   }
+  },
+  "Denver, 108 V, garden unit helps, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 4.5,
+   "80%": {
+    "all_frost": 108,
+    "down_to_minus_10": 92,
+    "down_to_minus_5": 51
+   },
+   "70%": {
+    "all_frost": 60,
+    "down_to_minus_10": 45,
+    "down_to_minus_5": 17
+   },
+   "65%": {
+    "all_frost": 39,
+    "down_to_minus_10": 28,
+    "down_to_minus_5": 11
+   },
+   "60%": {
+    "all_frost": 22,
+    "down_to_minus_10": 14,
+    "down_to_minus_5": 4
+   },
+   "50%": {
+    "all_frost": 2,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 1
+   },
+   "80% or fall": {
+    "all_frost": 108,
+    "down_to_minus_10": 92,
+    "down_to_minus_5": 51
+   },
+   "70% or fall": {
+    "all_frost": 60,
+    "down_to_minus_10": 45,
+    "down_to_minus_5": 17
+   },
+   "65% or fall": {
+    "all_frost": 39,
+    "down_to_minus_10": 28,
+    "down_to_minus_5": 11
+   },
+   "60% or fall": {
+    "all_frost": 22,
+    "down_to_minus_10": 14,
+    "down_to_minus_5": 4
+   },
+   "50% or fall": {
+    "all_frost": 2,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 1
+   }
+  },
+  "Minneapolis, 120 V, rooms unit alone": {
+   "biggest_fall_in_30_min_points": 6.1,
+   "80%": {
+    "all_frost": 106,
+    "down_to_minus_10": 62,
+    "down_to_minus_5": 30
+   },
+   "70%": {
+    "all_frost": 60,
+    "down_to_minus_10": 24,
+    "down_to_minus_5": 10
+   },
+   "65%": {
+    "all_frost": 27,
+    "down_to_minus_10": 2,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 13,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 4,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 106,
+    "down_to_minus_10": 62,
+    "down_to_minus_5": 30
+   },
+   "70% or fall": {
+    "all_frost": 60,
+    "down_to_minus_10": 24,
+    "down_to_minus_5": 10
+   },
+   "65% or fall": {
+    "all_frost": 27,
+    "down_to_minus_10": 2,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 13,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 5,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Minneapolis, 120 V, garden unit helps": {
+   "biggest_fall_in_30_min_points": 3.1,
+   "80%": {
+    "all_frost": 83,
+    "down_to_minus_10": 43,
+    "down_to_minus_5": 23
+   },
+   "70%": {
+    "all_frost": 12,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 0
+   },
+   "65%": {
+    "all_frost": 2,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 1,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 83,
+    "down_to_minus_10": 43,
+    "down_to_minus_5": 23
+   },
+   "70% or fall": {
+    "all_frost": 12,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 0
+   },
+   "65% or fall": {
+    "all_frost": 2,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 1,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Minneapolis, 120 V, rooms unit alone, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 6.4,
+   "80%": {
+    "all_frost": 122,
+    "down_to_minus_10": 77,
+    "down_to_minus_5": 42
+   },
+   "70%": {
+    "all_frost": 108,
+    "down_to_minus_10": 64,
+    "down_to_minus_5": 32
+   },
+   "65%": {
+    "all_frost": 96,
+    "down_to_minus_10": 52,
+    "down_to_minus_5": 26
+   },
+   "60%": {
+    "all_frost": 87,
+    "down_to_minus_10": 44,
+    "down_to_minus_5": 21
+   },
+   "50%": {
+    "all_frost": 70,
+    "down_to_minus_10": 30,
+    "down_to_minus_5": 13
+   },
+   "80% or fall": {
+    "all_frost": 122,
+    "down_to_minus_10": 77,
+    "down_to_minus_5": 42
+   },
+   "70% or fall": {
+    "all_frost": 108,
+    "down_to_minus_10": 64,
+    "down_to_minus_5": 32
+   },
+   "65% or fall": {
+    "all_frost": 96,
+    "down_to_minus_10": 52,
+    "down_to_minus_5": 26
+   },
+   "60% or fall": {
+    "all_frost": 87,
+    "down_to_minus_10": 44,
+    "down_to_minus_5": 21
+   },
+   "50% or fall": {
+    "all_frost": 78,
+    "down_to_minus_10": 35,
+    "down_to_minus_5": 15
+   }
+  },
+  "Minneapolis, 120 V, garden unit helps, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 3.8,
+   "80%": {
+    "all_frost": 117,
+    "down_to_minus_10": 72,
+    "down_to_minus_5": 37
+   },
+   "70%": {
+    "all_frost": 83,
+    "down_to_minus_10": 42,
+    "down_to_minus_5": 22
+   },
+   "65%": {
+    "all_frost": 51,
+    "down_to_minus_10": 19,
+    "down_to_minus_5": 8
+   },
+   "60%": {
+    "all_frost": 19,
+    "down_to_minus_10": 2,
+    "down_to_minus_5": 1
+   },
+   "50%": {
+    "all_frost": 3,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 117,
+    "down_to_minus_10": 72,
+    "down_to_minus_5": 37
+   },
+   "70% or fall": {
+    "all_frost": 83,
+    "down_to_minus_10": 42,
+    "down_to_minus_5": 22
+   },
+   "65% or fall": {
+    "all_frost": 51,
+    "down_to_minus_10": 19,
+    "down_to_minus_5": 8
+   },
+   "60% or fall": {
+    "all_frost": 19,
+    "down_to_minus_10": 2,
+    "down_to_minus_5": 1
+   },
+   "50% or fall": {
+    "all_frost": 3,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Minneapolis, 108 V, rooms unit alone": {
+   "biggest_fall_in_30_min_points": 5.9,
+   "80%": {
+    "all_frost": 120,
+    "down_to_minus_10": 75,
+    "down_to_minus_5": 40
+   },
+   "70%": {
+    "all_frost": 93,
+    "down_to_minus_10": 49,
+    "down_to_minus_5": 25
+   },
+   "65%": {
+    "all_frost": 79,
+    "down_to_minus_10": 39,
+    "down_to_minus_5": 19
+   },
+   "60%": {
+    "all_frost": 51,
+    "down_to_minus_10": 15,
+    "down_to_minus_5": 4
+   },
+   "50%": {
+    "all_frost": 29,
+    "down_to_minus_10": 4,
+    "down_to_minus_5": 1
+   },
+   "80% or fall": {
+    "all_frost": 120,
+    "down_to_minus_10": 75,
+    "down_to_minus_5": 40
+   },
+   "70% or fall": {
+    "all_frost": 93,
+    "down_to_minus_10": 49,
+    "down_to_minus_5": 25
+   },
+   "65% or fall": {
+    "all_frost": 79,
+    "down_to_minus_10": 39,
+    "down_to_minus_5": 19
+   },
+   "60% or fall": {
+    "all_frost": 51,
+    "down_to_minus_10": 15,
+    "down_to_minus_5": 4
+   },
+   "50% or fall": {
+    "all_frost": 33,
+    "down_to_minus_10": 4,
+    "down_to_minus_5": 1
+   }
+  },
+  "Minneapolis, 108 V, garden unit helps": {
+   "biggest_fall_in_30_min_points": 3.8,
+   "80%": {
+    "all_frost": 116,
+    "down_to_minus_10": 71,
+    "down_to_minus_5": 37
+   },
+   "70%": {
+    "all_frost": 69,
+    "down_to_minus_10": 32,
+    "down_to_minus_5": 16
+   },
+   "65%": {
+    "all_frost": 35,
+    "down_to_minus_10": 7,
+    "down_to_minus_5": 2
+   },
+   "60%": {
+    "all_frost": 17,
+    "down_to_minus_10": 2,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 5,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 116,
+    "down_to_minus_10": 71,
+    "down_to_minus_5": 37
+   },
+   "70% or fall": {
+    "all_frost": 69,
+    "down_to_minus_10": 32,
+    "down_to_minus_5": 16
+   },
+   "65% or fall": {
+    "all_frost": 35,
+    "down_to_minus_10": 7,
+    "down_to_minus_5": 2
+   },
+   "60% or fall": {
+    "all_frost": 17,
+    "down_to_minus_10": 2,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 5,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Minneapolis, 108 V, rooms unit alone, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 6.9,
+   "80%": {
+    "all_frost": 126,
+    "down_to_minus_10": 81,
+    "down_to_minus_5": 46
+   },
+   "70%": {
+    "all_frost": 123,
+    "down_to_minus_10": 78,
+    "down_to_minus_5": 43
+   },
+   "65%": {
+    "all_frost": 118,
+    "down_to_minus_10": 73,
+    "down_to_minus_5": 39
+   },
+   "60%": {
+    "all_frost": 110,
+    "down_to_minus_10": 66,
+    "down_to_minus_5": 35
+   },
+   "50%": {
+    "all_frost": 102,
+    "down_to_minus_10": 58,
+    "down_to_minus_5": 29
+   },
+   "80% or fall": {
+    "all_frost": 126,
+    "down_to_minus_10": 81,
+    "down_to_minus_5": 46
+   },
+   "70% or fall": {
+    "all_frost": 123,
+    "down_to_minus_10": 78,
+    "down_to_minus_5": 43
+   },
+   "65% or fall": {
+    "all_frost": 118,
+    "down_to_minus_10": 73,
+    "down_to_minus_5": 39
+   },
+   "60% or fall": {
+    "all_frost": 111,
+    "down_to_minus_10": 66,
+    "down_to_minus_5": 35
+   },
+   "50% or fall": {
+    "all_frost": 106,
+    "down_to_minus_10": 62,
+    "down_to_minus_5": 32
+   }
+  },
+  "Minneapolis, 108 V, garden unit helps, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 4.5,
+   "80%": {
+    "all_frost": 123,
+    "down_to_minus_10": 78,
+    "down_to_minus_5": 43
+   },
+   "70%": {
+    "all_frost": 110,
+    "down_to_minus_10": 65,
+    "down_to_minus_5": 33
+   },
+   "65%": {
+    "all_frost": 94,
+    "down_to_minus_10": 51,
+    "down_to_minus_5": 27
+   },
+   "60%": {
+    "all_frost": 78,
+    "down_to_minus_10": 37,
+    "down_to_minus_5": 19
+   },
+   "50%": {
+    "all_frost": 30,
+    "down_to_minus_10": 8,
+    "down_to_minus_5": 5
+   },
+   "80% or fall": {
+    "all_frost": 123,
+    "down_to_minus_10": 78,
+    "down_to_minus_5": 43
+   },
+   "70% or fall": {
+    "all_frost": 110,
+    "down_to_minus_10": 65,
+    "down_to_minus_5": 33
+   },
+   "65% or fall": {
+    "all_frost": 94,
+    "down_to_minus_10": 51,
+    "down_to_minus_5": 27
+   },
+   "60% or fall": {
+    "all_frost": 78,
+    "down_to_minus_10": 37,
+    "down_to_minus_5": 19
+   },
+   "50% or fall": {
+    "all_frost": 30,
+    "down_to_minus_10": 8,
+    "down_to_minus_5": 5
+   }
+  },
+  "Seattle, 120 V, rooms unit alone": {
+   "biggest_fall_in_30_min_points": 4.1,
+   "80%": {
+    "all_frost": 9,
+    "down_to_minus_10": 9,
+    "down_to_minus_5": 7
+   },
+   "70%": {
+    "all_frost": 1,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 1
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 9,
+    "down_to_minus_10": 9,
+    "down_to_minus_5": 7
+   },
+   "70% or fall": {
+    "all_frost": 1,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 1
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Seattle, 120 V, garden unit helps": {
+   "biggest_fall_in_30_min_points": 2.5,
+   "80%": {
+    "all_frost": 6,
+    "down_to_minus_10": 5,
+    "down_to_minus_5": 5
+   },
+   "70%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 6,
+    "down_to_minus_10": 5,
+    "down_to_minus_5": 5
+   },
+   "70% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Seattle, 120 V, rooms unit alone, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 5.1,
+   "80%": {
+    "all_frost": 12,
+    "down_to_minus_10": 12,
+    "down_to_minus_5": 10
+   },
+   "70%": {
+    "all_frost": 10,
+    "down_to_minus_10": 9,
+    "down_to_minus_5": 8
+   },
+   "65%": {
+    "all_frost": 8,
+    "down_to_minus_10": 8,
+    "down_to_minus_5": 6
+   },
+   "60%": {
+    "all_frost": 5,
+    "down_to_minus_10": 4,
+    "down_to_minus_5": 3
+   },
+   "50%": {
+    "all_frost": 1,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 12,
+    "down_to_minus_10": 12,
+    "down_to_minus_5": 10
+   },
+   "70% or fall": {
+    "all_frost": 10,
+    "down_to_minus_10": 9,
+    "down_to_minus_5": 8
+   },
+   "65% or fall": {
+    "all_frost": 8,
+    "down_to_minus_10": 8,
+    "down_to_minus_5": 6
+   },
+   "60% or fall": {
+    "all_frost": 5,
+    "down_to_minus_10": 4,
+    "down_to_minus_5": 3
+   },
+   "50% or fall": {
+    "all_frost": 1,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 1
+   }
+  },
+  "Seattle, 120 V, garden unit helps, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 3.1,
+   "80%": {
+    "all_frost": 11,
+    "down_to_minus_10": 11,
+    "down_to_minus_5": 9
+   },
+   "70%": {
+    "all_frost": 6,
+    "down_to_minus_10": 5,
+    "down_to_minus_5": 5
+   },
+   "65%": {
+    "all_frost": 1,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 11,
+    "down_to_minus_10": 11,
+    "down_to_minus_5": 9
+   },
+   "70% or fall": {
+    "all_frost": 6,
+    "down_to_minus_10": 5,
+    "down_to_minus_5": 5
+   },
+   "65% or fall": {
+    "all_frost": 1,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Seattle, 108 V, rooms unit alone": {
+   "biggest_fall_in_30_min_points": 5.0,
+   "80%": {
+    "all_frost": 11,
+    "down_to_minus_10": 11,
+    "down_to_minus_5": 9
+   },
+   "70%": {
+    "all_frost": 8,
+    "down_to_minus_10": 8,
+    "down_to_minus_5": 6
+   },
+   "65%": {
+    "all_frost": 3,
+    "down_to_minus_10": 3,
+    "down_to_minus_5": 3
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 11,
+    "down_to_minus_10": 11,
+    "down_to_minus_5": 9
+   },
+   "70% or fall": {
+    "all_frost": 8,
+    "down_to_minus_10": 8,
+    "down_to_minus_5": 6
+   },
+   "65% or fall": {
+    "all_frost": 3,
+    "down_to_minus_10": 3,
+    "down_to_minus_5": 3
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Seattle, 108 V, garden unit helps": {
+   "biggest_fall_in_30_min_points": 2.9,
+   "80%": {
+    "all_frost": 11,
+    "down_to_minus_10": 10,
+    "down_to_minus_5": 9
+   },
+   "70%": {
+    "all_frost": 1,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 1
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 11,
+    "down_to_minus_10": 10,
+    "down_to_minus_5": 9
+   },
+   "70% or fall": {
+    "all_frost": 1,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 1
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Seattle, 108 V, rooms unit alone, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 5.8,
+   "80%": {
+    "all_frost": 15,
+    "down_to_minus_10": 14,
+    "down_to_minus_5": 12
+   },
+   "70%": {
+    "all_frost": 14,
+    "down_to_minus_10": 13,
+    "down_to_minus_5": 12
+   },
+   "65%": {
+    "all_frost": 14,
+    "down_to_minus_10": 13,
+    "down_to_minus_5": 11
+   },
+   "60%": {
+    "all_frost": 13,
+    "down_to_minus_10": 12,
+    "down_to_minus_5": 10
+   },
+   "50%": {
+    "all_frost": 8,
+    "down_to_minus_10": 8,
+    "down_to_minus_5": 6
+   },
+   "80% or fall": {
+    "all_frost": 15,
+    "down_to_minus_10": 14,
+    "down_to_minus_5": 12
+   },
+   "70% or fall": {
+    "all_frost": 14,
+    "down_to_minus_10": 13,
+    "down_to_minus_5": 12
+   },
+   "65% or fall": {
+    "all_frost": 14,
+    "down_to_minus_10": 13,
+    "down_to_minus_5": 11
+   },
+   "60% or fall": {
+    "all_frost": 13,
+    "down_to_minus_10": 12,
+    "down_to_minus_5": 10
+   },
+   "50% or fall": {
+    "all_frost": 11,
+    "down_to_minus_10": 10,
+    "down_to_minus_5": 8
+   }
+  },
+  "Seattle, 108 V, garden unit helps, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 3.9,
+   "80%": {
+    "all_frost": 13,
+    "down_to_minus_10": 13,
+    "down_to_minus_5": 11
+   },
+   "70%": {
+    "all_frost": 12,
+    "down_to_minus_10": 12,
+    "down_to_minus_5": 10
+   },
+   "65%": {
+    "all_frost": 10,
+    "down_to_minus_10": 10,
+    "down_to_minus_5": 8
+   },
+   "60%": {
+    "all_frost": 6,
+    "down_to_minus_10": 5,
+    "down_to_minus_5": 5
+   },
+   "50%": {
+    "all_frost": 1,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 1
+   },
+   "80% or fall": {
+    "all_frost": 13,
+    "down_to_minus_10": 13,
+    "down_to_minus_5": 11
+   },
+   "70% or fall": {
+    "all_frost": 12,
+    "down_to_minus_10": 12,
+    "down_to_minus_5": 10
+   },
+   "65% or fall": {
+    "all_frost": 10,
+    "down_to_minus_10": 10,
+    "down_to_minus_5": 8
+   },
+   "60% or fall": {
+    "all_frost": 6,
+    "down_to_minus_10": 5,
+    "down_to_minus_5": 5
+   },
+   "50% or fall": {
+    "all_frost": 1,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 1
+   }
+  },
+  "Phoenix, 120 V, rooms unit alone": {
+   "biggest_fall_in_30_min_points": -0.0,
+   "80%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Phoenix, 120 V, garden unit helps": {
+   "biggest_fall_in_30_min_points": -0.0,
+   "80%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Phoenix, 120 V, rooms unit alone, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 1.3,
+   "80%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Phoenix, 120 V, garden unit helps, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 1.3,
+   "80%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Phoenix, 108 V, rooms unit alone": {
+   "biggest_fall_in_30_min_points": -0.0,
+   "80%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Phoenix, 108 V, garden unit helps": {
+   "biggest_fall_in_30_min_points": -0.0,
+   "80%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Phoenix, 108 V, rooms unit alone, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 2.1,
+   "80%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Phoenix, 108 V, garden unit helps, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 2.1,
+   "80%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "70% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Atlanta, 120 V, rooms unit alone": {
+   "biggest_fall_in_30_min_points": 3.8,
+   "80%": {
+    "all_frost": 9,
+    "down_to_minus_10": 9,
+    "down_to_minus_5": 6
+   },
+   "70%": {
+    "all_frost": 2,
+    "down_to_minus_10": 2,
+    "down_to_minus_5": 1
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 9,
+    "down_to_minus_10": 9,
+    "down_to_minus_5": 6
+   },
+   "70% or fall": {
+    "all_frost": 2,
+    "down_to_minus_10": 2,
+    "down_to_minus_5": 1
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Atlanta, 120 V, garden unit helps": {
+   "biggest_fall_in_30_min_points": 2.7,
+   "80%": {
+    "all_frost": 5,
+    "down_to_minus_10": 4,
+    "down_to_minus_5": 3
+   },
+   "70%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 5,
+    "down_to_minus_10": 4,
+    "down_to_minus_5": 3
+   },
+   "70% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Atlanta, 120 V, rooms unit alone, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 5.5,
+   "80%": {
+    "all_frost": 23,
+    "down_to_minus_10": 22,
+    "down_to_minus_5": 15
+   },
+   "70%": {
+    "all_frost": 10,
+    "down_to_minus_10": 9,
+    "down_to_minus_5": 7
+   },
+   "65%": {
+    "all_frost": 6,
+    "down_to_minus_10": 6,
+    "down_to_minus_5": 5
+   },
+   "60%": {
+    "all_frost": 3,
+    "down_to_minus_10": 3,
+    "down_to_minus_5": 2
+   },
+   "50%": {
+    "all_frost": 1,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 23,
+    "down_to_minus_10": 22,
+    "down_to_minus_5": 15
+   },
+   "70% or fall": {
+    "all_frost": 10,
+    "down_to_minus_10": 9,
+    "down_to_minus_5": 7
+   },
+   "65% or fall": {
+    "all_frost": 6,
+    "down_to_minus_10": 6,
+    "down_to_minus_5": 5
+   },
+   "60% or fall": {
+    "all_frost": 3,
+    "down_to_minus_10": 3,
+    "down_to_minus_5": 2
+   },
+   "50% or fall": {
+    "all_frost": 3,
+    "down_to_minus_10": 2,
+    "down_to_minus_5": 1
+   }
+  },
+  "Atlanta, 120 V, garden unit helps, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 2.9,
+   "80%": {
+    "all_frost": 19,
+    "down_to_minus_10": 18,
+    "down_to_minus_5": 13
+   },
+   "70%": {
+    "all_frost": 4,
+    "down_to_minus_10": 4,
+    "down_to_minus_5": 3
+   },
+   "65%": {
+    "all_frost": 2,
+    "down_to_minus_10": 2,
+    "down_to_minus_5": 1
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 19,
+    "down_to_minus_10": 18,
+    "down_to_minus_5": 13
+   },
+   "70% or fall": {
+    "all_frost": 4,
+    "down_to_minus_10": 4,
+    "down_to_minus_5": 3
+   },
+   "65% or fall": {
+    "all_frost": 2,
+    "down_to_minus_10": 2,
+    "down_to_minus_5": 1
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Atlanta, 108 V, rooms unit alone": {
+   "biggest_fall_in_30_min_points": 4.6,
+   "80%": {
+    "all_frost": 22,
+    "down_to_minus_10": 22,
+    "down_to_minus_5": 15
+   },
+   "70%": {
+    "all_frost": 6,
+    "down_to_minus_10": 6,
+    "down_to_minus_5": 5
+   },
+   "65%": {
+    "all_frost": 3,
+    "down_to_minus_10": 3,
+    "down_to_minus_5": 2
+   },
+   "60%": {
+    "all_frost": 1,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 22,
+    "down_to_minus_10": 22,
+    "down_to_minus_5": 15
+   },
+   "70% or fall": {
+    "all_frost": 6,
+    "down_to_minus_10": 6,
+    "down_to_minus_5": 5
+   },
+   "65% or fall": {
+    "all_frost": 3,
+    "down_to_minus_10": 3,
+    "down_to_minus_5": 2
+   },
+   "60% or fall": {
+    "all_frost": 1,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Atlanta, 108 V, garden unit helps": {
+   "biggest_fall_in_30_min_points": 2.8,
+   "80%": {
+    "all_frost": 17,
+    "down_to_minus_10": 17,
+    "down_to_minus_5": 12
+   },
+   "70%": {
+    "all_frost": 3,
+    "down_to_minus_10": 3,
+    "down_to_minus_5": 2
+   },
+   "65%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50%": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "80% or fall": {
+    "all_frost": 17,
+    "down_to_minus_10": 17,
+    "down_to_minus_5": 12
+   },
+   "70% or fall": {
+    "all_frost": 3,
+    "down_to_minus_10": 3,
+    "down_to_minus_5": 2
+   },
+   "65% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "60% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   },
+   "50% or fall": {
+    "all_frost": 0,
+    "down_to_minus_10": 0,
+    "down_to_minus_5": 0
+   }
+  },
+  "Atlanta, 108 V, rooms unit alone, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 5.9,
+   "80%": {
+    "all_frost": 26,
+    "down_to_minus_10": 25,
+    "down_to_minus_5": 19
+   },
+   "70%": {
+    "all_frost": 23,
+    "down_to_minus_10": 22,
+    "down_to_minus_5": 16
+   },
+   "65%": {
+    "all_frost": 16,
+    "down_to_minus_10": 15,
+    "down_to_minus_5": 11
+   },
+   "60%": {
+    "all_frost": 9,
+    "down_to_minus_10": 8,
+    "down_to_minus_5": 6
+   },
+   "50%": {
+    "all_frost": 4,
+    "down_to_minus_10": 3,
+    "down_to_minus_5": 2
+   },
+   "80% or fall": {
+    "all_frost": 26,
+    "down_to_minus_10": 25,
+    "down_to_minus_5": 19
+   },
+   "70% or fall": {
+    "all_frost": 23,
+    "down_to_minus_10": 22,
+    "down_to_minus_5": 16
+   },
+   "65% or fall": {
+    "all_frost": 16,
+    "down_to_minus_10": 15,
+    "down_to_minus_5": 11
+   },
+   "60% or fall": {
+    "all_frost": 9,
+    "down_to_minus_10": 8,
+    "down_to_minus_5": 6
+   },
+   "50% or fall": {
+    "all_frost": 7,
+    "down_to_minus_10": 7,
+    "down_to_minus_5": 5
+   }
+  },
+  "Atlanta, 108 V, garden unit helps, half as much heat lost again": {
+   "biggest_fall_in_30_min_points": 3.7,
+   "80%": {
+    "all_frost": 24,
+    "down_to_minus_10": 23,
+    "down_to_minus_5": 17
+   },
+   "70%": {
+    "all_frost": 10,
+    "down_to_minus_10": 9,
+    "down_to_minus_5": 7
+   },
+   "65%": {
+    "all_frost": 6,
+    "down_to_minus_10": 6,
+    "down_to_minus_5": 5
+   },
+   "60%": {
+    "all_frost": 3,
+    "down_to_minus_10": 3,
+    "down_to_minus_5": 2
+   },
+   "50%": {
+    "all_frost": 1,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 1
+   },
+   "80% or fall": {
+    "all_frost": 24,
+    "down_to_minus_10": 23,
+    "down_to_minus_5": 17
+   },
+   "70% or fall": {
+    "all_frost": 10,
+    "down_to_minus_10": 9,
+    "down_to_minus_5": 7
+   },
+   "65% or fall": {
+    "all_frost": 6,
+    "down_to_minus_10": 6,
+    "down_to_minus_5": 5
+   },
+   "60% or fall": {
+    "all_frost": 3,
+    "down_to_minus_10": 3,
+    "down_to_minus_5": 2
+   },
+   "50% or fall": {
+    "all_frost": 1,
+    "down_to_minus_10": 1,
+    "down_to_minus_5": 1
+   }
+  }
+ },
+ "failures": {
+  "charging ends, half A": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 4.3,
+     "middle": 7.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.3
+    },
+    "70%": {
+     "least": 3.3,
+     "middle": 5.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.7
+    },
+    "65%": {
+     "least": 3.0,
+     "middle": 5.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.5
+    },
+    "60%": {
+     "least": 2.7,
+     "middle": 4.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.2
+    },
+    "50%": {
+     "least": 2.2,
+     "middle": 3.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.5
+    },
+    "80% or fall": {
+     "least": 4.3,
+     "middle": 7.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.3
+    },
+    "70% or fall": {
+     "least": 3.3,
+     "middle": 5.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.7
+    },
+    "65% or fall": {
+     "least": 3.2,
+     "middle": 5.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.5
+    },
+    "60% or fall": {
+     "least": 2.8,
+     "middle": 5.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.3
+    },
+    "50% or fall": {
+     "least": 2.3,
+     "middle": 5.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.8
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.7,
+    "65%": 3.8,
+    "60%": 4.5,
+    "50%": 6.5,
+    "80% or fall": 0.0,
+    "70% or fall": 2.7,
+    "65% or fall": 3.8,
+    "60% or fall": 4.5,
+    "50% or fall": 6.5
+   }
+  },
+  "charging ends, half B": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 7.2,
+     "middle": 13.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 5.8
+    },
+    "70%": {
+     "least": 6.0,
+     "middle": 11.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 5.0
+    },
+    "65%": {
+     "least": 5.3,
+     "middle": 10.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.5
+    },
+    "60%": {
+     "least": 4.7,
+     "middle": 10.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.8
+    },
+    "50%": {
+     "least": 3.5,
+     "middle": 8.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.7
+    },
+    "80% or fall": {
+     "least": 7.2,
+     "middle": 13.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 6.2
+    },
+    "70% or fall": {
+     "least": 6.0,
+     "middle": 11.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 5.0
+    },
+    "65% or fall": {
+     "least": 5.3,
+     "middle": 10.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.5
+    },
+    "60% or fall": {
+     "least": 4.7,
+     "middle": 10.1,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.8
+    },
+    "50% or fall": {
+     "least": 3.5,
+     "middle": 8.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.7
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 3.0,
+    "65%": 4.5,
+    "60%": 5.8,
+    "50%": 7.3,
+    "80% or fall": 0.0,
+    "70% or fall": 3.0,
+    "65% or fall": 4.5,
+    "60% or fall": 5.8,
+    "50% or fall": 7.3
+   }
+  },
+  "tenth lost to cold, half A": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 3.7,
+     "middle": 6.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.7
+    },
+    "70%": {
+     "least": 3.2,
+     "middle": 5.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.5
+    },
+    "65%": {
+     "least": 2.7,
+     "middle": 4.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.2
+    },
+    "60%": {
+     "least": 2.3,
+     "middle": 4.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "50%": {
+     "least": 1.8,
+     "middle": 3.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.3
+    },
+    "80% or fall": {
+     "least": 3.7,
+     "middle": 6.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.7
+    },
+    "70% or fall": {
+     "least": 3.2,
+     "middle": 5.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.5
+    },
+    "65% or fall": {
+     "least": 2.8,
+     "middle": 5.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.3
+    },
+    "60% or fall": {
+     "least": 2.5,
+     "middle": 5.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "50% or fall": {
+     "least": 2.2,
+     "middle": 4.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.5
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.5,
+    "65%": 3.5,
+    "60%": 4.3,
+    "50%": 5.8,
+    "80% or fall": 0.0,
+    "70% or fall": 2.5,
+    "65% or fall": 3.5,
+    "60% or fall": 4.3,
+    "50% or fall": 5.8
+   }
+  },
+  "tenth lost to cold, half B": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 6.7,
+     "middle": 12.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 5.5
+    },
+    "70%": {
+     "least": 5.5,
+     "middle": 10.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.3
+    },
+    "65%": {
+     "least": 5.0,
+     "middle": 9.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.0
+    },
+    "60%": {
+     "least": 4.5,
+     "middle": 9.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.5
+    },
+    "50%": {
+     "least": 3.3,
+     "middle": 7.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.5
+    },
+    "80% or fall": {
+     "least": 6.7,
+     "middle": 12.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 5.5
+    },
+    "70% or fall": {
+     "least": 5.5,
+     "middle": 10.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.3
+    },
+    "65% or fall": {
+     "least": 5.0,
+     "middle": 10.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.2
+    },
+    "60% or fall": {
+     "least": 4.5,
+     "middle": 9.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.7
+    },
+    "50% or fall": {
+     "least": 3.3,
+     "middle": 8.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.5
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.8,
+    "65%": 4.2,
+    "60%": 5.5,
+    "50%": 7.2,
+    "80% or fall": 0.0,
+    "70% or fall": 2.8,
+    "65% or fall": 4.2,
+    "60% or fall": 5.5,
+    "50% or fall": 7.2
+   }
+  },
+  "tenth lost to cold, leaky house, half A": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 2.7,
+     "middle": 5.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "70%": {
+     "least": 2.5,
+     "middle": 4.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "65%": {
+     "least": 2.3,
+     "middle": 3.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.8
+    },
+    "60%": {
+     "least": 2.0,
+     "middle": 3.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.7
+    },
+    "50%": {
+     "least": 1.7,
+     "middle": 2.3,
+     "percent_under_2_h": 19,
+     "least_until_20_percent": 1.2
+    },
+    "80% or fall": {
+     "least": 2.7,
+     "middle": 5.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "70% or fall": {
+     "least": 2.5,
+     "middle": 4.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "65% or fall": {
+     "least": 2.3,
+     "middle": 4.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.8
+    },
+    "60% or fall": {
+     "least": 2.2,
+     "middle": 4.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.7
+    },
+    "50% or fall": {
+     "least": 1.8,
+     "middle": 4.5,
+     "percent_under_2_h": 1,
+     "least_until_20_percent": 1.3
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.3,
+    "65%": 3.2,
+    "60%": 4.2,
+    "50%": 5.3,
+    "80% or fall": 0.0,
+    "70% or fall": 2.3,
+    "65% or fall": 3.2,
+    "60% or fall": 4.2,
+    "50% or fall": 5.3
+   }
+  },
+  "tenth lost to cold, leaky house, half B": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 6.7,
+     "middle": 12.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 5.5
+    },
+    "70%": {
+     "least": 5.5,
+     "middle": 10.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.3
+    },
+    "65%": {
+     "least": 5.0,
+     "middle": 9.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.0
+    },
+    "60%": {
+     "least": 4.5,
+     "middle": 9.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.5
+    },
+    "50%": {
+     "least": 3.3,
+     "middle": 7.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.5
+    },
+    "80% or fall": {
+     "least": 6.7,
+     "middle": 12.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 5.5
+    },
+    "70% or fall": {
+     "least": 5.5,
+     "middle": 10.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.3
+    },
+    "65% or fall": {
+     "least": 5.0,
+     "middle": 10.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.2
+    },
+    "60% or fall": {
+     "least": 4.5,
+     "middle": 9.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.7
+    },
+    "50% or fall": {
+     "least": 3.3,
+     "middle": 8.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.5
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.8,
+    "65%": 4.2,
+    "60%": 5.5,
+    "50%": 7.2,
+    "80% or fall": 0.0,
+    "70% or fall": 2.8,
+    "65% or fall": 4.2,
+    "60% or fall": 5.5,
+    "50% or fall": 7.2
+   }
+  },
+  "tenth lost to cold, post sinks to 0.5 kW a half, half A": {
+   "cases": 4817,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 5.7,
+     "middle": 13.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.7
+    },
+    "70%": {
+     "least": 4.7,
+     "middle": 12.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.7
+    },
+    "65%": {
+     "least": 4.3,
+     "middle": 11.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.3
+    },
+    "60%": {
+     "least": 3.8,
+     "middle": 10.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.7
+    },
+    "50%": {
+     "least": 3.0,
+     "middle": 8.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.8
+    },
+    "80% or fall": {
+     "least": 5.7,
+     "middle": 13.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.7
+    },
+    "70% or fall": {
+     "least": 5.0,
+     "middle": 13.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.0
+    },
+    "65% or fall": {
+     "least": 5.0,
+     "middle": 13.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.8
+    },
+    "60% or fall": {
+     "least": 4.3,
+     "middle": 13.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.2
+    },
+    "50% or fall": {
+     "least": 4.0,
+     "middle": 13.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.8
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 10.7,
+    "65%": 11.0,
+    "60%": 11.3,
+    "50%": 20.3,
+    "80% or fall": 0.0,
+    "70% or fall": 7.8,
+    "65% or fall": 8.2,
+    "60% or fall": 8.2,
+    "50% or fall": 8.2
+   }
+  },
+  "tenth lost to cold, post sinks to 0.5 kW a half, half B": {
+   "cases": 274,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 10.0,
+     "middle": 18.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 7.8
+    },
+    "70%": {
+     "least": 8.8,
+     "middle": 16.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 6.7
+    },
+    "65%": {
+     "least": 8.3,
+     "middle": 15.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 6.2
+    },
+    "60%": {
+     "least": 7.8,
+     "middle": 13.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 5.7
+    },
+    "50%": {
+     "least": 6.7,
+     "middle": 11.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.5
+    },
+    "80% or fall": {
+     "least": 10.0,
+     "middle": 18.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 7.8
+    },
+    "70% or fall": {
+     "least": 8.8,
+     "middle": 16.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 6.7
+    },
+    "65% or fall": {
+     "least": 8.3,
+     "middle": 15.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 6.2
+    },
+    "60% or fall": {
+     "least": 7.8,
+     "middle": 13.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 5.7
+    },
+    "50% or fall": {
+     "least": 6.7,
+     "middle": 12.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.5
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 8.3,
+    "65%": 9.5,
+    "60%": 11.7,
+    "50%": 13.0,
+    "80% or fall": 0.0,
+    "70% or fall": 8.3,
+    "65% or fall": 8.7,
+    "60% or fall": 9.5,
+    "50% or fall": 11.0
+   }
+  },
+  "tenth lost to cold, leaky house, program dead, half A": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 2.7,
+     "middle": 4.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "70%": {
+     "least": 2.3,
+     "middle": 3.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "65%": {
+     "least": 2.0,
+     "middle": 3.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.7
+    },
+    "60%": {
+     "least": 1.8,
+     "middle": 2.8,
+     "percent_under_2_h": 1,
+     "least_until_20_percent": 1.5
+    },
+    "50%": {
+     "least": 1.3,
+     "middle": 2.0,
+     "percent_under_2_h": 41,
+     "least_until_20_percent": 1.0
+    },
+    "80% or fall": {
+     "least": 2.7,
+     "middle": 5.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "70% or fall": {
+     "least": 2.3,
+     "middle": 4.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "65% or fall": {
+     "least": 2.0,
+     "middle": 4.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.7
+    },
+    "60% or fall": {
+     "least": 1.8,
+     "middle": 4.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.5
+    },
+    "50% or fall": {
+     "least": 1.5,
+     "middle": 4.2,
+     "percent_under_2_h": 5,
+     "least_until_20_percent": 1.2
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.3,
+    "65%": 3.2,
+    "60%": 4.2,
+    "50%": 5.3,
+    "80% or fall": 0.0,
+    "70% or fall": 2.3,
+    "65% or fall": 3.2,
+    "60% or fall": 4.2,
+    "50% or fall": 5.3
+   }
+  },
+  "tenth lost to cold, leaky house, program dead, half B": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 5.2,
+     "middle": 10.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.5
+    },
+    "70%": {
+     "least": 4.2,
+     "middle": 8.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.7
+    },
+    "65%": {
+     "least": 3.8,
+     "middle": 7.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.3
+    },
+    "60%": {
+     "least": 3.3,
+     "middle": 6.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.8
+    },
+    "50%": {
+     "least": 2.7,
+     "middle": 5.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.2
+    },
+    "80% or fall": {
+     "least": 5.3,
+     "middle": 10.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.8
+    },
+    "70% or fall": {
+     "least": 4.2,
+     "middle": 8.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.7
+    },
+    "65% or fall": {
+     "least": 4.0,
+     "middle": 7.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.3
+    },
+    "60% or fall": {
+     "least": 3.7,
+     "middle": 7.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.2
+    },
+    "50% or fall": {
+     "least": 2.7,
+     "middle": 5.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.2
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.8,
+    "65%": 4.2,
+    "60%": 5.5,
+    "50%": 7.2,
+    "80% or fall": 0.0,
+    "70% or fall": 2.8,
+    "65% or fall": 4.2,
+    "60% or fall": 5.5,
+    "50% or fall": 7.2
+   }
+  },
+  "tenth lost to cold, leaky house, meter 10 points high, half A": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 2.5,
+     "middle": 4.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "70%": {
+     "least": 2.0,
+     "middle": 3.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.7
+    },
+    "65%": {
+     "least": 1.8,
+     "middle": 2.8,
+     "percent_under_2_h": 2,
+     "least_until_20_percent": 1.3
+    },
+    "60%": {
+     "least": 1.7,
+     "middle": 2.3,
+     "percent_under_2_h": 19,
+     "least_until_20_percent": 1.2
+    },
+    "50%": {
+     "least": 1.2,
+     "middle": 1.8,
+     "percent_under_2_h": 58,
+     "least_until_20_percent": 0.8
+    },
+    "80% or fall": {
+     "least": 2.5,
+     "middle": 4.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "70% or fall": {
+     "least": 2.2,
+     "middle": 4.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.7
+    },
+    "65% or fall": {
+     "least": 2.0,
+     "middle": 4.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.5
+    },
+    "60% or fall": {
+     "least": 1.8,
+     "middle": 4.3,
+     "percent_under_2_h": 1,
+     "least_until_20_percent": 1.3
+    },
+    "50% or fall": {
+     "least": 1.5,
+     "middle": 4.3,
+     "percent_under_2_h": 4,
+     "least_until_20_percent": 1.0
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.3,
+    "65%": 3.5,
+    "60%": 4.5,
+    "50%": 5.8,
+    "80% or fall": 0.0,
+    "70% or fall": 2.0,
+    "65% or fall": 2.8,
+    "60% or fall": 3.5,
+    "50% or fall": 5.2
+   }
+  },
+  "tenth lost to cold, leaky house, meter 10 points high, half B": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 5.5,
+     "middle": 10.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.3
+    },
+    "70%": {
+     "least": 4.5,
+     "middle": 9.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.5
+    },
+    "65%": {
+     "least": 4.0,
+     "middle": 8.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.2
+    },
+    "60%": {
+     "least": 3.3,
+     "middle": 7.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.5
+    },
+    "50%": {
+     "least": 2.5,
+     "middle": 6.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.7
+    },
+    "80% or fall": {
+     "least": 5.5,
+     "middle": 10.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.3
+    },
+    "70% or fall": {
+     "least": 4.5,
+     "middle": 9.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.7
+    },
+    "65% or fall": {
+     "least": 4.0,
+     "middle": 8.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.2
+    },
+    "60% or fall": {
+     "least": 3.3,
+     "middle": 8.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.5
+    },
+    "50% or fall": {
+     "least": 2.8,
+     "middle": 6.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.8,
+    "65%": 3.8,
+    "60%": 4.5,
+    "50%": 6.5,
+    "80% or fall": 0.0,
+    "70% or fall": 2.8,
+    "65% or fall": 3.8,
+    "60% or fall": 4.5,
+    "50% or fall": 6.5
+   }
+  },
+  "tenth lost to cold, leaky house, program dead, meter 10 points high, half A": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 2.3,
+     "middle": 3.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "70%": {
+     "least": 1.8,
+     "middle": 2.8,
+     "percent_under_2_h": 1,
+     "least_until_20_percent": 1.5
+    },
+    "65%": {
+     "least": 1.7,
+     "middle": 2.5,
+     "percent_under_2_h": 17,
+     "least_until_20_percent": 1.3
+    },
+    "60%": {
+     "least": 1.3,
+     "middle": 2.0,
+     "percent_under_2_h": 41,
+     "least_until_20_percent": 1.0
+    },
+    "50%": {
+     "least": 1.0,
+     "middle": 1.5,
+     "percent_under_2_h": 69,
+     "least_until_20_percent": 0.7
+    },
+    "80% or fall": {
+     "least": 2.3,
+     "middle": 4.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "70% or fall": {
+     "least": 1.8,
+     "middle": 4.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.5
+    },
+    "65% or fall": {
+     "least": 1.7,
+     "middle": 4.0,
+     "percent_under_2_h": 2,
+     "least_until_20_percent": 1.3
+    },
+    "60% or fall": {
+     "least": 1.5,
+     "middle": 4.0,
+     "percent_under_2_h": 5,
+     "least_until_20_percent": 1.2
+    },
+    "50% or fall": {
+     "least": 1.2,
+     "middle": 4.0,
+     "percent_under_2_h": 9,
+     "least_until_20_percent": 0.8
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.3,
+    "65%": 3.5,
+    "60%": 4.5,
+    "50%": 5.8,
+    "80% or fall": 0.0,
+    "70% or fall": 2.0,
+    "65% or fall": 2.8,
+    "60% or fall": 3.5,
+    "50% or fall": 5.2
+   }
+  },
+  "tenth lost to cold, leaky house, program dead, meter 10 points high, half B": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 4.2,
+     "middle": 8.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.7
+    },
+    "70%": {
+     "least": 3.3,
+     "middle": 6.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.8
+    },
+    "65%": {
+     "least": 3.0,
+     "middle": 6.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.5
+    },
+    "60%": {
+     "least": 2.7,
+     "middle": 5.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.2
+    },
+    "50%": {
+     "least": 1.8,
+     "middle": 4.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.3
+    },
+    "80% or fall": {
+     "least": 4.2,
+     "middle": 8.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.7
+    },
+    "70% or fall": {
+     "least": 3.7,
+     "middle": 7.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.2
+    },
+    "65% or fall": {
+     "least": 3.2,
+     "middle": 6.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.7
+    },
+    "60% or fall": {
+     "least": 2.7,
+     "middle": 5.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.2
+    },
+    "50% or fall": {
+     "least": 2.2,
+     "middle": 4.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.5
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.8,
+    "65%": 3.8,
+    "60%": 4.5,
+    "50%": 6.2,
+    "80% or fall": 0.0,
+    "70% or fall": 2.8,
+    "65% or fall": 3.8,
+    "60% or fall": 4.5,
+    "50% or fall": 6.2
+   }
+  },
+  "tenth lost to cold, leaky house, meter set to a new battery, half A": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 2.7,
+     "middle": 4.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "70%": {
+     "least": 2.0,
+     "middle": 3.2,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.5
+    },
+    "65%": {
+     "least": 1.7,
+     "middle": 2.5,
+     "percent_under_2_h": 13,
+     "least_until_20_percent": 1.2
+    },
+    "60%": {
+     "least": 1.3,
+     "middle": 2.0,
+     "percent_under_2_h": 44,
+     "least_until_20_percent": 1.0
+    },
+    "50%": {
+     "least": 0.8,
+     "middle": 1.2,
+     "percent_under_2_h": 76,
+     "least_until_20_percent": 0.3
+    },
+    "80% or fall": {
+     "least": 2.7,
+     "middle": 4.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "70% or fall": {
+     "least": 2.0,
+     "middle": 3.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.7
+    },
+    "65% or fall": {
+     "least": 1.8,
+     "middle": 3.2,
+     "percent_under_2_h": 2,
+     "least_until_20_percent": 1.3
+    },
+    "60% or fall": {
+     "least": 1.7,
+     "middle": 2.8,
+     "percent_under_2_h": 15,
+     "least_until_20_percent": 1.0
+    },
+    "50% or fall": {
+     "least": 0.8,
+     "middle": 2.7,
+     "percent_under_2_h": 29,
+     "least_until_20_percent": 0.3
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 3.2,
+    "65%": 4.7,
+    "60%": 5.7,
+    "50%": 7.8,
+    "80% or fall": 0.0,
+    "70% or fall": 2.8,
+    "65% or fall": 3.7,
+    "60% or fall": 4.8,
+    "50% or fall": 6.5
+   }
+  },
+  "tenth lost to cold, leaky house, meter set to a new battery, half B": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 5.7,
+     "middle": 11.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.5
+    },
+    "70%": {
+     "least": 4.3,
+     "middle": 8.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.5
+    },
+    "65%": {
+     "least": 3.5,
+     "middle": 7.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.7
+    },
+    "60%": {
+     "least": 2.8,
+     "middle": 6.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "50%": {
+     "least": 1.7,
+     "middle": 4.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 0.8
+    },
+    "80% or fall": {
+     "least": 5.7,
+     "middle": 11.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.5
+    },
+    "70% or fall": {
+     "least": 4.3,
+     "middle": 8.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.5
+    },
+    "65% or fall": {
+     "least": 3.5,
+     "middle": 7.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.7
+    },
+    "60% or fall": {
+     "least": 2.8,
+     "middle": 6.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "50% or fall": {
+     "least": 1.7,
+     "middle": 4.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 0.8
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 3.8,
+    "65%": 5.0,
+    "60%": 5.8,
+    "50%": 9.5,
+    "80% or fall": 0.0,
+    "70% or fall": 3.8,
+    "65% or fall": 5.0,
+    "60% or fall": 5.8,
+    "50% or fall": 9.5
+   }
+  },
+  "tenth lost to cold, program dead, half A": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 3.3,
+     "middle": 5.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.7
+    },
+    "70%": {
+     "least": 2.8,
+     "middle": 4.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.3
+    },
+    "65%": {
+     "least": 2.5,
+     "middle": 4.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.0
+    },
+    "60%": {
+     "least": 2.2,
+     "middle": 3.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.8
+    },
+    "50%": {
+     "least": 1.7,
+     "middle": 2.7,
+     "percent_under_2_h": 9,
+     "least_until_20_percent": 1.2
+    },
+    "80% or fall": {
+     "least": 3.5,
+     "middle": 5.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.7
+    },
+    "70% or fall": {
+     "least": 2.8,
+     "middle": 4.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.3
+    },
+    "65% or fall": {
+     "least": 2.7,
+     "middle": 4.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.2
+    },
+    "60% or fall": {
+     "least": 2.3,
+     "middle": 4.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.8
+    },
+    "50% or fall": {
+     "least": 1.7,
+     "middle": 4.3,
+     "percent_under_2_h": 1,
+     "least_until_20_percent": 1.3
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.5,
+    "65%": 3.5,
+    "60%": 4.3,
+    "50%": 5.8,
+    "80% or fall": 0.0,
+    "70% or fall": 2.5,
+    "65% or fall": 3.5,
+    "60% or fall": 4.3,
+    "50% or fall": 5.8
+   }
+  },
+  "tenth lost to cold, program dead, half B": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 5.2,
+     "middle": 10.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.5
+    },
+    "70%": {
+     "least": 4.2,
+     "middle": 8.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.7
+    },
+    "65%": {
+     "least": 3.8,
+     "middle": 7.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.3
+    },
+    "60%": {
+     "least": 3.3,
+     "middle": 6.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.8
+    },
+    "50%": {
+     "least": 2.7,
+     "middle": 5.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.2
+    },
+    "80% or fall": {
+     "least": 5.3,
+     "middle": 10.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 4.8
+    },
+    "70% or fall": {
+     "least": 4.2,
+     "middle": 8.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.7
+    },
+    "65% or fall": {
+     "least": 4.0,
+     "middle": 7.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.3
+    },
+    "60% or fall": {
+     "least": 3.7,
+     "middle": 7.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.2
+    },
+    "50% or fall": {
+     "least": 2.7,
+     "middle": 5.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.2
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.8,
+    "65%": 4.2,
+    "60%": 5.5,
+    "50%": 7.2,
+    "80% or fall": 0.0,
+    "70% or fall": 2.8,
+    "65% or fall": 4.2,
+    "60% or fall": 5.5,
+    "50% or fall": 7.2
+   }
+  },
+  "tenth lost to cold, program dead, meter 10 points high, half A": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 2.8,
+     "middle": 4.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.3
+    },
+    "70%": {
+     "least": 2.2,
+     "middle": 3.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.8
+    },
+    "65%": {
+     "least": 1.8,
+     "middle": 3.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.5
+    },
+    "60%": {
+     "least": 1.7,
+     "middle": 2.7,
+     "percent_under_2_h": 9,
+     "least_until_20_percent": 1.2
+    },
+    "50%": {
+     "least": 1.2,
+     "middle": 2.0,
+     "percent_under_2_h": 47,
+     "least_until_20_percent": 0.8
+    },
+    "80% or fall": {
+     "least": 2.8,
+     "middle": 4.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.3
+    },
+    "70% or fall": {
+     "least": 2.3,
+     "middle": 4.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.8
+    },
+    "65% or fall": {
+     "least": 2.0,
+     "middle": 4.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.7
+    },
+    "60% or fall": {
+     "least": 1.7,
+     "middle": 4.2,
+     "percent_under_2_h": 1,
+     "least_until_20_percent": 1.3
+    },
+    "50% or fall": {
+     "least": 1.3,
+     "middle": 4.2,
+     "percent_under_2_h": 6,
+     "least_until_20_percent": 0.8
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.7,
+    "65%": 3.8,
+    "60%": 4.7,
+    "50%": 6.3,
+    "80% or fall": 0.0,
+    "70% or fall": 2.2,
+    "65% or fall": 3.0,
+    "60% or fall": 3.7,
+    "50% or fall": 5.3
+   }
+  },
+  "tenth lost to cold, program dead, meter 10 points high, half B": {
+   "cases": 4960,
+   "hours_of_heat_left_at_the_call": {
+    "80%": {
+     "least": 4.2,
+     "middle": 8.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.7
+    },
+    "70%": {
+     "least": 3.3,
+     "middle": 6.8,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.8
+    },
+    "65%": {
+     "least": 3.0,
+     "middle": 6.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.5
+    },
+    "60%": {
+     "least": 2.7,
+     "middle": 5.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.2
+    },
+    "50%": {
+     "least": 1.8,
+     "middle": 4.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.3
+    },
+    "80% or fall": {
+     "least": 4.2,
+     "middle": 8.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.7
+    },
+    "70% or fall": {
+     "least": 3.7,
+     "middle": 7.0,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 3.2
+    },
+    "65% or fall": {
+     "least": 3.2,
+     "middle": 6.3,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.7
+    },
+    "60% or fall": {
+     "least": 2.7,
+     "middle": 5.7,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 2.2
+    },
+    "50% or fall": {
+     "least": 2.2,
+     "middle": 4.5,
+     "percent_under_2_h": 0,
+     "least_until_20_percent": 1.5
+    }
+   },
+   "latest_after_todays_call_h": {
+    "80%": 0.0,
+    "70%": 2.8,
+    "65%": 3.8,
+    "60%": 4.5,
+    "50%": 6.2,
+    "80% or fall": 0.0,
+    "70% or fall": 2.8,
+    "65% or fall": 3.8,
+    "60% or fall": 4.5,
+    "50% or fall": 6.2
+   }
+  }
+ }
+}
