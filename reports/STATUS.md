@@ -76,15 +76,15 @@
 ## The dosing machine is held to floor and wall (2026-12-28)
 
 - **Found by the owner in the web demo:** the parked machine hung 175 mm over the floor. Its platform was a line in the weight list and never drawn; the clash check cannot see a part that touches nothing.
-- **New holder that stays on, road and parked (DEC-089):** four arms under the wheels' plates, eight tongues in the machine's base tubes, two bars, two wall shoes, two legs, every screw, plate and bush. 139 pieces, 18.2 kg with leak tray, rails and the drain valve's bracket, 20 in the weight list. The machine is unchanged; screen, stop and door stay free.
+- **New holder that stays on, road and parked (DEC-089):** four arms under the wheels' plates, eight tongues in the machine's base tubes, two bars, two wall shoes, two legs, every screw, plate and bush. 143 pieces, 18.2 kg with leak tray, rails and the drain valve's bracket, 20 in the weight list. The machine is unchanged; screen, stop and door stay free.
 - **Loads of SAF-08 with any one fixing open, factor 1.5:** every part under its limit, the hardest at 88% (leg's plate at a knee screw). SIMULATED with book values, nothing built.
 - **New check:** `cad/route/dosing_hold_fit.py` follows the pieces from the machine to floor and wall and stops when one hangs in the air. No overlaps in a copy of draft 12.
-- **Read three times by a separate reader:** all worked in or named in the report. The mends after the third look and the leak protection below are read by their author only.
+- **Read four times by a separate reader:** all worked in or named in the report.
 - **Leak tray starts at y 257, not 75:** the wheel cover fills the rest; a strip leads drops into the tray, glued only, as the shell asks; a bead round the cover's other edges is agreed, not drawn.
-- **Leak protection:** second hose round the drain, polyethylene sheet in the tray, room for a leak tape. Wiring draws its circuit. **No acid aboard before tape and hose are in and tried.**
-- **Shell's yes** (gate3/shell-open-points, section 4c): 1.5 kN a wall screw, 3.1 kN a foot, 2.6 kN a floor screw; used 97, 99 and 95%. Needs the 6 mm floor plate from that branch.
+- **Leak protection:** second hoses round both ends of the drain with a boot over the machine's outlet, polyethylene sheet in the tray, room for a leak tape. Wiring draws its circuit, with a branch into the drip cup under the coupling, the one place that still misses the tray. **No acid aboard before tape, hoses and boot are in and tried.**
+- **Shell's yes** (gate3/shell-open-points, section 4c): 1.6 kN a wall screw, 3.4 kN a foot, 2.9 kN a floor screw; used 91, 90 and 86%. Needs the 6 mm floor plate from that branch, and an aluminium strip 80 x 1.5 mm under each wheel when the machine rolls over the wheel cover.
 - **Unproven:** the machine's own frame on the road, long life and shaking, pull test of the shell's inserts. SAF-08 stays unmet.
-- **Next:** the next whole-house drawing takes in `models/dosing_hold.py` and calls `dosing_hold.work` after `shell_points.work`; shell answers on 3.4 kN a foot; the web demo follows the drawing.
+- **Next:** the next whole-house drawing takes in `models/dosing_hold.py` and calls `dosing_hold.work` after `shell_points.work`; the web demo follows the drawing.
 - **Files:** `reports/gate-3/dosing-hold.md`, `cad/route/dosing_hold.yaml`, `sim/dosing-hold/`. DEC-089 is taken.
 - Still to be copied to the main folder on Kurt's computer.
 
