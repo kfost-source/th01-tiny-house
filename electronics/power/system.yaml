@@ -134,7 +134,7 @@ mass_kg:                       # now: budget of DEC-016. new: this design. S whe
   "Two solar controllers (S)":             {now: 0, new: 2.5}       # the small type, 1.25 each. The preferred type that detects arcs weighs 5.4 each in the parts list: 8.3 more
   "Truck charger (S)":                     {now: 5, new: 1.8}
   "Fuses, breakers, buses, solar shutdown": {now: 14, new: 15}      # was 19 with contactors; 2 kg of fuses and cut-offs went to the battery's list, 2 kg of contactors to the next line
-  "Relays and contactors of sheets E1 to E9": {now: 0, new: relays}  # counted by wiring.py, without the two cut-offs of the battery
+  "Relays and contactors of sheets E1 to E10": {now: 0, new: relays}  # counted by wiring.py, without the two cut-offs of the battery
   "Four charge meters with shunts, earth-fault switch": {now: 0, new: 2.4}  # 4 x 0.5 (A) and 0.39 (S)
   "Two house panels and own/other switches": {now: 5, new: 6}
   "Bus and truck cables, from the schedule": {now: 6, new: cables}
@@ -145,6 +145,8 @@ mass_kg:                       # now: budget of DEC-016. new: this design. S whe
   "Shore cord and surge guard":            {now: 6, new: 7.5}
   "Rack":                                  {now: 8, new: 8}
   "Signal wires for the control program": {now: 0, new: 1.4}        # A, lines 931 to 946: 200 m of single 0.25 mm2 wire at 3.5 g, two input boxes 0.3, dial with handset 0.25, wind-up clock 0.1, float and thermostat 0.05
+  "Garden's water out: selector, clock, button, tape unit, wires, box": {now: 0, new: 0.9}      # A: selector with 6 places 0.1, two clocks and a pulse timer 0.2, button and lamp 0.04, tape unit 0.06, relay box 0.3, 60 m of 0.25 mm2 wire 0.21. Valves, floats, coupling contacts: plumbing's 3.35 kg
+  "Larger filling converters, step contacts, tilt alarm": {now: 0, new: 1.6}   # A: +0.7 for 8 A in place of 5 with two timers a half, six step switches 0.8, tilt 0.1
 
 # What the house uses in a day beyond heating, cooling, drying and frost, without garden lamps, plants and garden pumps. The one table for the yearly run (no_garden.py, roof_only.py). The 72-hour saver sum in size.py keeps its own lines; a test holds the two within 0.15 kWh. Not in it: the exchanger's frost preheater, 8 kWh a year in Denver, 78 in Minneapolis (gate2/daily-power).
 # w: watts at the machine all day, or kwh a day. a: share on half A. now: today's design. saving: gate2/daily-power's products and the water study's foam jacket. saver: the 72-hour mode, garden lamps off; missing = as now. offgrid: the normal life without a post: savings, one tank of hot water a day from the sun, dish 4 h, devices charged by day (PROPOSED). indoors: share that warms the rooms.

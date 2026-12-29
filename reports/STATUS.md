@@ -17,6 +17,24 @@
 - **Next free numbers:** DEC-099 (081 controls; 085 and 087 are free again), HZ-78, SAF-52, SYS-020, P-83, FM-P39, FM-C40, FM-W58, FM-K28, PT-77.
 - **Next:** mock-ups of both steps, a timed trial of a departure, the control program's eighth round. Still to be copied to Kurt's computer.
 
+## Wires for the garden's water outdoors, on paper (2026-12-29)
+
+- **New sheet E10** ([the page](gate-4/garden-water-wires.md)): one button indoors sends a loop outdoors, and it stops when hose, funnel, pan, pH, parking, power or time say so. Tried with every single fault (SIMULATED).
+- **FORBIDDEN until it is built and tried with clean water:** garden or dosing water out of this house by any way.
+- **Each loop pump** runs for the plants only with its valve at their side; the program hears a pump without power. 1.4 kg (ASSUMED).
+- **Unproven:** all parts are still to be chosen; the last mends were read by their author only.
+- **Next:** garden on flow switch and level contacts, plumbing on the can; leg contacts in the START line for the parked house.
+- Still to be copied to Kurt's computer.
+
+## Faster battery start and the last contacts, on paper (2026-12-29)
+
+- **Both battery halves fill together in about 3 minutes** ([the page](gate-4/wiring-start-and-contacts.md)). A filling that is late by 4½ minutes ends and locks the half: professional. **Starting a half stays forbidden until the battery box's own proof is there and tried.**
+- **The start lock was searched again in every order of switching:** no way past it, with all parts well and with every single fault (SIMULATED).
+- **Drawn:** four step latches, "step down and locked" for both steps, the alarm boxes' word on heat, a tilt alarm. 1.9 kg (ASSUMED).
+- **Written rule:** after a filling that somebody stopped halfway, wait 45 minutes; otherwise a fault can hide.
+- **Next:** wires for the garden's water on its way outdoors; four leg contacts in the START line for the parked house; bench trial of the converter; types of tilt alarm and step switch.
+- Still to be copied to Kurt's computer.
+
 ## Wires the control program asked for (2026-12-29)
 
 - **A leak that only the program or the panel sees now shuts the main water valve by wire** ([the page](gate-3/wiring-program-wires.md)). A stopped program leaves the taps dry; a wind-up clock gives water for 15 minutes and stays behind leak tapes, road lock and water lamp. On paper; an electrician still has to judge it.
@@ -30,6 +48,7 @@
 - **25 L all year is out** ([page](gate-4/quick-move-garden.md)): with the refill stopped the first tank is too low after 11 hours, 8 in July (CALCULATED), and the unchanged dosing machine starts no delivery under 19.4 L of room (SIMULATED). **Chosen: today's levels, one button pumps them to 25 L in about 17 minutes,** by a way of their own through the sun wall to the sewer, past both dirty tanks. **Drawn on paper by plumbing ([page](gate-3/garden-water-out.md)); until it is built and tried, loop water is forbidden in every drain (SAF-46, HZ-77), no loop is filled, and a house with filled loops stays where it is.**
 - **Leaving, drawn middle: 1:51 in place of 1:39; 2:08 with can, plants, feed tank and rinse bag, which the time table left out; 2:16 with plant food in bottles, today's rule.** The 30-minutes page orders the steps better and comes out lower. An hour's notice with acid aboard works only where the closed bottle may stay until fetched; otherwise the move waits.
 - Holder's legs and lids stay on all year; the machine's mixing tank empties itself after each delivery. The way outdoors: +3.35 kg on the house, +2.1 in the truck (ASSUMED).
+- **Its wires have the garden's answers (`reports/gate-4/garden-water-controls.md`, read by the author only):** relay box in the entrance cupboard (fire still to agree), selector on the garden's beam, two marks and a flow switch in each loop, a pH relay. The page ends with the garden's next tasks.
 - **DEC-057 changed:** the dosing machine's can, cleaning tub and measuring water leave by the same way, by hand pump, only after soda, stirring and strip at pH 7 or more. The floor funnel goes. Until the way is built and tried: machine off, no acid.
 - **Shower and kitchen sink are withdrawn as ways** in five places: moving day, loop hygiene, food safety, the quick-move page and the floor tray's emptying in draft 12. **Open:** shell's word on the hole, wiring's chain of contacts, all trials. Handbook pages 3, 9, 14 and 17 wait for the guides thread. Every ban stays.
 - One separate reader, nine findings worked in, mends and the change of way read by the author only. Branch `gate4/garden-water-outdoors`. Still to be copied to Kurt's computer.
@@ -77,6 +96,14 @@
 - **Storm strap on the door side: frame x 3,305,** clear of the front step.
 - **Weight: about 3 kg more,** CALCULATED and ASSUMED, before coupler, rear jacks and eyes.
 - **Files:** [page](gate-4/quick-move-trailer.md), `sim/gooseneck/quick_move.*`, DEC-095. **Next:** interior's loads, then frame file and CAD; the crush tube's crash run. Still to be copied to Kurt's main folder.
+## Leaving in about an hour and a half: wiring's four answers (2026-12-29)
+
+- [The page](gate-3/quick-to-move-wiring.md), on paper, sums CALCULATED on ASSUMED resistances. **Today's bans stay until an electrician has said yes.**
+- **Power with six ground straps on:** on the house's own power with the cord out, a list of conditions is ready for the electrician. **On a post only with a device that also opens the post's earth wire;** makers have announced such devices, we found none to buy.
+- **Front step in glass fibre, hanging clear of the ground.** A metal step standing on the ground makes a hand on a live door frame deadly.
+- **Both halves fill together in about 3 minutes** with a converter of 8 A each (+0.7 kg); a dead short is still found. To try on a bench.
+- **Six contacts for the folded steps,** two of them say "down and locked".
+- One separate reader, ten findings worked in, mends read by their author only. Still to be copied to Kurt's computer.
 
 ## Making the house quick to move, a proposal (2026-12-29)
 

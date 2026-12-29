@@ -1,14 +1,14 @@
 <!-- written by wiring.py, do not edit -->
 # One fault at a time
 
-SIMULATED by `electronics/power/wiring.py` on the plan as written: 380 lines, 190 relays and contactors, 1348 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
+SIMULATED by `electronics/power/wiring.py` on the plan as written: 420 lines, 198 relays and contactors, 1458 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
 
 | What happens | All parts well | One wire broken | One contact stuck closed, and what then still runs | One relay stuck in, and what then still runs | One whole sensor or switch says "well" for ever |
 | --- | --- | --- | --- | --- | --- |
 | **Main switch off** | as planned | nothing | nothing | nothing | MAIN: BARSA, BARSB, BEDFAN, COOKER, DOORFAN, EXCFAST, EXCHANGER, GARDENFAN, GARDENFLAP, GARDENUNIT, HOB, HOOD, HOODFLAP, MIXFANS, PREHEATER, ROOMUNIT, SHOREA, SHOREB, SOLARA, SOLARB, SPAREFAN, STRIPSA, STRIPSB, TRAYLOW, TRAYUP, TRUCKCHARGE, WARMA, WARMB, WATERHEATER, supply BUSA, supply BUSB, supply SH |
 | **Red switch off** | as planned | nothing | nothing | nothing | RED: BARSA, BARSB, BEDFAN, COOKER, DOORFAN, EXCFAST, EXCHANGER, GARDENFAN, GARDENFLAP, GARDENUNIT, HOB, HOOD, HOODFLAP, MIXFANS, PREHEATER, ROOMUNIT, SHOREA, SHOREB, SOLARA, SOLARB, SPAREFAN, STRIPSA, STRIPSB, TRAYLOW, TRAYUP, TRUCKCHARGE, WARMA, WARMB, WATERHEATER, supply BUSA, supply BUSB, supply SH |
 | **Battery gas** | as planned | nothing | nothing | nothing | nothing |
-| **Refrigerant** | as planned | nothing | nothing | nothing | RGR: BARSA, BARSB, BEDFAN, COOKER, DOORFAN, DOSING, EXCFAST, GARDENFAN, GARDENFEED, GARDENFLAP, GARDENPUMPS, GARDENUNIT, HOB, HOOD, HOODFLAP, MIXFANS, NO SOUND, PREHEATER, ROOMUNIT, STRIPSA, STRIPSB, TRAYLOW, TRAYUP, UVLAMP, WATERHEATER, WATERPUMP, XV104, XVREJECT |
+| **Refrigerant** | as planned | nothing | nothing | nothing | RGR: BARSA, BARSB, BEDFAN, COOKER, DOORFAN, DOSING, EXCFAST, GARDENFAN, GARDENFEED, GARDENFLAP, GARDENUNIT, HOB, HOOD, HOODFLAP, LOOPLEAF, LOOPROOT, LOOPWALL, MIXFANS, NO SOUND, PREHEATER, ROOMUNIT, STRIPSA, STRIPSB, TRAYLOW, TRAYUP, UVLAMP, WATERHEATER, WATERPUMP, XV104, XVREJECT |
 | **One gas fan of the room unit without air** | as planned | nothing | nothing | nothing | GFR 1: BARSA, BARSB, COOKER, DOSING, GARDENFEED, GARDENUNIT, HOB, PREHEATER, ROOMUNIT, STRIPSA, STRIPSB, TRAYLOW, TRAYUP, UVLAMP, WATERHEATER, WATERPUMP, XV104, XVREJECT |
 | **One gas fan of the garden unit without air** | as planned | nothing | nothing | nothing | GFG 3: BARSA, BARSB, COOKER, DOSING, GARDENFEED, GARDENUNIT, HOB, PREHEATER, ROOMUNIT, STRIPSA, STRIPSB, TRAYLOW, TRAYUP, UVLAMP, WATERHEATER, WATERPUMP, XV104, XVREJECT |
 | **Garden at 30 °C** | as planned | nothing | nothing | nothing | nothing |
@@ -63,11 +63,11 @@ Over 10 °C outdoors a full drain takes the power of its own unit. Under 10 °C 
 
 | What stands full | Warm outdoors: stops | runs on | Cold outdoors: has power | Single faults that let it run on in warmth | that take power in the cold which a free drain would leave | that stop a unit with a free drain | Single faults that leave no unit in warmth |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Rooms unit's funnel full, or its wire cut** | rooms | garden | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | 49 of 2124 |
-| **Kitchen funnel full, or its wire cut** | garden | rooms | garden, rooms | LVG.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LVG stuck | none | none | 49 of 2124 |
-| **Rear dirty tank at 90%, or its wire cut** | garden | rooms | garden, rooms | LR90.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LR90 stuck | none | none | 49 of 2124 |
-| **Drinking pipe leaks, all tapes wet** | none | garden, rooms | garden, rooms | none | none | none | 26 of 2124 |
-| **Everything full** | garden, rooms | none | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRG stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | all: both stop of 2124 |
+| **Rooms unit's funnel full, or its wire cut** | rooms | garden | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | 49 of 2315 |
+| **Kitchen funnel full, or its wire cut** | garden | rooms | garden, rooms | LVG.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LVG stuck | none | none | 49 of 2315 |
+| **Rear dirty tank at 90%, or its wire cut** | garden | rooms | garden, rooms | LR90.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LR90 stuck | none | none | 49 of 2315 |
+| **Drinking pipe leaks, all tapes wet** | none | garden, rooms | garden, rooms | none | none | none | 26 of 2315 |
+| **Everything full** | garden, rooms | none | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRG stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | all: both stop of 2315 |
 
 **Broken wires that take the heating of BOTH units by themselves, full drains or free ones: 26** (lines 427, 428, 429, 430, 432, 433, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 442, 443, 809 on board 1, 809 on board 2). They belong to gas, smoke, fire, parking and air alarms, where a broken wire has to count as the alarm. The frost valves in the pipes need neither unit nor power.
 
@@ -77,21 +77,21 @@ CALCULATED from the list `load24` in `wiring.yaml`, most of it ASSUMED. Everythi
 
 | Which supply | Runs, W | A | With the largest start, A | Comes back after a blackout: first moment, A | seconds later, pumps, A | Holds |
 | --- | --- | --- | --- | --- | --- | --- |
-| supply A gone, B alone | 429 | 17.7 | 20.8 | 27.7 | 22.9 | **yes** |
-| supply B gone, A alone | 345 | 14.2 | 18.9 | 23.5 | 18.9 | **yes** |
-| A gone, and the voltage watch KVA stuck in | 667 | 27.6 | 30.7 | 27.9 | 32.7 | **NO** |
-| B gone, and the voltage watch KVB stuck in | 465 | 19.2 | 26.6 | 23.5 | 23.9 | **yes** |
-| both well, A set higher and feeding the bar | 465 | 19.2 | 26.6 | 23.5 | 23.9 | **yes** |
-| both well, B's own machines | 474 | 19.6 | 22.7 | 11.1 | 24.7 | **yes** |
-| both batteries off, the post's supply alone | 193 | 8.0 | 8.4 | 16.8 | 8.0 | **yes**, it needs 15 A, 22 for a second |
+| supply A gone, B alone | 432 | 17.8 | 20.9 | 27.8 | 23.0 | **yes** |
+| supply B gone, A alone | 345 | 14.3 | 18.9 | 23.5 | 18.9 | **yes** |
+| A gone, and the voltage watch KVA stuck in | 670 | 27.7 | 30.8 | 28.0 | 32.8 | **NO** |
+| B gone, and the voltage watch KVB stuck in | 465 | 19.2 | 26.7 | 23.5 | 23.9 | **yes** |
+| both well, A set higher and feeding the bar | 465 | 19.2 | 26.7 | 23.5 | 23.9 | **yes** |
+| both well, B's own machines | 476 | 19.7 | 22.8 | 11.2 | 24.8 | **at the limit** |
+| both batteries off, the post's supply alone | 194 | 8.0 | 8.4 | 16.8 | 8.0 | **yes**, it needs 15 A, 22 for a second |
 
 ## Relays and contactors
 
 | Part | Number | kg | W held, day on a post | W held, off the grid, room unit only | W held, night on battery, both units |
 | --- | --- | --- | --- | --- | --- |
-| Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A) | 114 | 6.8 | 34.2 | 28.4 | 29.9 |
+| Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A) | 123 | 7.4 | 37.4 | 31.7 | 33.1 |
 | Sealed contactor Gigavac GV200, 48 V, about 2 W held (S), with own contact | 12 | 4.6 | 12.0 | 12.0 | 4.0 |
-| The same with six contacts, Elesta SIR 6 sensitive | 69 | 4.5 | 27.0 | 26.0 | 26.0 |
+| The same with six contacts, Elesta SIR 6 sensitive | 73 | 4.7 | 27.5 | 26.5 | 26.5 |
 | Contactor inside the maker's box: counted with the battery | 2 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Contactor Eaton DILM25-01(RDC24), 24 V, 0.9 W held (S) | 19 | 10.1 | 15.3 | 0.9 | 6.3 |
 | Real off-delay timer, 0.3, 0.5, 1.5, 5, 10 or 55 s, 1, 8, 20 or 60 min, lets go late without power (A, none chosen). KRX has to pull in within 20 ms | 20 | 1.6 | 9.6 | 7.8 | 7.8 |
@@ -99,4 +99,4 @@ CALCULATED from the list `load24` in `wiring.yaml`, most of it ASSUMED. Everythi
 | Voltage watch relay for 24 V, lets go under 23.6 V on A, 22.8 on B, 21 at KHD; KVA pulls in 30 min late, KVB 1 min (A, none chosen; KHD needs 7 contacts, so with a helper relay) | 3 | 0.2 | 1.8 | 1.8 | 1.2 |
 | Half of a mechanically locked pair of the same make (weight and 0.9 W: A) | 4 | 2.2 | 1.8 | 1.8 | 1.8 |
 | Relay with a 120 V coil and two mechanically linked change-over poles of 10 A, for the lower warm tray (A, none chosen) | 1 | 0.1 | 1.2 | 0.0 | 1.2 |
-| **Together** | 246 | 30.4 | 105 | 81 | 80 |
+| **Together** | 259 | 31.2 | 109 | 84 | 84 |

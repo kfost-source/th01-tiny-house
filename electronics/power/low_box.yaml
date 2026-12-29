@@ -21,10 +21,10 @@ lid:                                           # a flat tray of glass fibre 3 mm
   ledge: 5                                     # degrees the pocket's floor falls outward, so that water leaves under the rim
 plugged_in:                                    # room behind the shut lid with the cord in. The lid HAS to shut then: ice, rain and the way under the window's ladder
   pocket: 130                                  # from the wall's face to the pocket's back; the first 28 are the lid's
-  inlet: {x: [355, 469], z: [-285, -190], y: 83}      # faces DOWN, so the cord needs no bend and water runs out. SmartPlug 30 A inlet 114 x 83 x 95 (S, etrailer.com question 665272), the choice stays open
-  plug: {x: [374, 450], z: [-387, -285], y: 76}       # its plug 76 x 76 x 102, straight (S, same page), drawn as if none of it went into the inlet
+  inlet: {x: [355, 469], z: [-283, -188], y: 83}      # faces DOWN, so the cord needs no bend and water runs out. SmartPlug 30 A inlet 114 x 83 x 95 (S, etrailer.com question 665272), the choice stays open
+  plug: {x: [374, 450], z: [-385, -283], y: 76}       # its plug 76 x 76 x 102, straight (S, same page), drawn as if none of it went into the inlet
   wires: 35                                    # over the inlet for terminals and wires, A: whether the 95 hold the terminals is unread, the maker's drawing decides
-  pull: 40                                     # way down to unplug, A
+  pull: 38                                     # way down to unplug, A; was 40. With the seat, the seal and the falling floor drawn, 36 were left (house drawing, 2026-12-29), so inlet and plug went up by 2. The lid is open then: once the contacts are clear the plug swings out forward. To be tried with the real plug
   free: 10                                     # between plug or inlet and the shut lid, at least
   others: {earth-fault switch: [225, 285], display: [290, 345]}      # x; they move to the side of the ice
 extra_kg: 0.8                                  # A: 0.3 of it the pocket; over the plain cover that the box's 14 kg already hold

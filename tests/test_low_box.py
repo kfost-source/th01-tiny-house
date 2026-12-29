@@ -41,7 +41,7 @@ def test_ice_energy(): assert .2 * 9.81 * (Q["ice_z"] - Q["hatch"]["z"][1]) / 10
 
 def test_saving_of_the_small_relays():
     T = W.tally(); m = "off the grid, room unit only"; w = {k: K.ways(v["pull"], v["hold"]) for k, v in K.RELAYS.items()}; save = lambda x: sum(T[k]["w"][m] * (1 - w[k][x] / K.RELAYS[k]["pull"]) for k in w)
-    assert save("circuit") == pytest.approx(21.5, abs=.6) and save("linear") == pytest.approx(15.7, abs=.6) and save("resistor") == pytest.approx(5.6, abs=.5) and all(v["dark_ms"] > 100 for v in w.values())
+    assert save("circuit") == pytest.approx(23.4, abs=.6) and save("linear") == pytest.approx(17.2, abs=.6) and save("resistor") == pytest.approx(6.1, abs=.5) and all(v["dark_ms"] > 100 for v in w.values())
 
 
 def test_highest_hour_on_a_30_A_post():
@@ -57,7 +57,7 @@ def test_doorway_fan_waits_for_a_press():
 @pytest.mark.parametrize("event", [dict(CAN13=False), dict(DTAPE=False), dict(DTROF=False)])
 def test_full_can_or_wet_tray_darkens_the_dosing_machine(event):
     all_ = {"DOSING", "XVREJECT", "GARDENFEED"}; h = W.running(); assert all_ <= h.run and "CANLAMP" not in h.run
-    h.set(**event); assert not all_ & h.run and {"CANLAMP", "GARDENPUMPS"} <= h.run; h.set(**dict.fromkeys(event, True)); assert not all_ & h.run and "CANLAMP" in h.run
+    h.set(**event); assert not all_ & h.run and W.LOOPS | {"CANLAMP"} <= h.run; h.set(**dict.fromkeys(event, True)); assert not all_ & h.run and "CANLAMP" in h.run
     assert all_ <= h.set(CANR=True).set(CANR=False).run
     g = W.running().set(**event).set(CANR=True); assert "DOSING" not in g.run      # reset held down while the can is full
 

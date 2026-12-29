@@ -19,9 +19,10 @@ boxes:                                         # [x0, x1, y0, y1, z0, z1], free:
     24 to 12 V converters: {box: [2452, 2540, 1830, 1930, 1790, 1916], free: 40}
     24 V supply of the post: {box: [2560, 2660, 1801, 1930, 1790, 1916], free: 40}
     truck charger:         {box: [2680, 2866, 1860, 1930, 1788, 1918], free: 40}
-    filling converters:    {box: [2886, 3000, 1830, 1930, 1790, 1916], free: 40}
     solar controller A:    {box: [2240, 2426, 1860, 1930, 2020, 2150], free: 100}
     solar controller B:    {box: [2446, 2632, 1860, 1930, 2020, 2150], free: 100}
+    filling converter A:   {box: [2652, 2838, 1860, 1930, 2020, 2150], free: 40}       # S, 48/48 V, 8 A, isolated, 186 x 130 x 70; terminals downward. Warm for 3 minutes a start; free space A
+    filling converter B:   {box: [2858, 3044, 1860, 1930, 2020, 2150], free: 40}
 relay_leaves:              # two leaves behind the room's panels: small relays and timers, the hob's too. Relays face the room; each leaf tips forward on hinges at its LOWER edge, held by two straps, to reach the plate behind. A side hinge is out: the leaf would strike the water channel over the aisle after about 23 degrees
   boxes: [[2235, 2632, 1590, 1715, 1390, 2240], [2640, 3037, 1590, 1715, 1390, 2240]]
   hinge: [1590, 1390]      # y, z
@@ -32,6 +33,7 @@ relay_leaves:              # two leaves behind the room's panels: small relays a
   width: {relay4: 27, relay6: 35, timer: 22.5, slow: 35, watch: 22.5}      # with holder, A
   more: {FILT and RINT: [2, 22.5]}
   elsewhere: {tray: "KYR sits in the box over the rear door, rear_boxes.yaml"}
+  garden_box: [KHOSA, KHOSB, KFU1, KFU2, KGP, KOS, KOUTA, KOUTB]      # sheet E10's relays with their three clocks sit in a box of their own beside the garden's controllers: the leaves have no room left for them, and their wires are shorter so. About 330 of rail, two rows: 200 x 200 x 90 (ASSUMED), place still to be given by garden
 devices:                   # places round the house
   hob_buttons:             {box: [4425, 4545, 2106, 2145.9, 1230, 1330], from: drawn, why: "179 mm from the hob's end, over the sink's end: a hand reaches END without passing the pan. Tight against spray (IP65)"}
   kitchen_frost_sensor:    {box: [4635, 4656, 2088, 2096, 81, 89], from: drawn, why: "lowest cold corner of the sink cupboard"}

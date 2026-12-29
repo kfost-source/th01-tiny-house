@@ -144,15 +144,16 @@ All 47 cases: largest delivery 20.1 L, no delivery started at night, never two v
 | --- | --- | --- | --- |
 | Small controller with own watchdog relay, isolated second data port | 1 | 0.3 | 3 |
 | Level: dip tube with a dry pressure cell | 3 | 0.5 | 2 |
-| Float switches at 42 L and at 9 L | 6 | 0.4 | 0 |
+| Float switches at 42, 9 and 4 L | 9 | 0.5 | 0 |
+| Flow switch by heat | 3 | 0.5 | 3 |
 | Overflow pipes and floor sensor strip | 3 and 1 | 0.6 | 0.2 |
 | Arrival meter | 3 | 0.3 | 0.3 |
 | Feed valve, shut without power | 3 | 1.4 | 8, one at a time |
 | Probes for pH, salt and temperature | 3 sets | 1.5 | 2 |
-| Relays, feed pump limiter, box, cable | | 1.9 | 2 |
-| **Together** | | **about 7 kg** | **9 W standing, 17 W while feeding, 0.22 kWh/day** |
+| Relays, feed pump limiter, box, cable | | 2.1 | 4 |
+| **Together** | | **about 7.5 kg** | **15 W standing, 23 W while feeding, 0.35 kWh/day** |
 
-About 1,800 USD, ASSUMED. About 1,000 of it are the probes, at the list prices in the machine's own cost file (SOURCED, not checked with a seller). Nothing has been ordered. **Without probes the machine still feeds,** but it cannot see a loop that has become too strong or too weak, so a person must measure each loop weekly.
+About 2,100 USD, ASSUMED. About 1,000 of it are the probes, at the list prices in the machine's own cost file (SOURCED, not checked with a seller). Nothing has been ordered. **Without probes the machine still feeds,** but it cannot see a loop that has become too strong or too weak, so a person must measure each loop weekly.
 
 The unit reads "idle" from the machine's screen computer. That needs a cable and a few lines of program there, which do not change the machine. If that signal is lost, feeding stops with an alarm.
 
@@ -251,7 +252,7 @@ The machine stops and waits for a person when alkalinity moves by more than 15% 
 | Film shelf pump, **also on the road** | 18 | 45 | 12 | B | CALCULATED, 12 L/min, 2.2 m up |
 | Two tray and vine pumps, each | 10 | 25 | 6 | B | CALCULATED, 3 L/min, 2 m up |
 | Air stones, one pump | 6 | 10 | 8 | B | ASSUMED |
-| Level unit with loop sensors and probes | 9 | 20 | 24 | B | ASSUMED |
+| Level unit with loop sensors and probes | 15 | 25 | 24 | B | ASSUMED |
 | Feed valve, one at a time | 8 | 8 | 0.5 | B | ASSUMED |
 | Mushroom fan and filter | 5 | 10 | 24 | A | ASSUMED |
 | Mushroom mist | 20 | 20 | 1 | A | ASSUMED |

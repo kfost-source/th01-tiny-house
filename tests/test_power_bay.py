@@ -39,7 +39,7 @@ def test_every_contactor_and_relay_of_the_sheets_has_its_width():
     T = W.tally()
     for n, v in ALL.items():
         if "coils" in v: assert (sum(T[c]["n"] for c in v["coils"]) - v.get("less", 0)) * v["each"] <= v["box"][1] - v["box"][0], n
-    r = LEAF["rails"]; need = sum(T[k]["n"] * w for k, w in LEAF["width"].items()) + sum(n * w for n, w in LEAF["more"].values()); f = LEAF["fixed"]; have = 2 * r["rows"] * r["long"] + f["rows"] * f["long"]
+    r = LEAF["rails"]; need = sum((T[k]["n"] - [x for c in LEAF["garden_box"] for x in W.relays_for(c)].count(k)) * w for k, w in LEAF["width"].items()) + sum(n * w for n, w in LEAF["more"].values()); f = LEAF["fixed"]; have = 2 * r["rows"] * r["long"] + f["rows"] * f["long"]
     assert set(T) == set(LEAF["width"]) | set(LEAF["elsewhere"]) | {"ac", "pair", "dc", "box"}      # every kind of part has a place
     assert need <= .85 * have and f["long"] < f["box"][1] - f["box"][0] and r["rows"] * r["pitch"] <= LEAF["boxes"][0][5] - LEAF["boxes"][0][4] and r["long"] < LEAF["boxes"][0][1] - LEAF["boxes"][0][0]
 

@@ -1,0 +1,687 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1607 3579" width="1607" height="3579" font-family="Arial, Helvetica, sans-serif"><!-- SPDX-License-Identifier: CERN-OHL-S-2.0. Written by wiring.py from wiring.yaml, do not edit --><rect width="100%" height="100%" fill="#fff"/><text x="20" y="34" font-size="21" text-anchor="start" fill="#222" font-weight="bold">TH-01  E10  Garden&#x27;s water: loop pumps, and the way outdoors</text>
+<text x="20" y="58" font-size="12.5" text-anchor="start" fill="#b3261e">Concept, NOT FOR CONSTRUCTION. No part bought, built or tested. All contacts drawn without power.</text>
+<text x="20" y="84" font-size="12" text-anchor="start" fill="#222">• EVERY DAY: each loop pump gets current only through its own valve&#x27;s contact at the plants&#x27; side. A valve that hangs half way or outward: its pump stands, the program calls. Funnel full or pan wet: all three pumps stand, the program calls at once,</text>
+<text x="20" y="100" font-size="12" text-anchor="start" fill="#222">since plants on a thin film wilt within hours.</text>
+<text x="20" y="116" font-size="12" text-anchor="start" fill="#222">• WATER OUT, all from indoors: selector on the loop, press the button. It ends by itself after 20 minutes, with the selector turned to 0, or as soon as one thing is missing: a hose contact, a float in the funnel, the pan&#x27;s tape, parking, power. Then</text>
+<text x="20" y="132" font-size="12" text-anchor="start" fill="#222">it stays off until a new press. The pump stops alone when its loop is empty; water poured in for rinsing starts it again while the clock runs. pH under 5 or an acid alarm: the valves turn back at once.</text>
+<text x="20" y="148" font-size="12" text-anchor="start" fill="#222">• HOSE PROOF: each contact is ONE change-over with ONE feed. Coupling empty and house parked: KHOSA pulls in and holds. Hose on: the same contact swings over and leads to way 1, through KHOSA. So it has shown since the last move that it can open.</text>
+<text x="20" y="164" font-size="12" text-anchor="start" fill="#222">After a power loss of half B the hose has to come off and go on again, WITH THE SHORE PLUG OUT. The contacts prove the house end only: somebody looks at the sewer end.</text>
+<text x="20" y="180" font-size="12" text-anchor="start" fill="#222">• TWO WAYS: KOUTA and KOUTB have each their own hose contact, float, tape contact and clock, and each holds only while the other is in. Water goes out only with both. One that sticks: no new start. The button gives two seconds, then it is spent until</text>
+<text x="20" y="196" font-size="12" text-anchor="start" fill="#222">it is let go, so a held or jammed button starts nothing by itself.</text>
+<text x="20" y="212" font-size="12" text-anchor="start" fill="#222">• CAN: with the selector on CAN the same button opens the valve in the hand pump&#x27;s line and lights the lamp at the port. The hand pump has no current to cut, so this valve is its stop. No loop pump runs outward then; the plants&#x27; pumps go on. pH: soda</text>
+<text x="20" y="228" font-size="12" text-anchor="start" fill="#222">and strip, by hand.</text>
+<text x="20" y="244" font-size="12" text-anchor="start" fill="#222">• BUY: selector with the places 0, LEAVES, SUN WALL, ROOTS, SUN WALL AND ROOTS, CAN and an open place between any two; clocks that give ONE pulse from the start and stay out while KOS stays in; valves that turn back to the plants by a spring, with one</text>
+<text x="20" y="260" font-size="12" text-anchor="start" fill="#222">contact at each end. LEAVES go alone until the trial with 12 L a minute. FORBIDDEN until all of this is built and tried with clean water: garden or dosing water out of this house by any way.</text>
+<rect x="8" y="308" width="1591" height="88" fill="#fff"/>
+<text x="14" y="348" font-size="13" text-anchor="start" fill="#777" font-weight="bold">960</text>
+<text x="142" y="336" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24B</text>
+<path d="M50 344H146V344H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 344H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="335.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="348" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="329" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 344H319.0M335.0 344H386M319.0 332V356M335.0 332V356" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="327" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD1</text>
+<text x="327" y="369" font-size="9.3" text-anchor="middle" fill="#444">relay, line 412</text>
+<path d="M386 344H1222" stroke="#00695c" stroke-width="2"/>
+<rect x="1222" y="329" width="86" height="30" rx="14" fill="#eef3fb" stroke="#00695c" stroke-width="2"/>
+<text x="1265" y="348" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">HCA</text>
+<text x="1342" y="340" font-size="11.5" text-anchor="start" fill="#222">Parked: the one feed of hose contact 1</text>
+<rect x="8" y="400" width="1591" height="88" fill="#f6f7f9"/>
+<text x="14" y="440" font-size="13" text-anchor="start" fill="#777" font-weight="bold">961</text>
+<text x="142" y="428" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24B</text>
+<path d="M50 436H146V436H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 436H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="427.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="440" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="421" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 436H319.0M335.0 436H386M319.0 424V448M335.0 424V448" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="419" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KRD2</text>
+<text x="327" y="461" font-size="9.3" text-anchor="middle" fill="#444">relay, line 413</text>
+<path d="M386 436H1222" stroke="#00695c" stroke-width="2"/>
+<rect x="1222" y="421" width="86" height="30" rx="14" fill="#eef3fb" stroke="#00695c" stroke-width="2"/>
+<text x="1265" y="440" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">HCB</text>
+<text x="1342" y="432" font-size="11.5" text-anchor="start" fill="#222">Parked: the one feed of hose contact 2</text>
+<rect x="8" y="492" width="1591" height="180" fill="#fff"/>
+<text x="14" y="532" font-size="13" text-anchor="start" fill="#777" font-weight="bold">962</text>
+<text x="142" y="520" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">HCA</text>
+<path d="M50 528H146V528H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 528H201.0M217.0 528H268M201.0 516V540M217.0 516V540" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="511" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HOFA.1</text>
+<text x="209" y="553" font-size="9.3" text-anchor="middle" fill="#444">Coupling empty: the</text>
+<text x="209" y="564" font-size="9.3" text-anchor="middle" fill="#444">other throw of the</text>
+<text x="209" y="575" font-size="9.3" text-anchor="middle" fill="#444">same poles as HOSA,</text>
+<text x="209" y="586" font-size="9.3" text-anchor="middle" fill="#444">so a welded HOSA</text>
+<path d="M268 528H268" stroke="#333" stroke-width="2"/>
+<path d="M150 620H201.0M217.0 620H268M201.0 608V632M217.0 608V632" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="603" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHOSA</text>
+<text x="209" y="645" font-size="9.3" text-anchor="middle" fill="#444">relay, line 962</text>
+<path d="M268 620H268" stroke="#333" stroke-width="2"/>
+<path d="M150 528V620M268 528V620" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M268 528H1222" stroke="#333" stroke-width="2"/>
+<circle cx="1246" cy="528" r="22" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1246" y="532" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KHOSA</text>
+<text x="1342" y="524" font-size="11.5" text-anchor="start" fill="#222">Coupling was seen empty since the last</text>
+<text x="1342" y="538" font-size="11.5" text-anchor="start" fill="#222">move or power loss</text>
+<rect x="8" y="676" width="1591" height="180" fill="#f6f7f9"/>
+<text x="14" y="716" font-size="13" text-anchor="start" fill="#777" font-weight="bold">963</text>
+<text x="142" y="704" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">HCB</text>
+<path d="M50 712H146V712H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 712H201.0M217.0 712H268M201.0 700V724M217.0 700V724" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="695" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HOFB.1</text>
+<text x="209" y="737" font-size="9.3" text-anchor="middle" fill="#444">Coupling empty: the</text>
+<text x="209" y="748" font-size="9.3" text-anchor="middle" fill="#444">other throw of the</text>
+<text x="209" y="759" font-size="9.3" text-anchor="middle" fill="#444">same poles as HOSB</text>
+<path d="M268 712H268" stroke="#333" stroke-width="2"/>
+<path d="M150 804H201.0M217.0 804H268M201.0 792V816M217.0 792V816" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="787" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHOSB</text>
+<text x="209" y="829" font-size="9.3" text-anchor="middle" fill="#444">relay, line 963</text>
+<path d="M268 804H268" stroke="#333" stroke-width="2"/>
+<path d="M150 712V804M268 712V804" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M268 712H1222" stroke="#333" stroke-width="2"/>
+<circle cx="1246" cy="712" r="22" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1246" y="716" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KHOSB</text>
+<text x="1342" y="708" font-size="11.5" text-anchor="start" fill="#222">Coupling was seen empty since the last</text>
+<text x="1342" y="722" font-size="11.5" text-anchor="start" fill="#222">move or power loss</text>
+<rect x="8" y="860" width="1591" height="88" fill="#fff"/>
+<text x="14" y="900" font-size="13" text-anchor="start" fill="#777" font-weight="bold">964</text>
+<text x="142" y="888" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24B</text>
+<path d="M50 896H146V896H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 896H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="887.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="900" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="881" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 896H319.0M335.0 896H386M319.0 884V908M335.0 884V908" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="879" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FUN1</text>
+<text x="327" y="921" font-size="9.3" text-anchor="middle" fill="#444">Funnel under its</text>
+<text x="327" y="932" font-size="9.3" text-anchor="middle" fill="#444">first mark, float 1</text>
+<path d="M386 896H1222" stroke="#00695c" stroke-width="2"/>
+<circle cx="1246" cy="896" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1246" y="900" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KFU1</text>
+<text x="1342" y="892" font-size="11.5" text-anchor="start" fill="#222">Funnel free. A broken wire reads &#x27;full&#x27;</text>
+<rect x="8" y="952" width="1591" height="88" fill="#f6f7f9"/>
+<text x="14" y="992" font-size="13" text-anchor="start" fill="#777" font-weight="bold">965</text>
+<text x="142" y="980" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24B</text>
+<path d="M50 988H146V988H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 988H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="979.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="992" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="973" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 988H319.0M335.0 988H386M319.0 976V1000M335.0 976V1000" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="971" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">FUN2</text>
+<text x="327" y="1013" font-size="9.3" text-anchor="middle" fill="#444">Funnel under its</text>
+<text x="327" y="1024" font-size="9.3" text-anchor="middle" fill="#444">second mark, 10 mm</text>
+<text x="327" y="1035" font-size="9.3" text-anchor="middle" fill="#444">higher, float 2</text>
+<path d="M386 988H1222" stroke="#00695c" stroke-width="2"/>
+<circle cx="1246" cy="988" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1246" y="992" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KFU2</text>
+<text x="1342" y="984" font-size="11.5" text-anchor="start" fill="#222">Funnel free. A broken wire reads &#x27;full&#x27;</text>
+<rect x="8" y="1044" width="1591" height="88" fill="#fff"/>
+<text x="14" y="1084" font-size="13" text-anchor="start" fill="#777" font-weight="bold">989</text>
+<text x="142" y="1072" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">GPM</text>
+<path d="M50 1080H146V1080H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 1080H1222" stroke="#333" stroke-width="2"/>
+<circle cx="1246" cy="1080" r="22" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1246" y="1084" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KGP</text>
+<text x="1342" y="1076" font-size="11.5" text-anchor="start" fill="#222">Feed of the loop pumps is alive. Lost by</text>
+<text x="1342" y="1090" font-size="11.5" text-anchor="start" fill="#222">a refrigerant leak, a wet tape or a full</text>
+<text x="1342" y="1104" font-size="11.5" text-anchor="start" fill="#222">funnel: both ways let go and wait for a</text>
+<text x="1342" y="1118" font-size="11.5" text-anchor="start" fill="#222">new press</text>
+<rect x="8" y="1136" width="1591" height="180" fill="#f6f7f9"/>
+<text x="14" y="1176" font-size="13" text-anchor="start" fill="#777" font-weight="bold">966</text>
+<text x="142" y="1164" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24B</text>
+<path d="M50 1172H146V1172H150" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M150 1172H268" stroke="#00695c" stroke-width="2"/><rect x="189.0" y="1163.0" width="40" height="18" fill="#fff" stroke="#00695c" stroke-width="1.6"/>
+<text x="209" y="1176" font-size="10.5" text-anchor="middle" fill="#222">2 A</text>
+<text x="209" y="1157" font-size="9.5" text-anchor="middle" fill="#555">fuse</text>
+<path d="M268 1172H319.0M335.0 1172H386M319.0 1160V1184M335.0 1160V1184" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="327" y="1155" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">WOB</text>
+<text x="327" y="1197" font-size="9.3" text-anchor="middle" fill="#444">Button WATER OUT,</text>
+<text x="327" y="1208" font-size="9.3" text-anchor="middle" fill="#444">pressed</text>
+<path d="M386 1172H437.0M453.0 1172H504M437.0 1160V1184M453.0 1160V1184" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="445" y="1155" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">WOP</text>
+<text x="445" y="1197" font-size="9.3" text-anchor="middle" fill="#444">Two seconds from the</text>
+<text x="445" y="1208" font-size="9.3" text-anchor="middle" fill="#444">press: a pulse timer,</text>
+<text x="445" y="1219" font-size="9.3" text-anchor="middle" fill="#444">ready again only once</text>
+<text x="445" y="1230" font-size="9.3" text-anchor="middle" fill="#444">the button is open</text>
+<path d="M504 1172H555.0M571.0 1172H622M555.0 1160V1184M571.0 1160V1184" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M549.0 1185L577.0 1159" stroke="#00695c" stroke-width="2"/>
+<text x="563" y="1155" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOUTA</text>
+<text x="563" y="1197" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="563" y="1208" font-size="9.3" text-anchor="middle" fill="#444">line 967</text>
+<path d="M622 1172H673.0M689.0 1172H740M673.0 1160V1184M689.0 1160V1184" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M667.0 1185L695.0 1159" stroke="#00695c" stroke-width="2"/>
+<text x="681" y="1155" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOUTB</text>
+<text x="681" y="1197" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="681" y="1208" font-size="9.3" text-anchor="middle" fill="#444">line 968</text>
+<path d="M740 1172H740" stroke="#00695c" stroke-width="2"/>
+<path d="M504 1264H555.0M571.0 1264H622M555.0 1252V1276M571.0 1252V1276" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="563" y="1247" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOS</text>
+<text x="563" y="1289" font-size="9.3" text-anchor="middle" fill="#444">relay, line 966</text>
+<path d="M622 1264H740" stroke="#00695c" stroke-width="2"/>
+<path d="M504 1172V1264M740 1172V1264" stroke="#00695c" stroke-width="2" fill="none"/>
+<path d="M740 1172H1222" stroke="#00695c" stroke-width="2"/>
+<circle cx="1246" cy="1172" r="22" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1246" y="1176" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KOS</text>
+<path d="M1216 1172V1193H1314V1172" stroke="#00695c" stroke-width="1.5" fill="none"/>
+<rect x="1314" y="1157" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1357" y="1176" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">CLOCKA</text>
+<path d="M1216 1172V1193H1406V1172" stroke="#00695c" stroke-width="1.5" fill="none"/>
+<rect x="1406" y="1157" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
+<text x="1449" y="1176" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">CLOCKB</text>
+<text x="1427" y="1168" font-size="11.5" text-anchor="start" fill="#222">START of water out, two</text>
+<text x="1427" y="1182" font-size="11.5" text-anchor="start" fill="#222">seconds at most, only with</text>
+<text x="1427" y="1196" font-size="11.5" text-anchor="start" fill="#222">both way relays out; starts</text>
+<text x="1427" y="1210" font-size="11.5" text-anchor="start" fill="#222">the two clocks</text>
+<rect x="8" y="1320" width="1591" height="180" fill="#fff"/>
+<text x="14" y="1360" font-size="13" text-anchor="start" fill="#777" font-weight="bold">967</text>
+<text x="142" y="1348" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">HCA</text>
+<path d="M50 1356H146V1356H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 1356H201.0M217.0 1356H268M201.0 1344V1368M217.0 1344V1368" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="1339" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HOSA.1</text>
+<text x="209" y="1381" font-size="9.3" text-anchor="middle" fill="#444">Garden&#x27;s hose sits in</text>
+<text x="209" y="1392" font-size="9.3" text-anchor="middle" fill="#444">the coupling, contact</text>
+<text x="209" y="1403" font-size="9.3" text-anchor="middle" fill="#444">1: the closed throw</text>
+<text x="209" y="1414" font-size="9.3" text-anchor="middle" fill="#444">of a change-over (to</text>
+<path d="M268 1356H319.0M335.0 1356H386M319.0 1344V1368M335.0 1344V1368" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="1339" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHOSA</text>
+<text x="327" y="1381" font-size="9.3" text-anchor="middle" fill="#444">relay, line 962</text>
+<path d="M386 1356H437.0M453.0 1356H504M437.0 1344V1368M453.0 1344V1368" stroke="#333" stroke-width="2" fill="none"/>
+<text x="445" y="1339" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KGP</text>
+<text x="445" y="1381" font-size="9.3" text-anchor="middle" fill="#444">relay, line 989</text>
+<path d="M504 1356H555.0M571.0 1356H622M555.0 1344V1368M571.0 1344V1368" stroke="#333" stroke-width="2" fill="none"/>
+<text x="563" y="1339" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFU1</text>
+<text x="563" y="1381" font-size="9.3" text-anchor="middle" fill="#444">relay, line 964</text>
+<path d="M622 1356H673.0M689.0 1356H740M673.0 1344V1368M689.0 1344V1368" stroke="#333" stroke-width="2" fill="none"/>
+<text x="681" y="1339" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">PTAPE.1</text>
+<text x="681" y="1381" font-size="9.3" text-anchor="middle" fill="#444">Pan under the funnel</text>
+<text x="681" y="1392" font-size="9.3" text-anchor="middle" fill="#444">dry and its tape</text>
+<text x="681" y="1403" font-size="9.3" text-anchor="middle" fill="#444">whole: a tape unit of</text>
+<text x="681" y="1414" font-size="9.3" text-anchor="middle" fill="#444">its own, four</text>
+<path d="M740 1356H791.0M807.0 1356H858M791.0 1344V1368M807.0 1344V1368" stroke="#333" stroke-width="2" fill="none"/>
+<text x="799" y="1339" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">WOTA</text>
+<text x="799" y="1381" font-size="9.3" text-anchor="middle" fill="#444">Way 1&#x27;s own clock:</text>
+<text x="799" y="1392" font-size="9.3" text-anchor="middle" fill="#444">closed for 20 minutes</text>
+<text x="799" y="1403" font-size="9.3" text-anchor="middle" fill="#444">from KOS, then open</text>
+<text x="799" y="1414" font-size="9.3" text-anchor="middle" fill="#444">until KOS has gone</text>
+<path d="M858 1356H909.0M925.0 1356H976M909.0 1344V1368M925.0 1344V1368" stroke="#333" stroke-width="2" fill="none"/>
+<text x="917" y="1339" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LSN.1</text>
+<text x="917" y="1381" font-size="9.3" text-anchor="middle" fill="#444">Selector on any place</text>
+<text x="917" y="1392" font-size="9.3" text-anchor="middle" fill="#444">but 0. Open between</text>
+<text x="917" y="1403" font-size="9.3" text-anchor="middle" fill="#444">two places</text>
+<path d="M976 1356H1027.0M1043.0 1356H1094M1027.0 1344V1368M1043.0 1344V1368" stroke="#333" stroke-width="2" fill="none"/>
+<text x="1035" y="1339" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOS</text>
+<text x="1035" y="1381" font-size="9.3" text-anchor="middle" fill="#444">relay, line 966</text>
+<path d="M1094 1356H1212" stroke="#333" stroke-width="2"/>
+<path d="M976 1448H1027.0M1043.0 1448H1094M1027.0 1436V1460M1043.0 1436V1460" stroke="#333" stroke-width="2" fill="none"/>
+<text x="1035" y="1431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOUTA</text>
+<text x="1035" y="1473" font-size="9.3" text-anchor="middle" fill="#444">relay, line 967</text>
+<path d="M1094 1448H1145.0M1161.0 1448H1212M1145.0 1436V1460M1161.0 1436V1460" stroke="#333" stroke-width="2" fill="none"/>
+<text x="1153" y="1431" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOUTB</text>
+<text x="1153" y="1473" font-size="9.3" text-anchor="middle" fill="#444">relay, line 968</text>
+<path d="M1212 1448H1212" stroke="#333" stroke-width="2"/>
+<path d="M976 1356V1448M1212 1356V1448" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M1212 1356H1222" stroke="#333" stroke-width="2"/>
+<circle cx="1246" cy="1356" r="22" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1246" y="1360" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KOUTA</text>
+<text x="1342" y="1352" font-size="11.5" text-anchor="start" fill="#222">WATER OUT, way 1</text>
+<rect x="8" y="1504" width="1591" height="180" fill="#f6f7f9"/>
+<text x="14" y="1544" font-size="13" text-anchor="start" fill="#777" font-weight="bold">968</text>
+<text x="142" y="1532" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">HCB</text>
+<path d="M50 1540H146V1540H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 1540H201.0M217.0 1540H268M201.0 1528V1552M217.0 1528V1552" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="1523" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HOSB.1</text>
+<text x="209" y="1565" font-size="9.3" text-anchor="middle" fill="#444">The same, contact 2,</text>
+<text x="209" y="1576" font-size="9.3" text-anchor="middle" fill="#444">of another make and</text>
+<text x="209" y="1587" font-size="9.3" text-anchor="middle" fill="#444">with a tongue of its</text>
+<text x="209" y="1598" font-size="9.3" text-anchor="middle" fill="#444">own</text>
+<path d="M268 1540H319.0M335.0 1540H386M319.0 1528V1552M335.0 1528V1552" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="1523" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHOSB</text>
+<text x="327" y="1565" font-size="9.3" text-anchor="middle" fill="#444">relay, line 963</text>
+<path d="M386 1540H437.0M453.0 1540H504M437.0 1528V1552M453.0 1528V1552" stroke="#333" stroke-width="2" fill="none"/>
+<text x="445" y="1523" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KGP</text>
+<text x="445" y="1565" font-size="9.3" text-anchor="middle" fill="#444">relay, line 989</text>
+<path d="M504 1540H555.0M571.0 1540H622M555.0 1528V1552M571.0 1528V1552" stroke="#333" stroke-width="2" fill="none"/>
+<text x="563" y="1523" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFU2</text>
+<text x="563" y="1565" font-size="9.3" text-anchor="middle" fill="#444">relay, line 965</text>
+<path d="M622 1540H673.0M689.0 1540H740M673.0 1528V1552M689.0 1528V1552" stroke="#333" stroke-width="2" fill="none"/>
+<text x="681" y="1523" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">PTAPE.2</text>
+<text x="681" y="1565" font-size="9.3" text-anchor="middle" fill="#444">Pan under the funnel</text>
+<text x="681" y="1576" font-size="9.3" text-anchor="middle" fill="#444">dry and its tape</text>
+<text x="681" y="1587" font-size="9.3" text-anchor="middle" fill="#444">whole: a tape unit of</text>
+<text x="681" y="1598" font-size="9.3" text-anchor="middle" fill="#444">its own, four</text>
+<path d="M740 1540H791.0M807.0 1540H858M791.0 1528V1552M807.0 1528V1552" stroke="#333" stroke-width="2" fill="none"/>
+<text x="799" y="1523" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">WOTB</text>
+<text x="799" y="1565" font-size="9.3" text-anchor="middle" fill="#444">Way 2&#x27;s own clock,</text>
+<text x="799" y="1576" font-size="9.3" text-anchor="middle" fill="#444">the same</text>
+<path d="M858 1540H909.0M925.0 1540H976M909.0 1528V1552M925.0 1528V1552" stroke="#333" stroke-width="2" fill="none"/>
+<text x="917" y="1523" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LSN.2</text>
+<text x="917" y="1565" font-size="9.3" text-anchor="middle" fill="#444">Selector on any place</text>
+<text x="917" y="1576" font-size="9.3" text-anchor="middle" fill="#444">but 0. Open between</text>
+<text x="917" y="1587" font-size="9.3" text-anchor="middle" fill="#444">two places</text>
+<path d="M976 1540H1027.0M1043.0 1540H1094M1027.0 1528V1552M1043.0 1528V1552" stroke="#333" stroke-width="2" fill="none"/>
+<text x="1035" y="1523" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOS</text>
+<text x="1035" y="1565" font-size="9.3" text-anchor="middle" fill="#444">relay, line 966</text>
+<path d="M1094 1540H1212" stroke="#333" stroke-width="2"/>
+<path d="M976 1632H1027.0M1043.0 1632H1094M1027.0 1620V1644M1043.0 1620V1644" stroke="#333" stroke-width="2" fill="none"/>
+<text x="1035" y="1615" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOUTA</text>
+<text x="1035" y="1657" font-size="9.3" text-anchor="middle" fill="#444">relay, line 967</text>
+<path d="M1094 1632H1145.0M1161.0 1632H1212M1145.0 1620V1644M1161.0 1620V1644" stroke="#333" stroke-width="2" fill="none"/>
+<text x="1153" y="1615" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOUTB</text>
+<text x="1153" y="1657" font-size="9.3" text-anchor="middle" fill="#444">relay, line 968</text>
+<path d="M1212 1632H1212" stroke="#333" stroke-width="2"/>
+<path d="M976 1540V1632M1212 1540V1632" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M1212 1540H1222" stroke="#333" stroke-width="2"/>
+<circle cx="1246" cy="1540" r="22" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1246" y="1544" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KOUTB</text>
+<text x="1342" y="1536" font-size="11.5" text-anchor="start" fill="#222">WATER OUT, way 2</text>
+<rect x="8" y="1688" width="1591" height="88" fill="#fff"/>
+<text x="14" y="1728" font-size="13" text-anchor="start" fill="#777" font-weight="bold">969</text>
+<text x="142" y="1716" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">GPM</text>
+<path d="M50 1724H146V1724H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 1724H201.0M217.0 1724H268M201.0 1712V1736M217.0 1712V1736" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="1707" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOUTA</text>
+<text x="209" y="1749" font-size="9.3" text-anchor="middle" fill="#444">relay, line 967</text>
+<path d="M268 1724H319.0M335.0 1724H386M319.0 1712V1736M335.0 1712V1736" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="1707" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOUTB</text>
+<text x="327" y="1749" font-size="9.3" text-anchor="middle" fill="#444">relay, line 968</text>
+<path d="M386 1724H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="1709" width="86" height="30" rx="14" fill="#eef3fb" stroke="#333" stroke-width="2"/>
+<text x="1265" y="1728" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">WOUT</text>
+<text x="1342" y="1720" font-size="11.5" text-anchor="start" fill="#222">Feed of everything that sends water</text>
+<text x="1342" y="1734" font-size="11.5" text-anchor="start" fill="#222">outdoors</text>
+<rect x="8" y="1780" width="1591" height="88" fill="#f6f7f9"/>
+<text x="14" y="1820" font-size="13" text-anchor="start" fill="#777" font-weight="bold">970</text>
+<text x="142" y="1808" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">WOUT</text>
+<path d="M50 1816H146V1816H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 1816H201.0M217.0 1816H268M201.0 1804V1828M217.0 1804V1828" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="1799" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LPH</text>
+<text x="209" y="1841" font-size="9.3" text-anchor="middle" fill="#444">Garden controller:</text>
+<text x="209" y="1852" font-size="9.3" text-anchor="middle" fill="#444">loop water at pH 5 or</text>
+<text x="209" y="1863" font-size="9.3" text-anchor="middle" fill="#444">more and no acid</text>
+<text x="209" y="1874" font-size="9.3" text-anchor="middle" fill="#444">alarm. Open while it</text>
+<path d="M268 1816H319.0M335.0 1816H386M319.0 1804V1828M335.0 1804V1828" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="1799" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LSL1</text>
+<text x="327" y="1841" font-size="9.3" text-anchor="middle" fill="#444">Selector on LEAVES</text>
+<path d="M386 1816H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="1801" width="86" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1265" y="1820" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XVLEAF</text>
+<path d="M1216 1816V1837H1314V1816" stroke="#333" stroke-width="1.5" fill="none"/>
+<rect x="1314" y="1801" width="86" height="30" rx="14" fill="#eef3fb" stroke="#333" stroke-width="2"/>
+<text x="1357" y="1820" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">VT1</text>
+<text x="1427" y="1812" font-size="11.5" text-anchor="start" fill="#222">Valve of the leaves&#x27; loop</text>
+<text x="1427" y="1826" font-size="11.5" text-anchor="start" fill="#222">turns outward, back by its</text>
+<text x="1427" y="1840" font-size="11.5" text-anchor="start" fill="#222">spring</text>
+<rect x="8" y="1872" width="1591" height="88" fill="#fff"/>
+<text x="14" y="1912" font-size="13" text-anchor="start" fill="#777" font-weight="bold">971</text>
+<text x="142" y="1900" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">VT1</text>
+<path d="M50 1908H146V1908H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 1908H201.0M217.0 1908H268M201.0 1896V1920M217.0 1896V1920" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="1891" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">VLW1</text>
+<text x="209" y="1933" font-size="9.3" text-anchor="middle" fill="#444">Valve of the leaves&#x27;</text>
+<text x="209" y="1944" font-size="9.3" text-anchor="middle" fill="#444">loop stands fully</text>
+<text x="209" y="1955" font-size="9.3" text-anchor="middle" fill="#444">outward</text>
+<path d="M268 1908H319.0M335.0 1908H386M319.0 1896V1920M335.0 1896V1920" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="1891" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LLO.1</text>
+<text x="327" y="1933" font-size="9.3" text-anchor="middle" fill="#444">The loop still holds</text>
+<text x="327" y="1944" font-size="9.3" text-anchor="middle" fill="#444">water over its pump,</text>
+<text x="327" y="1955" font-size="9.3" text-anchor="middle" fill="#444">one contact a loop</text>
+<path d="M386 1908H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="1893" width="86" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1265" y="1912" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">LOOPLEAF</text>
+<path d="M1216 1908V1929H1314V1908" stroke="#333" stroke-width="1.5" fill="none"/>
+<rect x="1314" y="1893" width="115.19999999999999" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1372" y="1912" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_LEAF_RUNS</text>
+<text x="1427" y="1904" font-size="11.5" text-anchor="start" fill="#222">Its pump outward: from the</text>
+<text x="1427" y="1918" font-size="11.5" text-anchor="start" fill="#222">valve&#x27;s own terminal, so</text>
+<text x="1427" y="1932" font-size="11.5" text-anchor="start" fill="#222">only for the chosen loop,</text>
+<text x="1427" y="1946" font-size="11.5" text-anchor="start" fill="#222">only fully over, only with</text>
+<text x="1427" y="1960" font-size="11.5" text-anchor="start" fill="#222">water left</text>
+<rect x="8" y="1964" width="1591" height="88" fill="#f6f7f9"/>
+<text x="14" y="2004" font-size="13" text-anchor="start" fill="#777" font-weight="bold">972</text>
+<text x="142" y="1992" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">GPM</text>
+<path d="M50 2000H146V2000H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 2000H201.0M217.0 2000H268M201.0 1988V2012M217.0 1988V2012" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="1983" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">VLP1.1</text>
+<text x="209" y="2025" font-size="9.3" text-anchor="middle" fill="#444">Valve of the leaves&#x27;</text>
+<text x="209" y="2036" font-size="9.3" text-anchor="middle" fill="#444">loop stands fully at</text>
+<text x="209" y="2047" font-size="9.3" text-anchor="middle" fill="#444">the plants&#x27; side</text>
+<path d="M268 2000H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="1985" width="86" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1265" y="2004" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">LOOPLEAF</text>
+<path d="M1216 2000V2021H1314V2000" stroke="#333" stroke-width="1.5" fill="none"/>
+<rect x="1314" y="1985" width="115.19999999999999" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1372" y="2004" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_LEAF_RUNS</text>
+<text x="1427" y="1996" font-size="11.5" text-anchor="start" fill="#222">Pump of the leaves&#x27; loop,</text>
+<text x="1427" y="2010" font-size="11.5" text-anchor="start" fill="#222">every day: only with its</text>
+<text x="1427" y="2024" font-size="11.5" text-anchor="start" fill="#222">valve at the plants&#x27; side.</text>
+<text x="1427" y="2038" font-size="11.5" text-anchor="start" fill="#222">The input to the program</text>
+<text x="1427" y="2052" font-size="11.5" text-anchor="start" fill="#222">hangs across the pump&#x27;s own</text>
+<text x="1427" y="2066" font-size="11.5" text-anchor="start" fill="#222">terminals. Dark: plants</text>
+<text x="1427" y="2080" font-size="11.5" text-anchor="start" fill="#222">without water, call within</text>
+<text x="1427" y="2094" font-size="11.5" text-anchor="start" fill="#222">15 minutes</text>
+<rect x="8" y="2056" width="1591" height="88" fill="#fff"/>
+<text x="14" y="2096" font-size="13" text-anchor="start" fill="#777" font-weight="bold">973</text>
+<text x="142" y="2084" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">WOUT</text>
+<path d="M50 2092H146V2092H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 2092H201.0M217.0 2092H268M201.0 2080V2104M217.0 2080V2104" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="2075" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LPH</text>
+<text x="209" y="2117" font-size="9.3" text-anchor="middle" fill="#444">Garden controller:</text>
+<text x="209" y="2128" font-size="9.3" text-anchor="middle" fill="#444">loop water at pH 5 or</text>
+<text x="209" y="2139" font-size="9.3" text-anchor="middle" fill="#444">more and no acid</text>
+<text x="209" y="2150" font-size="9.3" text-anchor="middle" fill="#444">alarm. Open while it</text>
+<path d="M268 2092H319.0M335.0 2092H386M319.0 2080V2104M335.0 2080V2104" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="2075" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LSL2</text>
+<text x="327" y="2117" font-size="9.3" text-anchor="middle" fill="#444">Selector on SUN WALL,</text>
+<text x="327" y="2128" font-size="9.3" text-anchor="middle" fill="#444">or on SUN WALL AND</text>
+<text x="327" y="2139" font-size="9.3" text-anchor="middle" fill="#444">ROOTS</text>
+<path d="M386 2092H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="2077" width="86" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1265" y="2096" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XVWALL</text>
+<path d="M1216 2092V2113H1314V2092" stroke="#333" stroke-width="1.5" fill="none"/>
+<rect x="1314" y="2077" width="86" height="30" rx="14" fill="#eef3fb" stroke="#333" stroke-width="2"/>
+<text x="1357" y="2096" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">VT2</text>
+<text x="1427" y="2088" font-size="11.5" text-anchor="start" fill="#222">Valve of the sun wall&#x27;s</text>
+<text x="1427" y="2102" font-size="11.5" text-anchor="start" fill="#222">loop turns outward, back by</text>
+<text x="1427" y="2116" font-size="11.5" text-anchor="start" fill="#222">its spring</text>
+<rect x="8" y="2148" width="1591" height="88" fill="#f6f7f9"/>
+<text x="14" y="2188" font-size="13" text-anchor="start" fill="#777" font-weight="bold">974</text>
+<text x="142" y="2176" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">VT2</text>
+<path d="M50 2184H146V2184H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 2184H201.0M217.0 2184H268M201.0 2172V2196M217.0 2172V2196" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="2167" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">VLW2</text>
+<text x="209" y="2209" font-size="9.3" text-anchor="middle" fill="#444">Valve of the sun</text>
+<text x="209" y="2220" font-size="9.3" text-anchor="middle" fill="#444">wall&#x27;s loop stands</text>
+<text x="209" y="2231" font-size="9.3" text-anchor="middle" fill="#444">fully outward</text>
+<path d="M268 2184H319.0M335.0 2184H386M319.0 2172V2196M335.0 2172V2196" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="2167" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LLO.2</text>
+<text x="327" y="2209" font-size="9.3" text-anchor="middle" fill="#444">The loop still holds</text>
+<text x="327" y="2220" font-size="9.3" text-anchor="middle" fill="#444">water over its pump,</text>
+<text x="327" y="2231" font-size="9.3" text-anchor="middle" fill="#444">one contact a loop</text>
+<path d="M386 2184H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="2169" width="86" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1265" y="2188" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">LOOPWALL</text>
+<path d="M1216 2184V2205H1314V2184" stroke="#333" stroke-width="1.5" fill="none"/>
+<rect x="1314" y="2169" width="115.19999999999999" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1372" y="2188" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_WALL_RUNS</text>
+<text x="1427" y="2180" font-size="11.5" text-anchor="start" fill="#222">Its pump outward: from the</text>
+<text x="1427" y="2194" font-size="11.5" text-anchor="start" fill="#222">valve&#x27;s own terminal, so</text>
+<text x="1427" y="2208" font-size="11.5" text-anchor="start" fill="#222">only for the chosen loop,</text>
+<text x="1427" y="2222" font-size="11.5" text-anchor="start" fill="#222">only fully over, only with</text>
+<text x="1427" y="2236" font-size="11.5" text-anchor="start" fill="#222">water left</text>
+<rect x="8" y="2240" width="1591" height="88" fill="#fff"/>
+<text x="14" y="2280" font-size="13" text-anchor="start" fill="#777" font-weight="bold">975</text>
+<text x="142" y="2268" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">GPM</text>
+<path d="M50 2276H146V2276H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 2276H201.0M217.0 2276H268M201.0 2264V2288M217.0 2264V2288" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="2259" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">VLP2.1</text>
+<text x="209" y="2301" font-size="9.3" text-anchor="middle" fill="#444">Valve of the sun</text>
+<text x="209" y="2312" font-size="9.3" text-anchor="middle" fill="#444">wall&#x27;s loop stands</text>
+<text x="209" y="2323" font-size="9.3" text-anchor="middle" fill="#444">fully at the plants&#x27;</text>
+<text x="209" y="2334" font-size="9.3" text-anchor="middle" fill="#444">side</text>
+<path d="M268 2276H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="2261" width="86" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1265" y="2280" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">LOOPWALL</text>
+<path d="M1216 2276V2297H1314V2276" stroke="#333" stroke-width="1.5" fill="none"/>
+<rect x="1314" y="2261" width="115.19999999999999" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1372" y="2280" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_WALL_RUNS</text>
+<text x="1427" y="2272" font-size="11.5" text-anchor="start" fill="#222">Pump of the sun wall&#x27;s</text>
+<text x="1427" y="2286" font-size="11.5" text-anchor="start" fill="#222">loop, every day: only with</text>
+<text x="1427" y="2300" font-size="11.5" text-anchor="start" fill="#222">its valve at the plants&#x27;</text>
+<text x="1427" y="2314" font-size="11.5" text-anchor="start" fill="#222">side. The input to the</text>
+<text x="1427" y="2328" font-size="11.5" text-anchor="start" fill="#222">program hangs across the</text>
+<text x="1427" y="2342" font-size="11.5" text-anchor="start" fill="#222">pump&#x27;s own terminals. Dark:</text>
+<text x="1427" y="2356" font-size="11.5" text-anchor="start" fill="#222">plants without water, call</text>
+<text x="1427" y="2370" font-size="11.5" text-anchor="start" fill="#222">within 15 minutes</text>
+<rect x="8" y="2332" width="1591" height="88" fill="#f6f7f9"/>
+<text x="14" y="2372" font-size="13" text-anchor="start" fill="#777" font-weight="bold">976</text>
+<text x="142" y="2360" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">WOUT</text>
+<path d="M50 2368H146V2368H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 2368H201.0M217.0 2368H268M201.0 2356V2380M217.0 2356V2380" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="2351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LPH</text>
+<text x="209" y="2393" font-size="9.3" text-anchor="middle" fill="#444">Garden controller:</text>
+<text x="209" y="2404" font-size="9.3" text-anchor="middle" fill="#444">loop water at pH 5 or</text>
+<text x="209" y="2415" font-size="9.3" text-anchor="middle" fill="#444">more and no acid</text>
+<text x="209" y="2426" font-size="9.3" text-anchor="middle" fill="#444">alarm. Open while it</text>
+<path d="M268 2368H319.0M335.0 2368H386M319.0 2356V2380M335.0 2356V2380" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="2351" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LSL3</text>
+<text x="327" y="2393" font-size="9.3" text-anchor="middle" fill="#444">Selector on ROOTS, or</text>
+<text x="327" y="2404" font-size="9.3" text-anchor="middle" fill="#444">on SUN WALL AND ROOTS</text>
+<path d="M386 2368H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="2353" width="86" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1265" y="2372" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XVROOT</text>
+<path d="M1216 2368V2389H1314V2368" stroke="#333" stroke-width="1.5" fill="none"/>
+<rect x="1314" y="2353" width="86" height="30" rx="14" fill="#eef3fb" stroke="#333" stroke-width="2"/>
+<text x="1357" y="2372" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">VT3</text>
+<text x="1427" y="2364" font-size="11.5" text-anchor="start" fill="#222">Valve of the roots&#x27; loop</text>
+<text x="1427" y="2378" font-size="11.5" text-anchor="start" fill="#222">turns outward, back by its</text>
+<text x="1427" y="2392" font-size="11.5" text-anchor="start" fill="#222">spring</text>
+<rect x="8" y="2424" width="1591" height="88" fill="#fff"/>
+<text x="14" y="2464" font-size="13" text-anchor="start" fill="#777" font-weight="bold">977</text>
+<text x="142" y="2452" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">VT3</text>
+<path d="M50 2460H146V2460H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 2460H201.0M217.0 2460H268M201.0 2448V2472M217.0 2448V2472" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="2443" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">VLW3</text>
+<text x="209" y="2485" font-size="9.3" text-anchor="middle" fill="#444">Valve of the roots&#x27;</text>
+<text x="209" y="2496" font-size="9.3" text-anchor="middle" fill="#444">loop stands fully</text>
+<text x="209" y="2507" font-size="9.3" text-anchor="middle" fill="#444">outward</text>
+<path d="M268 2460H319.0M335.0 2460H386M319.0 2448V2472M335.0 2448V2472" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="2443" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LLO.3</text>
+<text x="327" y="2485" font-size="9.3" text-anchor="middle" fill="#444">The loop still holds</text>
+<text x="327" y="2496" font-size="9.3" text-anchor="middle" fill="#444">water over its pump,</text>
+<text x="327" y="2507" font-size="9.3" text-anchor="middle" fill="#444">one contact a loop</text>
+<path d="M386 2460H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="2445" width="86" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1265" y="2464" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">LOOPROOT</text>
+<path d="M1216 2460V2481H1314V2460" stroke="#333" stroke-width="1.5" fill="none"/>
+<rect x="1314" y="2445" width="115.19999999999999" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1372" y="2464" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_ROOT_RUNS</text>
+<text x="1427" y="2456" font-size="11.5" text-anchor="start" fill="#222">Its pump outward: from the</text>
+<text x="1427" y="2470" font-size="11.5" text-anchor="start" fill="#222">valve&#x27;s own terminal, so</text>
+<text x="1427" y="2484" font-size="11.5" text-anchor="start" fill="#222">only for the chosen loop,</text>
+<text x="1427" y="2498" font-size="11.5" text-anchor="start" fill="#222">only fully over, only with</text>
+<text x="1427" y="2512" font-size="11.5" text-anchor="start" fill="#222">water left</text>
+<rect x="8" y="2516" width="1591" height="88" fill="#f6f7f9"/>
+<text x="14" y="2556" font-size="13" text-anchor="start" fill="#777" font-weight="bold">978</text>
+<text x="142" y="2544" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">GPM</text>
+<path d="M50 2552H146V2552H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 2552H201.0M217.0 2552H268M201.0 2540V2564M217.0 2540V2564" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="2535" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">VLP3.1</text>
+<text x="209" y="2577" font-size="9.3" text-anchor="middle" fill="#444">Valve of the roots&#x27;</text>
+<text x="209" y="2588" font-size="9.3" text-anchor="middle" fill="#444">loop stands fully at</text>
+<text x="209" y="2599" font-size="9.3" text-anchor="middle" fill="#444">the plants&#x27; side</text>
+<path d="M268 2552H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="2537" width="86" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1265" y="2556" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">LOOPROOT</text>
+<path d="M1216 2552V2573H1314V2552" stroke="#333" stroke-width="1.5" fill="none"/>
+<rect x="1314" y="2537" width="115.19999999999999" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1372" y="2556" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_ROOT_RUNS</text>
+<text x="1427" y="2548" font-size="11.5" text-anchor="start" fill="#222">Pump of the roots&#x27; loop,</text>
+<text x="1427" y="2562" font-size="11.5" text-anchor="start" fill="#222">every day: only with its</text>
+<text x="1427" y="2576" font-size="11.5" text-anchor="start" fill="#222">valve at the plants&#x27; side.</text>
+<text x="1427" y="2590" font-size="11.5" text-anchor="start" fill="#222">The input to the program</text>
+<text x="1427" y="2604" font-size="11.5" text-anchor="start" fill="#222">hangs across the pump&#x27;s own</text>
+<text x="1427" y="2618" font-size="11.5" text-anchor="start" fill="#222">terminals. Dark: plants</text>
+<text x="1427" y="2632" font-size="11.5" text-anchor="start" fill="#222">without water, call within</text>
+<text x="1427" y="2646" font-size="11.5" text-anchor="start" fill="#222">15 minutes</text>
+<rect x="8" y="2608" width="1591" height="88" fill="#fff"/>
+<text x="14" y="2648" font-size="13" text-anchor="start" fill="#777" font-weight="bold">979</text>
+<text x="142" y="2636" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">WOUT</text>
+<path d="M50 2644H146V2644H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 2644H201.0M217.0 2644H268M201.0 2632V2656M217.0 2632V2656" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="2627" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LSL4</text>
+<text x="209" y="2669" font-size="9.3" text-anchor="middle" fill="#444">Selector on CAN</text>
+<path d="M268 2644H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="2629" width="86" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1265" y="2648" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XVCAN</text>
+<path d="M1216 2644V2665H1314V2644" stroke="#333" stroke-width="1.5" fill="none"/>
+<rect x="1314" y="2629" width="86" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1357" y="2648" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">PORTLAMP</text>
+<text x="1427" y="2640" font-size="11.5" text-anchor="start" fill="#222">Valve in the hand pump&#x27;s</text>
+<text x="1427" y="2654" font-size="11.5" text-anchor="start" fill="#222">line, shut without power,</text>
+<text x="1427" y="2668" font-size="11.5" text-anchor="start" fill="#222">and the lamp at the port:</text>
+<text x="1427" y="2682" font-size="11.5" text-anchor="start" fill="#222">burns while the hand pump</text>
+<text x="1427" y="2696" font-size="11.5" text-anchor="start" fill="#222">may work</text>
+<rect x="8" y="2700" width="1591" height="88" fill="#f6f7f9"/>
+<text x="14" y="2740" font-size="13" text-anchor="start" fill="#777" font-weight="bold">980</text>
+<text x="142" y="2728" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">SIG</text>
+<path d="M50 2736H146V2736H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 2736H201.0M217.0 2736H268M201.0 2724V2748M217.0 2724V2748" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M195.0 2749L223.0 2723" stroke="#333" stroke-width="2"/>
+<text x="209" y="2719" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOUTA</text>
+<text x="209" y="2761" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="209" y="2772" font-size="9.3" text-anchor="middle" fill="#444">line 967</text>
+<path d="M268 2736H319.0M335.0 2736H386M319.0 2724V2748M335.0 2724V2748" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M313.0 2749L341.0 2723" stroke="#333" stroke-width="2"/>
+<text x="327" y="2719" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOUTB</text>
+<text x="327" y="2761" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="327" y="2772" font-size="9.3" text-anchor="middle" fill="#444">line 968</text>
+<path d="M386 2736H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="2721" width="106.6" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1275" y="2740" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_WAY_SHUT</text>
+<text x="1342" y="2732" font-size="11.5" text-anchor="start" fill="#222">To garden and dosing controller: no water</text>
+<text x="1342" y="2746" font-size="11.5" text-anchor="start" fill="#222">goes out. Open, also by a cut wire: the</text>
+<text x="1342" y="2760" font-size="11.5" text-anchor="start" fill="#222">level unit orders no water for the loops,</text>
+<text x="1342" y="2774" font-size="11.5" text-anchor="start" fill="#222">or new plant food runs out with the old.</text>
+<text x="1342" y="2788" font-size="11.5" text-anchor="start" fill="#222">Open for over 21 minutes: call</text>
+<rect x="8" y="2792" width="1591" height="88" fill="#fff"/>
+<text x="14" y="2832" font-size="13" text-anchor="start" fill="#777" font-weight="bold">981</text>
+<text x="142" y="2820" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">SIG</text>
+<path d="M50 2828H146V2828H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 2828H201.0M217.0 2828H268M201.0 2816V2840M217.0 2816V2840" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="2811" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HOSA.2</text>
+<text x="209" y="2853" font-size="9.3" text-anchor="middle" fill="#444">Garden&#x27;s hose sits in</text>
+<text x="209" y="2864" font-size="9.3" text-anchor="middle" fill="#444">the coupling, contact</text>
+<text x="209" y="2875" font-size="9.3" text-anchor="middle" fill="#444">1: the closed throw</text>
+<text x="209" y="2886" font-size="9.3" text-anchor="middle" fill="#444">of a change-over (to</text>
+<path d="M268 2828H319.0M335.0 2828H386M319.0 2816V2840M335.0 2816V2840" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="2811" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HOSB.2</text>
+<text x="327" y="2853" font-size="9.3" text-anchor="middle" fill="#444">The same, contact 2,</text>
+<text x="327" y="2864" font-size="9.3" text-anchor="middle" fill="#444">of another make and</text>
+<text x="327" y="2875" font-size="9.3" text-anchor="middle" fill="#444">with a tongue of its</text>
+<text x="327" y="2886" font-size="9.3" text-anchor="middle" fill="#444">own</text>
+<path d="M386 2828H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="2813" width="158.2" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1301" y="2832" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_GARDEN_HOSE_ON</text>
+<text x="1342" y="2824" font-size="11.5" text-anchor="start" fill="#222">To the program: hose seated</text>
+<rect x="8" y="2884" width="1591" height="88" fill="#f6f7f9"/>
+<text x="14" y="2924" font-size="13" text-anchor="start" fill="#777" font-weight="bold">982</text>
+<text x="142" y="2912" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">SIG</text>
+<path d="M50 2920H146V2920H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 2920H201.0M217.0 2920H268M201.0 2908V2932M217.0 2908V2932" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="2903" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HOFA.2</text>
+<text x="209" y="2945" font-size="9.3" text-anchor="middle" fill="#444">Coupling empty: the</text>
+<text x="209" y="2956" font-size="9.3" text-anchor="middle" fill="#444">other throw of the</text>
+<text x="209" y="2967" font-size="9.3" text-anchor="middle" fill="#444">same poles as HOSA,</text>
+<text x="209" y="2978" font-size="9.3" text-anchor="middle" fill="#444">so a welded HOSA</text>
+<path d="M268 2920H319.0M335.0 2920H386M319.0 2908V2932M335.0 2908V2932" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="2903" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">HOFB.2</text>
+<text x="327" y="2945" font-size="9.3" text-anchor="middle" fill="#444">Coupling empty: the</text>
+<text x="327" y="2956" font-size="9.3" text-anchor="middle" fill="#444">other throw of the</text>
+<text x="327" y="2967" font-size="9.3" text-anchor="middle" fill="#444">same poles as HOSB</text>
+<path d="M386 2920H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="2905" width="166.79999999999998" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1305" y="2924" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_GARDEN_HOSE_OFF</text>
+<text x="1342" y="2916" font-size="11.5" text-anchor="start" fill="#222">To the travel controller: hose off, house</text>
+<text x="1342" y="2930" font-size="11.5" text-anchor="start" fill="#222">end free. Both this and 981 open: one</text>
+<text x="1342" y="2944" font-size="11.5" text-anchor="start" fill="#222">contact hangs, call</text>
+<rect x="8" y="2976" width="1591" height="88" fill="#fff"/>
+<text x="14" y="3016" font-size="13" text-anchor="start" fill="#777" font-weight="bold">983</text>
+<text x="142" y="3004" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">SIG</text>
+<path d="M50 3012H146V3012H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 3012H201.0M217.0 3012H268M201.0 3000V3024M217.0 3000V3024" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M195.0 3025L223.0 2999" stroke="#333" stroke-width="2"/>
+<text x="209" y="2995" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHOSA</text>
+<text x="209" y="3037" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="209" y="3048" font-size="9.3" text-anchor="middle" fill="#444">line 962</text>
+<path d="M268 3012H319.0M335.0 3012H386M319.0 3000V3024M335.0 3000V3024" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M313.0 3025L341.0 2999" stroke="#333" stroke-width="2"/>
+<text x="327" y="2995" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KHOSB</text>
+<text x="327" y="3037" font-size="9.3" text-anchor="middle" fill="#444">open while on: relay,</text>
+<text x="327" y="3048" font-size="9.3" text-anchor="middle" fill="#444">line 963</text>
+<path d="M386 3012H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="2997" width="158.2" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1301" y="3016" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_HOSE_PROOF_OUT</text>
+<text x="1342" y="3008" font-size="11.5" text-anchor="start" fill="#222">To the program: both proof relays out, as</text>
+<text x="1342" y="3022" font-size="11.5" text-anchor="start" fill="#222">they must be on the road. Open there: one</text>
+<text x="1342" y="3036" font-size="11.5" text-anchor="start" fill="#222">sticks, call</text>
+<rect x="8" y="3068" width="1591" height="88" fill="#f6f7f9"/>
+<text x="14" y="3108" font-size="13" text-anchor="start" fill="#777" font-weight="bold">984</text>
+<text x="142" y="3096" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">SIG</text>
+<path d="M50 3104H146V3104H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 3104H201.0M217.0 3104H268M201.0 3092V3116M217.0 3092V3116" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="3087" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">VLP1.2</text>
+<text x="209" y="3129" font-size="9.3" text-anchor="middle" fill="#444">Valve of the leaves&#x27;</text>
+<text x="209" y="3140" font-size="9.3" text-anchor="middle" fill="#444">loop stands fully at</text>
+<text x="209" y="3151" font-size="9.3" text-anchor="middle" fill="#444">the plants&#x27; side</text>
+<path d="M268 3104H319.0M335.0 3104H386M319.0 3092V3116M335.0 3092V3116" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="3087" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">VLP2.2</text>
+<text x="327" y="3129" font-size="9.3" text-anchor="middle" fill="#444">Valve of the sun</text>
+<text x="327" y="3140" font-size="9.3" text-anchor="middle" fill="#444">wall&#x27;s loop stands</text>
+<text x="327" y="3151" font-size="9.3" text-anchor="middle" fill="#444">fully at the plants&#x27;</text>
+<text x="327" y="3162" font-size="9.3" text-anchor="middle" fill="#444">side</text>
+<path d="M386 3104H437.0M453.0 3104H504M437.0 3092V3116M453.0 3092V3116" stroke="#333" stroke-width="2" fill="none"/>
+<text x="445" y="3087" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">VLP3.2</text>
+<text x="445" y="3129" font-size="9.3" text-anchor="middle" fill="#444">Valve of the roots&#x27;</text>
+<text x="445" y="3140" font-size="9.3" text-anchor="middle" fill="#444">loop stands fully at</text>
+<text x="445" y="3151" font-size="9.3" text-anchor="middle" fill="#444">the plants&#x27; side</text>
+<path d="M504 3104H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="3089" width="132.39999999999998" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1288" y="3108" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_LOOP_VALVES</text>
+<text x="1342" y="3100" font-size="11.5" text-anchor="start" fill="#222">To the program: all three valves at the</text>
+<text x="1342" y="3114" font-size="11.5" text-anchor="start" fill="#222">plants&#x27; side. Tells a hung valve from a</text>
+<text x="1342" y="3128" font-size="11.5" text-anchor="start" fill="#222">dead pump wire</text>
+<rect x="8" y="3160" width="1591" height="88" fill="#fff"/>
+<text x="14" y="3200" font-size="13" text-anchor="start" fill="#777" font-weight="bold">985</text>
+<text x="142" y="3188" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">SIG</text>
+<path d="M50 3196H146V3196H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 3196H201.0M217.0 3196H268M201.0 3184V3208M217.0 3184V3208" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="3179" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">PTAPE.4</text>
+<text x="209" y="3221" font-size="9.3" text-anchor="middle" fill="#444">Pan under the funnel</text>
+<text x="209" y="3232" font-size="9.3" text-anchor="middle" fill="#444">dry and its tape</text>
+<text x="209" y="3243" font-size="9.3" text-anchor="middle" fill="#444">whole: a tape unit of</text>
+<text x="209" y="3254" font-size="9.3" text-anchor="middle" fill="#444">its own, four</text>
+<path d="M268 3196H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="3181" width="98.0" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1271" y="3200" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_PAN_DRY</text>
+<text x="1342" y="3192" font-size="11.5" text-anchor="start" fill="#222">To the program: pan dry. Open: ALL THREE</text>
+<text x="1342" y="3206" font-size="11.5" text-anchor="start" fill="#222">loops stand, call at once</text>
+<rect x="8" y="3252" width="1591" height="88" fill="#f6f7f9"/>
+<text x="14" y="3292" font-size="13" text-anchor="start" fill="#777" font-weight="bold">986</text>
+<text x="142" y="3280" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">SIG</text>
+<path d="M50 3288H146V3288H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 3288H201.0M217.0 3288H268M201.0 3276V3300M217.0 3276V3300" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="3271" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFU1</text>
+<text x="209" y="3313" font-size="9.3" text-anchor="middle" fill="#444">relay, line 964</text>
+<path d="M268 3288H319.0M335.0 3288H386M319.0 3276V3300M335.0 3276V3300" stroke="#333" stroke-width="2" fill="none"/>
+<text x="327" y="3271" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KFU2</text>
+<text x="327" y="3313" font-size="9.3" text-anchor="middle" fill="#444">relay, line 965</text>
+<path d="M386 3288H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="3273" width="132.39999999999998" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1288" y="3292" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_FUNNEL_FREE</text>
+<text x="1342" y="3284" font-size="11.5" text-anchor="start" fill="#222">To the program: funnel free. Open: ALL</text>
+<text x="1342" y="3298" font-size="11.5" text-anchor="start" fill="#222">THREE loops stand, call at once</text>
+<rect x="8" y="3344" width="1591" height="88" fill="#fff"/>
+<text x="14" y="3384" font-size="13" text-anchor="start" fill="#777" font-weight="bold">987</text>
+<text x="142" y="3372" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">SIG</text>
+<path d="M50 3380H146V3380H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 3380H201.0M217.0 3380H268M201.0 3368V3392M217.0 3368V3392" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="3363" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">XVC</text>
+<text x="209" y="3405" font-size="9.3" text-anchor="middle" fill="#444">Valve in the hand</text>
+<text x="209" y="3416" font-size="9.3" text-anchor="middle" fill="#444">pump&#x27;s line stands</text>
+<text x="209" y="3427" font-size="9.3" text-anchor="middle" fill="#444">shut, its end switch</text>
+<path d="M268 3380H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="3365" width="158.2" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1301" y="3384" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_CAN_VALVE_SHUT</text>
+<text x="1342" y="3376" font-size="11.5" text-anchor="start" fill="#222">To the program: the hand pump&#x27;s valve is</text>
+<text x="1342" y="3390" font-size="11.5" text-anchor="start" fill="#222">shut. Open with line 980 closed: it hangs</text>
+<text x="1342" y="3404" font-size="11.5" text-anchor="start" fill="#222">open, nobody uses the hand pump, call</text>
+<rect x="8" y="3436" width="1591" height="88" fill="#f6f7f9"/>
+<text x="14" y="3476" font-size="13" text-anchor="start" fill="#777" font-weight="bold">988</text>
+<text x="142" y="3464" font-size="11.5" text-anchor="end" fill="#333" font-weight="bold">SIG</text>
+<path d="M50 3472H146V3472H150" stroke="#333" stroke-width="2" fill="none"/>
+<path d="M150 3472H201.0M217.0 3472H268M201.0 3460V3484M217.0 3460V3484" stroke="#333" stroke-width="2" fill="none"/>
+<text x="209" y="3455" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">KOS</text>
+<text x="209" y="3497" font-size="9.3" text-anchor="middle" fill="#444">relay, line 966</text>
+<path d="M268 3472H1222" stroke="#333" stroke-width="2"/>
+<rect x="1222" y="3457" width="141.0" height="30" rx="0" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1292" y="3476" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">IN_WATER_BUTTON</text>
+<text x="1342" y="3468" font-size="11.5" text-anchor="start" fill="#222">To the program: start relay in. For over</text>
+<text x="1342" y="3482" font-size="11.5" text-anchor="start" fill="#222">five seconds: it sticks, call</text>
+<text x="20" y="3564" font-size="11" text-anchor="start" fill="#555">Two bars: contact, closed while its relay is held in or all is well. Bars with a stroke: closed while the relay is OFF. Circle: relay or contactor coil. Square box: machine. Round box: a supply made here, used on other lines. A, B: battery halves.</text></svg>

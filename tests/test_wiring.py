@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Wiring sheets E1 to E9 and the 72-hour hand sum: does the plan do what the report says?"""
+"""Wiring sheets E1 to E10 and the 72-hour hand sum: does the plan do what the report says?"""
 import json, re, sys
 from pathlib import Path
 import pytest
@@ -150,7 +150,7 @@ def test_green_lamps_in_both_sleep_positions(post):
 
 def start_like_a_person(h, button="START", **box):
     """The maker's box closes only at BOX, minutes after the button was let go."""
-    h.set(RUNS=False, AD=False, AC=False, DROP=False, VEQ=False, TW=True, TF=True, TB=True); h.set(**{button: True}).set(**{button: False}).set(TW=False); return h
+    h.set(RUNS=False, AD=False, AC=False, DROP=False, VEQ=False, TW=True, TF=True, TQ=True, TB=True); h.set(**{button: True}).set(**{button: False}).set(TW=False); return h
 
 
 @pytest.mark.parametrize("comes, lives", [(dict(RUNS=True, AD=True, AC=True, DROP=True), True), (dict(RUNS=True, AC=True, DROP=True), True), (dict(AD=True, AC=True, DROP=True), False), ({}, False)])
@@ -511,8 +511,8 @@ def test_hob_and_units_together_only_past_a_mirror_contact():
 
 
 def test_one_24_volt_supply_carries_what_matters():
-    """By hand, B alone: bar 35.5 of coils and 159 of machines, 234.5 of its own without the dosing machine: 429 W, 17.8 A of 20. """
-    r = W.one_supply("supply A gone, B alone"); assert r["run"] == pytest.approx(35.5 + 159 + 234.5, abs=1); v = W.CONVERTER["v"]
+    """By hand, B alone: bar 35.9 of coils and 159 of machines, 234.5 of its own without the dosing machine, 2.2 for the garden's six relays held: 431.6 W, 17.8 A of 20. """
+    r = W.one_supply("supply A gone, B alone"); assert r["run"] == pytest.approx(35.9 + 159 + 234.5 + 2.2, abs=1); v = W.CONVERTER["v"]
     for n in W.LOST24:
         r = W.one_supply(n); ok = r["run"] / v <= 1.02 * W.CONVERTER["amps"] and r["start"] / v <= W.CONVERTER["amps_5s"]; ok &= max(r["back"], r["then"]) / v <= (22 if "post" in n else W.CONVERTER["amps_5s"]); assert ok == ("KVA" not in n), n
         if "post" in n: assert r["start"] / v < 15
@@ -648,7 +648,7 @@ def test_garden_feed_rests_at_gas_wet_floor_and_open_drain():
     both = {"GARDENFEED", "XV104"}; assert both <= W.running().run
     for e in (dict(RGR=False), dict(GTAPE=False), dict(HV6=False), dict(FLOOR=False)): assert not both & W.running().set(**e).run, e
     for r in ("KSPK1", "KSPK2"): assert not both & W.running().fault(stuck=[r]).set(RGR=False).run, r
-    assert not {"GARDENPUMPS", "DOSING"} & W.running().set(GTAPE=False).run
+    assert not (W.LOOPS | {"DOSING"}) & W.running().set(GTAPE=False).run
 
 
 def test_garden_top_up_ends_by_float_by_time_and_by_the_high_float():
@@ -731,7 +731,7 @@ def test_water_rests_in_a_night_on_battery_and_runs_on_a_post():
 
 
 def test_starts_one_after_the_other():
-    h = W.running().fault(cut=["142"]); assert not {"GARDENPUMPS", "DOORFAN"} & h.run and W.UNITS <= h.run
+    h = W.running().fault(cut=["142"]); assert not (W.LOOPS | {"DOORFAN"}) & h.run and W.UNITS <= h.run
     for n in ("112", "139"): assert "[two diodes in a row for each supply]" in next(l for l in W.LINES if l["key"] == n)["row"]
 
 
@@ -741,8 +741,8 @@ def test_flush_pump_rests_while_supply_b_is_gone_and_in_a_leak():
 
 
 def test_dosing_machine_rests_while_supply_a_is_gone():
-    h = W.running().fault(cut=["110A"]); assert "DOSING" not in h.run and W.UNITS | {"GARDENPUMPS"} <= h.run
-    h = W.running().fault(cut=["140"]); assert "DOSING" not in h.run and W.UNITS | {"GARDENPUMPS", "WATERPUMP"} <= h.run
+    h = W.running().fault(cut=["110A"]); assert "DOSING" not in h.run and W.UNITS | W.LOOPS <= h.run
+    h = W.running().fault(cut=["140"]); assert "DOSING" not in h.run and W.UNITS | W.LOOPS | {"WATERPUMP"} <= h.run
 
 
 def test_the_drain_relays_leave_the_alarm_batteries_alone():
@@ -825,10 +825,10 @@ def test_what_the_night_sum_leaves_out_has_its_contact():
 
 
 def test_relays_that_can_hang_on_half_a_at_night():
-    """The bedtime sum counts 62 W, cold relays KOC1 and KOC2 included; 62.6 since KSPK1 and KSPK2 carry the garden's feed too and KFE holds, 9 Wh a night of the 77 to spare; the room heat boxes take 0.6 W more, 9 Wh again: everything held in, less what only half B can feed."""
-    h = W.modes()["night on battery, both units"].set(OUT10=True, RCC=False); P = W.C["parts"]; only_b = {"L48B", "STOPB1", "STOPB2", "BUSB", "V24B", "INVB", "DFW", "DMW"}
+    """The bedtime sum counts 62 W, cold relays KOC1 and KOC2 included; 62.6 since KSPK1 and KSPK2 carry the garden's feed too and KFE holds, 9 Wh a night of the 77 to spare; the room heat boxes take 0.6 W more, 9 Wh again; the contacts of KR1 and KS that find a stuck cut-off 0.72 W, 11 Wh, 29 of the 77 in all; two parking relays with a contact more for the garden's hose 0.36 W, 5 Wh, 34 in all: everything held in, less what only half B can feed."""
+    h = W.modes()["night on battery, both units"].set(OUT10=True, RCC=False); P = W.C["parts"]; only_b = {"L48B", "STOPB1", "STOPB2", "BUSB", "V24B", "INVB", "DFW", "DMW", "HCA", "HCB", "GPM"}
     names = [r for r in W.COILS if r in h.on and not {f for i in W.MADE[r] for f in W.LINES[i]["from"]} <= only_b]
-    assert 59 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 62.62
+    assert 59 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 63.71
 
 
 def test_roof_edge_by_hand():
@@ -842,7 +842,7 @@ def test_outside_start_only_for_the_road():
     """Red switch off, on again: the button outside starts the refrigerator and garden pumps only with the truck plug out of its parking socket, and nothing that is for living."""
     def again(park, **k): h = W.House(**k).start().set(PARK=park).off("RED").set(DROP=False).set(RED=True); W.press(h, "OUTS"); return h
     assert not W.HALVES & {f"node:{n}" for n in again(True).nodes}
-    h = again(False); assert W.HALVES <= {f"node:{n}" for n in h.nodes} and "GARDENPUMPS" in h.run and not h.run & (W.UNITS | W.HEAT | W.LAMPS | W.AIR | {"DOSING", "WATERPUMP"})
+    h = again(False); assert W.HALVES <= {f"node:{n}" for n in h.nodes} and W.LOOPS <= h.run and not h.run & (W.UNITS | W.HEAT | W.LAMPS | W.AIR | {"DOSING", "WATERPUMP"})
     h = W.House().start().set(PARK=False).set(OUTS=True, TW=True).set(RED=False).set(RED=True); assert "BUSA" not in h.nodes and "BUSB" not in h.nodes      # held down: nothing
 
 
@@ -874,3 +874,136 @@ def test_the_program_sees_the_water_lock_and_the_rinse():
     r = h.copy().set(RINT=True, RB1=True); assert "IN_RINSING" in r.run and "IN_RINSE_HALF" not in r.run; r = r.set(RB1=False, T40=True, DVO=True, RINA=True); assert {"IN_RINSE_HALF", "IN_PROBES_COOL", "IN_BYPASS_SHUT"} <= r.run
     assert {"IN_DRAINED_WTR", "IN_DRAINED_CLM"} <= h.copy().set(KNOPEN=True).run and not {"IN_FEED_RUNS", "GARDENFEED"} & h.copy().set(HV6=False).run and not {"IN_FEED_RUNS", "GARDENFEED"} & h.copy().set(DELIV=False).run and "IN_MAIN_OPEN_1" in h.run and "IN_MAIN_OPEN_1" not in h.copy().set(XVO=False).run
     signals = [l for l in W.LINES if 931 <= int(l["key"][:3]) <= 947]; assert len(signals) == 17 and all(t.startswith("=IN_") for l in signals for t in l["to"]) and {f for l in signals for f in l["from"]} <= {"SIG", "SIR", "SIU"}      # none of them feeds anything
+
+
+# faster filling and the last contacts, reports/gate-4/wiring-start-and-contacts.md
+def test_full_within_four_minutes_or_the_filling_ends():
+    fresh = lambda: start_like_a_person(owner_off_and_on(W.House().start())); live = {"BUSA", "BUSB"}
+    h = fresh(); assert {"FILLA", "FILLB"} <= h.run      # both halves together
+    h.set(TQ=False); assert not live & h.nodes and not {"FILLA", "FILLB"} & h.run and not {"KSA", "KSCA", "KSB", "KSCB"} & h.on and {"LOCKEDA", "LOCKEDB"} <= h.run      # a fault holds the voltage down: dark, and the permit is gone
+    start_like_a_person(h); assert not {"FILLA", "FILLB"} & h.run; assert starts(h.unlock())      # a second press finds nothing, the key does
+    h = fresh().set(VEQ=True).set(TQ=False); assert {"FULLA", "FULLB"} <= h.run      # FULL in time: the clock counts no more
+    assert starts(h)
+
+
+def test_one_stuck_clock_of_four_minutes_ends_the_filling_too():
+    for c in ("TQ.A1", "TQ.A2"): h = start_like_a_person(owner_off_and_on(W.House().start())); h.fault(frozen=[c]).set(TQ=False); assert "FILLA" not in h.run, c
+
+
+def test_a_cut_off_that_sticks_is_found_at_the_next_start():
+    for r in ("KR1A", "K1A"): h = owner_off_and_on(W.House().start().fault(stuck=[r])); assert "FILLA" not in start_like_a_person(h).run, r
+
+
+def test_filling_stops_at_the_batterys_own_voltage():
+    h = start_like_a_person(owner_off_and_on(W.House().start())); assert "FILLA" in h.run and "FILLA" not in h.set(VHI=False).run
+
+
+def test_step_contacts():
+    h = W.running(); assert {"READY_STEPS", "IN_FRONT_STEP_DOWN", "IN_REAR_STEP_DOWN", "IN_TILT_OK_1", "IN_BOX_COOL_1"} <= h.run
+    for i in range(1, 5): assert "READY_STEPS" not in h.copy().set(**{f"STL__{i}": False}).run and f"IN_STEP_LATCH{i}_1" not in h.copy().set(**{f"STL__P{i}": False}).run
+    assert "IN_REAR_STEP_DOWN" in h.copy().set(SDN__1=False).run and "IN_FRONT_STEP_DOWN" not in h.copy().set(SDN__1=False).run
+
+
+# ---------------------------------------------------------------- the garden's water, sheet E10
+LOOP = {1: "LOOPLEAF", 2: "LOOPWALL", 3: "LOOPROOT"}
+
+
+def outward(h):
+    """What sends water outdoors right now: a pump whose valve does not stand at the plants' side, or the open valve of the hand pump's line."""
+    return {x for i, x in LOOP.items() if x in h.run and h.real[i] == "out"} | h.run & {"XVCAN"}
+
+
+def garden(f=(), **k):
+    """A running house with one fault, and where the three valves really stand."""
+    h = W.running().fault(**dict(f)); h.real = dict.fromkeys((1, 2, 3), "in"); return h
+
+
+def move(h, stuck=()):
+    """The valves follow their current; their end contacts say it, a frozen one goes on saying the old."""
+    for _ in range(3):
+        for i, x in enumerate(("LEAF", "WALL", "ROOT"), 1):
+            if i not in stuck: h.real[i] = "out" if f"XV{x}" in h.run else "in"
+            h.set(**{f"VLP{i}": h.real[i] == "in", f"VLW{i}": h.real[i] == "out"})
+    return h
+
+
+def hose(h, on, only="AB"):
+    """One change-over contact each: a welded or frozen throw keeps its other throw open."""
+    for x in only:
+        key = {"A": "967", "B": "968"}[x]; held = (key, f"HOS{x}.1") in h.weld or f"HOS{x}.1" in h.frozen
+        if on: h.set(**{f"HOF{x}": False}); h.set(**{f"HOS{x}": True})
+        else: h.set(**{f"HOS{x}": False}); h.set(**{f"HOF{x}": not held})
+    return h
+
+
+def select(h, *places): h.set(LSN=False); return h.set(LSN=bool(places), **{f"LSL{i}": i in places for i in (1, 2, 3, 4)})
+def ask(h, *places, stuck=()): select(h, *places); h.set(WOB=True).set(WOP=False); move(h, stuck); h.set(WOB=False).set(WOP=True); return move(h, stuck)
+def twin(h): g = h.copy(); g.real = dict(h.real); return g
+
+
+def test_garden_water_goes_out_one_way():
+    for places in ((1,), (2,), (3,), (2, 3), (4,)):
+        h = ask(garden(), *places); can = places == (4,); assert outward(h) == ({"XVCAN"} if can else {LOOP[i] for i in places}) and W.LOOPS <= h.run and "IN_WAY_SHUT" not in h.run and "GARDENFEED" not in h.run and ("PORTLAMP" in h.run) == can
+        for stop in (dict(WOTA=False), dict(WOTB=False), dict(HOSA=False), dict(HOSB=False), dict(FUN1=False), dict(FUN2=False), dict(PTAPE=False), dict(PARK=False), dict(RGR=False), dict(LSN=False)):
+            g = twin(h).set(**stop); assert not {"XVLEAF", "XVWALL", "XVROOT", "XVCAN"} & g.run, stop
+            move(g); assert not outward(g) and (W.LOOPS <= g.run) == (not {"PTAPE", "RGR", "FUN1", "FUN2"} & set(stop)), stop
+            g.set(**{k: True for k in stop}); move(g); assert not outward(g) and "IN_WAY_SHUT" in g.run, stop      # both ways let go, and it stays off until a new press
+            if stop.keys() & {"HOSA", "HOSB", "WOTA", "WOTB", "FUN1", "FUN2", "LSN"}: assert outward(ask(g, *places)), stop      # one contact that bounced leaves no way relay behind
+        g = move(twin(h).set(LPH=False)); assert outward(g) == ({"XVCAN"} if can else set())
+        if not can: g = move(twin(h).set(LLO=False)); assert not W.LOOPS & g.run & {LOOP[i] for i in places}
+
+
+def test_garden_button_held_or_jammed_starts_nothing():
+    h = garden(); select(h, 1); h.set(WOB=True).set(WOP=False); move(h); assert outward(h)
+    h.set(FUN1=False); move(h); h.set(FUN1=True); assert not outward(move(h))
+    h = garden(); h.set(WOB=True); live, h.live = h.live, set(); h.settle(); h.live = live; h.settle(); h.set(WOP=False); select(h, 1); hose(hose(h, False), True); assert not outward(move(h))
+
+
+def test_garden_hose_has_to_come_off_after_a_move_and_a_blackout():
+    h = garden().set(PARK=False).set(PARK=True); assert not outward(ask(h, 1)); hose(h, False); assert not outward(ask(h, 1)); hose(h, True); assert outward(ask(h, 1)) == {"LOOPLEAF"}
+    h = garden(); live, h.live = h.live, set(); h.settle(); h.live = live; h.settle(); assert not outward(ask(h, 1))
+
+
+@pytest.mark.parametrize("x", ["A", "B"])
+def test_garden_hose_contact_that_hangs_is_found_at_the_next_move(x):
+    """Contact 1 welds on 'seated' and stays unseen; after the next move its proof relay stays out, so a second weld meets no water. While the house stands, the other contact stops the water."""
+    f = dict(weld=[({"A": "967", "B": "968"}[x], f"HOS{x}.1")]); h = garden(f); assert outward(ask(h, 1)); hose(h, False); assert not outward(move(h)) and not outward(ask(h, 1))
+    h = garden(f); hose(h, False).set(PARK=False).set(PARK=True); hose(h, True); assert not outward(ask(h, 1))
+
+
+GARDEN_STOPS = {"hose off": None, "funnel full": dict(FUN1=False, FUN2=False), "pan wet": dict(PTAPE=False), "on the road": dict(PARK=False), "clocks over": dict(WOTA=False, WOTB=False), "selector on 0": dict(LSN=False, LSL1=False, LSL2=False, LSL3=False, LSL4=False), "acid": dict(LPH=False)}
+
+
+@pytest.mark.parametrize("places", [(1,), (2, 3), (4,)])
+def test_garden_water_stops_with_every_single_fault(places):
+    """One broken wire, welded contact, stuck relay or frozen sensor, there before the press or coming while water runs; then the stop, then another press. Tape, truck plug's contact and the program's pH are one device each: frozen, they are the fault itself. A welded LPH contact likewise."""
+    mine = {l["key"] for l in W.LINES if l["sheet"] == "E10" or l["n"] in (412, 413, 438)}; bad = set()
+    own = {"pan wet": "PTAPE", "on the road": "PARK", "acid": "LPH"}
+    for kind, name, f in W.single_faults():
+        if kind == "cut" and name not in mine or kind == "weld" and name[0] not in mine or kind == "stuck" and not any(name in str(l["row"]) for l in W.LINES if l["key"] in mine): continue
+        for early in (True, False):
+            for stop, e in GARDEN_STOPS.items():
+                if stop == "acid" and places == (4,): continue
+                h = garden(f) if early else garden(); ask(h, *places)
+                if not early: h.fault(**f); move(h)
+                hose(h, False) if e is None else h.set(**e); left = outward(move(h))
+                if stop == "acid": left -= {"XVCAN"}      # a valve that a welded selector contact opens moves no loop water: the hand pump does
+                if stop != "selector on 0": left |= outward(ask(h, *places)) - ({"XVCAN"} if stop == "acid" else set())
+                if left and not (kind in ("frozen", "weld") and own.get(stop, "-") in str(name)): bad.add((kind, str(name), stop))
+    assert not bad, sorted(bad)
+
+
+@pytest.mark.parametrize("i", [1, 2, 3])
+def test_garden_valve_that_hangs(i):
+    """Outward and no way open: its pump stands and the program hears it. At the plants' side while water out is asked: it goes on feeding the plants."""
+    x = LOOP[i]; h = ask(garden(), i); assert outward(h) == {x}
+    h.set(WOTA=False, WOTB=False); move(h, stuck=(i,)); assert x not in h.run and W.LOOPS - {x} <= h.run and "IN_LOOP_VALVES" not in h.run and not outward(h)
+    h.set(WOTA=True, WOTB=True); ask(h, i % 3 + 1, stuck=(i,)); assert x not in h.run      # another loop goes out: the hung one stays still
+    h = garden(); ask(h, i, stuck=(i,)); assert not outward(h) and x in h.run
+
+
+def test_garden_pump_that_stands_is_heard():
+    for l in W.LINES:
+        if l["sheet"] == "E10" or l["n"] == 438:
+            h = garden(dict(cut=[l["key"]])); dead = W.LOOPS - h.run; assert len(dead) == sum(f"IN_{x}_RUNS" not in h.run for x in ("LEAF", "WALL", "ROOT")), l["key"]
+    assert not W.LOOPS & garden(dict(cut=["438"])).run
