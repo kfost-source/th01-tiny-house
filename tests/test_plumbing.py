@@ -120,7 +120,7 @@ def test_frost_water_ends_away_from_the_ways_out():
         return min(o)
     under = max(away((x, y)) for x in range(0, 4800, 50) for y in range(-137, 2284, 50)); assert 1850 < under < 2000 and away(D["collected_outlet"]["under_the_house"]) == pytest.approx(1508, abs=5)      # no place under the house is 2 m from every way out; the battery takes the best one
     assert away(D["collected_outlet"]["hose_end"]) >= 2000
-    R = D["rear_corner_outlet"]; assert away(R["hose_end"]) == pytest.approx(2108, abs=2) and away(R["pipe"][-1]) == pytest.approx(1045, abs=2) and R["pipe"][0] == [q["at"] for n, q in D["floor_drains"].items() if n.startswith("pump")][0]      # with the hose 2.1 m, without it 1.0
+    R = D["rear_corner_outlet"]; assert away(R["hose_end"]) == pytest.approx(2108, abs=2) and away(R["pipe"][-1]) == pytest.approx(940, abs=2) and R["pipe"][0] == [q["at"] for n, q in D["floor_drains"].items() if n.startswith("pump")][0]      # with the hose 2.1 m, without it 0.9
     assert not any("DV-108" in n for n in D["floor_drains"])      # the kitchen's frost water stays in the house
 def test_frost_water_of_kitchen_and_front_corner_drops_through_air():
     F = D["indoor_funnels"]; N = D["nodes"]; K = D["corner_drain"]; assert list(F) == ["kitchen"] and set(F["kitchen"]["valves"] + K["valves"]) == {"DV-108", "DV-109", "DV-110", "DV-111"} and F["kitchen"]["joins"] in {q["id"] for q in D["used"]}
@@ -239,3 +239,9 @@ def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"
 def test_the_tanks_drain_pipe_clears_the_ties():
     import leak_path as X; d = X.TANK_DRAIN; z = lambda x: 55 - d["fall"] * (d["start"] - x)      # mm, bottom of the pipe over the floor
     assert z(2590 - 30) > 25 + 5 and z(2590 - 30) < 40 and all(q["id"] != "D6" for q in D["used"])      # solid ties 25 high; one 40 high would be hit at x 2,590; the dosing machine has no pipe to the tank (DEC-057)
+def test_water_treatment_has_its_own_fixings():
+    import bay_holder as X; r = X.main(); H = X.H
+    assert all(q["pull_kn"] < .8 * q["allowed_kn"] for q in r["plates"].values()) and all(a < b for a, b in r["bending_n_mm2"].values()) and max(r["bands"]["one_strap_n_mm2"], r["bands"]["one_band_n_mm2"]) < 50
+    assert all(g["kg"] >= sum(g["parts"].values()) for g in H["groups"].values()) and sum(g["kg"] for g in H["groups"].values()) == 24.5
+    assert min(v[0] for v in r["room"]["piece_to_nearest_neighbour"].values()) >= 1 and min(r["room"]["plates"].values()) >= 50 and r["room"]["machine_ends_before_the_first_plate_mm"] == 118 and r["room"]["bolt_to_plate_edge_mm"] >= 20 and r["room"]["plates_end_before_the_corner_angle_mm"] == 6
+    m = 12.5 * 9.81 * 4 * 1.5 * .113 / .14 / 1000; assert .5 * m < r["pull_on_the_hardest_bolt_kn"]["pressure tank"] < m + .37      # by hand: 0.59 kN pair on two upper bolts, all of it on one if the other is open, with half the weight

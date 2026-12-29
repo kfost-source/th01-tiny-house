@@ -105,7 +105,7 @@ Outside x 43 to 138, y 43 to 128, z 130 to 370, as before.
 | **Overflow, z 181** | **8** | 3 |
 | The sink's waste, z 717, overflow blocked: 0.7 L more are enough | **21, breaks** | 10 |
 
-- **New: an overflow of its own,** thin 32 mm pipe, 1.33 m: from the lid at 4,330/500 up to its crest at z 181, over the suction pipe, down through its own hole at 4,330/180, outside the frame's rail, forward to 4,150/-50. It ends in open air over the funnel of the rear frost drain's hose, whose end lies 2.1 m from the rear door. Everything up to the floor is indoors. It carries 0.39 L/s before water reaches the trays' notch, 0.32 with the house one degree out of level (CALCULATED); the sink's tap gives about 0.13 (8 L/min). A full sink let go at once can bring more for some seconds; then the backwater valve in the trays' way has to hold.
+- **New: an overflow of its own,** thin 32 mm pipe, 1.26 m: from the lid at 4,330/500 up to its crest at z 181, over the suction pipe, down through its own hole at 4,330/180, outside the frame's rail, straight on to the sun side at **4,330/-50.** The frost drain's fixed pipe now ends beside it at 4,330/-100 in place of 4,150, about 0.3 m behind the rear tyre and out of its spray; its hose grows from 1.3 to 1.5 m and ends where it did. It ends in open air over the funnel of the rear frost drain's hose, whose end lies 2.1 m from the rear door. Everything up to the floor is indoors. It carries 0.39 L/s before water reaches the trays' notch, 0.32 with the house one degree out of level (CALCULATED); the sink's tap gives about 0.13 (8 L/min). A full sink let go at once can bring more for some seconds; then the backwater valve in the trays' way has to hold.
 - **A dry flap** in its downward leg, z 60 to 160, under a screwed cleaning cap at 4,330/180, z 205 to 235: it comes out upward and the leg is flushed from there. It keeps cold air, insects and smell out. Product to be chosen; it has to open for a trickle of 0.7 L an hour.
 - **Its bare end would freeze shut within 1 to 3 hours at -20 °C.** So 0.35 m of the trays' heating cable, 4 W in 13 mm foam, keeps it open down to -31 °C (CALCULATED); wiring gives it a supply and a thermostat of its own at 3 °C (line 320).
 - **In frost it buys hours only.** The hose beyond freezes, water falls at the pipe's end, 1.0 m from the rear door, and ice grows up toward it: a slippery way out. The message at 75% stays needed, and a full tank is emptied the same day. D9 stays shut while "tank full" shows. **A flap stuck shut** brings back the last row of the table: try it at every frost drain.
@@ -183,7 +183,7 @@ Tried against the 1,896 parts of [house draft 12](../gate-2/house-draft-v12.md) 
 | Part | Place | Outline |
 | --- | --- | --- |
 | Suction foot SJ, pump P-101, tee PO | 4,500/180/85, 4,475/168/220, 4,475/140/200 | pump upright, 4,425 to 4,525, 118 to 216, 220 to 440 |
-| Pressure tank AC-101 | 4,547/113/530 | 206 across, z 560 to 895; **strap at z 650 and 800, inserts in the sun wall at x 4,440 and 4,654.** Its T-piece stands in the line, so all water flows past it |
+| Pressure tank AC-101 | 4,547/113/530 | 206 across, z 560 to 895; **two bands at z 664 and 804 on a sheet of its own (below).** Its T-piece stands in the line, so all water flows past it |
 | Filter F-101, air inlet VB-104 | 4,590/150/420, 4,590/45/450 | 4,531 to 4,649, 95 to 213, 120 to 455 |
 | House valve XV-102, air inlet VB-102 | 4,590/45/450, 4,530/45/450 | valve 4,555 to 4,625, 15 to 85, 420 to 510 |
 | Flow switch FS-102, flow meter FT-101, lamp UV-101 | 4,530/45, z 420, 400, 300 | lamp 4,500 to 4,560, 15 to 75, 200 to 380 |
@@ -217,6 +217,49 @@ Tried against the 1,896 parts of [house draft 12](../gate-2/house-draft-v12.md) 
 **Reaching the parts in the water bay is still to be shown:** pump and filter stand 6 mm apart in front of house valve, meter and lamp, and the rooms unit's hose passes 1 mm beside the pump. Asked: quick couplings on both, so the front row comes out in a minute for the lamp trial twice a year, or a wider spread; a cardboard mock-up decides.
 
 **Basin:** the tap's pipes end inside the basin's housing, and touch the drawn bowl that folds down (507 mm³ each). CAD and interior check that it still folds.
+
+### What holds the water treatment (2026-12-29)
+
+A reader of the collection found the vessels' old wall plates (x 3,310 and 3,550) where the dosing machine now stands. The parts themselves moved to the rear corner on 2026-12-28; here are their fixings. `water/plumbing/bay_holder.py`, sizes in `water_bay_holder` of `plumbing.yaml`. **Drawn and calculated on paper, pull test planned.**
+
+| Group, with all its water | kg | Wall | M6 bolts | Hardest pull on one | Allowed |
+| --- | --- | --- | --- | --- | --- |
+| Pressure tank AC-101 | 12.5 | sun | x 4,440 and 4,610, z 640 and 780 | **0.64 kN** | 0.84 |
+| Pump, lamp, house valve, small vessel, switches | 7.5 | sun | x 4,440 and 4,610, z 230 and 490 | 0.22 | 0.87 |
+| Filter with PS-101 | 4.5 | rear | y 120 and 190, z 480 and 530 | 0.46 | 1.2 |
+
+Pulls: SAF-08 with 1.5 and any one bolt open, everything full although it rides drained. Weights are partly ASSUMED and rounded up. Allowed: shell's 1.2 kN for one M6, less beside another plate as in the fixing list. **Shell's yes is asked for and still to come; until then nobody orders these plates.**
+
+**Plates behind the inner skin, to be ordered with the panels** (aluminium, closed bushes flush with the skin):
+
+| Wall | Along | z | Thick |
+| --- | --- | --- | --- |
+| Sun, four strips | x 4,410 to 4,630 | 190 to 270, 450 to 530, 600 to 680, 740 to 820 | 3 |
+| Rear | y 80 to 230 | 440 to 570 | 4 |
+
+**What sits on them, aluminium 6082:**
+
+- **Pressure tank:** a sheet of 5 mm, x 4,425 to 4,630, z 527 to 820, with two L-shaped ribs. **It stands on the ribs' feet in shaped rubber saddles and leans into their uprights as in a cradle.** Two stainless bands of 16 x 0.5 at z 664 and 804 hold it back. Two straps of the same go over its top against the upward jump, 368 N, and one alone holds it (23 N/mm²). Grip is left out of every sum.
+- **Lamp, house valve, small vessel:** clipped to a sheet of 4 mm, x 4,420 to 4,630, z 205 to 515. **The pump** stands off on an arm of 5 x 70 that passes ahead of the garden's down pipe. Both cold switches hang from a tongue at z 197.
+- **Filter:** an angle of 5 mm on the rear wall, two fingers over its head, PS-101 between them. The head is screwed up to the fingers, hole places by the chosen filter.
+- **Hardest bending,** 4 g with 1.5: the tank's sheet at a bolt with its neighbour open, 191 of 240 N/mm². At a weld: 91 of 115, the ribs of the tank. Hand formulas, book values.
+
+**Neighbours:**
+
+| Neighbour | Room |
+| --- | --- |
+| Dosing machine's rear shoe plate (gate3/machine-hold 5a21689c), ends at x 4,292 | 118 to our plates |
+| The machine itself ends at x 4,203, its leak tray at 4,130 | 200 and more |
+| Garden tank's ledge plate, begins at z 870 | 50; its 0.28 kN is counted |
+| Inside angle at the corner, begins at x 4,636 | 6 |
+| Garden's down pipe | **1 to the pump's back plate, 1.5 to the bare bands, 2 to the switches' tongue: clip the pipe beside each** |
+| Garden's dry flap | 7 to a foot of the pressure tank |
+
+- **3D check with the garden tank's, the dosing machine's and shell's newest branches joined:** 0 overlaps, `ceiling_fit.py` with 161 pieces against 2,007 parts and `feed_tank_fit.py` with its eight free ways, both PASS. The wall plates themselves are compared by their edges only (table above).
+- **Order of fitting:** wall plates with the panel; the filter's angle, then both sheets, with their bolts; then pipes, pump, filter; the tank last: set on its feet, then bands, then straps. Pump, filter and tank still come out forward, each alone.
+- **Weight:** holders 2.2, bands and straps 0.4, bolts and bushes 0.25, wall plates 0.8, together 3.6 kg. The weight list has held 15 kg for straps and mounts of all water parts and 42 for hard points and plates since before this page, so the likely sum stays (ASSUMED; shared numbers decide).
+- **Open:** pull test of a strip; shaking trial with the tank full; the real shape of the tank's round bottom; how loud the pump is through its arm (rubber feet, SYS-010).
+- **Fresh separate reader:** bolt pulls, plates and distances repeated and confirmed. Its worst finding: the first drawing hung the tank on the bands' grip, which bare bands of this size are too weak for, over feet that stood clear of it. Now feet, cradle and straps carry it; these mends are read by the author only.
 
 ## Weight
 
@@ -281,16 +324,16 @@ Likely sum: 5,639 of [revision 29](../../params/th01.yaml) + 2.3 = **5,641 of 5,
 - **Battery and fire:** the vent's end 1.33 m from the mouth of the battery's gas pipes, 0.53 on the road.
 - **Shared numbers:** failure rows for the heater's drain flap stuck (now into the front tank), both ways blocked, the front tank frozen, a vent closed by frost, a gauge line that leaks. **The bay's service hatch counts as an opening,** because people and tools stand there with the bay open: 2.61 m misses, until a licensed plumber says otherwise.
 - **Wiring and control program:** the level contact of the front tank's grey side moves from 90 to 75%, in the door-side chamber (y 1,510 to 1,763); a dead contact counts as full. The sump's tape joins the chain of the leak tapes.
-- **Shell and trailer have agreed** ([shell's page](https://github.com/kfost-source/th01-tiny-house/blob/gate3/shell-open-points/reports/gate-3/shell-open-points.md), section 1): heater's drain at 67/1,690, cut 50; overflow at 4,330/500 and 4,330/180, cut 42; rooms unit's drain cut 35; roof vent cut 42. **Open: under 4,330/180 the rear leg leaves 36 mm, the foam of the overflow's warm end is 58 across.** Until its way is found, that end can freeze shut in one to three hours at -20 °C.
-- **Shell and trailer, new:** asked were floor holes of 38 at 590/1,590 and 540/1,590 over the front tank. **Shell cuts one slot of 92 x 42 at 565/1,590 for both pipes, and 42 for D7** through the garden tank's old hole at 440/1,667; the trailer's yes to these two is still to come; the hole at 600/1,667 goes; one roof hole at 4,376/104 for both tanks.
-- **Handbook card 7:** fire outside, "Travel", supply A dead and one gas fan without air are missing among the states with a dark lamp. **Guide 5 and `docs/build-guide/water.md`:** 2.3 days with two canisters in place of 2.4.
+- **Shell and trailer have agreed** ([shell's page](https://github.com/kfost-source/th01-tiny-house/blob/gate3/shell-open-points/reports/gate-3/shell-open-points.md), section 1): heater's drain at 67/1,690, cut 50; overflow at 4,330/500 and 4,330/180, cut 42; rooms unit's drain cut 35; roof vent cut 42. Under 4,330/180 the way is free, foam included: the rear leg starts at y 250, pipe and sleeve stay at y 240 or less (trailer). **Holes 440/1,667 and the slot serve only pipes that end in the front dirty tank under them:** two vents and the heater's second way.
+- **Shell has agreed to the new holes over the front tank:** one slot for both vent pipes, x 519 to 611, y 1,569 to 1,611, ends round, oval sleeve of 86 x 36 inside; D7 through the garden tank's old hole at 440/1,667, cut 42. The hole at 600/1,667 goes. Both openings weigh 0.3 kg with sleeves, counted by shell. One roof hole at 4,376/104 serves both tanks.
+- **Handbook card 7:** fire outside, "Travel", supply A dead and one gas fan without air are missing among the states with a dark lamp. **Guide 5 and `docs/build-guide/water.md`:** 2.3 days with two canisters in place of 2.4; the rear frost pipe ends at x 4,330, hose 1.5 m.
 - **Handbook and build guide:** drain list with the garden's tank (lever HV-106, drain of the feed line, plug of P-501), rule for the dark lamp, `water.md` without the tank under the stairs.
 - **Interior:** the sink cupboard's openings and the 60 mm at its rear stay free.
 
 ## Checks
 
 - `empties.py`: every one of 9 sections empties, also with one planted fault caught at a time (`tests/test_plumbing.py`).
-- `ceiling_fit.py`: 1,896 parts of draft 12, 148 new pieces, 0 overlaps besides the holes meant for them; the roof vent counts on roof panel 4 moving by 114 mm, and vent, PS-101 and suction pipe stand in the old reserved block of the water bay.
+- `ceiling_fit.py`: 1,896 parts of draft 12, 161 new pieces, 0 overlaps besides the holes meant for them; the roof vent counts on roof panel 4 moving by 114 mm, and vent, PS-101, suction pipe and the holders of the water treatment stand in the old reserved block of the water bay.
 - **Fourth reader, 2026-12-28,** on vent, heater's drain and places: eight points, among them knobs out of reach, the flap that could flood the stairs and the battery's gas mouth. Mended or named above. **Fifth reader, on those mends:** eight more, worst the stuck flap that nobody could see, both cold switches turned the wrong way, and the relief funnel D7: **its old line along y 1,750 ran through the wool box. Solved the same evening by the sump of section 6, with the flap.** These last mends read by the author only. Frost shares of DV-103 and 107 at their new place are still to be summed.
 - **Sixth reader, on the sump, the front tank's vent and the draining times:** eight points, worst the jet from the heater's vessel and a front tank already full when the cold comes. Mended above, read by the author only.
 - **Second fresh reader, 2026-12-27:** the vent's crest at z 350 stood over the trays' notch, the parts list bought PS-102 with old marks and left out three parts, the coil had no relief. Mended above. **Third reader on these mends:** eight more points, among them the freezing end, two taps at once and the suction pipe in the funnel's way. Worked in here and tried by programs; read by the author only.

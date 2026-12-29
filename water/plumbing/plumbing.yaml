@@ -256,11 +256,12 @@ front_tank_vent:             # 2026-12-28. Climate (rear-wall-leak.md, section 5
   grey: [[590, 1590, -148], [590, 1590, 2320], [1190, 1475, 2332], [4376, 1475, 2396], [4376, 104, 2423]]      # up in the bath's corner beside the coat hooks, along the aisle's ceiling beside the pipe channel, rising 2%, so its own water runs back with the house 1 degree out of level too. Joints glued, tested with pressure, none pushed; sealed where it leaves the bath
   toilet: [[540, 1590, -148], [540, 1590, 1100], [590, 1590, 1130]]      # starts in the toilet chamber: a tube in the grey chamber's top leads to its lid; joins far over the highest rim
   outside_mm: 32
+  floor_slot: [519, 611, 1569, 1611]      # shell, 2026-12-28: ONE slot with round ends for both pipes, oval glass-fibre sleeve 86 x 36 inside, 2 of sealant round each pipe
   cover: [518, 618, 1568, 1608, 0, 2100]      # thin box round both in the bath's corner
 tank_stops: {"front, toilet": 0.9, "front, grey": 0.75, "rear, kitchen": 0.9}      # taps rest at this level, ALL YEAR. Grey 75% since 2026-12-28: heater, coil and front pipes always find room there if the heater's drain flap sticks. A stop that came with the cold only would find a tank filled to 90% before
 collected_outlet: {under_the_house: [2440, 660], hose_end: [3100, -900]}      # the hose is laid out by hand
-rear_corner_outlet:          # about 5 L from the hole at 4,560/110. Fixed pipe 40 mm inside under the floor, falling 5%, z -200 to -231: out to y -100, then forward, short of the rear tyre (ends about x 4,035). Then a hose, laid on arrival and left lying
-  {pipe: [[4560, 110], [4560, -100], [4150, -100]], bore_mm: 40, fall: 0.05, hose_end: [3450, -900], gap_mm: 40, kg: 0.9}      # gap: the pipe ends in open air over the hose's funnel, so ice in the hose cannot block the drain. kg ASSUMED
+rear_corner_outlet:          # about 5 L from the hole at 4,560/110. Fixed pipe 40 mm inside under the floor, falling 5%, z -200 to -222: out to y -100, then forward to x 4,330, 300 behind the rear tyre (ends about x 4,035). Then a hose, laid on arrival and left lying
+  {pipe: [[4560, 110], [4560, -100], [4330, -100]], bore_mm: 40, fall: 0.05, hose_end: [3450, -900], gap_mm: 40, kg: 0.9}      # gap: the pipe ends in open air over the hose's funnel, so ice in the hose cannot block the drain. kg ASSUMED
 indoor_funnels:              # NEW 2026-12-26: frost water of the kitchen stays in the house and goes to the dirty tank under it. Open drop of 40 mm or more, so dirty water has no way back into a drinking pipe
   # rim: top of the funnel, z mm. Behind it a lying dry trap and a backwater valve in one line of 32 mm; it joins the fixture's drain BEHIND that fixture's own trap. A leak tape on each rim. line: middle of that pipe, for CAD to fit
   kitchen: {valves: [DV-108, DV-109], places: {DV-108: [4392, 2065], DV-109: [4366, 2065]}, at: [4380, 2065], box: [4355, 4440, 2045, 2085], outlet_z: 375, rim_z: 310, joins: D3, line: [[4380, 2065, 265], [4300, 2040, 257], [4300, 1790, 230], [4398, 1743, 225]]}
@@ -342,13 +343,13 @@ could_come_out:              # kg, none of it taken yet
   - {what: "5 L vessels in place of both 8 L ones, the heater's first", kg: 1.0, why: "5 L are enough by the sums (3.1 bar at the heater); no flow-through one of that size found that names its weight"}
   - {what: "flow switch FS-102 (counted in the 1.3 kg of DEC-069)", kg: 0.15, why: "then a slow tap pulses about once a minute"}
 rear_tank_overflow:          # 2026-12-27, second reader. A full rear tank runs over HERE: under the kitchen funnel (310), the trays' notch (285) and far under the sink (717). All indoors and warm up to the floor hole
-  way: [[4330, 500, -148], [4330, 500, 195], [4330, 215, 188], [4330, 180, 186], [4330, 180, -185], [4150, -50, -215]]      # middle of a 32 mm pipe from the tank's lid, up through the floor, over the suction pipe, down outside the frame rail, forward beside the frost drain's pipe
+  way: [[4330, 500, -148], [4330, 500, 195], [4330, 215, 188], [4330, 180, 186], [4330, 180, -185], [4330, -50, -200]]      # middle of a 32 mm pipe from the tank's lid, up through the floor, over the suction pipe, down outside the frame rail, straight on to the sun side (trailer, 2026-12-28: free of the rear leg, x 4,243 to 4,343, y 250 to 350, z -451 and lower; pipe and sleeve stay at y 240 or less; 300 behind the tyre, out of its spray)
   outside_mm: 32
   bore_mm: 28.4
   cap: {at: [4330, 180], z: [205, 235], across: 40, draw_out_to_z: 335, why: "tee with a screwed cap and rubber ring right over the flap: the flap comes out upward and the leg is flushed from there, with the water bay's front open (asked 2026-12-28)"}
   runs_over_z: 181           # lowest inside of the pipe at its crest
   flap: {z: [60, 160], kind: "dry flap in the downward leg, indoors: shut against cold air, insects and smell from below; opens under a few mm of water"}
-  warm_tail: {z_below: -160, heat_w: 4, foam_mm: 13, metres: 0.35, why: "the bare end would freeze shut in 1 to 3 hours at -20 °C with a trickle of 0.7 L an hour. A piece of the trays' heating cable on it, in foam, on its own thermostat at 3 °C, fed by half B, wiring line 320", open: "the trailer's rear leg leaves x 4,312 to 4,348, y 162 to 198 under the floor: the bare pipe fits, the foam of 58 is too wide. Way and warmth below z -141 wait for the leg's sizes"}
+  warm_tail: {z_below: -160, heat_w: 4, foam_mm: 13, metres: 0.28, why: "the bare end would freeze shut in 1 to 3 hours at -20 °C with a trickle of 0.7 L an hour. A piece of the trays' heating cable on it, in foam, on its own thermostat at 3 °C, fed by half B, wiring line 320"}
   then: "ends in open air over the funnel of the rear frost drain's hose, 40 mm over it, beside that drain's own end: two open drops, so tank water has no way back. Hose end 2.1 m from the rear door"
 dark_lamp:                   # with a house valve stuck open, water may pass the lamp unlit in these states (wiring-hot-lock.md). Pump at rest; the pressure tank still pushes up to 2 L. RULE for all: no tap until the reset, then run each tap for a minute
   - refrigerant warning at 3%
@@ -398,7 +399,7 @@ places:                      # for CAD, 2026-12-27: middle of each part, mm; hei
     DV-106: [4560, 170, 40]
     DV-104: [4600, 150, 40]
     DV-102: [4540, 90, 40]
-    AC-101: {port: [4547, 113, 530], body: [4444, 4650, 10, 216, 560, 895], strap_z: [650, 800], strap_to: "two inserts in the sun wall, x 4,440 and 4,654, at each height"}
+    AC-101: {port: [4547, 113, 530], body: [4444, 4650, 10, 216, 560, 895], strap_z: [664, 804], strap_to: "the upper sheet of water_bay_holder"}
     F-101: {port: [4590, 150, 420], body: [4531, 4649, 95, 213, 120, 455]}
     VB-104: [4590, 45, 450]
     XV-102: {port: [4590, 45, 450], body: [4555, 4625, 15, 85, 420, 510]}
@@ -463,3 +464,48 @@ loop_shower:                 # left out of the first version (coordinator, 2026-
   parts_kg: {"screen and pump": 2.5, "fine filter": 2.0, "two UV lamps": 0.6, "loop heater": 2.5, "dump valve, sensors, pipes": 2.0}
   now_kg: {"empty conduit": 0.0}       # 0.15 until 2026-12-27, taken out for the weight; the loop then needs its cable led in the open
   drinking_l_day: 71         # 200 L last 2.8 days, water study
+water_bay_holder:            # 2026-12-29: what holds the water treatment in the rear corner, on paper. Read by bay_holder.py (loads, bending, neighbours) and ceiling_fit.py (3D check). Boxes: x, x, y, y, z, z. Aluminium 6082, all edges broken, a rubber strip wherever steel or pipe would touch it
+  groups:                    # kg with water and holder, rounded up; at: its middle. bolts: M6 into closed bushes behind the inner skin, every one of a with every one of z
+    pressure tank: {wall: sun, a: [4440, 4610], z: [640, 780], kg: 12.5, at: [4547, 113, 720], parts: {AC-101 with its T-piece: 2.7, water when full: 8.0, sheet with two ribs: 1.0, bands and straps with rubber: 0.4}}
+    "pump, lamp, house valve, switches": {wall: sun, a: [4440, 4610], z: [230, 490], kg: 7.5, at: [4500, 100, 340], parts: {"P-101 with strainer and water": 2.4, "XV-102 with its end switch": 0.83, "UV-101 with its driver": 0.3, "AC-103 full": 0.36, "PS-102, PS-104": 0.3, "FS-102, FT-101": 0.3, "pipes with water": 0.6, sheet with arm: 1.0}}
+    "filter with PS-101": {wall: rear, a: [120, 190], z: [480, 530], kg: 4.5, at: [4590, 154, 320], parts: {F-101: 2.0, water in it: 1.2, PS-101: 0.15, angle: 0.4, pipe: 0.3}}
+  wall_plates:               # aluminium between inner skin and foam, glued in when the panel is made: they have to be ordered with the panels. Four strips on the sun wall, one on the rear wall
+    upper top: {wall: sun, a: [4410, 4630], z: [740, 820], t: 3}
+    upper low: {wall: sun, a: [4410, 4630], z: [600, 680], t: 3}
+    lower top: {wall: sun, a: [4410, 4630], z: [450, 530], t: 3}
+    lower low: {wall: sun, a: [4410, 4630], z: [190, 270], t: 3}
+    filter: {wall: rear, a: [80, 230], z: [440, 570], t: 4}
+  limit_kn: 1.2              # one M6 in shell's plate of 80 x 80 x 4, taken as equal for these (ASSUMED until shell says yes)
+  pieces:
+    sheet of the pressure tank: [4425, 4630, 0.1, 5, 527, 820]
+    rib and foot of the pressure tank 1: [4499.5, 4504.5, 5, 125, 527, 557]      # L-shaped plate on edge, welded to the sheet: the foot below, its upright (next line) goes up behind the tank and is the cradle. Shaped rubber saddle on the foot, up to the round bottom; the tank SITS on it before any band is pulled
+    rib and foot of the pressure tank 2: [4589.5, 4594.5, 5, 125, 527, 557]
+    upright of rib 1: [4499.5, 4504.5, 5, 18.5, 557, 820]      # tank's skin at y 20.3 here, 1.8 of rubber between
+    upright of rib 2: [4589.5, 4594.5, 5, 18.5, 557, 820]
+    sheet of lamp, valve and pump: [4420, 4630, 0.1, 4, 205, 515]
+    pump's arm: [4428, 4433, 4, 117, 370, 440]      # upright on its edge, past the garden's down pipe on its front side
+    pump's back plate: [4428, 4508, 113, 117, 262, 440]      # the pump sits on its own rubber feet
+    tongue over the two cold switches: [4467, 4502, 0.1, 126, 197, 200]      # both hang from it on one thin band
+    tongue's root: [4467, 4502, 0.1, 4, 200, 205]
+    filter's angle, wall side: [4671, 4675.9, 100, 210, 457.5, 550]
+    filter's angle, finger 1: [4560, 4671, 100, 134, 457.5, 462.5]      # PS-101 stands between the fingers
+    filter's angle, finger 2: [4560, 4671, 174, 210, 457.5, 462.5]
+  band: {wide: 16, thick: 0.5, at_z: [664, 804], why: "stainless, holds the tank back into the two ribs; carries no weight. Ends on lugs of the sheet at x 4,469 and 4,622, 16 clear of the bolt heads; clasp at the front corner x 4,474, y 186. Rubber at the front only: beside the garden's down pipe (x 4,442) the bare band leaves 1.5 mm"}
+  over_the_top: {count: 2, wide: 16, thick: 0.5, x: [4502, 4592], why: "against the upward jump: from the tip of each foot up the front, over the shoulder beside the gas valve and down to the sheet's upper edge. One alone holds it. Top at z 896 under the garden's tubes at 907; its ledge at 897 reaches out to y 14 only"}
+  neighbours:                # x, x, y, y, z, z of what others own: dosing machine by gate3/machine-hold 5a21689c, garden tank by gate3/garden-tank-stand 883a126a, plates by gate3/shell-open-points be29d809
+    dosing machine: [3206, 4203, 50, 660, 175, 1255]
+    machine's rear foot: [4117, 4217, 650, 730, 0, 8]
+    machine's leak tray: [3250, 4130, 257, 650, 146, 171]
+    garden's down pipe, upright 1: [4420, 4442, 90, 112, 548, 845]
+    garden's down pipe, slant 1: [4420, 4481, 90, 112, 525, 559]
+    garden's dry flap: [4448, 4492, 79, 123, 450, 530]
+    garden's down pipe, slant 2: [4459, 4526, 90, 112, 389, 457]
+    garden's down pipe, upright 2: [4504, 4526, 90, 112, 210, 400]
+    garden's down pipe, foot: [4504, 4567, 90, 133, 77, 210]
+    garden tank's ledge: [4419, 4635, 1, 14, 897, 922]
+  neighbour_plates:          # behind the inner skin: wall, along from, to, z from, to
+    dosing machine's rear shoe: [sun, 4042, 4292, 190, 530]
+    garden tank's ledge: [sun, 4410, 4630, 870, 945]
+    garden tank's front rail: [rear, 181, 281, 862, 962]
+    glass door's stay: [rear, 300, 540, 0, 160]
+  neighbour_bolts: {garden tank's ledge: [0.28, 1.2], garden tank's front rail: [0.42, 1.2]}      # kN on the hardest bolt, allowed

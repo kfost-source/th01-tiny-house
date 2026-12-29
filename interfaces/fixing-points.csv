@@ -90,10 +90,6 @@ FP-27,"Drinking tank, three cross ties on the floor",Plumbing,floor,3055,385,0,3
 FP-27,"Drinking tank, three cross ties on the floor",Plumbing,floor,3055,640,0,3.5,shared 1 and 2,,,,set
 FP-29,"Long garden tanks, front rings",Plumbing,floor,1700,775,0,2.9,shared 1,,,,set
 FP-29,"Long garden tanks, front rings",Plumbing,floor,1900,775,0,2.9,shared 1,,,,set
-FP-30,Water treatment vessels,Plumbing,floor,,,,2.83,floor 160,160x160,8,5.3,open
-FP-30,Water treatment vessels,Plumbing,floor,,,,2.83,floor 160,160x160,8,5.3,open
-FP-31,"Water treatment vessels, back",Plumbing,sun,,,,,wall 200,200x200,8,5.1,open
-FP-31,"Water treatment vessels, back",Plumbing,sun,,,,,wall 200,200x200,8,5.1,open
 FP-32,Water heater under the stairs,Plumbing,floor,160,1750,0,0.7,floor,120x120,5,3.6,set
 FP-32,Water heater under the stairs,Plumbing,floor,160,2080,0,0.7,floor,120x120,5,3.6,set
 FP-32,Water heater under the stairs,Plumbing,floor,625,1750,0,0.7,floor,120x120,5,3.6,set
@@ -247,3 +243,8 @@ FP-103,"Load rings behind the folded steps, crates",Layout,floor,4550,1090,0,2.5
 FP-103,"Load rings behind the folded steps, crates",Layout,floor,4550,1420,0,2.5,crate ring,160x160,8,2.5,drawn
 FP-104,"Garden rack, lower rear bolt, with the vine gutter's last","Garden, Shell",sun,3117.5,0,690,2.7,rack low,235x200,5,2.7,drawn
 FP-105,"Long floor plate 3, x 4,032 to 4,302","Garden, Shell",floor,4167,685,0,3.4,long 3,270x360,6,3.4,drawn
+FP-106,"Water treatment, pressure tank","Plumbing, Shell",sun,4520,0,640,0.64,bay strip,220x80,3,0.84,set
+FP-106,"Water treatment, pressure tank","Plumbing, Shell",sun,4520,0,780,0.64,bay strip,220x80,3,0.84,set
+FP-107,"Water treatment, pump, lamp, house valve, switches","Plumbing, Shell",sun,4520,0,230,0.22,bay strip,220x80,3,0.84,set
+FP-107,"Water treatment, pump, lamp, house valve, switches","Plumbing, Shell",sun,4520,0,490,0.22,bay strip,220x80,3,0.84,set
+FP-108,"Water treatment, filter with PS-101","Plumbing, Shell",rear,4676,155,505,0.46,bay rear,150x130,4,1.2,set

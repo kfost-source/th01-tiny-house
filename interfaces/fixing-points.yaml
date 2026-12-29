@@ -31,6 +31,8 @@ plates:      # shell's table of 06:04 UTC, passed on by the coordinator: allowed
   rinse bar: {size: [180, 90], thick: 4, kg: .17, kn: 2.6, holds: 2, edge: true}      # 0.47 of the allowed in the trial, SIMULATED with the foam block
   rail and rack: {size: [150, 120], thick: 5, kg: .24, kn: 2.5, holds: 3, edge: true}      # 0.57 to 0.61 of the allowed with 1.4 on the rack's bolt (section 4c)
   crate ring: {size: [160, 160], thick: 8, kg: .55, kn: 2.5, holds: 1, edge: true}      # DEC-083, section 4b: 2.5 with the neighbouring ring loaded, 3.2 alone; the ring stands 25 off the middle
+  bay strip: {size: [220, 80], thick: 3, kg: .14, kn: .84, holds: 2, edge: true}      # shell's 1.2 less its neighbours
+  bay rear: {size: [150, 130], thick: 4, kg: .21, kn: 1.2, holds: 4, edge: true}
 near:        # share of the value that is left, by free distance in mm; between them straight lines, the last one of each ASSUMED
   hole:  [[0, .8], [20, 1]]
   plate: [[0, .5], [40, .65], [80, .75], [130, .9], [163, 1]]
@@ -101,8 +103,8 @@ items:
   - {n: "Drinking tank, three cross ties on the floor", by: Plumbing, wall: floor, plate: floor 160, x: [2270, 2725, 3055], y: [385, 640], stands: 1 and 2, kn: 3.5, place: set, why: "Garden's places (gate3/garden-safe-food 6a13fd25), Plumbing has to say yes and check that the tank may reach 225 mm past the last tie. Two bolts each, 60 mm apart along y, sized for 5 kN. All six share 2.6 kN lengthwise when braking"}
   - {n: "Drinking tank, end stops", by: Plumbing, wall: any, place: gone, why: "they stand on the tank's long beams"}
   - {n: "Long garden tanks, front rings", by: Plumbing, wall: floor, x: [1700, 1900], y: [775], stands: 1, kn: 2.9, place: set, why: "one of two straps lost (gate3/garden-safe-food 6a13fd25), Plumbing has to say yes"}
-  - {n: "Water treatment vessels", by: Plumbing, wall: floor, plate: floor 160, kg: 48, count: 2, place: open, why: "the old place at x 3,414 is the dosing machine's now. The vessels stand at x 4,390 to 4,653, y 5 to 220 (cad/route/plans/gooseneck-7400.yaml): points there still to be set by plumbing"}
-  - {n: "Water treatment vessels, back", by: Plumbing, wall: sun, plate: wall 200, count: 2, place: open, why: "the same: x 3,310 lies under the dosing machine's wall shoe (DEC-089)"}
+  - {n: "Water treatment vessels", by: Plumbing, wall: any, place: gone, why: "three holders of their own in the rear corner, the last three lines of this list; the old place at x 3,414 is the dosing machine's now"}
+  - {n: "Water treatment vessels, back", by: Plumbing, wall: any, place: gone, why: "the same; x 3,310 lies under the dosing machine's wall shoe (DEC-089)"}
   - {n: "Water heater under the stairs", by: Plumbing, wall: floor, x: [160, 625], y: [1750, 2080], kg: 20, at: [350, 1892, 215], place: set, why: "10.4 kg and its water, rounded up, ASSUMED. The plate at 160/1,750 is cut beside the heater's drain hole at 67/1,690 (DEC-083)"}
   - {n: "Catch tank under the stairs, front", by: Plumbing, wall: any, place: gone, why: "no tank under the stairs any more; the feed tank stands in the rear corner (DEC-076), last line of this list"}
   - {n: "Toilet", by: Plumbing, wall: floor, x: [140, 460], y: [1070, 1390], kn: 1.5, place: set, why: "a person who sways, ASSUMED"}
@@ -178,6 +180,9 @@ items:
   - {n: "Load rings behind the folded steps, crates", by: Layout, wall: floor, plate: crate ring, x: [4550], y: [1090, 1420], kn: 2.5, place: drawn, why: "rings at x 4,575, 25 off the middle of their plates (DEC-083, section 4b), flush: 50 kg of crates, holders, plate and beam give 0.98 upward, 1.5 are left for tightening, 0.7 a strap at most. A stop against sliding and the cross strap's points are still to be drawn"}
   - {n: "Garden rack, lower rear bolt, with the vine gutter's last", by: "Garden, Shell", wall: sun, plate: rack low, x: [3117.5], z: [690], kn: 2.7, place: drawn, why: "DEC-083, section 4c: rack x 3,117, z 690, carries all weight of the rear frame; gutter x 3,050, z 705"}
   - {n: "Long floor plate 3, x 4,032 to 4,302", by: "Garden, Shell", wall: floor, plate: long 3, x: [4167], y: [685], kn: 3.4, place: drawn, why: "garden/floor_points.py: y 505 to 865, the dosing machine's rear foot; back to 6 mm (section 4c)"}
+  - {n: "Water treatment, pressure tank", by: "Plumbing, Shell", wall: sun, plate: bay strip, x: [4520], z: [640, 780], kn: 0.64, place: set, why: "shell's yes to the plates is asked; water_bay_holder in water/plumbing/plumbing.yaml: M6 at x 4,440 and 4,610, z 640 and 780; 12.5 kg with all water, though it rides drained"}
+  - {n: "Water treatment, pump, lamp, house valve, switches", by: "Plumbing, Shell", wall: sun, plate: bay strip, x: [4520], z: [230, 490], kn: 0.22, place: set, why: "shell's yes to the plates is asked; water_bay_holder in water/plumbing/plumbing.yaml: M6 at x 4,440 and 4,610, z 230 and 490; 7.5 kg with all water, though it rides drained"}
+  - {n: "Water treatment, filter with PS-101", by: "Plumbing, Shell", wall: rear, plate: bay rear, y: [155], z: [505], kn: 0.46, place: set, why: "shell's yes to the plates is asked; water_bay_holder in water/plumbing/plumbing.yaml: M6 at y 120 and 190, z 480 and 530; 4.5 kg with all water, though it rides drained"}
 outside:     # shell's plates are for the inside; nobody has a value for the outer skin
   - ["Two outdoor climate units, one over the other", "Shell, Climate", "on two uprights at the rear wall, six wall bolts with plates and bushes behind the skin (shell-rear-units.md, house draft 12). The house travels with them only after the shaker test PT-55; pull test PT-56"]
   - ["Two battery gas pipes, never joined: clamps every 0.5 m, folding joint at the roof edge, a catch for the folded top", "Gas, Pack, Build", "sun-side rear corner, x 4,960 and 5,095, to 1.5 m over the roof panels. Raised, one pipe: 57 N and 43 Nm in a 22 m/s gust, 241 N and 180 Nm at 45 (floor-battery-duct.md). Road shake not counted"]
