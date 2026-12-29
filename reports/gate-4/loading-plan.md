@@ -2,11 +2,11 @@
 
 ## Newest list, 2026-12-29: the entry steps stay on the house (DEC-097)
 
-`sim/loading/turning_steps.py`, boxes only, CALCULATED from ASSUMED sizes: **no overlap, tightest 10 mm under the neck. Load 421 kg, 512 before. The truck's rear axle takes 3,858 lb with everything counted on it, 4,059 before,** and 3,661 with each thing in its place. Cab's rack 50 of 75 kg. The buying rule of 4,160 lb stays as it is. This list wins over the older ones below, whose drawing still shows the older load.
+`sim/loading/turning_steps.py`, boxes only, CALCULATED from ASSUMED sizes: **no overlap, tightest 10 mm under the neck. Load 421 kg, 512 before. The truck's rear axle takes 3,858 lb with everything counted on it, 4,059 before,** and 3,659 with each thing in its place. Cab's rack 50 of 75 kg. The buying rule of 4,160 lb stays as it is. This list wins over the older ones below, whose drawing still shows the older load.
 
 | New or moved | kg | Place (from the ball, plus is behind it) |
 | --- | --- | --- |
-| **Flat box H:** sport things 15, screen in padding 3, steel box 1.5, the box 6 | 25.5 | on the spare wheel, x -1,310 to -525, driver's side, 135 high; stays packed in the truck |
+| **Flat box H:** sport things 15, screen in padding 3, the box 6. It holds 79 L, so 10 L of soft sport clothes ride in a bag strapped to the chairs. The empty steel box, 1.5 kg, stays in the entrance cupboard | 25.5 with the steel box | on the spare wheel, x -1,310 to -525, driver's side, 135 high; stays packed in the truck |
 | **Two laptops, cables, camera, in a padded bag** | 5 | **in the cab,** on the floor behind the passenger's seat, under a soft bag. Never in the bed: frost, wet, shaking |
 | **Two outside chairs** | 6 | beside box H, on box B and the strap gear |
 | **Table** | 6 | on edge ahead of box D, as before |
@@ -28,6 +28,25 @@
   **The truck costs 1:40 more, not 12.** The 12 minutes in [the quick plan](quick-to-move-30.md) are its whole row of loose things on leaving. No tailgate is needed: the slots are filled over the driver's side. That the table goes over the side by reach alone is ASSUMED: the mock-up tries it. It has to be done before the front step turns in.
 - **The price:** sport things and chairs are in the truck. When it drives away, they go with it.
 - **Open:** the bag of laptops is held by the seat and the bag above only; SAF-08 asks for two fixings, as for the other bags in the cab.
+
+### Weight toward the rear wall, for the hitch
+
+`sim/loading/rear_load.py`, CALCULATED from the ASSUMED household. The trailer's sums ask for about 20 kg less on the hitch, by moving about 40 kg toward the rear. This moves 55 kg and takes **20 kg off the hitch:**
+
+| What | kg | From | To | Off the hitch |
+| --- | --- | --- | --- | --- |
+| **Books** | 8 | entrance cupboard | **live in the kitchen base, x 4,456** | 4.4 |
+| **Vacuum cleaner, mop, bottles** | 8 | entrance cupboard | **live there** | 4.4 |
+| Papers in their locked box | 4 | stairs | ride there | 2.8 |
+| Pots, pans, lids | 7 | entrance cupboard, on the road | stay in their pull-out, x 2,416 | 1.3 |
+| Kettle, cooker, blender; kitchen paper | 6 | hob block | pull-out and food drawers, to make the room | -1.8 |
+| **Drinking water for the road, two canisters of 10 L** | 21.6 | x about 2,200 | **on the floor in the rear corner, sun side: x 4,230 to 4,630, y 240 to 540, up to z 300** | 8.6 |
+
+- **Minutes:** the things that live at the rear cost none, and pots stay where they are. Papers and canisters about 1 minute more, ASSUMED.
+- **Tied down:** the canisters with two straps to two rings, each strap alone enough (SAF-08), 1.3 kg. They stand beside the lying rear flight, 330 from its beam, outside the doorway, clear of the machine's can and the water treatment. **First thing out at a stop,** because one stands there to use the machine's screen.
+- **Kitchen base and hob block then hold 130 of 131 L and 29 of 55 kg, the pull-out 70 of 100 L and 12 of 12 kg:** full. A household with more puts the rest into the truck.
+- **The last metre at the rear wall:** 74 kg before, 30.5 out, about 36 in: about 80 of 134 allowed.
+- Nothing goes to the raised part. **The scale decides on every trip.**
 
 **Result: on paper nearly everything has a place, the spare wheel included. The push pole and the driver's bar of the pull test have no place yet. **The house anchors do not ride along** (coordinator, 2026-12-25, provisional): they are 1.22 or 1.52 m long and fit nowhere, so each place keeps its own set with its side plates. The rest fits, with nothing hard behind people and no kilogram more in the house, if the two window ladders ride on a rack over the truck's cab.** Hard things lie in the bed of an 8 ft truck, under a limit of 43 cm. In the cab, bench in, ride six soft bags of 7 kg and 12 L of sealed water in soft pouches. Only two people travel. Everything is still to be tried; most sizes are ASSUMED.
 

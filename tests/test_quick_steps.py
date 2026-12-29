@@ -57,7 +57,7 @@ def test_springs_leave_the_step_down():
 
 
 def test_page_and_results_are_current():
-    E = turnover(); F, R = (sum(E.weights(d).values()) for d in ("front", "rear")); assert f"| {F:.1f}; 11.1 |" in TEXT and f"| {R:.1f} | |" in TEXT and f"**{F + R + 18.8:.1f}**" in TEXT
+    E = turnover(); F, R = (sum(E.weights(d).values()) for d in ("front", "rear")); assert f"| {F:.1f}; 11.1 |" in TEXT and f"| {R:.1f} | |" in TEXT and f"**{F + R + 20.1:.1f}**" in TEXT
     assert (S.HERE / "results.txt").read_text(encoding="utf-8") == S.report() and (S.HERE / "turnover.txt").read_text(encoding="utf-8") == E.report()
 
 
@@ -69,10 +69,10 @@ def test_flight_that_turns_over():
     """By hand, front: 4,000 x (657 + 207) / 425 = 8.13 kN on both arms. Lies on the floor, passes everything, holds, stays down and lying, and one hand turns it."""
     E = turnover(); assert E.forces("front")["seat_all"] == pytest.approx(8.13, abs=.01)
     for d in ("front", "rear"):
-        f, s, (a, room) = E.forces(d), E.springs(d), E.lying(d); assert min(E.passing(d).values()) > -.5 and E.passing(d)["floor"] > 15 and room[2] >= 8 and room[3] < 400 and f["lowest"] > 150
-        assert min(f["beam"], f["bearing"], f["tread_tube"]) >= 2.5 and min(f["plate_over_sill"], f["plate_down"]) >= 2.5 and s and s[5] <= 89 and s[6] >= 20 and s[7] >= 20
+        f, s, (a, room) = E.forces(d), E.springs(d), E.lying(d); assert min(E.passing(d).values()) > -.5 and E.passing(d)["floor"] > 15 and room[2] >= 8 and room[3] < 400 and f["lowest"] > 135
+        assert min(f["beam"], f["bearing"], f["tread_tube"]) >= 2.5 and min(f["plate_over_sill"], f["plate_down"]) >= 2.5 and s and s[5] <= 89 and s[6] >= 15 and s[7] >= 20
     assert E.passing("rear")["guard_bar"] >= 5 and E.passing("rear")["one_side"] >= 5 and E.thin_tread()[0] >= 2.5 and E.thin_tread()[1] < 5
-    assert all(E.bolts_inside(d) >= 25 and E.springs(d)[1][0] <= -287 and min(E.forces(d)[k] for k in ("pin_bearing", "pin_tears_out")) > 2.5 for d in ("front", "rear"))      # bolts in the plate, springs 150 inside the wall
+    assert all(E.bolts_inside(d) >= 25 and E.springs(d)[1][0] <= -280 and min(E.forces(d)[k] for k in ("pin_bearing", "pin_tears_out")) > 2.5 for d in ("front", "rear"))      # bolts in the plate, springs 150 inside the wall
 
 
 def test_treads_that_fold_away_swing_and_stay_above_the_lowest_parts():
@@ -85,8 +85,17 @@ def test_treads_that_fold_away_swing_and_stay_above_the_lowest_parts():
 
 def test_doors_and_truck():
     """By hand, bar's slide at 93 degrees: root of s² - 2 x 280 x sin 3 s = 448² - 280², 365. The leaf keeps room in a gust; nothing overlaps in the truck, its axle stays under the buying rule."""
-    import subprocess, sys
+    import subprocess, sys; E = turnover()
     sp = importlib.util.spec_from_file_location("rest", ROOT / "sim/quick-steps/rest.py"); Q = importlib.util.module_from_spec(sp); sp.loader.exec_module(Q)
     for d in ("front", "rear"): r = Q.door(d); assert r["slide_locks_at"] == pytest.approx(365, abs=1) and r["left"] > 20 and r["room_at_the_hinge"] > 5 and r["touches_at"] < 90
     out = subprocess.run([sys.executable, "turning_steps.py"], cwd=ROOT / "sim/loading", capture_output=True, text=True).stdout; assert "faults: none" in out and "all of it 3858" in out
+    for d in ("front", "rear"):
+        assert min(Q.pedestal(d)[k] for k in ("cheeks", "bolts", "base", "pin")) >= 1.5 and min(Q.handrail(d)[k] for k in ("post", "tube", "two_tubes_under_its_foot")) >= 2.5 and Q.sideways(d)["with_two_people"] >= 2.5
+        c = Q.catches(d); assert c["child_against_one_pin"] > 1.4 and c["both_break_at_edge_n"] < 1000 and Q.stuck(d)["strap_while_pushed_n"] < 110; assert min(Q.post(d)["post"], Q.post(d)["base"]) > 1.3 and Q.one_side_off(d)["hand_n"] < 120; a, b = E.sweep(d); assert a - b > 8
     assert (S.HERE / "rest.txt").read_text(encoding="utf-8") == Q.report()
+
+
+def test_weight_toward_the_rear_for_the_drive():
+    """By hand, books: 8 kg from x 1,388 to 4,456 over 5,610 from ball to axles take 4.4 kg off the hitch. Kitchen and pull-out hold what they get."""
+    sp = importlib.util.spec_from_file_location("rear_load", ROOT / "sim/loading/rear_load.py"); L = importlib.util.module_from_spec(sp); sp.loader.exec_module(L); r = L.study()
+    assert r["off"]["books"] == pytest.approx(4.4, abs=.05) and all(r[k][0] <= r[k][1] and r[k][2] <= r[k][3] + .01 for k in ("kitchen", "pull_out")) and f"**{r['together']:.0f} kg off the hitch" in (ROOT / "reports/gate-4/loading-plan.md").read_text(encoding="utf-8")

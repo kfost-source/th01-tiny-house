@@ -1,16 +1,22 @@
 FRONT
-  pedestal: cheeks 16.95, bolts 6.93, base 3.06, pin 5.95, bolt_pull_kn 2.61
-  catches: one_pin_holds_kn 4.23, child_against_one_pin 1.47, both_break_at_edge_n 909, road_one_hook_kn 0.63
-  handrail: post 5.13, tube 3.53, two_tubes_under_its_foot 3.20, kg 5.16
-  sideways: alone 14.19, with_two_people 2.74, strut 8.36
-  life: loads 876,000, corner_mpa 17.65, lasts_mpa 36.00, factor 2.04
-  stuck: balance_deg 136, push_n 131, lands_with_j 267, spring_n 564, stroke 193, handle_n 33.81
+  pedestal: cheeks 16.30, bolts 5.29, base 1.98, pin 5.73, bolt_pull_kn 4.04
+  catches: one_pin_holds_kn 4.23, child_against_one_pin 1.47, both_break_at_edge_n 900, road_one_hook_kn 0.65
+  handrail: one_post_share 1.03, post 3.50, tube 9.30, two_tubes_under_its_foot 3.13, kg 5.16
+  sideways: alone 14.10, with_two_people 2.66, strut 8.04
+  life: loads 876,000, corner_mpa 18.29, lasts_mpa 36.00, factor 1.97
+  stuck: balance_deg 136, push_n 136, lands_with_j 276, spring_n 648, strap_n 19.45, strap_while_pushed_n 109
+  one_side_off: hand_n 96.89, work_j 212
+  post: jam_kn 4.33, foot_nm 665, post 1.52, base 1.44
+  dropped: times_two_people 2.76, plate_corner_then 1.19
   door: slide_locks_at 365, slide_when_shut 168, bar_kn 4.90, bar_in_gust_kn 0.89, room_at_the_hinge 9.00, room_at_the_edge 53.70, lost_by_gust_play_wear 23.94, left 29.76, touches_at 89.31
 REAR
-  pedestal: cheeks 15.15, bolts 6.20, base 2.74, pin 5.35, bolt_pull_kn 2.92
-  catches: one_pin_holds_kn 4.23, child_against_one_pin 1.47, both_break_at_edge_n 909, road_one_hook_kn 0.63
-  handrail: post 5.13, tube 5.89, two_tubes_under_its_foot 3.20, kg 4.90
-  sideways: alone 13.98, with_two_people 2.67, strut 7.84
-  life: loads 876,000, corner_mpa 18.18, lasts_mpa 36.00, factor 1.98
-  stuck: balance_deg 133, push_n 131, lands_with_j 260, spring_n 559, stroke 189, handle_n 33.55
+  pedestal: cheeks 14.30, bolts 4.77, base 1.81, pin 5.05, bolt_pull_kn 4.42
+  catches: one_pin_holds_kn 4.23, child_against_one_pin 1.47, both_break_at_edge_n 901, road_one_hook_kn 0.64
+  handrail: one_post_share 1.18, post 3.04, tube 12.62, two_tubes_under_its_foot 2.73, kg 4.88
+  sideways: alone 13.84, with_two_people 2.55, strut 7.39
+  life: loads 876,000, corner_mpa 19.23, lasts_mpa 36.00, factor 1.87
+  stuck: balance_deg 133, push_n 134, lands_with_j 267, spring_n 665, strap_n 19.94, strap_while_pushed_n 108
+  one_side_off: hand_n 92.45, work_j 199
+  post: jam_kn 4.29, foot_nm 660, post 1.53, base 1.46
+  dropped: times_two_people 2.55, plate_corner_then 1.22
   door: slide_locks_at 365, slide_when_shut 168, bar_kn 4.32, bar_in_gust_kn 0.69, room_at_the_hinge 11.00, room_at_the_edge 50.57, lost_by_gust_play_wear 22.10, left 28.47, touches_at 89.07
