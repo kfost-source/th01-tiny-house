@@ -275,11 +275,11 @@ energy_household:                 # 2026-12-28, the present house line by line, 
   converter_rest:   {value: 15, unit: W, owner: electrical, label: ASSUMED, basis: "one 24 V converter at rest, there are two; still to be measured, another maker states 4"}
   battery_box:      {value: 10.7, unit: W, owner: electrical, label: ASSUMED, basis: "one battery box with its cell boards, there are two: 8.7 SOURCED and 2 ASSUMED"}
   home_server:      {value: 5.5, unit: W, owner: software, label: ASSUMED, basis: "4.5 to 7, computer still to be tried (DEC-086)"}
-  days_denver:      {value: 187, unit: day/year, owner: electrical, label: SIMULATED, basis: "days on which outside power is needed: no hookup, no garden, 23.6 kWh, six roof panels; 208 with the garden's machines; was 129"}
-  days_minneapolis: {value: 272, unit: day/year, owner: electrical, label: SIMULATED, basis: "the same; 289 with the garden's machines; was 197"}
-  days_seattle:     {value: 252, unit: day/year, owner: electrical, label: SIMULATED, basis: "the same; 265 with the garden's machines; was 203"}
-  days_phoenix:     {value: 250, unit: day/year, owner: electrical, label: SIMULATED, basis: "the same; 266 with the garden's machines; was 174"}
-  days_atlanta:     {value: 269, unit: day/year, owner: electrical, label: SIMULATED, basis: "the same; 293 with the garden's machines; was 187"}
+  days_denver:      {value: 182, unit: day/year, owner: electrical, label: SIMULATED, basis: "days on which outside power is needed: no hookup, no garden, 23.6 kWh, six roof panels, four fixed on half A (electronics/power/roof_split.py); 258 with the garden's machines; was 187 with a pair that changes halves, drawn nowhere"}
+  days_minneapolis: {value: 266, unit: day/year, owner: electrical, label: SIMULATED, basis: "the same; 310 with the garden's machines; was 272"}
+  days_seattle:     {value: 241, unit: day/year, owner: electrical, label: SIMULATED, basis: "the same; 268 with the garden's machines; was 252"}
+  days_phoenix:     {value: 256, unit: day/year, owner: electrical, label: SIMULATED, basis: "the same; 300 with the garden's machines; was 250"}
+  days_atlanta:     {value: 278, unit: day/year, owner: electrical, label: SIMULATED, basis: "the same; 329 with the garden's machines; was 269"}
 
 energy_full:                      # OLD: the household lines (automation, cooking, room_devices, fans, hot_water, pumps, fridge) are replaced by energy_household; they stay only until the moisture, crop and twin studies that are locked to them run again
   garden_lights:    {value: 10.1, unit: kWh/day, owner: crop, label: SIMULATED, basis: "OLD bumper-pull body, rerun for this house still to come. DEC-007 on floor plan B with the damper shut, average of five cities, sim/moisture/options.csv"}

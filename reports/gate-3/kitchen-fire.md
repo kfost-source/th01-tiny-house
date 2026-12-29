@@ -44,7 +44,7 @@ Seconds after the alarm: middle, in brackets the range that holds 8 of 10 mixes.
 **What the door needs**
 
 1. **Fixed steps that come down with the levelling legs,** in place before anyone is inside with the hob on. A lamp with its own battery over them.
-2. **Nothing ever in front of it.** Inside: table, seat, stool, food boxes, garden bins, shoes, curtain. Outside, 1.5 m deep: diesel stand, ladder rack, ground panels, bicycles, awning legs, snow.
+2. **Nothing ever in front of it.** Inside: table, seat, stool, food boxes, garden bins, shoes, curtain. Outside, 1.5 m deep: diesel stand, ladder rack, bicycles, awning legs, snow.
 3. **Opens outward, one push, no key, no power,** 89 N or less (SYS-011), also with house and frame out of level. A screen or blind in front must open with the same push.
 4. **Safety glass,** a rail or bar so that nobody falls out by day, and a mark in the dark at knee height.
 5. **The seat moves away from it.** In the drawn plan it stands before the rear window.
