@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+const {chromium}=require('playwright');
+(async()=>{const mob=process.argv[2]=='m',b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+const p=await b.newPage({viewport:mob?{width:390,height:760}:{width:1200,height:760},hasTouch:mob,isMobile:mob});p.on('pageerror',e=>console.log('ERR',e.message));await p.route('**/fonts.*',r=>r.abort());
+let bytes=0;p.on('response',async r=>{const n=+(r.headers()['content-length']||0);bytes+=n});await p.goto('http://localhost:8123/th01-demo/');await p.waitForFunction(()=>window.TH,null,{timeout:60000});await p.waitForTimeout(900);console.log('page MB',(bytes/1e6).toFixed(2));
+const T='wt'+(mob?'m':'d')+'_',s=n=>p.screenshot({path:T+n+'.jpg',type:'jpeg',quality:85});await s('0');await p.click('#vWalk');
+const go=(tx,ty,max=12)=>p.evaluate(([tx,ty,max])=>{const T=TH,c=T.cam;let t=0;const key=(k,c)=>dispatchEvent(new KeyboardEvent(k,{code:c}));key('keydown','KeyW');const rr=T.gl.render;T.gl.render=()=>{};let d,hit=9;while(t<max){const x=c.position.x,y=-c.position.z;d=Math.hypot(tx-x,ty-y);if(d<.08)break;T.look(tx,ty);T.frame(1/60);t+=1/60;if(c.position.y<1.7&&-c.position.z<1.05&&-c.position.z>-1.05&&c.position.x>-4.2&&c.position.x<1.1)hit=Math.min(hit,c.position.x)}key('keyup','KeyW');for(let i=0;i<50;i++)T.frame(1/60);T.gl.render=rr;return [c.position.x,-c.position.z,c.position.y,d,hit].map(v=>+v.toFixed(2))},[tx,ty,max]);
+for(const [n,x,y,l] of [['1side',2,-3.2,[0,0,1.2]],['2bed',.6,-1.8,[0,0,1.1]],['3front',-6.2,-1.6,[-3,0,1]],['4through',2.5,.0,[0,0,1]],['5far',-1.5,3.2,[-1,0,1.1]],['6under',1.6,1.3,[0,0,1.2]]]){console.log(n,JSON.stringify(await go(x,y)));await p.evaluate(l=>{TH.look(...l);TH.frame(1/60,true)},l);await p.waitForTimeout(60);await s(n)}
+await b.close()})()

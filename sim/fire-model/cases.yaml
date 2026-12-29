@@ -1,0 +1,92 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# VT-14, first fire model: plain blocks about the size of the shorter gooseneck, bed over the truck. NOT a drawing of TH-01.
+# Read by make.py, which writes one input file per case for Fire Dynamics Simulator (FDS). Meters, seconds. "Hand sum" is sim/fire.
+# Places follow cad/route/plans/gooseneck-7400.yaml on gate2/interior-short (374a64e), battery behind the wheels as in reports/gate-2/finalists.md there. x from the inside of the lower
+# front wall to the rear, the deck has negative x; y from the sun-side wall; z from the lower floor. All rounded to 0.1 m, so that the coarse and the fine grid see the same rooms.
+space: [-2.5, 4.7, 0.0, 2.1, 0.0, 2.4]      # hand sum: 4.676 x 2.146 x 2.440 and 2.450 x 2.146 x 1.377 m
+solids:                     # plain blocks, ASSUMED. Garden and shelves stand open, the garden's glass is left out
+  outside, below the deck: [-2.5, 0.0, 0.0, 2.1, 0.0, 1.0]            # deck floor 1.063
+  bed: [-2.5, -0.5, 0.0, 1.5, 1.0, 1.2]
+  bathroom with its door shut: [0.0, 1.2, 0.0, 1.5, 0.0, 2.1]         # the shelf space over it stays open
+  cleaning and mushroom cabinet: [1.2, 1.6, 0.0, 0.6, 0.0, 2.1]
+  stair 4: [0.0, 0.2, 1.5, 2.1, 0.0, 0.8]                             # five rises, the last one to the deck
+  stair 3: [0.2, 0.5, 1.5, 2.1, 0.0, 0.6]
+  stair 2: [0.5, 0.7, 1.5, 2.1, 0.0, 0.4]
+  stair 1: [0.7, 1.0, 1.5, 2.1, 0.0, 0.2]
+  hob cupboard: [2.0, 2.6, 1.5, 2.1, 0.0, 0.9]
+  wall cupboard over the hob: [2.0, 2.6, 1.8, 2.1, 1.5, 2.3]
+  power bay with shelves below: [2.6, 3.8, 1.5, 2.1, 0.0, 2.4]
+  sink and refrigerator: [3.8, 4.7, 1.5, 2.1, 0.0, 0.9]
+  garden tanks: [1.6, 2.2, 0.0, 0.8, 0.0, 0.5]
+  dosing machine with shelves above: [3.6, 4.6, 0.0, 0.6, 0.0, 2.4]
+  climate unit, rooms: [1.2, 1.6, 0.0, 2.1, 2.1, 2.4]                 # hangs under the ceiling right across the house and holds smoke back from the bed
+  climate unit, garden: [1.6, 2.0, 0.8, 2.1, 2.1, 2.4]
+bed_wall: {x: [-0.1, 0.0], fixed_y: [0.0, 1.6], door_y: [1.6, 2.1], z: [1.0, 2.4]}      # sliding door 508 x 1,377 clear at the head of the stairs. Without the door there is no wall either, only the open edge
+places:                     # x, y and heights. Windows in the hand sum: 1.68 a third up the opening, 1.94 its middle case, 2.21 sitting up in bed. 1.35, 1.65 and 1.85 are about 0.3, 0.6 and 0.8 above the deck, asked by reports/gate-3/bed-fire.md
+  far bed window: {at: [-1.35, 1.95], heads: [1.35, 1.65, 1.85, 1.95, 2.15]}
+  sun bed window: {at: [-1.55, 0.15], heads: [1.35, 1.65, 1.85, 1.95, 2.15]}
+  pillow sun side: {at: [-2.15, 0.35], heads: [1.35, 1.65, 1.85]}
+  pillow far side: {at: [-2.15, 1.25], heads: [1.35, 1.65, 1.85]}
+  bed doorway: {at: [-0.25, 1.85], heads: [1.35, 1.65, 1.85]}
+  front door: {at: [1.45, 1.95], heads: [0.55, 1.15, 1.65]}
+leaks:                      # cracks of the closed house, 200 cm2 in all as in the hand sum, ASSUMED
+  front door: [1.0, 1.8, 2.1, 2.1, 0.0, 2.0]
+  far bed window: [-1.8, -0.9, 2.1, 2.1, 1.4, 2.2]
+  sun bed window: [-2.0, -1.1, 0.0, 0.0, 1.4, 2.2]
+leak_total: 0.0200          # m2; what the bed windows do not have is at the front door
+leak_at_bed: {open: 0.0040, stands open: 0.0080, shut 10: 0.0020, shut 30: 0.0040, shut 100: 0.0077}      # m2, both bed windows together. Swelling gas leaves through the bed space only if it can get out there; these give the share of the hand sum: 4.8, 13 and 33% (CALCULATED by the separate reader)
+leak_split: 0.0080          # ASSUMED, nearer to a real house. Used for all bed fires and for cases marked split
+crack_flow: 0.65            # share of a crack's area that the flow uses, ASSUMED, sim/fire/options.yaml. FDS counts all of it, so the areas are written times this
+fires:                      # growth in kW/s2 up to `hold`, then steady: a fire in so small a house runs out of air, and fuel that kept coming would only blow up the house in the model. Nothing else catches fire: walls and furniture only take up heat
+  kitchen: {xb: [2.0, 2.6, 1.5, 2.1, 0.9, 0.9], growth: 0.01172, hold: 150, hand: kitchen}      # medium, SOURCED S1 of sim/fire/inputs.yaml
+  battery: {xb: [3.9, 4.5, 0.8, 1.4, 0.0, 0.0], growth: 0.01172, hold: 150, hand: battery box}      # behind the wheels; gas and flame come up through the floor. No blast and no battery gas in the model
+  wall: {xb: [2.9, 3.5, 1.5, 1.5, 1.3, 1.9], growth: 0.01172, hold: 150, hand: power bay}           # the lining of the power bay fails into the room
+  bed: {xb: [-2.2, -1.6, 0.5, 1.1, 1.2, 1.2], growth: 0.00293, hold: 240}                 # middle of the head half. reports/gate-3/bed-fire.md, case 1 of its list; its cap of 525 kW would come at 423 s
+  bed, foot end: {xb: [-1.2, -0.6, 0.5, 1.1, 1.2, 1.2], growth: 0.00293, hold: 240}
+  bed, hard start: {xb: [-2.2, -1.6, 0.5, 1.1, 1.2, 1.2], growth: 0.0117, hold: 150}
+  bed, small face: {xb: [-2.0, -1.8, 0.7, 0.9, 1.2, 1.2], growth: 0.00293, hold: 240}      # the same heat from a ninth of the area: shows how much the ASSUMED 0.6 x 0.6 m matters
+fuel: {heat_of_combustion: 24000, soot_yield: 0.038, co_yield: 0.018, extinction: 7580, formula: {C: 1, H: 1.8, O: 0.39, N: 0.05}, src: "values of sim/fire/inputs.yaml; formula ASSUMED, its oxygen chosen so that FDS gives 13,100 kJ per kilogram of oxygen as there"}
+alarm: {limit: 0.0523, lag: 10, shuts_in: 10, src: "limit SOURCED, lag and closing time ASSUMED: sim/fire, S8 and level middle"}
+detectors: {over the bed: [-1.35, 1.05, 2.35], room: [2.35, 1.05, 2.35]}
+wall: {inside: 0.0008, foam: 0.135, outside: 0.0012, skin: {k: 0.3, cp: 1.2, rho: 1900}, core: {k: 0.034, cp: 1.45, rho: 33}, label: "thicknesses, densities and foam conductivity from params/th01.yaml; skin conductivity and both heat capacities ASSUMED. The foam does not melt in the model"}
+limits: {temperature: 60, sight: 3, co: 0.0014}      # SAF-10
+starved: 0.8                # a run counts only until its heat falls under this share of the planned heat: after that neither carbon monoxide nor pressure is right
+door: {leaf: [0.508, 1.377], rub: [0.1, 0.5], force: 22}      # m; share of the pressure force that resists sliding, ASSUMED, rollers to rubber seals, closer and seal friction not in it; N asked of one hand
+cracks: {open: null, stands open: 0, shut 10: 0.0010, shut 30: 0.0030, shut 100: 0.0100}      # m2 round the shut door; open: no wall and no door; stands open: the wall with its 0.5 m doorway, the door never shuts
+reopen: {after: 30, for: 10, body: [1.6, 2.1, 1.0, 1.7]}      # s after the alarm people open the door, ASSUMED, near the hand sum's 22 to 52 s; a body fills y, z of the doorway, its lower half
+runs: {end: 420, bed_end: 300, coarse: 0.1, fine: 0.05}
+burn: {k: 4.0, n: 1.36}      # minutes until bare skin burns = 4 / q^1.36, q in kW/m2, SOURCED B4 of sim/fire/bed_fire.yaml on gate3/bed-fire. Counted as if somebody stayed at that place from the start
+cases:                      # in the order in which they are worth running: fire, door, and what is different
+  bed open: [bed, stands open]
+  bed shut: [bed, shut 30]
+  bed open fine: [bed, stands open, fine]
+  bed shut fine: [bed, shut 30, fine]
+  bed reopened: [bed, shut 30, reopen]
+  bed reopened, body in the way: [bed, shut 30, reopen, body]
+  bed foot open: ["bed, foot end", stands open]
+  bed foot shut: ["bed, foot end", shut 30]
+  bed hard open: ["bed, hard start", stands open]
+  bed hard shut: ["bed, hard start", shut 30]
+  bed small face open fine: ["bed, small face", stands open, fine]
+  bed small face shut fine: ["bed, small face", shut 30, fine]
+  bed without wall: [bed, open]
+  kitchen open: [kitchen, open]
+  kitchen shut 30: [kitchen, shut 30]
+  kitchen shut 100: [kitchen, shut 100]
+  kitchen shut 10: [kitchen, shut 10]
+  battery open: [battery, open]
+  battery shut 30: [battery, shut 30]
+  battery shut 100: [battery, shut 100]
+  battery shut 10: [battery, shut 10]
+  wall open: [wall, open]
+  wall shut 30: [wall, shut 30]
+  wall shut 100: [wall, shut 100]
+  wall shut 10: [wall, shut 10]
+  kitchen shut 30, window cracks: [kitchen, shut 30, split]
+  kitchen open fine: [kitchen, open, fine]
+  kitchen shut 30 fine: [kitchen, shut 30, fine]
+  battery open fine: [battery, open, fine]
+  wall open fine: [wall, open, fine]
+bed_hand:                   # seconds left after the alarm: low, middle, high of 8 in 10 random mixes, for the first of two people. sim/fire/bed_fire.txt on gate3/bed-fire, 1d44990, cases 1 and 1a. The windows open during the escape there, here they stay shut. "Bed" cases at 0.1 m are rehearsals: the door is judged by the fine pair
+  stands open: [83, 158, 230]
+  shut 30: [36, 114, 199]
