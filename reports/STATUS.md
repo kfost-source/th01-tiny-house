@@ -7,7 +7,7 @@
 - **What it is:** the program that runs water, power, climate and garden, tried in a simulated house. **A simulation only, away from people.** Page: [controls.md, eighth round](gate-1/controls.md), decision DEC-081.
 - **New:** it watches the water lock (lines 494 to 499, 930), counts the rinse after a scald trip, feeds the garden from 24 L, calls a garden tank that leaks or overfills, starts pump and heater one after the other after every blackout, and says when dry taps wait for the water reset.
 - **Stricter, as the pages ask:** 90% in both battery halves at bedtime on every night with shore power; everybody out at 28 °C without cooling, and at 40% of one half on battery in the cold; nobody who needs help alone from 25 °C; hot water lamp after an hour at 60 °C; taps rest at 75% of the front grey tank; road water 4, 3 and 2 L; alarm test for 19 devices.
-- **Fault cases (SIMULATED):** @@STATUS@@
+- **Fault cases (SIMULATED):** 43,220 run. **306 fail, 14 of them silent** (263 and 17 the round before). 44 of the 46 new failures belong to one new demand: the garden's feed tank leaks while something else is broken, and nobody is told by name. 6 of the 17 older silent ones are gone. Next: a call from the feed tank's own level.
 - **Five separate readers, 48 findings,** mended with tests or in the open list. **The mends of the last ten are read by their author only.**
 - **Unproven or unmet:** no trial on real parts; hot water stays forbidden (SAF-18), sleeping aboard too. The program has no wire that shuts the main valve for a leak it finds alone, and sees neither relay of the water chain.
 - **Next:** wiring draws the wires asked for; round 9: shorter alarm round (SAF-45), more real switches in the simulated house.
