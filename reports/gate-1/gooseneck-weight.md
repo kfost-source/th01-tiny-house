@@ -183,7 +183,7 @@ The front steps are no longer on this list: with their plate, arms and the landi
 | Hitch at its limit as shown, provisional | 1,225 |
 | **Together** | **1,978 kg, 4,361 lb** |
 
-**Wanted: a door sticker of at least 4,500 lb** (SAF-05), which leaves about 63 kg, 13 once both people weigh 100 kg; 4,200 lb were enough until the front steps grew. **No truck is proven yet:** the best single-wheel example in `gooseneck.md` has 3,807 lb. Single rear wheels and a truck rated at most 13,500 lb keep truck and house within 26,000 lb of ratings (legal study, in review). Rear axle rating minus the weighed empty rear axle: the load needs 4,101 lb of it, 4,157 with 120 kg of belongings, counted in full on the axle; **4,160 is the rule for buying since 2026-12-29** ([loading plan](../gate-4/loading-plan.md)). The sticker on the truck itself counts.
+**Wanted: a door sticker of at least 4,500 lb** (SAF-05), which leaves about 63 kg, 13 once both people weigh 100 kg; 4,200 lb were enough until the front steps grew. **No truck is proven yet:** the best single-wheel example in `gooseneck.md` has 3,807 lb. Single rear wheels and a truck rated at most 13,500 lb keep truck and house within 26,000 lb of ratings (legal study, in review). Rear axle rating minus the weighed empty rear axle: the load needs 4,070 lb of it, 4,126 with 120 kg of belongings, 4,169 when two people weigh 100 kg each, counted in full on the axle; **4,160 is the rule for buying since 2026-12-29** ([loading plan](../gate-4/loading-plan.md)). The sticker on the truck itself counts.
 
 ## Rules that come with the weight
 

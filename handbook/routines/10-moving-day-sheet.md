@@ -15,7 +15,7 @@
 **The evening before, by daylight: 2 h 50 of work**
 
 - [ ] Ground panels, if out, in **while dry.** <!-- SAF-09, guides -->
-- [ ] Pick, tie vines, mushrooms. Dosing machine, its can empty, its two legs and diagonal on, no acid travels. <!-- food, dosing -->
+- [ ] Pick, tie vines, mushrooms. Dosing machine, its can empty, its holder looked at, no acid travels. <!-- food, dosing -->
 - [ ] Belongings boxed; box B into the [truck](8-packing-the-truck.md). <!-- guides -->
 - [ ] Waste tanks empty. Last shower over: water heater's breaker off. **It still scalds next morning.** <!-- SAF-34, guides -->
 - [ ] **Ladders, prop, anchors stay tonight.** <!-- SAF-16, SAF-17, SAF-40 -->

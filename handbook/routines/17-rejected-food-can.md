@@ -38,7 +38,7 @@ Also after three idle days, before a restart, and before every new acid bottle. 
 
 ## Before a drive
 
-- [ ] Can empty. **The machine's two legs and the diagonal tube back on: eight bolts, about 15 minutes.*** <!-- dosing, SAF-08 -->
+- [ ] Can empty. **The machine's holder stays on, always. Look: both legs, sheet, paint marks.* Taking a leg off is forbidden until a table carries the machine.** <!-- dosing, SAF-08 -->
 
 **Every month:** rinse the can with water, chlorine forbidden. Lift both floats: machine stops?* <!-- dosing -->
 

@@ -40,7 +40,7 @@ Footnote: Ram's [2026 chassis cab](https://www.stellantisfleet.com/content/dam/f
 
 ## Newest load: which trucks still pass
 
-**IN FORCE since 2026-12-29: rear axle rating less the weighed empty rear axle, full tank and all options on, at least 4,160 lb (4,100 before). The door sticker stays at 4,500 lb or more.** The stand for the entry steps, the ground boards and other parts ride in the truck now (DEC-092). Counted in full on the rear axle the load is 4,101 lb with 94 kg of belongings, 4,157 with the booked 120; by each thing's place it is 3,852 (CALCULATED, `sim/loading/front_steps.py`).
+**IN FORCE since 2026-12-29: rear axle rating less the weighed empty rear axle, full tank and all options on, at least 4,160 lb (4,100 before). The door sticker stays at 4,500 lb or more.** The stand for the entry steps, the ground boards and other parts ride in the truck now (DEC-092). Counted in full on the rear axle the load is 4,070 lb with 94 kg of belongings, 4,126 with the booked 120; by each thing's place it is 3,828 (CALCULATED, `sim/loading/front_steps.py`). **That is for two people of 75 kg. Heavier people: ask 0.85 lb more for each kilogram;** two of 100 kg with 120 kg of belongings need 4,169 lb.
 
 | Ford F-350 2025, 7.3 l gas, larger tyres | Left on the rear axle, lb | Against 4,160 |
 | --- | --- | --- |
@@ -48,7 +48,7 @@ Footnote: Ram's [2026 chassis cab](https://www.stellantisfleet.com/content/dam/f
 | The same, if the published weight leaves the fuel out | 4,155 | **5 short, fails** |
 
 - **So the scale decides, before buying.** The empty weight comes from a car listing site; options over the axle use up the 190.
-- **A truck that shows less than 4,160 stays out.** The packing page allows 94 kg of belongings, which leaves about 59 lb unused.
+- **A truck that shows less than 4,160 stays out.** The packing page allows 94 kg of belongings, which leaves about 90 lb unused.
 - **Sticker:** the whole load is 1,978 kg, 4,361 lb, with two people of 75 kg and 120 kg of belongings: 63 kg to spare at 4,500 lb. **With two people of 100 kg 13 are left.** The gas Ford's 4,796 before options leaves more.
 - The gas Chevrolet has 172 to spare here and misses the sticker; the diesel Ford has about 20 by a guessed weight, so it counts as failing until weighed; both Rams fail.
 
