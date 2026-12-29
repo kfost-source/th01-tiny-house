@@ -80,6 +80,17 @@ def vent():
     return o
 
 
+def stuck_flap():
+    """The heater's drain flap outdoors sticks and nobody is there: does all water find its way into the front dirty tank?"""
+    h = D["heater_outlet"]; w = h["second_way"]; e = C.empties(D)[1]; q = max((e[n]["litres"] + e[n]["pushed_out_by_vessel"]) / C.drain_minutes(D, e[n]["litres"] + e[n]["pushed_out_by_vessel"], e[n]["top_m"], e[n]["bottom_m"]) for n in ("heater", "coil")) * 2 / 60      # L/s, both valves open, start faster than the mean: factor 2 on the larger mean
+    over = 1000 * (q / 1000 / (1.8 * h["sump"]["weir"]["wide"] / 1000)) ** (2 / 3); a, b = w["pipe"][:2]; run = math.dist(a[:2], b[:2]); fall = (a[2] - b[2]) / run; d = w["bore_mm"] / 1000; deep = next(y for y in range(1, 100) if (lambda t: (d * d / 8 * (t - math.sin(t))) ** 3 * 9.81 / (d * math.sin(t / 2)))(2 * math.acos(1 - 2 * y / 100)) >= (q / 1000) ** 2) / 100 * d; level = a[2] - w["bore_mm"] / 2 + 1500 * deep + max(0, run * math.tan(math.radians(1)) - (a[2] - b[2]))      # critical depth at the drop, energy 1.5 times that, house leaning 1 degree against the pipe
+    box = h["sump"]["box"]; wide = (box[1] - box[0]) * (box[3] - box[2]) / 1e6; inlet = a[2] / 1000 - d / 2; v, g, p0 = D["nodes"]["AC-102"]["vessel"], 1.4, 3.4; left, z, top = (v - gas(v, g, p0)) / 1000, inlet, 0.0      # first seconds: the vessel presses, heater hot at 3.4 bar (sim/road-and-leaks), both valves open, flap outdoors shut
+    for _ in range(4000):
+        press = v * (g + ATM) / (v - 1000 * left) - ATM if left > 0 else 0.0; jet = D["drain"]["cd"] * C.area(D["drain"]["valve_bore_mm"]) * math.sqrt(2 * (100 * press + 9.81 * .5)); left -= .005 * jet; out = math.pi / 4 * d * d * math.sqrt(2 * 9.81 * max(0.0, z - inlet) / 4); z = max(inlet, z + .005 * (jet + q / 2000 - out) / wide); top = max(top, z)      # 4: entry, duckbill, bend, wall and the speed itself; the pull of the drop behind the bend is left out
+    room = lambda s: C.used_litres(D, 1.0)["front, grey"] * (1 - s); comes = sum(e[n]["litres"] + e[n]["pushed_out_by_vessel"] for n in ("heater", "coil", "cold", "hot"))
+    return dict(litres_a_second=round(q, 3), stands_over_the_weir_mm=round(over, 1), pipe_falls=round(fall, 3), highest_water_z_leaning_1_degree=round(max(level, h["sump"]["weir"]["z"] + over)), first_burst_highest_z=round(1000 * top), lid_z=h["sump"]["lid_z"], comes_l=round(comes, 1), room_l={"at 90%": round(room(.9), 1), "at its own stop": round(room(D["tank_stops"]["front, grey"]), 1)}, grey_days_at_its_stop=round(C.used_litres(D, D["tank_stops"]["front, grey"])["front, grey"] / D["used_l_day"]["front, grey"], 1))
+
+
 def overflow():
     """Litres a second over the crest, with the water at the trays' notch; same with the house 1 degree out of level between trays and crest."""
     o = D["rear_tank_overflow"]; a = math.pi / 4 * (o["bore_mm"] / 1000) ** 2; w = [v for v in o["way"]]; m = sum(math.dist(p, q) for p, q in zip(w, w[1:])) / 1000; tilt = math.radians(1) * 1.45; f = lambda h: round(1000 * a * math.sqrt(2 * 9.81 * h / (2.5 + .03 * m / (o["bore_mm"] / 1000))), 2)
@@ -102,12 +113,12 @@ def tail():
 
 
 def clash():
-    meant = lambda a, b: a.startswith("entry") and b.startswith("entry") or "heater's box" in (a, b) and (a + b).count("with rod")      # one pipe run; the wool leaves the rods their corner
+    meant = lambda a, b: "relief funnel" in (a, b) and "with rod" in a + b or a.startswith("entry") and b.startswith("entry") or "heater's box" in (a, b) and (a + b).count("with rod")      # one pipe run; the wool leaves the rods their corner
     return [f"{g}: {a} / {b}" for g, o in boxes().items() for (a, p), (b, q) in combinations(o.items(), 2) if not meant(a, b) and all(p[i] < q[i + 1] and q[i] < p[i + 1] for i in (0, 2, 4))]
 def weight(): k = D["kg_open_points"]; return dict(draft_13_kg=round(sum(D["kg_draft13"].values()), 2), added_kg=round(sum(k.values()), 2), likely_sum_before_kg=5668, limit_kg=5670, could_come_out_kg=round(sum(q["kg"] for q in D["could_come_out"]), 2))
 
 
-def main(): r = dict(behind_the_house_valve=house_valve(), hot_without_cold={"hot valves wait for the cold side": hot_without_cold(), "as wired today": hot_without_cold(False)}, rear_tank=rear_tank(), overflow=overflow(), overflow_end=tail(), vent=vent(), pressure_to_spare_bar=hot_side(), in_the_way_to_the_rooms_funnel=reach(), clash=clash(), weight=weight()); (HERE / "plumbing_points.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
+def main(): r = dict(behind_the_house_valve=house_valve(), hot_without_cold={"hot valves wait for the cold side": hot_without_cold(), "as wired today": hot_without_cold(False)}, rear_tank=rear_tank(), overflow=overflow(), overflow_end=tail(), vent=vent(), stuck_flap=stuck_flap(), pressure_to_spare_bar=hot_side(), in_the_way_to_the_rooms_funnel=reach(), clash=clash(), weight=weight()); (HERE / "plumbing_points.json").write_text(json.dumps(r, indent=1) + "\n", encoding="utf-8"); return r
 
 
 if __name__ == "__main__": print(json.dumps(main(), indent=1))

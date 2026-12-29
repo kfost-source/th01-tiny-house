@@ -2,6 +2,8 @@
 
 **Status, 2026-12-25:** a draft for the owner's decision, for floor plan 5 with the shared drying. A separate reader checked the count; the corrections are in. Figures from other studies were taken over, second check still due.
 
+**Checked again on 2026-12-28:** the house itself now draws 94 W more, day and night (safety relays and climate machines on standby). **A and B keep their 343 and 205 g if the hookup carries that too,** for about 1,150 and 960 kWh a year more than the table shows. **Out of the same limit they fall to at most about 282 and 173, and C falls from 32 to at most about 12 g.** The table shows the count of 25 December; details in [plan-5-food.md](../gate-2/plan-5-food.md#closing-check-of-28-december). The recommendation, A, gets stronger.
+
 **The question for the owner:** should the garden run on a hookup, on a little of it, or only on the house's own sun? The brief asks for 800 g of fresh food a day. No choice reaches that.
 
 **Plain answer first: with six solar panels the garden needs a hookup.** Off the grid it gives next to nothing.

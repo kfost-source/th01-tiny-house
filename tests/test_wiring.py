@@ -631,7 +631,7 @@ def test_every_part_of_the_wait_shuts_both_hot_valves():
     for e in (dict(PSC=False), dict(PRS=False), dict(UVOK=False), dict(ZSH=True), dict(FLOOR=False), dict(PSW=False, PSH=False, FSW=False)): assert "XV106" not in W.running().set(**e).run, e
     for c in ("917", "922", "923"): assert not hot & W.running().fault(cut=[c]).run, c
     h = W.running(); h.hold = {"KDT"}; h.set(PSW=False, PSH=False, FSW=False); assert "XV102" in h.run and not hot & h.run      # the end of a draw: hot shuts first
-    for held in (dict(LW90=False), dict(TAPS=False), dict(SM=False), dict(HOBA=False), dict(PARK=False)):      # something holds the house valve shut while the cold side keeps its pressure: found by a second reader
+    for held in (dict(LW90=False), dict(LG75=False), dict(TAPS=False), dict(SM=False), dict(HOBA=False), dict(PARK=False)):      # something holds the house valve shut while the cold side keeps its pressure: found by a second reader
         for f in (dict(cut=["921"]), dict(weld=[("908", "/KZS")])): h = at_rest(W.running().fault(**f)).set(**held).set(PSH=True, PSW=True); assert "XV102" not in h.run and not hot & h.run, (held, f)
     for r in ("KHW", "KDH", "KDT", "KZS"):      # and no stuck helper takes away a scald trip
         assert "XV105" not in W.running().fault(stuck=[r]).set(TRIPA=False).run and "XV106" not in W.running().fault(stuck=[r]).set(TRIPB=False).run, r
@@ -697,6 +697,11 @@ def test_the_drain_relays_leave_the_alarm_batteries_alone():
     for l in W.LINES:
         if l["key"] in ("524", "525", "526", "527", "528", "529"): assert l["from"] == ["V24E"]
     h = W.House(primary=set(W.C["primary"]) - {"L48A", "L48B"}).start().set(COVA=False).set(COVD=True, OUT10=True, LVR=False); assert "ROOMUNIT" in h.run      # both batteries dead, post direct, funnel full, cold: it heats
+
+
+def test_front_tank_rests_the_taps_at_each_mark():
+    """Plumbing, 2026-12-28: grey side 75%, toilet side 90%, by wire."""
+    for mark in ("LG75", "LW90"): h = W.running().set(**{mark: False}); assert not {"XV102", "XV105", "XV106"} & h.run and W.UNITS <= h.run and "XV102" in h.set(**{mark: True}).run, mark
 
 
 def test_no_supply_of_one_half_stops_both_units():

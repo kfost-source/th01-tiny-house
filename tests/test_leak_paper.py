@@ -29,3 +29,9 @@ def test_fans_running_and_landing():
 def test_vents_keep_their_distance_from_the_air_we_draw_in():
     q = L.intakes(); assert all(v["rear tank's vent"] >= 3.048 for v in q.values())
     assert max(v["front tank's vent from x, at y 60 / 1,073 / 2,080"][0] for v in q.values()) == 2946 and "2,946" in PAGE
+
+
+def test_one_place_counts_for_the_tank_and_an_uneven_share_can_burn():
+    r = lambda h, n: round(100 * L.dead(h, 490, n))
+    assert (r(.257, 1), r(.287, 1), r(.257, 4), r(.287, 4)) == (429, 391, 246, 215) and "391 / 547%" in PAGE
+    assert abs(L.uneven(share=.25)[1] - L.blowing(490)) < 1e-9 and [round(100 * v) for v in L.uneven(share=1.)] == [86, 118]

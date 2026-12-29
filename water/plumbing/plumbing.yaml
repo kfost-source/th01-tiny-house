@@ -212,7 +212,7 @@ used:                        # fixture: where the water leaves the fixture (cent
   - {id: D4, a: "Toilet, straight down", fixture: [300, 1227], at: [300, 1227], into: "front, toilet", size: "3 in", m: 0.3}
   - {id: D3, thin: true, a: "Kitchen sink, dry trap standing upright under the waste, no U-bend", fixture: [4456, 1851], at: [4340, 1635], into: "rear, kitchen", size: "1 1/2 in", m: 0.6, way: [[4456, 1851, 717], [4456, 1851, 250], [4340, 1635, 200], [4340, 1635, -140]]}      # middle of the pipe; sink from cad/route/kitchen.yaml (gate2/parts-library)
   - {id: D9, thin: true, a: "Capped funnel for the dosing machine's can (DEC-057, provisional): poured out by hand, only at pH 7 or more. Cap gas-tight, flush with the floor", fixture: [4352, 590], at: [4352, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.2}
-  - {id: D7, a: "Funnel of the heater's relief valves, metal pipe along y 1,750, turning at x 600 (clear of the small tank's posts), dry trap", fixture: [200, 1750], at: [600, 1667], into: "front, grey", size: "1 1/4 in", m: 0.8}
+  - {id: D7, a: "Heater's sump: relief valves, and the heater's drain if its own flap sticks. Under the wool box, dry trap upright in the floor", fixture: [122, 1657], at: [440, 1667], into: "front, grey", size: "1 1/4 in", m: 0.5}
 used_l_day: {"front, toilet": 12, "front, grey": 32, "rear, kitchen": 21}      # toilet sized for 12, 8 likely; shower 24 and basin 8; kitchen 12, cleaning 2, dosing machine 4.2, old plant water 2.9
 # Water that stays in a part after draining. Litres ASSUMED. breaks: what a freeze may crack
 pockets:
@@ -230,11 +230,34 @@ ways_out:                    # mm, on the outside of the walls, layout d357b2d. 
   bed window far: [[-1800, 2283], [-850, 2283]]
 floor_drains:                # holes for frost and leaks, DEC-055: none between x 2,540 and 3,760, none through the wheel cover (a tyre fire stands behind it)
   "tank: hand drain and frost valve": {at: [2440, 660], pipe_mm: 60}      # 50 mm pipe from the tray's pocket forward under the tank
-  "heater: DV-103, 107": {at: [65, 1690], pipe_mm: 45}      # DEC-074
+  "heater: DV-103, 107": {at: [67, 1690], pipe_mm: 50}      # DEC-074; shell and trailer, 2026-12-28: 2 mm to the rear, cut 50, sleeve 50 by 44
   "tray of the tank, leaks": {at: [2440, 480], pipe_mm: 48}
   "pump, suction, cold: DV-104, 106, 102": {at: [4560, 110], pipe_mm: 60}      # about 5 L; all three valves stand in the rear corner over one funnel. The kitchen's own hole at 4,540/2,060 is given up, 2026-12-26
-heater_outlet:               # 2026-12-28, for the hole of DEC-074 at 65/1,690. Both frost drains of the heater stand side by side in the corner of front and stair wall; the wool box leaves them that corner
-  {valves: {DV-103: [54, 1690, 40], DV-107: [96, 1690, 40]}, rods: {to_z: 450, thick: 10, why: "a hand cannot reach 0.27 m down into the wool's corner: each knob gets a rod up to a lever over the wool, reached through the lifted third tread, 0.15 to 0.4 m forward of it, under the fourth step (z 691)", lever: "30 mm long, quarter turn, DV-103 swings toward the front wall, DV-107 toward the room", feeds: "from E-101 and HC, way into the corner still to be drawn"}, rim_tape: [28, 116, 1668, 1712, 30], corner_free: [10, 125, 1642, 1735, 0, 380], funnel: [28, 116, 1668, 1712, 4, 32], pipe: [[65, 1690, 32], [65, 1690, -410]], outside_mm: 40, bore_mm: 36, stands: 90, flap: "dry flap in the pipe, z -60 to -10; pipe and flap come out DOWNWARD after a coupling under the floor is undone. STUCK SHUT it would send 18 L of up to 65 °C into the stairs. Funnel and pipe hold 0.12 L over it and hide from the eye. So a cup of water goes through a tube into the funnel at every set-up and each autumn and has to arrive below; at the funnel's rim sits a tape with its own battery and buzzer; DV-107 is opened for ONE second first (0.1 L), silence, then fully, then DV-103. OPEN: a frost valve that opens by itself with nobody there meets the same stuck flap; against cold air: the frost valves above open at 3 °C and would empty the heater in any cold night", hose_end: [3100, -900], hose_m: 4.6, hose_bore_mm: 25, gap_mm: 40}      # hose laid on arrival to the same place as the drinking tank's, under the house, all of it falling; open drop of 40 into its funnel, so ice in the hose cannot shut the drain. Then the water falls 1.1 m from the front door's opening
+heater_outlet:               # 2026-12-28, for the hole of DEC-074, now at 67/1,690. Both frost drains of the heater stand side by side in the corner of front and stair wall; the wool box leaves them that corner. ONE SUMP, TWO WAYS OUT: a stuck flap sends the water over a weir into the front dirty tank, with nobody there
+  valves: {DV-103: [54, 1690, 40], DV-107: [96, 1690, 40]}
+  rods: {to_z: 450, thick: 10, why: "a hand cannot reach 0.27 m down into the wool's corner: each knob gets a rod up over the wool, reached through the lifted third tread, 0.15 to 0.4 m forward of it, under the fourth step (z 691)", lever: "one lever for both, a bar from rod to rod, quarter turn, frost valves still open one by one", feeds: "from E-101 and HC, way into the corner still to be drawn"}
+  corner_free: [10, 125, 1642, 1735, 0, 380]
+  sump: {box: [14, 122, 1646, 1718, 3, 170], lid_z: 170, weir: {y: 1668, z: 34, wide: 88}, why: "a closed box round both valves, lid in two halves round both rods, because the heater's vessel presses out the first litres as a jet. Door side of the weir: under both valves, pipe outdoors. Sun side: relief valves and overflow, pipe D7 to the front tank. OPEN for a plumber: the outlets hang inside the box, so the weir and D7 stand in for an air gap; after a day with both ways blocked the pipes are rinsed with peroxide before anyone drinks"}
+  pipe: [[67, 1690, 12], [67, 1690, -410]]
+  cups: "at every set-up and each autumn, two cups of 0.2 L: through a tube into the door side, it has to arrive outdoors; then through the relief funnel into the sun side, NOTHING may arrive outdoors, or the way to the tank is shut (that side holds 0.07 L up to the weir)"
+  left_over: "both ways blocked at once; front tank or its tubes frozen, after about a day at -20 °C with its mats dead; tubes between the grey chambers blocked: then 11 L find room"
+  outside_mm: 40
+  bore_mm: 36
+  stands: 90
+  flap: "dry flap in the pipe, z -60 to -10, against cold air: the frost valves above open at 3 °C and would empty the heater in any cold night. Pipe and flap come out DOWNWARD after a coupling under the floor is undone. Stuck shut: the water rises and runs over the weir"
+  second_way: {pipe: [[122, 1657, 20.5], [440, 1667, 16.5], [440, 1667, -150]], outside_mm: 32, bore_mm: 28.4, trap: "soft duckbill insert in the pipe's mouth, drawn out into the sump by a cord after the lid is off: the floor's hole is out of reach. To be chosen", why: "the slot under the wool box is 50 high; the hole at 440/1,667 was the garden tank's, given up with DEC-076. The hole at 600/1,667 goes"}
+  tape: {box: [90, 120, 1650, 1666, 4, 6], why: "wet contact in the sun-side half, own battery and buzzer, and in the chain that shuts pump, XV-101 and XV-102: open frost valves with a dead frost sensor would let the pump empty the tank into the sump. Sounds when the flap outdoors sticks or a relief valve lets go"}
+  relief_pipe: {way: [[110, 1657, 385], [110, 1657, 45]], outside_mm: 18}      # from the relief funnel over the wool down into the sun-side half, open end 23 over the weir
+  hose_end: [3100, -900]
+  hose_m: 4.6
+  hose_bore_mm: 25
+  gap_mm: 40
+front_tank_vent:             # 2026-12-28. Climate (rear-wall-leak.md, section 5): the vent of the front tank has to leave the roof 3.05 m level from both holes that draw air in. So it joins the rear tank's vent under the ceiling: one hole in the roof for both
+  grey: [[590, 1590, -148], [590, 1590, 2320], [1190, 1475, 2332], [4376, 1475, 2396], [4376, 104, 2423]]      # up in the bath's corner beside the coat hooks, along the aisle's ceiling beside the pipe channel, rising 2%, so its own water runs back with the house 1 degree out of level too. Joints glued, tested with pressure, none pushed; sealed where it leaves the bath
+  toilet: [[540, 1590, -148], [540, 1590, 1100], [590, 1590, 1130]]      # starts in the toilet chamber: a tube in the grey chamber's top leads to its lid; joins far over the highest rim
+  outside_mm: 32
+  cover: [518, 618, 1568, 1608, 0, 2100]      # thin box round both in the bath's corner
+tank_stops: {"front, toilet": 0.9, "front, grey": 0.75, "rear, kitchen": 0.9}      # taps rest at this level, ALL YEAR. Grey 75% since 2026-12-28: heater, coil and front pipes always find room there if the heater's drain flap sticks. A stop that came with the cold only would find a tank filled to 90% before
 collected_outlet: {under_the_house: [2440, 660], hose_end: [3100, -900]}      # the hose is laid out by hand
 rear_corner_outlet:          # about 5 L from the hole at 4,560/110. Fixed pipe 40 mm inside under the floor, falling 5%, z -200 to -231: out to y -100, then forward, short of the rear tyre (ends about x 4,035). Then a hose, laid on arrival and left lying
   {pipe: [[4560, 110], [4560, -100], [4150, -100]], bore_mm: 40, fall: 0.05, hose_end: [3450, -900], gap_mm: 40, kg: 0.9}      # gap: the pipe ends in open air over the hose's funnel, so ice in the hose cannot block the drain. kg ASSUMED
@@ -263,7 +286,7 @@ corner_drain:                # both front frost valves in the corner of front an
   into: "shower tray, open drop of 50 mm, then the shower's own dry trap D1"
 heater_bay:                  # places for the parts between heater and pipes, middle x, y; heights as in nodes. The corner of front and far wall stays free of pipes. PROPOSED 2026-12-27: the 25 L tank stands today on the only place these heights allow (x 10 to 470, z 440 to 610), so it moves up against the front wall
   buttons: {holds: [FILL, RINSE 1, RINSE 2], box: [402, 460, 1652, 1740, 610, 650], cable_m: 1.5}      # wiring's hand-held box (wiring, 2026-12-28), parked under the third tread, taken out to be pressed: the coil 27 mm below can scald after a trip. The lifted tread keeps it from being pressed by chance. IP67
-  relief_funnel: {at: [180, 1700], box: [150, 210, 1668, 1732, 385, 425]}      # D7's mouth for PSV-101, PSV-102, TPV-103. OPEN: D7's old line along y 1,750 to x 600 runs through the wool box, its way down is still to be found before the heater is filled
+  relief_funnel: {at: [125, 1662], box: [95, 155, 1644, 1680, 385, 425]}      # for PSV-101, PSV-102, TPV-103; its pipe falls through the wool's free corner into the sump (heater_outlet)
   switches: {HV-102: "switch at the handle of the by-pass, closed only while it is let go", DV-107: "two contacts at the knob: shut, and open"}
   parts_space: [235, 468, 1650, 2085, 385, 665]      # reached by lifting the third tread
   vessel_AC_104: {at: [350, 1775], z: [545, 645], across: 77}      # upright inside the coil, over XV-106, port down so it runs empty; PS-103 on the same tee
@@ -300,7 +323,7 @@ caught_water:                # water of both climate units and of the exchanger'
     rooms unit: [level contact in the rooms unit's funnel]
     garden unit: [level contact in the kitchen funnel, rear tank 90%]
   supplies: {rooms unit: "24 V from battery half A, own relay and fuse", garden unit: "24 V from battery half B, own relay and fuse"}      # wiring to confirm
-  leak_tapes: [water bay floor, rim of the heater's drain funnel, sink cupboard floor and the dish behind it, foot of the bath cover, "behind the shower's sheets, floor of the front corner"]      # shut pump, XV-101 and XV-102 only; cooling goes on, because one leak over the aisle can wet all three
+  leak_tapes: [water bay floor, heater's sump, sink cupboard floor and the dish behind it, foot of the bath cover, "behind the shower's sheets, floor of the front corner"]      # shut pump, XV-101 and XV-102 only; cooling goes on, because one leak over the aisle can wet all three
   exchanger_tray: {box: [560, 1140, 245, 858, 2123, 2148], drips_at: [700, 500, 2095], fall: 0.02, into: "shower pan, in open air; seen at once"}
   kg: {hoses 4.9 m: 0.3, gutter: 0.1, exchanger tray 0.5 mm: 0.55, two level contacts: 0.1, own funnel stub and hose of the rooms unit: 0.25}      # ASSUMED, tray CALCULATED. The 9 L can with cup and coupling is left out until a laboratory has cleared the water for the garden (0.75 kg)
 lighter:                     # kg that come OUT of the plumbing, 2026-12-26, against what the weight list holds. why: what it costs
@@ -313,7 +336,7 @@ lighter:                     # kg that come OUT of the plumbing, 2026-12-26, aga
 kg_open_points:              # kg that the points of 2026-12-27 add to the shared numbers of revision 27; ASSUMED but the vessel (maker's sheet) and the metal (CALCULATED)
   {metal from the corner to both valves: 0.15, the same in water bay and sink cupboard: 0.22, second vessel switch and end switch for the hot side: 0.45, collar flange and rubber ring of the box: 0.15, thicker foam in the box: 0.05, tray in the water bay: 0.10, two more leak tapes with four drip rings and lip: 0.15, dry flap of the rooms unit: 0.05, vessel behind the lamp: 0.20, tees behind the lamp (both switches stand in the 1.3 kg of DEC-069): 0.15, pipe: 0.07, overflow of the rear tank: 0.21, its dry flap: 0.10, heating cable and foam at the overflow's end: 0.05, four switches at 0.15 and 0.05 as in parts.csv where 0.40 were counted: 0.10, rail in the sink cupboard: 0.05, screwed plug with a loose funnel in place of the capped funnel: -0.10, two openings cut out of the sink cupboard: -0.09, grilles and rails of the linen strip go: -0.10, empty conduit for a later shower loop goes: -0.15}
 kg_draft13:                  # kg on top, 2026-12-28 (DEC-080)
-  {roof vent of the rear tank longer by 1.3 m than the list held: 0.20, foam round its last 0.4 m: 0.02, its end over the roof in aluminium: 0.05, tee with cap over the overflow's flap: 0.08, gauge lines of three vessels with plate: 0.10, two rods with levers at the heater's drains: 0.10, heater's drain pipe with funnel and flap: 0.23, its hose of 4.6 m laid on arrival: 0.55, longer pipes in the heater bay: 0.07, garden's top-up branch shorter: -0.01, tape with battery and buzzer at the heater's drain funnel: 0.05}
+  {roof vent of the rear tank longer by 1.3 m than the list held: 0.20, foam round its last 0.4 m: 0.02, its end over the roof in aluminium: 0.05, tee with cap over the overflow's flap: 0.08, gauge lines of three vessels with plate: 0.10, two rods with levers at the heater's drains: 0.10, heater's drain pipe with funnel and flap: 0.23, its hose of 4.6 m laid on arrival: 0.55, longer pipes in the heater bay: 0.07, garden's top-up branch shorter: -0.01, tape with battery and buzzer in the heater's sump: 0.05, front tank's vent to the rear one 9.0 m where 5.5 stood: 0.54, its clips and cover in the bath: 0.25, closed sump with weir in place of the funnel: 0.10, relief pipe and second way with dry trap where 0.8 m stood: -0.05, flush clip: 0.01}
 could_come_out:              # kg, none of it taken yet
   - {what: "spare air inlet VB-BH with its tee", kg: 0.15, why: "the sums can do without; kept until the board trial has shown the 0.30 m rule"}
   - {what: "5 L vessels in place of both 8 L ones, the heater's first", kg: 1.0, why: "5 L are enough by the sums (3.1 bar at the heater); no flow-through one of that size found that names its weight"}
@@ -325,7 +348,7 @@ rear_tank_overflow:          # 2026-12-27, second reader. A full rear tank runs 
   cap: {at: [4330, 180], z: [205, 235], across: 40, draw_out_to_z: 335, why: "tee with a screwed cap and rubber ring right over the flap: the flap comes out upward and the leg is flushed from there, with the water bay's front open (asked 2026-12-28)"}
   runs_over_z: 181           # lowest inside of the pipe at its crest
   flap: {z: [60, 160], kind: "dry flap in the downward leg, indoors: shut against cold air, insects and smell from below; opens under a few mm of water"}
-  warm_tail: {z_below: -160, heat_w: 4, foam_mm: 13, metres: 0.35, why: "the bare end would freeze shut in 1 to 3 hours at -20 °C with a trickle of 0.7 L an hour. A piece of the trays' heating cable on it, in foam, on its own thermostat at 3 °C, fed by half B, wiring line 320"}
+  warm_tail: {z_below: -160, heat_w: 4, foam_mm: 13, metres: 0.35, why: "the bare end would freeze shut in 1 to 3 hours at -20 °C with a trickle of 0.7 L an hour. A piece of the trays' heating cable on it, in foam, on its own thermostat at 3 °C, fed by half B, wiring line 320", open: "the trailer's rear leg leaves x 4,312 to 4,348, y 162 to 198 under the floor: the bare pipe fits, the foam of 58 is too wide. Way and warmth below z -141 wait for the leg's sizes"}
   then: "ends in open air over the funnel of the rear frost drain's hose, 40 mm over it, beside that drain's own end: two open drops, so tank water has no way back. Hose end 2.1 m from the rear door"
 dark_lamp:                   # with a house valve stuck open, water may pass the lamp unlit in these states (wiring-hot-lock.md). Pump at rest; the pressure tank still pushes up to 2 L. RULE for all: no tap until the reset, then run each tap for a minute
   - refrigerant warning at 3%
@@ -405,19 +428,18 @@ drain:
   tank_hose: {m: 2.5, outlet_z: -0.30, k: 4.4, f: 0.026}      # hose to a point 2 m from the steps; entry, valve, three bends and exit, wall friction. ASSUMED
   tank_area_m2: 0.55         # stepped tank, mean over its height: low part 945 x 478 from z 0.155, 192 wide over the wheel cover from z 0.21, less walls and corners. 165 L stand about 0.31 m high
 quick_drain:                 # adopted provisionally 2026-12-25 (coordinator); reports/gate-2/quick-frost-drain.md. The steps below still describe the single knobs
-  handles: {water bay: [DV-106, DV-104, DV-102], front corner: [DV-110, DV-111], kitchen: [DV-108, DV-109]}      # quarter turn, beside the frost valves, which still open by themselves
-  heater_bay: "no linked handle since 2026-12-28: DV-107 opens first, then DV-103, each by its own lever"
+  handles: {water bay: [DV-106, DV-104, DV-102], heater bay: [DV-103, DV-107], front corner: [DV-110, DV-111], kitchen: [DV-108, DV-109]}      # quarter turn, beside the frost valves, which still open by themselves
   heater_drain_bore_mm: 8      # DV-103 alone; the corner has no room for a 1/2 in ball valve beside it
   switches: 4                # one on each handle; while the heater bay's is not shut, XV-105 and XV-106 get no power, by wire, as with ZS-107
   kg: 1.9                    # ASSUMED; the fourth handle is counted in ceiling_way
 steps:                       # one person, NO POWER needed. act: minutes of hands, ASSUMED. after: which steps must be done. run: minutes it drains alone, from empties.py. wait: not before all sections are empty
   - {id: 1, what: "Send everyone 2 m away from the outlets under the house: up to 65 °C. Heater breaker and water breaker off. Every spring valve shuts by itself", act: 0.5, after: []}
   - {id: 2, what: "Water bay: lever of the tank valve HV-101, then the three knobs DV-106, 104, 102 half a turn", act: 0.75, after: [1], run: [tank, suction, pump, cold]}
-  - {id: 3, what: "Heater bay: lift the tread, take the hand-held box out. Lever of DV-107 open for one second, listen for the buzzer, then open, then lever of DV-103", act: 0.7, after: [2], run: [heater, coil]}
-  - {id: 4, what: "Two knobs in the shower's corner, DV-110 and 111, two under the sink, DV-108 and 109. Open kitchen, basin and shower. Leave them open", act: 1.25, after: [3], run: [hot]}
+  - {id: 3, what: "Heater bay: lift the tread, take the hand-held box out. One lever opens DV-103 and DV-107. If the buzzer sounds, the water runs into the front tank: go on", act: 0.5, after: [2], run: [heater, coil]}
+  - {id: 4, what: "Two knobs in the shower's corner, DV-110 and 111, two under the sink, DV-108 and 109. Open kitchen, basin and shower. Leave them open. Clip on the flush", act: 1.35, after: [3], run: [hot]}
   - {id: 10, what: "Garden's 25 L tank over the water bay: lever HV-106, lever HV-107 of its feed line, plug of its pump P-501", act: 0.65, after: [4], run: [garden tank]}
   - {id: 5, what: "Hand levers of the three purge valves", act: 0.5, after: [10]}
-  - {id: 6, what: "Toilet: hold the flush until cup and pressure tank are empty, block the flap open", act: 1.5, after: [5]}
+  - {id: 6, what: "Toilet: cup and pressure tank have run empty through the clip; block the flap open, antifreeze", act: 0.6, after: [5]}
   - {id: 7, what: "Shower pan: bail out, wipe dry", act: 1.0, after: [6]}
   - {id: 9, what: "Water bay: undo two couplings and the filter bowl, carry pump and cartridge to the truck", act: 1.0, after: [7]}
   - {id: 8, what: "From the side, with a lamp: all outlets have run and stopped. Hang up the EMPTY tag", act: 1.0, after: [9], wait: true}

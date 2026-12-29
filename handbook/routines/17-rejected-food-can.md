@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**The small closed can under the dosing machine may hold acid.** Acid in old dirty water makes a deadly gas. **So keep it out of drains, and into the dirty tank only by this page.** Eye rinse water: [page 14](14-plant-food.md).* <!-- dosing, water, SAF-15 -->
+**The small closed can under the dosing machine may hold acid.** Acid in old dirty water makes a deadly gas. **So keep it out of drains, and into the dirty tank only by this page.** Eye rinse water: [page 22](22-water-of-an-eye-rinse.md).* <!-- dosing, water, SAF-15 -->
 
 **No soda in the house: no feeding. No can: no acid aboard.*** <!-- dosing -->
 

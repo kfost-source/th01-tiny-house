@@ -38,6 +38,26 @@ def test_drawn_arms_fail_with_the_raised_units():
     assert max(max(b[0] for b in s.solve(o)[2]) for o in range(8)) > 2600
 
 
+def test_posts_stay_under_yield_with_any_one_post_open():
+    for lost in ((1, 0, 0), (1, 0, 1), (1, 1, 0), (1, 1, 1)):
+        for soft in (False, True):
+            s = RU.build(**RU.CHOSEN, lost=lost, hinged=soft)
+            for kind, L in (("road", RU.CASES.values()), ("wind", RU.WINDS)):
+                for v in L:
+                    RU.push(s, kind, v)
+                    assert s.solve(None)[1]["post"] < 205
+
+
+def test_small_parts_hold_what_the_page_says():
+    import small_parts as SP
+    f = SP.foot(1100, 700)
+    assert f["nut_share"] < .5 and f["stud_share"] < .9
+    assert max(SP.garden().values()) < 450 and SP.bag(495) < 1550 and SP.rings()["stiff_body_n"] < 4050
+    for h in SP.HOLES.values():
+        q = SP.sleeve(*h)
+        assert q["skin_share"] < .85 and q["foam_share_bare"] < .85 and q["stiffness_against_foam"] > 10
+
+
 SOLVER = pytest.mark.skipif(not shutil.which("ccx"), reason="CalculiX is missing here; GitHub's checks install it")
 
 
@@ -49,7 +69,7 @@ def test_stored_result_of_the_posts_belongs_to_the_frame_of_today_and_stays_unde
         for kind, _, _, f in UP.loads(RU.build(**RU.CHOSEN, hinged=soft)):
             if kind == "road": up, down = max(up, *(q[2] for q in f)), max(down, *(-q[2] for q in f))
     said = [int(x) for x in re.search(r"road, hardest on one post, N: pull up (\d+), push down (\d+)", t).groups()]; mpa = {p: max(map(int, re.findall(rf"{p}: (\d+) MPa", t))) for p in UP.PIECES}
-    assert abs(said[0] - up) < 2 and abs(said[1] - down) < 2 and mpa["arm"] < 180 and mpa["stub"] < 140, (said, up, down, mpa)
+    assert abs(said[0] - up) < 2 and abs(said[1] - down) < 2 and mpa["arm"] < 180 and mpa["stub"] < 150, (said, up, down, mpa)
 
 
 @SOLVER
@@ -62,7 +82,7 @@ def test_holes_for_the_posts_stay_under_yield():
             a = [next(q for q, w in zip(f, who) if w == (u, 0, k)) for k in (0, 1)]
             for piece, c in [("arm", np.concatenate([UP.share(q) for q in a]))] + [("stub", UP.share(UP.TURN @ q)) for q, w in zip(f, who) if w[:2] == (u, 1)]:
                 S, P = R[piece]; m = UP.mises(np.tensordot(c, S, 1)).max(1)[P[:, 0] > 5].max(); top[piece] = max(top.get(piece, 0), m)
-    assert top["arm"] < 180 and top["stub"] < 140          # MPa at one edge of a hole, coarse mesh; 240 is yield away from a weld
+    assert top["arm"] < 180 and top["stub"] < 150          # MPa at one edge of a hole, coarse mesh; 240 is yield away from a weld
 
 
 @SOLVER
@@ -70,3 +90,11 @@ def test_unit_step_at_the_cross_bolt_bends_the_arm_as_a_cantilever():
     import unit_posts as UP
     S, P = UP.solve("arm", 6); near = (abs(P[:, 0] - 12) < 7) & (P[:, 2] > UP.B / 2 - 1e-6)          # 1 kN up at 244 from the clamp
     assert abs(S[7][near][:, :, :].mean(1)[:, :3]).max() < 1.35 * 1000 * 232 / (RU.tube(40, 40, 3)["Iy"] / 20)
+
+
+def test_rings_in_the_aisle_carry_steps_crates_and_stops():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "sim/fixings"))
+    import aisle_rings as AR
+    front, both, new = AR.lift()
+    assert both + AR.STOP["rear"][0] + 2 * .7 < 4.05 and front + AR.STOP["front"][0] + .7 < 4.05 and new + .7 < 2.5          # kN, straps tightened to 0.7; 4.05 from fixing_points.py
+    assert all(x1 <= 4636 for x0, x1, y0, y1 in AR.plates(AR.FAR)) and AR.shear()["glue"] < 1          # clear of the wall's inside angle

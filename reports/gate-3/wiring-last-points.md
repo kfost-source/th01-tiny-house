@@ -8,7 +8,7 @@
 2. **Converter and battery box at rest: 28 W on a careful count, 32 W is the most the night can bear.** 95% at bedtime stays the mark on paper. Two readings settle it before the first night on battery; over 32 W the mark becomes 97%.
 3. **Proof that the battery box is open: no way found without the maker's own contact.** So it becomes a buying condition: no battery box without two helper contacts on its main contactor. **Starting a battery half stays forbidden.**
 4. **Every device has a place.** The power bay is full; about 1.5 m of rail is left for more relays.
-5. **The tray cables are in the weight list** since revision 29. **This page adds 1.9 kg.**
+5. **The tray cables are in the weight list** since revision 29. **This page adds 1.95 kg.**
 6. **A second cold pressure switch, PS-104,** beside PS-102: one stuck switch opens no hot valve without cold and leaves the cold taps running by day. Asleep on battery, one stuck on "low" ends them after two minutes: canister.
 7. **One bar over both lockable switches at the rear wall:** the padlock goes on only with both off. Design on paper, a mock-up has to prove it.
 8. **The garden's 25 L tank gets a high float and a five-minute limit;** the high float shuts the whole house's water.
@@ -108,6 +108,13 @@ Asked by the garden: one float alone could send up to 165 L of drinking water ou
 - Relay KFE holds 0.36 W on half A by night: 5 Wh of the 77 to spare.
 - Lamp UV-501 at its new place under the filter: line 440 stays. It and both switches hang under water parts, so tight against water (IP67).
 
+## 7. The front dirty tank and the heater's sump
+
+Asked by plumbing (`gate3/plumbing-draft13`, 44308753):
+
+- **Taps and shower rest at 75% of the front tank's grey side,** a contact of its own (LG75, line 906) in the chamber toward the door; the toilet side keeps its 90% (LW90). Either one shuts the house valve, and hot water with it. A broken wire counts as full. So heater, coil and front pipes always find room there if the flap of the heater's drain sticks.
+- **The tape in the closed sump round the heater's drains and relief valves** joins the leak chain: pump, main valve and house valve shut until a person resets.
+
 ## Weight
 
 | | kg, ASSUMED |
@@ -121,17 +128,18 @@ Asked by the garden: one float alone could send up to 165 L of drinking water ou
 | Three lights, one input clamp | +0.03 |
 | Cable of the hand-held button box | +0.1 |
 | Garden tank: high float, end switch on HV-107, cables, relay and timer | +0.3 |
-| Leak tape at the heater's drain funnel: counted by plumbing | 0.0 |
+| Leak tape in the heater's sump: counted by plumbing | 0.0 |
+| Contact LG75 with its lead | +0.05 |
 | Tray cables 0.39, counted in revision 29 | 0.0 |
-| **Together** | **+1.9** |
+| **Together** | **+1.95** |
 
-Likely sum: 5,639 + 1.9 = **5,640.9 of 5,670 kg; the middle 5,727.9, 58 over.**
+Likely sum: 5,639 + 1.95 = **5,641 of 5,670 kg; the middle 5,727.9, 58 over.**
 
 ## For the others
 
 - **CAD:** draw the bar over both boxes; PS-104 beside PS-102; draw the bay by `bay.yaml`: plate, two leaves that tip forward, their straps; thermostat 2 to its new place; button box in the valve space.
-- **Plumbing** (has answered on `gate3/plumbing-draft13`: PS-104, button box and PS-101 placed; its new leak tape at the funnel under the heater's drains is in the chain of the leak tapes, and has a battery and buzzer of its own for the hours without power): a second switch PS-104 like PS-102 on the tee of AC-103; PS-101 with two change-over contacts; agree to the button box beside HV-102.
-- **Shared numbers:** 1.9 kg; failure rows for PS-102 and for the forgotten switch by section 5; [DEC-082](../../decisions/DEC-082.md); buying condition for the battery box; two readings before a night on battery.
+- **Plumbing** (has answered on `gate3/plumbing-draft13`: PS-104, button box and PS-101 placed; its new leak tape in the sump round the heater's drains is in the chain of the leak tapes, and has a battery and buzzer of its own for the hours without power): a second switch PS-104 like PS-102 on the tee of AC-103; PS-101 with two change-over contacts; agree to the button box beside HV-102.
+- **Shared numbers:** 1.95 kg; failure rows for PS-102 and for the forgotten switch by section 5; [DEC-082](../../decisions/DEC-082.md); buying condition for the battery box; two readings before a night on battery.
 - **Control program:** once the readings are there, 95 or 97%; line 495 has turned round (IN_HOT_SHUT), 498, 499 and 930 are new (IN_PUMP_LOW, IN_FEED_OK, IN_GARDEN_LEVEL_OK); call when IN_HOUSE_SHUT stays while water flows.
 - **Garden:** float LS502 is placed; trial with a filled tank; end switch on HV-107; a message "garden drain open" while HV6 is open.
 - **Handbook:** lift each garden float twice a year; yearly test of the twin wires, the two plugs twice a year, bar and own lock at the rear wall; the electrician does it.
@@ -142,7 +150,7 @@ Likely sum: 5,639 + 1.9 = **5,640.9 of 5,670 kg; the middle 5,727.9, 58 over.**
 - **A fresh separate reader (Claude)** found seven points: leaves that struck the water channel, buttons behind a fixed step, a sheet that asked for one helper contact where two are needed, and four texts that said more than was computed. All are mended; **a second reader took these mends and section 5.** It found seven more, mended here: feeds live inside the locked boxes, a bar hinged on the lids, the night case of a stuck switch, a stuck KZS that hides an open valve, leaves that struck the garden's doors, buttons over a hot coil, guided contacts taken for granted. A third read section 6: six points, mended too. **The last mends of each round are read by their author only.** Its own sum of the night power agrees: nothing counted twice, 28.2 of 32 W.
 - Start lock as walked before, fingerprint 8d0f484bf57d36ea: the circuit is unchanged.
 - Whole suite, 2026-12-28 in the cloud: 3,238 passed, 9 skipped, 1 failed (`test_release_never_clears_the_read_only_mark_itself`; the cloud works as root, and root may write to read-only files).
-- After the garden's part (section 6): the wiring tests and the tests on power, decisions and pages again, 282 passed. 342 lines, 239 relays and contactors, 163.9 kg, 1,977 single faults.
+- After the garden's part (section 6): the wiring tests and the tests on power, decisions and pages again, 282 passed. After section 7 the same again, 283 passed; section 7 is read by its author only. 342 lines, 239 relays and contactors, 163.9 kg, 1,979 single faults.
 
 ## Still open, by danger
 

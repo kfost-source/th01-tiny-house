@@ -108,11 +108,14 @@ It is the garden's feed tank, T-501: drinking water falls into it through open a
 
 1. **The person comes first:** rinse for 15 minutes, get medical help. The tub can wait. Everybody else stays off, window open or fan on.
 2. Goggles and gloves on. If the bottle was our acid of 1 N: **strew 120 g of dry baking soda in slowly, a spoon at a time, and stir,** face away. The whole bottle needs 84 g; up to 24 L of carbon dioxide come out. Any other bottle: nothing is added.
-3. Wait an hour, until nothing foams, or the closed can could swell. Then pump it with the hand pump of section 2 into two cans of 15 L, filled to three quarters, caps a quarter turn loose for a day. Rinse tub and pump with 2 L of clean water, into the cans too.
-4. Write on the cans: what bottle, date, "rinse water". They stand upright outdoors in the shade, away from the doors, until somebody drives them there.
-5. While the tub stands full, the bottle stays shut and the machine off. The tub leaves 386 mm of the aisle: nobody sleeps aboard with it full.
+3. Wait an hour, until nothing foams, or the closed can could swell. Then pump it with the hand pump of section 2 into two folding cans, unfolded on the floor beside the tub, **about 12 L in each of 19.** Rinse tub and pump with 2 L of clean water, into the cans too. **As soon as the tub is empty, lift both cans into it, one at a time, 13 kg each:** the tub is their second wall, because a folding can may leak at a fold. Caps a quarter turn loose for a day, then shut. **A can that bulges is opened and left loose for another day.**
+4. Write on the cans: what bottle, date, "rinse water, may hold acid, only for the collection point". Tub and cans stand outdoors in the shade, away from the doors; in frost they go to the collection point first or stand where it stays over 0 °C.
+5. **To the collection point:** upright in the tub, strapped, in the truck's bed, away from people and food; the house stays parked while they are in it. Ask there first whether folding cans are taken; if only rigid ones are, buy a rigid one with a lid and set the can inside it.
+6. While the tub stands full, the bottle stays shut and the machine off. The tub leaves 386 mm of the aisle: nobody sleeps aboard with it full. **Acid comes aboard again only with a tub and two new, empty cans in place:** each can is used once.
 
-**Open: two empty cans of 15 L (about 1.5 kg, ASSUMED, in no weight list) need a place** in the truck or in the house; the drinking canisters are forbidden for this. **Still to be tried: bar, tub, blind walk, 15 minutes of water from a 22.5 L bag (1.5 L a minute), and these steps with thinned acid. Until then acid aboard is forbidden (SAF-46).**
+**Folding cans: yes, with these conditions** (the interior thread's proposal, `reports/gate-2/plan-5-places.md`, 0.8 kg for two, kept beside the folded tub). Polyethylene bears our acid of 1 N, and the rinse thins it to 0.04 N at most even without soda (CALCULATED: 1 mole in 24.5 L). A cube is 287 wide, two are 574 long, the tub 600 x 300: 26 and 13 mm to spare on paper. **To ask for when buying:** can, cap and seal all of polyethylene or another plastic that bears acid, no metal; the kind of plastic is still ASSUMED. The drinking canisters are forbidden for this, and folding cans look different and carry the label from the first day.
+
+**Still to be tried:** each can filled to 12 L, folded and unfolded ten times before, a day with thinned acid and a day with thinned, neutralised acid, lying on its side for an hour, dry outside; both cans in the tub; bar, tub, blind walk, 15 minutes of water from a 22.5 L bag (1.5 L a minute), and these steps. **Until then acid aboard is forbidden (SAF-46).**
 
 ## 4. Floor under the garden
 

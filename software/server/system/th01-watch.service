@@ -1,5 +1,5 @@
 [Unit]
-Description=TH-01: starts Home Assistant again when it hangs
+Description=TH-01: stops Home Assistant before the house rests this server, starts it again after that and when it hangs
 After=th01-ha.service
 
 [Service]

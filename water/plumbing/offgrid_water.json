@@ -16,7 +16,7 @@
    "litres_a_day": 71.5,
    "days": {
     "drinking": 2.3,
-    "grey": 2.8,
+    "grey": 2.3,
     "kitchen": 3.0,
     "toilet": 3.0
    },
@@ -27,7 +27,7 @@
    "litres_a_day": 75.5,
    "days": {
     "drinking": 2.2,
-    "grey": 2.8,
+    "grey": 2.3,
     "kitchen": 3.0,
     "toilet": 2.2
    },
@@ -38,40 +38,40 @@
    "litres_a_day": 63.5,
    "days": {
     "drinking": 2.6,
-    "grey": 2.8,
+    "grey": 2.3,
     "kitchen": 3.0,
     "toilet": 3.0
    },
-   "ends_first": "drinking",
-   "lasts": 2.6
+   "ends_first": "grey",
+   "lasts": 2.3
   },
   "plant water changed every two weeks": {
    "litres_a_day": 70.0,
    "days": {
     "drinking": 2.4,
-    "grey": 2.8,
+    "grey": 2.3,
     "kitchen": 3.2,
     "toilet": 3.0
    },
-   "ends_first": "drinking",
-   "lasts": 2.4
+   "ends_first": "grey",
+   "lasts": 2.3
   },
   "garden rests": {
    "litres_a_day": 64.2,
    "days": {
     "drinking": 2.6,
-    "grey": 2.8,
+    "grey": 2.3,
     "kitchen": 4.5,
     "toilet": 3.0
    },
-   "ends_first": "drinking",
-   "lasts": 2.6
+   "ends_first": "grey",
+   "lasts": 2.3
   },
   "garden's damper open, Denver or Phoenix": {
    "litres_a_day": 82.1,
    "days": {
     "drinking": 2.0,
-    "grey": 2.8,
+    "grey": 2.3,
     "kitchen": 3.0,
     "toilet": 3.0
    },
@@ -82,7 +82,7 @@
    "litres_a_day": 58.5,
    "days": {
     "drinking": 2.8,
-    "grey": 4.0,
+    "grey": 3.4,
     "kitchen": 3.5,
     "toilet": 3.0
    },
@@ -93,7 +93,7 @@
    "litres_a_day": 56.5,
    "days": {
     "drinking": 2.9,
-    "grey": 4.0,
+    "grey": 3.4,
     "kitchen": 3.5,
     "toilet": 3.7
    },
@@ -104,7 +104,7 @@
    "litres_a_day": 57.0,
    "days": {
     "drinking": 2.9,
-    "grey": 4.0,
+    "grey": 3.4,
     "kitchen": 3.8,
     "toilet": 3.0
    },
@@ -115,7 +115,7 @@
    "litres_a_day": 49.0,
    "days": {
     "drinking": 3.4,
-    "grey": 4.0,
+    "grey": 3.4,
     "kitchen": 3.8,
     "toilet": 3.0
    },
@@ -126,7 +126,7 @@
    "litres_a_day": 51.2,
    "days": {
     "drinking": 3.2,
-    "grey": 4.0,
+    "grey": 3.4,
     "kitchen": 5.7,
     "toilet": 3.0
    },
@@ -137,7 +137,7 @@
    "litres_a_day": 43.2,
    "days": {
     "drinking": 3.8,
-    "grey": 4.0,
+    "grey": 3.4,
     "kitchen": 5.7,
     "toilet": 3.0
    },
@@ -200,19 +200,19 @@
   }
  },
  "shower_water_to_toilet_days": {
-  "grey": 3.7,
+  "grey": 3.1,
   "drinking": 2.6,
   "kitchen": 3.0,
   "toilet": 3.0,
   "lasts": 2.6
  },
- "today_with_two_canisters_days": 2.7,
+ "today_with_two_canisters_days": 2.3,
  "week": {
   "today": {
    "fresh_l": 500,
    "fresh_to_bring_l": 336,
    "dirty_l": 449,
-   "dirty_while_parked_l": 264,
+   "dirty_while_parked_l": 279,
    "tote_loads": 4,
    "one_bag_is_enough": true
   },
@@ -220,7 +220,7 @@
    "fresh_l": 396,
    "fresh_to_bring_l": 230,
    "dirty_l": 344,
-   "dirty_while_parked_l": 159,
+   "dirty_while_parked_l": 174,
    "tote_loads": 3,
    "one_bag_is_enough": true
   }
