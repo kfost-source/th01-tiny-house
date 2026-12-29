@@ -4,7 +4,7 @@
 
 **Every week**
 
-- [ ] **Garden water stays in: changing it is forbidden for now, [every drain too](9-garden-on-the-road.md).*** <!-- water, SAF-46 -->
+- [ ] **Garden loops stay empty for now, [every drain is forbidden](9-garden-on-the-road.md) for their water.*** <!-- water, SAF-46 -->
 - [ ] Look at garden glass, corners and behind the bed: wet or dark spots? <!-- SAF-20 -->
 - [ ] Air intakes and vents: nothing in front, no nests. <!-- SAF-14, SAF-23, NO RULE -->
 - [ ] Look only, by day: painted loops straight, jacks firm, level unchanged. A sag: [Every day](3-every-day.md). <!-- NO RULE, SAF-16 -->
@@ -12,7 +12,7 @@
 **Every month, and after every move**
 
 - [ ] Every smoke, heat, carbon monoxide and gas alarm and the board for fire outside, by [Testing an alarm](20-testing-an-alarm.md): **once it is silent, press the reset, then turn the switch back.** Air alarm and every ground-fault breaker: test button.*† <!-- SAF-41, SAF-45, M-49 -->
-- [ ] Dosing machine ([Plant food](14-plant-food.md)): calibrate, safety test; cleaning is stopped. **Goggles, face shield, gloves.** Chlorine is forbidden.† **First the gas rules below.*** Split it: in frost 15 minutes at a time, then let the units warm the house; in summer in the cool of the morning.* <!-- dosing, M-12, M-16 -->
+- [ ] **Dosing machine ([Plant food](14-plant-food.md)): off for now.*** Later: calibrate, safety test, clean. **Goggles, face shield, gloves.** Chlorine is forbidden.† **First the gas rules below.*** Split it: in frost 15 minutes at a time, then let the units warm the house; in summer in the cool of the morning.* <!-- dosing, M-12, M-16 -->
 
 - [ ] Once hot water is allowed, its guards: both probes with their test plug; two taps open, the limiter holds; the tank's lever SHUT, cold taps open: nothing may run.*† <!-- water, SAF-18, M-49 -->
 

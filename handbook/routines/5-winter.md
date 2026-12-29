@@ -35,13 +35,13 @@
 
 **Nobody at home for a while**
 
-- [ ] Read the forecast for the whole time. **It may go under 5 °F (-15 °C): [drain the water](11-water.md) before you leave, also when plugged in.** One false smoke alarm stops the heat until somebody comes.* <!-- climate, SAF-22 -->
+- [ ] Read the forecast for the whole time. **It may go under 5 °F (-15 °C): [drain the water](11-water.md) before you leave, even if you plug in again.** One false smoke alarm stops the heat until somebody comes.* <!-- climate, SAF-22 -->
 - [ ] **Under -13 °F (-25 °C) the house gets cold,** even plugged in, without a fault. Plants may die.* <!-- climate -->
 - [ ] A message on the phone protects nothing unless somebody can be there within three hours.* <!-- climate, controls -->
 
 **Leaving the house for the winter**
 
-- [ ] Water heater's breaker off first. [Drain](11-water.md); a plumber blows the pipes out, house warm.* Waste tanks too. **Garden loops [stay full](9-garden-on-the-road.md).*** Dosing machine, bottles and probes to a room above 41 °F (5 °C).† <!-- water, dosing, SAF-22, SAF-34, M-52 -->
+- [ ] Water heater's breaker off first. [Drain](11-water.md); a plumber blows the pipes out, house warm.* Waste tanks too. **[Garden water](9-garden-on-the-road.md): no drain.*** Dosing machine, bottles and probes to a room above 41 °F (5 °C).† <!-- water, dosing, SAF-22, SAF-34, M-52 -->
 - [ ] **Battery: an electrician pulls both service plugs.** With only the main switch off, relays, sensors and gas fans empty it in about three weeks, and both halves lock.* <!-- electrical -->
 - [ ] Anchors stay fitted. <!-- SAF-17 -->
 

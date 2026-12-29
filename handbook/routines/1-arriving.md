@@ -26,12 +26,12 @@
 - [ ] [Anchors](16-anchors.md): all six passed, straps tight? Else nobody sleeps here.*† <!-- SAF-17, anchors, M-45 -->
 - [ ] **Prop under the neck** (still to be chosen) every time someone sleeps there.* From the side; going under is forbidden. Else nobody sleeps here. <!-- SAF-16, guides -->
 - [ ] **Battery gas pipes (planned): raise both, lock, look at each, blow test. Left undone: nobody stays aboard.*** <!-- SAF-01 -->
-- [ ] **Two hoses (planned), summer too: wide for frost water, thin for the climate unit's drips. From behind the rear tyre, away from the glass door.** Else ice.* <!-- water, SAF-22 -->
+- [ ] **Two hoses (planned): wide for frost water, thin for the climate unit's drips, from behind the rear tyre, away from the glass door. Hands off once plugged in.** Else ice.* <!-- water, SAF-22 -->
 - [ ] **All outside work first:** pump, filter, drinking water in from the truck; all drain knobs and the tank's lever SHUT; tank filled, hose away, ground dry. <!-- controls, SAF-11, electrical -->
 - [ ] [Shore power](12-shore-power.md): which outlet, test, plug in, read the volts **inside. From then on nobody outside touches the house.** Over the limit: its step 4.*† <!-- FM-P25, M-46, electrical -->
 - [ ] Knob to Arrival. <!-- controls -->
 - [ ] By day: [every alarm tested](20-testing-an-alarm.md), ground-fault breakers too.* <!-- SAF-41, SAF-34, SAF-45 -->
-- [ ] [Garden](9-garden-on-the-road.md) (**once filled, the house stays**): clean water in, moving, no puddle? **Today.*** <!-- controls -->
+- [ ] [Garden](9-garden-on-the-road.md): **loops stay empty, their water has no way out yet.*** <!-- controls -->
 - [ ] [Filling again](11-water.md). **[Tap water after a move](15-water-after-a-move.md): bottled water only, no shower,** until a laboratory has found it clean.* **Hot water is forbidden for now, its breaker stays off:** [Water](11-water.md).† <!-- SAF-12, SAF-34, M-48 -->
 - [ ] Taps shut: 2-minute leak test. <!-- controls, water -->
 - [ ] Two 15 L (4 gal) canisters full; **one always stays full.***† <!-- M-42 -->
@@ -40,7 +40,7 @@
 
 ## 3. Next day
 
-- [ ] Dosing machine: End parking. **No acid aboard yet:** [Plant food](14-plant-food.md).† <!-- SAF-15, M-55, dosing -->
+- [ ] **Dosing machine stays off, no acid aboard:** [Plant food](14-plant-food.md).† <!-- SAF-15, M-55, dosing -->
 
 The loop shower stays locked. <!-- SAF-33 -->
 

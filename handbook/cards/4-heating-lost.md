@@ -6,7 +6,7 @@
 
 **Alarm: too cold, or the house says "no heat, someone must come".***
 
-**Guest, or unsure? Wake everybody, dress, go to a warm place.** <!-- NO RULE, climate -->
+**Guest, or unsure? Wake everybody, go to a warm place.** <!-- NO RULE, climate -->
 
 **Without a working wake-up alarm nobody sleeps here in frost.** None is designed yet.* <!-- climate -->
 
@@ -33,9 +33,9 @@
 
 ## Before leaving, nobody in danger
 
-1. **Water heater's breaker off first.** Empty, it burns.† <!-- SAF-34, M-23 -->
-2. Everybody 2 m (7 ft) away, then [drain the water](../routines/11-water.md).† <!-- water, SAF-22, M-52 -->
-3. By hand: both waste tanks.† **Garden loops stay full.*** <!-- water, M-52 -->
+1. **Water heater's breaker off:** empty, it burns.† **Shore plug out.*** <!-- SAF-34, M-23 -->
+2. Everybody 2 m (7 ft) away: [drain the water](../routines/11-water.md).† <!-- water, SAF-22, M-52 -->
+3. By hand: both waste tanks.† **Garden water: no drain.*** <!-- water, M-52 -->
 4. Drained water: ice. <!-- water, SAF-22 -->
 
 **Back in:** cause fixed, rooms warm, alarms silent.* Water heater's breaker: only once full.† <!-- M-41, M-23 -->

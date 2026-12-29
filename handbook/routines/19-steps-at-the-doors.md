@@ -4,7 +4,7 @@
 >
 > **NOBODY HANGS A FLIGHT until the stand has passed its trials ([page 23](23-taking-the-steps-off.md)) and shell has said yes.*** <!-- SAF-40, interior -->
 >
-> **THE REAR FLIGHT STAYS OFF: the climate units outside now stand in the way of its rail and stand. Nobody hangs or loads it until a new design has passed its trials: today nobody sleeps, cooks, plugs in or switches on.** Red bar across the glass door (planned): one hand lifts it off from inside; tied or locked is forbidden.* <!-- climate, SAF-40, guides -->
+> **THE REAR FLIGHT STAYS OFF: the climate units outside now stand in the way of its rail and stand. Nobody hangs or loads it until the new design, [DEC-097](../../decisions/DEC-097.md), has passed its trials: today nobody sleeps, cooks, plugs in or switches on.** Red bar across the glass door (planned): one hand lifts it off from inside; tied or locked is forbidden.* <!-- climate, SAF-40, guides -->
 >
 > **NOBODY RELIES ON THESE STEPS YET.** Load test, wet test, trials with people come first. <!-- SAF-40, interior -->
 

@@ -29,14 +29,14 @@
 3. Main switch, post breaker off. Ice above: [broom first](5-winter.md). **Cord into the HOUSE, its other end free; hatch (planned) shut, both catches, hands off. One inside at the meter, the other at the post, clear of house and truck. Only then into the POST,** through the surge guard, off wet ground; read; breaker on; read. **From then on nobody outside touches house or truck.*** <!-- electrical -->
 4. Inside: main switch on, shore reset, read the meter. Half A with its roof panels, read; half B, read ([how](18-starting-the-battery.md)). By daylight again. **Over 12 V direct or 5 V alternating: switch off inside, wait a minute, read again. The board cuts shore (planned). Still over: stay inside, touch no outside metal, no window, nobody pulls the plug; the site's operator cuts the supply: [card 13](../cards/13-voltage-or-moved.md).*** <!-- electrical, FM-P25 -->
 5. **Fire: out at once, the normal way,** card 1. Touch no strap, chain, leg.* <!-- electrical -->
-6. The first time: only with the electrician.* <!-- electrical -->
+6. First time: only with the electrician.* <!-- electrical -->
 
-- [ ] **Each outlet has its own cord (planned); adapters are forbidden. Tell the panel its number: 30, 20, 15, unsure 15; again after every power cut.** It sets the amperes (planned).* <!-- electrical -->
+- [ ] **Each outlet has its own cord (planned); adapters are forbidden. Tell the panel its number: 30, 20, 15, unsure 15; again after every power cut.** Nobody sets amperes by hand.* <!-- electrical -->
 
 ## On a 30 A post
 
 - [ ] **No loose electric heater, ever, on any post.*** <!-- climate, SAF-10 -->
-- [ ] Half A gets 14 A, half B 10.* <!-- electrical -->
+- [ ] Each half takes 12 A, later by program 14 and 10.* <!-- electrical -->
 - [ ] In frost: card 4.* <!-- climate -->
 
 ## On a 20 or 15 A outlet

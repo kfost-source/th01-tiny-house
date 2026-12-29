@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**The dosing machine still has to pass its fault test.** Eye rinse, lock, vent, and the machine's leak tape, second hoses and boot are still to be finished and tried. **So no acid comes aboard yet.**† <!-- dosing, SAF-15, M-55 -->
+**The dosing machine still has to pass its fault test.** Eye rinse, lock, vent, and the machine's leak tape, second hoses and boot are still to be tried, the [garden water's way outdoors](9-garden-on-the-road.md) too. **So machine off, no acid aboard yet; all below is for later.**† <!-- dosing, SAF-15, M-55 -->
 
 **When it stops with an alarm, keep your finger off OK.** Find out why first.* <!-- dosing -->
 
@@ -39,17 +39,16 @@
 
 ## Cleaning the machine, or telling it that the water is new
 
-**Forbidden for now: the tub's water may hold garden water, [banned from every drain](9-garden-on-the-road.md).*** <!-- SAF-46, dosing -->
+**Forbidden for now: every drain is banned for the tub's water.*** <!-- SAF-46, dosing -->
 
 **[Gas rules](4-weekly.md) first.** <!-- climate, SAF-25 -->
 
 **Up to 11 gal (40 L): into a 16 gal (60 L) tub. Somebody watches it all the time.** Tub, fittings: planned.* <!-- dosing -->
 
-- [ ] **Empty the rear dirty tank first:** 12 gal (45 L) must be free. <!-- dosing, water -->
-- [ ] **Hose, both floats to the tub, cleaning: acid bottle out;** then soda in, mixed as for [the can](17-rejected-food-can.md). <!-- dosing -->
+- [ ] **Hose, both floats to the tub, cleaning: acid bottle out;** 4 oz (120 g) of soda in, dissolved as for [the can](17-rejected-food-can.md). <!-- dosing -->
 - [ ] **Cleaning:** after an acid alarm only when an ordinary drain into the can tested 7 or more. <!-- dosing -->
 - [ ] **New water:** the acid bottle stays in, so nobody leaves the room. <!-- dosing -->
-- [ ] Afterwards stir, test with the **hand meter,** cleaner bleaches strips. 7 or more: jug by jug through the funnel behind the machine. <!-- dosing, water -->
+- [ ] Afterwards stir, test with the **hand meter,** cleaner bleaches strips. 7 or more: hand pump into the garden's port (planned), then 1 L of clean water. <!-- dosing, water -->
 
 ## Acid and a move
 
