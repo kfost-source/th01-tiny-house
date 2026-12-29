@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """How quick can the house move? Minutes now and proposed, weight, hitch, wind on a lighter house, room for steps that ride along.
-Run:  python sim/quick-move/quick.py       (a minute; needs numpy, scipy, PyYAML) writes results.txt here. CALCULATED from ASSUMED minutes and weights."""
+Run:  python sim/quick-move/quick.py       (a minute; needs numpy, scipy, PyYAML) prints; the first round's results.txt was made at 1e06925e, before the ground panels left items.yaml (revision 33), and stays as it is. CALCULATED from ASSUMED minutes and weights."""
 import copy, os, sys
 from pathlib import Path
 import yaml
@@ -46,17 +46,17 @@ o += ["ARRIVING, two people, likely, until ready for the night, alarm tests on t
 o += [f"STOP BY DAY, hitched: arriving {sum(Q['stop']['arrive'].values())}, leaving {sum(Q['stop']['leave'].values())} minutes"]
 
 # weight
-w = Q["weight"]; panels = [[ "eight"], False]
+w = Q["weight"]; OLD = any(n.startswith("eight ") for n in W.D["steps"]); panels = [["eight"] if OLD else [], False]
 
 
 def middle(row, extra): y = W.draws(row); y = y + sum(W.tri("q" + n, *kg) for n, kg in extra); j = W.judge(y); return j
 
 
-def like(row, extra): return sum(v[2] for v in W.I.values()) - sum(v["kg"][1] for v in W.D["plan"].values()) - (117 if row == panels else 0) + sum(kg[1] for _, kg in extra)
+def like(row, extra): return sum(v[2] for v in W.I.values()) - sum(v["kg"][1] for v in W.D["plan"].values()) - (117 if OLD and row == panels else 0) + sum(kg[1] for _, kg in extra)
 
 
 def hitch(row, extra, kg):
-    r = B.house(extra=[(k[1], (Q_x[n] + B.PIN) / 1000) for n, k in extra] + ([(-117, (2365 + B.PIN) / 1000)] if row == panels else [])); s = B.share(r); return s, s * sum(q[0] for q in r), s * kg
+    r = B.house(extra=[(k[1], (Q_x[n] + B.PIN) / 1000) for n, k in extra] + ([(-117, (2365 + B.PIN) / 1000)] if OLD and row == panels else [])); s = B.share(r); return s, s * sum(q[0] for q in r), s * kg
 
 
 Q_x = {n: v["x"] for n, v in w.items()} | {"stops": 3609, "front steps": Q["front_steps"]["x"], "swap": Q["swap"]["x"], "rear moves": 3406, "rear there": 4930}
@@ -66,7 +66,8 @@ due = E("pending", "hangers"); none = [[], False]
 rows = {"today, ground panels aboard": (none, []), "ground panels out": (panels, []), "the same, with what is on its way": (panels, due), "and crates and chairs in the truck": (panels, due + crates), "and the rear steps on the rear wall": (panels, due + crates + rear), "and the small built-in parts: PROPOSED": (panels, due + crates + rear + E("small")), "and the front steps in the doorway": (panels, due + crates + rear + E("small") + front)}
 for kg in (50, 75, 100): rows[f"and {kg} kg of belongings live in the truck"] = (panels, due + crates + rear + E("small") + front + [("swap", [-kg] * 3)])
 o += ["WEIGHT, kg", f"  {'':46}{'likely':>8}{'middle':>8}{'to 5,670':>9}{'under it':>9}{'may leave':>10}{'hitch':>7}{'share':>7}"]
-for n, (row, extra) in rows.items():
+if not OLD: o.append("  first round's rows: see results.txt")
+for n, (row, extra) in (rows if OLD else {}).items():
     j = middle(row, extra); l = like(row, extra); s, h, _ = hitch(row, extra, l); o.append(f"  {n:46}{l:8.0f}{j['middle']:8.0f}{5670 - j['middle']:9.0f}{j['under']:9.0%}{j['passes']:10.0%}{h:7.0f}{s:7.1%}")
 t = Q["truck"]; o.append(f"TRUCK's load, kg: now {t['now']}, out {sum(t['out'].values()):.0f}, in {sum(t['in'].values()):.1f}, then {t['now'] - sum(t['out'].values()) + sum(t['in'].values()):.0f} before any belongings move over")
 
@@ -85,4 +86,6 @@ for n, b in Q["parked"].items():
         gap = max(max(c[i] - b[i + 1], b[i] - c[i + 1]) for i in (0, 2, 4)); (hit if gap < 0 else near).append((gap, k))
     o.append(f"  {n}: " + ("overlaps " + ", ".join(f"{k} by {-g:.0f}" for g, k in sorted(hit)) if hit else "free") + "; nearest " + ", ".join(f"{k} {g:.0f}" for g, k in sorted(near)[:3]))
 m, r = 45.0, .675; o.append(f"TIPPING the rear flight up: {m} kg, middle {r} m from the hinge, {m * 9.81 * r:.0f} Nm at the start; the strap's pull depends on where its two ends sit, still to be drawn")
-if __name__ == "__main__": (HERE / "results.txt").write_text("\n".join(o) + "\n", encoding="utf-8", newline="\n"); print("\n".join(o))
+if __name__ == "__main__":
+    if OLD: (HERE / "results.txt").write_text("\n".join(o) + "\n", encoding="utf-8", newline="\n")
+    print("\n".join(o))

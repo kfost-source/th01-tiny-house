@@ -17,10 +17,11 @@ ARRIVING, two people, minutes, until ready for the night
   in THE LOWEST: what each step is worth, likely minutes if it fell away: park 5, cool -1, unhitch 11, away 0, jacks 5, straps 18, gas 4, ladders 18, steps 1, hoses 1, inside 2, start 4, water 0, alarms 3, hubs 0, drive 2
 WEIGHT, kg
                                                   likely  middle to 5,670 under it may leave  hitch  share
-  first round's proposal                            5543    5637       33      58%       32%   1135  20.5%
-  today's rear flight out, nothing in its place     5452    5545      125      78%       53%   1158  21.2%
-  TARGET DESIGN, legs by cordless driver            5525    5620       50      62%       35%   1166  21.1%
-  the same with powered legs                        5560    5660       10      52%       27%   1186  21.3%
+  revision 33 as it stands                          5535    5619       51      63%       36%   1144  20.7%
+  with the axle hangers' 19 kg                      5554    5643       27      57%       30%   1144  20.6%
+  today's rear flight out, nothing in its place     5464    5553      117      77%       51%   1154  21.1%
+  TARGET DESIGN, legs by cordless driver            5533    5625       45      61%       34%   1162  21.0%
+  the same with powered legs                        5568    5665        5      51%       26%   1182  21.2%
 COST, $, likely (low to high): front step 1,000 (600 to 1,800); rear step 800 (400 to 1,500); drivers 400 (250 to 600); buttons 1,200 (700 to 2,200); together 3,400 (1,950 to 6,100)
 NIGHTS A YEAR WITHOUT STRAPS: forecast gust up to 3 m/s, or 6 on ground dry until morning; airport wind, gust 1.86 times the mean, forecast error 3.5 (twin study's file, unreviewed); in brackets those on which the wind alarm at a real 8 then sends people out
   Denver: 37 (12.3); nights with a real gust under 8: 88

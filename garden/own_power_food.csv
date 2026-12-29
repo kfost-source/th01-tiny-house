@@ -1,0 +1,1561 @@
+garden,loads,panels,post,city,month,grams,low,high,outside_kwh_day,days_outside
+bare,as now,six roof panels,none,Denver,1,0.0,0.0,0.0,14.734,1.0
+bare,as now,six roof panels,none,Denver,2,0.0,0.0,0.0,8.066,1.0
+bare,as now,six roof panels,none,Denver,3,0.0,0.0,0.0,3.996,0.763
+bare,as now,six roof panels,none,Denver,4,0.0,0.0,0.0,1.076,0.289
+bare,as now,six roof panels,none,Denver,5,0.0,0.0,0.0,0.183,0.14
+bare,as now,six roof panels,none,Denver,6,0.0,0.0,0.0,0.083,0.078
+bare,as now,six roof panels,none,Denver,7,0.0,0.0,0.0,0.0,0.0
+bare,as now,six roof panels,none,Denver,8,0.0,0.0,0.0,0.096,0.065
+bare,as now,six roof panels,none,Denver,9,0.0,0.0,0.0,0.154,0.122
+bare,as now,six roof panels,none,Denver,10,0.0,0.0,0.0,1.984,0.72
+bare,as now,six roof panels,none,Denver,11,0.0,0.0,0.0,6.974,1.0
+bare,as now,six roof panels,none,Denver,12,0.0,0.0,0.0,9.107,0.989
+bare,as now,six roof panels,none,Minneapolis,1,0.0,0.0,0.0,22.207,1.0
+bare,as now,six roof panels,none,Minneapolis,2,0.0,0.0,0.0,17.496,1.0
+bare,as now,six roof panels,none,Minneapolis,3,0.0,0.0,0.0,8.633,0.978
+bare,as now,six roof panels,none,Minneapolis,4,0.0,0.0,0.0,2.661,0.7
+bare,as now,six roof panels,none,Minneapolis,5,0.0,0.0,0.0,0.51,0.269
+bare,as now,six roof panels,none,Minneapolis,6,0.0,0.0,0.0,0.8,0.344
+bare,as now,six roof panels,none,Minneapolis,7,0.0,0.0,0.0,0.373,0.301
+bare,as now,six roof panels,none,Minneapolis,8,0.0,0.0,0.0,1.37,0.581
+bare,as now,six roof panels,none,Minneapolis,9,0.0,0.0,0.0,1.935,0.789
+bare,as now,six roof panels,none,Minneapolis,10,0.0,0.0,0.0,4.591,1.0
+bare,as now,six roof panels,none,Minneapolis,11,0.0,0.0,0.0,10.757,1.0
+bare,as now,six roof panels,none,Minneapolis,12,0.0,0.0,0.0,18.778,0.989
+bare,as now,six roof panels,none,Seattle,1,0.0,0.0,0.0,10.732,1.0
+bare,as now,six roof panels,none,Seattle,2,0.0,0.0,0.0,8.781,1.0
+bare,as now,six roof panels,none,Seattle,3,0.0,0.0,0.0,5.114,0.968
+bare,as now,six roof panels,none,Seattle,4,0.0,0.0,0.0,2.007,0.6
+bare,as now,six roof panels,none,Seattle,5,0.0,0.0,0.0,0.437,0.269
+bare,as now,six roof panels,none,Seattle,6,0.0,0.0,0.0,0.253,0.178
+bare,as now,six roof panels,none,Seattle,7,0.0,0.0,0.0,0.028,0.022
+bare,as now,six roof panels,none,Seattle,8,0.0,0.0,0.0,0.824,0.409
+bare,as now,six roof panels,none,Seattle,9,0.0,0.0,0.0,2.108,0.867
+bare,as now,six roof panels,none,Seattle,10,0.0,0.0,0.0,5.547,1.0
+bare,as now,six roof panels,none,Seattle,11,0.0,0.0,0.0,9.21,1.0
+bare,as now,six roof panels,none,Seattle,12,0.0,0.0,0.0,10.494,0.989
+bare,as now,six roof panels,none,Phoenix,1,0.0,0.0,0.0,3.131,1.0
+bare,as now,six roof panels,none,Phoenix,2,0.0,0.0,0.0,1.275,0.718
+bare,as now,six roof panels,none,Phoenix,3,0.0,0.0,0.0,0.253,0.194
+bare,as now,six roof panels,none,Phoenix,4,0.0,0.0,0.0,0.001,0.011
+bare,as now,six roof panels,none,Phoenix,5,0.0,0.0,0.0,0.002,0.011
+bare,as now,six roof panels,none,Phoenix,6,0.0,0.0,0.0,2.749,0.5
+bare,as now,six roof panels,none,Phoenix,7,0.0,0.0,0.0,10.033,0.989
+bare,as now,six roof panels,none,Phoenix,8,0.0,0.0,0.0,8.133,1.0
+bare,as now,six roof panels,none,Phoenix,9,0.0,0.0,0.0,3.742,0.922
+bare,as now,six roof panels,none,Phoenix,10,0.0,0.0,0.0,2.11,0.871
+bare,as now,six roof panels,none,Phoenix,11,0.0,0.0,0.0,2.431,1.0
+bare,as now,six roof panels,none,Phoenix,12,0.0,0.0,0.0,3.411,0.989
+bare,as now,six roof panels,none,Atlanta,1,0.0,0.0,0.0,7.271,0.989
+bare,as now,six roof panels,none,Atlanta,2,0.0,0.0,0.0,4.314,0.953
+bare,as now,six roof panels,none,Atlanta,3,0.0,0.0,0.0,1.629,0.516
+bare,as now,six roof panels,none,Atlanta,4,0.0,0.0,0.0,0.845,0.4
+bare,as now,six roof panels,none,Atlanta,5,0.0,0.0,0.0,1.306,0.527
+bare,as now,six roof panels,none,Atlanta,6,0.0,0.0,0.0,1.015,0.489
+bare,as now,six roof panels,none,Atlanta,7,0.0,0.0,0.0,2.831,0.892
+bare,as now,six roof panels,none,Atlanta,8,0.0,0.0,0.0,2.693,0.742
+bare,as now,six roof panels,none,Atlanta,9,0.0,0.0,0.0,2.236,0.678
+bare,as now,six roof panels,none,Atlanta,10,0.0,0.0,0.0,1.727,0.667
+bare,as now,six roof panels,none,Atlanta,11,0.0,0.0,0.0,3.991,1.0
+bare,as now,six roof panels,none,Atlanta,12,0.0,0.0,0.0,6.436,0.989
+bare,savings,six roof panels,none,Denver,1,0.0,0.0,0.0,13.236,1.0
+bare,savings,six roof panels,none,Denver,2,0.0,0.0,0.0,6.559,0.906
+bare,savings,six roof panels,none,Denver,3,0.0,0.0,0.0,2.707,0.548
+bare,savings,six roof panels,none,Denver,4,0.0,0.0,0.0,0.655,0.156
+bare,savings,six roof panels,none,Denver,5,0.0,0.0,0.0,0.017,0.022
+bare,savings,six roof panels,none,Denver,6,0.0,0.0,0.0,0.0,0.0
+bare,savings,six roof panels,none,Denver,7,0.0,0.0,0.0,0.0,0.0
+bare,savings,six roof panels,none,Denver,8,0.0,0.0,0.0,0.016,0.022
+bare,savings,six roof panels,none,Denver,9,0.0,0.0,0.0,0.0,0.011
+bare,savings,six roof panels,none,Denver,10,0.0,0.0,0.0,0.775,0.226
+bare,savings,six roof panels,none,Denver,11,0.0,0.0,0.0,5.374,1.0
+bare,savings,six roof panels,none,Denver,12,0.0,0.0,0.0,7.586,0.989
+bare,savings,six roof panels,none,Minneapolis,1,0.0,0.0,0.0,20.738,1.0
+bare,savings,six roof panels,none,Minneapolis,2,0.0,0.0,0.0,16.002,1.0
+bare,savings,six roof panels,none,Minneapolis,3,0.0,0.0,0.0,7.1,0.903
+bare,savings,six roof panels,none,Minneapolis,4,0.0,0.0,0.0,1.604,0.356
+bare,savings,six roof panels,none,Minneapolis,5,0.0,0.0,0.0,0.121,0.086
+bare,savings,six roof panels,none,Minneapolis,6,0.0,0.0,0.0,0.255,0.156
+bare,savings,six roof panels,none,Minneapolis,7,0.0,0.0,0.0,0.023,0.032
+bare,savings,six roof panels,none,Minneapolis,8,0.0,0.0,0.0,0.397,0.258
+bare,savings,six roof panels,none,Minneapolis,9,0.0,0.0,0.0,0.74,0.4
+bare,savings,six roof panels,none,Minneapolis,10,0.0,0.0,0.0,2.975,0.806
+bare,savings,six roof panels,none,Minneapolis,11,0.0,0.0,0.0,9.23,1.0
+bare,savings,six roof panels,none,Minneapolis,12,0.0,0.0,0.0,17.32,0.989
+bare,savings,six roof panels,none,Seattle,1,0.0,0.0,0.0,9.216,1.0
+bare,savings,six roof panels,none,Seattle,2,0.0,0.0,0.0,7.266,1.0
+bare,savings,six roof panels,none,Seattle,3,0.0,0.0,0.0,3.618,0.914
+bare,savings,six roof panels,none,Seattle,4,0.0,0.0,0.0,1.046,0.467
+bare,savings,six roof panels,none,Seattle,5,0.0,0.0,0.0,0.097,0.097
+bare,savings,six roof panels,none,Seattle,6,0.0,0.0,0.0,0.022,0.056
+bare,savings,six roof panels,none,Seattle,7,0.0,0.0,0.0,0.0,0.0
+bare,savings,six roof panels,none,Seattle,8,0.0,0.0,0.0,0.252,0.118
+bare,savings,six roof panels,none,Seattle,9,0.0,0.0,0.0,0.721,0.444
+bare,savings,six roof panels,none,Seattle,10,0.0,0.0,0.0,3.926,0.989
+bare,savings,six roof panels,none,Seattle,11,0.0,0.0,0.0,7.717,1.0
+bare,savings,six roof panels,none,Seattle,12,0.0,0.0,0.0,9.025,0.989
+bare,savings,six roof panels,none,Phoenix,1,0.0,0.0,0.0,1.47,0.871
+bare,savings,six roof panels,none,Phoenix,2,0.0,0.0,0.0,0.296,0.212
+bare,savings,six roof panels,none,Phoenix,3,0.0,0.0,0.0,0.015,0.011
+bare,savings,six roof panels,none,Phoenix,4,0.0,0.0,0.0,0.0,0.0
+bare,savings,six roof panels,none,Phoenix,5,0.0,0.0,0.0,0.0,0.0
+bare,savings,six roof panels,none,Phoenix,6,0.0,0.0,0.0,1.71,0.367
+bare,savings,six roof panels,none,Phoenix,7,0.0,0.0,0.0,8.185,0.925
+bare,savings,six roof panels,none,Phoenix,8,0.0,0.0,0.0,6.282,0.978
+bare,savings,six roof panels,none,Phoenix,9,0.0,0.0,0.0,2.114,0.611
+bare,savings,six roof panels,none,Phoenix,10,0.0,0.0,0.0,0.73,0.333
+bare,savings,six roof panels,none,Phoenix,11,0.0,0.0,0.0,0.7,0.4
+bare,savings,six roof panels,none,Phoenix,12,0.0,0.0,0.0,1.737,0.989
+bare,savings,six roof panels,none,Atlanta,1,0.0,0.0,0.0,5.82,0.989
+bare,savings,six roof panels,none,Atlanta,2,0.0,0.0,0.0,2.836,0.741
+bare,savings,six roof panels,none,Atlanta,3,0.0,0.0,0.0,1.016,0.301
+bare,savings,six roof panels,none,Atlanta,4,0.0,0.0,0.0,0.261,0.178
+bare,savings,six roof panels,none,Atlanta,5,0.0,0.0,0.0,0.386,0.247
+bare,savings,six roof panels,none,Atlanta,6,0.0,0.0,0.0,0.2,0.178
+bare,savings,six roof panels,none,Atlanta,7,0.0,0.0,0.0,1.153,0.548
+bare,savings,six roof panels,none,Atlanta,8,0.0,0.0,0.0,1.355,0.527
+bare,savings,six roof panels,none,Atlanta,9,0.0,0.0,0.0,0.993,0.389
+bare,savings,six roof panels,none,Atlanta,10,0.0,0.0,0.0,0.72,0.269
+bare,savings,six roof panels,none,Atlanta,11,0.0,0.0,0.0,2.341,0.833
+bare,savings,six roof panels,none,Atlanta,12,0.0,0.0,0.0,4.963,0.989
+bare,savings,"and four on the ground, safer wiring",none,Denver,1,0.0,0.0,0.0,11.674,0.968
+bare,savings,"and four on the ground, safer wiring",none,Denver,2,0.0,0.0,0.0,3.99,0.576
+bare,savings,"and four on the ground, safer wiring",none,Denver,3,0.0,0.0,0.0,1.232,0.29
+bare,savings,"and four on the ground, safer wiring",none,Denver,4,0.0,0.0,0.0,0.369,0.111
+bare,savings,"and four on the ground, safer wiring",none,Denver,5,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and four on the ground, safer wiring",none,Denver,6,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and four on the ground, safer wiring",none,Denver,7,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and four on the ground, safer wiring",none,Denver,8,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and four on the ground, safer wiring",none,Denver,9,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and four on the ground, safer wiring",none,Denver,10,0.0,0.0,0.0,0.362,0.054
+bare,savings,"and four on the ground, safer wiring",none,Denver,11,0.0,0.0,0.0,2.364,0.389
+bare,savings,"and four on the ground, safer wiring",none,Denver,12,0.0,0.0,0.0,4.208,0.745
+bare,savings,"and four on the ground, safer wiring",none,Minneapolis,1,0.0,0.0,0.0,20.363,1.0
+bare,savings,"and four on the ground, safer wiring",none,Minneapolis,2,0.0,0.0,0.0,14.589,0.929
+bare,savings,"and four on the ground, safer wiring",none,Minneapolis,3,0.0,0.0,0.0,5.267,0.634
+bare,savings,"and four on the ground, safer wiring",none,Minneapolis,4,0.0,0.0,0.0,0.964,0.267
+bare,savings,"and four on the ground, safer wiring",none,Minneapolis,5,0.0,0.0,0.0,0.022,0.032
+bare,savings,"and four on the ground, safer wiring",none,Minneapolis,6,0.0,0.0,0.0,0.012,0.033
+bare,savings,"and four on the ground, safer wiring",none,Minneapolis,7,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and four on the ground, safer wiring",none,Minneapolis,8,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and four on the ground, safer wiring",none,Minneapolis,9,0.0,0.0,0.0,0.11,0.078
+bare,savings,"and four on the ground, safer wiring",none,Minneapolis,10,0.0,0.0,0.0,0.994,0.258
+bare,savings,"and four on the ground, safer wiring",none,Minneapolis,11,0.0,0.0,0.0,6.685,0.878
+bare,savings,"and four on the ground, safer wiring",none,Minneapolis,12,0.0,0.0,0.0,16.67,0.989
+bare,savings,"and four on the ground, safer wiring",none,Seattle,1,0.0,0.0,0.0,7.325,0.989
+bare,savings,"and four on the ground, safer wiring",none,Seattle,2,0.0,0.0,0.0,5.164,0.976
+bare,savings,"and four on the ground, safer wiring",none,Seattle,3,0.0,0.0,0.0,1.729,0.538
+bare,savings,"and four on the ground, safer wiring",none,Seattle,4,0.0,0.0,0.0,0.211,0.144
+bare,savings,"and four on the ground, safer wiring",none,Seattle,5,0.0,0.0,0.0,0.032,0.043
+bare,savings,"and four on the ground, safer wiring",none,Seattle,6,0.0,0.0,0.0,0.0,0.011
+bare,savings,"and four on the ground, safer wiring",none,Seattle,7,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and four on the ground, safer wiring",none,Seattle,8,0.0,0.0,0.0,0.059,0.032
+bare,savings,"and four on the ground, safer wiring",none,Seattle,9,0.0,0.0,0.0,0.106,0.078
+bare,savings,"and four on the ground, safer wiring",none,Seattle,10,0.0,0.0,0.0,1.564,0.505
+bare,savings,"and four on the ground, safer wiring",none,Seattle,11,0.0,0.0,0.0,5.572,0.978
+bare,savings,"and four on the ground, safer wiring",none,Seattle,12,0.0,0.0,0.0,7.616,0.989
+bare,savings,"and four on the ground, safer wiring",none,Phoenix,1,0.0,0.0,0.0,0.094,0.075
+bare,savings,"and four on the ground, safer wiring",none,Phoenix,2,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and four on the ground, safer wiring",none,Phoenix,3,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and four on the ground, safer wiring",none,Phoenix,4,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and four on the ground, safer wiring",none,Phoenix,5,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and four on the ground, safer wiring",none,Phoenix,6,0.0,0.0,0.0,0.678,0.178
+bare,savings,"and four on the ground, safer wiring",none,Phoenix,7,0.0,0.0,0.0,6.087,0.753
+bare,savings,"and four on the ground, safer wiring",none,Phoenix,8,0.0,0.0,0.0,3.431,0.72
+bare,savings,"and four on the ground, safer wiring",none,Phoenix,9,0.0,0.0,0.0,0.384,0.167
+bare,savings,"and four on the ground, safer wiring",none,Phoenix,10,0.0,0.0,0.0,0.034,0.032
+bare,savings,"and four on the ground, safer wiring",none,Phoenix,11,0.0,0.0,0.0,0.056,0.044
+bare,savings,"and four on the ground, safer wiring",none,Phoenix,12,0.0,0.0,0.0,0.028,0.053
+bare,savings,"and four on the ground, safer wiring",none,Atlanta,1,0.0,0.0,0.0,2.839,0.581
+bare,savings,"and four on the ground, safer wiring",none,Atlanta,2,0.0,0.0,0.0,1.077,0.376
+bare,savings,"and four on the ground, safer wiring",none,Atlanta,3,0.0,0.0,0.0,0.581,0.151
+bare,savings,"and four on the ground, safer wiring",none,Atlanta,4,0.0,0.0,0.0,0.082,0.078
+bare,savings,"and four on the ground, safer wiring",none,Atlanta,5,0.0,0.0,0.0,0.026,0.032
+bare,savings,"and four on the ground, safer wiring",none,Atlanta,6,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and four on the ground, safer wiring",none,Atlanta,7,0.0,0.0,0.0,0.01,0.022
+bare,savings,"and four on the ground, safer wiring",none,Atlanta,8,0.0,0.0,0.0,0.124,0.043
+bare,savings,"and four on the ground, safer wiring",none,Atlanta,9,0.0,0.0,0.0,0.235,0.111
+bare,savings,"and four on the ground, safer wiring",none,Atlanta,10,0.0,0.0,0.0,0.202,0.086
+bare,savings,"and four on the ground, safer wiring",none,Atlanta,11,0.0,0.0,0.0,0.44,0.233
+bare,savings,"and four on the ground, safer wiring",none,Atlanta,12,0.0,0.0,0.0,1.732,0.521
+bare,savings,"and eight on the ground, safer wiring",none,Denver,1,0.0,0.0,0.0,10.476,0.86
+bare,savings,"and eight on the ground, safer wiring",none,Denver,2,0.0,0.0,0.0,3.265,0.4
+bare,savings,"and eight on the ground, safer wiring",none,Denver,3,0.0,0.0,0.0,0.882,0.237
+bare,savings,"and eight on the ground, safer wiring",none,Denver,4,0.0,0.0,0.0,0.248,0.111
+bare,savings,"and eight on the ground, safer wiring",none,Denver,5,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Denver,6,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Denver,7,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Denver,8,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Denver,9,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Denver,10,0.0,0.0,0.0,0.314,0.054
+bare,savings,"and eight on the ground, safer wiring",none,Denver,11,0.0,0.0,0.0,1.811,0.278
+bare,savings,"and eight on the ground, safer wiring",none,Denver,12,0.0,0.0,0.0,2.736,0.489
+bare,savings,"and eight on the ground, safer wiring",none,Minneapolis,1,0.0,0.0,0.0,20.06,1.0
+bare,savings,"and eight on the ground, safer wiring",none,Minneapolis,2,0.0,0.0,0.0,13.765,0.824
+bare,savings,"and eight on the ground, safer wiring",none,Minneapolis,3,0.0,0.0,0.0,4.55,0.548
+bare,savings,"and eight on the ground, safer wiring",none,Minneapolis,4,0.0,0.0,0.0,0.653,0.233
+bare,savings,"and eight on the ground, safer wiring",none,Minneapolis,5,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Minneapolis,6,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Minneapolis,7,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Minneapolis,8,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Minneapolis,9,0.0,0.0,0.0,0.013,0.022
+bare,savings,"and eight on the ground, safer wiring",none,Minneapolis,10,0.0,0.0,0.0,0.67,0.183
+bare,savings,"and eight on the ground, safer wiring",none,Minneapolis,11,0.0,0.0,0.0,5.255,0.711
+bare,savings,"and eight on the ground, safer wiring",none,Minneapolis,12,0.0,0.0,0.0,15.987,0.989
+bare,savings,"and eight on the ground, safer wiring",none,Seattle,1,0.0,0.0,0.0,5.794,0.935
+bare,savings,"and eight on the ground, safer wiring",none,Seattle,2,0.0,0.0,0.0,3.216,0.871
+bare,savings,"and eight on the ground, safer wiring",none,Seattle,3,0.0,0.0,0.0,0.948,0.409
+bare,savings,"and eight on the ground, safer wiring",none,Seattle,4,0.0,0.0,0.0,0.084,0.067
+bare,savings,"and eight on the ground, safer wiring",none,Seattle,5,0.0,0.0,0.0,0.005,0.022
+bare,savings,"and eight on the ground, safer wiring",none,Seattle,6,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Seattle,7,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Seattle,8,0.0,0.0,0.0,0.021,0.022
+bare,savings,"and eight on the ground, safer wiring",none,Seattle,9,0.0,0.0,0.0,0.066,0.044
+bare,savings,"and eight on the ground, safer wiring",none,Seattle,10,0.0,0.0,0.0,0.834,0.301
+bare,savings,"and eight on the ground, safer wiring",none,Seattle,11,0.0,0.0,0.0,3.855,0.822
+bare,savings,"and eight on the ground, safer wiring",none,Seattle,12,0.0,0.0,0.0,6.177,0.989
+bare,savings,"and eight on the ground, safer wiring",none,Phoenix,1,0.0,0.0,0.0,0.028,0.043
+bare,savings,"and eight on the ground, safer wiring",none,Phoenix,2,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Phoenix,3,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Phoenix,4,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Phoenix,5,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Phoenix,6,0.0,0.0,0.0,0.327,0.122
+bare,savings,"and eight on the ground, safer wiring",none,Phoenix,7,0.0,0.0,0.0,4.938,0.71
+bare,savings,"and eight on the ground, safer wiring",none,Phoenix,8,0.0,0.0,0.0,1.991,0.495
+bare,savings,"and eight on the ground, safer wiring",none,Phoenix,9,0.0,0.0,0.0,0.137,0.067
+bare,savings,"and eight on the ground, safer wiring",none,Phoenix,10,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Phoenix,11,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Phoenix,12,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Atlanta,1,0.0,0.0,0.0,1.932,0.452
+bare,savings,"and eight on the ground, safer wiring",none,Atlanta,2,0.0,0.0,0.0,0.688,0.212
+bare,savings,"and eight on the ground, safer wiring",none,Atlanta,3,0.0,0.0,0.0,0.36,0.118
+bare,savings,"and eight on the ground, safer wiring",none,Atlanta,4,0.0,0.0,0.0,0.024,0.022
+bare,savings,"and eight on the ground, safer wiring",none,Atlanta,5,0.0,0.0,0.0,0.013,0.022
+bare,savings,"and eight on the ground, safer wiring",none,Atlanta,6,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Atlanta,7,0.0,0.0,0.0,0.0,0.0
+bare,savings,"and eight on the ground, safer wiring",none,Atlanta,8,0.0,0.0,0.0,0.047,0.032
+bare,savings,"and eight on the ground, safer wiring",none,Atlanta,9,0.0,0.0,0.0,0.076,0.044
+bare,savings,"and eight on the ground, safer wiring",none,Atlanta,10,0.0,0.0,0.0,0.116,0.065
+bare,savings,"and eight on the ground, safer wiring",none,Atlanta,11,0.0,0.0,0.0,0.198,0.144
+bare,savings,"and eight on the ground, safer wiring",none,Atlanta,12,0.0,0.0,0.0,1.134,0.34
+pumps,as now,six roof panels,none,Denver,1,0.0,0.0,0.0,15.387,1.0
+pumps,as now,six roof panels,none,Denver,2,0.0,0.0,0.0,8.671,1.0
+pumps,as now,six roof panels,none,Denver,3,0.0,0.0,0.0,4.598,0.828
+pumps,as now,six roof panels,none,Denver,4,0.0,0.0,0.0,1.46,0.356
+pumps,as now,six roof panels,none,Denver,5,0.0,0.0,0.0,0.376,0.215
+pumps,as now,six roof panels,none,Denver,6,0.0,0.0,0.0,0.184,0.122
+pumps,as now,six roof panels,none,Denver,7,0.0,0.0,0.0,0.021,0.043
+pumps,as now,six roof panels,none,Denver,8,0.0,0.0,0.0,0.271,0.194
+pumps,as now,six roof panels,none,Denver,9,0.0,0.0,0.0,0.337,0.233
+pumps,as now,six roof panels,none,Denver,10,0.0,0.0,0.0,2.654,0.86
+pumps,as now,six roof panels,none,Denver,11,0.0,0.0,0.0,7.618,1.0
+pumps,as now,six roof panels,none,Denver,12,0.0,0.0,0.0,9.745,0.989
+pumps,as now,six roof panels,none,Minneapolis,1,0.0,0.0,0.0,22.853,1.0
+pumps,as now,six roof panels,none,Minneapolis,2,0.0,0.0,0.0,18.144,1.0
+pumps,as now,six roof panels,none,Minneapolis,3,0.0,0.0,0.0,9.272,0.989
+pumps,as now,six roof panels,none,Minneapolis,4,0.0,0.0,0.0,3.21,0.756
+pumps,as now,six roof panels,none,Minneapolis,5,0.0,0.0,0.0,0.669,0.301
+pumps,as now,six roof panels,none,Minneapolis,6,0.0,0.0,0.0,1.154,0.5
+pumps,as now,six roof panels,none,Minneapolis,7,0.0,0.0,0.0,0.727,0.452
+pumps,as now,six roof panels,none,Minneapolis,8,0.0,0.0,0.0,1.847,0.688
+pumps,as now,six roof panels,none,Minneapolis,9,0.0,0.0,0.0,2.486,0.833
+pumps,as now,six roof panels,none,Minneapolis,10,0.0,0.0,0.0,5.274,1.0
+pumps,as now,six roof panels,none,Minneapolis,11,0.0,0.0,0.0,11.401,1.0
+pumps,as now,six roof panels,none,Minneapolis,12,0.0,0.0,0.0,19.413,0.989
+pumps,as now,six roof panels,none,Seattle,1,0.0,0.0,0.0,11.384,1.0
+pumps,as now,six roof panels,none,Seattle,2,0.0,0.0,0.0,9.408,1.0
+pumps,as now,six roof panels,none,Seattle,3,0.0,0.0,0.0,5.76,1.0
+pumps,as now,six roof panels,none,Seattle,4,0.0,0.0,0.0,2.448,0.678
+pumps,as now,six roof panels,none,Seattle,5,0.0,0.0,0.0,0.73,0.323
+pumps,as now,six roof panels,none,Seattle,6,0.0,0.0,0.0,0.418,0.244
+pumps,as now,six roof panels,none,Seattle,7,0.0,0.0,0.0,0.067,0.043
+pumps,as now,six roof panels,none,Seattle,8,0.0,0.0,0.0,1.25,0.527
+pumps,as now,six roof panels,none,Seattle,9,0.0,0.0,0.0,2.764,0.922
+pumps,as now,six roof panels,none,Seattle,10,0.0,0.0,0.0,6.203,1.0
+pumps,as now,six roof panels,none,Seattle,11,0.0,0.0,0.0,9.854,1.0
+pumps,as now,six roof panels,none,Seattle,12,0.0,0.0,0.0,11.127,0.989
+pumps,as now,six roof panels,none,Phoenix,1,0.0,0.0,0.0,3.774,1.0
+pumps,as now,six roof panels,none,Phoenix,2,0.0,0.0,0.0,1.8,0.894
+pumps,as now,six roof panels,none,Phoenix,3,0.0,0.0,0.0,0.524,0.333
+pumps,as now,six roof panels,none,Phoenix,4,0.0,0.0,0.0,0.017,0.011
+pumps,as now,six roof panels,none,Phoenix,5,0.0,0.0,0.0,0.018,0.032
+pumps,as now,six roof panels,none,Phoenix,6,0.0,0.0,0.0,3.135,0.522
+pumps,as now,six roof panels,none,Phoenix,7,0.0,0.0,0.0,10.653,0.989
+pumps,as now,six roof panels,none,Phoenix,8,0.0,0.0,0.0,8.788,1.0
+pumps,as now,six roof panels,none,Phoenix,9,0.0,0.0,0.0,4.348,0.978
+pumps,as now,six roof panels,none,Phoenix,10,0.0,0.0,0.0,2.765,0.978
+pumps,as now,six roof panels,none,Phoenix,11,0.0,0.0,0.0,3.099,1.0
+pumps,as now,six roof panels,none,Phoenix,12,0.0,0.0,0.0,4.033,0.989
+pumps,as now,six roof panels,none,Atlanta,1,0.0,0.0,0.0,7.936,0.989
+pumps,as now,six roof panels,none,Atlanta,2,0.0,0.0,0.0,4.915,0.988
+pumps,as now,six roof panels,none,Atlanta,3,0.0,0.0,0.0,2.117,0.613
+pumps,as now,six roof panels,none,Atlanta,4,0.0,0.0,0.0,1.269,0.467
+pumps,as now,six roof panels,none,Atlanta,5,0.0,0.0,0.0,1.762,0.667
+pumps,as now,six roof panels,none,Atlanta,6,0.0,0.0,0.0,1.502,0.633
+pumps,as now,six roof panels,none,Atlanta,7,0.0,0.0,0.0,3.488,0.935
+pumps,as now,six roof panels,none,Atlanta,8,0.0,0.0,0.0,3.225,0.796
+pumps,as now,six roof panels,none,Atlanta,9,0.0,0.0,0.0,2.775,0.744
+pumps,as now,six roof panels,none,Atlanta,10,0.0,0.0,0.0,2.326,0.796
+pumps,as now,six roof panels,none,Atlanta,11,0.0,0.0,0.0,4.657,1.0
+pumps,as now,six roof panels,none,Atlanta,12,0.0,0.0,0.0,7.041,0.989
+pumps,savings,six roof panels,none,Denver,1,0.0,0.0,0.0,13.877,1.0
+pumps,savings,six roof panels,none,Denver,2,0.0,0.0,0.0,7.175,0.976
+pumps,savings,six roof panels,none,Denver,3,0.0,0.0,0.0,3.234,0.677
+pumps,savings,six roof panels,none,Denver,4,0.0,0.0,0.0,0.915,0.211
+pumps,savings,six roof panels,none,Denver,5,0.0,0.0,0.0,0.029,0.032
+pumps,savings,six roof panels,none,Denver,6,0.0,0.0,0.0,0.006,0.011
+pumps,savings,six roof panels,none,Denver,7,0.0,0.0,0.0,0.0,0.0
+pumps,savings,six roof panels,none,Denver,8,0.0,0.0,0.0,0.044,0.043
+pumps,savings,six roof panels,none,Denver,9,0.0,0.0,0.0,0.015,0.022
+pumps,savings,six roof panels,none,Denver,10,0.0,0.0,0.0,1.171,0.409
+pumps,savings,six roof panels,none,Denver,11,0.0,0.0,0.0,6.032,1.0
+pumps,savings,six roof panels,none,Denver,12,0.0,0.0,0.0,8.227,0.989
+pumps,savings,six roof panels,none,Minneapolis,1,0.0,0.0,0.0,21.383,1.0
+pumps,savings,six roof panels,none,Minneapolis,2,0.0,0.0,0.0,16.65,1.0
+pumps,savings,six roof panels,none,Minneapolis,3,0.0,0.0,0.0,7.74,0.925
+pumps,savings,six roof panels,none,Minneapolis,4,0.0,0.0,0.0,2.035,0.511
+pumps,savings,six roof panels,none,Minneapolis,5,0.0,0.0,0.0,0.213,0.14
+pumps,savings,six roof panels,none,Minneapolis,6,0.0,0.0,0.0,0.46,0.2
+pumps,savings,six roof panels,none,Minneapolis,7,0.0,0.0,0.0,0.083,0.108
+pumps,savings,six roof panels,none,Minneapolis,8,0.0,0.0,0.0,0.686,0.376
+pumps,savings,six roof panels,none,Minneapolis,9,0.0,0.0,0.0,1.089,0.456
+pumps,savings,six roof panels,none,Minneapolis,10,0.0,0.0,0.0,3.642,0.903
+pumps,savings,six roof panels,none,Minneapolis,11,0.0,0.0,0.0,9.874,1.0
+pumps,savings,six roof panels,none,Minneapolis,12,0.0,0.0,0.0,17.955,0.989
+pumps,savings,six roof panels,none,Seattle,1,0.0,0.0,0.0,9.869,1.0
+pumps,savings,six roof panels,none,Seattle,2,0.0,0.0,0.0,7.906,1.0
+pumps,savings,six roof panels,none,Seattle,3,0.0,0.0,0.0,4.189,0.925
+pumps,savings,six roof panels,none,Seattle,4,0.0,0.0,0.0,1.448,0.478
+pumps,savings,six roof panels,none,Seattle,5,0.0,0.0,0.0,0.235,0.151
+pumps,savings,six roof panels,none,Seattle,6,0.0,0.0,0.0,0.059,0.089
+pumps,savings,six roof panels,none,Seattle,7,0.0,0.0,0.0,0.01,0.011
+pumps,savings,six roof panels,none,Seattle,8,0.0,0.0,0.0,0.406,0.226
+pumps,savings,six roof panels,none,Seattle,9,0.0,0.0,0.0,1.184,0.567
+pumps,savings,six roof panels,none,Seattle,10,0.0,0.0,0.0,4.575,1.0
+pumps,savings,six roof panels,none,Seattle,11,0.0,0.0,0.0,8.36,1.0
+pumps,savings,six roof panels,none,Seattle,12,0.0,0.0,0.0,9.658,0.989
+pumps,savings,six roof panels,none,Phoenix,1,0.0,0.0,0.0,2.101,0.989
+pumps,savings,six roof panels,none,Phoenix,2,0.0,0.0,0.0,0.597,0.376
+pumps,savings,six roof panels,none,Phoenix,3,0.0,0.0,0.0,0.059,0.065
+pumps,savings,six roof panels,none,Phoenix,4,0.0,0.0,0.0,0.0,0.0
+pumps,savings,six roof panels,none,Phoenix,5,0.0,0.0,0.0,0.0,0.0
+pumps,savings,six roof panels,none,Phoenix,6,0.0,0.0,0.0,2.113,0.456
+pumps,savings,six roof panels,none,Phoenix,7,0.0,0.0,0.0,8.788,0.957
+pumps,savings,six roof panels,none,Phoenix,8,0.0,0.0,0.0,6.951,0.989
+pumps,savings,six roof panels,none,Phoenix,9,0.0,0.0,0.0,2.646,0.733
+pumps,savings,six roof panels,none,Phoenix,10,0.0,0.0,0.0,1.116,0.473
+pumps,savings,six roof panels,none,Phoenix,11,0.0,0.0,0.0,1.308,0.756
+pumps,savings,six roof panels,none,Phoenix,12,0.0,0.0,0.0,2.368,0.989
+pumps,savings,six roof panels,none,Atlanta,1,0.0,0.0,0.0,6.468,0.989
+pumps,savings,six roof panels,none,Atlanta,2,0.0,0.0,0.0,3.438,0.835
+pumps,savings,six roof panels,none,Atlanta,3,0.0,0.0,0.0,1.293,0.43
+pumps,savings,six roof panels,none,Atlanta,4,0.0,0.0,0.0,0.522,0.267
+pumps,savings,six roof panels,none,Atlanta,5,0.0,0.0,0.0,0.639,0.312
+pumps,savings,six roof panels,none,Atlanta,6,0.0,0.0,0.0,0.439,0.278
+pumps,savings,six roof panels,none,Atlanta,7,0.0,0.0,0.0,1.726,0.731
+pumps,savings,six roof panels,none,Atlanta,8,0.0,0.0,0.0,1.786,0.634
+pumps,savings,six roof panels,none,Atlanta,9,0.0,0.0,0.0,1.407,0.5
+pumps,savings,six roof panels,none,Atlanta,10,0.0,0.0,0.0,1.039,0.387
+pumps,savings,six roof panels,none,Atlanta,11,0.0,0.0,0.0,3.006,0.9
+pumps,savings,six roof panels,none,Atlanta,12,0.0,0.0,0.0,5.581,0.989
+pumps,savings,"and four on the ground, safer wiring",none,Denver,1,0.0,0.0,0.0,12.292,0.968
+pumps,savings,"and four on the ground, safer wiring",none,Denver,2,0.0,0.0,0.0,4.555,0.612
+pumps,savings,"and four on the ground, safer wiring",none,Denver,3,0.0,0.0,0.0,1.589,0.29
+pumps,savings,"and four on the ground, safer wiring",none,Denver,4,0.0,0.0,0.0,0.493,0.122
+pumps,savings,"and four on the ground, safer wiring",none,Denver,5,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and four on the ground, safer wiring",none,Denver,6,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and four on the ground, safer wiring",none,Denver,7,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and four on the ground, safer wiring",none,Denver,8,0.0,0.0,0.0,0.001,0.011
+pumps,savings,"and four on the ground, safer wiring",none,Denver,9,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and four on the ground, safer wiring",none,Denver,10,0.0,0.0,0.0,0.404,0.054
+pumps,savings,"and four on the ground, safer wiring",none,Denver,11,0.0,0.0,0.0,2.794,0.444
+pumps,savings,"and four on the ground, safer wiring",none,Denver,12,0.0,0.0,0.0,4.83,0.851
+pumps,savings,"and four on the ground, safer wiring",none,Minneapolis,1,0.0,0.0,0.0,20.999,1.0
+pumps,savings,"and four on the ground, safer wiring",none,Minneapolis,2,0.0,0.0,0.0,15.227,0.929
+pumps,savings,"and four on the ground, safer wiring",none,Minneapolis,3,0.0,0.0,0.0,5.792,0.645
+pumps,savings,"and four on the ground, safer wiring",none,Minneapolis,4,0.0,0.0,0.0,1.145,0.267
+pumps,savings,"and four on the ground, safer wiring",none,Minneapolis,5,0.0,0.0,0.0,0.027,0.032
+pumps,savings,"and four on the ground, safer wiring",none,Minneapolis,6,0.0,0.0,0.0,0.05,0.056
+pumps,savings,"and four on the ground, safer wiring",none,Minneapolis,7,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and four on the ground, safer wiring",none,Minneapolis,8,0.0,0.0,0.0,0.011,0.032
+pumps,savings,"and four on the ground, safer wiring",none,Minneapolis,9,0.0,0.0,0.0,0.189,0.111
+pumps,savings,"and four on the ground, safer wiring",none,Minneapolis,10,0.0,0.0,0.0,1.293,0.29
+pumps,savings,"and four on the ground, safer wiring",none,Minneapolis,11,0.0,0.0,0.0,7.398,0.889
+pumps,savings,"and four on the ground, safer wiring",none,Minneapolis,12,0.0,0.0,0.0,17.309,0.989
+pumps,savings,"and four on the ground, safer wiring",none,Seattle,1,0.0,0.0,0.0,7.982,0.989
+pumps,savings,"and four on the ground, safer wiring",none,Seattle,2,0.0,0.0,0.0,5.791,0.976
+pumps,savings,"and four on the ground, safer wiring",none,Seattle,3,0.0,0.0,0.0,2.111,0.57
+pumps,savings,"and four on the ground, safer wiring",none,Seattle,4,0.0,0.0,0.0,0.331,0.167
+pumps,savings,"and four on the ground, safer wiring",none,Seattle,5,0.0,0.0,0.0,0.032,0.043
+pumps,savings,"and four on the ground, safer wiring",none,Seattle,6,0.0,0.0,0.0,0.0,0.011
+pumps,savings,"and four on the ground, safer wiring",none,Seattle,7,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and four on the ground, safer wiring",none,Seattle,8,0.0,0.0,0.0,0.104,0.043
+pumps,savings,"and four on the ground, safer wiring",none,Seattle,9,0.0,0.0,0.0,0.18,0.1
+pumps,savings,"and four on the ground, safer wiring",none,Seattle,10,0.0,0.0,0.0,2.022,0.516
+pumps,savings,"and four on the ground, safer wiring",none,Seattle,11,0.0,0.0,0.0,6.259,0.978
+pumps,savings,"and four on the ground, safer wiring",none,Seattle,12,0.0,0.0,0.0,8.253,0.989
+pumps,savings,"and four on the ground, safer wiring",none,Phoenix,1,0.0,0.0,0.0,0.175,0.097
+pumps,savings,"and four on the ground, safer wiring",none,Phoenix,2,0.0,0.0,0.0,0.0,0.012
+pumps,savings,"and four on the ground, safer wiring",none,Phoenix,3,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and four on the ground, safer wiring",none,Phoenix,4,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and four on the ground, safer wiring",none,Phoenix,5,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and four on the ground, safer wiring",none,Phoenix,6,0.0,0.0,0.0,0.918,0.244
+pumps,savings,"and four on the ground, safer wiring",none,Phoenix,7,0.0,0.0,0.0,6.654,0.806
+pumps,savings,"and four on the ground, safer wiring",none,Phoenix,8,0.0,0.0,0.0,4.004,0.753
+pumps,savings,"and four on the ground, safer wiring",none,Phoenix,9,0.0,0.0,0.0,0.582,0.244
+pumps,savings,"and four on the ground, safer wiring",none,Phoenix,10,0.0,0.0,0.0,0.088,0.065
+pumps,savings,"and four on the ground, safer wiring",none,Phoenix,11,0.0,0.0,0.0,0.087,0.056
+pumps,savings,"and four on the ground, safer wiring",none,Phoenix,12,0.0,0.0,0.0,0.066,0.053
+pumps,savings,"and four on the ground, safer wiring",none,Atlanta,1,0.0,0.0,0.0,3.449,0.634
+pumps,savings,"and four on the ground, safer wiring",none,Atlanta,2,0.0,0.0,0.0,1.479,0.4
+pumps,savings,"and four on the ground, safer wiring",none,Atlanta,3,0.0,0.0,0.0,0.688,0.161
+pumps,savings,"and four on the ground, safer wiring",none,Atlanta,4,0.0,0.0,0.0,0.145,0.089
+pumps,savings,"and four on the ground, safer wiring",none,Atlanta,5,0.0,0.0,0.0,0.085,0.097
+pumps,savings,"and four on the ground, safer wiring",none,Atlanta,6,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and four on the ground, safer wiring",none,Atlanta,7,0.0,0.0,0.0,0.07,0.065
+pumps,savings,"and four on the ground, safer wiring",none,Atlanta,8,0.0,0.0,0.0,0.194,0.108
+pumps,savings,"and four on the ground, safer wiring",none,Atlanta,9,0.0,0.0,0.0,0.386,0.122
+pumps,savings,"and four on the ground, safer wiring",none,Atlanta,10,0.0,0.0,0.0,0.334,0.118
+pumps,savings,"and four on the ground, safer wiring",none,Atlanta,11,0.0,0.0,0.0,0.682,0.289
+pumps,savings,"and four on the ground, safer wiring",none,Atlanta,12,0.0,0.0,0.0,2.329,0.564
+pumps,savings,"and eight on the ground, safer wiring",none,Denver,1,0.0,0.0,0.0,11.1,0.871
+pumps,savings,"and eight on the ground, safer wiring",none,Denver,2,0.0,0.0,0.0,3.551,0.4
+pumps,savings,"and eight on the ground, safer wiring",none,Denver,3,0.0,0.0,0.0,1.055,0.247
+pumps,savings,"and eight on the ground, safer wiring",none,Denver,4,0.0,0.0,0.0,0.297,0.111
+pumps,savings,"and eight on the ground, safer wiring",none,Denver,5,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Denver,6,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Denver,7,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Denver,8,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Denver,9,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Denver,10,0.0,0.0,0.0,0.359,0.054
+pumps,savings,"and eight on the ground, safer wiring",none,Denver,11,0.0,0.0,0.0,2.045,0.278
+pumps,savings,"and eight on the ground, safer wiring",none,Denver,12,0.0,0.0,0.0,3.087,0.5
+pumps,savings,"and eight on the ground, safer wiring",none,Minneapolis,1,0.0,0.0,0.0,20.681,1.0
+pumps,savings,"and eight on the ground, safer wiring",none,Minneapolis,2,0.0,0.0,0.0,14.363,0.824
+pumps,savings,"and eight on the ground, safer wiring",none,Minneapolis,3,0.0,0.0,0.0,4.899,0.559
+pumps,savings,"and eight on the ground, safer wiring",none,Minneapolis,4,0.0,0.0,0.0,0.699,0.222
+pumps,savings,"and eight on the ground, safer wiring",none,Minneapolis,5,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Minneapolis,6,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Minneapolis,7,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Minneapolis,8,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Minneapolis,9,0.0,0.0,0.0,0.04,0.056
+pumps,savings,"and eight on the ground, safer wiring",none,Minneapolis,10,0.0,0.0,0.0,0.805,0.183
+pumps,savings,"and eight on the ground, safer wiring",none,Minneapolis,11,0.0,0.0,0.0,5.834,0.733
+pumps,savings,"and eight on the ground, safer wiring",none,Minneapolis,12,0.0,0.0,0.0,16.636,0.989
+pumps,savings,"and eight on the ground, safer wiring",none,Seattle,1,0.0,0.0,0.0,6.338,0.935
+pumps,savings,"and eight on the ground, safer wiring",none,Seattle,2,0.0,0.0,0.0,3.851,0.871
+pumps,savings,"and eight on the ground, safer wiring",none,Seattle,3,0.0,0.0,0.0,1.105,0.43
+pumps,savings,"and eight on the ground, safer wiring",none,Seattle,4,0.0,0.0,0.0,0.085,0.067
+pumps,savings,"and eight on the ground, safer wiring",none,Seattle,5,0.0,0.0,0.0,0.005,0.022
+pumps,savings,"and eight on the ground, safer wiring",none,Seattle,6,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Seattle,7,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Seattle,8,0.0,0.0,0.0,0.03,0.032
+pumps,savings,"and eight on the ground, safer wiring",none,Seattle,9,0.0,0.0,0.0,0.089,0.044
+pumps,savings,"and eight on the ground, safer wiring",none,Seattle,10,0.0,0.0,0.0,1.015,0.301
+pumps,savings,"and eight on the ground, safer wiring",none,Seattle,11,0.0,0.0,0.0,4.486,0.844
+pumps,savings,"and eight on the ground, safer wiring",none,Seattle,12,0.0,0.0,0.0,6.828,0.989
+pumps,savings,"and eight on the ground, safer wiring",none,Phoenix,1,0.0,0.0,0.0,0.041,0.043
+pumps,savings,"and eight on the ground, safer wiring",none,Phoenix,2,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Phoenix,3,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Phoenix,4,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Phoenix,5,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Phoenix,6,0.0,0.0,0.0,0.492,0.178
+pumps,savings,"and eight on the ground, safer wiring",none,Phoenix,7,0.0,0.0,0.0,5.413,0.71
+pumps,savings,"and eight on the ground, safer wiring",none,Phoenix,8,0.0,0.0,0.0,2.42,0.527
+pumps,savings,"and eight on the ground, safer wiring",none,Phoenix,9,0.0,0.0,0.0,0.218,0.089
+pumps,savings,"and eight on the ground, safer wiring",none,Phoenix,10,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Phoenix,11,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Phoenix,12,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Atlanta,1,0.0,0.0,0.0,2.23,0.43
+pumps,savings,"and eight on the ground, safer wiring",none,Atlanta,2,0.0,0.0,0.0,0.87,0.212
+pumps,savings,"and eight on the ground, safer wiring",none,Atlanta,3,0.0,0.0,0.0,0.478,0.129
+pumps,savings,"and eight on the ground, safer wiring",none,Atlanta,4,0.0,0.0,0.0,0.039,0.033
+pumps,savings,"and eight on the ground, safer wiring",none,Atlanta,5,0.0,0.0,0.0,0.025,0.022
+pumps,savings,"and eight on the ground, safer wiring",none,Atlanta,6,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Atlanta,7,0.0,0.0,0.0,0.0,0.0
+pumps,savings,"and eight on the ground, safer wiring",none,Atlanta,8,0.0,0.0,0.0,0.067,0.032
+pumps,savings,"and eight on the ground, safer wiring",none,Atlanta,9,0.0,0.0,0.0,0.166,0.067
+pumps,savings,"and eight on the ground, safer wiring",none,Atlanta,10,0.0,0.0,0.0,0.169,0.075
+pumps,savings,"and eight on the ground, safer wiring",none,Atlanta,11,0.0,0.0,0.0,0.306,0.167
+pumps,savings,"and eight on the ground, safer wiring",none,Atlanta,12,0.0,0.0,0.0,1.439,0.351
+shoots,savings,six roof panels,none,Denver,1,0.0,0.0,0.0,13.757,1.0
+shoots,savings,six roof panels,none,Denver,2,0.0,0.0,0.0,7.058,0.965
+shoots,savings,six roof panels,none,Denver,3,3.29,3.032,4.0,3.11,0.634
+shoots,savings,six roof panels,none,Denver,4,28.9,26.633,35.133,0.769,0.2
+shoots,savings,six roof panels,none,Denver,5,49.903,45.989,60.667,0.023,0.022
+shoots,savings,six roof panels,none,Denver,6,50.433,46.478,61.311,0.001,0.011
+shoots,savings,six roof panels,none,Denver,7,51.0,47.0,62.0,0.0,0.0
+shoots,savings,six roof panels,none,Denver,8,49.903,45.989,60.667,0.023,0.022
+shoots,savings,six roof panels,none,Denver,9,50.433,46.478,61.311,0.01,0.011
+shoots,savings,six roof panels,none,Denver,10,26.871,24.763,32.667,1.061,0.355
+shoots,savings,six roof panels,none,Denver,11,0.0,0.0,0.0,5.91,1.0
+shoots,savings,six roof panels,none,Denver,12,0.0,0.0,0.0,8.114,0.989
+shoots,savings,six roof panels,none,Minneapolis,1,0.0,0.0,0.0,21.263,1.0
+shoots,savings,six roof panels,none,Minneapolis,2,0.0,0.0,0.0,16.536,1.0
+shoots,savings,six roof panels,none,Minneapolis,3,0.0,0.0,0.0,7.624,0.946
+shoots,savings,six roof panels,none,Minneapolis,4,9.633,8.878,11.711,1.817,0.456
+shoots,savings,six roof panels,none,Minneapolis,5,40.032,36.892,48.667,0.176,0.129
+shoots,savings,six roof panels,none,Minneapolis,6,37.967,34.989,46.156,0.368,0.189
+shoots,savings,six roof panels,none,Minneapolis,7,39.484,36.387,48.0,0.064,0.075
+shoots,savings,six roof panels,none,Minneapolis,8,27.968,25.774,34.0,0.621,0.355
+shoots,savings,six roof panels,none,Minneapolis,9,14.733,13.578,17.911,0.995,0.433
+shoots,savings,six roof panels,none,Minneapolis,10,2.742,2.527,3.333,3.51,0.925
+shoots,savings,six roof panels,none,Minneapolis,11,0.0,0.0,0.0,9.76,1.0
+shoots,savings,six roof panels,none,Minneapolis,12,0.0,0.0,0.0,17.845,0.989
+shoots,savings,six roof panels,none,Seattle,1,0.0,0.0,0.0,9.747,1.0
+shoots,savings,six roof panels,none,Seattle,2,0.0,0.0,0.0,7.792,1.0
+shoots,savings,six roof panels,none,Seattle,3,0.0,0.0,0.0,4.103,0.935
+shoots,savings,six roof panels,none,Seattle,4,7.367,6.789,8.956,1.334,0.5
+shoots,savings,six roof panels,none,Seattle,5,41.129,37.903,50.0,0.146,0.14
+shoots,savings,six roof panels,none,Seattle,6,47.033,43.344,57.178,0.052,0.078
+shoots,savings,six roof panels,none,Seattle,7,51.0,47.0,62.0,0.0,0.0
+shoots,savings,six roof panels,none,Seattle,8,34.0,31.333,41.333,0.35,0.183
+shoots,savings,six roof panels,none,Seattle,9,4.533,4.178,5.511,1.106,0.6
+shoots,savings,six roof panels,none,Seattle,10,0.0,0.0,0.0,4.47,0.989
+shoots,savings,six roof panels,none,Seattle,11,0.0,0.0,0.0,8.247,1.0
+shoots,savings,six roof panels,none,Seattle,12,0.0,0.0,0.0,9.547,0.989
+shoots,savings,six roof panels,none,Phoenix,1,0.0,0.0,0.0,1.999,0.978
+shoots,savings,six roof panels,none,Phoenix,2,17.4,16.035,21.153,0.464,0.306
+shoots,savings,six roof panels,none,Phoenix,3,49.355,45.484,60.0,0.022,0.032
+shoots,savings,six roof panels,none,Phoenix,4,51.0,47.0,62.0,0.0,0.0
+shoots,savings,six roof panels,none,Phoenix,5,51.0,47.0,62.0,0.0,0.0
+shoots,savings,six roof panels,none,Phoenix,6,25.5,23.5,31.0,1.915,0.411
+shoots,savings,six roof panels,none,Phoenix,7,0.548,0.505,0.667,8.658,0.946
+shoots,savings,six roof panels,none,Phoenix,8,0.0,0.0,0.0,6.832,1.0
+shoots,savings,six roof panels,none,Phoenix,9,0.0,0.0,0.0,2.532,0.7
+shoots,savings,six roof panels,none,Phoenix,10,3.839,3.538,4.667,1.044,0.473
+shoots,savings,six roof panels,none,Phoenix,11,9.067,8.356,11.022,1.17,0.678
+shoots,savings,six roof panels,none,Phoenix,12,0.0,0.0,0.0,2.265,0.989
+shoots,savings,six roof panels,none,Atlanta,1,0.0,0.0,0.0,6.35,0.989
+shoots,savings,six roof panels,none,Atlanta,2,0.0,0.0,0.0,3.326,0.824
+shoots,savings,six roof panels,none,Atlanta,3,15.903,14.656,19.333,1.204,0.355
+shoots,savings,six roof panels,none,Atlanta,4,27.767,25.589,33.756,0.379,0.233
+shoots,savings,six roof panels,none,Atlanta,5,32.903,30.323,40.0,0.551,0.28
+shoots,savings,six roof panels,none,Atlanta,6,27.2,25.067,33.067,0.379,0.244
+shoots,savings,six roof panels,none,Atlanta,7,6.032,5.559,7.333,1.616,0.656
+shoots,savings,six roof panels,none,Atlanta,8,5.484,5.054,6.667,1.704,0.634
+shoots,savings,six roof panels,none,Atlanta,9,9.633,8.878,11.711,1.303,0.489
+shoots,savings,six roof panels,none,Atlanta,10,15.355,14.151,18.667,0.923,0.333
+shoots,savings,six roof panels,none,Atlanta,11,3.967,3.656,4.822,2.882,0.9
+shoots,savings,six roof panels,none,Atlanta,12,0.0,0.0,0.0,5.482,0.989
+shoots,savings,"and four on the ground, safer wiring",none,Denver,1,0.0,0.0,0.0,12.179,0.968
+shoots,savings,"and four on the ground, safer wiring",none,Denver,2,0.0,0.0,0.0,4.32,0.6
+shoots,savings,"and four on the ground, safer wiring",none,Denver,3,21.935,20.215,26.667,1.367,0.29
+shoots,savings,"and four on the ground, safer wiring",none,Denver,4,44.767,41.256,54.422,0.403,0.122
+shoots,savings,"and four on the ground, safer wiring",none,Denver,5,49.903,45.989,60.667,0.003,0.022
+shoots,savings,"and four on the ground, safer wiring",none,Denver,6,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and four on the ground, safer wiring",none,Denver,7,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and four on the ground, safer wiring",none,Denver,8,50.452,46.495,61.333,0.0,0.011
+shoots,savings,"and four on the ground, safer wiring",none,Denver,9,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and four on the ground, safer wiring",none,Denver,10,48.258,44.473,58.667,0.382,0.054
+shoots,savings,"and four on the ground, safer wiring",none,Denver,11,17.0,15.667,20.667,2.6,0.433
+shoots,savings,"and four on the ground, safer wiring",none,Denver,12,0.0,0.0,0.0,4.696,0.819
+shoots,savings,"and four on the ground, safer wiring",none,Minneapolis,1,0.0,0.0,0.0,20.88,1.0
+shoots,savings,"and four on the ground, safer wiring",none,Minneapolis,2,0.0,0.0,0.0,15.101,0.941
+shoots,savings,"and four on the ground, safer wiring",none,Minneapolis,3,5.484,5.054,6.667,5.591,0.634
+shoots,savings,"and four on the ground, safer wiring",none,Minneapolis,4,20.967,19.322,25.489,1.062,0.267
+shoots,savings,"and four on the ground, safer wiring",none,Minneapolis,5,49.355,45.484,60.0,0.032,0.032
+shoots,savings,"and four on the ground, safer wiring",none,Minneapolis,6,49.3,45.433,59.933,0.022,0.033
+shoots,savings,"and four on the ground, safer wiring",none,Minneapolis,7,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and four on the ground, safer wiring",none,Minneapolis,8,49.903,45.989,60.667,0.004,0.022
+shoots,savings,"and four on the ground, safer wiring",none,Minneapolis,9,45.9,42.3,55.8,0.169,0.1
+shoots,savings,"and four on the ground, safer wiring",none,Minneapolis,10,31.258,28.806,38.0,1.109,0.28
+shoots,savings,"and four on the ground, safer wiring",none,Minneapolis,11,0.0,0.0,0.0,7.246,0.889
+shoots,savings,"and four on the ground, safer wiring",none,Minneapolis,12,0.0,0.0,0.0,17.198,0.989
+shoots,savings,"and four on the ground, safer wiring",none,Seattle,1,0.0,0.0,0.0,7.858,0.989
+shoots,savings,"and four on the ground, safer wiring",none,Seattle,2,0.0,0.0,0.0,5.671,0.976
+shoots,savings,"and four on the ground, safer wiring",none,Seattle,3,4.935,4.548,6.0,2.04,0.602
+shoots,savings,"and four on the ground, safer wiring",none,Seattle,4,35.133,32.378,42.711,0.271,0.167
+shoots,savings,"and four on the ground, safer wiring",none,Seattle,5,47.161,43.462,57.333,0.035,0.043
+shoots,savings,"and four on the ground, safer wiring",none,Seattle,6,50.433,46.478,61.311,0.003,0.011
+shoots,savings,"and four on the ground, safer wiring",none,Seattle,7,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and four on the ground, safer wiring",none,Seattle,8,48.806,44.978,59.333,0.08,0.043
+shoots,savings,"and four on the ground, safer wiring",none,Seattle,9,45.9,42.3,55.8,0.151,0.089
+shoots,savings,"and four on the ground, safer wiring",none,Seattle,10,15.903,14.656,19.333,1.859,0.538
+shoots,savings,"and four on the ground, safer wiring",none,Seattle,11,0.0,0.0,0.0,6.11,0.989
+shoots,savings,"and four on the ground, safer wiring",none,Seattle,12,0.0,0.0,0.0,8.139,0.989
+shoots,savings,"and four on the ground, safer wiring",none,Phoenix,1,38.387,35.376,46.667,0.118,0.097
+shoots,savings,"and four on the ground, safer wiring",none,Phoenix,2,47.4,43.682,57.624,0.004,0.012
+shoots,savings,"and four on the ground, safer wiring",none,Phoenix,3,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and four on the ground, safer wiring",none,Phoenix,4,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and four on the ground, safer wiring",none,Phoenix,5,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and four on the ground, safer wiring",none,Phoenix,6,36.833,33.944,44.778,0.782,0.189
+shoots,savings,"and four on the ground, safer wiring",none,Phoenix,7,4.387,4.043,5.333,6.48,0.785
+shoots,savings,"and four on the ground, safer wiring",none,Phoenix,8,0.0,0.0,0.0,3.759,0.753
+shoots,savings,"and four on the ground, safer wiring",none,Phoenix,9,26.633,24.544,32.378,0.482,0.189
+shoots,savings,"and four on the ground, safer wiring",none,Phoenix,10,48.258,44.473,58.667,0.042,0.054
+shoots,savings,"and four on the ground, safer wiring",none,Phoenix,11,48.167,44.389,58.556,0.063,0.056
+shoots,savings,"and four on the ground, safer wiring",none,Phoenix,12,47.745,44.0,58.043,0.047,0.053
+shoots,savings,"and four on the ground, safer wiring",none,Atlanta,1,5.484,5.054,6.667,3.192,0.613
+shoots,savings,"and four on the ground, safer wiring",none,Atlanta,2,7.8,7.188,9.482,1.287,0.424
+shoots,savings,"and four on the ground, safer wiring",none,Atlanta,3,35.097,32.344,42.667,0.663,0.183
+shoots,savings,"and four on the ground, safer wiring",none,Atlanta,4,46.467,42.822,56.489,0.12,0.089
+shoots,savings,"and four on the ground, safer wiring",none,Atlanta,5,47.71,43.968,58.0,0.043,0.065
+shoots,savings,"and four on the ground, safer wiring",none,Atlanta,6,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and four on the ground, safer wiring",none,Atlanta,7,49.355,45.484,60.0,0.037,0.032
+shoots,savings,"and four on the ground, safer wiring",none,Atlanta,8,47.161,43.462,57.333,0.17,0.075
+shoots,savings,"and four on the ground, safer wiring",none,Atlanta,9,39.1,36.033,47.533,0.307,0.122
+shoots,savings,"and four on the ground, safer wiring",none,Atlanta,10,44.419,40.935,54.0,0.257,0.129
+shoots,savings,"and four on the ground, safer wiring",none,Atlanta,11,26.067,24.022,31.689,0.555,0.267
+shoots,savings,"and four on the ground, safer wiring",none,Atlanta,12,11.394,10.5,13.851,2.043,0.564
+shoots,savings,"and eight on the ground, safer wiring",none,Denver,1,0.0,0.0,0.0,10.948,0.882
+shoots,savings,"and eight on the ground, safer wiring",none,Denver,2,12.6,11.612,15.318,3.433,0.412
+shoots,savings,"and eight on the ground, safer wiring",none,Denver,3,31.258,28.806,38.0,0.956,0.237
+shoots,savings,"and eight on the ground, safer wiring",none,Denver,4,45.333,41.778,55.111,0.274,0.111
+shoots,savings,"and eight on the ground, safer wiring",none,Denver,5,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Denver,6,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Denver,7,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Denver,8,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Denver,9,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Denver,10,48.258,44.473,58.667,0.333,0.054
+shoots,savings,"and eight on the ground, safer wiring",none,Denver,11,30.033,27.678,36.511,1.92,0.278
+shoots,savings,"and eight on the ground, safer wiring",none,Denver,12,4.883,4.5,5.936,2.936,0.489
+shoots,savings,"and eight on the ground, safer wiring",none,Minneapolis,1,0.0,0.0,0.0,20.569,1.0
+shoots,savings,"and eight on the ground, safer wiring",none,Minneapolis,2,0.0,0.0,0.0,14.192,0.824
+shoots,savings,"and eight on the ground, safer wiring",none,Minneapolis,3,10.968,10.108,13.333,4.783,0.57
+shoots,savings,"and eight on the ground, safer wiring",none,Minneapolis,4,24.933,22.978,30.311,0.716,0.244
+shoots,savings,"and eight on the ground, safer wiring",none,Minneapolis,5,50.452,46.495,61.333,0.002,0.011
+shoots,savings,"and eight on the ground, safer wiring",none,Minneapolis,6,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Minneapolis,7,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Minneapolis,8,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Minneapolis,9,49.3,45.433,59.933,0.028,0.033
+shoots,savings,"and eight on the ground, safer wiring",none,Minneapolis,10,41.677,38.409,50.667,0.748,0.183
+shoots,savings,"and eight on the ground, safer wiring",none,Minneapolis,11,2.267,2.089,2.756,5.615,0.733
+shoots,savings,"and eight on the ground, safer wiring",none,Minneapolis,12,0.0,0.0,0.0,16.517,0.989
+shoots,savings,"and eight on the ground, safer wiring",none,Seattle,1,0.0,0.0,0.0,6.264,0.946
+shoots,savings,"and eight on the ground, safer wiring",none,Seattle,2,0.0,0.0,0.0,3.667,0.871
+shoots,savings,"and eight on the ground, safer wiring",none,Seattle,3,8.226,7.581,10.0,1.088,0.441
+shoots,savings,"and eight on the ground, safer wiring",none,Seattle,4,45.333,41.778,55.111,0.107,0.067
+shoots,savings,"and eight on the ground, safer wiring",none,Seattle,5,49.903,45.989,60.667,0.013,0.022
+shoots,savings,"and eight on the ground, safer wiring",none,Seattle,6,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Seattle,7,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Seattle,8,49.355,45.484,60.0,0.028,0.032
+shoots,savings,"and eight on the ground, safer wiring",none,Seattle,9,47.033,43.344,57.178,0.074,0.056
+shoots,savings,"and eight on the ground, safer wiring",none,Seattle,10,26.323,24.258,32.0,0.965,0.333
+shoots,savings,"and eight on the ground, safer wiring",none,Seattle,11,0.0,0.0,0.0,4.305,0.844
+shoots,savings,"and eight on the ground, safer wiring",none,Seattle,12,0.0,0.0,0.0,6.703,0.989
+shoots,savings,"and eight on the ground, safer wiring",none,Phoenix,1,43.871,40.43,53.333,0.046,0.043
+shoots,savings,"and eight on the ground, safer wiring",none,Phoenix,2,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Phoenix,3,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Phoenix,4,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Phoenix,5,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Phoenix,6,44.767,41.256,54.422,0.404,0.122
+shoots,savings,"and eight on the ground, safer wiring",none,Phoenix,7,8.226,7.581,10.0,5.248,0.699
+shoots,savings,"and eight on the ground, safer wiring",none,Phoenix,8,4.387,4.043,5.333,2.28,0.538
+shoots,savings,"and eight on the ground, safer wiring",none,Phoenix,9,40.8,37.6,49.6,0.167,0.067
+shoots,savings,"and eight on the ground, safer wiring",none,Phoenix,10,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Phoenix,11,50.433,46.478,61.311,0.007,0.011
+shoots,savings,"and eight on the ground, safer wiring",none,Phoenix,12,50.457,46.5,61.34,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Atlanta,1,18.645,17.183,22.667,2.099,0.473
+shoots,savings,"and eight on the ground, safer wiring",none,Atlanta,2,24.6,22.671,29.906,0.768,0.235
+shoots,savings,"and eight on the ground, safer wiring",none,Atlanta,3,38.935,35.882,47.333,0.423,0.129
+shoots,savings,"and eight on the ground, safer wiring",none,Atlanta,4,48.733,44.911,59.244,0.034,0.044
+shoots,savings,"and eight on the ground, safer wiring",none,Atlanta,5,49.903,45.989,60.667,0.016,0.022
+shoots,savings,"and eight on the ground, safer wiring",none,Atlanta,6,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Atlanta,7,51.0,47.0,62.0,0.0,0.0
+shoots,savings,"and eight on the ground, safer wiring",none,Atlanta,8,49.355,45.484,60.0,0.07,0.032
+shoots,savings,"and eight on the ground, safer wiring",none,Atlanta,9,47.033,43.344,57.178,0.119,0.078
+shoots,savings,"and eight on the ground, safer wiring",none,Atlanta,10,47.161,43.462,57.333,0.135,0.075
+shoots,savings,"and eight on the ground, safer wiring",none,Atlanta,11,42.5,39.167,51.667,0.257,0.167
+shoots,savings,"and eight on the ground, safer wiring",none,Atlanta,12,26.043,24.0,31.66,1.263,0.372
+small,savings,six roof panels,none,Denver,1,17.625,0.0,27.413,14.582,1.0
+small,savings,six roof panels,none,Denver,2,23.483,0.0,36.526,7.827,0.988
+small,savings,six roof panels,none,Denver,3,24.201,2.022,36.898,3.702,0.699
+small,savings,six roof panels,none,Denver,4,49.985,25.589,68.314,0.958,0.222
+small,savings,six roof panels,none,Denver,5,68.253,44.978,89.581,0.034,0.043
+small,savings,six roof panels,none,Denver,6,63.299,46.478,81.322,0.001,0.011
+small,savings,six roof panels,none,Denver,7,51.0,47.0,62.0,0.0,0.0
+small,savings,six roof panels,none,Denver,8,63.545,45.484,82.071,0.024,0.032
+small,savings,six roof panels,none,Denver,9,68.734,45.956,89.968,0.029,0.022
+small,savings,six roof panels,none,Denver,10,45.131,20.215,62.745,1.564,0.538
+small,savings,six roof panels,none,Denver,11,20.025,0.0,31.147,6.666,1.0
+small,savings,six roof panels,none,Denver,12,16.932,0.0,26.335,8.864,0.989
+small,savings,six roof panels,none,Minneapolis,1,0.0,0.0,0.0,22.066,1.0
+small,savings,six roof panels,none,Minneapolis,2,17.916,0.0,27.866,17.387,1.0
+small,savings,six roof panels,none,Minneapolis,3,20.165,0.0,31.364,8.384,0.978
+small,savings,six roof panels,none,Minneapolis,4,18.074,0.0,28.112,2.309,0.578
+small,savings,six roof panels,none,Minneapolis,5,51.209,30.323,68.473,0.285,0.161
+small,savings,six roof panels,none,Minneapolis,6,44.877,29.767,58.829,0.578,0.233
+small,savings,six roof panels,none,Minneapolis,7,48.448,33.355,63.061,0.159,0.118
+small,savings,six roof panels,none,Minneapolis,8,37.14,21.226,49.943,0.948,0.43
+small,savings,six roof panels,none,Minneapolis,9,20.472,3.656,30.495,1.494,0.578
+small,savings,six roof panels,none,Minneapolis,10,17.908,0.505,27.667,4.284,0.968
+small,savings,six roof panels,none,Minneapolis,11,12.384,0.0,19.262,10.535,1.0
+small,savings,six roof panels,none,Minneapolis,12,0.0,0.0,0.0,18.604,0.989
+small,savings,six roof panels,none,Seattle,1,0.0,0.0,0.0,10.568,1.0
+small,savings,six roof panels,none,Seattle,2,0.0,0.0,0.0,8.696,1.0
+small,savings,six roof panels,none,Seattle,3,14.686,0.0,22.843,4.886,0.946
+small,savings,six roof panels,none,Seattle,4,23.581,5.222,34.753,1.84,0.556
+small,savings,six roof panels,none,Seattle,5,54.93,32.344,73.516,0.286,0.151
+small,savings,six roof panels,none,Seattle,6,65.937,41.778,87.158,0.087,0.111
+small,savings,six roof panels,none,Seattle,7,69.368,45.989,90.943,0.016,0.022
+small,savings,six roof panels,none,Seattle,8,48.632,28.806,65.023,0.614,0.258
+small,savings,six roof panels,none,Seattle,9,18.66,0.522,28.831,1.659,0.689
+small,savings,six roof panels,none,Seattle,10,14.74,0.0,22.927,5.445,1.0
+small,savings,six roof panels,none,Seattle,11,0.0,0.0,0.0,9.403,1.0
+small,savings,six roof panels,none,Seattle,12,0.0,0.0,0.0,10.524,0.989
+small,savings,six roof panels,none,Phoenix,1,22.261,0.0,34.625,2.647,0.989
+small,savings,six roof panels,none,Phoenix,2,29.338,4.976,43.799,0.848,0.541
+small,savings,six roof panels,none,Phoenix,3,68.514,43.968,90.359,0.066,0.065
+small,savings,six roof panels,none,Phoenix,4,66.701,47.0,86.422,0.0,0.0
+small,savings,six roof panels,none,Phoenix,5,51.0,47.0,62.0,0.0,0.0
+small,savings,six roof panels,none,Phoenix,6,23.233,21.411,28.244,2.203,0.444
+small,savings,six roof panels,none,Phoenix,7,0.0,0.0,0.0,9.22,0.978
+small,savings,six roof panels,none,Phoenix,8,0.0,0.0,0.0,7.42,1.0
+small,savings,six roof panels,none,Phoenix,9,16.815,0.0,26.155,3.001,0.811
+small,savings,six roof panels,none,Phoenix,10,22.23,1.011,34.204,1.407,0.656
+small,savings,six roof panels,none,Phoenix,11,22.544,0.0,35.064,1.864,0.967
+small,savings,six roof panels,none,Phoenix,12,21.495,0.0,33.434,2.881,0.989
+small,savings,six roof panels,none,Atlanta,1,18.233,0.0,28.36,7.269,0.989
+small,savings,six roof panels,none,Atlanta,2,18.231,0.0,28.356,4.054,0.906
+small,savings,six roof panels,none,Atlanta,3,31.877,11.624,45.297,1.589,0.43
+small,savings,six roof panels,none,Atlanta,4,42.211,23.5,56.992,0.629,0.278
+small,savings,six roof panels,none,Atlanta,5,22.484,20.72,27.333,0.85,0.376
+small,savings,six roof panels,none,Atlanta,6,20.967,19.322,25.489,0.641,0.344
+small,savings,six roof panels,none,Atlanta,7,0.0,0.0,0.0,2.183,0.828
+small,savings,six roof panels,none,Atlanta,8,3.29,3.032,4.0,2.144,0.677
+small,savings,six roof panels,none,Atlanta,9,20.921,7.311,29.845,1.755,0.6
+small,savings,six roof panels,none,Atlanta,10,28.947,9.097,41.671,1.401,0.516
+small,savings,six roof panels,none,Atlanta,11,19.273,0.0,29.978,3.633,0.967
+small,savings,six roof panels,none,Atlanta,12,17.639,0.0,27.435,6.59,0.989
+small,savings,"and four on the ground, safer wiring",none,Denver,1,17.625,0.0,27.413,12.963,0.968
+small,savings,"and four on the ground, safer wiring",none,Denver,2,23.483,0.0,36.526,4.842,0.635
+small,savings,"and four on the ground, safer wiring",none,Denver,3,42.846,19.204,59.564,1.596,0.29
+small,savings,"and four on the ground, safer wiring",none,Denver,4,66.985,41.256,88.981,0.496,0.122
+small,savings,"and four on the ground, safer wiring",none,Denver,5,69.35,45.989,90.914,0.006,0.022
+small,savings,"and four on the ground, safer wiring",none,Denver,6,63.865,47.0,82.011,0.0,0.0
+small,savings,"and four on the ground, safer wiring",none,Denver,7,51.0,47.0,62.0,0.0,0.0
+small,savings,"and four on the ground, safer wiring",none,Denver,8,64.642,46.495,83.405,0.001,0.011
+small,savings,"and four on the ground, safer wiring",none,Denver,9,69.867,47.0,91.346,0.0,0.0
+small,savings,"and four on the ground, safer wiring",none,Denver,10,71.454,44.473,94.745,0.421,0.054
+small,savings,"and four on the ground, safer wiring",none,Denver,11,35.892,14.622,50.436,2.999,0.467
+small,savings,"and four on the ground, safer wiring",none,Denver,12,16.932,0.0,26.335,5.419,0.883
+small,savings,"and four on the ground, safer wiring",none,Minneapolis,1,0.0,0.0,0.0,21.672,1.0
+small,savings,"and four on the ground, safer wiring",none,Minneapolis,2,17.916,0.0,27.866,15.909,0.953
+small,savings,"and four on the ground, safer wiring",none,Minneapolis,3,24.003,3.538,36.031,6.088,0.667
+small,savings,"and four on the ground, safer wiring",none,Minneapolis,4,37.907,18.278,52.223,1.242,0.289
+small,savings,"and four on the ground, safer wiring",none,Minneapolis,5,67.113,44.978,87.807,0.052,0.043
+small,savings,"and four on the ground, safer wiring",none,Minneapolis,6,60.744,44.389,78.118,0.089,0.056
+small,savings,"and four on the ground, safer wiring",none,Minneapolis,7,63.255,47.0,81.061,0.0,0.0
+small,savings,"and four on the ground, safer wiring",none,Minneapolis,8,63.463,45.484,81.943,0.018,0.032
+small,savings,"and four on the ground, safer wiring",none,Minneapolis,9,62.406,42.3,81.473,0.266,0.1
+small,savings,"and four on the ground, safer wiring",none,Minneapolis,10,46.972,27.29,63.001,1.437,0.312
+small,savings,"and four on the ground, safer wiring",none,Minneapolis,11,12.384,0.0,19.262,8.044,0.922
+small,savings,"and four on the ground, safer wiring",none,Minneapolis,12,0.0,0.0,0.0,17.962,0.989
+small,savings,"and four on the ground, safer wiring",none,Seattle,1,0.0,0.0,0.0,8.684,0.989
+small,savings,"and four on the ground, safer wiring",none,Seattle,2,0.0,0.0,0.0,6.57,0.976
+small,savings,"and four on the ground, safer wiring",none,Seattle,3,19.073,4.043,28.176,2.532,0.602
+small,savings,"and four on the ground, safer wiring",none,Seattle,4,49.648,29.244,66.442,0.51,0.189
+small,savings,"and four on the ground, safer wiring",none,Seattle,5,66.446,42.957,87.516,0.039,0.043
+small,savings,"and four on the ground, safer wiring",none,Seattle,6,71.037,46.478,93.358,0.005,0.011
+small,savings,"and four on the ground, safer wiring",none,Seattle,7,70.465,47.0,92.276,0.0,0.0
+small,savings,"and four on the ground, safer wiring",none,Seattle,8,66.729,45.484,87.023,0.128,0.032
+small,savings,"and four on the ground, safer wiring",none,Seattle,9,63.426,41.778,83.253,0.206,0.1
+small,savings,"and four on the ground, safer wiring",none,Seattle,10,30.095,14.151,41.594,2.551,0.548
+small,savings,"and four on the ground, safer wiring",none,Seattle,11,0.0,0.0,0.0,7.291,1.0
+small,savings,"and four on the ground, safer wiring",none,Seattle,12,0.0,0.0,0.0,9.117,0.989
+small,savings,"and four on the ground, safer wiring",none,Phoenix,1,60.1,34.871,80.625,0.17,0.108
+small,savings,"and four on the ground, safer wiring",none,Phoenix,2,71.338,43.682,94.858,0.005,0.012
+small,savings,"and four on the ground, safer wiring",none,Phoenix,3,71.804,47.0,94.359,0.0,0.0
+small,savings,"and four on the ground, safer wiring",none,Phoenix,4,66.701,47.0,86.422,0.0,0.0
+small,savings,"and four on the ground, safer wiring",none,Phoenix,5,51.0,47.0,62.0,0.0,0.0
+small,savings,"and four on the ground, safer wiring",none,Phoenix,6,35.133,32.378,42.711,0.927,0.233
+small,savings,"and four on the ground, safer wiring",none,Phoenix,7,1.097,1.011,1.333,6.942,0.839
+small,savings,"and four on the ground, safer wiring",none,Phoenix,8,0.0,0.0,0.0,4.31,0.785
+small,savings,"and four on the ground, safer wiring",none,Phoenix,9,41.749,22.978,56.466,0.628,0.233
+small,savings,"and four on the ground, safer wiring",none,Phoenix,10,63.908,39.419,84.871,0.091,0.054
+small,savings,"and four on the ground, safer wiring",none,Phoenix,11,70.71,44.389,93.62,0.091,0.056
+small,savings,"and four on the ground, safer wiring",none,Phoenix,12,69.24,44.0,91.476,0.047,0.053
+small,savings,"and four on the ground, safer wiring",none,Atlanta,1,19.878,1.516,30.36,3.946,0.688
+small,savings,"and four on the ground, safer wiring",none,Atlanta,2,26.031,7.188,37.838,1.659,0.447
+small,savings,"and four on the ground, safer wiring",none,Atlanta,3,47.78,26.28,64.63,0.851,0.204
+small,savings,"and four on the ground, safer wiring",none,Atlanta,4,63.177,42.822,82.481,0.16,0.089
+small,savings,"and four on the ground, safer wiring",none,Atlanta,5,45.516,41.946,55.333,0.121,0.108
+small,savings,"and four on the ground, safer wiring",none,Atlanta,6,51.0,47.0,62.0,0.0,0.0
+small,savings,"and four on the ground, safer wiring",none,Atlanta,7,46.613,42.957,56.667,0.107,0.086
+small,savings,"and four on the ground, safer wiring",none,Atlanta,8,44.968,41.441,54.667,0.258,0.118
+small,savings,"and four on the ground, safer wiring",none,Atlanta,9,51.521,35.511,67.045,0.408,0.144
+small,savings,"and four on the ground, safer wiring",none,Atlanta,10,55.269,33.355,73.671,0.439,0.172
+small,savings,"and four on the ground, safer wiring",none,Atlanta,11,42.507,21.411,58.223,0.805,0.322
+small,savings,"and four on the ground, safer wiring",none,Atlanta,12,20.894,3.0,31.393,3.08,0.691
+small,savings,"and eight on the ground, safer wiring",none,Denver,1,17.625,0.0,27.413,11.67,0.903
+small,savings,"and eight on the ground, safer wiring",none,Denver,2,34.883,10.506,50.384,3.715,0.424
+small,savings,"and eight on the ground, safer wiring",none,Denver,3,52.169,27.796,70.898,1.086,0.258
+small,savings,"and eight on the ground, safer wiring",none,Denver,4,67.552,41.778,89.67,0.321,0.111
+small,savings,"and eight on the ground, safer wiring",none,Denver,5,70.447,47.0,92.247,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Denver,6,63.865,47.0,82.011,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Denver,7,51.0,47.0,62.0,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Denver,8,65.19,47.0,84.071,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Denver,9,69.867,47.0,91.346,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Denver,10,71.454,44.473,94.745,0.37,0.054
+small,savings,"and eight on the ground, safer wiring",none,Denver,11,50.059,27.678,67.658,2.089,0.278
+small,savings,"and eight on the ground, safer wiring",none,Denver,12,21.815,4.5,32.272,3.286,0.532
+small,savings,"and eight on the ground, safer wiring",none,Minneapolis,1,0.0,0.0,0.0,21.346,1.0
+small,savings,"and eight on the ground, safer wiring",none,Minneapolis,2,17.916,0.0,27.866,14.898,0.824
+small,savings,"and eight on the ground, safer wiring",none,Minneapolis,3,31.133,10.108,44.698,5.189,0.57
+small,savings,"and eight on the ground, safer wiring",none,Minneapolis,4,42.44,22.456,57.734,0.783,0.256
+small,savings,"and eight on the ground, safer wiring",none,Minneapolis,5,68.758,46.495,89.807,0.01,0.011
+small,savings,"and eight on the ground, safer wiring",none,Minneapolis,6,63.577,47.0,81.563,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Minneapolis,7,63.255,47.0,81.061,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Minneapolis,8,65.108,47.0,83.943,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Minneapolis,9,64.672,44.389,84.228,0.082,0.056
+small,savings,"and eight on the ground, safer wiring",none,Minneapolis,10,53.553,33.355,71.001,0.897,0.183
+small,savings,"and eight on the ground, safer wiring",none,Minneapolis,11,14.084,1.567,21.329,6.189,0.744
+small,savings,"and eight on the ground, safer wiring",none,Minneapolis,12,0.0,0.0,0.0,17.28,0.989
+small,savings,"and eight on the ground, safer wiring",none,Seattle,1,0.0,0.0,0.0,6.968,0.935
+small,savings,"and eight on the ground, safer wiring",none,Seattle,2,0.0,0.0,0.0,4.541,0.882
+small,savings,"and eight on the ground, safer wiring",none,Seattle,3,22.912,7.581,32.843,1.407,0.462
+small,savings,"and eight on the ground, safer wiring",none,Seattle,4,61.548,40.211,80.909,0.194,0.1
+small,savings,"and eight on the ground, safer wiring",none,Seattle,5,69.737,45.989,91.516,0.019,0.022
+small,savings,"and eight on the ground, safer wiring",none,Seattle,6,71.604,47.0,94.047,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Seattle,7,70.465,47.0,92.276,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Seattle,8,66.729,45.484,87.023,0.048,0.032
+small,savings,"and eight on the ground, safer wiring",none,Seattle,9,65.126,43.344,85.32,0.105,0.056
+small,savings,"and eight on the ground, safer wiring",none,Seattle,10,39.966,23.247,53.594,1.407,0.376
+small,savings,"and eight on the ground, safer wiring",none,Seattle,11,0.0,0.0,0.0,5.367,0.856
+small,savings,"and eight on the ground, safer wiring",none,Seattle,12,0.0,0.0,0.0,7.694,0.989
+small,savings,"and eight on the ground, safer wiring",none,Phoenix,1,66.132,40.43,87.958,0.049,0.043
+small,savings,"and eight on the ground, safer wiring",none,Phoenix,2,74.938,47.0,99.234,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Phoenix,3,71.804,47.0,94.359,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Phoenix,4,66.701,47.0,86.422,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Phoenix,5,51.0,47.0,62.0,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Phoenix,6,44.2,40.733,53.733,0.509,0.133
+small,savings,"and eight on the ground, safer wiring",none,Phoenix,7,7.677,7.075,9.333,5.601,0.72
+small,savings,"and eight on the ground, safer wiring",none,Phoenix,8,6.581,6.065,8.0,2.613,0.559
+small,savings,"and eight on the ground, safer wiring",none,Phoenix,9,56.482,36.556,74.377,0.184,0.067
+small,savings,"and eight on the ground, safer wiring",none,Phoenix,10,72.133,47.0,94.871,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Phoenix,11,72.977,46.478,96.376,0.009,0.011
+small,savings,"and eight on the ground, safer wiring",none,Phoenix,12,71.953,46.5,94.774,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Atlanta,1,35.781,16.172,49.693,2.504,0.495
+small,savings,"and eight on the ground, safer wiring",none,Atlanta,2,40.431,20.459,55.344,0.991,0.282
+small,savings,"and eight on the ground, safer wiring",none,Atlanta,3,58.2,35.882,77.297,0.606,0.129
+small,savings,"and eight on the ground, safer wiring",none,Atlanta,4,65.444,44.911,85.236,0.047,0.044
+small,savings,"and eight on the ground, safer wiring",none,Atlanta,5,49.903,45.989,60.667,0.019,0.022
+small,savings,"and eight on the ground, safer wiring",none,Atlanta,6,51.0,47.0,62.0,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Atlanta,7,51.0,47.0,62.0,0.0,0.0
+small,savings,"and eight on the ground, safer wiring",none,Atlanta,8,49.355,45.484,60.0,0.096,0.032
+small,savings,"and eight on the ground, safer wiring",none,Atlanta,9,59.454,42.822,76.69,0.197,0.089
+small,savings,"and eight on the ground, safer wiring",none,Atlanta,10,66.237,43.462,87.004,0.251,0.075
+small,savings,"and eight on the ground, safer wiring",none,Atlanta,11,55.54,33.422,74.067,0.364,0.178
+small,savings,"and eight on the ground, safer wiring",none,Atlanta,12,42.596,23.0,57.776,1.791,0.394
+lamps,as now,six roof panels,none,Denver,1,0.0,,,12.148,1.0
+lamps,as now,six roof panels,none,Denver,2,0.0,,,8.079,1.0
+lamps,as now,six roof panels,none,Denver,3,0.0,,,5.605,1.0
+lamps,as now,six roof panels,none,Denver,4,0.0,,,3.082,0.933
+lamps,as now,six roof panels,none,Denver,5,3.236,,,1.761,0.624
+lamps,as now,six roof panels,none,Denver,6,5.916,,,1.386,0.567
+lamps,as now,six roof panels,none,Denver,7,10.974,,,1.466,0.656
+lamps,as now,six roof panels,none,Denver,8,0.0,,,2.638,0.946
+lamps,as now,six roof panels,none,Denver,9,0.0,,,3.274,1.0
+lamps,as now,six roof panels,none,Denver,10,0.0,,,5.767,1.0
+lamps,as now,six roof panels,none,Denver,11,0.0,,,9.115,1.0
+lamps,as now,six roof panels,none,Denver,12,0.0,,,10.316,0.989
+lamps,as now,six roof panels,none,Minneapolis,1,0.0,,,18.763,1.0
+lamps,as now,six roof panels,none,Minneapolis,2,0.0,,,13.989,1.0
+lamps,as now,six roof panels,none,Minneapolis,3,0.0,,,7.943,1.0
+lamps,as now,six roof panels,none,Minneapolis,4,0.0,,,5.583,0.978
+lamps,as now,six roof panels,none,Minneapolis,5,0.0,,,3.288,0.806
+lamps,as now,six roof panels,none,Minneapolis,6,0.0,,,4.628,0.922
+lamps,as now,six roof panels,none,Minneapolis,7,0.0,,,4.265,0.968
+lamps,as now,six roof panels,none,Minneapolis,8,0.0,,,5.739,1.0
+lamps,as now,six roof panels,none,Minneapolis,9,0.0,,,6.748,1.0
+lamps,as now,six roof panels,none,Minneapolis,10,0.0,,,8.483,1.0
+lamps,as now,six roof panels,none,Minneapolis,11,0.0,,,12.081,1.0
+lamps,as now,six roof panels,none,Minneapolis,12,0.0,,,17.213,0.989
+lamps,as now,six roof panels,none,Seattle,1,0.0,,,13.037,1.0
+lamps,as now,six roof panels,none,Seattle,2,0.0,,,11.401,1.0
+lamps,as now,six roof panels,none,Seattle,3,0.0,,,8.625,1.0
+lamps,as now,six roof panels,none,Seattle,4,0.0,,,5.475,1.0
+lamps,as now,six roof panels,none,Seattle,5,0.0,,,3.44,0.957
+lamps,as now,six roof panels,none,Seattle,6,0.0,,,2.918,0.789
+lamps,as now,six roof panels,none,Seattle,7,0.0,,,1.784,0.849
+lamps,as now,six roof panels,none,Seattle,8,0.0,,,5.192,1.0
+lamps,as now,six roof panels,none,Seattle,9,0.0,,,7.408,1.0
+lamps,as now,six roof panels,none,Seattle,10,0.0,,,10.276,1.0
+lamps,as now,six roof panels,none,Seattle,11,0.0,,,12.421,1.0
+lamps,as now,six roof panels,none,Seattle,12,0.0,,,13.435,0.989
+lamps,as now,six roof panels,none,Phoenix,1,0.0,,,7.111,1.0
+lamps,as now,six roof panels,none,Phoenix,2,0.0,,,5.242,1.0
+lamps,as now,six roof panels,none,Phoenix,3,0.0,,,3.398,1.0
+lamps,as now,six roof panels,none,Phoenix,4,0.0,,,0.988,0.678
+lamps,as now,six roof panels,none,Phoenix,5,9.96,,,1.104,0.559
+lamps,as now,six roof panels,none,Phoenix,6,3.248,,,2.764,0.889
+lamps,as now,six roof panels,none,Phoenix,7,0.0,,,5.825,1.0
+lamps,as now,six roof panels,none,Phoenix,8,0.0,,,7.357,1.0
+lamps,as now,six roof panels,none,Phoenix,9,0.0,,,7.244,1.0
+lamps,as now,six roof panels,none,Phoenix,10,0.0,,,6.717,1.0
+lamps,as now,six roof panels,none,Phoenix,11,0.0,,,6.837,1.0
+lamps,as now,six roof panels,none,Phoenix,12,0.0,,,7.38,0.989
+lamps,as now,six roof panels,none,Atlanta,1,0.0,,,9.722,1.0
+lamps,as now,six roof panels,none,Atlanta,2,0.0,,,8.364,1.0
+lamps,as now,six roof panels,none,Atlanta,3,0.0,,,6.37,1.0
+lamps,as now,six roof panels,none,Atlanta,4,0.0,,,4.979,0.956
+lamps,as now,six roof panels,none,Atlanta,5,0.0,,,5.743,0.957
+lamps,as now,six roof panels,none,Atlanta,6,0.0,,,4.999,0.989
+lamps,as now,six roof panels,none,Atlanta,7,0.0,,,6.567,1.0
+lamps,as now,six roof panels,none,Atlanta,8,0.0,,,6.699,1.0
+lamps,as now,six roof panels,none,Atlanta,9,0.0,,,6.785,1.0
+lamps,as now,six roof panels,none,Atlanta,10,0.0,,,6.496,1.0
+lamps,as now,six roof panels,none,Atlanta,11,0.0,,,8.733,1.0
+lamps,as now,six roof panels,none,Atlanta,12,0.0,,,9.844,0.989
+lamps,as now,"and four on the ground, safer wiring",none,Denver,1,0.0,,,8.679,1.0
+lamps,as now,"and four on the ground, safer wiring",none,Denver,2,11.571,,,4.059,0.824
+lamps,as now,"and four on the ground, safer wiring",none,Denver,3,38.006,,,1.878,0.43
+lamps,as now,"and four on the ground, safer wiring",none,Denver,4,96.767,,,0.827,0.2
+lamps,as now,"and four on the ground, safer wiring",none,Denver,5,133.089,,,0.619,0.226
+lamps,as now,"and four on the ground, safer wiring",none,Denver,6,155.034,,,0.374,0.144
+lamps,as now,"and four on the ground, safer wiring",none,Denver,7,159.8,,,0.13,0.097
+lamps,as now,"and four on the ground, safer wiring",none,Denver,8,149.103,,,0.229,0.108
+lamps,as now,"and four on the ground, safer wiring",none,Denver,9,143.937,,,0.293,0.111
+lamps,as now,"and four on the ground, safer wiring",none,Denver,10,88.294,,,1.276,0.409
+lamps,as now,"and four on the ground, safer wiring",none,Denver,11,4.13,,,5.081,1.0
+lamps,as now,"and four on the ground, safer wiring",none,Denver,12,0.0,,,6.725,0.989
+lamps,as now,"and four on the ground, safer wiring",none,Minneapolis,1,0.0,,,16.207,1.0
+lamps,as now,"and four on the ground, safer wiring",none,Minneapolis,2,0.0,,,10.593,1.0
+lamps,as now,"and four on the ground, safer wiring",none,Minneapolis,3,17.393,,,4.451,0.71
+lamps,as now,"and four on the ground, safer wiring",none,Minneapolis,4,42.273,,,2.767,0.567
+lamps,as now,"and four on the ground, safer wiring",none,Minneapolis,5,93.928,,,1.569,0.387
+lamps,as now,"and four on the ground, safer wiring",none,Minneapolis,6,72.997,,,1.876,0.456
+lamps,as now,"and four on the ground, safer wiring",none,Minneapolis,7,59.921,,,0.954,0.43
+lamps,as now,"and four on the ground, safer wiring",none,Minneapolis,8,35.175,,,2.473,0.581
+lamps,as now,"and four on the ground, safer wiring",none,Minneapolis,9,4.352,,,3.112,0.722
+lamps,as now,"and four on the ground, safer wiring",none,Minneapolis,10,1.807,,,5.086,0.957
+lamps,as now,"and four on the ground, safer wiring",none,Minneapolis,11,0.0,,,9.27,1.0
+lamps,as now,"and four on the ground, safer wiring",none,Minneapolis,12,0.0,,,15.307,0.989
+lamps,as now,"and four on the ground, safer wiring",none,Seattle,1,0.0,,,11.079,1.0
+lamps,as now,"and four on the ground, safer wiring",none,Seattle,2,0.0,,,9.24,1.0
+lamps,as now,"and four on the ground, safer wiring",none,Seattle,3,0.0,,,6.074,0.925
+lamps,as now,"and four on the ground, safer wiring",none,Seattle,4,11.786,,,3.041,0.578
+lamps,as now,"and four on the ground, safer wiring",none,Seattle,5,42.681,,,1.43,0.376
+lamps,as now,"and four on the ground, safer wiring",none,Seattle,6,60.763,,,1.213,0.289
+lamps,as now,"and four on the ground, safer wiring",none,Seattle,7,122.578,,,0.397,0.118
+lamps,as now,"and four on the ground, safer wiring",none,Seattle,8,46.772,,,2.08,0.505
+lamps,as now,"and four on the ground, safer wiring",none,Seattle,9,0.425,,,3.93,0.867
+lamps,as now,"and four on the ground, safer wiring",none,Seattle,10,0.0,,,7.313,1.0
+lamps,as now,"and four on the ground, safer wiring",none,Seattle,11,0.0,,,10.36,1.0
+lamps,as now,"and four on the ground, safer wiring",none,Seattle,12,0.0,,,12.029,0.989
+lamps,as now,"and four on the ground, safer wiring",none,Phoenix,1,2.433,,,2.759,0.935
+lamps,as now,"and four on the ground, safer wiring",none,Phoenix,2,32.262,,,1.11,0.412
+lamps,as now,"and four on the ground, safer wiring",none,Phoenix,3,85.454,,,0.455,0.183
+lamps,as now,"and four on the ground, safer wiring",none,Phoenix,4,223.676,,,0.145,0.067
+lamps,as now,"and four on the ground, safer wiring",none,Phoenix,5,177.803,,,0.193,0.118
+lamps,as now,"and four on the ground, safer wiring",none,Phoenix,6,146.613,,,0.596,0.144
+lamps,as now,"and four on the ground, safer wiring",none,Phoenix,7,91.247,,,1.43,0.656
+lamps,as now,"and four on the ground, safer wiring",none,Phoenix,8,26.803,,,2.644,0.86
+lamps,as now,"and four on the ground, safer wiring",none,Phoenix,9,6.559,,,2.119,0.689
+lamps,as now,"and four on the ground, safer wiring",none,Phoenix,10,13.445,,,1.325,0.505
+lamps,as now,"and four on the ground, safer wiring",none,Phoenix,11,12.901,,,1.85,0.767
+lamps,as now,"and four on the ground, safer wiring",none,Phoenix,12,0.0,,,2.769,0.989
+lamps,as now,"and four on the ground, safer wiring",none,Atlanta,1,0.0,,,6.479,1.0
+lamps,as now,"and four on the ground, safer wiring",none,Atlanta,2,1.598,,,5.373,0.847
+lamps,as now,"and four on the ground, safer wiring",none,Atlanta,3,28.422,,,3.222,0.505
+lamps,as now,"and four on the ground, safer wiring",none,Atlanta,4,28.961,,,2.342,0.5
+lamps,as now,"and four on the ground, safer wiring",none,Atlanta,5,31.498,,,3.155,0.656
+lamps,as now,"and four on the ground, safer wiring",none,Atlanta,6,45.415,,,1.709,0.533
+lamps,as now,"and four on the ground, safer wiring",none,Atlanta,7,8.78,,,3.038,0.849
+lamps,as now,"and four on the ground, safer wiring",none,Atlanta,8,1.391,,,3.23,0.731
+lamps,as now,"and four on the ground, safer wiring",none,Atlanta,9,9.482,,,3.36,0.7
+lamps,as now,"and four on the ground, safer wiring",none,Atlanta,10,13.64,,,2.716,0.613
+lamps,as now,"and four on the ground, safer wiring",none,Atlanta,11,0.0,,,5.062,0.944
+lamps,as now,"and four on the ground, safer wiring",none,Atlanta,12,0.0,,,6.669,0.989
+lamps,as now,"and eight on the ground, safer wiring",none,Denver,1,9.765,,,5.707,0.86
+lamps,as now,"and eight on the ground, safer wiring",none,Denver,2,56.445,,,1.841,0.306
+lamps,as now,"and eight on the ground, safer wiring",none,Denver,3,131.685,,,1.38,0.29
+lamps,as now,"and eight on the ground, safer wiring",none,Denver,4,277.88,,,1.097,0.244
+lamps,as now,"and eight on the ground, safer wiring",none,Denver,5,288.371,,,0.683,0.215
+lamps,as now,"and eight on the ground, safer wiring",none,Denver,6,305.244,,,0.393,0.133
+lamps,as now,"and eight on the ground, safer wiring",none,Denver,7,308.636,,,0.158,0.118
+lamps,as now,"and eight on the ground, safer wiring",none,Denver,8,283.383,,,0.316,0.118
+lamps,as now,"and eight on the ground, safer wiring",none,Denver,9,310.06,,,0.383,0.144
+lamps,as now,"and eight on the ground, safer wiring",none,Denver,10,235.09,,,0.77,0.194
+lamps,as now,"and eight on the ground, safer wiring",none,Denver,11,115.05,,,2.044,0.322
+lamps,as now,"and eight on the ground, safer wiring",none,Denver,12,59.728,,,3.646,0.723
+lamps,as now,"and eight on the ground, safer wiring",none,Minneapolis,1,0.0,,,14.051,1.0
+lamps,as now,"and eight on the ground, safer wiring",none,Minneapolis,2,7.144,,,7.429,0.8
+lamps,as now,"and eight on the ground, safer wiring",none,Minneapolis,3,42.745,,,2.352,0.344
+lamps,as now,"and eight on the ground, safer wiring",none,Minneapolis,4,79.616,,,1.845,0.356
+lamps,as now,"and eight on the ground, safer wiring",none,Minneapolis,5,183.684,,,1.329,0.29
+lamps,as now,"and eight on the ground, safer wiring",none,Minneapolis,6,139.317,,,1.246,0.267
+lamps,as now,"and eight on the ground, safer wiring",none,Minneapolis,7,176.59,,,0.469,0.172
+lamps,as now,"and eight on the ground, safer wiring",none,Minneapolis,8,128.192,,,1.278,0.312
+lamps,as now,"and eight on the ground, safer wiring",none,Minneapolis,9,120.082,,,1.485,0.333
+lamps,as now,"and eight on the ground, safer wiring",none,Minneapolis,10,68.277,,,2.644,0.516
+lamps,as now,"and eight on the ground, safer wiring",none,Minneapolis,11,12.609,,,6.979,0.911
+lamps,as now,"and eight on the ground, safer wiring",none,Minneapolis,12,0.395,,,13.6,0.989
+lamps,as now,"and eight on the ground, safer wiring",none,Seattle,1,0.0,,,9.398,1.0
+lamps,as now,"and eight on the ground, safer wiring",none,Seattle,2,0.0,,,7.387,0.965
+lamps,as now,"and eight on the ground, safer wiring",none,Seattle,3,7.035,,,4.119,0.742
+lamps,as now,"and eight on the ground, safer wiring",none,Seattle,4,45.857,,,2.25,0.433
+lamps,as now,"and eight on the ground, safer wiring",none,Seattle,5,99.605,,,1.145,0.301
+lamps,as now,"and eight on the ground, safer wiring",none,Seattle,6,140.697,,,1.022,0.244
+lamps,as now,"and eight on the ground, safer wiring",none,Seattle,7,204.461,,,0.542,0.151
+lamps,as now,"and eight on the ground, safer wiring",none,Seattle,8,117.566,,,1.337,0.344
+lamps,as now,"and eight on the ground, safer wiring",none,Seattle,9,82.724,,,1.454,0.389
+lamps,as now,"and eight on the ground, safer wiring",none,Seattle,10,9.147,,,4.865,0.753
+lamps,as now,"and eight on the ground, safer wiring",none,Seattle,11,0.0,,,8.745,1.0
+lamps,as now,"and eight on the ground, safer wiring",none,Seattle,12,0.0,,,10.679,0.989
+lamps,as now,"and eight on the ground, safer wiring",none,Phoenix,1,99.839,,,1.235,0.247
+lamps,as now,"and eight on the ground, safer wiring",none,Phoenix,2,143.115,,,0.725,0.165
+lamps,as now,"and eight on the ground, safer wiring",none,Phoenix,3,239.383,,,0.596,0.183
+lamps,as now,"and eight on the ground, safer wiring",none,Phoenix,4,355.302,,,0.059,0.022
+lamps,as now,"and eight on the ground, safer wiring",none,Phoenix,5,330.984,,,0.082,0.065
+lamps,as now,"and eight on the ground, safer wiring",none,Phoenix,6,291.199,,,0.534,0.144
+lamps,as now,"and eight on the ground, safer wiring",none,Phoenix,7,185.322,,,0.598,0.333
+lamps,as now,"and eight on the ground, safer wiring",none,Phoenix,8,146.341,,,0.905,0.28
+lamps,as now,"and eight on the ground, safer wiring",none,Phoenix,9,151.21,,,0.577,0.211
+lamps,as now,"and eight on the ground, safer wiring",none,Phoenix,10,213.829,,,0.625,0.215
+lamps,as now,"and eight on the ground, safer wiring",none,Phoenix,11,155.705,,,0.767,0.167
+lamps,as now,"and eight on the ground, safer wiring",none,Phoenix,12,133.02,,,0.62,0.16
+lamps,as now,"and eight on the ground, safer wiring",none,Atlanta,1,51.829,,,3.412,0.538
+lamps,as now,"and eight on the ground, safer wiring",none,Atlanta,2,28.644,,,3.351,0.518
+lamps,as now,"and eight on the ground, safer wiring",none,Atlanta,3,43.026,,,2.398,0.43
+lamps,as now,"and eight on the ground, safer wiring",none,Atlanta,4,78.216,,,2.012,0.422
+lamps,as now,"and eight on the ground, safer wiring",none,Atlanta,5,102.471,,,1.552,0.366
+lamps,as now,"and eight on the ground, safer wiring",none,Atlanta,6,113.564,,,0.688,0.222
+lamps,as now,"and eight on the ground, safer wiring",none,Atlanta,7,114.317,,,0.806,0.301
+lamps,as now,"and eight on the ground, safer wiring",none,Atlanta,8,121.97,,,1.411,0.333
+lamps,as now,"and eight on the ground, safer wiring",none,Atlanta,9,121.207,,,1.575,0.289
+lamps,as now,"and eight on the ground, safer wiring",none,Atlanta,10,57.792,,,1.85,0.323
+lamps,as now,"and eight on the ground, safer wiring",none,Atlanta,11,40.74,,,2.446,0.411
+lamps,as now,"and eight on the ground, safer wiring",none,Atlanta,12,33.264,,,3.888,0.585
+lamps,as now,"and eight on the ground, at full strength",none,Denver,1,78.287,,,3.328,0.559
+lamps,as now,"and eight on the ground, at full strength",none,Denver,2,186.277,,,1.86,0.341
+lamps,as now,"and eight on the ground, at full strength",none,Denver,3,278.966,,,1.644,0.333
+lamps,as now,"and eight on the ground, at full strength",none,Denver,4,313.043,,,1.13,0.267
+lamps,as now,"and eight on the ground, at full strength",none,Denver,5,320.538,,,0.598,0.194
+lamps,as now,"and eight on the ground, at full strength",none,Denver,6,333.394,,,0.28,0.089
+lamps,as now,"and eight on the ground, at full strength",none,Denver,7,350.262,,,0.024,0.032
+lamps,as now,"and eight on the ground, at full strength",none,Denver,8,337.233,,,0.337,0.097
+lamps,as now,"and eight on the ground, at full strength",none,Denver,9,353.372,,,0.362,0.133
+lamps,as now,"and eight on the ground, at full strength",none,Denver,10,329.365,,,0.973,0.237
+lamps,as now,"and eight on the ground, at full strength",none,Denver,11,172.971,,,1.856,0.267
+lamps,as now,"and eight on the ground, at full strength",none,Denver,12,110.053,,,1.992,0.372
+lamps,as now,"and eight on the ground, at full strength",none,Minneapolis,1,0.0,,,12.156,0.968
+lamps,as now,"and eight on the ground, at full strength",none,Minneapolis,2,28.82,,,5.528,0.576
+lamps,as now,"and eight on the ground, at full strength",none,Minneapolis,3,55.355,,,2.709,0.355
+lamps,as now,"and eight on the ground, at full strength",none,Minneapolis,4,124.356,,,2.241,0.422
+lamps,as now,"and eight on the ground, at full strength",none,Minneapolis,5,245.69,,,1.509,0.312
+lamps,as now,"and eight on the ground, at full strength",none,Minneapolis,6,190.69,,,1.383,0.289
+lamps,as now,"and eight on the ground, at full strength",none,Minneapolis,7,232.558,,,0.738,0.226
+lamps,as now,"and eight on the ground, at full strength",none,Minneapolis,8,172.82,,,1.385,0.333
+lamps,as now,"and eight on the ground, at full strength",none,Minneapolis,9,162.029,,,1.443,0.289
+lamps,as now,"and eight on the ground, at full strength",none,Minneapolis,10,93.76,,,2.06,0.366
+lamps,as now,"and eight on the ground, at full strength",none,Minneapolis,11,46.843,,,5.272,0.744
+lamps,as now,"and eight on the ground, at full strength",none,Minneapolis,12,4.609,,,12.073,0.968
+lamps,as now,"and eight on the ground, at full strength",none,Seattle,1,2.262,,,8.101,0.903
+lamps,as now,"and eight on the ground, at full strength",none,Seattle,2,4.091,,,6.031,0.894
+lamps,as now,"and eight on the ground, at full strength",none,Seattle,3,17.792,,,2.664,0.516
+lamps,as now,"and eight on the ground, at full strength",none,Seattle,4,58.685,,,2.109,0.411
+lamps,as now,"and eight on the ground, at full strength",none,Seattle,5,174.172,,,1.236,0.301
+lamps,as now,"and eight on the ground, at full strength",none,Seattle,6,185.422,,,1.228,0.256
+lamps,as now,"and eight on the ground, at full strength",none,Seattle,7,247.253,,,0.668,0.172
+lamps,as now,"and eight on the ground, at full strength",none,Seattle,8,163.286,,,1.345,0.312
+lamps,as now,"and eight on the ground, at full strength",none,Seattle,9,108.772,,,1.326,0.333
+lamps,as now,"and eight on the ground, at full strength",none,Seattle,10,42.722,,,3.605,0.591
+lamps,as now,"and eight on the ground, at full strength",none,Seattle,11,0.0,,,7.333,0.911
+lamps,as now,"and eight on the ground, at full strength",none,Seattle,12,0.0,,,9.681,0.989
+lamps,as now,"and eight on the ground, at full strength",none,Phoenix,1,176.685,,,1.287,0.237
+lamps,as now,"and eight on the ground, at full strength",none,Phoenix,2,171.828,,,0.93,0.176
+lamps,as now,"and eight on the ground, at full strength",none,Phoenix,3,277.149,,,0.729,0.183
+lamps,as now,"and eight on the ground, at full strength",none,Phoenix,4,363.558,,,0.008,0.011
+lamps,as now,"and eight on the ground, at full strength",none,Phoenix,5,350.766,,,0.016,0.022
+lamps,as now,"and eight on the ground, at full strength",none,Phoenix,6,330.036,,,0.261,0.078
+lamps,as now,"and eight on the ground, at full strength",none,Phoenix,7,286.854,,,0.17,0.075
+lamps,as now,"and eight on the ground, at full strength",none,Phoenix,8,250.218,,,0.574,0.151
+lamps,as now,"and eight on the ground, at full strength",none,Phoenix,9,296.573,,,0.569,0.2
+lamps,as now,"and eight on the ground, at full strength",none,Phoenix,10,288.951,,,0.525,0.086
+lamps,as now,"and eight on the ground, at full strength",none,Phoenix,11,242.047,,,0.881,0.2
+lamps,as now,"and eight on the ground, at full strength",none,Phoenix,12,267.981,,,0.673,0.191
+lamps,as now,"and eight on the ground, at full strength",none,Atlanta,1,75.557,,,2.661,0.452
+lamps,as now,"and eight on the ground, at full strength",none,Atlanta,2,64.488,,,3.164,0.471
+lamps,as now,"and eight on the ground, at full strength",none,Atlanta,3,118.745,,,2.638,0.419
+lamps,as now,"and eight on the ground, at full strength",none,Atlanta,4,147.192,,,2.17,0.433
+lamps,as now,"and eight on the ground, at full strength",none,Atlanta,5,137.773,,,1.543,0.344
+lamps,as now,"and eight on the ground, at full strength",none,Atlanta,6,144.116,,,0.618,0.189
+lamps,as now,"and eight on the ground, at full strength",none,Atlanta,7,148.964,,,0.522,0.172
+lamps,as now,"and eight on the ground, at full strength",none,Atlanta,8,172.863,,,1.187,0.269
+lamps,as now,"and eight on the ground, at full strength",none,Atlanta,9,148.58,,,1.54,0.267
+lamps,as now,"and eight on the ground, at full strength",none,Atlanta,10,226.137,,,2.002,0.312
+lamps,as now,"and eight on the ground, at full strength",none,Atlanta,11,113.979,,,2.611,0.422
+lamps,as now,"and eight on the ground, at full strength",none,Atlanta,12,59.541,,,2.818,0.426
+lamps,savings,six roof panels,none,Denver,1,0.0,,,10.183,1.0
+lamps,savings,six roof panels,none,Denver,2,0.0,,,6.141,1.0
+lamps,savings,six roof panels,none,Denver,3,0.0,,,3.773,0.978
+lamps,savings,six roof panels,none,Denver,4,19.338,,,1.567,0.411
+lamps,savings,six roof panels,none,Denver,5,44.879,,,0.576,0.258
+lamps,savings,six roof panels,none,Denver,6,70.291,,,0.317,0.122
+lamps,savings,six roof panels,none,Denver,7,74.144,,,0.109,0.108
+lamps,savings,six roof panels,none,Denver,8,10.258,,,0.79,0.462
+lamps,savings,six roof panels,none,Denver,9,0.0,,,1.233,0.767
+lamps,savings,six roof panels,none,Denver,10,0.0,,,3.535,1.0
+lamps,savings,six roof panels,none,Denver,11,0.0,,,7.062,1.0
+lamps,savings,six roof panels,none,Denver,12,0.0,,,8.339,0.989
+lamps,savings,six roof panels,none,Minneapolis,1,0.0,,,16.877,1.0
+lamps,savings,six roof panels,none,Minneapolis,2,0.0,,,12.061,1.0
+lamps,savings,six roof panels,none,Minneapolis,3,0.0,,,6.085,1.0
+lamps,savings,six roof panels,none,Minneapolis,4,0.0,,,3.776,0.889
+lamps,savings,six roof panels,none,Minneapolis,5,10.386,,,1.774,0.516
+lamps,savings,six roof panels,none,Minneapolis,6,0.478,,,2.786,0.756
+lamps,savings,six roof panels,none,Minneapolis,7,0.0,,,2.384,0.774
+lamps,savings,six roof panels,none,Minneapolis,8,0.0,,,3.767,0.892
+lamps,savings,six roof panels,none,Minneapolis,9,0.0,,,4.565,1.0
+lamps,savings,six roof panels,none,Minneapolis,10,0.0,,,6.366,1.0
+lamps,savings,six roof panels,none,Minneapolis,11,0.0,,,10.088,1.0
+lamps,savings,six roof panels,none,Minneapolis,12,0.0,,,15.336,0.989
+lamps,savings,six roof panels,none,Seattle,1,0.0,,,11.041,1.0
+lamps,savings,six roof panels,none,Seattle,2,0.0,,,9.402,1.0
+lamps,savings,six roof panels,none,Seattle,3,0.0,,,6.612,1.0
+lamps,savings,six roof panels,none,Seattle,4,0.0,,,3.651,0.833
+lamps,savings,six roof panels,none,Seattle,5,0.0,,,1.78,0.613
+lamps,savings,six roof panels,none,Seattle,6,14.932,,,1.42,0.511
+lamps,savings,six roof panels,none,Seattle,7,21.261,,,0.502,0.226
+lamps,savings,six roof panels,none,Seattle,8,0.0,,,3.22,0.903
+lamps,savings,six roof panels,none,Seattle,9,0.0,,,5.28,1.0
+lamps,savings,six roof panels,none,Seattle,10,0.0,,,8.193,1.0
+lamps,savings,six roof panels,none,Seattle,11,0.0,,,10.397,1.0
+lamps,savings,six roof panels,none,Seattle,12,0.0,,,11.457,0.989
+lamps,savings,six roof panels,none,Phoenix,1,0.0,,,4.954,1.0
+lamps,savings,six roof panels,none,Phoenix,2,0.0,,,3.091,1.0
+lamps,savings,six roof panels,none,Phoenix,3,0.0,,,1.501,0.731
+lamps,savings,six roof panels,none,Phoenix,4,52.368,,,0.106,0.067
+lamps,savings,six roof panels,none,Phoenix,5,96.94,,,0.055,0.054
+lamps,savings,six roof panels,none,Phoenix,6,68.035,,,0.917,0.367
+lamps,savings,six roof panels,none,Phoenix,7,3.759,,,3.493,0.968
+lamps,savings,six roof panels,none,Phoenix,8,0.0,,,4.964,1.0
+lamps,savings,six roof panels,none,Phoenix,9,0.0,,,4.852,1.0
+lamps,savings,six roof panels,none,Phoenix,10,0.0,,,4.372,1.0
+lamps,savings,six roof panels,none,Phoenix,11,0.0,,,4.538,1.0
+lamps,savings,six roof panels,none,Phoenix,12,0.0,,,5.172,0.989
+lamps,savings,six roof panels,none,Atlanta,1,0.0,,,7.669,1.0
+lamps,savings,six roof panels,none,Atlanta,2,0.0,,,6.339,1.0
+lamps,savings,six roof panels,none,Atlanta,3,0.0,,,4.456,0.957
+lamps,savings,six roof panels,none,Atlanta,4,2.728,,,3.252,0.667
+lamps,savings,six roof panels,none,Atlanta,5,0.0,,,3.975,0.785
+lamps,savings,six roof panels,none,Atlanta,6,0.0,,,3.009,0.9
+lamps,savings,six roof panels,none,Atlanta,7,0.0,,,4.378,0.989
+lamps,savings,six roof panels,none,Atlanta,8,0.0,,,4.548,0.946
+lamps,savings,six roof panels,none,Atlanta,9,0.0,,,4.622,0.978
+lamps,savings,six roof panels,none,Atlanta,10,0.0,,,4.353,1.0
+lamps,savings,six roof panels,none,Atlanta,11,0.0,,,6.6,1.0
+lamps,savings,six roof panels,none,Atlanta,12,0.0,,,7.81,0.989
+lamps,savings,"and four on the ground, safer wiring",none,Denver,1,0.0,,,6.918,0.989
+lamps,savings,"and four on the ground, safer wiring",none,Denver,2,20.564,,,2.513,0.6
+lamps,savings,"and four on the ground, safer wiring",none,Denver,3,67.567,,,0.759,0.161
+lamps,savings,"and four on the ground, safer wiring",none,Denver,4,165.818,,,0.669,0.167
+lamps,savings,"and four on the ground, safer wiring",none,Denver,5,173.073,,,0.397,0.172
+lamps,savings,"and four on the ground, safer wiring",none,Denver,6,184.188,,,0.237,0.078
+lamps,savings,"and four on the ground, safer wiring",none,Denver,7,215.186,,,0.053,0.075
+lamps,savings,"and four on the ground, safer wiring",none,Denver,8,171.614,,,0.146,0.065
+lamps,savings,"and four on the ground, safer wiring",none,Denver,9,191.808,,,0.183,0.078
+lamps,savings,"and four on the ground, safer wiring",none,Denver,10,137.963,,,0.387,0.118
+lamps,savings,"and four on the ground, safer wiring",none,Denver,11,28.409,,,3.241,0.822
+lamps,savings,"and four on the ground, safer wiring",none,Denver,12,0.0,,,4.918,0.989
+lamps,savings,"and four on the ground, safer wiring",none,Minneapolis,1,0.0,,,14.412,1.0
+lamps,savings,"and four on the ground, safer wiring",none,Minneapolis,2,1.013,,,8.84,0.965
+lamps,savings,"and four on the ground, safer wiring",none,Minneapolis,3,28.912,,,2.983,0.527
+lamps,savings,"and four on the ground, safer wiring",none,Minneapolis,4,57.352,,,1.552,0.333
+lamps,savings,"and four on the ground, safer wiring",none,Minneapolis,5,138.933,,,1.014,0.28
+lamps,savings,"and four on the ground, safer wiring",none,Minneapolis,6,122.172,,,1.072,0.267
+lamps,savings,"and four on the ground, safer wiring",none,Minneapolis,7,139.992,,,0.345,0.129
+lamps,savings,"and four on the ground, safer wiring",none,Minneapolis,8,83.996,,,1.168,0.312
+lamps,savings,"and four on the ground, safer wiring",none,Minneapolis,9,35.643,,,1.635,0.411
+lamps,savings,"and four on the ground, safer wiring",none,Minneapolis,10,11.621,,,3.293,0.742
+lamps,savings,"and four on the ground, safer wiring",none,Minneapolis,11,0.0,,,7.419,1.0
+lamps,savings,"and four on the ground, safer wiring",none,Minneapolis,12,0.0,,,13.444,0.989
+lamps,savings,"and four on the ground, safer wiring",none,Seattle,1,0.0,,,9.132,1.0
+lamps,savings,"and four on the ground, safer wiring",none,Seattle,2,0.0,,,7.326,1.0
+lamps,savings,"and four on the ground, safer wiring",none,Seattle,3,0.576,,,4.336,0.849
+lamps,savings,"and four on the ground, safer wiring",none,Seattle,4,18.212,,,2.058,0.467
+lamps,savings,"and four on the ground, safer wiring",none,Seattle,5,48.389,,,0.96,0.258
+lamps,savings,"and four on the ground, safer wiring",none,Seattle,6,70.244,,,0.813,0.233
+lamps,savings,"and four on the ground, safer wiring",none,Seattle,7,138.414,,,0.294,0.108
+lamps,savings,"and four on the ground, safer wiring",none,Seattle,8,101.922,,,1.064,0.301
+lamps,savings,"and four on the ground, safer wiring",none,Seattle,9,26.12,,,2.224,0.667
+lamps,savings,"and four on the ground, safer wiring",none,Seattle,10,0.0,,,5.365,0.925
+lamps,savings,"and four on the ground, safer wiring",none,Seattle,11,0.0,,,8.374,1.0
+lamps,savings,"and four on the ground, safer wiring",none,Seattle,12,0.0,,,10.057,0.989
+lamps,savings,"and four on the ground, safer wiring",none,Phoenix,1,15.436,,,1.2,0.398
+lamps,savings,"and four on the ground, safer wiring",none,Phoenix,2,63.224,,,0.523,0.153
+lamps,savings,"and four on the ground, safer wiring",none,Phoenix,3,138.543,,,0.336,0.129
+lamps,savings,"and four on the ground, safer wiring",none,Phoenix,4,316.448,,,0.07,0.044
+lamps,savings,"and four on the ground, safer wiring",none,Phoenix,5,268.779,,,0.081,0.086
+lamps,savings,"and four on the ground, safer wiring",none,Phoenix,6,176.404,,,0.486,0.133
+lamps,savings,"and four on the ground, safer wiring",none,Phoenix,7,107.247,,,1.054,0.505
+lamps,savings,"and four on the ground, safer wiring",none,Phoenix,8,88.269,,,1.394,0.495
+lamps,savings,"and four on the ground, safer wiring",none,Phoenix,9,78.733,,,0.592,0.333
+lamps,savings,"and four on the ground, safer wiring",none,Phoenix,10,61.204,,,0.37,0.204
+lamps,savings,"and four on the ground, safer wiring",none,Phoenix,11,74.235,,,0.512,0.189
+lamps,savings,"and four on the ground, safer wiring",none,Phoenix,12,9.051,,,0.915,0.479
+lamps,savings,"and four on the ground, safer wiring",none,Atlanta,1,4.094,,,4.64,0.935
+lamps,savings,"and four on the ground, safer wiring",none,Atlanta,2,5.606,,,3.672,0.659
+lamps,savings,"and four on the ground, safer wiring",none,Atlanta,3,37.897,,,1.85,0.355
+lamps,savings,"and four on the ground, safer wiring",none,Atlanta,4,53.224,,,1.625,0.378
+lamps,savings,"and four on the ground, safer wiring",none,Atlanta,5,70.377,,,1.763,0.452
+lamps,savings,"and four on the ground, safer wiring",none,Atlanta,6,95.538,,,0.664,0.244
+lamps,savings,"and four on the ground, safer wiring",none,Atlanta,7,58.886,,,1.3,0.495
+lamps,savings,"and four on the ground, safer wiring",none,Atlanta,8,44.62,,,1.777,0.495
+lamps,savings,"and four on the ground, safer wiring",none,Atlanta,9,38.302,,,1.788,0.422
+lamps,savings,"and four on the ground, safer wiring",none,Atlanta,10,27.002,,,1.581,0.366
+lamps,savings,"and four on the ground, safer wiring",none,Atlanta,11,17.866,,,3.305,0.722
+lamps,savings,"and four on the ground, safer wiring",none,Atlanta,12,4.143,,,4.865,0.989
+lamps,savings,"and eight on the ground, safer wiring",none,Denver,1,30.48,,,4.0,0.72
+lamps,savings,"and eight on the ground, safer wiring",none,Denver,2,72.733,,,1.542,0.306
+lamps,savings,"and eight on the ground, safer wiring",none,Denver,3,182.868,,,1.149,0.28
+lamps,savings,"and eight on the ground, safer wiring",none,Denver,4,309.256,,,1.016,0.256
+lamps,savings,"and eight on the ground, safer wiring",none,Denver,5,313.316,,,0.517,0.183
+lamps,savings,"and eight on the ground, safer wiring",none,Denver,6,330.047,,,0.237,0.1
+lamps,savings,"and eight on the ground, safer wiring",none,Denver,7,342.246,,,0.034,0.032
+lamps,savings,"and eight on the ground, safer wiring",none,Denver,8,322.178,,,0.28,0.086
+lamps,savings,"and eight on the ground, safer wiring",none,Denver,9,341.054,,,0.295,0.111
+lamps,savings,"and eight on the ground, safer wiring",none,Denver,10,299.045,,,0.65,0.172
+lamps,savings,"and eight on the ground, safer wiring",none,Denver,11,130.461,,,1.498,0.222
+lamps,savings,"and eight on the ground, safer wiring",none,Denver,12,84.526,,,2.19,0.468
+lamps,savings,"and eight on the ground, safer wiring",none,Minneapolis,1,0.0,,,12.276,0.989
+lamps,savings,"and eight on the ground, safer wiring",none,Minneapolis,2,11.189,,,5.948,0.635
+lamps,savings,"and eight on the ground, safer wiring",none,Minneapolis,3,48.34,,,2.127,0.344
+lamps,savings,"and eight on the ground, safer wiring",none,Minneapolis,4,95.155,,,1.531,0.333
+lamps,savings,"and eight on the ground, safer wiring",none,Minneapolis,5,224.47,,,1.083,0.29
+lamps,savings,"and eight on the ground, safer wiring",none,Minneapolis,6,162.958,,,1.023,0.256
+lamps,savings,"and eight on the ground, safer wiring",none,Minneapolis,7,197.38,,,0.385,0.161
+lamps,savings,"and eight on the ground, safer wiring",none,Minneapolis,8,158.214,,,0.918,0.269
+lamps,savings,"and eight on the ground, safer wiring",none,Minneapolis,9,104.271,,,1.133,0.289
+lamps,savings,"and eight on the ground, safer wiring",none,Minneapolis,10,71.9,,,1.662,0.376
+lamps,savings,"and eight on the ground, safer wiring",none,Minneapolis,11,23.86,,,5.221,0.811
+lamps,savings,"and eight on the ground, safer wiring",none,Minneapolis,12,0.551,,,11.762,0.989
+lamps,savings,"and eight on the ground, safer wiring",none,Seattle,1,0.0,,,7.485,0.946
+lamps,savings,"and eight on the ground, safer wiring",none,Seattle,2,0.0,,,5.596,0.918
+lamps,savings,"and eight on the ground, safer wiring",none,Seattle,3,9.929,,,2.789,0.559
+lamps,savings,"and eight on the ground, safer wiring",none,Seattle,4,53.886,,,1.711,0.389
+lamps,savings,"and eight on the ground, safer wiring",none,Seattle,5,131.07,,,0.907,0.269
+lamps,savings,"and eight on the ground, safer wiring",none,Seattle,6,165.874,,,0.865,0.233
+lamps,savings,"and eight on the ground, safer wiring",none,Seattle,7,233.263,,,0.467,0.151
+lamps,savings,"and eight on the ground, safer wiring",none,Seattle,8,133.168,,,0.957,0.258
+lamps,savings,"and eight on the ground, safer wiring",none,Seattle,9,97.452,,,1.069,0.3
+lamps,savings,"and eight on the ground, safer wiring",none,Seattle,10,30.997,,,3.392,0.613
+lamps,savings,"and eight on the ground, safer wiring",none,Seattle,11,0.0,,,6.795,0.989
+lamps,savings,"and eight on the ground, safer wiring",none,Seattle,12,0.0,,,8.751,0.989
+lamps,savings,"and eight on the ground, safer wiring",none,Phoenix,1,140.064,,,0.974,0.204
+lamps,savings,"and eight on the ground, safer wiring",none,Phoenix,2,164.285,,,0.634,0.165
+lamps,savings,"and eight on the ground, safer wiring",none,Phoenix,3,264.26,,,0.553,0.151
+lamps,savings,"and eight on the ground, safer wiring",none,Phoenix,4,361.262,,,0.016,0.011
+lamps,savings,"and eight on the ground, safer wiring",none,Phoenix,5,347.178,,,0.011,0.011
+lamps,savings,"and eight on the ground, safer wiring",none,Phoenix,6,323.219,,,0.345,0.122
+lamps,savings,"and eight on the ground, safer wiring",none,Phoenix,7,230.833,,,0.303,0.237
+lamps,savings,"and eight on the ground, safer wiring",none,Phoenix,8,171.634,,,0.556,0.172
+lamps,savings,"and eight on the ground, safer wiring",none,Phoenix,9,175.349,,,0.429,0.2
+lamps,savings,"and eight on the ground, safer wiring",none,Phoenix,10,227.767,,,0.518,0.172
+lamps,savings,"and eight on the ground, safer wiring",none,Phoenix,11,215.213,,,0.565,0.144
+lamps,savings,"and eight on the ground, safer wiring",none,Phoenix,12,202.824,,,0.445,0.149
+lamps,savings,"and eight on the ground, safer wiring",none,Atlanta,1,67.963,,,1.934,0.387
+lamps,savings,"and eight on the ground, safer wiring",none,Atlanta,2,40.627,,,2.399,0.424
+lamps,savings,"and eight on the ground, safer wiring",none,Atlanta,3,47.486,,,2.017,0.387
+lamps,savings,"and eight on the ground, safer wiring",none,Atlanta,4,86.54,,,1.677,0.389
+lamps,savings,"and eight on the ground, safer wiring",none,Atlanta,5,116.481,,,1.198,0.312
+lamps,savings,"and eight on the ground, safer wiring",none,Atlanta,6,140.59,,,0.427,0.178
+lamps,savings,"and eight on the ground, safer wiring",none,Atlanta,7,133.556,,,0.456,0.183
+lamps,savings,"and eight on the ground, safer wiring",none,Atlanta,8,137.687,,,0.995,0.258
+lamps,savings,"and eight on the ground, safer wiring",none,Atlanta,9,135.617,,,1.234,0.256
+lamps,savings,"and eight on the ground, safer wiring",none,Atlanta,10,95.358,,,1.505,0.29
+lamps,savings,"and eight on the ground, safer wiring",none,Atlanta,11,68.816,,,2.073,0.389
+lamps,savings,"and eight on the ground, safer wiring",none,Atlanta,12,53.57,,,2.757,0.479
+lamps,savings,"and eight on the ground, at full strength",none,Denver,1,92.201,,,2.023,0.355
+lamps,savings,"and eight on the ground, at full strength",none,Denver,2,223.237,,,1.646,0.329
+lamps,savings,"and eight on the ground, at full strength",none,Denver,3,301.461,,,1.289,0.29
+lamps,savings,"and eight on the ground, at full strength",none,Denver,4,320.41,,,0.798,0.189
+lamps,savings,"and eight on the ground, at full strength",none,Denver,5,328.622,,,0.309,0.129
+lamps,savings,"and eight on the ground, at full strength",none,Denver,6,340.73,,,0.119,0.056
+lamps,savings,"and eight on the ground, at full strength",none,Denver,7,356.585,,,0.0,0.0
+lamps,savings,"and eight on the ground, at full strength",none,Denver,8,353.531,,,0.219,0.086
+lamps,savings,"and eight on the ground, at full strength",none,Denver,9,362.225,,,0.146,0.089
+lamps,savings,"and eight on the ground, at full strength",none,Denver,10,341.141,,,0.632,0.183
+lamps,savings,"and eight on the ground, at full strength",none,Denver,11,219.557,,,1.561,0.256
+lamps,savings,"and eight on the ground, at full strength",none,Denver,12,124.755,,,1.659,0.309
+lamps,savings,"and eight on the ground, at full strength",none,Minneapolis,1,0.0,,,10.461,0.957
+lamps,savings,"and eight on the ground, at full strength",none,Minneapolis,2,33.295,,,4.442,0.506
+lamps,savings,"and eight on the ground, at full strength",none,Minneapolis,3,65.503,,,2.323,0.355
+lamps,savings,"and eight on the ground, at full strength",none,Minneapolis,4,151.951,,,1.976,0.411
+lamps,savings,"and eight on the ground, at full strength",none,Minneapolis,5,264.65,,,1.34,0.29
+lamps,savings,"and eight on the ground, at full strength",none,Minneapolis,6,228.668,,,1.227,0.289
+lamps,savings,"and eight on the ground, at full strength",none,Minneapolis,7,272.317,,,0.655,0.226
+lamps,savings,"and eight on the ground, at full strength",none,Minneapolis,8,213.356,,,1.289,0.323
+lamps,savings,"and eight on the ground, at full strength",none,Minneapolis,9,208.581,,,1.336,0.278
+lamps,savings,"and eight on the ground, at full strength",none,Minneapolis,10,110.346,,,1.687,0.312
+lamps,savings,"and eight on the ground, at full strength",none,Minneapolis,11,55.922,,,3.972,0.611
+lamps,savings,"and eight on the ground, at full strength",none,Minneapolis,12,5.417,,,10.229,0.947
+lamps,savings,"and eight on the ground, at full strength",none,Seattle,1,3.239,,,6.428,0.86
+lamps,savings,"and eight on the ground, at full strength",none,Seattle,2,4.888,,,4.384,0.847
+lamps,savings,"and eight on the ground, at full strength",none,Seattle,3,24.289,,,2.045,0.452
+lamps,savings,"and eight on the ground, at full strength",none,Seattle,4,63.143,,,1.682,0.367
+lamps,savings,"and eight on the ground, at full strength",none,Seattle,5,218.225,,,1.029,0.28
+lamps,savings,"and eight on the ground, at full strength",none,Seattle,6,201.177,,,1.069,0.256
+lamps,savings,"and eight on the ground, at full strength",none,Seattle,7,263.669,,,0.643,0.172
+lamps,savings,"and eight on the ground, at full strength",none,Seattle,8,196.237,,,1.23,0.301
+lamps,savings,"and eight on the ground, at full strength",none,Seattle,9,123.422,,,1.051,0.278
+lamps,savings,"and eight on the ground, at full strength",none,Seattle,10,58.494,,,2.182,0.441
+lamps,savings,"and eight on the ground, at full strength",none,Seattle,11,10.093,,,5.575,0.856
+lamps,savings,"and eight on the ground, at full strength",none,Seattle,12,0.113,,,7.806,0.979
+lamps,savings,"and eight on the ground, at full strength",none,Phoenix,1,193.89,,,1.202,0.237
+lamps,savings,"and eight on the ground, at full strength",none,Phoenix,2,176.413,,,0.616,0.141
+lamps,savings,"and eight on the ground, at full strength",none,Phoenix,3,297.667,,,0.489,0.14
+lamps,savings,"and eight on the ground, at full strength",none,Phoenix,4,367.382,,,0.0,0.0
+lamps,savings,"and eight on the ground, at full strength",none,Phoenix,5,353.305,,,0.0,0.0
+lamps,savings,"and eight on the ground, at full strength",none,Phoenix,6,337.522,,,0.091,0.044
+lamps,savings,"and eight on the ground, at full strength",none,Phoenix,7,324.574,,,0.059,0.032
+lamps,savings,"and eight on the ground, at full strength",none,Phoenix,8,300.542,,,0.408,0.108
+lamps,savings,"and eight on the ground, at full strength",none,Phoenix,9,327.874,,,0.495,0.2
+lamps,savings,"and eight on the ground, at full strength",none,Phoenix,10,304.004,,,0.413,0.065
+lamps,savings,"and eight on the ground, at full strength",none,Phoenix,11,257.905,,,0.709,0.167
+lamps,savings,"and eight on the ground, at full strength",none,Phoenix,12,298.316,,,0.621,0.17
+lamps,savings,"and eight on the ground, at full strength",none,Atlanta,1,90.977,,,2.415,0.452
+lamps,savings,"and eight on the ground, at full strength",none,Atlanta,2,73.305,,,2.677,0.471
+lamps,savings,"and eight on the ground, at full strength",none,Atlanta,3,140.52,,,2.354,0.419
+lamps,savings,"and eight on the ground, at full strength",none,Atlanta,4,169.752,,,1.943,0.422
+lamps,savings,"and eight on the ground, at full strength",none,Atlanta,5,167.275,,,1.391,0.333
+lamps,savings,"and eight on the ground, at full strength",none,Atlanta,6,222.23,,,0.547,0.189
+lamps,savings,"and eight on the ground, at full strength",none,Atlanta,7,196.343,,,0.386,0.129
+lamps,savings,"and eight on the ground, at full strength",none,Atlanta,8,194.708,,,1.018,0.258
+lamps,savings,"and eight on the ground, at full strength",none,Atlanta,9,195.513,,,1.383,0.256
+lamps,savings,"and eight on the ground, at full strength",none,Atlanta,10,260.997,,,1.704,0.312
+lamps,savings,"and eight on the ground, at full strength",none,Atlanta,11,132.749,,,2.216,0.378
+lamps,savings,"and eight on the ground, at full strength",none,Atlanta,12,89.495,,,2.558,0.404
+lamps,as now,six roof panels,up to 12 kWh a day,Denver,1,317.122,,,24.747,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Denver,2,353.332,,,21.271,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Denver,3,355.234,,,18.591,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Denver,4,361.548,,,15.86,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Denver,5,362.003,,,14.818,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Denver,6,357.822,,,14.259,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Denver,7,359.286,,,14.297,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Denver,8,369.387,,,16.648,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Denver,9,380.729,,,17.073,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Denver,10,376.648,,,19.212,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Denver,11,357.834,,,22.693,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Denver,12,354.867,,,24.941,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Minneapolis,1,159.8,,,24.5,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Minneapolis,2,246.737,,,25.566,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Minneapolis,3,354.177,,,25.031,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Minneapolis,4,356.348,,,22.377,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Minneapolis,5,365.371,,,20.682,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Minneapolis,6,362.741,,,23.863,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Minneapolis,7,364.642,,,23.435,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Minneapolis,8,355.865,,,24.487,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Minneapolis,9,361.061,,,25.4,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Minneapolis,10,361.598,,,26.303,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Minneapolis,11,299.262,,,25.823,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Minneapolis,12,159.8,,,23.193,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Seattle,1,255.542,,,26.644,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Seattle,2,302.746,,,27.524,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Seattle,3,353.579,,,28.613,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Seattle,4,353.4,,,23.773,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Seattle,5,358.505,,,22.143,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Seattle,6,360.721,,,22.232,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Seattle,7,367.975,,,22.636,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Seattle,8,370.981,,,27.246,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Seattle,9,367.031,,,28.668,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Seattle,10,339.713,,,28.549,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Seattle,11,279.303,,,27.765,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Seattle,12,232.412,,,26.56,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Phoenix,1,364.472,,,20.491,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Phoenix,2,379.217,,,19.169,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Phoenix,3,376.965,,,17.742,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Phoenix,4,368.015,,,13.627,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Phoenix,5,354.763,,,13.745,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Phoenix,6,349.104,,,16.061,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Phoenix,7,344.408,,,20.15,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Phoenix,8,316.437,,,20.451,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Phoenix,9,351.562,,,20.992,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Phoenix,10,391.326,,,20.603,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Phoenix,11,387.467,,,20.768,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Phoenix,12,383.418,,,21.644,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Atlanta,1,353.155,,,27.52,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Atlanta,2,358.301,,,26.654,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Atlanta,3,364.216,,,24.483,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Atlanta,4,364.022,,,23.707,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Atlanta,5,356.255,,,25.174,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Atlanta,6,348.245,,,22.982,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Atlanta,7,314.402,,,21.437,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Atlanta,8,323.557,,,21.921,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Atlanta,9,337.494,,,22.872,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Atlanta,10,380.39,,,25.483,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Atlanta,11,364.234,,,26.412,1.0
+lamps,as now,six roof panels,up to 12 kWh a day,Atlanta,12,346.764,,,26.522,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Denver,1,159.8,,,17.37,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Denver,2,159.8,,,13.146,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Denver,3,231.662,,,13.401,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Denver,4,324.859,,,13.524,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Denver,5,351.669,,,14.06,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Denver,6,335.139,,,12.727,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Denver,7,315.92,,,12.039,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Denver,8,272.709,,,12.321,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Denver,9,294.387,,,12.848,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Denver,10,193.347,,,12.893,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Denver,11,159.8,,,14.201,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Denver,12,159.8,,,15.508,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Minneapolis,1,159.8,,,24.5,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Minneapolis,2,159.8,,,19.609,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Minneapolis,3,159.8,,,13.232,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Minneapolis,4,192.867,,,13.729,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Minneapolis,5,296.47,,,15.236,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Minneapolis,6,179.414,,,13.213,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Minneapolis,7,197.693,,,12.502,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Minneapolis,8,159.8,,,11.408,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Minneapolis,9,159.8,,,12.592,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Minneapolis,10,159.8,,,14.315,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Minneapolis,11,159.8,,,17.879,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Minneapolis,12,159.8,,,23.193,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Seattle,1,159.8,,,19.671,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Seattle,2,159.8,,,17.945,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Seattle,3,159.8,,,15.035,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Seattle,4,238.028,,,15.918,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Seattle,5,299.361,,,16.528,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Seattle,6,303.566,,,16.405,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Seattle,7,295.544,,,15.343,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Seattle,8,193.448,,,13.541,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Seattle,9,159.8,,,13.537,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Seattle,10,159.8,,,16.775,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Seattle,11,159.8,,,19.352,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Seattle,12,159.8,,,20.636,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Phoenix,1,159.8,,,12.359,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Phoenix,2,233.237,,,13.141,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Phoenix,3,305.305,,,13.414,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Phoenix,4,352.42,,,12.59,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Phoenix,5,317.129,,,11.817,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Phoenix,6,203.527,,,11.004,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Phoenix,7,159.8,,,10.862,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Phoenix,8,159.8,,,12.693,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Phoenix,9,159.8,,,12.238,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Phoenix,10,159.8,,,11.541,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Phoenix,11,159.8,,,11.917,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Phoenix,12,159.8,,,12.537,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Atlanta,1,159.8,,,15.685,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Atlanta,2,159.8,,,14.44,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Atlanta,3,195.524,,,15.103,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Atlanta,4,214.9,,,14.505,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Atlanta,5,172.324,,,13.024,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Atlanta,6,159.8,,,10.52,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Atlanta,7,159.8,,,12.312,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Atlanta,8,159.8,,,12.428,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Atlanta,9,159.8,,,12.554,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Atlanta,10,200.674,,,14.543,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Atlanta,11,159.8,,,14.583,1.0
+lamps,as now,six roof panels,up to 4 kWh a day,Atlanta,12,159.8,,,15.871,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Denver,1,315.968,,,23.731,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Denver,2,353.332,,,20.283,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Denver,3,355.234,,,17.597,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Denver,4,361.548,,,14.848,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Denver,5,362.003,,,13.793,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Denver,6,357.822,,,13.221,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Denver,7,359.286,,,13.251,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Denver,8,369.387,,,15.606,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Denver,9,380.729,,,16.039,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Denver,10,376.648,,,18.192,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Denver,11,357.834,,,21.698,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Denver,12,354.33,,,23.916,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Minneapolis,1,159.8,,,23.536,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Minneapolis,2,244.724,,,24.513,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Minneapolis,3,354.177,,,24.045,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Minneapolis,4,356.348,,,21.378,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Minneapolis,5,365.371,,,19.665,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Minneapolis,6,362.741,,,22.839,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Minneapolis,7,364.642,,,22.404,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Minneapolis,8,355.922,,,23.459,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Minneapolis,9,361.097,,,24.379,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Minneapolis,10,361.598,,,25.297,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Minneapolis,11,298.319,,,24.792,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Minneapolis,12,159.8,,,22.23,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Seattle,1,254.378,,,25.578,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Seattle,2,301.96,,,26.485,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Seattle,3,353.579,,,27.617,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Seattle,4,353.4,,,22.773,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Seattle,5,358.505,,,21.135,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Seattle,6,360.721,,,21.221,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Seattle,7,367.975,,,21.615,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Seattle,8,370.981,,,26.227,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Seattle,9,367.031,,,27.659,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Seattle,10,339.372,,,27.525,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Seattle,11,278.282,,,26.721,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Seattle,12,231.412,,,25.515,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Phoenix,1,364.472,,,19.479,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Phoenix,2,379.217,,,18.147,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Phoenix,3,376.965,,,16.715,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Phoenix,4,368.015,,,12.582,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Phoenix,5,354.763,,,12.688,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Phoenix,6,349.104,,,14.996,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Phoenix,7,345.05,,,19.135,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Phoenix,8,317.603,,,19.425,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Phoenix,9,352.327,,,19.977,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Phoenix,10,391.326,,,19.551,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Phoenix,11,387.467,,,19.737,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Phoenix,12,383.418,,,20.62,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Atlanta,1,353.155,,,26.529,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Atlanta,2,358.301,,,25.653,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Atlanta,3,364.216,,,23.474,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Atlanta,4,364.022,,,22.687,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Atlanta,5,356.313,,,24.162,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Atlanta,6,348.444,,,21.972,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Atlanta,7,315.008,,,20.433,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Atlanta,8,323.991,,,20.905,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Atlanta,9,337.778,,,21.86,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Atlanta,10,380.39,,,24.462,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Atlanta,11,364.099,,,25.38,1.0
+lamps,savings,six roof panels,up to 12 kWh a day,Atlanta,12,346.442,,,25.48,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Denver,1,159.8,,,16.39,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Denver,2,159.8,,,12.155,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Denver,3,230.474,,,12.385,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Denver,4,324.644,,,12.494,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Denver,5,351.793,,,13.051,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Denver,6,335.613,,,11.712,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Denver,7,316.839,,,11.014,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Denver,8,273.704,,,11.294,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Denver,9,295.025,,,11.843,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Denver,10,194.024,,,11.867,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Denver,11,159.8,,,13.206,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Denver,12,159.8,,,14.524,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Minneapolis,1,159.8,,,23.536,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Minneapolis,2,159.8,,,18.637,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Minneapolis,3,159.8,,,12.246,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Minneapolis,4,192.064,,,12.708,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Minneapolis,5,296.467,,,14.216,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Minneapolis,6,179.708,,,12.186,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Minneapolis,7,164.304,,,11.551,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Minneapolis,8,159.8,,,10.379,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Minneapolis,9,159.8,,,11.566,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Minneapolis,10,159.8,,,13.305,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Minneapolis,11,159.8,,,16.896,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Minneapolis,12,159.8,,,22.23,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Seattle,1,159.8,,,18.687,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Seattle,2,159.8,,,16.96,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Seattle,3,159.8,,,14.04,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Seattle,4,237.346,,,14.872,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Seattle,5,299.173,,,15.516,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Seattle,6,303.454,,,15.392,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Seattle,7,295.644,,,14.322,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Seattle,8,193.546,,,12.517,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Seattle,9,159.8,,,12.524,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Seattle,10,159.8,,,15.773,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Seattle,11,159.8,,,18.362,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Seattle,12,159.8,,,19.651,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Phoenix,1,159.8,,,11.337,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Phoenix,2,233.723,,,12.128,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Phoenix,3,305.656,,,12.393,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Phoenix,4,352.956,,,11.578,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Phoenix,5,318.382,,,10.792,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Phoenix,6,205.427,,,10.012,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Phoenix,7,159.8,,,9.793,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Phoenix,8,159.8,,,11.625,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Phoenix,9,159.8,,,11.175,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Phoenix,10,159.8,,,10.486,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Phoenix,11,159.8,,,10.879,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Phoenix,12,159.8,,,11.508,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Atlanta,1,159.8,,,14.689,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Atlanta,2,159.8,,,13.436,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Atlanta,3,195.125,,,14.073,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Atlanta,4,214.998,,,13.5,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Atlanta,5,172.622,,,11.99,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Atlanta,6,159.8,,,9.478,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Atlanta,7,159.8,,,11.26,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Atlanta,8,159.8,,,11.382,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Atlanta,9,159.8,,,11.518,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Atlanta,10,200.841,,,13.539,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Atlanta,11,159.8,,,13.573,1.0
+lamps,savings,six roof panels,up to 4 kWh a day,Atlanta,12,159.8,,,14.875,1.0

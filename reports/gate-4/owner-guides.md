@@ -202,8 +202,10 @@ On `gate3/collect-after-124` 094eb6be, after the interior's DEC-092 (`../gate-2/
 | --- | --- |
 | 23, taking off | A stand with a winch takes 42 kg before a latch opens; strip of paper as the sign, cords clipped on last, blocks, belts, painted mark. Crates between two stop bars, two belts, four loops, straps at 60 kg of pull at most, **two crossed and a third straight along the house over the steps and over the crates each** (y 1,090, shell's be29d809, `../gate-3/shell-open-points.md` section 4e: with one strap lost nothing lifts), 20 mm free to the rear wall. Both people outside; one goes in by the front door |
 | 19, hanging | The stand carries, two long boards under the wheels, hook 1 opens only when every wheel stands. Handrail named |
-| 8, packing | 531 kg (1,172 lb); rack 74.2 of 75 kg; rear axle 4,160 lb left at least, weighed with a full tank; highest places one by one; ground boards on the front steps |
+| 8, packing | 512 kg (1,129 lb); rack 74.2 of 75 kg; rear axle 4,160 lb left at least, weighed with a full tank; highest places one by one; ground boards on the front steps |
 | 6, 7, 10, 21 | Front steps out of the truck only after boxes and boards; the two long ladders are the slide and go on the rack last; box F goes in after the steps; push the glass door until its stay clicks |
+
+**Wiring's lines, added the same night (`gate3/wiring-post-and-relays` 4fc5989e, `reports/gate-3/wiring-post-and-relays.md`, still to be merged):** the shore plug's hatch is shut right after plugging in (page 12) and looked at in the evening round (page 3); ice off the sill with a broom before anybody bends there (pages 5, 12); the doorway fan's button (card 3); five monthly tries at the dosing machine (page 20, linked from 17), and its lamp after a blackout (page 17). For wiring: page 20 lets the 9 L float stop the feed pump alone, as its section 5 draws it, while its list of tries asks for machine, valve and lamp as well. These lines are read by their author only.
 
 **A separate reader (Claude, a second program run, no person): 15 findings, worst a height limit up to 6 cm too generous on the packing page, ladders on the rack while they are needed as a slide, and a hook that opened before the wheels stood.** Worked in or listed here; the mends are read by their author only.
 

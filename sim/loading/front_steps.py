@@ -7,7 +7,7 @@ import loading as L
 
 GONE = ("table, folded, on the wheel", "closed box A, on the table", "closed box B, with 8 L of water", "closed box C, the two seats", "strap gear, battery driver")
 NEW = {      # [x0, y0, z0], [dx, dy, dz], kg
-    "front steps, folded, on the spare wheel": ([-1310, -845, 235], [685, 1344, 188], 54.6),
+    "front steps, folded, on the spare wheel": ([-1310, -845, 235], [685, 1344, 188], 40.5),      # whole flight 54.6 (sim/door-steps/results.txt) less handrail posts and tube 9.7 and foot panels 4.4, which have their own rows
     "closed box B, lower, with 8 L of water": ([-1310, -55, 0], [850, 315, 232], 34),      # 9 box, 8 water, 17 belongings
     "strap gear, lower": ([-1310, 265, 0], [850, 340, 232], 27),      # 43 split by room, ASSUMED
     "rest of the strap gear, where box C stood": ([640, -840, 0], [500, 480, 235], 16),
@@ -19,15 +19,15 @@ NEW = {      # [x0, y0, z0], [dx, dy, dz], kg
     "winch and wheels of the stand, in a bag": ([-442, 351, 0], [120, 171, 300], 6),
     "ground boards of both flights, four lanes, on the front steps": ([-1025, -599, 423], [400, 1200, 30], 9.8),
     "four spacer bars of the ground boards, on the front steps": ([-1200, -600, 423], [160, 800, 4], 1.4),
-    "plate holder of the rear door, on edge": ([490, 311, 0], [50, 272, 365], 2.5),
-    "plate holder of the rear door, on box E": ([-472, -669, 400], [272, 365, 50], 2.5),
+    "plate holder of the rear door, on edge": ([490, 311, 0], [50, 272, 365], 5.35),
+    "plate holder of the rear door, on box E": ([-472, -669, 400], [272, 365, 50], 5.35),
     "stool, flat, on box D": ([330, -629, 410], [711, 318, 51], 4),
 }
 RACK = {"handrail posts and tube, front flight": 9.7, "landing rail with post, rear door": 2.5, "stand for the flights, in pieces, without winch and wheels": 12.0}      # kg, on the cab's rack beside ladders and tripod tubes: nothing lies on the steps
 RACK_LIMIT = 75      # kg, 165 lb, sim/loading/plan.yaml
 PADS = "four pads, on edge"      # stays in its old place beside the curb, open to the sky: needed first on arrival
 
-FIRST = ("spare wheel of the house and its carrier", "closed box B, lower, with 8 L of water", "strap gear, lower", "rest of the strap gear, where box C stood", "closed box D, on box C", "ground panel anchors, on the wheel box", "four foot panels of both flights, on the wheel box")      # in before the flight; everything else after it, the four pads at the curb too
+FIRST = ("spare wheel of the house and its carrier", "closed box B, lower, with 8 L of water", "strap gear, lower", "rest of the strap gear, where box C stood", "closed box D, on box C", "four foot panels of both flights, on the wheel box")      # in before the flight; everything else after it, the four pads at the curb too
 
 
 def boxes():

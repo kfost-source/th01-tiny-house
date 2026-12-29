@@ -40,7 +40,7 @@ def test_the_total_in_the_text_is_the_sum():
 
 def test_the_differences_in_the_text_are_the_sums():
     by_id = {r["id"]: r for r in ROWS}
-    for key, stated in {"E-03": 4.05, "K-01": 3.0, "C-07": 4.2, "W-02": 1.7, "C-05": -6.4, "C-04": -3.2, "W-12": -1.4, "E-07": -1.4}.items():
+    for key, stated in {"E-03": 4.05, "K-01": 3.0, "C-07": 4.2, "W-02": 1.7, "C-05": -6.4, "C-04": -3.2, "W-12": -1.4, "E-07": -0.6}.items():
         assert abs(diff(by_id[key]) - stated) < 0.05, key
     assert abs(diff(by_id["C-01"]) + diff(by_id["C-02"]) - 14.5) < 0.05
 

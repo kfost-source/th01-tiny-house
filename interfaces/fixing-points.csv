@@ -90,10 +90,10 @@ FP-27,"Drinking tank, three cross ties on the floor",Plumbing,floor,3055,385,0,3
 FP-27,"Drinking tank, three cross ties on the floor",Plumbing,floor,3055,640,0,3.5,shared 1 and 2,,,,set
 FP-29,"Long garden tanks, front rings",Plumbing,floor,1700,775,0,2.9,shared 1,,,,set
 FP-29,"Long garden tanks, front rings",Plumbing,floor,1900,775,0,2.9,shared 1,,,,set
-FP-30,Water treatment vessels,Plumbing,floor,3414,355,0,2.93,shared 2,,,,set
-FP-30,Water treatment vessels,Plumbing,floor,3414,680,0,2.93,shared 2,,,,set
-FP-31,"Water treatment vessels, back",Plumbing,sun,3310,0,370,2.93,wall 200,200x200,8,5.1,drawn
-FP-31,"Water treatment vessels, back",Plumbing,sun,3550,0,370,2.93,wall 200,200x200,8,5.1,drawn
+FP-30,Water treatment vessels,Plumbing,floor,,,,2.83,floor 160,160x160,8,5.3,open
+FP-30,Water treatment vessels,Plumbing,floor,,,,2.83,floor 160,160x160,8,5.3,open
+FP-31,"Water treatment vessels, back",Plumbing,sun,,,,,wall 200,200x200,8,5.1,open
+FP-31,"Water treatment vessels, back",Plumbing,sun,,,,,wall 200,200x200,8,5.1,open
 FP-32,Water heater under the stairs,Plumbing,floor,160,1750,0,0.7,floor,120x120,5,3.6,set
 FP-32,Water heater under the stairs,Plumbing,floor,160,2080,0,0.7,floor,120x120,5,3.6,set
 FP-32,Water heater under the stairs,Plumbing,floor,625,1750,0,0.7,floor,120x120,5,3.6,set

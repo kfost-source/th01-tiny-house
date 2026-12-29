@@ -47,11 +47,11 @@ weight:             # kg [low, likely, high]; x: middle from the front wall insi
   powered legs: {kg: [15, 35, 70], x: -100, usd: [2730, 3300, 4500], why: "sim/service/fast.yaml F1, the hand-cranked ones it replaces are not taken off; LEFT OUT of the target design"}
   drivers: {kg: [3, 4, 6], x: 2300, usd: [250, 400, 600], why: "fast.yaml F3, one driver with a slipping crank for legs and rear jacks"}
   buttons: {kg: [4, 7, 12], x: 2600, usd: [700, 1200, 2200], why: "three motor valves, latch, hub and tyre sensors, voltmeter; ASSUMED"}
-  table and stools stay: {kg: [9, 14, 17], x: 3000, usd: [0, 0, 0], why: "items.yaml, today in the truck"}
-out:                # leaves the house
-  rear steps and beam: {kg: 70.0, x: 3406}
-  stops of the folded steps: {kg: 7.6, x: 3609}
-  frame plates for the front steps: {kg: 5.7, x: 4210}
+  table and stools stay: {kg: [6, 10, 13], x: 3000, usd: [0, 0, 0], why: "items.yaml, today in the truck; one stool of 4 is aboard already"}
+out:                # leaves the house, items.yaml at revision 33
+  rear steps and beam: {kg: 54.9, x: 3406}
+  stops, straps and loops of steps and crates: {kg: 9.1, x: 4500}      # 14.7 less the glass door's stay 1.6 and one stool 4.0
+  frame plates for the front steps: {kg: 5.7, x: 1606}
 no_straps_nights: {file: sim/twin/night_gusts.csv, factor: "1.86", error: "3.5"}
 level:              # tanks at travel level all the time: city water feeds taps and garden, waste valves empty the tanks by themselves every night, the morning's water still has to go; what is left to do at leaving. The machine keeps its tub empty between batches
   acid: {run: [0, 0, 0]}

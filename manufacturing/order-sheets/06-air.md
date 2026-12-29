@@ -35,7 +35,6 @@ One fresh-air exchanger with moisture core, one duct heater, two soft silencers,
 | Place of intake and outlets on a real drawing | layout, climate |
 | Whether the core freezes below -7 °C; the maker's paper and our sum disagree | climate; frost test |
 | Hood: wider room or another model | layout, climate |
-| The 3 m: bed air intake and exchanger outlet are about 2.5 m apart in a straight line, about 3.0 over the roof. Which counts? | climate |
 | Duct size over the stairs: flat duct 220 x 55 mm, the hole drawn is too small | layout |
 | A hood of this strength wants a 7 in (178 mm) duct; the hole drawn is 120 x 120 mm | layout |
 | A hood that switches off with the refrigerant alarm | controls, fire |
@@ -54,7 +53,7 @@ One fresh-air exchanger with moisture core, one duct heater, two soft silencers,
 
 ## When it arrives, before anything is cut
 
-- Run the exchanger on the bench: flow both ways with a meter, watts, sound at 1 m.
+- Run the exchanger on the bench: flow both ways with a meter, watts, sound at 1 m. **Aim 45 L/s against 135 Pa outside the box, clean filters first, then half-loaded ones; 40 L/s is the least we accept** (CALCULATED need, `reports/gate-3/rear-wall-leak.md`, section 5).
 - All collar sizes and depths against the wall and shelf drawing.
 - Weigh it and write it in the weight list beside our figure.
 

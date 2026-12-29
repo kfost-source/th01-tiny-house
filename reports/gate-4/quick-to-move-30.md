@@ -38,8 +38,8 @@ Now and target: likely minutes of hands, leaving / arriving. Weight: change in t
 | Item | Now | Target | House, kg | Cost, $ | Rule that needs new wording, and who judges |
 | --- | --- | --- | --- | --- | --- |
 | **Front entry:** a bought step that folds up into the doorway, on insulating mounts | with the rear 95 / 90 | with the rear 3 / 4 | +34 | 1,000 | **OPEN** SAF-05, SAF-50: "step folded in, latch proven" in place of "step off". SAF-09: a metal step while the frame may be live: electrician. SAF-40: it stands on legs, so a sinking house rests on it: rule owner, fire engineer |
-| **Second way out, rear:** two glass-fibre treads on a folding frame at the guard bar, with grab rails, in place of the second 55 kg flight | | | +14; old flight, stops and front steps' frame plates -83 | 800 | **OPEN** SAF-40 asks for steps at both doors; whether two treads from 0.85 m are enough in the dark, with smoke, for a hurt person: fire engineer and trials |
-| **Loose things:** table and stools get a latched place; crates and the 120 kg stay packed in the truck or stay at home | 75 evening, 55 morning / 29 | 12 / 0 | +14, crates -30.5 | 0 | None. The price is living without them, or fetching them |
+| **Second way out, rear:** two glass-fibre treads on a folding frame at the guard bar, with grab rails, in place of the second 55 kg flight | | | +14; old flight, stops and front steps' frame plates -70 | 800 | **OPEN** SAF-40 asks for steps at both doors; whether two treads from 0.85 m are enough in the dark, with smoke, for a hurt person: fire engineer and trials |
+| **Loose things:** table and stools get a latched place; crates and the 120 kg stay packed in the truck or stay at home | 75 evening, 55 morning / 29 | 12 / 0 | +10, crates -30.5 | 0 | None. The price is living without them, or fetching them |
 | **Drinking and waste tanks** at travel level: city water feeds the taps, motor valves empty the waste tanks every night | 51 / 9 | strips read, 2 / 0 | +7 with sensors | 1,200 | None for the levels (SAF-05, 48): the morning's water still has to go, with rinse and tilt read, about 6 minutes. The valves' fault, water to the sewer unseen: water. The store for days without water is smaller: owner, SYS-003 |
 | **Garden** at 25 L all the time, refilled by a float, lids on for good, vines tied every week | 26 + 20 evening / 8 | 0 / 0 | in the line above | | None found. **Garden has to agree:** 25 L is about a day's water, so a stuck float shows within a day; feeding today stops two days before a move |
 | **Dosing machine:** legs and diagonal on all year, tub empty between batches | 35 evening | 5: acid out | 0 | 0 | SAF-15 stays: acid leaves the house on every move. Legs on all year: garden |
@@ -52,11 +52,11 @@ Now and target: likely minutes of hands, leaving / arriving. Weight: change in t
 | **Alarms** | 0 / 228 | 0 / 8 | 0 | not known | **OPEN** SAF-41, SAF-45, below |
 | Public scale | 30 | 0 | 0 | 0 | After the house's own scale is proven and with an unchanged load: rule owner |
 
-**Weight: likely 5,525, middle 5,620 kg, 50 under the limit** (62% really under it, 35% pass the departure check), hitch 1,166 kg, 21.1%. That is 17 kg better than the first round. Faster filling and self-testing alarms have no weight yet, so part of that is spoken for. **Parts together about $3,400** (1,950 to 6,100), ASSUMED, without design, tests, the place, faster filling and alarms.
+**Weight, shared numbers revision 33 with the axle hangers' 19 kg: likely 5,533, middle 5,625 kg, 45 under the limit** (61% really under it, 34% pass the departure check), hitch 1,162 kg, 21.0%. Today's design by the same count: 5,554 and 5,643. Faster filling and self-testing alarms have no weight yet. **Parts together about $3,400** (1,950 to 6,100), ASSUMED, without design, tests, the place, faster filling and alarms.
 
-**Powered legs with one button: left out.** They save about 2 minutes, weigh about 35 kg more and cost about $3,300. Only 10 kg would stay free. A cordless driver does most of it for 4 kg.
+**Powered legs with one button: left out.** They save about 2 minutes, weigh about 35 kg more and cost about $3,300. Only 5 kg would stay free. A cordless driver does most of it for 4 kg.
 
-**The front step is chosen by size only.** The [MORryde with four steps](https://www.etrailer.com/RV-and-Camper-Steps/MORryde/MR85RR.html) carries 500 lb, costs $690, folds 313 mm deep and weighs about 70 lb by a shop's answer (SOURCED). It wants a sill at 927 mm or higher; ours lies at 850, so a version with three steps is needed, still to be looked up. The free room in the front doorway is 325 by 720 in floor plan 5's blocks. **Today such a step is forbidden.** [Door steps](../gate-2/door-steps.md) lists why: metal from house to ground, a sinking house stands on it, a sliding house drags it. All three have to be answered first.
+**The front step is chosen by size only.** The [MORryde with four steps](https://www.etrailer.com/RV-and-Camper-Steps/MORryde/MR85RR.html) carries 500 lb, costs $690, folds 313 mm deep and weighs about 70 lb by a shop's answer (SOURCED). It wants a sill at 927 mm or higher; ours lies at 850, so the version with three steps is needed: listed for 864 to 914, 14 more than ours ([briefs](quick-to-move-briefs.md#interior)). The free room in the front doorway is 325 by 720 in floor plan 5's blocks. **Today such a step is forbidden.** [Door steps](../gate-2/door-steps.md) lists why: metal from house to ground, a sinking house stands on it, a sliding house drags it. All three have to be answered first.
 
 ## Alarms: what could be done by itself
 
@@ -87,7 +87,7 @@ Only living differently: no night in the house at the stop, tanks and night gear
 
 ## What comes next
 
-1. The owner's choice: design towards about an hour and a half, or stay with the first round.
+1. **The owner chose this design on 2026-12-29** ("Yes, design for about 1½ hours", picked from three). Who works out what: [quick-to-move-briefs.md](quick-to-move-briefs.md).
 2. First the two entries, because they save most and have the most open rules: electrical on the metal step, fire engineer on the second way out, then interior and CAD.
 3. Garden on 25 L all year, water on the nightly valves, electrical on filling, shell on the lighter house, controls on straps and the 30 minutes of wind.
 4. A timed trial with a mock-up of doorway, ladders and straps: it replaces our guesses for the longest steps.

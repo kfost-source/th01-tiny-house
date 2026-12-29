@@ -10,7 +10,7 @@
 - [ ] Try both bed windows, screens shut. <!-- SAF-40 -->
 - [ ] Trays under the outdoor units: press both resets, feel both get warm. Try the second mats of the dirty tanks.* <!-- climate, electrical, SAF-02 -->
 - [ ] The water heater's drain box (still to be built), also at every set-up: two cups of water, 7 fl oz (0.2 L) each. The first, into its door side, has to arrive outdoors; after the second, into the relief funnel, nothing arrives outdoors. Else the heater stays empty.* <!-- water, SAF-34 -->
-- [ ] Practise draining the water once, in daylight. **After it: bottled water only,** [page 15](15-water-after-a-move.md).† <!-- SAF-22, NO RULE, M-52 -->
+- [ ] Practise draining once, in daylight. **After it: bottled water only,** [page 15](15-water-after-a-move.md).† <!-- SAF-22, NO RULE, M-52 -->
 - [ ] Knob to Winter: a quarter of the lamps, less food.* <!-- controls -->
 
 **Heat comes only from the two climate units.** Without power the house has none.* <!-- climate, SAF-22 -->
@@ -19,6 +19,7 @@
 
 **On every frost day**
 
+- [ ] **Before anybody bends to the shore plug: ice off the sill above, with a broom, from the side.** Out of reach: wait.* <!-- electrical, climate -->
 - [ ] **37 °F (3 °C) or colder, measured or forecast before morning: nobody stays here.** The steps can ice over. That ends when the warm trays outdoors have passed a cold test; then the line is 23 °F (-5 °C), in strong wind 27 °F (-3 °C), by day too.* <!-- climate, electrical, SAF-22 -->
 - [ ] A climate unit stops at night, even one of the two: everybody up, dress, leave at once, card 4. **No working wake-up alarm: nobody sleeps here in frost.*** <!-- climate, M-36 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
@@ -33,8 +34,8 @@
 
 **Nobody at home for a while**
 
-- [ ] Look at the forecast for the whole time. **It may go under 5 °F (-15 °C): [drain the water](11-water.md) before you leave, also when plugged in.** One false smoke alarm stops the heat until somebody comes.* <!-- climate, SAF-22 -->
-- [ ] **Under -13 °F (-25 °C) the house gets cold,** even plugged in and without a fault. Expect to lose the plants.* <!-- climate -->
+- [ ] Read the forecast for the whole time. **It may go under 5 °F (-15 °C): [drain the water](11-water.md) before you leave, also when plugged in.** One false smoke alarm stops the heat until somebody comes.* <!-- climate, SAF-22 -->
+- [ ] **Under -13 °F (-25 °C) the house gets cold,** even plugged in, without a fault. Expect to lose the plants.* <!-- climate -->
 - [ ] A message on the phone protects nothing unless somebody can be there within three hours.* <!-- climate, controls -->
 
 **Leaving the house for the winter**

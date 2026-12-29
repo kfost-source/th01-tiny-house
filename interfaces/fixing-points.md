@@ -3,7 +3,7 @@
 
 2026-12-28. **FIRST LIST, on paper only. Plates are glued in while the panels are made, so nothing on this list can be added later.** Loads CALCULATED by hand sums or taken from the owners' pages; plates from the shell thread, CALCULATED, not reviewed, never pulled. Places from their owners or set here, **checked one by one against floor plan 5. What later decisions withdrew or moved is corrected; the full check against house draft 12 is still to come.**
 
-**86 things, 248 points, about 76 kg of plates. 7 things have no place at all, 11 ask more than their plate may carry, 23 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
+**86 things, 248 points, about 77 kg of plates. 9 things have no place at all, 12 ask more than their plate may carry, 22 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
 
 x runs from the inside of the front wall to the rear, y from the sun wall to the door wall, z up from the house floor, mm. Load: kN on one point, 1.5 counted in, one neighbour open. Allowed: shell's table with a factor of 2 inside, less near a hole, and less near another plate by how hard that one is pulled.
 
@@ -15,6 +15,7 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | FP-15 | Power bay, wall | 2.24 | wall | 1.43 |
 | FP-16 | Power bay, wall under the hatch | 2.24 | wall | 1.72 |
 | FP-18 | Control cabinet with home server | 2.83 | wall 160 | 1.65 |
+| FP-31 | Water treatment vessels, back | **does not hold with one open** | wall 200 | 5.10 |
 | FP-48 | Kitchen block, wall | 1.95 | wall | 1.33 |
 | FP-50 | Hob block and worktops, wall | 2.02 | wall | 1.36 |
 | FP-52 | Fridge | 1.41 | wall | 1.37 |
@@ -23,7 +24,7 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | FP-67 | Bed ladder sun side, four plates of two bolts | 2.40 | bed ladder | 1.90 |
 | FP-91 | Long garden tanks, wall side | 2.90 | wall, if it is one | 2.40 |
 
-**Three ways out, for the owners to choose:** a larger plate from shell's table; plates further apart; or, behind power bay, kitchen, hob, fridge and food drawers, **one continuous plate instead of single ones,** for which shell has no value yet. The floor under the garden has two long plates of 6 mm in Garden's drawing. **Plate 1 misses by 6 and 8% at two spots; at 8 mm, about 9 kg more, nothing misses if the middles of the bolt groups count. If the nearest bolts count, 8 mm fails too, at seven groups, the worst 10.2 kN.** Weakening by holes is not in the sum for these two plates. Loads along the floor are not in these numbers. **The ladders:** the bath holds only with the glass-fibre strip in the hole's edge; without it 0.8 kN is left of 1.55. The beds' lower bolts do not hold yet if the foot slides: **until they do, a bed ladder is not shown as a way out in that case.**
+**Three ways out, for the owners to choose:** a larger plate from shell's table; plates further apart; or, behind power bay, kitchen, hob, fridge and food drawers, **one continuous plate instead of single ones,** for which shell has no value yet. The floor under the garden has three long plates of 6 mm in Garden's drawing. **Plate 1 carries 6.55 of 7.3 kN at its hardest spot.** Weakening by holes is not in the sum for these two plates. Loads along the floor are not in these numbers. **The ladders:** the bath holds only with the glass-fibre strip in the hole's edge; without it 0.8 kN is left of 1.55. The beds' lower bolts do not hold yet if the foot slides: **until they do, a bed ladder is not shown as a way out in that case.**
 
 ## No place yet
 
@@ -31,6 +32,8 @@ x runs from the inside of the front wall to the rear, y from the sun wall to the
 | --- | --- | --- | --- | --- | --- |
 | FP-19 | Two boxes for alarm batteries and barriers | Electrical | 8 | 0.17 | must stand where battery gas does not come; weight ASSUMED for both |
 | FP-21 | Gas sensor and relay at each climate unit | Climate | 4 | 0.04 | not chosen, not weighed (05:33 UTC). **Each unit also needs a gas fan of 110 L/s that always runs (SAF-25); plan 5 has none and its weight is not in here**; kg ASSUMED |
+| FP-30 | Water treatment vessels | Plumbing | 2 | 2.83 | the old place at x 3,414 is the dosing machine's now. The vessels stand at x 4,390 to 4,653, y 5 to 220 (cad/route/plans/gooseneck-7400.yaml): points there still to be set by plumbing |
+| FP-31 | Water treatment vessels, back | Plumbing | 2 | **does not hold with one open** | the same: x 3,310 lies under the dosing machine's wall shoe (DEC-089) |
 | FP-55 | Extinguisher at the rear glass door | Layout | 2 | 0.18 | fire asks: side away from the gas pipes, z 800 and 1,050, reachable from the threshold, not over the hob, not behind the open door. Only 126 mm of wall lie there between door hole and kitchen block |
 | FP-71 | Spare fan with two dampers | Air | 2 | 0.32 | weight assumed, count is a guess; needs an intake of its own |
 | FP-82 | Alarm panel by the entrance door | Controls | 2 | 0.18 | not in the cabinet: a person going out has to see it (network thread, 06:08 UTC). Weight and count ASSUMED, already in the 35 kg of the cabinet |
@@ -57,7 +60,6 @@ Under 20 mm to a hole is listed: there a plate loses up to a fifth of its value,
 | Rail B over the garden, one plate with the rack's upper bolt | sun, 3,160/2,365 | plate ends 5 mm from the hole of the garden window |
 | Garden rack, lower rear bolt, with the vine gutter's last | sun, 3,117.5/690 | plate ends 10 mm from the hole of the garden window |
 | Long floor plate 3, x 4,032 to 4,302 | floor, 4,167/685 | plate ends 7 mm from the hole of the overflow, up |
-| Dosing machine, two wall shoes | sun, 3,260/360 | plate meets that of: Water treatment vessels, back |
 | Control cabinet with home server | sun, 1,297/2,125 and 1,297/2,350 | its own plates meet: one longer plate |
 
 ## Above the battery
@@ -101,8 +103,8 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-26 | Hood | Interior | door | 3,831, 4,021 | 2,146 | 1,610, 1,810 | 4 | 0.38 | wall, 1.74 | set | the cupboard over it is gone, so it needs a hold of its own; the upper points stand 150 mm over its box, so it needs two arms up |
 | FP-27 | Drinking tank, three cross ties on the floor | Plumbing | floor | 2,270, 2,725, 3,055 | 385, 640 | 0 | 6 | 3.50 | shared 1 and 2 | set | Garden's places (gate3/garden-safe-food 6a13fd25), Plumbing has to say yes and check that the tank may reach 225 mm past the last tie. Two bolts each, 60 mm apart along y, sized for 5 kN. All six share 2.6 kN lengthwise when braking |
 | FP-29 | Long garden tanks, front rings | Plumbing | floor | 1,700, 1,900 | 775 | 0 | 2 | 2.90 | shared 1 | set | one of two straps lost (gate3/garden-safe-food 6a13fd25), Plumbing has to say yes |
-| FP-30 | Water treatment vessels | Plumbing | floor | 3,414 | 355, 680 | 0 | 2 | 2.93 | shared 2 | set | Garden's places, Plumbing has to say yes |
-| FP-31 | Water treatment vessels, back | Plumbing | sun | 3,310, 3,550 | 0 | 370 | 2 | 2.93 | wall 200, 3.31 | drawn | the same; two plates of 200 x 200 instead of three points |
+| FP-30 | Water treatment vessels | Plumbing | floor | ? | ? | 0 | 2 | 2.83 | floor 160, 5.30 | open | the old place at x 3,414 is the dosing machine's now. The vessels stand at x 4,390 to 4,653, y 5 to 220 (cad/route/plans/gooseneck-7400.yaml): points there still to be set by plumbing |
+| FP-31 | Water treatment vessels, back | Plumbing | sun | ? | 0 | ? | 2 | **does not hold with one open** | wall 200, 5.10 | open | the same: x 3,310 lies under the dosing machine's wall shoe (DEC-089) |
 | FP-32 | Water heater under the stairs | Plumbing | floor | 160, 625 | 1,750, 2,080 | 0 | 4 | 0.70 | floor, 1.67 | set | 10.4 kg and its water, rounded up, ASSUMED. The plate at 160/1,750 is cut beside the heater's drain hole at 67/1,690 (DEC-083) |
 | FP-34 | Toilet | Plumbing | floor | 140, 460 | 1,070, 1,390 | 0 | 4 | 1.50 | floor, 3.27 | set | a person who sways, ASSUMED |
 | FP-35 | Grab bar in the shower | Interior | sun | 80, 360 | 0 | 950 | 2 | 1.67 | wall 160, 2.00 | set | 1,112 N with 1.5, level |

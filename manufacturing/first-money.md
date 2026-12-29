@@ -54,7 +54,7 @@ The house's $458,000 already holds most of 1, 2, 14 and 16 as engineers' hours, 
 
 ## Not now
 
-Dosing machine with plain water (PT-09): needs the machine, $18,450. Water board (PT-08), $400 to 1,200 plus parts: before tanks and heater are ordered. Battery's frost lock (PT-07), $1,500 to 4,500: after the battery is chosen. Ground panels, about $900: they stay unconnected. The smallest grow trial, $480: it does not show whether the food figures are right.
+Dosing machine with plain water (PT-09): needs the machine, $18,450. Water board (PT-08), $400 to 1,200 plus parts: before tanks and heater are ordered. Battery's frost lock (PT-07), $1,500 to 4,500: after the battery is chosen. The smallest grow trial, $480: it does not show whether the food figures are right.
 
 **In the hottest week of the summer, free of any order:** four cheap logging thermometers, about $80 together (ASSUMED), in no sum above. Three hang under any parked trailer with a closed floor, in the shade, 0.3 to 0.6 m above the ground; one 10 m away in the shade, 1.5 m up. A week day and night, a value every 10 minutes, once on asphalt, once on gravel. **At most 3 K warmer on average under the trailer: the floor battery needs no cooling loop** (13 to 16 kg saved). Over 8 K: it does. Between them the battery cooling study does its sums again.
 
