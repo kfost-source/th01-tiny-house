@@ -29,7 +29,7 @@ hand:                # frame: with beads, seals, glue and seal strip at the stud
   - ["Rear glass door, glass", 22.46, [SHL-DOR-2011, SHL-DOR-2012, SHL-DOR-2013]]
   - ["Rear glass door, frame", 14.65, [SHL-DOR-2001, SHL-DOR-2002, SHL-DOR-2003, SHL-DOR-2004, SHL-DOR-2005, SHL-DOR-2006]]
   - ["Front door, leaf and frame", 24.59, [SHL-DOR-21]]
-undrawn:             # their weight rides in the middle of the parts named
+undrawn:             # their weight rides in the middle of the parts named. Hinges, latches, bars, flaps and springs are drawn since draft 13 by hardware.yaml, which weighs them; here they stay for the study's sum
   - ["Hinges, latches, bar, flap, gas spring, bath window", 3.9, ASSUMED, [SHL-WIN-2103]]
   - ["The same with the red handle, two bed windows", 10.6, ASSUMED, [SHL-WIN-2203]]
   - ["Push bar, latches, hinges, rear door", 6.6, ASSUMED, [SHL-DOR-2003]]

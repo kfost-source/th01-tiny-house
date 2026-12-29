@@ -2,6 +2,8 @@
 
 > 2026-12-25, open points worked on 2026-12-26 (section below). Status: Concept, for layout and CAD. Sizes: `sim/door-steps/steps.yaml`. Sums: `sim/door-steps/steps.py`, results in `results.txt`. CALCULATED by hand and with a small beam model; sections ASSUMED. Building, load test and trials with people are still ahead. **Until they are passed the rear door stays outside the count of ways out.** mm unless stated.
 
+> **Replaced, 2026-12-29:** the outdoor units now begin at y 1,500 and stand in the way of these parts at the rear door (19 into the landing's rail, 35 into the stand). They stay out of use. [Two flights that turn over into the house](quick-steps.md) take their place, once drawn and tried.
+
 **Result: one flight, the same at both doors, hinged like a ship's boarding ladder.** Its treads stay level while the lower end moves up and down. So a sinking house presses it flatter, a rising house makes it steeper, and it carries two people on paper, with the lower end in the air too. **It costs weight: 42 kg more in the house, 51 more in the truck, the landing's handrails with it.** Separate readers' lists with the answers are at the end; **the handrail's mount now has its sizes and sums, and pull tests come before anybody leans on it.**
 
 ## Open points, worked on 2026-12-26

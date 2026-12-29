@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Hinges, latches, push bars, flaps, handles and gas springs of the escape windows and the two doors, mm. Read by models/hardware.py.
+# Own axes of an opening as in openings.yaml: x along the wall from the HINGE side of the hole, y from the wall's weather side into the room, z up from the hole's foot.
+# From sim/windows/windows.yaml, clash.md, draw.py and reports/gate-2/windows-and-doors.md: places of pin, latches, strikers, bars, spring, rod and loop. "Chosen" is in none of them. DESIGN STAGE: strength, push and seals are still to be tried on a sample.
+plan: gooseneck-7400
+blocks: {}
+parts_of: {}
+hinge: {pin: [8, 2], pin_d: 8, knuckle: 12, high: 60, middle: [19, 41], arm: [22, 26]}      # pin: windows page; the rest chosen. Three to an opening
+latch: {wide: 40, high: 40, free: 12, deep: 30, base: 5, strip_edge: 44, body: 12}      # strip_edge: inner edge of the seal strip from the hole's edge; base chosen; body: 8 clear of the striker, because the open leaf carries it 5 sideways before it is past
+striker: {past: 32, t: 16, to: 18, y: 106}      # reaches 32 past the strip to the claw, 16 thick, stands on the strip; to: outer end from the hole's edge, chosen
+bar: {deep: 45, high: 60, t: 12, stroke: 30, carrier: [8, 40], arm: {pivot: 112, across: 36, wide: 10, t: 5, pin: 6, from: [60, 20]}}      # push bar's face stands 45 into the room and goes 30 toward the leaf (covers.yaml; 20 of them free the latches, windows.yaml). It swings parallel on two flat arms whose pivots sit on a carrier ABOVE its way, and shifts up to 9 toward the hinge. t, carrier and arms chosen; from: pivots from the bar's ends
+flap: {gap: 8, t: 3, lip: 6, end: [12, 6], pin: 4, knuckle: 7}      # red, over the push bar, hinged at its upper front edge on a holder of its own, whose two ends stop it: shut it keeps a bump off the bar, lifted it folds up flat; chosen for bath and doors. end: room between bar and holder at the hinge side and at the latch side
+pull: {d: 16, out: 38, long: 160, edge: 62}      # D handle inside, to pull the leaf shut; chosen
+spring: {x: [150, 565], y: 130, below: 52, d: 20}      # gas spring at the head, sim/covers/covers.yaml
+guard: {x: [56, 894], z: [200, 310, 495, 625], high: 40, light: 20, strong: 25, wall: [3, 4]}      # four bars on the leaf of a bed window, sim/windows/bed_guard.py; z over the hole's foot (1,390)
+ribs: {x: [478, 650, 822], t: 4, y: [125, 179], z: [290, 515], window: [90, 148, 364, 436]}      # window: opening round the push bar and its way; chosen
+bed_flap: {x: [481, 819], y: [158, 183], z: [365, 435], t: 4}
+bed_bar: {x: [487, 813], z: [370, 430], carrier: [435.2, 474.8]}      # carrier between the bar's arms and the strong bar over them, chosen
+release: {rod: 8, x: 104, y: 90, z: [100, 670], loop: {y: 148, wide: 78, z: [80, 160]}}      # red loop and its rod behind the bars; x from the latch side's edge
+slide: 12            # the latches of the bed windows stand this much deeper on their slides
+outside: {grip: {d: 18, out: 39.5, z: [900, 1100]}, x: 53, lever: [14, 5, 160], stem: 10, key: {d: 22, z: 850}}
+# Outside handle of both doors: PROVISIONAL, chosen here. It sits on the leaf's upright at the latch side, the one strip of the leaf that no sun screen covers, 0.9 to 1.1 m over the floor. A lever behind the grip draws the same cables as the push bar; a key locks that lever alone. The push bar inside always opens. Its axis stands 39.5 before the leaf's face, 30 for the fingers: at the front door it ends 8.5 past the wall, half a millimetre inside the road width
+sets:                # latches: lower edge of each; bar: middle of push bar. The hinge stands at the front end of a side wall's hole, so that road wind presses it shut, and at the sun side of the rear door, away from the outdoor units
+  bath window: {asm: WIN, first: 2400, latches: [100, 560, 1010], hinges: [100, 560, 1000], bar: [330, 560, 650], pull: 800, spring: true, kg: 3.9}
+  bed window sun side: {asm: WIN, first: 2420, latches: [100, 380, 650], hinges: [100, 380, 640], bed: true, spring: true, kg: 5.3}
+  bed window door side: {asm: WIN, first: 2440, latches: [100, 380, 650], hinges: [100, 380, 640], bed: true, spring: true, kg: 5.3}
+  rear glass door: {asm: DOR, first: 2200, latches: [110, 945, 1780], hinges: [110, 935, 1760], bar: [100, 660, 1040], pull: 1160, out: 30, kg: 6.6}
+  front door: {asm: DOR, first: 2220, latches: [130, 1005, 1900], hinges: [130, 995, 1880], bar: [100, 806, 1100], pull: 1220, out: 40, kg: 8.1}
+undrawn:
+  - ["Cables from bar and pulls to the latches, contacts, screws, hollow seals, caps of plastic over hinges and spring, cover of the red loop, stay that holds a door open", "still to be drawn"]

@@ -28,7 +28,7 @@ landing:                                                              # handrail
   socket: {side: 50, wall: 4, z: [640, 800], how: "upright square tube, inner hollow 42, plastic shims, butt-welded all round on the beam's end; pin of 8 with a clip through its lower end"}
   sleeve: {side: 50, wall: 4, long: 90, z: [649, 699], how: "welded through the inner end of each holder's arm, middle at v 280 and u -116"}
   arm_end: {u: [-170, -90], z: [600, 710], note: "the arm of 12 is 110 high there instead of 72"}
-  clear: {gas_pipe_top: 559, third_bar_under: 740, leg_u: -90, floor_u: -203, unit_v: 480}      # what stands around it in house draft 12, at home
+  clear: {gas_pipe_top: 559, third_bar_under: 740, leg_u: -90, floor_u: -203, unit_v: 420}      # what stands around it in house draft 12, at home
   folded: "post with rail 1,010 x 90 x 45, beam with socket 770 or 880 x 160 x 50; both doors' sets ride in the truck beside the front arms, tied"
   stops: "steel blocks 30 x 20 x 8 welded on the guard bar, one on each side of each rear holder with 1 of play, take a push along the wall; the hand screw only stops rattling"
   other_side: "the open leaf stands at 90 degrees on a stay and closes the hinge side; its stay: DEC-092, a bar 448 long that catches by itself at 90 degrees, a short one at 150"

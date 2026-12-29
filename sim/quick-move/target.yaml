@@ -58,7 +58,7 @@ faster:             # what else could go, each still a question
   own power, no post: {power: {min: [6, 8, 13]}}
   own power, leaving: {out: {min: [3, 4, 7]}}
   powered legs: {hitch: {min: [13, 20, 34]}, unhitch: {min: [6, 9, 17]}}      # F1 of fast.yaml saves 2.5 of 6 for one
-weight:             # kg [low, likely, high]; x: middle from the front wall inside, mm. Beside the lines of quick.yaml
+weight:             # All of it but the last three lines is booked in sim/weight/chosen/items.yaml since revision 34 and stands here for its price. kg [low, likely, high]; x: middle from the front wall inside, mm. Beside the lines of quick.yaml
   front flight: {kg: [38, 43.7, 53], x: 1493, usd: [1300, 2200, 4200], why: "form E, glass fibre, turns over the sill onto the floor inside (gate2/plan-5-places 60191639); on the road its middle lies near x 1,550; range ASSUMED; price ASSUMED: about 6 kg of 22 mm laminate, grating, beams, two gas springs, catches, a shop's work left out"}
   rear flight: {kg: [37, 43.0, 52], x: 4100, usd: [1300, 2200, 4200], why: "the same, lies at x 3,418 to 4,660"}
   powered legs: {kg: [15, 35, 70], x: -100, usd: [2730, 3300, 4500], why: "sim/service/fast.yaml F1, the hand-cranked ones it replaces are not taken off; LEFT OUT of the target design"}
@@ -67,12 +67,8 @@ weight:             # kg [low, likely, high]; x: middle from the front wall insi
   fire floor: {kg: [4, 5.0, 7], x: 3090, usd: [0, 0, 0], why: "the battery's, more of it at the hangers' knees, known for the next count (reports/STATUS.md, solar on the roof only); its price belongs to the battery"}
   wiring: {kg: [2, 3.0, 4.5], x: 1500, usd: [700, 1450, 2500], why: "grounding monitor interrupter 1.5, faster filling 0.7, latch switches 0.8 (gate4/quick-to-move-wiring 422603c1); price of the switches at $100 each, ASSUMED"}
   buttons: {kg: [4, 7, 12], x: 2600, usd: [700, 1200, 2200], why: "three motor valves, latch, hub and tyre sensors, voltmeter; ASSUMED"}
-  table and stools stay: {kg: [8, 11.9, 15], x: 2865, usd: [80, 150, 300], why: "10 for the table and flat stools beyond the one booked, less 3.1 by two flat stools, tray 5 (interior)"}
-out:                # leaves the house, items.yaml on gate3/solar-on-roof 10fda76a
-  rear steps and beam: {kg: 54.9, x: 3406}
-  stops, straps and loops of steps and crates: {kg: 9.1, x: 4500}      # 14.7 less the glass door's stay 1.6 and one stool 4.0
-  sleeves and stronger plates for the front steps: {kg: 23.1, x: 1495}
-small_at_the_place: [2, 3.3, 5]      # quick.yaml's small parts, 10, without the leg pads, 6.7: they lie at the place with the straps
+  garden line: {kg: [1, 1.4, 2.5], x: 1610, usd: [0, 0, 0], why: "three valves, pipes, sensors (garden, ASSUMED); the line outdoors itself has no weight, price or minutes yet: plumbing"}
+  crates and chairs: {kg: [30.5, 30.5, 30.5], x: 4242, usd: [0, 0, 0], why: "ride in the truck; here only to show what it costs to take them aboard again"}
 no_straps_nights: {file: sim/twin/night_gusts.csv, factor: "1.86", error: "3.5"}
 level:              # tanks at travel level all the time: city water feeds taps and garden, waste valves empty the tanks by themselves every night, the morning's water still has to go; what is left to do at leaving. The machine keeps its tub empty between batches
   acid: {run: [0, 0, 0]}

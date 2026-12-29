@@ -844,3 +844,33 @@ def test_outside_start_only_for_the_road():
     assert not W.HALVES & {f"node:{n}" for n in again(True).nodes}
     h = again(False); assert W.HALVES <= {f"node:{n}" for n in h.nodes} and "GARDENPUMPS" in h.run and not h.run & (W.UNITS | W.HEAT | W.LAMPS | W.AIR | {"DOSING", "WATERPUMP"})
     h = W.House().start().set(PARK=False).set(OUTS=True, TW=True).set(RED=False).set(RED=True); assert "BUSA" not in h.nodes and "BUSB" not in h.nodes      # held down: nothing
+
+
+# the wires the control program asked for, reports/gate-3/wiring-program-wires.md
+WATER = {"XV101", "WATERPUMP", "XV104"}
+def main_valve(h, **k): return (h := h.set(**k)).set(XVO="XV101" in h.run)      # the end switch follows the valve
+
+
+def test_program_and_panel_shut_the_main_valve_and_a_dead_panel_does_not():
+    h = W.running(); assert WATER | {"XV102"} <= h.run
+    for k in (dict(MAINV=False), dict(PNLW=True)):
+        g = main_valve(h.copy(), **k); assert not WATER & g.run and "IN_FEED_OK" in g.run, k
+        assert WATER <= main_valve(g, **{n: not v for n, v in k.items()}).run      # comes back without a reset
+
+
+def test_water_by_hand_goes_past_program_and_panel_only():
+    dead = main_valve(W.running(), MAINV=False, PNLW=True); h = main_valve(dead.copy(), HANDW=True); assert WATER | {"XV102", "IN_WATER_BY_HAND"} <= h.run and "IN_WATER_BY_HAND" not in dead.run
+    for k in (dict(FLOOR=False), dict(GREY=False), dict(FROST=False), dict(TAPS=False), dict(PARK=False)): assert not {"XV101", "WATERPUMP"} & main_valve(h.copy(), **k).run, k
+    assert not {"XV102", "WATERPUMP"} & h.copy().set(UVOK=False).run      # a dark lamp holds, too
+
+
+def test_garden_rests_without_costing_a_reset():
+    h = W.running(); assert "XV104" in h.run; g = h.copy().set(ZGR=False); assert "XV104" not in g.run and {"XV101", "WATERPUMP", "IN_FEED_OK"} <= g.run and "XV104" in g.set(ZGR=True).run and "XV104" not in W.running().set(MAINV=False, ZGR=False, HANDW=True).run      # a dead program: water by hand fills no garden tank that may be split
+
+
+def test_the_program_sees_the_water_lock_and_the_rinse():
+    h = W.running(); assert {"IN_CHAIN_1", "IN_CHAIN_2", "IN_FEED_RUNS", "IN_GARDEN_DRAIN_SHUT", "IN_FEED_24", "IN_FRONT_COOL"} <= h.run and not {"IN_RINSING", "IN_RINSE_HALF", "IN_DRAINED_WTR", "IN_DRAINED_CLM"} & h.run
+    g = h.copy().set(FLOOR=False); assert not {"IN_CHAIN_1", "IN_CHAIN_2"} & g.run and not {"IN_CHAIN_1", "IN_CHAIN_2"} & g.set(FLOOR=True).run and {"IN_CHAIN_1", "IN_CHAIN_2"} <= g.set(LEAKR=True).set(LEAKR=False).run
+    r = h.copy().set(RINT=True, RB1=True); assert "IN_RINSING" in r.run and "IN_RINSE_HALF" not in r.run; r = r.set(RB1=False, T40=True, DVO=True, RINA=True); assert {"IN_RINSE_HALF", "IN_PROBES_COOL", "IN_BYPASS_SHUT"} <= r.run
+    assert {"IN_DRAINED_WTR", "IN_DRAINED_CLM"} <= h.copy().set(KNOPEN=True).run and not {"IN_FEED_RUNS", "GARDENFEED"} & h.copy().set(HV6=False).run and not {"IN_FEED_RUNS", "GARDENFEED"} & h.copy().set(DELIV=False).run and "IN_MAIN_OPEN_1" in h.run and "IN_MAIN_OPEN_1" not in h.copy().set(XVO=False).run
+    signals = [l for l in W.LINES if 931 <= int(l["key"][:3]) <= 947]; assert len(signals) == 17 and all(t.startswith("=IN_") for l in signals for t in l["to"]) and {f for l in signals for f in l["from"]} <= {"SIG", "SIR", "SIU"}      # none of them feeds anything

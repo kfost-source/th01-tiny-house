@@ -16,7 +16,8 @@ def cupboard(g, b):
     G = q["gap"]; w = W - 2 * G; lo = z0 + 12; r = q["roller"]; h = z1 - lo - G; shut = box(w, r["slat"], h)
     for i in range(1, int(h // r["pitch"]) + 1): shut -= box(w + 2, 1.5, 3, (-1, -1, i * r["pitch"]))
     g.add("STR-4105", "Rolling front of the entrance cupboard, runs up over the top shelf; no swinging leaf beside the main switch", shut - box(120, 4, 16, ((w - 120) / 2, -1, 30)), [Location((x1 - G, y1, lo), BACK)], "FIN-QO-PALE", kg=round(w * h * 1e-6 * r["kg_m2"], 1), label="ASSUMED")
-    g.add("STR-4106", "Roller for the front, wound size only a guess", rod(r["d"] / 2, w - 2 * t, axis="x"), [(x0 + G + t, y1 - d - r["d"] / 2 - 3, z1 - t - r["d"] / 2 - 3)], "FIN-QO-ZINC", kg=1, label="ASSUMED", points={"middle": (0, 0, 0)})
+    k = .05; g.add("STR-4107", "Guide beside the rolling front, plastic", box(G - 2 * k, r["slat"], h), [(x0 + k, y1 - r["slat"], lo), (x1 - G + k, y1 - r["slat"], lo)], "FIN-QO-LID", "polyethylene")
+    g.add("STR-4106", "Roller for the front, wound size only a guess", rod(r["d"] / 2, w - 2 * t, axis="x") + rod(6, w - 2 * t + 2 * G - .1, (.05 - G, 0, 0), "x"), [(x0 + G + t, y1 - d - r["d"] / 2 - 3, z1 - t - r["d"] / 2 - 3)], "FIN-QO-ZINC", kg=1, label="ASSUMED", points={"middle": (0, 0, 0)})
 
 
 def cabinet(g, b):
@@ -119,7 +120,7 @@ def garden_fan(g):
     q = D["garden_fan"]; t = q["sheet"]; X0, X1, Y0, Y1, Z0, Z1 = q["box"]; k = D["tray"]["fan"]; s, h = k["side"], k["high"]; zm = q["fans"]["z"]; fy = Y0 + .1; o = lambda v: Pos(-X0, -Y0, -Z0) * v; gx, gz = q["grille"]["x"], q["grille"]["z"]; p0 = q["wall_x"]; put = lambda n, name, v, finish, **m: g.add(f"HPM-{n}", name, v, [(0, 0, 0)], finish, **m)
     cube = lambda x0, x1, y0, y1, z0, z1: box(x1 - x0, y1 - y0, z1 - z0, (x0, y0, z0)); ax, l = q["axle"], q["leaf"]; a = ax["d"] / 2; gl = q["gland"]
     case = cube(X0, X1, Y0, Y1, Z0, Z1) - cube(X0 + t, p0, Y0 - 1, Y1 - t, Z0 + t, Z1 - t) - cube(p0 + t, X1 - t, Y0 - 1, Y1 - t, Z0 + t, Z1 - t) - cube(gx[0] - .2, gx[1] + .2, Y1 - t - 1, Y1 + 1, gz[0] - .2, gz[1] + .2) - [rod(a + .3, 9, (p0 - 4, ax["y"], z), "x") for z in ax["z"]] - rod(gl["d"] / 2 + .1, 9, (p0 - 4, gl["y"], gl["z"]), "x")
-    g.add("HPM-2017", "Box of the garden fan on the garden's front, provisional", o(case), [(X0, Y0, Z0)], "FIN-QO-FIREPALE", kg=q["kg"]["box"], label="CALCULATED")
+    g.add("HPM-2117", "Box of the garden fan on the garden's front, provisional", o(case), [(X0, Y0, Z0)], "FIN-QO-FIREPALE", kg=q["kg"]["box"], label="CALCULATED")
     op = q["seal"]["sheet"]; f = cube(X0, X1, Y0 - .45, Y0 - .05, Z0, Z1) - cube(op[0], op[1], Y0 - 1, Y0, op[2], op[3]); g.add("HPM-4073", "Foam strip between the garden fan's box and its sheet, all round", f, [(0, 0, 0)], "FIN-QO-SEAL", kg=.01, label="ASSUMED")
     frame = rounded(s, s, h, 8).moved(Location((-s / 2, -s / 2, 0))) - rod(k["hole"] / 2, h + 2, (0, 0, -1)); arm = box(k["hole"] + 4, 8, 3, (-k["hole"] / 2 - 2, -4, h - 3)); frame += arm + Rot(0, 0, 90) * arm + rod(20, 3, (0, 0, h - 3)); wheel = rod(19, h - 6)
     for i in range(7): wheel += Rot(0, 0, 360 / 7 * i) * Pos(16, 0, (h - 6) / 2) * Rot(35, 0, 0) * box(k["hole"] / 2 - 19, 18, 1.6, (0, -9, -.8))

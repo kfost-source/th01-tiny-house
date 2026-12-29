@@ -56,7 +56,7 @@ In weather over 3 °C the lowest charge is 54% on a good post and 44% on a weak 
 - **On the coldest days the energy itself is just used up:** 69 kWh in Minneapolis, where 24 A give 69. Nobody is aboard then under today's 3 °C rule.
 - **Against the food page:** its worst months take 26 to 29 kWh a day; here 37 to 49. This count leaves out the sun and the warmth of the garden's machines and adds the tool, so it lies on the careful side.
 - **Single minutes:** a hob at 1.8 kW or a starting unit draws more than its hour's mean. `size.py` checks those: at most 2,394 W running and 3,294 W starting on inverter B in frost. **Its cold rating is 2,400 W, so 6 W are to spare,** and there the frost heater, garden unit, trays and hood run together.
-- **Unproven:** the inverters' support from the battery with a real post, the setting of 12 A each, real habits.
+- **Unproven:** the inverters' support from the battery with a real post, the setting of 12 A each (since 2026-12-29 14 and 10, [newer page](wiring-program-wires.md)), real habits.
 
 ## 2. Hatch on the low power box
 

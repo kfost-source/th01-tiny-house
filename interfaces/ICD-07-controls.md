@@ -94,6 +94,7 @@ From climate's review and SAF-25. Both climate units hang on the rear wall, none
 **Still to be settled, for climate, electrical and the technician:**
 
 - **The two units' own fans in a leak:** each stops with its compressor's power (DEC-088, SAF-25): it would blow the gas past the tray, 58 to 96% of the burnable limit in its stream against 33 to 41 with the gas fans alone. The slow step, 96%, is forbidden until a gas test.
+- **OPEN, before any unit is bought:** its maker says what the unit's own gas sensor makes its indoor fan do at a leak, and on which step. One manual for R-454B starts that fan (SOURCED), our rule stops it. If it starts, the gas test PT-47 is run with that fan on as well and has to pass. Nobody defeats a maker's safety function ([rear-wall-leak.md](../reports/gate-3/rear-wall-leak.md), section 8).
 - **Sensors:** SAF-25 asks for one at the drip tray of each unit and one 50 to 100 mm above the garden's floor under the trays. None is chosen.
 - **Still outside every list:** wall sockets, laptops and other things people plug in.
 - **In frost** everything that heats is off. People need the warm vehicle of SAF-43, and the water parts must drain by themselves (SAF-22).

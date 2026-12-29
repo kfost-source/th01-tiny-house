@@ -104,10 +104,10 @@ line("target design, rules reworded", steps("arrive")); line("and quick filling 
 r = T["rules"]; line("target design, every eye pulled, as today's rule asks", steps("arrive"), r["pull"]["extra_run"]); al = r["alarms"]["devices"] * r["alarms"]["each"] - 8; line("and today's rule: every alarm tested with its own listening time", steps("arrive"), r["pull"]["extra_run"] + al)
 base = three(steps("arrive", quick))[1]; o.append("  in THE LOWEST: what each step is worth, likely minutes if it fell away: " + ", ".join(f"{i} {base - three(steps('arrive', quick, (i,)))[1]:.0f}" for i in steps("arrive")))
 
-w = T["weight"]; Z = T["out"]; K.Q_x.update({n: v["x"] for n, v in {**w, **Z}.items()}); put = [(n, v["kg"]) for n, v in w.items()]; gone = [(n, [-v["kg"]] * 3) for n, v in Z.items()]; start = K.crates + [("small", T["small_at_the_place"])]
-o += ["WEIGHT, kg", f"  {'':46}{'likely':>8}{'middle':>8}{'to 5,670':>9}{'under it':>9}{'may leave':>10}{'hitch':>7}{'share':>7}"]
-plegs = [q for q in put if q[0] == "powered legs"]; rest = [q for q in put if q[0] != "powered legs"]
-for n, extra in {"today, as booked": [], "today with the battery's fire floor": [("fire floor", w["fire floor"]["kg"])], "today's rear flight out, nothing in its place": start + gone, "TARGET DESIGN, legs by cordless driver": start + gone + rest, "the same with powered legs": start + gone + rest + plegs}.items():
+w = T["weight"]; K.Q_x.update({n: v["x"] for n, v in w.items()})
+o += ["WEIGHT, kg; base: the shared list, revision 34, which holds every part of this design but the garden's line", f"  {'':46}{'likely':>8}{'middle':>8}{'to 5,670':>9}{'under it':>9}{'may leave':>10}{'hitch':>7}{'share':>7}"]
+part = lambda *k: [(n, w[n]["kg"]) for n in k]; garden = part("garden line")
+for n, extra in {"THIS DESIGN, as booked": [], "with the garden's valves and pipes": garden, "and the crates' things and chairs aboard again": garden + part("crates and chairs"), "or with powered legs": garden + part("powered legs")}.items():
     j = K.middle(K.panels, extra); l = K.like(K.panels, extra); s, h, _ = K.hitch(K.panels, extra, l); o.append(f"  {n:46}{l:8.0f}{j['middle']:8.0f}{5670 - j['middle']:9.0f}{j['under']:9.0%}{j['passes']:10.0%}{h:7.0f}{s:7.1%}")
 o.append("COST, $, likely (low to high): " + "; ".join(f"{n} {v['usd'][1]:,} ({v['usd'][0]:,} to {v['usd'][2]:,})" for n, v in w.items() if v["usd"][1] and n != "powered legs") + "; together {:,} ({:,} to {:,})".format(*[sum(v["usd"][k] for n, v in w.items() if n != "powered legs") for k in (1, 0, 2)]))
 o.append("NIGHTS A YEAR WITHOUT STRAPS: forecast gust up to 3 m/s, or 6 on ground dry until morning; airport wind, gust 1.86 times the mean, forecast error 3.5 (twin study's file, unreviewed); in brackets those on which the wind alarm at a real 8 then sends people out")

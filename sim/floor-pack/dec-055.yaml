@@ -15,9 +15,9 @@ boxes:
   cross_tube_rear: {x: [3652, 3732], y: [367, 1779], z: [558, 638], wall: 4, material: steel 700}      # is the frame's cross-member too
   side_beam_sun: {x: [2664, 3652], y: [573, 613], z: [558, 638], wall: 4, material: steel 700}
   side_beam_door: {x: [2664, 3652], y: [1533, 1573], z: [558, 638], wall: 4, material: steel 700}
-  fire_floor: {x: [2584, 3732], y: [390, 1756], z: [648.5, 689.5]}
-  fire_floor_edge_sun: {x: [2584, 3732], y: [352, 390], z: [648.5, 689.5]}      # loose strips of the same board, cut round hangers, angles and bolt heads, put in last
-  fire_floor_edge_door: {x: [2584, 3732], y: [1756, 1794], z: [648.5, 689.5]}
+  fire_floor: {x: [2584, 3732], y: [480, 1666], z: [648.5, 689.5]}      # 1,186 wide since 2026-12-29 (was y 390 to 1756): no notch in it, room for the hangers' bolts beside it. Its lower board ends 20 further in, see fire_floor_joint
+  fire_floor_edge_sun: {x: [2584, 3732], y: [352, 480], z: [648.5, 689.5]}      # loose strips of the same board, cut round hangers, angles and bolt heads, put in last
+  fire_floor_edge_door: {x: [2584, 3732], y: [1666, 1794], z: [648.5, 689.5]}
   crossbar_rear: {x: [3427, 3495], y: [613, 1533], z: [596, 646], wall: 5, material: steel 700}
   front_leg_1: {x: [2721, 2796], y: [634.5, 709.5], z: [354.5, 638], wall: 4, material: steel 355}
   front_block_1: {x: [2799, 2834], y: [634.5, 709.5], z: [474, 544], on: cradle}
@@ -76,8 +76,8 @@ boxes:
 gas_outlets: {x: 3421, y: [829, 1317], z: 528, pipe_outside: 82, pipe_middle_x_z: [[3421, 528], [3570, 500], [3775, 431], [4450, 427]], under_sun_rail: {y: 352, middle_z: 344, top_z: 385, underside_z: 303, lowest_from_y: 480, jacket: none there}, turns_to_sun_at_x: [4480, 4600], riser_x: [4843, 4925], jacket_top_under_tank_z: 497, turn_to_sun_side_behind_x: 4435, direction: rear}      # z by the maker's drawing
 joints: {crossbar_to_side_beam: 8 mm end plate welded all round with 4 mm throat, front_leg_to_cross_tube: two side gussets over the tube's full height z 558 to 638 and 4 mm straps lapped over its top and bottom face, all welded, side_beam_to_front_tube: welded all round with 4 mm throat plus the corner plates, side_beam_to_rear_tube: 4 x M10 through with sleeves, hangers: 8 threaded sleeves 28 high M10; each is the nut that holds the cradle plate and takes the guard's bolt from below, tube_end_to_angles: 2 x M12 through with sleeves, angles_to_rail_web: 4 x M16 at each tube end. At x 2556 2692 3624 the hanger's own; its sum is in the frame study, class: 8.8}      # ASSUMED numbers, summed in joints.py
 rear_guard_bar: {openings: none, x: [4935, 5007], z: [560, 660], before: {x: [4818, 4890]}, pipes_rise_between_bar_and_wall: {x: [4843, 4925]}, status: agreed with the trailer study 2026-12-25}      # 25 jacket on the wall's side, 10 air to the bar
-axle_tubes: {x: [[2568, 2670], [3468, 3570]], z: [230, 382]}      # frame-v1 ca3e7963, 5056 and 5956 behind the pin; the house's lowest points
-axles_may_move: 20      # mm either way with the batteries in place
+axle_tubes: {x: [[2568, 2670], [3468, 3570]], z: [230, 382]}      # frame-v1, 5056 and 5956 behind the pin. The hangers' lower edges at z 195 are the house's lowest points
+axles_may_move: {forward: 20, back: 15}      # mm, forward is toward the truck, with the batteries in place. 15 since the knees (DEC-074): 3 to the front rail angles then
 jack_place: middle of the guard only, painted
 cradle: {web_under_block_wide: 30, web_middle_y: outer side clear of the M8 foot bolt, halves_joined_by: cradle_cross pieces welded to the plates}
 gas_pipes_as_drawn: {length_m: [1.92, 2.31], bends_deg_each: [6, 16, 90, 90]}      # by CAD from 214dd61, before the way under the rail; facts for the gas study, not reviewed
@@ -95,14 +95,35 @@ pipe_low_point_guard:      # asked by the road thread (3a730780); places and hol
   sheet: {x: [4420, 4660], y: [342, 500], z: [290, 292], slotted: true}
   lips: {thick: 2, slope_deg: 30, front_x: [4385, 4420], rear_x: [4660, 4695], y: [330, 500]}
 rail_angles:      # at each tube end two, 8 thick; places for the sun side, the door side mirrored at y 1073
-  web_leg: {x: [[2533, 2583], [2665, 2715], [3601, 3651], [3733, 3783]], y: [367, 375], z: [578, 690]}      # on 3 mm of shims against the hanger; stays inside the board's loose edge strip
+  web_leg: {x: [[2533, 2583], [2665, 2715], [3601, 3651], [3733, 3783]], y: [367, 375], z: [578, 690]}      # on 5 mm of shims against the hanger; stays inside the board's loose edge strip
   tube_leg: {x: [[2575, 2583], [2665, 2673], [3643, 3651], [3733, 3741]], y: [367, 467], z: [550, 646]}      # ends under the fire floor; 1 mm of shim each side of the tube
   shoe: {x: [[2575, 2673], [3643, 3741]], y: [367, 467], z: [550, 558]}      # under the tube, welded between the two tube legs, ends with them, clear of the tank at x 3775
   rib: {size: 40 x 40 triangle in the corner of each angle away from the tube, thick: 8, z: [627, 635]}      # between the two bolt rows
   bolt_x: [2556, 2692, 3624, 3760]
   bolt_z: [600, 662]
   tube_bolts: {size: M12, y: [404, 444], z: 598}      # mirrored on the door side
-  shims_each_end: 3
-  packer_beyond_hanger: {thick: 12, x: [3750, 3783]}
-axle_hangers: {inner_faces_y: [364, 1782], x: [[2394, 2844], [3294, 3744]], z: [366, 684], plate: 12, columns_x: [[2419, 2488, 2556, 2692, 2819], [3319, 3419, 3519, 3624, 3760]], bolt_heads: low heads inside, nuts outside, trim: rear plate must end at x 3748 if the axles go back more than 4}      # frame-v1 ca3e7963 with the coordinator's word of 07:36 on 12 mm and the column at 6140 left out, behind the pin 4831 to 5281 and 5731 to 6181
+  shims_each_end: 5      # hanger plates of 10 since DEC-074; 3 with plates of 12
+  packer_beyond_hanger: {thick: 10, x: [3750, 3783]}
+axle_hangers: {inner_faces_y: [362, 1784], x: [[2394, 2844], [3294, 3744]], z: [195, 684], plate: 10, tube_middles_x: [2619, 3519], columns_x: [[2419, 2494, 2556, 2692, 2819], [3319, 3419, 3519, 3624, 3760]], bolt_heads: low heads inside, nuts outside, trim: rear plate must end at x 3748 if the axles go back more than 4}      # DEC-074, sim/gooseneck/axle_hanger.yaml wins for their outline, which narrows below z 540; welded round the axle tube, so they come and go with it
 weight_kg: {complete: 528, one_cradle: 14.7, middle_x: 3090}
+fire_floor_joint:      # 2026-12-29, hand sums, knee_notch.py; page reports/gate-3/fire-floor-at-the-knees.md. Sun side; the door side mirrored at y 1073
+  upper_board_ends_y: [480, 1666]      # z 669 to 689.5
+  lower_board_ends_y: [500, 1646]      # z 648.5 to 669. The strip comes from below, so its lower board is the wider one
+  roof_skin: {t: 0.5, laps_over_the_strip: 25, why: "water from a broken tank runs onto the strip and down at the rail, 134 or more outside the batteries"}
+  strip_skin_tongue: {t: 1.5, y: [500, 530], z: [647, 648.5], screws: "M5 low heads from below, every 100, into plates of the main board's lower skin; none goes through a board"}
+  strip_pieces: "steel-cased all round, joints between pieces stepped by 20 too. Over a tube's end (x 2578 to 2670 and 3646 to 3738) and over a rear knee the outer edge is straight at y 400 and the piece slides in along the road; elsewhere they go straight up, notched open round hangers, angles and bolt heads"
+  every_gap_beside_steel: "pressed ceramic fibre in foil, a cover plate below and fire-rated silicone: at each bolt head, along the shims between web, hanger and foot, and the pocket y 352 to 400 over the four tube ends, which is packed before its piece slides in"
+fire_floor_at_the_rear_knees:      # the only knees under the fire floor; the front ones end 69 ahead of it, 54 with the axles back
+  steel_through_it: {x: [3397, 3541], y: [352, 397], z_top: 684, with_the_axles_moved_x: [3377, 3556]}
+  piece: {x: [3360, 3580], y: [400, 500], why: "straight outer edge, so that it slides past the bolt heads; made and fitted only when the axles stand for good and their bolts are tight, comes out again for the bolts' yearly look"}
+  slot: {x: [3360, 3580], y: [352, 400], z: [648.5, 689.5], filled_with: "cut pieces of the same cased board where 25 or more are free, else ceramic fibre pressed to about half its thickness, in steel foil; a strip that swells in heat along the piece's edge"}
+  cover: {t: 1, x: [3355, 3585], y: [352, 430], z: [647.5, 648.5], material: stainless steel, cut: "round hanger, foot and the two upper washers", held: 4 x M5 into the piece, bead: fire-rated silicone all round}
+  cap: {on: "top of all four hanger plates over their whole length, wider over the knees' feet; stuck on before the axle goes up", y: [353, 363], y_at_the_feet: [353, 382], z: [684, 694], board: microporous 10 in steel foil, air_above: 6}
+  jacket: {round: "foot, ears, upper bolt and the upper 70 of the bar, on all FOUR knees", wool: 25, thinner: "13 over the ears of the rear knees; at the front feet it ends against the rail angle, 18 beside it, 3 with the axles back", drip_edge: at its lower end round the bar, z: [480, 645], y: [380, 515], outside: stainless foil, lowest_point: drain hole, removable: true, air_to_the_battery_frame: 14 at the front knees with the axles back, else 29 or more}
+rail_heat_covers:      # PROPOSED 2026-12-29, for drawing as a study; rail_heat.py, page reports/gate-3/rail-heat-at-the-hangers.md. All four hangers, both sides. Waits for a shake test and the fire study
+  hanger_jacket: {wool: 25, faces: both, z: [230, 394], outside: stainless 0.5, inside: "foil 0.1 with ribs, no wool on a weld's edge", held: "captive fasteners, off by hand for the yearly look and after any scrape", drain: lowest point, bare_below_z: 230}
+  tube_jacket: {wool: 25, inboard_of_the_hanger: 150, outboard: 69, frame_y: [561, 790], over_the_tube: "12.5 free up to the rail: one packing, reckoned as 6 for each"}
+  cross_tube_ends: {wool: 25, above_the_tube: 17, length: 200, over: "angles, shoe and tube, all four ends; 3 free at the front knees, wool of the knee jacket closes that place"}
+  inner_board: {t: 25, was: 10, material: microporous in foil, on: "inner face of web and hangers, and under the rail's lower flange", z: [394, 648], length_along_the_rail: 2000, cut_round: "rail angles, cross tubes, knees' feet; an insulated cap over every bolt head"}
+  knee_bar_wrap: {from_the_upper_bolt: 200, was: 70, wool: 25, note: "goes beyond the jacket box of fire_floor_at_the_rear_knees, y 515 and z 480"}
+  stays_bare: "swinging arm and its sweep, tire, 25 round brake hose and wires at full travel, the way down of the road guard"

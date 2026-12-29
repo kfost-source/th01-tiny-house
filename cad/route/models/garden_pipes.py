@@ -111,7 +111,7 @@ def shapes():
             p = Pos(x, y, at(k, x)) * Rot(0, -math.degrees(math.atan(slope)), 0); s = s - p * Rot(0, 90, 0) * Cylinder(w_, 60) - p * Pos(0, 25, 0) * Box(60, 50, 2 * w_) - solid[n]
         out.append((3576 + i, f"Comb that keeps the garden's lines apart, {('before', 'behind')[i]} side wall 1, its screws and cover strip still to be drawn", max(s.solids(), key=lambda q: q.volume), "FIN-QO-LINER", dict(mass=.05, mass_label="ASSUMED")))
     q = D["can"]; a, b, cw = q["box"][:3], q["box"][3:], q["wall"]; m = q["at"]
-    out.append((3552, "Can for rejected water, slides out to the walkway", box(a, b) - box([v + cw for v in a], [v - cw for v in b]) - hole(*m, q["mouth"], b[2] - cw - 1, b[2] + 1) - solid["drain"] - solid["funnel neck"], "FIN-QO-LID", pe))
+    out.append((3552, "Can for rejected water, slides out to the walkway", box(a, b) - (box([v + cw for v in a], [v - cw for v in b]) - hole(*m, q["sink"][0] + cw, b[2] - q["sink"][1] - cw, b[2])) - hole(*m, q["sink"][0], b[2] - q["sink"][1], b[2] + 1) - hole(*m, q["mouth"], b[2] - q["sink"][1] - cw - 1, b[2] + 1) - solid["drain"] - solid["funnel neck"], "FIN-QO-LID", pe))
     d, o = D["drain"], D["outlet"]; s = d["valve_at"]; x, y, z = (a + (b - a) * s for a, b in zip((o["leg_x"], *d["under"]), d["edge"])); zp = D["platform"]["top"]
     out.append((3553, "Shutoff valve of the drain on the platform, shut without power", box((x - 30, y - 28, zp + 3), (x + 30, y + 28, z + 35)) - solid["drain"], "FIN-QO-BLACK", dict(mass=D["valve"]["kg"], mass_label="ASSUMED")))
     (x, y, _), (y0, y1, rc), fz = d["edge"], d["coupling"], d["face_z"]
