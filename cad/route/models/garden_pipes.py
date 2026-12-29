@@ -136,5 +136,5 @@ def model(p):
         lo = s.bounding_box().min; own = s.moved(Location((-lo.X, -lo.Y, -lo.Z))); line = next((v for v in lines().values() if v[0] == n), None)
         if line: e = (line[4] or line[3][0][1])[0]; pts = {"start": (e[0] - lo.X, e[1] - lo.Y, e[2] - lo.Z)}
         else: c = min(own.vertices(), key=lambda v: (v.X + v.Y + v.Z, v.X, v.Y)); pts = {"corner": (c.X, c.Y, c.Z)}
-        sysm = "WAT-FRS" if n < 3511 else "GRW-DOS"; parts.append(Part(f"TH01-{sysm}-{n}-A", name, own, fin, [Location((lo.X, lo.Y, lo.Z))], points=pts, **kw))
-    return Model("garden_pipes", parts)
+        sysm = "WAT-FRS" if n < 3511 else "GRW-DOS"; parts.append(Part(f"TH01-{sysm}-{n}-A", name, own, fin, [None if n == 3556 else Location((lo.X, lo.Y, lo.Z))], points=pts, **({"states": {"home": [Location((lo.X, lo.Y, lo.Z))]}} if n == 3556 else {}), **kw))      # the short hose is put on only for use
+    return Model("garden_pipes", parts, ("travel", "home"))

@@ -52,6 +52,9 @@ pipes:               # refrigerant, trays section 4: middle of each pair; both e
 gutter: {y: [680, 1480], x: [4813.1, 4866], back: 16, z: 1962, deep: 14, fall: 0.02, t: 1}      # under the pipes over the rear door, falls to the corner side; back: flange higher on the wall, screwed and sealed; chosen. The door's hole ends at y 1,460
 drip_cap: {y: [1500, 2080], z: 1560, out: 4925, fall: 20, up: 25, t: 1}      # on the wall over the gap behind the units; ends before the corner's angle and the pipes; chosen
 soft: {ahead: 12, lip: 2, back: 10, bead: [6, 4]}      # rubber on the arms' ends (meltwater.md, open point 2) and on the trays' rear edge, which stand at head height; chosen
+known_clashes:       # parts still to be drawn anew by interior (DEC-094), so the clash check cannot see them: reports/gate-3/units-inside-width.md, section 3. The rear steps stay out of use until both are solved
+  - {what: handrail of the rear door's landing, state: home, y: [1481, 1519], mm: 19}
+  - {what: stand that takes the rear steps off, state: home, y_to: 1535, mm: 35}
 not_drawn:
   - ["Aluminium tape over the cords, glue, metal skin of the foam", "weight in the page's sums"]
   - ["Electric cables of units and trays outdoors", "from wiring's boxes through the refrigerant pipes' holes; way still open"]
