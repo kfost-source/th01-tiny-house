@@ -218,6 +218,8 @@ views:
               - {entity: switch.th01_t_glass, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Hitched by day and dry, gusts forecast under 13 mph, by the list to its end: lift test, pull test, brakes, lamps"}
               - {entity: switch.th01_t_hitched, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "After the first drive, then once a year: sleeve on the thick pipe behind the dosing machine whole and in place, paint marks on the steel shoe's screws in line"}
+              - {entity: switch.th01_t_shoe, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Aisle empty: no steps, crates or other loose things in it on the road"}
               - {entity: switch.th01_t_aisle, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Walked round: nobody and no animal inside; windows, doors, vents, skylight shut and latched; I see the READY lamp lit"}

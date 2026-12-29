@@ -880,6 +880,19 @@ mqtt:
     payload_off: SAY t_hitched OFF
     state_on: 'ON'
     state_off: 'OFF'
+  - name: 'After the first drive, then once a year: sleeve on the thick pipe behind the dosing machine whole and in place, paint marks on the steel shoe''s screws
+      in line'
+    unique_id: th01_t_shoe
+    state_topic: th01/house/said/t_shoe
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_shoe
+    payload_on: SAY t_shoe ON
+    payload_off: SAY t_shoe OFF
+    state_on: 'ON'
+    state_off: 'OFF'
   - name: 'Aisle empty: no steps, crates or other loose things in it on the road'
     unique_id: th01_t_aisle
     state_topic: th01/house/said/t_aisle

@@ -47,6 +47,7 @@ TICKS = {
     "t_wheels": ("tow", "Tyre pressure and wheel nuts checked. Outdoor units' frame: welds whole, all cross bolts in", 24),
     "t_glass": ("tow", "Garden window clear between its panes. Or fogged, and no strong wind and no frost on the way", 4),
     "t_hitched": ("tow", "Hitched by day and dry, gusts forecast under 13 mph, by the list to its end: lift test, pull test, brakes, lamps", 4),
+    "t_shoe": ("tow", "After the first drive, then once a year: sleeve on the thick pipe behind the dosing machine whole and in place, paint marks on the steel shoe's screws in line", 168),
     "t_aisle": ("tow", "Aisle empty: no steps, crates or other loose things in it on the road", 4),
     "t_walk": ("tow", "Walked round: nobody and no animal inside; windows, doors, vents, skylight shut and latched; I see the READY lamp lit", 4),
     "t_dry": ("tow", "Road dry, and no rain on the way", 3)}
