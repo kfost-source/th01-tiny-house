@@ -5,7 +5,8 @@
 ## House draft 13, the last house model (2026-12-29)
 
 - **The whole house is drawn once more, with all that the walk through the web demo missed** ([the page](gate-2/house-draft-v13.md)): 0 overlaps on the road and parked, every part inside the road width, no part hanging without a reason.
-- **Failures stay listed there:** eight tests, four odd shapes in the match of the three programs, two known clashes of the rear steps with the outdoor units. Strength, tightness, water, frost, safety and legality are unproven.
+- **Failures stay listed there:** eight tests, the match of the three programs ends with FAIL for four parts of 1,485, two known clashes of the rear steps with the outdoor units. Strength, tightness, water, frost, safety and legality are unproven.
+- **All tests were stopped on the owner's word on 2026-12-29.** The whole set ran before the last mends and never on the final drawing.
 - **Files:** `cad/freecad`, `cad/step` and `cad/blender` in the project folder, outside the repository; drawing sources in `cad/route`.
 - **Next:** draft 14, list with sources at the end of the page. Fire boards of the frame rail come first.
 

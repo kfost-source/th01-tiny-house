@@ -1,5 +1,7 @@
 # The whole house on floor plan 5, draft 12 in FreeCAD, STEP and Blender
 
+**Newer: [draft 13](house-draft-v13.md), the last one.**
+
 **2026-12-26. Design draft for looking at and for finding conflicts. Release comes later. Strength, tightness, water, frost, smoke, wiring, safety and legality are all unproven.**
 
 **Result: all three programs match and the clash check finds 0 overlaps, on the road and set up at home.** Shared numbers revision 27. Draft 11 ([its page](house-draft-v11.md), which counts for everything named nowhere here) with the outdoor units on their two uprights, both warm trays with one drain through the wall, the harder floor under the garden, the roof leads' saddle and places for what wiring asked.
