@@ -1,0 +1,661 @@
+city,month,grams,low,high,days,outside_kwh_day,option
+Atlanta,1,0.0,0.0,0.0,1.0,9.722,"today: lamp garden, six roof panels, no savings"
+Atlanta,2,0.0,0.0,0.0,0.988,8.364,"today: lamp garden, six roof panels, no savings"
+Atlanta,3,0.0,0.0,0.0,0.656,6.37,"today: lamp garden, six roof panels, no savings"
+Atlanta,4,0.0,0.0,0.0,0.522,4.979,"today: lamp garden, six roof panels, no savings"
+Atlanta,5,0.0,0.0,0.0,0.624,5.743,"today: lamp garden, six roof panels, no savings"
+Atlanta,6,0.0,0.0,0.0,0.6,4.999,"today: lamp garden, six roof panels, no savings"
+Atlanta,7,0.0,0.0,0.0,0.935,6.567,"today: lamp garden, six roof panels, no savings"
+Atlanta,8,0.0,0.0,0.0,0.796,6.699,"today: lamp garden, six roof panels, no savings"
+Atlanta,9,0.0,0.0,0.0,0.744,6.785,"today: lamp garden, six roof panels, no savings"
+Atlanta,10,0.0,0.0,0.0,0.839,6.496,"today: lamp garden, six roof panels, no savings"
+Atlanta,11,0.0,0.0,0.0,1.0,8.733,"today: lamp garden, six roof panels, no savings"
+Atlanta,12,1.275,0.854,1.785,0.989,9.844,"today: lamp garden, six roof panels, no savings"
+Denver,1,0.0,0.0,0.0,1.0,12.148,"today: lamp garden, six roof panels, no savings"
+Denver,2,0.0,0.0,0.0,1.0,8.079,"today: lamp garden, six roof panels, no savings"
+Denver,3,0.0,0.0,0.0,0.849,5.605,"today: lamp garden, six roof panels, no savings"
+Denver,4,0.0,0.0,0.0,0.344,3.082,"today: lamp garden, six roof panels, no savings"
+Denver,5,4.485,3.005,6.279,0.226,1.761,"today: lamp garden, six roof panels, no savings"
+Denver,6,6.766,4.533,9.472,0.122,1.386,"today: lamp garden, six roof panels, no savings"
+Denver,7,12.054,8.076,16.875,0.065,1.466,"today: lamp garden, six roof panels, no savings"
+Denver,8,0.0,0.0,0.0,0.14,2.638,"today: lamp garden, six roof panels, no savings"
+Denver,9,0.0,0.0,0.0,0.222,3.274,"today: lamp garden, six roof panels, no savings"
+Denver,10,0.0,0.0,0.0,0.839,5.767,"today: lamp garden, six roof panels, no savings"
+Denver,11,0.0,0.0,0.0,1.0,9.115,"today: lamp garden, six roof panels, no savings"
+Denver,12,1.279,0.857,1.79,0.989,10.316,"today: lamp garden, six roof panels, no savings"
+Minneapolis,1,0.0,0.0,0.0,1.0,18.763,"today: lamp garden, six roof panels, no savings"
+Minneapolis,2,0.0,0.0,0.0,1.0,13.989,"today: lamp garden, six roof panels, no savings"
+Minneapolis,3,0.0,0.0,0.0,1.0,7.943,"today: lamp garden, six roof panels, no savings"
+Minneapolis,4,0.0,0.0,0.0,0.778,5.583,"today: lamp garden, six roof panels, no savings"
+Minneapolis,5,0.0,0.0,0.0,0.333,3.288,"today: lamp garden, six roof panels, no savings"
+Minneapolis,6,0.0,0.0,0.0,0.511,4.628,"today: lamp garden, six roof panels, no savings"
+Minneapolis,7,0.0,0.0,0.0,0.441,4.265,"today: lamp garden, six roof panels, no savings"
+Minneapolis,8,0.0,0.0,0.0,0.688,5.739,"today: lamp garden, six roof panels, no savings"
+Minneapolis,9,0.0,0.0,0.0,0.844,6.748,"today: lamp garden, six roof panels, no savings"
+Minneapolis,10,0.0,0.0,0.0,1.0,8.483,"today: lamp garden, six roof panels, no savings"
+Minneapolis,11,0.0,0.0,0.0,1.0,12.081,"today: lamp garden, six roof panels, no savings"
+Minneapolis,12,1.275,0.854,1.785,0.989,17.213,"today: lamp garden, six roof panels, no savings"
+Phoenix,1,0.0,0.0,0.0,1.0,7.111,"today: lamp garden, six roof panels, no savings"
+Phoenix,2,0.0,0.0,0.0,0.882,5.242,"today: lamp garden, six roof panels, no savings"
+Phoenix,3,0.0,0.0,0.0,0.333,3.398,"today: lamp garden, six roof panels, no savings"
+Phoenix,4,0.0,0.0,0.0,0.011,0.988,"today: lamp garden, six roof panels, no savings"
+Phoenix,5,11.315,7.581,15.841,0.011,1.104,"today: lamp garden, six roof panels, no savings"
+Phoenix,6,3.673,2.461,5.143,0.5,2.764,"today: lamp garden, six roof panels, no savings"
+Phoenix,7,0.0,0.0,0.0,0.989,5.825,"today: lamp garden, six roof panels, no savings"
+Phoenix,8,0.0,0.0,0.0,1.0,7.357,"today: lamp garden, six roof panels, no savings"
+Phoenix,9,0.0,0.0,0.0,0.967,7.244,"today: lamp garden, six roof panels, no savings"
+Phoenix,10,0.0,0.0,0.0,0.968,6.717,"today: lamp garden, six roof panels, no savings"
+Phoenix,11,0.0,0.0,0.0,1.0,6.837,"today: lamp garden, six roof panels, no savings"
+Phoenix,12,1.318,0.883,1.845,0.989,7.38,"today: lamp garden, six roof panels, no savings"
+Seattle,1,0.0,0.0,0.0,1.0,13.037,"today: lamp garden, six roof panels, no savings"
+Seattle,2,0.0,0.0,0.0,1.0,11.401,"today: lamp garden, six roof panels, no savings"
+Seattle,3,0.0,0.0,0.0,1.0,8.625,"today: lamp garden, six roof panels, no savings"
+Seattle,4,0.0,0.0,0.0,0.689,5.475,"today: lamp garden, six roof panels, no savings"
+Seattle,5,0.0,0.0,0.0,0.366,3.44,"today: lamp garden, six roof panels, no savings"
+Seattle,6,0.807,0.54,1.129,0.267,2.918,"today: lamp garden, six roof panels, no savings"
+Seattle,7,0.0,0.0,0.0,0.075,1.784,"today: lamp garden, six roof panels, no savings"
+Seattle,8,0.0,0.0,0.0,0.559,5.192,"today: lamp garden, six roof panels, no savings"
+Seattle,9,0.0,0.0,0.0,0.956,7.408,"today: lamp garden, six roof panels, no savings"
+Seattle,10,0.0,0.0,0.0,1.0,10.276,"today: lamp garden, six roof panels, no savings"
+Seattle,11,0.0,0.0,0.0,1.0,12.421,"today: lamp garden, six roof panels, no savings"
+Seattle,12,1.133,0.759,1.587,0.989,13.435,"today: lamp garden, six roof panels, no savings"
+Atlanta,1,0.0,0.0,0.0,0.989,7.669,1. savings alone
+Atlanta,2,0.0,0.0,0.0,0.882,6.339,1. savings alone
+Atlanta,3,0.0,0.0,0.0,0.462,4.456,1. savings alone
+Atlanta,4,3.95,2.646,5.53,0.333,3.252,1. savings alone
+Atlanta,5,0.0,0.0,0.0,0.312,3.975,1. savings alone
+Atlanta,6,0.0,0.0,0.0,0.278,3.009,1. savings alone
+Atlanta,7,0.0,0.0,0.0,0.72,4.378,1. savings alone
+Atlanta,8,0.0,0.0,0.0,0.634,4.548,1. savings alone
+Atlanta,9,0.0,0.0,0.0,0.522,4.622,1. savings alone
+Atlanta,10,0.0,0.0,0.0,0.398,4.353,1. savings alone
+Atlanta,11,0.0,0.0,0.0,0.956,6.6,1. savings alone
+Atlanta,12,1.275,0.854,1.785,0.989,7.81,1. savings alone
+Denver,1,0.0,0.0,0.0,1.0,10.183,1. savings alone
+Denver,2,0.0,0.0,0.0,1.0,6.141,1. savings alone
+Denver,3,0.0,0.0,0.0,0.688,3.773,1. savings alone
+Denver,4,21.105,14.141,29.547,0.222,1.567,1. savings alone
+Denver,5,44.879,30.069,62.831,0.065,0.576,1. savings alone
+Denver,6,73.554,49.281,102.976,0.011,0.317,1. savings alone
+Denver,7,74.144,49.677,103.802,0.0,0.109,1. savings alone
+Denver,8,10.978,7.355,15.369,0.043,0.79,1. savings alone
+Denver,9,0.0,0.0,0.0,0.033,1.233,1. savings alone
+Denver,10,0.0,0.0,0.0,0.419,3.535,1. savings alone
+Denver,11,0.0,0.0,0.0,1.0,7.062,1. savings alone
+Denver,12,1.36,0.911,1.904,0.989,8.339,1. savings alone
+Minneapolis,1,0.0,0.0,0.0,1.0,16.877,1. savings alone
+Minneapolis,2,0.0,0.0,0.0,1.0,12.061,1. savings alone
+Minneapolis,3,0.0,0.0,0.0,0.946,6.085,1. savings alone
+Minneapolis,4,0.0,0.0,0.0,0.556,3.776,1. savings alone
+Minneapolis,5,12.031,8.061,16.844,0.172,1.774,1. savings alone
+Minneapolis,6,0.478,0.32,0.669,0.2,2.786,1. savings alone
+Minneapolis,7,0.0,0.0,0.0,0.108,2.384,1. savings alone
+Minneapolis,8,0.0,0.0,0.0,0.387,3.767,1. savings alone
+Minneapolis,9,0.0,0.0,0.0,0.533,4.565,1. savings alone
+Minneapolis,10,0.0,0.0,0.0,0.903,6.366,1. savings alone
+Minneapolis,11,0.0,0.0,0.0,1.0,10.088,1. savings alone
+Minneapolis,12,1.275,0.854,1.785,0.989,15.336,1. savings alone
+Phoenix,1,0.0,0.0,0.0,1.0,4.954,1. savings alone
+Phoenix,2,0.0,0.0,0.0,0.376,3.091,1. savings alone
+Phoenix,3,0.0,0.0,0.0,0.065,1.501,1. savings alone
+Phoenix,4,54.726,36.666,76.616,0.0,0.106,1. savings alone
+Phoenix,5,99.627,66.75,139.477,0.0,0.055,1. savings alone
+Phoenix,6,68.035,45.583,95.249,0.422,0.917,1. savings alone
+Phoenix,7,3.759,2.518,5.262,0.946,3.493,1. savings alone
+Phoenix,8,0.0,0.0,0.0,0.989,4.964,1. savings alone
+Phoenix,9,0.0,0.0,0.0,0.633,4.852,1. savings alone
+Phoenix,10,0.0,0.0,0.0,0.366,4.372,1. savings alone
+Phoenix,11,0.0,0.0,0.0,0.567,4.538,1. savings alone
+Phoenix,12,1.36,0.911,1.904,0.989,5.172,1. savings alone
+Seattle,1,0.0,0.0,0.0,1.0,11.041,1. savings alone
+Seattle,2,0.0,0.0,0.0,1.0,9.402,1. savings alone
+Seattle,3,0.0,0.0,0.0,0.925,6.612,1. savings alone
+Seattle,4,0.0,0.0,0.0,0.544,3.651,1. savings alone
+Seattle,5,0.0,0.0,0.0,0.204,1.78,1. savings alone
+Seattle,6,16.744,11.218,23.442,0.122,1.42,1. savings alone
+Seattle,7,23.728,15.898,33.22,0.022,0.502,1. savings alone
+Seattle,8,0.0,0.0,0.0,0.355,3.22,1. savings alone
+Seattle,9,0.0,0.0,0.0,0.756,5.28,1. savings alone
+Seattle,10,0.0,0.0,0.0,1.0,8.193,1. savings alone
+Seattle,11,0.0,0.0,0.0,1.0,10.397,1. savings alone
+Seattle,12,1.133,0.759,1.587,0.989,11.457,1. savings alone
+Atlanta,1,16.352,10.956,22.892,0.785,4.64,2a. savings and four boards on the ground
+Atlanta,2,7.014,4.699,9.819,0.518,3.672,2a. savings and four boards on the ground
+Atlanta,3,39.182,26.252,54.855,0.215,1.85,2a. savings and four boards on the ground
+Atlanta,4,55.0,36.85,76.999,0.089,1.625,2a. savings and four boards on the ground
+Atlanta,5,71.273,47.753,99.782,0.054,1.763,2a. savings and four boards on the ground
+Atlanta,6,96.388,64.58,134.943,0.0,0.664,2a. savings and four boards on the ground
+Atlanta,7,59.558,39.904,83.381,0.022,1.3,2a. savings and four boards on the ground
+Atlanta,8,45.443,30.447,63.62,0.043,1.777,2a. savings and four boards on the ground
+Atlanta,9,39.736,26.623,55.631,0.133,1.788,2a. savings and four boards on the ground
+Atlanta,10,29.264,19.607,40.97,0.151,1.581,2a. savings and four boards on the ground
+Atlanta,11,18.344,12.291,25.682,0.433,3.305,2a. savings and four boards on the ground
+Atlanta,12,5.418,3.63,7.585,0.798,4.865,2a. savings and four boards on the ground
+Denver,1,0.752,0.504,1.052,0.968,6.918,2a. savings and four boards on the ground
+Denver,2,22.027,14.758,30.838,0.659,2.513,2a. savings and four boards on the ground
+Denver,3,70.181,47.021,98.254,0.29,0.759,2a. savings and four boards on the ground
+Denver,4,167.206,112.028,234.088,0.133,0.669,2a. savings and four boards on the ground
+Denver,5,173.744,116.409,243.242,0.022,0.397,2a. savings and four boards on the ground
+Denver,6,184.188,123.406,257.863,0.0,0.237,2a. savings and four boards on the ground
+Denver,7,217.182,145.512,304.055,0.0,0.053,2a. savings and four boards on the ground
+Denver,8,171.614,114.981,240.259,0.0,0.146,2a. savings and four boards on the ground
+Denver,9,191.808,128.511,268.531,0.0,0.183,2a. savings and four boards on the ground
+Denver,10,137.963,92.435,193.148,0.054,0.387,2a. savings and four boards on the ground
+Denver,11,28.409,19.034,39.772,0.5,3.241,2a. savings and four boards on the ground
+Denver,12,1.36,0.911,1.904,0.883,4.918,2a. savings and four boards on the ground
+Minneapolis,1,0.017,0.011,0.023,1.0,14.412,2a. savings and four boards on the ground
+Minneapolis,2,1.519,1.018,2.126,0.976,8.84,2a. savings and four boards on the ground
+Minneapolis,3,30.171,20.215,42.24,0.667,2.983,2a. savings and four boards on the ground
+Minneapolis,4,57.931,38.814,81.103,0.289,1.552,2a. savings and four boards on the ground
+Minneapolis,5,141.712,94.947,198.397,0.043,1.014,2a. savings and four boards on the ground
+Minneapolis,6,122.172,81.855,171.041,0.056,1.072,2a. savings and four boards on the ground
+Minneapolis,7,139.992,93.794,195.988,0.0,0.345,2a. savings and four boards on the ground
+Minneapolis,8,84.819,56.829,118.746,0.032,1.168,2a. savings and four boards on the ground
+Minneapolis,9,37.343,25.02,52.281,0.111,1.635,2a. savings and four boards on the ground
+Minneapolis,10,11.621,7.786,16.27,0.333,3.293,2a. savings and four boards on the ground
+Minneapolis,11,0.0,0.0,0.0,0.944,7.419,2a. savings and four boards on the ground
+Minneapolis,12,1.275,0.854,1.785,0.989,13.444,2a. savings and four boards on the ground
+Phoenix,1,18.637,12.487,26.092,0.118,1.2,2a. savings and four boards on the ground
+Phoenix,2,64.71,43.356,90.595,0.035,0.523,2a. savings and four boards on the ground
+Phoenix,3,140.969,94.449,197.356,0.0,0.336,2a. savings and four boards on the ground
+Phoenix,4,316.448,212.02,443.027,0.0,0.07,2a. savings and four boards on the ground
+Phoenix,5,268.779,180.082,376.29,0.0,0.081,2a. savings and four boards on the ground
+Phoenix,6,176.404,118.191,246.966,0.2,0.486,2a. savings and four boards on the ground
+Phoenix,7,108.07,72.407,151.298,0.774,1.054,2a. savings and four boards on the ground
+Phoenix,8,88.74,59.456,124.237,0.699,1.394,2a. savings and four boards on the ground
+Phoenix,9,79.583,53.321,111.417,0.178,0.592,2a. savings and four boards on the ground
+Phoenix,10,63.745,42.709,89.243,0.054,0.37,2a. savings and four boards on the ground
+Phoenix,11,74.235,49.738,103.929,0.056,0.512,2a. savings and four boards on the ground
+Phoenix,12,10.869,7.282,15.216,0.064,0.915,2a. savings and four boards on the ground
+Seattle,1,0.0,0.0,0.0,1.0,9.132,2a. savings and four boards on the ground
+Seattle,2,0.0,0.0,0.0,0.988,7.326,2a. savings and four boards on the ground
+Seattle,3,1.142,0.765,1.598,0.731,4.336,2a. savings and four boards on the ground
+Seattle,4,19.912,13.341,27.877,0.389,2.058,2a. savings and four boards on the ground
+Seattle,5,50.14,33.594,70.196,0.086,0.96,2a. savings and four boards on the ground
+Seattle,6,72.97,48.89,102.157,0.0,0.813,2a. savings and four boards on the ground
+Seattle,7,140.486,94.125,196.68,0.0,0.294,2a. savings and four boards on the ground
+Seattle,8,101.922,68.288,142.69,0.075,1.064,2a. savings and four boards on the ground
+Seattle,9,28.059,18.8,39.283,0.278,2.224,2a. savings and four boards on the ground
+Seattle,10,0.0,0.0,0.0,0.914,5.365,2a. savings and four boards on the ground
+Seattle,11,0.0,0.0,0.0,1.0,8.374,2a. savings and four boards on the ground
+Seattle,12,1.133,0.759,1.587,0.989,10.057,2a. savings and four boards on the ground
+Atlanta,1,90.91,60.91,127.275,0.591,1.934,2b. savings and eight boards on the ground
+Atlanta,2,56.042,37.548,78.459,0.341,2.399,2b. savings and eight boards on the ground
+Atlanta,3,48.777,32.681,68.288,0.161,2.017,2b. savings and eight boards on the ground
+Atlanta,4,89.096,59.694,124.734,0.033,1.677,2b. savings and eight boards on the ground
+Atlanta,5,117.485,78.715,164.478,0.022,1.198,2b. savings and eight boards on the ground
+Atlanta,6,141.523,94.821,198.133,0.0,0.427,2b. savings and eight boards on the ground
+Atlanta,7,134.452,90.083,188.233,0.0,0.456,2b. savings and eight boards on the ground
+Atlanta,8,137.687,92.25,192.762,0.022,0.995,2b. savings and eight boards on the ground
+Atlanta,9,135.617,90.864,189.864,0.067,1.234,2b. savings and eight boards on the ground
+Atlanta,10,96.914,64.932,135.68,0.086,1.505,2b. savings and eight boards on the ground
+Atlanta,11,69.666,46.677,97.533,0.189,2.073,2b. savings and eight boards on the ground
+Atlanta,12,55.455,37.155,77.637,0.5,2.757,2b. savings and eight boards on the ground
+Denver,1,47.41,31.765,66.374,0.914,4.0,2b. savings and eight boards on the ground
+Denver,2,116.422,78.003,162.99,0.435,1.542,2b. savings and eight boards on the ground
+Denver,3,199.638,133.757,279.493,0.258,1.149,2b. savings and eight boards on the ground
+Denver,4,309.256,207.201,432.958,0.111,1.016,2b. savings and eight boards on the ground
+Denver,5,313.316,209.922,438.643,0.011,0.517,2b. savings and eight boards on the ground
+Denver,6,330.047,221.132,462.066,0.0,0.237,2b. savings and eight boards on the ground
+Denver,7,342.246,229.305,479.145,0.0,0.034,2b. savings and eight boards on the ground
+Denver,8,322.178,215.859,451.049,0.0,0.28,2b. savings and eight boards on the ground
+Denver,9,341.054,228.506,477.475,0.0,0.295,2b. savings and eight boards on the ground
+Denver,10,299.045,200.36,418.663,0.054,0.65,2b. savings and eight boards on the ground
+Denver,11,130.461,87.409,182.646,0.289,1.498,2b. savings and eight boards on the ground
+Denver,12,85.886,57.544,120.241,0.553,2.19,2b. savings and eight boards on the ground
+Minneapolis,1,0.967,0.648,1.353,1.0,12.276,2b. savings and eight boards on the ground
+Minneapolis,2,12.483,8.364,17.476,0.871,5.948,2b. savings and eight boards on the ground
+Minneapolis,3,49.985,33.49,69.979,0.559,2.127,2b. savings and eight boards on the ground
+Minneapolis,4,97.067,65.035,135.894,0.233,1.531,2b. savings and eight boards on the ground
+Minneapolis,5,226.169,151.534,316.637,0.022,1.083,2b. savings and eight boards on the ground
+Minneapolis,6,162.958,109.182,228.141,0.011,1.023,2b. savings and eight boards on the ground
+Minneapolis,7,197.38,132.245,276.332,0.0,0.385,2b. savings and eight boards on the ground
+Minneapolis,8,158.214,106.004,221.5,0.0,0.918,2b. savings and eight boards on the ground
+Minneapolis,9,105.203,70.486,147.285,0.056,1.133,2b. savings and eight boards on the ground
+Minneapolis,10,73.618,49.324,103.066,0.215,1.662,2b. savings and eight boards on the ground
+Minneapolis,11,24.444,16.378,34.222,0.833,5.221,2b. savings and eight boards on the ground
+Minneapolis,12,1.826,1.223,2.556,0.989,11.762,2b. savings and eight boards on the ground
+Phoenix,1,190.876,127.887,267.226,0.065,0.974,2b. savings and eight boards on the ground
+Phoenix,2,232.053,155.476,324.875,0.012,0.634,2b. savings and eight boards on the ground
+Phoenix,3,267.256,179.062,374.159,0.0,0.553,2b. savings and eight boards on the ground
+Phoenix,4,361.262,242.045,505.766,0.0,0.016,2b. savings and eight boards on the ground
+Phoenix,5,347.178,232.609,486.049,0.0,0.011,2b. savings and eight boards on the ground
+Phoenix,6,323.219,216.557,452.507,0.1,0.345,2b. savings and eight boards on the ground
+Phoenix,7,230.833,154.658,323.167,0.624,0.303,2b. savings and eight boards on the ground
+Phoenix,8,171.634,114.995,240.288,0.473,0.556,2b. savings and eight boards on the ground
+Phoenix,9,175.891,117.847,246.247,0.044,0.429,2b. savings and eight boards on the ground
+Phoenix,10,231.503,155.107,324.105,0.0,0.518,2b. savings and eight boards on the ground
+Phoenix,11,215.213,144.193,301.298,0.011,0.565,2b. savings and eight boards on the ground
+Phoenix,12,205.711,137.827,287.996,0.0,0.445,2b. savings and eight boards on the ground
+Seattle,1,0.0,0.0,0.0,0.978,7.485,2b. savings and eight boards on the ground
+Seattle,2,0.0,0.0,0.0,0.988,5.596,2b. savings and eight boards on the ground
+Seattle,3,11.266,7.548,15.772,0.581,2.789,2b. savings and eight boards on the ground
+Seattle,4,54.825,36.733,76.755,0.267,1.711,2b. savings and eight boards on the ground
+Seattle,5,136.234,91.277,190.728,0.043,0.907,2b. savings and eight boards on the ground
+Seattle,6,166.812,111.764,233.536,0.0,0.865,2b. savings and eight boards on the ground
+Seattle,7,236.066,158.164,330.492,0.0,0.467,2b. savings and eight boards on the ground
+Seattle,8,133.168,89.222,186.435,0.032,0.957,2b. savings and eight boards on the ground
+Seattle,9,98.302,65.862,137.623,0.122,1.069,2b. savings and eight boards on the ground
+Seattle,10,31.589,21.165,44.225,0.634,3.392,2b. savings and eight boards on the ground
+Seattle,11,0.0,0.0,0.0,0.989,6.795,2b. savings and eight boards on the ground
+Seattle,12,1.133,0.759,1.587,0.989,8.751,2b. savings and eight boards on the ground
+Atlanta,1,70.109,46.74,109.049,0.989,8.196,3a. daylight garden and savings
+Atlanta,2,64.471,42.98,100.278,0.882,5.06,3a. daylight garden and savings
+Atlanta,3,60.79,40.527,94.553,0.441,2.099,3a. daylight garden and savings
+Atlanta,4,46.818,31.212,72.82,0.311,0.662,3a. daylight garden and savings
+Atlanta,5,0.0,0.0,0.0,0.312,0.692,3a. daylight garden and savings
+Atlanta,6,25.414,16.942,39.528,0.278,0.424,3a. daylight garden and savings
+Atlanta,7,24.539,16.359,38.168,0.688,1.693,3a. daylight garden and savings
+Atlanta,8,26.227,17.485,40.793,0.613,1.751,3a. daylight garden and savings
+Atlanta,9,47.211,31.474,73.432,0.489,1.431,3a. daylight garden and savings
+Atlanta,10,72.487,48.325,112.747,0.419,1.4,3a. daylight garden and savings
+Atlanta,11,74.709,49.806,116.203,0.956,4.298,3a. daylight garden and savings
+Atlanta,12,69.108,46.072,107.492,0.989,7.463,3a. daylight garden and savings
+Denver,1,71.752,47.835,111.603,1.0,14.667,3a. daylight garden and savings
+Denver,2,87.871,58.581,136.675,1.0,7.77,3a. daylight garden and savings
+Denver,3,75.96,50.64,118.149,0.667,3.517,3a. daylight garden and savings
+Denver,4,61.19,40.793,95.175,0.233,0.906,3a. daylight garden and savings
+Denver,5,49.904,33.269,77.621,0.022,0.033,3a. daylight garden and savings
+Denver,6,38.562,25.708,59.98,0.011,0.003,3a. daylight garden and savings
+Denver,7,26.167,17.444,40.7,0.0,0.0,3a. daylight garden and savings
+Denver,8,47.024,31.349,73.142,0.022,0.023,3a. daylight garden and savings
+Denver,9,68.562,45.708,106.641,0.011,0.006,3a. daylight garden and savings
+Denver,10,84.914,56.609,132.076,0.398,1.366,3a. daylight garden and savings
+Denver,11,79.524,53.016,123.692,1.0,6.54,3a. daylight garden and savings
+Denver,12,73.187,48.791,113.835,0.989,8.795,3a. daylight garden and savings
+Minneapolis,1,40.987,27.324,63.751,1.0,22.479,3a. daylight garden and savings
+Minneapolis,2,70.189,46.793,109.173,1.0,17.869,3a. daylight garden and savings
+Minneapolis,3,70.788,47.192,110.104,0.946,8.381,3a. daylight garden and savings
+Minneapolis,4,56.19,37.46,87.398,0.522,2.305,3a. daylight garden and savings
+Minneapolis,5,51.209,34.139,79.651,0.129,0.313,3a. daylight garden and savings
+Minneapolis,6,41.472,27.648,64.506,0.211,0.576,3a. daylight garden and savings
+Minneapolis,7,43.357,28.905,67.438,0.086,0.085,3a. daylight garden and savings
+Minneapolis,8,49.297,32.865,76.677,0.344,0.741,3a. daylight garden and savings
+Minneapolis,9,63.982,42.655,99.518,0.5,1.589,3a. daylight garden and savings
+Minneapolis,10,66.294,44.196,103.114,0.914,4.503,3a. daylight garden and savings
+Minneapolis,11,56.033,37.355,87.154,1.0,11.097,3a. daylight garden and savings
+Minneapolis,12,32.244,21.496,50.152,0.989,18.933,3a. daylight garden and savings
+Phoenix,1,85.697,57.131,133.293,1.0,2.623,3a. daylight garden and savings
+Phoenix,2,86.301,57.534,134.234,0.353,0.732,3a. daylight garden and savings
+Phoenix,3,69.468,46.312,108.051,0.022,0.023,3a. daylight garden and savings
+Phoenix,4,47.606,31.737,74.046,0.0,0.0,3a. daylight garden and savings
+Phoenix,5,0.0,0.0,0.0,0.0,0.0,3a. daylight garden and savings
+Phoenix,6,0.0,0.0,0.0,0.389,1.862,3a. daylight garden and savings
+Phoenix,7,0.0,0.0,0.0,0.946,8.679,3a. daylight garden and savings
+Phoenix,8,25.544,17.029,39.731,0.989,6.878,3a. daylight garden and savings
+Phoenix,9,56.738,37.826,88.251,0.633,2.454,3a. daylight garden and savings
+Phoenix,10,84.664,56.443,131.687,0.344,0.848,3a. daylight garden and savings
+Phoenix,11,89.304,59.536,138.905,0.556,1.269,3a. daylight garden and savings
+Phoenix,12,87.114,58.076,135.497,0.989,2.487,3a. daylight garden and savings
+Seattle,1,33.275,22.183,51.755,1.0,11.978,3a. daylight garden and savings
+Seattle,2,33.795,22.53,52.564,1.0,10.675,3a. daylight garden and savings
+Seattle,3,52.845,35.23,82.195,0.925,6.703,3a. daylight garden and savings
+Seattle,4,58.178,38.785,90.49,0.544,3.121,3a. daylight garden and savings
+Seattle,5,54.939,36.626,85.452,0.204,0.633,3a. daylight garden and savings
+Seattle,6,54.209,36.139,84.317,0.1,0.082,3a. daylight garden and savings
+Seattle,7,53.944,35.962,83.904,0.022,0.04,3a. daylight garden and savings
+Seattle,8,55.474,36.983,86.285,0.355,1.011,3a. daylight garden and savings
+Seattle,9,66.205,44.137,102.975,0.744,3.478,3a. daylight garden and savings
+Seattle,10,57.538,38.359,89.495,1.0,9.821,3a. daylight garden and savings
+Seattle,11,33.161,22.107,51.579,1.0,11.584,3a. daylight garden and savings
+Seattle,12,26.598,17.732,41.37,0.989,12.374,3a. daylight garden and savings
+Atlanta,1,70.109,46.74,109.049,0.774,4.656,"3b. daylight garden, savings, four boards"
+Atlanta,2,64.471,42.98,100.278,0.506,2.353,"3b. daylight garden, savings, four boards"
+Atlanta,3,60.79,40.527,94.553,0.215,1.188,"3b. daylight garden, savings, four boards"
+Atlanta,4,46.818,31.212,72.82,0.067,0.091,"3b. daylight garden, savings, four boards"
+Atlanta,5,0.0,0.0,0.0,0.043,0.043,"3b. daylight garden, savings, four boards"
+Atlanta,6,25.414,16.942,39.528,0.0,0.0,"3b. daylight garden, savings, four boards"
+Atlanta,7,24.539,16.359,38.168,0.011,0.001,"3b. daylight garden, savings, four boards"
+Atlanta,8,26.227,17.485,40.793,0.043,0.148,"3b. daylight garden, savings, four boards"
+Atlanta,9,47.211,31.474,73.432,0.111,0.324,"3b. daylight garden, savings, four boards"
+Atlanta,10,72.487,48.325,112.747,0.14,0.571,"3b. daylight garden, savings, four boards"
+Atlanta,11,74.709,49.806,116.203,0.356,1.002,"3b. daylight garden, savings, four boards"
+Atlanta,12,69.108,46.072,107.492,0.798,3.777,"3b. daylight garden, savings, four boards"
+Denver,1,71.752,47.835,111.603,0.968,12.988,"3b. daylight garden, savings, four boards"
+Denver,2,87.871,58.581,136.675,0.624,4.719,"3b. daylight garden, savings, four boards"
+Denver,3,75.96,50.64,118.149,0.29,1.46,"3b. daylight garden, savings, four boards"
+Denver,4,61.19,40.793,95.175,0.122,0.43,"3b. daylight garden, savings, four boards"
+Denver,5,49.904,33.269,77.621,0.022,0.007,"3b. daylight garden, savings, four boards"
+Denver,6,38.562,25.708,59.98,0.0,0.0,"3b. daylight garden, savings, four boards"
+Denver,7,26.167,17.444,40.7,0.0,0.0,"3b. daylight garden, savings, four boards"
+Denver,8,47.024,31.349,73.142,0.0,0.0,"3b. daylight garden, savings, four boards"
+Denver,9,68.562,45.708,106.641,0.0,0.0,"3b. daylight garden, savings, four boards"
+Denver,10,84.914,56.609,132.076,0.054,0.432,"3b. daylight garden, savings, four boards"
+Denver,11,79.524,53.016,123.692,0.478,2.941,"3b. daylight garden, savings, four boards"
+Denver,12,73.187,48.791,113.835,0.883,5.327,"3b. daylight garden, savings, four boards"
+Minneapolis,1,40.987,27.324,63.751,1.0,22.038,"3b. daylight garden, savings, four boards"
+Minneapolis,2,70.189,46.793,109.173,0.976,16.331,"3b. daylight garden, savings, four boards"
+Minneapolis,3,70.788,47.192,110.104,0.656,5.985,"3b. daylight garden, savings, four boards"
+Minneapolis,4,56.19,37.46,87.398,0.278,1.254,"3b. daylight garden, savings, four boards"
+Minneapolis,5,51.209,34.139,79.651,0.043,0.057,"3b. daylight garden, savings, four boards"
+Minneapolis,6,41.472,27.648,64.506,0.033,0.05,"3b. daylight garden, savings, four boards"
+Minneapolis,7,43.357,28.905,67.438,0.0,0.0,"3b. daylight garden, savings, four boards"
+Minneapolis,8,49.297,32.865,76.677,0.011,0.006,"3b. daylight garden, savings, four boards"
+Minneapolis,9,63.982,42.655,99.518,0.1,0.446,"3b. daylight garden, savings, four boards"
+Minneapolis,10,66.294,44.196,103.114,0.344,1.717,"3b. daylight garden, savings, four boards"
+Minneapolis,11,56.033,37.355,87.154,0.944,8.554,"3b. daylight garden, savings, four boards"
+Minneapolis,12,32.244,21.496,50.152,0.989,18.276,"3b. daylight garden, savings, four boards"
+Phoenix,1,85.697,57.131,133.293,0.118,0.312,"3b. daylight garden, savings, four boards"
+Phoenix,2,86.301,57.534,134.234,0.012,0.031,"3b. daylight garden, savings, four boards"
+Phoenix,3,69.468,46.312,108.051,0.0,0.0,"3b. daylight garden, savings, four boards"
+Phoenix,4,47.606,31.737,74.046,0.0,0.0,"3b. daylight garden, savings, four boards"
+Phoenix,5,0.0,0.0,0.0,0.0,0.0,"3b. daylight garden, savings, four boards"
+Phoenix,6,0.0,0.0,0.0,0.156,0.605,"3b. daylight garden, savings, four boards"
+Phoenix,7,0.0,0.0,0.0,0.742,5.889,"3b. daylight garden, savings, four boards"
+Phoenix,8,25.544,17.029,39.731,0.667,3.293,"3b. daylight garden, savings, four boards"
+Phoenix,9,56.738,37.826,88.251,0.133,0.352,"3b. daylight garden, savings, four boards"
+Phoenix,10,84.664,56.443,131.687,0.032,0.037,"3b. daylight garden, savings, four boards"
+Phoenix,11,89.304,59.536,138.905,0.044,0.096,"3b. daylight garden, savings, four boards"
+Phoenix,12,87.114,58.076,135.497,0.021,0.023,"3b. daylight garden, savings, four boards"
+Seattle,1,33.275,22.183,51.755,1.0,10.089,"3b. daylight garden, savings, four boards"
+Seattle,2,33.795,22.53,52.564,0.988,8.341,"3b. daylight garden, savings, four boards"
+Seattle,3,52.845,35.23,82.195,0.72,3.957,"3b. daylight garden, savings, four boards"
+Seattle,4,58.178,38.785,90.49,0.378,1.399,"3b. daylight garden, savings, four boards"
+Seattle,5,54.939,36.626,85.452,0.086,0.112,"3b. daylight garden, savings, four boards"
+Seattle,6,54.209,36.139,84.317,0.0,0.0,"3b. daylight garden, savings, four boards"
+Seattle,7,53.944,35.962,83.904,0.0,0.0,"3b. daylight garden, savings, four boards"
+Seattle,8,55.474,36.983,86.285,0.075,0.31,"3b. daylight garden, savings, four boards"
+Seattle,9,66.205,44.137,102.975,0.267,1.227,"3b. daylight garden, savings, four boards"
+Seattle,10,57.538,38.359,89.495,0.903,6.209,"3b. daylight garden, savings, four boards"
+Seattle,11,33.161,22.107,51.579,1.0,9.471,"3b. daylight garden, savings, four boards"
+Seattle,12,26.598,17.732,41.37,0.989,10.951,"3b. daylight garden, savings, four boards"
+Atlanta,1,159.8,107.066,223.72,1.0,14.689,"4a. daylight garden, post with small lamp garden November to February"
+Atlanta,2,159.8,107.066,223.72,1.0,13.436,"4a. daylight garden, post with small lamp garden November to February"
+Atlanta,3,60.79,40.527,94.553,0.441,2.099,"4a. daylight garden, post with small lamp garden November to February"
+Atlanta,4,46.818,31.212,72.82,0.311,0.662,"4a. daylight garden, post with small lamp garden November to February"
+Atlanta,5,0.0,0.0,0.0,0.312,0.692,"4a. daylight garden, post with small lamp garden November to February"
+Atlanta,6,25.414,16.942,39.528,0.278,0.424,"4a. daylight garden, post with small lamp garden November to February"
+Atlanta,7,24.539,16.359,38.168,0.688,1.693,"4a. daylight garden, post with small lamp garden November to February"
+Atlanta,8,26.227,17.485,40.793,0.613,1.751,"4a. daylight garden, post with small lamp garden November to February"
+Atlanta,9,47.211,31.474,73.432,0.489,1.431,"4a. daylight garden, post with small lamp garden November to February"
+Atlanta,10,72.487,48.325,112.747,0.419,1.4,"4a. daylight garden, post with small lamp garden November to February"
+Atlanta,11,159.8,107.066,223.72,1.0,13.573,"4a. daylight garden, post with small lamp garden November to February"
+Atlanta,12,159.8,107.066,223.72,1.0,14.875,"4a. daylight garden, post with small lamp garden November to February"
+Denver,1,159.8,107.066,223.72,1.0,16.39,"4a. daylight garden, post with small lamp garden November to February"
+Denver,2,159.8,107.066,223.72,1.0,12.155,"4a. daylight garden, post with small lamp garden November to February"
+Denver,3,75.96,50.64,118.149,0.667,3.517,"4a. daylight garden, post with small lamp garden November to February"
+Denver,4,61.19,40.793,95.175,0.233,0.906,"4a. daylight garden, post with small lamp garden November to February"
+Denver,5,49.904,33.269,77.621,0.022,0.033,"4a. daylight garden, post with small lamp garden November to February"
+Denver,6,38.562,25.708,59.98,0.011,0.003,"4a. daylight garden, post with small lamp garden November to February"
+Denver,7,26.167,17.444,40.7,0.0,0.0,"4a. daylight garden, post with small lamp garden November to February"
+Denver,8,47.024,31.349,73.142,0.022,0.023,"4a. daylight garden, post with small lamp garden November to February"
+Denver,9,68.562,45.708,106.641,0.011,0.006,"4a. daylight garden, post with small lamp garden November to February"
+Denver,10,84.914,56.609,132.076,0.398,1.366,"4a. daylight garden, post with small lamp garden November to February"
+Denver,11,159.8,107.066,223.72,1.0,13.206,"4a. daylight garden, post with small lamp garden November to February"
+Denver,12,159.8,107.066,223.72,1.0,14.524,"4a. daylight garden, post with small lamp garden November to February"
+Minneapolis,1,159.8,107.066,223.72,1.0,23.536,"4a. daylight garden, post with small lamp garden November to February"
+Minneapolis,2,159.8,107.066,223.72,1.0,18.637,"4a. daylight garden, post with small lamp garden November to February"
+Minneapolis,3,70.788,47.192,110.104,0.946,8.381,"4a. daylight garden, post with small lamp garden November to February"
+Minneapolis,4,56.19,37.46,87.398,0.522,2.305,"4a. daylight garden, post with small lamp garden November to February"
+Minneapolis,5,51.209,34.139,79.651,0.129,0.313,"4a. daylight garden, post with small lamp garden November to February"
+Minneapolis,6,41.472,27.648,64.506,0.211,0.576,"4a. daylight garden, post with small lamp garden November to February"
+Minneapolis,7,43.357,28.905,67.438,0.086,0.085,"4a. daylight garden, post with small lamp garden November to February"
+Minneapolis,8,49.297,32.865,76.677,0.344,0.741,"4a. daylight garden, post with small lamp garden November to February"
+Minneapolis,9,63.982,42.655,99.518,0.5,1.589,"4a. daylight garden, post with small lamp garden November to February"
+Minneapolis,10,66.294,44.196,103.114,0.914,4.503,"4a. daylight garden, post with small lamp garden November to February"
+Minneapolis,11,159.8,107.066,223.72,1.0,16.896,"4a. daylight garden, post with small lamp garden November to February"
+Minneapolis,12,159.8,107.066,223.72,1.0,22.23,"4a. daylight garden, post with small lamp garden November to February"
+Phoenix,1,159.8,107.066,223.72,1.0,11.337,"4a. daylight garden, post with small lamp garden November to February"
+Phoenix,2,233.723,156.595,327.213,1.0,12.128,"4a. daylight garden, post with small lamp garden November to February"
+Phoenix,3,69.468,46.312,108.051,0.022,0.023,"4a. daylight garden, post with small lamp garden November to February"
+Phoenix,4,47.606,31.737,74.046,0.0,0.0,"4a. daylight garden, post with small lamp garden November to February"
+Phoenix,5,0.0,0.0,0.0,0.0,0.0,"4a. daylight garden, post with small lamp garden November to February"
+Phoenix,6,0.0,0.0,0.0,0.389,1.862,"4a. daylight garden, post with small lamp garden November to February"
+Phoenix,7,0.0,0.0,0.0,0.946,8.679,"4a. daylight garden, post with small lamp garden November to February"
+Phoenix,8,25.544,17.029,39.731,0.989,6.878,"4a. daylight garden, post with small lamp garden November to February"
+Phoenix,9,56.738,37.826,88.251,0.633,2.454,"4a. daylight garden, post with small lamp garden November to February"
+Phoenix,10,84.664,56.443,131.687,0.344,0.848,"4a. daylight garden, post with small lamp garden November to February"
+Phoenix,11,159.8,107.066,223.72,1.0,10.879,"4a. daylight garden, post with small lamp garden November to February"
+Phoenix,12,159.8,107.066,223.72,1.0,11.508,"4a. daylight garden, post with small lamp garden November to February"
+Seattle,1,159.8,107.066,223.72,1.0,18.687,"4a. daylight garden, post with small lamp garden November to February"
+Seattle,2,159.8,107.066,223.72,1.0,16.96,"4a. daylight garden, post with small lamp garden November to February"
+Seattle,3,52.845,35.23,82.195,0.925,6.703,"4a. daylight garden, post with small lamp garden November to February"
+Seattle,4,58.178,38.785,90.49,0.544,3.121,"4a. daylight garden, post with small lamp garden November to February"
+Seattle,5,54.939,36.626,85.452,0.204,0.633,"4a. daylight garden, post with small lamp garden November to February"
+Seattle,6,54.209,36.139,84.317,0.1,0.082,"4a. daylight garden, post with small lamp garden November to February"
+Seattle,7,53.944,35.962,83.904,0.022,0.04,"4a. daylight garden, post with small lamp garden November to February"
+Seattle,8,55.474,36.983,86.285,0.355,1.011,"4a. daylight garden, post with small lamp garden November to February"
+Seattle,9,66.205,44.137,102.975,0.744,3.478,"4a. daylight garden, post with small lamp garden November to February"
+Seattle,10,57.538,38.359,89.495,1.0,9.821,"4a. daylight garden, post with small lamp garden November to February"
+Seattle,11,159.8,107.066,223.72,1.0,18.362,"4a. daylight garden, post with small lamp garden November to February"
+Seattle,12,159.8,107.066,223.72,1.0,19.651,"4a. daylight garden, post with small lamp garden November to February"
+Atlanta,1,353.155,236.614,494.417,1.0,26.529,4a with the full lamp garden standing ready in November
+Atlanta,2,358.301,240.061,501.621,1.0,25.653,4a with the full lamp garden standing ready in November
+Atlanta,3,60.79,40.527,94.553,0.441,2.099,4a with the full lamp garden standing ready in November
+Atlanta,4,46.818,31.212,72.82,0.311,0.662,4a with the full lamp garden standing ready in November
+Atlanta,5,0.0,0.0,0.0,0.312,0.692,4a with the full lamp garden standing ready in November
+Atlanta,6,25.414,16.942,39.528,0.278,0.424,4a with the full lamp garden standing ready in November
+Atlanta,7,24.539,16.359,38.168,0.688,1.693,4a with the full lamp garden standing ready in November
+Atlanta,8,26.227,17.485,40.793,0.613,1.751,4a with the full lamp garden standing ready in November
+Atlanta,9,47.211,31.474,73.432,0.489,1.431,4a with the full lamp garden standing ready in November
+Atlanta,10,72.487,48.325,112.747,0.419,1.4,4a with the full lamp garden standing ready in November
+Atlanta,11,364.099,243.946,509.738,1.0,25.38,4a with the full lamp garden standing ready in November
+Atlanta,12,346.442,232.116,485.019,1.0,25.48,4a with the full lamp garden standing ready in November
+Denver,1,315.968,211.699,442.356,1.0,23.731,4a with the full lamp garden standing ready in November
+Denver,2,353.332,236.732,494.664,1.0,20.283,4a with the full lamp garden standing ready in November
+Denver,3,75.96,50.64,118.149,0.667,3.517,4a with the full lamp garden standing ready in November
+Denver,4,61.19,40.793,95.175,0.233,0.906,4a with the full lamp garden standing ready in November
+Denver,5,49.904,33.269,77.621,0.022,0.033,4a with the full lamp garden standing ready in November
+Denver,6,38.562,25.708,59.98,0.011,0.003,4a with the full lamp garden standing ready in November
+Denver,7,26.167,17.444,40.7,0.0,0.0,4a with the full lamp garden standing ready in November
+Denver,8,47.024,31.349,73.142,0.022,0.023,4a with the full lamp garden standing ready in November
+Denver,9,68.562,45.708,106.641,0.011,0.006,4a with the full lamp garden standing ready in November
+Denver,10,84.914,56.609,132.076,0.398,1.366,4a with the full lamp garden standing ready in November
+Denver,11,357.834,239.749,500.967,1.0,21.698,4a with the full lamp garden standing ready in November
+Denver,12,354.33,237.401,496.062,1.0,23.916,4a with the full lamp garden standing ready in November
+Minneapolis,1,159.8,107.066,223.72,1.0,23.536,4a with the full lamp garden standing ready in November
+Minneapolis,2,244.724,163.965,342.614,1.0,24.513,4a with the full lamp garden standing ready in November
+Minneapolis,3,70.788,47.192,110.104,0.946,8.381,4a with the full lamp garden standing ready in November
+Minneapolis,4,56.19,37.46,87.398,0.522,2.305,4a with the full lamp garden standing ready in November
+Minneapolis,5,51.209,34.139,79.651,0.129,0.313,4a with the full lamp garden standing ready in November
+Minneapolis,6,41.472,27.648,64.506,0.211,0.576,4a with the full lamp garden standing ready in November
+Minneapolis,7,43.357,28.905,67.438,0.086,0.085,4a with the full lamp garden standing ready in November
+Minneapolis,8,49.297,32.865,76.677,0.344,0.741,4a with the full lamp garden standing ready in November
+Minneapolis,9,63.982,42.655,99.518,0.5,1.589,4a with the full lamp garden standing ready in November
+Minneapolis,10,66.294,44.196,103.114,0.914,4.503,4a with the full lamp garden standing ready in November
+Minneapolis,11,298.319,199.873,417.646,1.0,24.792,4a with the full lamp garden standing ready in November
+Minneapolis,12,159.8,107.066,223.72,1.0,22.23,4a with the full lamp garden standing ready in November
+Phoenix,1,364.472,244.197,510.261,1.0,19.479,4a with the full lamp garden standing ready in November
+Phoenix,2,379.217,254.075,530.904,1.0,18.147,4a with the full lamp garden standing ready in November
+Phoenix,3,69.468,46.312,108.051,0.022,0.023,4a with the full lamp garden standing ready in November
+Phoenix,4,47.606,31.737,74.046,0.0,0.0,4a with the full lamp garden standing ready in November
+Phoenix,5,0.0,0.0,0.0,0.0,0.0,4a with the full lamp garden standing ready in November
+Phoenix,6,0.0,0.0,0.0,0.389,1.862,4a with the full lamp garden standing ready in November
+Phoenix,7,0.0,0.0,0.0,0.946,8.679,4a with the full lamp garden standing ready in November
+Phoenix,8,25.544,17.029,39.731,0.989,6.878,4a with the full lamp garden standing ready in November
+Phoenix,9,56.738,37.826,88.251,0.633,2.454,4a with the full lamp garden standing ready in November
+Phoenix,10,84.664,56.443,131.687,0.344,0.848,4a with the full lamp garden standing ready in November
+Phoenix,11,387.467,259.603,542.453,1.0,19.737,4a with the full lamp garden standing ready in November
+Phoenix,12,383.418,256.89,536.785,1.0,20.62,4a with the full lamp garden standing ready in November
+Seattle,1,254.378,170.433,356.129,1.0,25.578,4a with the full lamp garden standing ready in November
+Seattle,2,301.96,202.313,422.744,1.0,26.485,4a with the full lamp garden standing ready in November
+Seattle,3,52.845,35.23,82.195,0.925,6.703,4a with the full lamp garden standing ready in November
+Seattle,4,58.178,38.785,90.49,0.544,3.121,4a with the full lamp garden standing ready in November
+Seattle,5,54.939,36.626,85.452,0.204,0.633,4a with the full lamp garden standing ready in November
+Seattle,6,54.209,36.139,84.317,0.1,0.082,4a with the full lamp garden standing ready in November
+Seattle,7,53.944,35.962,83.904,0.022,0.04,4a with the full lamp garden standing ready in November
+Seattle,8,55.474,36.983,86.285,0.355,1.011,4a with the full lamp garden standing ready in November
+Seattle,9,66.205,44.137,102.975,0.744,3.478,4a with the full lamp garden standing ready in November
+Seattle,10,57.538,38.359,89.495,1.0,9.821,4a with the full lamp garden standing ready in November
+Seattle,11,278.282,186.449,389.594,1.0,26.721,4a with the full lamp garden standing ready in November
+Seattle,12,231.412,155.046,323.977,1.0,25.515,4a with the full lamp garden standing ready in November
+Atlanta,1,353.155,236.614,494.417,1.0,26.529,"4b. post from November to February, savings and eight boards else"
+Atlanta,2,358.301,240.061,501.621,1.0,25.653,"4b. post from November to February, savings and eight boards else"
+Atlanta,3,48.777,32.681,68.288,0.161,2.017,"4b. post from November to February, savings and eight boards else"
+Atlanta,4,89.096,59.694,124.734,0.033,1.677,"4b. post from November to February, savings and eight boards else"
+Atlanta,5,117.485,78.715,164.478,0.022,1.198,"4b. post from November to February, savings and eight boards else"
+Atlanta,6,141.523,94.821,198.133,0.0,0.427,"4b. post from November to February, savings and eight boards else"
+Atlanta,7,134.452,90.083,188.233,0.0,0.456,"4b. post from November to February, savings and eight boards else"
+Atlanta,8,137.687,92.25,192.762,0.022,0.995,"4b. post from November to February, savings and eight boards else"
+Atlanta,9,135.617,90.864,189.864,0.067,1.234,"4b. post from November to February, savings and eight boards else"
+Atlanta,10,96.914,64.932,135.68,0.086,1.505,"4b. post from November to February, savings and eight boards else"
+Atlanta,11,364.099,243.946,509.738,1.0,25.38,"4b. post from November to February, savings and eight boards else"
+Atlanta,12,346.442,232.116,485.019,1.0,25.48,"4b. post from November to February, savings and eight boards else"
+Denver,1,315.968,211.699,442.356,1.0,23.731,"4b. post from November to February, savings and eight boards else"
+Denver,2,353.332,236.732,494.664,1.0,20.283,"4b. post from November to February, savings and eight boards else"
+Denver,3,199.638,133.757,279.493,0.258,1.149,"4b. post from November to February, savings and eight boards else"
+Denver,4,309.256,207.201,432.958,0.111,1.016,"4b. post from November to February, savings and eight boards else"
+Denver,5,313.316,209.922,438.643,0.011,0.517,"4b. post from November to February, savings and eight boards else"
+Denver,6,330.047,221.132,462.066,0.0,0.237,"4b. post from November to February, savings and eight boards else"
+Denver,7,342.246,229.305,479.145,0.0,0.034,"4b. post from November to February, savings and eight boards else"
+Denver,8,322.178,215.859,451.049,0.0,0.28,"4b. post from November to February, savings and eight boards else"
+Denver,9,341.054,228.506,477.475,0.0,0.295,"4b. post from November to February, savings and eight boards else"
+Denver,10,299.045,200.36,418.663,0.054,0.65,"4b. post from November to February, savings and eight boards else"
+Denver,11,357.834,239.749,500.967,1.0,21.698,"4b. post from November to February, savings and eight boards else"
+Denver,12,354.33,237.401,496.062,1.0,23.916,"4b. post from November to February, savings and eight boards else"
+Minneapolis,1,159.8,107.066,223.72,1.0,23.536,"4b. post from November to February, savings and eight boards else"
+Minneapolis,2,244.724,163.965,342.614,1.0,24.513,"4b. post from November to February, savings and eight boards else"
+Minneapolis,3,49.985,33.49,69.979,0.559,2.127,"4b. post from November to February, savings and eight boards else"
+Minneapolis,4,97.067,65.035,135.894,0.233,1.531,"4b. post from November to February, savings and eight boards else"
+Minneapolis,5,226.169,151.534,316.637,0.022,1.083,"4b. post from November to February, savings and eight boards else"
+Minneapolis,6,162.958,109.182,228.141,0.011,1.023,"4b. post from November to February, savings and eight boards else"
+Minneapolis,7,197.38,132.245,276.332,0.0,0.385,"4b. post from November to February, savings and eight boards else"
+Minneapolis,8,158.214,106.004,221.5,0.0,0.918,"4b. post from November to February, savings and eight boards else"
+Minneapolis,9,105.203,70.486,147.285,0.056,1.133,"4b. post from November to February, savings and eight boards else"
+Minneapolis,10,73.618,49.324,103.066,0.215,1.662,"4b. post from November to February, savings and eight boards else"
+Minneapolis,11,298.319,199.873,417.646,1.0,24.792,"4b. post from November to February, savings and eight boards else"
+Minneapolis,12,159.8,107.066,223.72,1.0,22.23,"4b. post from November to February, savings and eight boards else"
+Phoenix,1,364.472,244.197,510.261,1.0,19.479,"4b. post from November to February, savings and eight boards else"
+Phoenix,2,379.217,254.075,530.904,1.0,18.147,"4b. post from November to February, savings and eight boards else"
+Phoenix,3,267.256,179.062,374.159,0.0,0.553,"4b. post from November to February, savings and eight boards else"
+Phoenix,4,361.262,242.045,505.766,0.0,0.016,"4b. post from November to February, savings and eight boards else"
+Phoenix,5,347.178,232.609,486.049,0.0,0.011,"4b. post from November to February, savings and eight boards else"
+Phoenix,6,323.219,216.557,452.507,0.1,0.345,"4b. post from November to February, savings and eight boards else"
+Phoenix,7,230.833,154.658,323.167,0.624,0.303,"4b. post from November to February, savings and eight boards else"
+Phoenix,8,171.634,114.995,240.288,0.473,0.556,"4b. post from November to February, savings and eight boards else"
+Phoenix,9,175.891,117.847,246.247,0.044,0.429,"4b. post from November to February, savings and eight boards else"
+Phoenix,10,231.503,155.107,324.105,0.0,0.518,"4b. post from November to February, savings and eight boards else"
+Phoenix,11,387.467,259.603,542.453,1.0,19.737,"4b. post from November to February, savings and eight boards else"
+Phoenix,12,383.418,256.89,536.785,1.0,20.62,"4b. post from November to February, savings and eight boards else"
+Seattle,1,254.378,170.433,356.129,1.0,25.578,"4b. post from November to February, savings and eight boards else"
+Seattle,2,301.96,202.313,422.744,1.0,26.485,"4b. post from November to February, savings and eight boards else"
+Seattle,3,11.266,7.548,15.772,0.581,2.789,"4b. post from November to February, savings and eight boards else"
+Seattle,4,54.825,36.733,76.755,0.267,1.711,"4b. post from November to February, savings and eight boards else"
+Seattle,5,136.234,91.277,190.728,0.043,0.907,"4b. post from November to February, savings and eight boards else"
+Seattle,6,166.812,111.764,233.536,0.0,0.865,"4b. post from November to February, savings and eight boards else"
+Seattle,7,236.066,158.164,330.492,0.0,0.467,"4b. post from November to February, savings and eight boards else"
+Seattle,8,133.168,89.222,186.435,0.032,0.957,"4b. post from November to February, savings and eight boards else"
+Seattle,9,98.302,65.862,137.623,0.122,1.069,"4b. post from November to February, savings and eight boards else"
+Seattle,10,31.589,21.165,44.225,0.634,3.392,"4b. post from November to February, savings and eight boards else"
+Seattle,11,278.282,186.449,389.594,1.0,26.721,"4b. post from November to February, savings and eight boards else"
+Seattle,12,231.412,155.046,323.977,1.0,25.515,"4b. post from November to February, savings and eight boards else"
+Atlanta,1,353.155,236.614,494.417,1.0,26.529,"4c. post from November to February, savings and four boards else"
+Atlanta,2,358.301,240.061,501.621,1.0,25.653,"4c. post from November to February, savings and four boards else"
+Atlanta,3,39.182,26.252,54.855,0.215,1.85,"4c. post from November to February, savings and four boards else"
+Atlanta,4,55.0,36.85,76.999,0.089,1.625,"4c. post from November to February, savings and four boards else"
+Atlanta,5,71.273,47.753,99.782,0.054,1.763,"4c. post from November to February, savings and four boards else"
+Atlanta,6,96.388,64.58,134.943,0.0,0.664,"4c. post from November to February, savings and four boards else"
+Atlanta,7,59.558,39.904,83.381,0.022,1.3,"4c. post from November to February, savings and four boards else"
+Atlanta,8,45.443,30.447,63.62,0.043,1.777,"4c. post from November to February, savings and four boards else"
+Atlanta,9,39.736,26.623,55.631,0.133,1.788,"4c. post from November to February, savings and four boards else"
+Atlanta,10,29.264,19.607,40.97,0.151,1.581,"4c. post from November to February, savings and four boards else"
+Atlanta,11,364.099,243.946,509.738,1.0,25.38,"4c. post from November to February, savings and four boards else"
+Atlanta,12,346.442,232.116,485.019,1.0,25.48,"4c. post from November to February, savings and four boards else"
+Denver,1,315.968,211.699,442.356,1.0,23.731,"4c. post from November to February, savings and four boards else"
+Denver,2,353.332,236.732,494.664,1.0,20.283,"4c. post from November to February, savings and four boards else"
+Denver,3,70.181,47.021,98.254,0.29,0.759,"4c. post from November to February, savings and four boards else"
+Denver,4,167.206,112.028,234.088,0.133,0.669,"4c. post from November to February, savings and four boards else"
+Denver,5,173.744,116.409,243.242,0.022,0.397,"4c. post from November to February, savings and four boards else"
+Denver,6,184.188,123.406,257.863,0.0,0.237,"4c. post from November to February, savings and four boards else"
+Denver,7,217.182,145.512,304.055,0.0,0.053,"4c. post from November to February, savings and four boards else"
+Denver,8,171.614,114.981,240.259,0.0,0.146,"4c. post from November to February, savings and four boards else"
+Denver,9,191.808,128.511,268.531,0.0,0.183,"4c. post from November to February, savings and four boards else"
+Denver,10,137.963,92.435,193.148,0.054,0.387,"4c. post from November to February, savings and four boards else"
+Denver,11,357.834,239.749,500.967,1.0,21.698,"4c. post from November to February, savings and four boards else"
+Denver,12,354.33,237.401,496.062,1.0,23.916,"4c. post from November to February, savings and four boards else"
+Minneapolis,1,159.8,107.066,223.72,1.0,23.536,"4c. post from November to February, savings and four boards else"
+Minneapolis,2,244.724,163.965,342.614,1.0,24.513,"4c. post from November to February, savings and four boards else"
+Minneapolis,3,30.171,20.215,42.24,0.667,2.983,"4c. post from November to February, savings and four boards else"
+Minneapolis,4,57.931,38.814,81.103,0.289,1.552,"4c. post from November to February, savings and four boards else"
+Minneapolis,5,141.712,94.947,198.397,0.043,1.014,"4c. post from November to February, savings and four boards else"
+Minneapolis,6,122.172,81.855,171.041,0.056,1.072,"4c. post from November to February, savings and four boards else"
+Minneapolis,7,139.992,93.794,195.988,0.0,0.345,"4c. post from November to February, savings and four boards else"
+Minneapolis,8,84.819,56.829,118.746,0.032,1.168,"4c. post from November to February, savings and four boards else"
+Minneapolis,9,37.343,25.02,52.281,0.111,1.635,"4c. post from November to February, savings and four boards else"
+Minneapolis,10,11.621,7.786,16.27,0.333,3.293,"4c. post from November to February, savings and four boards else"
+Minneapolis,11,298.319,199.873,417.646,1.0,24.792,"4c. post from November to February, savings and four boards else"
+Minneapolis,12,159.8,107.066,223.72,1.0,22.23,"4c. post from November to February, savings and four boards else"
+Phoenix,1,364.472,244.197,510.261,1.0,19.479,"4c. post from November to February, savings and four boards else"
+Phoenix,2,379.217,254.075,530.904,1.0,18.147,"4c. post from November to February, savings and four boards else"
+Phoenix,3,140.969,94.449,197.356,0.0,0.336,"4c. post from November to February, savings and four boards else"
+Phoenix,4,316.448,212.02,443.027,0.0,0.07,"4c. post from November to February, savings and four boards else"
+Phoenix,5,268.779,180.082,376.29,0.0,0.081,"4c. post from November to February, savings and four boards else"
+Phoenix,6,176.404,118.191,246.966,0.2,0.486,"4c. post from November to February, savings and four boards else"
+Phoenix,7,108.07,72.407,151.298,0.774,1.054,"4c. post from November to February, savings and four boards else"
+Phoenix,8,88.74,59.456,124.237,0.699,1.394,"4c. post from November to February, savings and four boards else"
+Phoenix,9,79.583,53.321,111.417,0.178,0.592,"4c. post from November to February, savings and four boards else"
+Phoenix,10,63.745,42.709,89.243,0.054,0.37,"4c. post from November to February, savings and four boards else"
+Phoenix,11,387.467,259.603,542.453,1.0,19.737,"4c. post from November to February, savings and four boards else"
+Phoenix,12,383.418,256.89,536.785,1.0,20.62,"4c. post from November to February, savings and four boards else"
+Seattle,1,254.378,170.433,356.129,1.0,25.578,"4c. post from November to February, savings and four boards else"
+Seattle,2,301.96,202.313,422.744,1.0,26.485,"4c. post from November to February, savings and four boards else"
+Seattle,3,1.142,0.765,1.598,0.731,4.336,"4c. post from November to February, savings and four boards else"
+Seattle,4,19.912,13.341,27.877,0.389,2.058,"4c. post from November to February, savings and four boards else"
+Seattle,5,50.14,33.594,70.196,0.086,0.96,"4c. post from November to February, savings and four boards else"
+Seattle,6,72.97,48.89,102.157,0.0,0.813,"4c. post from November to February, savings and four boards else"
+Seattle,7,140.486,94.125,196.68,0.0,0.294,"4c. post from November to February, savings and four boards else"
+Seattle,8,101.922,68.288,142.69,0.075,1.064,"4c. post from November to February, savings and four boards else"
+Seattle,9,28.059,18.8,39.283,0.278,2.224,"4c. post from November to February, savings and four boards else"
+Seattle,10,0.0,0.0,0.0,0.914,5.365,"4c. post from November to February, savings and four boards else"
+Seattle,11,278.282,186.449,389.594,1.0,26.721,"4c. post from November to February, savings and four boards else"
+Seattle,12,231.412,155.046,323.977,1.0,25.515,"4c. post from November to February, savings and four boards else"
+Atlanta,1,353.155,236.614,494.417,1.0,26.529,"for comparison: always on the post, full garden"
+Atlanta,2,358.301,240.061,501.621,1.0,25.653,"for comparison: always on the post, full garden"
+Atlanta,3,364.216,244.025,509.903,1.0,23.474,"for comparison: always on the post, full garden"
+Atlanta,4,364.022,243.895,509.631,1.0,22.687,"for comparison: always on the post, full garden"
+Atlanta,5,356.313,238.73,498.838,1.0,24.162,"for comparison: always on the post, full garden"
+Atlanta,6,348.444,233.458,487.822,1.0,21.972,"for comparison: always on the post, full garden"
+Atlanta,7,315.008,211.056,441.012,1.0,20.433,"for comparison: always on the post, full garden"
+Atlanta,8,323.991,217.074,453.588,1.0,20.905,"for comparison: always on the post, full garden"
+Atlanta,9,337.778,226.311,472.89,1.0,21.86,"for comparison: always on the post, full garden"
+Atlanta,10,380.39,254.861,532.545,1.0,24.462,"for comparison: always on the post, full garden"
+Atlanta,11,364.099,243.946,509.738,1.0,25.38,"for comparison: always on the post, full garden"
+Atlanta,12,346.442,232.116,485.019,1.0,25.48,"for comparison: always on the post, full garden"
+Denver,1,315.968,211.699,442.356,1.0,23.731,"for comparison: always on the post, full garden"
+Denver,2,353.332,236.732,494.664,1.0,20.283,"for comparison: always on the post, full garden"
+Denver,3,355.234,238.007,497.327,1.0,17.597,"for comparison: always on the post, full garden"
+Denver,4,361.548,242.237,506.167,1.0,14.848,"for comparison: always on the post, full garden"
+Denver,5,362.003,242.542,506.804,1.0,13.793,"for comparison: always on the post, full garden"
+Denver,6,357.822,239.741,500.95,1.0,13.221,"for comparison: always on the post, full garden"
+Denver,7,359.286,240.722,503.001,1.0,13.251,"for comparison: always on the post, full garden"
+Denver,8,369.387,247.489,517.142,1.0,15.606,"for comparison: always on the post, full garden"
+Denver,9,380.729,255.089,533.021,1.0,16.039,"for comparison: always on the post, full garden"
+Denver,10,376.648,252.354,527.307,1.0,18.192,"for comparison: always on the post, full garden"
+Denver,11,357.834,239.749,500.967,1.0,21.698,"for comparison: always on the post, full garden"
+Denver,12,354.33,237.401,496.062,1.0,23.916,"for comparison: always on the post, full garden"
+Minneapolis,1,159.8,107.066,223.72,1.0,23.536,"for comparison: always on the post, full garden"
+Minneapolis,2,244.724,163.965,342.614,1.0,24.513,"for comparison: always on the post, full garden"
+Minneapolis,3,354.177,237.299,495.848,1.0,24.045,"for comparison: always on the post, full garden"
+Minneapolis,4,356.348,238.753,498.887,1.0,21.378,"for comparison: always on the post, full garden"
+Minneapolis,5,365.371,244.798,511.519,1.0,19.665,"for comparison: always on the post, full garden"
+Minneapolis,6,362.741,243.037,507.838,1.0,22.839,"for comparison: always on the post, full garden"
+Minneapolis,7,364.642,244.31,510.499,1.0,22.404,"for comparison: always on the post, full garden"
+Minneapolis,8,355.922,238.468,498.291,1.0,23.459,"for comparison: always on the post, full garden"
+Minneapolis,9,361.097,241.935,505.536,1.0,24.379,"for comparison: always on the post, full garden"
+Minneapolis,10,361.598,242.27,506.237,1.0,25.297,"for comparison: always on the post, full garden"
+Minneapolis,11,298.319,199.873,417.646,1.0,24.792,"for comparison: always on the post, full garden"
+Minneapolis,12,159.8,107.066,223.72,1.0,22.23,"for comparison: always on the post, full garden"
+Phoenix,1,364.472,244.197,510.261,1.0,19.479,"for comparison: always on the post, full garden"
+Phoenix,2,379.217,254.075,530.904,1.0,18.147,"for comparison: always on the post, full garden"
+Phoenix,3,376.965,252.567,527.752,1.0,16.715,"for comparison: always on the post, full garden"
+Phoenix,4,368.015,246.57,515.221,1.0,12.582,"for comparison: always on the post, full garden"
+Phoenix,5,354.763,237.691,496.668,1.0,12.688,"for comparison: always on the post, full garden"
+Phoenix,6,349.104,233.9,488.746,1.0,14.996,"for comparison: always on the post, full garden"
+Phoenix,7,345.05,231.184,483.07,1.0,19.135,"for comparison: always on the post, full garden"
+Phoenix,8,317.603,212.794,444.644,1.0,19.425,"for comparison: always on the post, full garden"
+Phoenix,9,352.327,236.059,493.257,1.0,19.977,"for comparison: always on the post, full garden"
+Phoenix,10,391.326,262.189,547.857,1.0,19.551,"for comparison: always on the post, full garden"
+Phoenix,11,387.467,259.603,542.453,1.0,19.737,"for comparison: always on the post, full garden"
+Phoenix,12,383.418,256.89,536.785,1.0,20.62,"for comparison: always on the post, full garden"
+Seattle,1,254.378,170.433,356.129,1.0,25.578,"for comparison: always on the post, full garden"
+Seattle,2,301.96,202.313,422.744,1.0,26.485,"for comparison: always on the post, full garden"
+Seattle,3,353.579,236.898,495.011,1.0,27.617,"for comparison: always on the post, full garden"
+Seattle,4,353.4,236.778,494.76,1.0,22.773,"for comparison: always on the post, full garden"
+Seattle,5,358.505,240.198,501.907,1.0,21.135,"for comparison: always on the post, full garden"
+Seattle,6,360.721,241.683,505.01,1.0,21.221,"for comparison: always on the post, full garden"
+Seattle,7,367.975,246.543,515.165,1.0,21.615,"for comparison: always on the post, full garden"
+Seattle,8,370.981,248.557,519.373,1.0,26.227,"for comparison: always on the post, full garden"
+Seattle,9,367.031,245.911,513.844,1.0,27.659,"for comparison: always on the post, full garden"
+Seattle,10,339.372,227.379,475.12,1.0,27.525,"for comparison: always on the post, full garden"
+Seattle,11,278.282,186.449,389.594,1.0,26.721,"for comparison: always on the post, full garden"
+Seattle,12,231.412,155.046,323.977,1.0,25.515,"for comparison: always on the post, full garden"
