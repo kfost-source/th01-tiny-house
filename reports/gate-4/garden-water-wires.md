@@ -67,3 +67,22 @@ Ten points on the first version, among them: the hose proof tested another conta
 ## 6. Trial with clean water
 
 Each stop of section 2 by hand while water runs; every contact pulled in turn; button held; selector turned fast; then half B off and on: the button has to stay dead until the hose has been off.
+
+## 7. For the failure table
+
+Hazard and rule columns are a proposal. `one_failure` is "no" three times: the tape has two floats before it and the floor's tape behind it; a loop that stands costs plants only; the pH contact lies harmlessly until a loop has turned sour.
+
+```csv
+FM-W58,water,"Tape unit PTAPE in the pan under the garden's funnel, four contacts, the only one of its kind (E10, lines 438, 967, 968, 985)",Stops all loop pumps and both ways outward when the pan is wet,Goes on saying 'dry' with water in the pan; or says 'wet' in a dry pan,"Tape dirty or lifted off, unit dead with its contacts closed; loose wire","Dry: a leak at flap or wall joint runs over the pan's rim onto the garden's floor. Wet: all three loop pumps stand, plants on a thin film wilt within hours",2,2,3,Dry: the tape on the garden's floor. Wet: the program calls at once (line 985),"Two floats in the funnel, over relays of their own; the tape on the garden's floor stops the same pumps over line 438; a cut wire reads 'wet'",House water; water for the plants by hand,HZ-43,SYS-009; SAF-41,"P-82, tape wetted every month",ASSUMED,no,reports/gate-4/garden-water-wires.md
+FM-W59,garden,"Loop pump: its feed, or its rotor (E10, lines 970 to 978)",Moves plant food past the roots,Stands without power; or has power and a jammed rotor,"Loose wire, blown fuse, worn valve contact; root or grit in the rotor",That loop's plants wilt within hours; by the common feed all three loops,2,3,3,"Without power: the program names the loop within 15 minutes. Jammed rotor: every contact looks well, only eyes on the plants see it",None,The other loops when one pump stands; water by hand,HZ-43,SAF-46,A flow switch in each loop would name the jammed rotor; garden decides. Until then: look at every loop once a day,ASSUMED,no,reports/gate-4/garden-water-wires.md
+FM-W60,water,"pH contact LPH of the garden controller, the only one, in the feed of the three outward valves (E10, lines 970, 973, 976)","Holds loop water under pH 5, or after an acid alarm, inside the house","Stuck on 'right', or the probe reads too high","Welded contact, program fault, probe dirty or drifted","Sour loop water, at worst with a bottle of acid in it, goes out into the place's sewer, where it frees hydrogen sulfide beside whoever opens the sewer",4,1,4,Nobody by the contact itself; a hand strip before the change,"None by wire. Tanks of the house stay clear of it, since no pipe leads there; the hose ends in open air 3 m from the wall",Everything else,HZ-77; HZ-09,SAF-46; SAF-15,"A strip by hand before every WATER OUT, 5 or more, the same rule as for the can; monthly the controller's test: 'pH low' given by hand, the valves have to turn back. Both still to be added to handbook and P-82",ASSUMED,no,reports/gate-4/garden-water-wires.md
+```
+
+**FM-W54, one sentence for its control column:** Each coupling contact is one change-over that must have shown "empty" since the last move or power loss, or its way outward stays dead (KHOSA, KHOSB), so a contact that hangs is found at the next move.
+
+**P-82, steps to add:**
+
+1. Float lifted or tape wetted: the plants' three pumps stop too. A loop valve held off its end: only that loop's pump stops.
+2. Coupling: open one contact at a time while water runs; then half B off and on: the button stays dead until the hose has been off and on.
+3. Button held for ten seconds with the funnel's float lifted, then let the float down: no water starts.
+4. Controller gives "pH low" by hand: the valves turn back.
