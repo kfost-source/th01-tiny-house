@@ -1,0 +1,45 @@
+case,grid m,run to s,alarm s,place,head height m,limit broken s,seconds left after the alarm,first limit,doubt,"hand sum, seconds left",most pressure from room Pa,least Pa,force on the leaf N,"to slide it, least N","to slide it, most N"
+bed open,0.1,300,29.1,far bed window,1.35,132.0,102.9,sight,,
+bed open,0.1,300,29.1,far bed window,1.65,87.0,57.9,heat,,158 (83 to 230)
+bed open,0.1,300,29.1,far bed window,1.85,83.0,53.9,sight,,
+bed open,0.1,300,29.1,far bed window,1.95,82.0,53.0,heat,,
+bed open,0.1,300,29.1,far bed window,2.15,82.0,53.0,heat,,
+bed open,0.1,300,29.1,sun bed window,1.35,122.0,92.9,sight,,
+bed open,0.1,300,29.1,sun bed window,1.65,87.0,57.9,sight,,158 (83 to 230)
+bed open,0.1,300,29.1,sun bed window,1.85,83.0,53.9,heat,,
+bed open,0.1,300,29.1,sun bed window,1.95,72.0,42.9,heat,,
+bed open,0.1,300,29.1,sun bed window,2.15,71.0,42.0,heat,,
+bed open,0.1,300,29.1,pillow sun side,1.35,76.0,46.9,heat,,
+bed open,0.1,300,29.1,pillow sun side,1.65,60.0,31.0,heat,,
+bed open,0.1,300,29.1,pillow sun side,1.85,60.0,31.0,heat,,
+bed open,0.1,300,29.1,pillow far side,1.35,144.0,115.0,sight,,
+bed open,0.1,300,29.1,pillow far side,1.65,97.0,67.9,sight,,
+bed open,0.1,300,29.1,pillow far side,1.85,89.0,59.9,sight,,
+bed open,0.1,300,29.1,bed doorway,1.35,134.0,104.9,sight,,
+bed open,0.1,300,29.1,bed doorway,1.65,88.0,59.0,sight,,
+bed open,0.1,300,29.1,bed doorway,1.85,88.0,59.0,sight,,
+bed open,0.1,300,29.1,front door,0.55,216.0,186.9,sight,,
+bed open,0.1,300,29.1,front door,1.15,152.0,123.0,sight,,
+bed open,0.1,300,29.1,front door,1.65,111.0,81.9,sight,,
+bed shut,0.1,300,29.1,far bed window,1.35,85.0,55.9,sight,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,far bed window,1.65,81.0,52.0,heat,,114 (36 to 199),0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,far bed window,1.85,79.0,50.0,sight,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,far bed window,1.95,79.0,50.0,sight,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,far bed window,2.15,82.0,52.9,sight,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,sun bed window,1.35,92.0,62.9,sight,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,sun bed window,1.65,77.0,48.0,heat,,114 (36 to 199),0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,sun bed window,1.85,72.0,43.0,heat,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,sun bed window,1.95,72.0,43.0,heat,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,sun bed window,2.15,72.0,43.0,heat,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,pillow sun side,1.35,78.0,49.0,heat,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,pillow sun side,1.65,74.0,45.0,heat,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,pillow sun side,1.85,74.0,45.0,heat,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,pillow far side,1.35,96.0,66.9,sight,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,pillow far side,1.65,89.0,59.9,sight,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,pillow far side,1.85,87.0,58.0,sight,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,bed doorway,1.35,86.0,57.0,sight,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,bed doorway,1.65,82.0,52.9,sight,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,bed doorway,1.85,82.0,52.9,sight,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,front door,0.55,none,none,none,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,front door,1.15,none,none,none,,,0.0,-12.9,9.0,0.9,4.5
+bed shut,0.1,300,29.1,front door,1.65,none,none,none,,,0.0,-12.9,9.0,0.9,4.5
