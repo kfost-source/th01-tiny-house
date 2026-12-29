@@ -12,7 +12,7 @@ Also after three idle days, before a restart, and before every new acid bottle. 
 
 1. **Look at the screen first.** An alarm: write it down. **Acid alarm: [page 14](14-plant-food.md) first.** Busy: wait. Lamp "Can full" on: next part. <!-- dosing -->
 2. **Both climate units off, gas fans seen running, gas sensor quiet. Machine off.** Goggles, gloves. Window open or fan on. <!-- dosing -->
-3. **Pull the can out,** also before the leak tray above it: open the coupling at the can, both ends close by themselves. Tie the drain hose aside. Water in the trough: sponge, cup. Two thumb screws out, trough, funnel off. **Only then pull, straight and flat:** the rails above leave ⅛ in (4 mm).* <!-- dosing -->
+3. **Pull the can out,** also before the leak tray above it: open the coupling at the can, both ends close by themselves. Tie its hose aside. Pull the leak tape's plug. Water in the trough: sponge, cup. Two thumb screws out, trough, funnel off. **Only then pull, straight and flat:** the rails above leave ⅛ in (4 mm).* <!-- dosing -->
 4. **Dry the hollow round the lid with a cloth, gloves on:** drops from the machine gather there and may be acid. Then lid open, face to the side. The cup into the can; trough, sponge, funnel rinsed into it. **More than a few drops in the trough: the coupling leaks, machine stays off until mended.** Wait until foaming ends.* <!-- dosing -->
 5. **Stir first,** dip a clear cup, test with a strip for pH 5 to 9. After an alarm or a reset also with the garden's hand meter: **both must show 7 or more.** <!-- dosing -->
 6. **Under 7:** stir 4 oz (120 g) of baking soda into 1 pint (½ L) of water: under half dissolves. Stir all in slowly, rinse the cup into the can. Lid open, test after an hour. **Then still 6 to 7: no more soda, stir and wait.** Still under 6, or always short of 7: leave it full, machine stays off, call the maker. <!-- dosing, NO RULE -->
@@ -20,7 +20,7 @@ Also after three idle days, before a restart, and before every new acid bottle. 
 
 - [ ] **FRESH SODA IN: 4 oz (120 g) in 1 pint (½ L) of water, stirred, cup rinsed into the can. Tick this before every OK.** Forgotten: acid gets through.* <!-- dosing -->
 
-8. Lid on, can in until it clicks. Trough and funnel on, hose untied and coupled, then machine on. **Only now press OK.** It drains 1 L. <!-- dosing -->
+8. Lid on, can in until it clicks. Trough, funnel, tape's plug in, hose coupled, machine on. **Tray and trough dry? Reset. Only now press OK.** It drains 1 L. <!-- dosing -->
 
 ## The lamp "Can full" is on
 
@@ -32,9 +32,9 @@ Also after three idle days, before a restart, and before every new acid bottle. 
 4. Press OK, let it drain into the can. Test and empty once more, fresh soda in: acid may have waited inside. <!-- dosing -->
 5. Both pumps stood still and the can showed 7 or more: only now the bottle goes back. <!-- dosing -->
 
-**Power cut in a batch:** three cans may come. Fresh soda each time. Lamp on after a blackout: look at can, tray, then reset.* <!-- dosing -->
+**Power cut in a batch:** three cans may come. Fresh soda each time. Blackout, lamp on: look at can, tray, trough, reset.* <!-- dosing -->
 
-**Cleaning the machine, or telling it that the water is new:** with a tub, [page 14](14-plant-food.md). <!-- dosing -->
+**Cleaning the machine, or "new water":** with a tub, [page 14](14-plant-food.md). <!-- dosing -->
 
 ## Before a drive
 

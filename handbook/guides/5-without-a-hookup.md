@@ -19,6 +19,7 @@ Six roof panels, 27 kWh of battery, every planned saving built. **Simulated, rou
 | Atlanta | 65 | 150 | 150 |
 
 - **With the garden running it takes more,** and snow on the panels is left out of the count. In an older house 20 to 65 more days at a post.* <!-- climate -->
+- **Solar panels on the roof only. Connecting any panel that stands on the ground is forbidden.** <!-- SAF-09, electrical -->
 
 ## Saving
 
