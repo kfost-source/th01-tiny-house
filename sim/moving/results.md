@@ -37,13 +37,12 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | six, new ground | 16:15 | 15:00 |
 | six, waiting in the ground | 17:00 | 16:15 |
 
-## The evening before: 2:47 (1:42 to 4:50) of work for one, about half for two
+## The evening before: 2:08 (1:18 to 3:50) of work for one, about half for two
 
 | Step | Quick | Likely | Slow | From |
 | --- | --- | --- | --- | --- |
 | Belongings weighed and boxed; box B in the truck, two straps; the others beside it | 40 | 60 | 100 | our guess |
-| Ground panels in while they are DRY: in the morning there is dew | 14 | 24 | 40 | sim/service S15 |
-| Dosing machine and its can emptied, no acid left aboard; its two legs and diagonal on (eight bolts, 15 minutes) | 20 | 35 | 60 | our guess |
+| Dosing machine and its can emptied, no acid left aboard; its holder looked at | 10 | 20 | 40 | our guess |
 | Ripe things picked, vines tied, mushrooms harvested or cooled | 10 | 20 | 40 | our guess |
 | House packed by the loading plan, latches shut | 10 | 15 | 30 | our guess |
 | Waste tanks empty; after the last shower the water heater's breaker off, so that it cools | 8 | 13 | 20 | sim/service J05 |

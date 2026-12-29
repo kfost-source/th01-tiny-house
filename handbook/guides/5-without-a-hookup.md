@@ -19,7 +19,6 @@ Six roof panels, 27 kWh of battery, every planned saving built. **Simulated, rou
 | Atlanta | 65 | 150 | 150 |
 
 - **With the garden running it takes more,** and snow on the panels is left out of the count. In an older house 20 to 65 more days at a post.* <!-- climate -->
-- **Count without the loose ground panels:** connecting them is forbidden on any ground for now.*† <!-- SAF-09, M-43 -->
 
 ## Saving
 
@@ -41,4 +40,4 @@ Six roof panels, 27 kWh of battery, every planned saving built. **Simulated, rou
 - Know the next post before you need it: [Shore power](../routines/12-shore-power.md). <!-- NO RULE -->
 
 ---
-\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-43 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change.

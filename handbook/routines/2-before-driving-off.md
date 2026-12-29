@@ -24,7 +24,6 @@
 
 - [ ] **First the [meter inside](7-hitching.md): over its limit stay in.*** <!-- electrical, M-46 -->
 - [ ] Drinking water: 12 L (3 gal) sealed, soft pouches, on the heated cab's floor.*† <!-- M-42, guides -->
-- [ ] Ground panels out? **Dry only: switch off, unplug.** Wet: hands off.† <!-- SAF-09, M-43 -->
 - [ ] Shore lead, hoses, screens off or in. <!-- SAF-05 -->
 - [ ] **Red switch off, then [both steps](23-taking-the-steps-off.md): rear first; last person out by the front. Then [packing part 1](8-packing-the-truck.md), before the truck backs under.*** <!-- SAF-05, SAF-40 -->
 - [ ] All of [Hitching](7-hitching.md).* Anchors stay, caps on. <!-- SAF-05, SAF-17, SAF-27 -->
@@ -49,4 +48,4 @@
 - [ ] After 50 miles: wheel nuts again. <!-- SAF-31 -->
 
 ---
-\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-42, M-43, M-45 and M-47 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-42, M-45 and M-47 in the [list](../../interfaces/mismatches.md).

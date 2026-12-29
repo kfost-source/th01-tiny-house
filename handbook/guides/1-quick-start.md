@@ -41,7 +41,6 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 ## The next morning
 
 15. Morning and garden parts of [Every day](../routines/3-every-day.md). <!-- guides -->
-16. Ground panels stay packed.*† <!-- SAF-09, guides, M-43 -->
 
 ## May we sleep here tonight? Sleep elsewhere when
 
@@ -62,4 +61,4 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 | 77 °F (25 °C) or more | No child, helpless person or pet alone here. Card 3 |
 
 ---
-\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-39, M-43, M-45 and M-53 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-39, M-45 and M-53 in the [list](../../interfaces/mismatches.md).

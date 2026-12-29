@@ -41,9 +41,8 @@
 ## 3. Next day
 
 - [ ] Dosing machine: End parking. **No acid aboard yet:** [Plant food](14-plant-food.md).† <!-- SAF-15, M-55, dosing -->
-- [ ] Ground panels stay packed, on dry ground too, until an electrician has cleared them.*† <!-- SAF-09, M-43 -->
 
 The loop shower stays locked. <!-- SAF-33 -->
 
 ---
-\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-42, M-43, M-45, M-46, M-48, M-53 and M-55 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-42, M-45, M-46, M-48, M-53 and M-55 in the [list](../../interfaces/mismatches.md).
