@@ -10,7 +10,7 @@ L = M.LOOPS; NORMAL, JULY = 22.5, 30.0
 FULL = dict(leaves=38.9, sun_wall=40.0, roots=30.5)          # full marks with the pump at rest, params/th01.yaml garden_full_*
 STEP = 20.0                                                  # L, one delivery; the program starts none under .45 x 43 L of room
 LOW = .25 * 43                                               # L, the level unit's low mark (level_unit/unit_cases.cpp)
-SLOW_LEAF = 6.0                                              # L/min, leaf pump held back while it drains: 12 in all through the outside line (ASSUMED)
+SLOW_LEAF = 6.0                                              # L/min, leaf pump held back while it drains: plumbing's way outdoors takes 6 until a trial allows 12
 OPTIONS = {"A, B: 25 L all year": dict(low={n: l["moves"] for n, l in L.items()}, step=0), "C: 25 to 61 L, 12 L a delivery": dict(low={n: l["moves"] for n, l in L.items()}, step=12), "D: levels as today, one button": dict(low={n: FULL[n] - STEP for n in L}, step=STEP)}
 
 
@@ -52,14 +52,15 @@ if __name__ == "__main__":
         sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "sim/quick-move")); import target as T
         lev = T.fast | T.T["level"]; base = T.steps("leave", lev, ("tanks",)); S = lambda m, need, run=(0, 0, 0), **k: dict(min=list(m), run=list(run), needs=list(need), text="", **k)
         def add(run=None, acid=None, garden=None, stock=None, batch=0):
-            """Order by the rules: outside line seen and strength measured, then the button, which sends the loops past both dirty tanks; plant food first, acid after it, the rinse bag once the acid is out; both waste tanks last, their strips read when nothing more comes."""
-            s = copy.deepcopy(base)
-            if run: s["measure"] = S((2, 3, 7), ["look"]); s["tanks"] = S((1, 1, 2), ["measure"], run); s["waste"]["run"] = [4, 7, 12]          # measure: outside line in place, strength and pH of three loops, water into a strong one. 4, 7, 12: target.yaml, tanks emptied first
+            """Order by the rules: outside hose on and strength measured, then the button; plant food first, acid after it, the can when the loops have run out, the rinse bag once the acid is out; hose off, and both waste tanks last, at the same sewer opening, their strips read when nothing more comes."""
+            s = copy.deepcopy(base); end = ["tanks"]
+            if run: s["measure"] = S((3, 5, 11), ["look"]); s["tanks"] = S((1, 1, 2), ["measure"], run)          # measure: hose on 1, 2, 4 (reports/gate-3/garden-water-out.md), strength and pH of three loops, water into a strong one 2, 3, 7
             if stock: s["stock"] = S(stock, ["look"]); s["acid"]["needs"] = ["stock"]
-            if acid: s["acid"]["min"] = list(acid)
-            if garden: s["garden"] = S(garden, ["look"]); s["bag"] = S((1, 1, 2), ["acid"], (3, 5, 8)); s["out"]["needs"].append("garden"); s["waste"]["needs"].append("bag")
+            if acid: s["acid"]["min"] = list(acid); s["can"] = S((4, 6, 10), ["acid", "tanks"]); end = ["can"]
+            if garden: s["garden"] = S(garden, ["look"]); s["bag"] = S((1, 1, 2), ["acid"], (3, 5, 8)); s["out"]["needs"].append("garden"); s["waste"]["needs"].append("bag"); s["waste"]["run"] = [4, 7, 12]          # the bag's 22.5 L of clean water pass the front tank
+            if run: s["hose off"] = S((1, 1, 3), end); s["waste"]["needs"].append("hose off")
             if batch: s["batch"] = S((0, 0, 0), ["look"], (batch - 10, batch, batch + 5)); s["stock" if stock else "acid"]["needs"] = ["batch"]; s["tanks"]["needs"].append("batch")
             return s
-        D = (9, 12, 20); G = (6, 10, 17); A = (6, 11, 20)
+        D = (11, 15, 25); G = (6, 10, 17); A = (4, 6, 12)
         for n, s in {"their table, garden always at 25 L": add(), "D, one button": add(D), "D, and the can, plants, lids, feed tank, rinse bag": add(D, A, G), "the same, and the plant food into bottles, today's rule": add(D, A, G, (10, 15, 25)), "the same, a delivery just begun": add(D, A, G, (10, 15, 25), 30)}.items():
             q = T.odds(s)[0]; print(f"leaving, {n}: " + " / ".join(f"{x:.0f}" for x in T.three(s)) + f", drawn middle {q[1]:.0f}, 8 of 10 {q[0]:.0f} to {q[2]:.0f}")

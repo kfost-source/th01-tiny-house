@@ -1,0 +1,175 @@
+{
+ "dissolved_gas_percent_by_ph": {
+  "8": 9,
+  "7.5": 24,
+  "7": 50,
+  "6": 91,
+  "5.8": 94
+ },
+ "tank_l": {
+  "all": 99,
+  "half": 49.5,
+  "stop": 74.25
+ },
+ "cases": {
+  "likely": {
+   "sulfide mg/L": 3.0,
+   "tank half full, before": {
+    "ph": 7.5,
+    "gas_share": 0.24,
+    "air_l": 50,
+    "ppm": 205
+   },
+   "garden water up to the 75% stop": {
+    "ph": 7.1,
+    "gas_share": 0.42,
+    "air_l": 25,
+    "ppm": 247,
+    "bath_ppm": 2
+   },
+   "the same, a loop that holds a whole bottle of acid": {
+    "ph": 2.2,
+    "gas_share": 1.0,
+    "air_l": 25,
+    "ppm": 549,
+    "bath_ppm": 3
+   },
+   "a whole bottle in what comes": {
+    "ph": 1.9,
+    "gas_share": 1.0,
+    "air_l": 25,
+    "ppm": 549,
+    "bath_ppm": 3
+   },
+   "shower water of the same amount instead": {
+    "bath_ppm": 1
+   },
+   "all 84 L with the sewer open, tank's first air": {
+    "bath_ppm": 5,
+    "house_ppm": 1
+   },
+   "84 L with a whole bottle of acid": {
+    "bath_ppm": 12
+   },
+   "ceiling: every bit of sulfide as gas in the bath": {
+    "bath_ppm": 28
+   }
+  },
+  "bad": {
+   "sulfide mg/L": 10.0,
+   "tank half full, before": {
+    "ph": 7.5,
+    "gas_share": 0.24,
+    "air_l": 50,
+    "ppm": 682
+   },
+   "garden water up to the 75% stop": {
+    "ph": 7.2,
+    "gas_share": 0.4,
+    "air_l": 25,
+    "ppm": 796,
+    "bath_ppm": 5
+   },
+   "the same, a loop that holds a whole bottle of acid": {
+    "ph": 2.2,
+    "gas_share": 1.0,
+    "air_l": 25,
+    "ppm": 1830,
+    "bath_ppm": 11
+   },
+   "a whole bottle in what comes": {
+    "ph": 1.9,
+    "gas_share": 1.0,
+    "air_l": 25,
+    "ppm": 1830,
+    "bath_ppm": 11
+   },
+   "shower water of the same amount instead": {
+    "bath_ppm": 4
+   },
+   "all 84 L with the sewer open, tank's first air": {
+    "bath_ppm": 17,
+    "house_ppm": 2
+   },
+   "84 L with a whole bottle of acid": {
+    "bath_ppm": 38
+   },
+   "ceiling: every bit of sulfide as gas in the bath": {
+    "bath_ppm": 94
+   }
+  },
+  "very bad": {
+   "sulfide mg/L": 30.0,
+   "tank half full, before": {
+    "ph": 7.5,
+    "gas_share": 0.24,
+    "air_l": 50,
+    "ppm": 2047
+   },
+   "garden water up to the 75% stop": {
+    "ph": 7.2,
+    "gas_share": 0.37,
+    "air_l": 25,
+    "ppm": 2198,
+    "bath_ppm": 14
+   },
+   "the same, a loop that holds a whole bottle of acid": {
+    "ph": 2.2,
+    "gas_share": 1.0,
+    "air_l": 25,
+    "ppm": 5490,
+    "bath_ppm": 34
+   },
+   "a whole bottle in what comes": {
+    "ph": 2.0,
+    "gas_share": 1.0,
+    "air_l": 25,
+    "ppm": 5490,
+    "bath_ppm": 34
+   },
+   "shower water of the same amount instead": {
+    "bath_ppm": 13
+   },
+   "all 84 L with the sewer open, tank's first air": {
+    "bath_ppm": 46,
+    "house_ppm": 5
+   },
+   "84 L with a whole bottle of acid": {
+    "bath_ppm": 115
+   },
+   "ceiling: every bit of sulfide as gas in the bath": {
+    "bath_ppm": 283
+   }
+  }
+ },
+ "machine_can_9_l_at_ph_7_into_the_rear_tank": {
+  "likely": {
+   "ppm_before": 205,
+   "ppm_after": 204,
+   "ppm_after_with_120_g_of_soda_left": 48,
+   "ppm_in_1_m3_round_the_person": 2
+  },
+  "bad": {
+   "ppm_before": 682,
+   "ppm_after": 667,
+   "ppm_after_with_120_g_of_soda_left": 167,
+   "ppm_in_1_m3_round_the_person": 6
+  },
+  "very bad": {
+   "ppm_before": 2047,
+   "ppm_after": 1924,
+   "ppm_after_with_120_g_of_soda_left": 562,
+   "ppm_in_1_m3_round_the_person": 17
+  }
+ },
+ "roof_vent_ppm_in_light_wind": 1,
+ "own_way": {
+  "funnel_takes_l_min": 11,
+  "comes_l_min": 6,
+  "minutes": 15.1,
+  "litres": 84,
+  "hole_from_the_bath_window_mm": 426,
+  "kg_house": 3.35,
+  "kg_truck": 1.7
+ }
+}

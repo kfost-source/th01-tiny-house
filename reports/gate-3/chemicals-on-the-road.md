@@ -39,12 +39,12 @@ The garden uses about 0.12 L of each plant food stock and 0.03 L of acid a day (
 1. **About 10 days before:** no new packs. A 2 L fill lasts about 10 days until the machine asks for more (alarm at 0.8 L).
 2. **On the day, power on:** finish the last batch, empty the mixing tank by the machine's own service page. That water goes to the machine's own can, and on at pH 7 or more.
 3. **Stop the feeding and switch the machine off with all outlets off,** as its guide says, before any shutoff or coupling is opened. Pumps must not start while a hose is open.
-4. **Stock left in the tanks:** goggles, face shield and gloves on. One tank at a time through its shutoff into its own closed, labelled bottles: two of 1 L for each tank, because a sudden move can leave 2 L. Rinse water goes to the waste tank, A and B not at the same moment.
+4. **Stock left in the tanks:** goggles, face shield and gloves on. One tank at a time through its shutoff into its own closed, labelled bottles: two of 1 L for each tank, because a sudden move can leave 2 L. Rinse water goes by the garden's [own way outdoors](garden-water-out.md), A and B not at the same moment; every drain of the house is forbidden for it (2026-12-29).
 5. **Acid last, alone.** **Acid stays in the tubes and the coupler** and can spray or drip when it is opened: face away, coupler over the tray, caps on both ends at once. Close the bottle, wipe it, into its own tray. Wash the gloves. Never pour acid away and never into another bottle.
 6. **Only now empty the rinse water,** after the acid is locked away. At the new place it is refilled and tried **before** the acid box is opened. Two sealed bottles of eye rinse (about 1 kg) travel just inside the entrance, where they do not freeze, for a leak on the road.
 7. Bottles upright, lids tight, boxes locked. The departure list asks for it.
 
-**Nothing goes on the ground, into a storm drain, a ditch or a pond.** Nutrient water left in the loops goes into the waste tank or onto plants at the site, if the owner of the site allows it.
+**Nothing goes on the ground, into a storm drain, a ditch or a pond.** Nutrient water left in the loops goes by that way into the place's sewer, or onto plants at the site, if the owner of the site allows it.
 
 ## What must never travel together
 

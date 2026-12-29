@@ -2,7 +2,7 @@
 
 2026-12-25, [DEC-057](../../decisions/DEC-057.md), provisional. `python garden/acid/reject_can.py`. Acid SIMULATED with the machine's own unchanged program, 296 runs with 32 faults; the can CALCULATED. Nothing built or tried, no chemical-safety expert has read it.
 
-**Result: nothing from the dosing machine runs straight into the dirty tank any more.** Its drain hose ends in a small closed can with baking soda, under the machine. A person pulls the can out every day and pours it into the rear dirty tank through a capped funnel beside it, and only when a strip shows pH 7 or more. **Between can and dirty tank there is no fixed pipe at all.** The machine itself stays unchanged.
+**Result: nothing from the dosing machine runs straight into the dirty tank any more.** Its drain hose ends in a small closed can with baking soda, under the machine. A person pulls the can out every day and empties it with a hand pump **by the garden's [own way outdoors](garden-water-out.md), through the sun wall to the place's sewer,** and only when a strip shows pH 7 or more. **Changed 2026-12-29: this water is forbidden in every drain of the house,** the floor funnel into the rear dirty tank is gone. **Until that way is built and tried, the machine stays off and no acid is aboard.** The machine itself stays unchanged.
 
 **Why:** acid in old dirty water can release hydrogen sulfide, a deadly gas ([plumbing's page](../gate-2/dryer-water-and-acid.md)).
 
@@ -34,13 +34,14 @@ The machine's simulator forgets acid that is pumped while nothing flows. We let 
 - **120 g of baking soda, stirred into half a litre of water, after every emptying.** Only about 50 g dissolve in that at once; the rest lies on the bottom, dissolves in the first litres that come and is part of what the stirring reaches (from memory, 96 g a litre at 20 °C; the trial with thinned acid shows it). Rinse the cup out into the can. The whole bottle needs 84 g. Up to about 44 kg a year if it is emptied every day; money still to be priced.
 - **Air:** a small screened hole in the lid, plugged for carrying. The whole bottle gives off up to 24 L of carbon dioxide, under 0.1% of the air in the house (CALCULATED for 35 m³), so no pipe outside is needed.
 - All of polyethylene, nothing of metal. A shallow tray with a leak sensor under it. On the road it is empty.
-- **The funnel:** straight down into the rear dirty tank at x 4,352, y 590, in the free space behind the machine, with a trap and a gas-tight cap flush with the floor, so that nobody trips over it. Plumbing draws it.
+- **The port:** at the garden's front, x 1,610 to 1,640, y 762 to 798, z 442 to 474, behind a round opening in the lift-off cover. The hand pump's hose (3 m) fits only there; both ends shut by themselves. Its line leads through the sun wall to the sewer and has a valve, shut without power, that opens only with the outside hose on, funnel and pan dry and the loop pumps off (plumbing, [garden-water-out.md](garden-water-out.md)). The floor funnel at x 4,352, y 590 goes.
+- **The hand pump** bears 1 N acid, has a strainer so that undissolved soda stays in the can, and hangs beside the strips. It goes into the can only after soda, stirring and strip.
 - **Label:** "Rejected plant food. May hold acid. Baking soda first. Empty only when a strip shows pH 7 or more. Never add acid, chlorine or vinegar. Acid in a drain or dirty tank: everybody out, doors open, call from outside, say: possible hydrogen sulfide."
 
 ## What keeps acid out of the dirty tank
 
 1. **Soda is there before the acid,** enough for the whole bottle and nearly half as much again. Even a skipped strip then normally sends no acid.
-2. **No pipe leads on.** Nothing runs into the tank by itself; a person has to lift and pour.
+2. **No pipe leads to a dirty tank,** from can, tub or port. A person has to pump, and the pump's hose fits only the way outdoors. A bucket carried to a drain stays possible: only the rule and a label at each drain stop that.
 3. **A strip, after stirring.** After an alarm or a reset also the garden's hand pH meter: both must show 7 or more.
 4. **The machine stops at a full can** and stays off until somebody resets it.
 
@@ -55,7 +56,7 @@ At the latest every second day, and always before the machine runs again after t
 1. **Look at the screen. An alarm: write it down first. Not idle: wait,** or the batch is lost and fills two cans. Then machine off. Goggles and gloves on. Window open or fan on. Pull the can out, lid open, wait until nothing foams, face not over it.
 2. **Stir first,** then dip a clear cup and test it with a strip for pH 5 to 9. Acid can lie in layers.
 3. **Under 7:** add 120 g, slowly, dry or stirred into half a litre of water. Stir, leave the lid open, stir and test again after an hour. **Still between 6 and 7: only stir and wait,** the gas has to leave. Do not add more and more soda.
-4. **7 or more:** look whether the rear dirty tank has room. More than 8 L in the can: take the rest out with a jug first. Pour slowly through the funnel, close its cap.
+4. **7 or more:** outside hose on, its far end looked at, loop pumps off. Pump into the can, end into the port, pump it empty. **1 L of clean water after it.** Hose off, lid shut. No sewer: the same into a can outdoors, 13 L at most in each. No free can: machine off, acid bottle out.
 5. **Fresh soda in, tick it off.** Lid on, can back until the switch clicks, machine on, **press OK.** It then drains about 1 L and is ready.
 
 - **The lamp "Can full" is on: always treat it as a stuck acid pump.** The machine is dark and forgets its alarms, so it cannot tell you.
@@ -67,8 +68,8 @@ At the latest every second day, and always before the machine runs again after t
 - **Before every new bottle of acid:** test, empty, fresh soda, because 120 g are enough for one bottle only.
 - **Cleaning needs 40 L in one go.** Stopped in the middle, the machine starts it again from the beginning, for ever. So it goes into a tub of 60 L on the walkway, with hose and floats moved over and somebody beside it all the time:
   1. No cleaning after an acid alarm until an ordinary drain has gone into the can and tested 7 or more.
-  2. **Empty the rear dirty tank first:** it holds 61 L, and 45 must be free. Acid bottle out. **120 g of dissolved soda into the tub first.**
-  3. Afterwards stir and test with the **hand meter,** because the cleaner bleaches strips. 7 or more: jug by jug through the funnel.
+  2. **Outside hose on and looked at first,** or four free cans outdoors. Acid bottle out. **120 g of dissolved soda into the tub first.**
+  3. Afterwards stir and test with the **hand meter,** because the cleaner bleaches strips. 7 or more: by hand pump through the port, 1 L of clean water after it.
   4. **Where to stand** (climate thread, `gate2/cold-nights` b592cef, provisional): pour in the cleaner and press Start with both climate units off, gas sensor quiet, gas fans seen running, glass door open. Then shut the machine and watch from the aisle toward the front door, x 2,600 or less. The units stay off for the 35 minutes, so no cleaning when it is much colder than -5 °C outdoors.
   5. **The tub stands on the floor before the machine, about x 3,300 to 3,900, y from 720.** From x 2,600 it is 0.7 m away and in plain sight, and the way to the front door stays free. The way to the glass door does not: so everybody else stays on the front door's side.
 - **Measuring new water** (27 L) goes into the same tub, soda first, the same test. **Here the acid bottle stays in,** because the machine doses acid down to about pH 4.5 to measure. So nobody leaves the room.

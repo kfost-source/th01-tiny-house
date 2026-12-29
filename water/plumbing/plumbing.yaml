@@ -211,7 +211,7 @@ used:                        # fixture: where the water leaves the fixture (cent
   - {id: D2, thin: true, a: "Basin, dry trap", fixture: [1125, 685], at: [670, 870], into: "front, grey", size: "1 1/4 in", m: 1.0}
   - {id: D4, a: "Toilet, straight down", fixture: [300, 1227], at: [300, 1227], into: "front, toilet", size: "3 in", m: 0.3}
   - {id: D3, thin: true, a: "Kitchen sink, dry trap standing upright under the waste, no U-bend", fixture: [4456, 1851], at: [4340, 1635], into: "rear, kitchen", size: "1 1/2 in", m: 0.6, way: [[4456, 1851, 717], [4456, 1851, 250], [4340, 1635, 200], [4340, 1635, -140]]}      # middle of the pipe; sink from cad/route/kitchen.yaml (gate2/parts-library)
-  - {id: D9, thin: true, a: "Capped funnel for the dosing machine's can (DEC-057, provisional): poured out by hand, only at pH 7 or more. Cap gas-tight, flush with the floor", fixture: [4352, 590], at: [4352, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.2}
+  - {id: D9, thin: true, a: "WITHDRAWN 2026-12-29 (garden_way): the dosing machine's can goes outdoors by hand pump. Still in the sums as the careful side; to be left out by CAD. Was: capped funnel for that can (DEC-057)", fixture: [4352, 590], at: [4352, 590], into: "rear, kitchen", size: "1 1/4 in", m: 0.2}
   - {id: D7, a: "Heater's sump: relief valves, and the heater's drain if its own flap sticks. Under the wool box, dry trap upright in the floor", fixture: [122, 1657], at: [440, 1667], into: "front, grey", size: "1 1/4 in", m: 0.5}
 used_l_day: {"front, toilet": 12, "front, grey": 32, "rear, kitchen": 21}      # toilet sized for 12, 8 likely; shower 24 and basin 8; kitchen 12, cleaning 2, dosing machine 4.2, old plant water 2.9
 # Water that stays in a part after draining. Litres ASSUMED. breaks: what a freeze may crack
@@ -510,3 +510,29 @@ water_bay_holder:            # 2026-12-29: what holds the water treatment in the
     garden tank's front rail: [rear, 181, 281, 862, 962]
     glass door's stay: [rear, 300, 540, 0, 160]
   neighbour_bolts: {garden tank's ledge: [0.28, 1.2], garden tank's front rail: [0.42, 1.2]}      # kN on the hardest bolt, allowed
+garden_way:                  # 2026-12-29: the loops' water straight outdoors, past both dirty tanks. PROPOSED, on paper, asked by garden (gate4/garden-always-ready c46c8887). garden_gas.py
+  why: "loop water, pH 5.8 to 6, sets free more hydrogen sulfide in old dirty water and pushes the tank's air out"
+  loops: {leaves: [26.9, 6], sun wall: [32, 3], roots: [25.5, 3]}      # L at most and L/min, garden/quick_move.py
+  comes_l_min: 6             # until the trial: leaves alone first, then sun wall and roots together. 12, as the pumps could, only after it
+  bore_mm: 28.4
+  outside_mm: 32
+  losses: 10                 # entry, flap, two bends, wall and the speed itself, ASSUMED; the trial decides
+  flap_opens_mm: 15          # water it takes to open the soft flap, ASSUMED
+  lines: {outside_mm: 16, sun wall: [[1650, 114, 500], [1586, 114, 500]], leaves: [[1900, 132, 500], [1586, 132, 500]], roots: [[2040, 150, 500], [1586, 150, 500]]}      # each from its valve to its own mouth. The mouths look down into the open funnel, 8 over its edge and 2 over the tanks' rims (z 490): open air there ends every siphon and keeps the loops apart
+  funnel: {box: [1564, 1608, 12, 192, 376, 484], walls: "three walls between the four mouths, a lid with an air slot against splashes", runs_over: "notch into the pan below", float: "30 under the edge, stops all three pumps by wire; a second contact 10 higher does the same"}
+  pan: {box: [1562, 1610, 2, 204, 340, 356], why: "catches funnel, flap and wall joint; its own leak tape stops the pumps by wire. The garden's floor tray begins only at x 1,603"}
+  air: "standing tube of 10 on the hose's own coupling, outdoors, clipped to the wall, open at z 520: lets the air out that a belly in the hose would trap, and no sewer air comes in"
+  wall: {x: 1586, y_in: 40, y_out: -137, z_in: 396, z_out: 388, sleeve_mm: 36, cut_mm: 40}      # through the sun wall between entrance cupboard (to x 1,560) and sun tank (from x 1,612), under the garden rail's plates (from z 470)
+  can_line: {outside_mm: 16, way: [[1624, 774, 458], [1600, 774, 458], [1600, 700, 458], [1600, 690, 500], [1600, 172, 500], [1592, 172, 500]], port: [1610, 1640, 762, 798, 442, 474]}      # for the dosing machine's can, its cleaning tub and a loop whose pump is dead: port behind a round opening in the garden's lift-off cover, opens only to the hand pump's own coupling
+  can_line_end: "closed tube through the funnel's lid down to z 440, under the loops' mouths: no splash reaches them"
+  can_valve: "in the can line behind the port, shut without power; opens by wire only with hose contact shut, funnel and pan dry, loop pumps off. A hand pump has no current to cut, so this valve is its stop"
+  hand_pump: {hose_m: 3, l_min: [4, 8], why: "hangs beside the pH strips, goes into can or tub only after soda, stirring and a strip at 7 or more (tub: hand meter). Its end and the port shut by themselves until joined, so it can empty into no drain. Bears 1 N acid; a strainer keeps undissolved soda back; 1 L of clean water after every use"}
+  order: "garden and can first, dirty tanks last"
+  no_sewer: {can_l: 20, stop_l: 13, how: "a held button in the outside pocket, a new can for each press; vented caps, labelled garden and dosing water only. No sewer and no free can, or ice in the sewer: machine off, no acid"}
+  clean: "1 L of clean water after every use; lift-out strainer in the funnel, brush"
+  flap: "soft duckbill at the pipe's mouth in the funnel, drawn out upward: keeps sewer gas, insects and cold air out"
+  outside: {coupling: "1 1/4 in lever coupling with a contact, set back into the wall under a hinged lid flush with the skin; its shape fits neither the drinking water's thread nor the dirty tanks' 3 in", hose_m: 5, end: "a funnel of 200 across on a foot that sits IN the place's sewer opening, the hose hung 50 over it in open air, 3 m straight out from the sun wall and 300 or more under the hole: a jug goes in there too, and while it sits there the dirty tanks' hose finds no opening"}
+  current: {outward: "button held or pressed, hose contact shut (and seen open just before), both funnel contacts and pan tape dry, pH 5 or more and no acid alarm, 20 minutes at most", plants: "each loop's pump runs only with its valve's end contact at the plants' side", valves: "spring back to the plants without power: a condition for buying"}
+  kg_house: {three change-over valves with end contacts: 0.75, lines of 16: 0.25, funnel with float and lid: 0.2, wall pipe with sleeve and duckbill: 0.2, coupling with contact and lid: 0.25, pan with tape and air tube: 0.1, level sensors and button: 0.2, hand pump with hose: 0.9, line and port for it: 0.2, valve in the can line: 0.3}
+  kg_truck: {hose of 5 m with standing air tube: 1.3, funnel on its foot: 0.4}
+  minutes: {on: [1, 2, 4], off: [1, 1, 3]}      # hands, ASSUMED. on: lid, coupling, funnel into the opening, look at the end. off: lift, let run out, lid shut

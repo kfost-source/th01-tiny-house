@@ -16,7 +16,7 @@ an hour's notice, just fed: strength leaving / after a hot drive / with 5 L plai
 an hour's notice, delivery due: strength leaving / after a hot drive / with 5 L plain water {'leaves': [2.1, 2.2, 1.7], 'sun_wall': [2.6, 3.1, 2.0], 'roots': [2.4, 2.5, 1.9]}
 hours on the road from 25 L, lamps off, normal / hot {'leaves': [90, 40], 'sun_wall': [60, 27], 'roots': [60, 27]} | after a hot day's drive, 5 L poured in, lamps off, a hot day {'leaves': 49, 'sun_wall': 32, 'roots': 92} a normal day {'leaves': 111, 'sun_wall': 73, 'roots': 206}
 leaving, their table, garden always at 25 L: 55 / 88 / 155, drawn middle 99, 8 of 10 91 to 108
-leaving, D, one button: 63 / 96 / 167, drawn middle 109, 8 of 10 101 to 117
-leaving, D, and the can, plants, lids, feed tank, rinse bag: 63 / 100 / 175, drawn middle 113, 8 of 10 104 to 123
-leaving, the same, and the plant food into bottles, today's rule: 74 / 118 / 204, drawn middle 132, 8 of 10 122 to 142
-leaving, the same, a delivery just begun: 96 / 151 / 246, drawn middle 164, 8 of 10 154 to 175
+leaving, D, one button: 65 / 99 / 175, drawn middle 113, 8 of 10 104 to 122
+leaving, D, and the can, plants, lids, feed tank, rinse bag: 71 / 108 / 191, drawn middle 124, 8 of 10 115 to 133
+leaving, the same, and the plant food into bottles, today's rule: 74 / 114 / 200, drawn middle 131, 8 of 10 122 to 141
+leaving, the same, a delivery just begun: 96 / 149 / 245, drawn middle 163, 8 of 10 153 to 174
