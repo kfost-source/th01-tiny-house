@@ -6,8 +6,9 @@
 
 - **Few cold nights pass the test at 20:00 as planned (Minneapolis 4 of 152, Seattle none), because half A alone falls:** hot water, sockets and heating meet on it. [The page](gate-3/cold-evenings.md), SIMULATED.
 - **Proposal, no part and no food lost:** post's 24 A shared 14 and 10, showers over by 16:00, charge to 100% on cold afternoons. Good 30 A post: Denver 207 of 207, Minneapolis 151 of 152, Seattle 259 of 259. The first two steps alone: 200, 118, 211.
+- **Conditions:** dishes before 19:00, hob at most 30 minutes and off by 19:30; 14 A set back on a 15 A outlet (wiring's to solve before step 1 counts). A second separate reader's own model confirms the counts.
 - **Still fails often:** weak post, leaky house, a strong tool in the evening. The test itself stays as strict as it is.
-- Next: wiring's settings, the battery maker's word on 100%, a line on card 4, a week's trial on a real post. A separate reader checked the first version; the mends are read by their author only. Still to be copied to Kurt's computer.
+- Next: wiring's settings, the battery maker's word on 100%, a line on card 4, a week's trial on a real post. Two separate readers; the last mends are read by their author only. Still to be copied to Kurt's computer.
 
 ## Solar on the roof only, shared numbers revision 33 (2026-12-29)
 

@@ -5,7 +5,7 @@
 **Result: three steps, no new part and no food lost, bring nearly every cold night through on a good 30 A post:**
 
 1. **Share the post's 24 A as 14 for half A and 10 for half B,** in place of 12 and 12 (wiring's idea; a setting on the inverters' panels).
-2. **On cold nights both showers are over by 16:00** in place of 19:00. The water heater runs as always.
+2. **On cold nights both showers are over by 16:00** in place of 19:00, **dishes done before 19:00, hob at most 30 minutes and off by 19:30.** The water heater runs as always.
 3. **Charge to 100% on cold afternoons** in place of 95%. Open: the battery maker's word on it is unread.
 
 | Nights a year that pass at 20:00 and still at 22:00 | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
@@ -18,7 +18,9 @@
 | Steps 1 and 2, weak post | 175 | 71 | 32 | 104 | 70 |
 | All three, weak post | 194 | 100 | 116 | 109 | 111 |
 
-**Recommendation:** steps 1 and 2 now, step 3 as soon as the maker's word is read. **Step 3 matters for people:** with 1 and 2 alone 33 nights a year in Minneapolis and 48 in Seattle pass at 20:00 and fail at 22:00, so people leave late; with it 1 and 0. **A good 30 A post is enough; keep 50 A out of the design.**
+**These counts hold for a short hob and early dishes;** section "When people live otherwise" shows what longer and later costs.
+
+**Recommendation:** steps 1 and 2 now, step 3 as soon as the maker's word is read. **A separate reader's own model by the minute gives the same: 204, 126 and 235 with steps 1 and 2; 207, 152 and 259 with all three, the last 5% taking three hours** (Denver, Minneapolis, Seattle). **Step 3 matters for people:** with 1 and 2 alone 33 nights a year in Minneapolis and 48 in Seattle pass at 20:00 and fail at 22:00, so people leave late; with it 1 and 0. **A good 30 A post is enough; keep 50 A out of the design.**
 
 ## Is the guides' count right?
 
@@ -63,24 +65,34 @@ Nights that pass at 20:00 and 22:00, all three steps, good post:
 | **A tool of 0.6 kW every evening, 0.3 counted** | 170 | **63** | **26** | 103 | 59 |
 
 - **A leaky house, a weak post or a strong tool in the evening still sends people away on many nights.** The test finds that out by itself, partly only at 22:00. Rule of thumb: from 17:00 to 22:00 no heater, hair dryer or big tool on the sockets.
-- **A late hob hits half B, and 10 A makes that worse.** Counted by the minute with 95%: hob off by 19:38, 149 of 152 nights still hold in Minneapolis; hob until 19:59, 54. With 100%: all of them. So until step 3 stands: **hob off by 19:30 on cold nights.**
+- **The hob's length counts as much as its end.** It stands on half B, and 10 A makes a long one worse. Counted by the minute by the separate reader, nights that pass at both times:
+
+| Hob at full power, 1.8 kW | Denver | Minneapolis | Seattle |
+| --- | --- | --- | --- |
+| Steps 1 and 2: 30 minutes, off by 19:30 | 204 | 122 | 231 |
+| 40 minutes, off at 19:30 | 175 | 77 | 102 |
+| **60 minutes, off at 19:30** | **0** | **0** | **0** |
+| The same with 12 and 12 A | 132 | 28 | 5 |
+| All three steps, 60 minutes from 18:30 | 192 | 97 | 135 |
+
+- **Dishes after dinner,** water heated from 19:30 to 20:00: 192, 98 and 111 with steps 1 and 2; 207, 144 and 258 with all three. The row "dinner at 19:00" above moves only hob and hood.
 - **On nights that passed, the lower half stayed at 89.5% or more until 7:00** in every case counted, so the siren at 80% stays silent.
-- **On a weak post many passes are close.** The separate reader found 49 of 172 in Seattle within one point (counted with the resting heater). A meter that reads 2 points high lets such nights through; the night siren at 80% stays as the second line.
+- **On a weak post many passes are close.** The separate reader found 49 of 172 in Seattle within one point (counted with the resting heater). A meter that reads 2 points high lets such nights through; the night siren at 80% stays as the second line. On a good post with such a meter 197, 106 and 157 nights truly hold 90% with steps 1 and 2, and 207, 150 and 259 with all three.
 
 ## What it costs elsewhere
 
 - **Half B gets less from the post in deep cold.** Its lowest level in Minneapolis falls from 73% to about 40% on a good post, from 32 to 28% on a weak one, where 8 kWh a year of lamp light and extra fresh air are lost. Those are nights on which nobody is aboard.
-- **Smaller outlets and one inverter out:** the other settings of `system.yaml` count as before. 10 A lies close to the least of 9.5 A that the maker allows (wiring).
+- **14 A must be set back on a 15 A outlet, where 12 A is the most.** Today's 12 A happens to suit it, 14 would overload it: this is the one protection the change weakens. **So step 1 waits for wiring's answer: a line in the hook-up list at least, better a stop that needs no memory.** One inverter alone and 20 A outlets have their own settings in `system.yaml`. 10 A lies close to the least of 9.5 A that the maker allows (wiring).
 
 ## Asked of others
 
-- **Wiring:** `shore_limits` 14 and 10 in `electronics/power/system.yaml`, and in `post_hour.py`; half B's single minutes with 10 A; the battery maker's word on 100%.
-- **Control program:** `charge to` as a setting that stays at 95% until that word is read; then 100% by 17:00 on a post when the night's forecast is under 10 °C.
-- **Guides:** card 4 and the winter page: "Cold night: showers done by 4 pm, hob off by 7:30 pm, no big tool after 5 pm." The test itself stays word for word.
+- **Wiring:** `shore_limits` 14 and 10 in `electronics/power/system.yaml`, and in `post_hour.py`; half B's single minutes with 10 A; what keeps 14 A away from a 15 A outlet; the battery maker's word on 100%.
+- **Control program:** `charge to` as a setting that stays at 95% until that word is read; then up from 13:00 at the latest and held until 22:00, on a post when the night's forecast is under 10 °C. From 15:00 is too late: 130 nights in Minneapolis in place of 146, the showers' water takes half A's spare power.
+- **Guides:** card 4 and the winter page: "Cold night: showers done by 4 pm, dishes before 7 pm, hob at most 30 minutes and off by 7:30 pm, no big tool from 5 to 10 pm." The test itself stays word for word.
 
 ## Unproven
 
-- A separate reader checked the first version (clock, patching, energy sums hold) and found the germ lock and the late hob; this version answers both and is read by its author only.
+- Two separate readers (Claude). The first found the germ lock and the late hob in the first version. The second built a model of its own for this version: the core holds, seven findings, all worked in above; those mends are read by their author only. Hourly loads and habits come from the same house model in both.
 - Hourly means, one course of the day (ASSUMED), no sun counted; the tool of 0.3 kW on the sockets is a guess and decides much (table above). Trial: a week of cold evenings on a real post with nobody staying, meters read every minute.
 - Battery's real charge at 95 to 100% is slow; the 100% rows let it run at full speed, so they are the best case.
 
