@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**The dosing machine still has to pass its fault test.** Eye rinse, lock, vent, and the machine's leak tape and second hose are still to be finished and tried. **So no acid comes aboard yet.**† <!-- dosing, SAF-15, M-55 -->
+**The dosing machine still has to pass its fault test.** Eye rinse, lock, vent, and the machine's leak tape, second hoses and boot are still to be finished and tried. **So no acid comes aboard yet.**† <!-- dosing, SAF-15, M-55 -->
 
 **When it stops with an alarm, keep your finger off OK.** Find out why first.* <!-- dosing -->
 
