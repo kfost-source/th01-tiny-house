@@ -57,7 +57,7 @@ Under 20 mm to a hole is listed: there a plate loses up to a fifth of its value,
 | Rail B over the garden, one plate with the rack's upper bolt | sun, 3,160/2,365 | plate ends 5 mm from the hole of the garden window |
 | Garden rack, lower rear bolt, with the vine gutter's last | sun, 3,117.5/690 | plate ends 10 mm from the hole of the garden window |
 | Long floor plate 3, x 4,032 to 4,302 | floor, 4,167/685 | plate ends 7 mm from the hole of the overflow, up |
-| Dosing machine, two wall shoes | sun, 3,254/360 | plate meets that of: Water treatment vessels, back |
+| Dosing machine, two wall shoes | sun, 3,260/360 | plate meets that of: Water treatment vessels, back |
 | Control cabinet with home server | sun, 1,297/2,125 and 1,297/2,350 | its own plates meet: one longer plate |
 
 ## Above the battery
@@ -86,7 +86,7 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-10 | Garden glass front, front post head | Interior | ceiling | 1,541, 1,621 | 825 | 2,440 | 2 | 0.46 | roof, 0.65 | set | garden-front.md, sideways |
 | FP-11 | Garden glass front, middle foot that unbolts | Interior | floor | 2,600 | 825 | 0 | 1 | 0.71 | shared 2 | set | garden-front.md, one bolt gone |
 | FP-12 | Dosing machine, rear floor foot, four M8 | Garden | floor | 4,167 | 690 | 0 | 1 | 3.10 | shared 3 | drawn | DEC-089 and shell (DEC-083, section 4c): bolts x 4,137 and 4,197, y 670 and 710; 3.1 on the foot, 2.6 on one screw, which is the limit: 0.53 to 0.56 of the allowed with plate 3 of 6 mm |
-| FP-13 | Dosing machine, two wall shoes | Garden, Shell | sun | 3,254, 4,173 | 0 | 360 | 2 | 1.50 | shoe wall, 1.50 | drawn | DEC-089 and shell (DEC-083, section 4c): four M8 each, x 3,227 and 3,281, 4,146 and 4,200, z 306 and 383; kN of the hardest screw with one of four open, 1.0 on two others at once. The load is for one screw, not for the plate |
+| FP-13 | Dosing machine, two wall shoes | Garden, Shell | sun | 3,260, 4,167 | 0 | 360 | 2 | 1.50 | shoe wall, 1.50 | drawn | DEC-089 and shell (DEC-083, section 4c): four M8 each, x 3,233 and 3,287, 4,140 and 4,194, z 306 and 383; kN of the hardest screw with one of four open, 1.0 on two others at once. The load is for one screw, not for the plate |
 | FP-14 | Cleaning cupboard | Interior | sun | 1,335, 1,535 | 0 | 300, 1,750 | 4 | 1.75 | wall, 1.80 | set | 16 kg and 40 of contents (Interior, 05:54 UTC); plan 5: x 1,215 to 1,560, 849 deep. On the road 36 kg of contents, label 40 (DEC-084). Moved 60 to the rear, clear of the bath ladder's plate (DEC-083) |
 | FP-15 | Power bay, wall | Electrical | door | 3,145, 3,290 | 2,146 | 1,400, 2,360 | 4 | 2.24 | wall, 1.43 | set | 85 + 25 + 8 breaker panel (whether it hangs here is ASSUMED) + 12 frame + 48 wiring + 12 contactors and fuses + 10 for the two Master LV boxes of DEC-055, unless they are in the 12. Clear of its own hatch only at the rear end |
 | FP-16 | Power bay, wall under the hatch | Electrical | door | 2,264, 2,606, 2,955 | 2,146 | 1,355 | 3 | 2.24 | wall, 1.72 | set | the same body |
