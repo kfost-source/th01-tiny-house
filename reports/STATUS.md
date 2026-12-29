@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Battery's fire floor makes room for the hangers' knees (2026-12-29)
+
+- **Answer: a notch only at the two rear knees, and only in the loose edge strip.** The front knees end 69 mm ahead of the fire floor. The main board moves its edges 90 mm inward (y 480 to 1,666) and stays whole; a removable closing piece fills the place at each rear knee.
+- **Found on the way:** with the old edge a hanger's upper bolts had 10 mm to go in from the inside and need 90. And a knee's foot left bare lets the rail's web pass 200 °C after about 10 minutes at 800 °C, against 15 behind its board. Cure: a jacket of 25 mm wool on all four knees and a 10 mm cap on the hangers' tops. CALCULATED, hand sums, partly ASSUMED inputs.
+- **Still unmet, and now with a number:** the bare hanger below the rail leads heat round the fire floor. The metal at the rail's top, where the house floor is glued on, passes 75 °C after about 9 minutes at 800 °C (8 before the knees); 30 are asked. With the hangers covered below the rail about 19. Trailer and fire study have to find the cure together.
+- **Axles 20 forward and 15 back fit,** tightest 3 mm at the front rail angles; more than 4 back and the rear hanger is cut at x 3,748.
+- **Files:** [page](gate-3/fire-floor-at-the-knees.md), `sim/floor-pack/dec-055.yaml`, `knee_notch.py`, DEC-055. **Unproven:** everything about fire; the fire study still has to read it. About 5 kg more, ESTIMATED, still to go into the shared numbers. A separate reader found nine things, all worked in; these mends are read by the author only. **Next:** the house drawing; cover for the hangers below the rail.
+
 ## Wiring with solar panels on the roof only (2026-12-29)
 
 - **The ground panels are out of the power files, and all six roof panels are placed:** four on half A, two on half B, two controllers in place of four, at most 122 V in place of 183 ([the page](gate-3/solar-on-roof-wiring.md)). On paper; an electrician still has to judge it.
