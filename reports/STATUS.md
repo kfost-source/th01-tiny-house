@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Wires the control program asked for (2026-12-29)
+
+- **A leak that only the program or the panel sees now shuts the main water valve by wire** ([the page](gate-3/wiring-program-wires.md)). A stopped program leaves the taps dry; a wind-up clock gives water for 15 minutes and stays behind leak tapes, road lock and water lamp. On paper; an electrician still has to judge it.
+- **Seventeen new signal lines** for water lock, rinse, garden tank, drains, front corner and alarm test. 1.4 kg more (ASSUMED).
+- **A confirmed 30 A post is shared 14 A for half A and 10 for half B:** frost nights at or under 80% fall from 83 to 26 a year in Minneapolis, 39 to 2 in Denver, good post (SIMULATED). Without the person's word 12 and 12 stay.
+- **Next:** the program takes over the new names; a smoke alarm with a contact for its own sensor is to be found; travel places' contacts, `box_cool_1` and a tilt sensor are still to be drawn. Hot water and starting a battery half stay forbidden.
+- Still to be copied to Kurt's computer.
+
 ## Wiring with solar panels on the roof only (2026-12-29)
 
 - **The ground panels are out of the power files, and all six roof panels are placed:** four on half A, two on half B, two controllers in place of four, at most 122 V in place of 183 ([the page](gate-3/solar-on-roof-wiring.md)). On paper; an electrician still has to judge it.
