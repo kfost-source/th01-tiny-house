@@ -26,6 +26,18 @@
 
 **Next device: from the top. No tap until the last one has passed; then each cold tap for a minute.** Nineteen devices, about 12 minutes each.* **Three of the four carbon monoxide devices are still missing in the test switch.***
 
+## The dosing machine's own stops, once a month (planned)
+
+Machine idle, acid bottle out, [can emptied](17-rejected-food-can.md) by its rules: goggles, gloves, both climate units off, gas fans running. The lamp says: "Stopped. Look at can and tray, may be acid. Then reset." <!-- electrical, dosing, SAF-15, SAF-25 -->
+
+1. Lift the can's lower float (9 L): the feed pump has to stop. <!-- electrical, dosing -->
+2. Lift the upper one (13 L): pump, machine, drain valve off, lamp on. <!-- electrical, dosing -->
+3. Damp cloth on the leak tape: the same within 15 seconds.* <!-- electrical, dosing -->
+4. Tape dry again: the machine stays dark until somebody presses reset. <!-- electrical, dosing -->
+5. Can out: machine dark, lamp off. Can in: it comes back. <!-- electrical, dosing -->
+
+**One of the five fails: machine off, acid stays out until it is repaired.** <!-- electrical, dosing, SAF-15 -->
+
 ## Then it is a real alarm
 
 Everybody out, and the card for that alarm. Only the fire service or a qualified technician lets people back in. <!-- SAF-45 -->
