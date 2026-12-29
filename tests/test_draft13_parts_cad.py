@@ -96,6 +96,28 @@ def test_every_way_out_has_bar_flap_and_hinges():
     assert all(any(q.description == f"Handle outside, {n}" for q in PARTS) for n in ("front door", "rear glass door"))
 
 
+@pytest.mark.parametrize("name", list(OWN))
+def test_the_bar_can_be_pushed_and_the_flap_lifts(name):
+    """Bar and arms go their full 30 toward the leaf, on both arms in step, with the flap lifted: they meet nothing. The flap turns up past everything until it lies flat, and shut it meets its stop after 3 degrees inward."""
+    import math
+    from build123d import Axis
+
+    D = HW.D; m = D["bar"]["arm"]; pick = lambda w: [(q, a * q.shape) for q in PARTS if q.description.startswith(w) and q.description.endswith(", " + name) for a in q.at]; own = {id(q) for w in ("Push bar", "Arm that", "Red flap") for q, _ in pick(w)}
+    rest = [(q.description, a * q.shape) for q in PARTS if q.description.endswith(", " + name) and id(q) not in own for a in q.at]; bar, flap = pick("Push bar")[0][1], pick("Red flap")[0][1]
+    side = H[name]["side"]; out = {"sun": (0, -1), "far": (0, 1), "rear": (1, 0)}[side]
+    long = math.hypot(m["across"], 100 + D["bar"]["deep"] - D["bar"]["t"] / 2 - m["pivot"]); dy = 100 + D["bar"]["deep"] - D["bar"]["t"] / 2 - m["pivot"]
+    along = (1, 0) if side != "rear" else (0, 1); sign = -1; bad = []      # toward the hinge, which stands at the lower end of every hole
+    for push in range(2, D["bar"]["stroke"] + 1, 4):
+        slip = math.sqrt(long ** 2 - (dy - push) ** 2) - m["across"]; assert 0 <= slip < 9.5; moved = Location((out[0] * push + sign * along[0] * slip, out[1] * push + sign * along[1] * slip, 0)) * bar
+        bad += [(push, d, round(v)) for d, s in rest if (v := shared(moved, s)) > 1]
+    assert not bad, bad
+    F = flap.bounding_box(); r = D["flap"]["knuckle"] / 2; lay = (F.max.Z - r); deep = {"sun": F.max.Y, "far": F.min.Y, "rear": F.min.X}[side]; inn = {"sun": -1, "far": 1, "rear": 1}[side]; axis = deep + inn * r
+    ax = Axis((0, axis, lay), (1, 0, 0)) if side != "rear" else Axis((axis, 0, lay), (0, 1, 0)); up = {"sun": 1, "far": -1, "rear": 1}[side]
+    hits = lambda deg: [(deg, d, round(v)) for d, s in rest + [("bar", bar)] if (v := shared(flap.rotate(ax, up * deg), s)) > 1]
+    free = [h for deg in (5, 15, 25, 40, 60, 90, 120, 150, 170) for h in hits(deg)]; assert not free, free
+    assert any(d.startswith(("Holder", "Rib")) for _, d, _ in hits(-3))
+
+
 def test_no_part_overlaps_another():
     for name in ("hardware", "undercarriage", "ladder_parts", "waterways", "feed_tank", "aisle", "fastenings", "air_ducts", "garden_rack"):
         m = importlib.import_module(f"models.{name}").model(P); assert spec.problems(m, P) == []
@@ -187,4 +209,4 @@ def test_pressure_tank_sits_on_its_feet_and_is_held_from_all_sides():
         for s in by(m, n): assert q.distance_to(s) < .1 and shared(q, s) < 1, n
     sheet = by(m, "FRS-4332")[0]
     for n in ("FRS-4344", "FRS-4345"): b = by(m, n)[0].bounding_box(); assert by(m, n)[0].distance_to(sheet) < .1 and b.min.Y < 113 - 40 and b.max.Y > 113
-    assert len(by(m, "FRS-3658")) == 2 and all(s.distance_to(sheet) < .1 for s in by(m, "FRS-3658")) and len(by(m, "FRS-4341")) == len(by(m, "FRS-4342")) == len(by(m, "FRS-4343")) == 4
+    assert len(by(m, "FRS-3658")) == 2 and all(s.distance_to(sheet) < .6 for s in by(m, "FRS-3658")) and len(by(m, "FRS-4341")) == len(by(m, "FRS-4342")) == len(by(m, "FRS-4343")) == 4

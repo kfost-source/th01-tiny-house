@@ -8,14 +8,14 @@ parts_of: {}
 hinge: {pin: [8, 2], pin_d: 8, knuckle: 12, high: 60, middle: [19, 41], arm: [22, 26]}      # pin: windows page; the rest chosen. Three to an opening
 latch: {wide: 40, high: 40, free: 12, deep: 30, base: 5, strip_edge: 44, body: 12}      # strip_edge: inner edge of the seal strip from the hole's edge; base chosen; body: 8 clear of the striker, because the open leaf carries it 5 sideways before it is past
 striker: {past: 32, t: 16, to: 18, y: 106}      # reaches 32 past the strip to the claw, 16 thick, stands on the strip; to: outer end from the hole's edge, chosen
-bar: {deep: 45, high: 60, t: 23, feet: 6, carrier: [8, 40]}      # push bar's face stands 45 into the room; carrier on both uprights of the leaf, thickness and height, chosen
-flap: {gap: 8, t: 3, over: 6}      # red, over the push bar, hinged on the carrier; chosen for bath and doors
+bar: {deep: 45, high: 60, t: 12, stroke: 30, carrier: [8, 40], arm: {pivot: 112, across: 36, wide: 10, t: 5, pin: 6, from: [60, 20]}}      # push bar's face stands 45 into the room and goes 30 toward the leaf (covers.yaml; 20 of them free the latches, windows.yaml). It swings parallel on two flat arms whose pivots sit on a carrier ABOVE its way, and shifts up to 9 toward the hinge. t, carrier and arms chosen; from: pivots from the bar's ends
+flap: {gap: 8, t: 3, lip: 6, end: [12, 6], pin: 4, knuckle: 7}      # red, over the push bar, hinged at its upper front edge on a holder of its own, whose two ends stop it: shut it keeps a bump off the bar, lifted it folds up flat; chosen for bath and doors. end: room between bar and holder at the hinge side and at the latch side
 pull: {d: 16, out: 38, long: 160, edge: 62}      # D handle inside, to pull the leaf shut; chosen
 spring: {x: [150, 565], y: 130, below: 52, d: 20}      # gas spring at the head, sim/covers/covers.yaml
 guard: {x: [56, 894], z: [200, 310, 495, 625], high: 40, light: 20, strong: 25, wall: [3, 4]}      # four bars on the leaf of a bed window, sim/windows/bed_guard.py; z over the hole's foot (1,390)
 ribs: {x: [478, 650, 822], t: 4, y: [125, 179], z: [290, 515], window: [90, 148, 364, 436]}      # window: opening round the push bar and its way; chosen
 bed_flap: {x: [481, 819], y: [158, 183], z: [365, 435], t: 4}
-bed_bar: {x: [487, 813], z: [370, 430], carrier: [422, 446]}      # carrier passes 2 over the middle latch, chosen
+bed_bar: {x: [487, 813], z: [370, 430], carrier: [435.2, 474.8]}      # carrier between the bar's arms and the strong bar over them, chosen
 release: {rod: 8, x: 104, y: 90, z: [100, 670], loop: {y: 148, wide: 78, z: [80, 160]}}      # red loop and its rod behind the bars; x from the latch side's edge
 slide: 12            # the latches of the bed windows stand this much deeper on their slides
 outside: {grip: {d: 18, out: 44, z: [900, 1100]}, x: 53, lever: [14, 5, 160], stem: 10, key: {d: 22, z: 850}}
