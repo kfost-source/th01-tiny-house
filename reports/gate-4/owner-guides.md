@@ -279,3 +279,7 @@ Read by their author only.
 | Charged to 100% as well (maker's word still to be read) | 207 | 151 | 259 | 110 | 136 |
 
 **What stays hard:** a weak post, a leaky house or a strong tool every evening still sends people away on many nights, and with the first two steps alone 33 nights in Minneapolis and 48 in Seattle pass at 20:00 and fail at 22:00.
+
+## After a fire (2026-12-29)
+
+SAF-45's new sentence (provisional, shared numbers): **after any fire nobody tows the house or sleeps in it until an engineer has looked at the frame's rails,** since this aluminium stays weaker after it has cooled. It stands on card 1 behind going back in, and on top of the page before driving off. The pages say "any fire" and leave out the rule's 150 °C, because nobody at the house can tell how hot a rail was. The time the heat needs past the fire floor (5 to 6 minutes, CALCULATED elsewhere) stands on no page: every handbook page was searched, and none gives minutes to stay.
