@@ -37,16 +37,16 @@ arrive:
   - {id: water, min: [3, 5, 9], needs: [power], text: "Indoor valve opened, two-minute leak test, drinking tank starts to fill by itself; the garden waits for its acid, 5 L by hand into each tank by the next morning, lamps off"}
   - {id: alarms, min: [5, 8, 15], needs: [power], text: "Panel's own report on every alarm, then one press of each group, heard in every room; breakers tested; cards read"}
   - {id: hubs, min: [1, 1, 2], needs: [cool], text: "Panel's record of the hubs for the drive and the first hour read, without a gap; a hand near the hub is forbidden once the house is live"}
-garden:             # garden's answer (gate4/garden-always-ready c46c8887, reports/gate-4/quick-move-garden.md): 25 L all year is out, one button takes the tanks there; order and minutes as in its add(). Kept beside the list above, because garden/quick_move.py --times starts from that list
+garden:             # garden's answer (gate4/garden-water-outdoors a35980c1, reports/gate-4/quick-move-garden.md): 25 L all year is out, one button takes the tanks there, by a line of its own outdoors, past both dirty tanks (SAF-46); order and minutes as in its add(). Kept beside the list above, because garden/quick_move.py --times starts from that list
   change:
     acid: {min: [6, 11, 20], run: [2, 4, 8], text: "Goggles on, bottle closed, carried out in its lidded tub; can stirred, strip at pH 7 or more, emptied. The bottle stays behind only by the place's written yes and only if no collection point is open in time"}
     tanks: {min: [1, 1, 2], run: [9, 12, 20], needs: [measure]}
-    waste: {run: [4, 7, 12], needs: [acid, tanks, bag]}
+    waste: {run: [4, 7, 12], needs: [acid, bag]}
     out: {needs: [rooms, waste, plants]}
   add:
-    - {id: measure, min: [2, 3, 7], needs: [look], text: "Sewer valve open, front dirty tank low, strength and pH of three loops"}
+    - {id: measure, min: [2, 3, 7], needs: [look], text: "Outside line of the loops seen in place, strength and pH of three loops. LAYING AND TAKING OFF THE LINE IS OUTSIDE THESE SUMS: plumbing owes its minutes"}
     - {id: plants, min: [6, 10, 17], needs: [look], text: "Look and clips, ripe fruit off, trays tipped, lids, three plugs, 25 L feed tank run out"}
-    - {id: bag, min: [1, 1, 2], run: [3, 5, 8], needs: [acid, tanks], text: "Eye rinse bag runs out, after the acid has left"}
+    - {id: bag, min: [1, 1, 2], run: [3, 5, 8], needs: [acid], text: "Eye rinse bag runs out, after the acid has left"}
   bottles: {id: stock, min: [10, 15, 25], needs: [look], text: "Plant food into closed, labelled bottles, before the acid: today's rule; a shake trial could end it"}
 table: {id: table, min: [2.3, 3.5, 6.5], needs: [acid], text: "Table and stools into the truck, 3:30 for one, after the acid: until then the second person stays in the house (gate2/plan-5-places 70aa11f8, reports/gate-4/loading-plan.md)"}
 rules:              # which line leans on a rule that needs new wording, and what today's rule costs in its place. OPEN, nobody loosened anything
@@ -58,7 +58,7 @@ faster:             # what else could go, each still a question
   own power, no post: {power: {min: [6, 8, 13]}}
   own power, leaving: {out: {min: [3, 4, 7]}}
   powered legs: {hitch: {min: [13, 20, 34]}, unhitch: {min: [6, 9, 17]}}      # F1 of fast.yaml saves 2.5 of 6 for one
-weight:             # kg [low, likely, high]; x: middle from the front wall inside, mm. Beside the lines of quick.yaml
+weight:             # All of it but the last three lines is booked in sim/weight/chosen/items.yaml since revision 34 and stands here for its price. kg [low, likely, high]; x: middle from the front wall inside, mm. Beside the lines of quick.yaml
   front flight: {kg: [38, 43.7, 53], x: 1493, usd: [1300, 2200, 4200], why: "form E, glass fibre, turns over the sill onto the floor inside (gate2/plan-5-places 60191639); on the road its middle lies near x 1,550; range ASSUMED; price ASSUMED: about 6 kg of 22 mm laminate, grating, beams, two gas springs, catches, a shop's work left out"}
   rear flight: {kg: [37, 43.0, 52], x: 4100, usd: [1300, 2200, 4200], why: "the same, lies at x 3,418 to 4,660"}
   powered legs: {kg: [15, 35, 70], x: -100, usd: [2730, 3300, 4500], why: "sim/service/fast.yaml F1, the hand-cranked ones it replaces are not taken off; LEFT OUT of the target design"}
@@ -67,12 +67,8 @@ weight:             # kg [low, likely, high]; x: middle from the front wall insi
   fire floor: {kg: [4, 5.0, 7], x: 3090, usd: [0, 0, 0], why: "the battery's, more of it at the hangers' knees, known for the next count (reports/STATUS.md, solar on the roof only); its price belongs to the battery"}
   wiring: {kg: [2, 3.0, 4.5], x: 1500, usd: [700, 1450, 2500], why: "grounding monitor interrupter 1.5, faster filling 0.7, latch switches 0.8 (gate4/quick-to-move-wiring 422603c1); price of the switches at $100 each, ASSUMED"}
   buttons: {kg: [4, 7, 12], x: 2600, usd: [700, 1200, 2200], why: "three motor valves, latch, hub and tyre sensors, voltmeter; ASSUMED"}
-  table and stools stay: {kg: [8, 11.9, 15], x: 2865, usd: [80, 150, 300], why: "10 for the table and flat stools beyond the one booked, less 3.1 by two flat stools, tray 5 (interior)"}
-out:                # leaves the house, items.yaml on gate3/solar-on-roof 10fda76a
-  rear steps and beam: {kg: 54.9, x: 3406}
-  stops, straps and loops of steps and crates: {kg: 9.1, x: 4500}      # 14.7 less the glass door's stay 1.6 and one stool 4.0
-  sleeves and stronger plates for the front steps: {kg: 23.1, x: 1495}
-small_at_the_place: [2, 3.3, 5]      # quick.yaml's small parts, 10, without the leg pads, 6.7: they lie at the place with the straps
+  garden line: {kg: [1, 1.4, 2.5], x: 1610, usd: [0, 0, 0], why: "three valves, pipes, sensors (garden, ASSUMED); the line outdoors itself has no weight, price or minutes yet: plumbing"}
+  crates and chairs: {kg: [30.5, 30.5, 30.5], x: 4242, usd: [0, 0, 0], why: "ride in the truck; here only to show what it costs to take them aboard again"}
 no_straps_nights: {file: sim/twin/night_gusts.csv, factor: "1.86", error: "3.5"}
 level:              # tanks at travel level all the time: city water feeds taps and garden, waste valves empty the tanks by themselves every night, the morning's water still has to go; what is left to do at leaving. The machine keeps its tub empty between batches
   acid: {run: [0, 0, 0]}
