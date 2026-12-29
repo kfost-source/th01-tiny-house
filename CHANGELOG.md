@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shut-off valves in the refrigerant pipes settled (DEC-088, `reports/gate-3/rear-wall-leak.md`, section 8): none of our own. Cold evenings on a post decided in part (DEC-096).
 - Two steps that stay on the house (DEC-094, `reports/gate-2/quick-steps.md`, `sim/quick-steps/`): one stiff flight a door turns over into the house and lies on the floor for the road, 162 above the ground in use, 103.0 kg in, 87.1 out. The stand on wheels of DEC-092 falls away. A quicker proof for the window ladders at a prepared place, a latched tray for table and stools.
 - Outdoor climate units inside the road width of 2,438 (`reports/gate-3/units-inside-width.md`): units, trays and valves 60 mm nearer to the sun side, widest part 7 inside the line instead of 53 over; mount mirrored, wall plates agreed with the shell. The rear landing's handrail and the steps' stand clash now and have to be designed anew; the rear steps stay out of use until then.
 - Cold evenings on a post (`reports/gate-3/cold-evenings.md`, `sim/controls/evening_cures.py`): the post's 24 A shared 14 and 10, showers over by 16:00 and charging to 100% bring 151 of 152 cold nights in Minneapolis through the 90% test in place of 4, with the garden whole. Proposal; the test stays as strict as it is.
