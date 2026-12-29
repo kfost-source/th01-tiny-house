@@ -132,7 +132,7 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   CAN9: "Can under the dosing machine: less than 9 L, float 1"
   CAN13: "The same can: less than 13 L, float 2 of another make"
   CANIN: "The can stands in its place, switch under it with two contacts. Out for the daily emptying: machine dark, no lamp, on by itself when the can clicks back"
-  DTAPE: "Leak tray under the dosing machine dry, its tape whole"
+  DTAPE: "Leak tray and trough under the dosing machine dry, tape whole, its plug in"
   CANR: "Reset at the dosing machine pressed, after can and tray were emptied and the acid bottle taken out"
   CLK1: "Lamp clock 1"
   CLK2: "Lamp clock 2, on by itself"
