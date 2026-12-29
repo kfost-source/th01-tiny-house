@@ -33,6 +33,7 @@ relay_leaves:              # two leaves behind the room's panels: small relays a
   width: {relay4: 27, relay6: 35, timer: 22.5, slow: 35, watch: 22.5}      # with holder, A
   more: {FILT and RINT: [2, 22.5]}
   elsewhere: {tray: "KYR sits in the box over the rear door, rear_boxes.yaml"}
+  garden_box: [KHOSA, KHOSB, KFU1, KFU2, KGP, KOS, KOUTA, KOUTB]      # sheet E10's relays with their three clocks sit in a box of their own beside the garden's controllers: the leaves have no room left for them, and their wires are shorter so. About 330 of rail, two rows: 200 x 200 x 90 (ASSUMED), place still to be given by garden
 devices:                   # places round the house
   hob_buttons:             {box: [4425, 4545, 2106, 2145.9, 1230, 1330], from: drawn, why: "179 mm from the hob's end, over the sink's end: a hand reaches END without passing the pan. Tight against spray (IP65)"}
   kitchen_frost_sensor:    {box: [4635, 4656, 2088, 2096, 81, 89], from: drawn, why: "lowest cold corner of the sink cupboard"}

@@ -5,7 +5,7 @@
 ## In short
 
 1. **Both battery halves fill their capacitors together in about 3 minutes,** with a converter of 8 A each in place of 5.
-2. **A filling that is still short of FULL after 4½ minutes ends by itself and locks the half,** by a clock in each of the two stop ways. Only the professional's key frees it. That finds faults that a longer filling would hide.
+2. **A filling that is still short of FULL after 4½ minutes ends by itself and locks the half** ([DEC-101](../../decisions/DEC-101.md)), by a clock in each of the two stop ways. Only the professional's key frees it. That finds faults that a longer filling would hide.
 3. **Ten new lines** bring in the folded steps' latches, "step down and locked", the alarm boxes' word on heat, and a tilt alarm.
 4. **Both converters have a place in the power bay,** room side, beside the solar controllers.
 5. **Weight: 1.9 kg** (ASSUMED), 1.5 of them already named in the quick-to-move page. The relays take 0.7 W more, 11 Wh a night on battery; 48 of 77 Wh stay to spare, so the 95% at bedtime holds.
@@ -56,3 +56,17 @@ The larger converter is 186 x 130 x 70 mm (SOURCED, maker's sheet), too large fo
 ## 5. Unproven
 
 The converter is made to hold a voltage; an empty row looks like a short to it at first. On a bench: does it push 8 A through the whole filling, how long does FULL take cold and warm, and do both clocks end a filling with a 250 W heater across the row.
+
+## 6. For the failure table
+
+Written by the wiring thread for the owner of the table; hazard and rule numbers are a proposal (HZ and SYS columns to be checked there).
+
+```csv
+FM-P40,power,"Filling of a battery half's capacitors after a filling that somebody stopped halfway (E1, lines 113, 114, clock TQ)",Finds a fault that eats several hundred watts: such a row is late and locks,"The second filling starts from a part full row, reaches FULL in time and hides the fault",START pressed again within 45 minutes of an OFF in the middle of a filling,"The half closes onto a hidden fault of several hundred watts, which goes on heating in the power bay or on the bus",4,2,4,"Nobody at the start; later the half's charge meter, if somebody reads it",The half's main fuse and the battery box's own limit against a short; heat switches of the power bay at 75 °C; smoke alarm,Other half,HZ-01,SYS-007,"Written rule: wait 45 minutes. Yearly on the bench or by the professional: a 250 W heater across the row, both clocks have to end the filling",ASSUMED; CALCULATED,yes,DEC-101; reports/gate-4/wiring-start-and-contacts.md
+FM-P41,power,"Contacts of folded steps, latches, step down and tilt alarm (E4, lines 950 to 957)","Tell driver and people whether a step is home, down and locked, and whether the house stands level","A switch hangs on 'home', 'down' or 'level'","Dirt, ice, salt, bent magnet; a cut or shorted wire reads 'broken' instead","A step hangs loose on the road, or folds under a person; a slow tilt stays unnamed",4,2,2,The two latches of one step disagree; the eye on the walk round the house,Two bolts a step; a hand on every step on the walk round; the step's own lock,The rest of the READY row,HZ-75,SYS-019,"P-83, monthly",ASSUMED,yes,"reports/gate-4/wiring-start-and-contacts.md, section 2"
+```
+
+- **FM-P40 has no monthly test:** trying it means stopping a filling. The yearly try stands in its row.
+- **FM-P41 takes P-83, monthly, 3 minutes:** house parked, step by step: open one latch at a time, the panel has to name that latch as "out"; lift the step a hand's width, "down and locked" has to go; then lean the tilt alarm on its bracket by hand, `tilt_ok` has to go.
+
+**Weight in one figure: 0.4 kg on top of quick-to-move's list.** Of the 1.9 kg, 0.7 (filling) and 0.8 (step contacts) stand there already; new are tilt alarm, relays and rounding. The interrupter's 1.5 in that list is a third thing and stands in no sum of this branch.
