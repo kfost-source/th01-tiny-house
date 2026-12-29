@@ -11,7 +11,7 @@ front: {wide: 550, joint: [-374, -244], start: 414, tops: [-211, -422, -633], x:
   plate: {outline: [[-240, 95], [-240, 155], [-172, 155], [-90, 5], [114, 5], [114, -120], [300, -250], [240, -340], [114, -270], [70, -320], [-21, -320], [-21, -285], [19, -215], [19, -55], [-150, -55], [-150, 0], [-200, 95]]}}
 rear: {wide: 426, joint: [-140, -10], start: 180, tops: [-196, -412, -629], y: [898, 1381], free: [865, 1414], arm_z: -290, bar: {along: [112, 184], z: [-310, -210]}, first_tread_t: 8, second_tread_notch: [19, 180], ribs: [[40, 60, -240], [194, 214, -240]],
   plate: {outline: [[-240, 95], [-240, 155], [-172, 155], [-90, 5], [60, 5], [300, -90], [410, -414], [348, -480], [218, -358], [189, -330], [189, -310], [189, -280], [193, -202], [19, -202], [19, -55], [-150, -55], [-150, 0], [-200, 95]]}}      # free: between push bar's side, clear door width, aisle and walls. The first rear tread is a thin plate, as it lies over the guard bar; the plates lead over the bar and lean on its rear face in use only
-plate: {t: 22, strip: 60, down: 95, pin: 20, corner_radius: 30, of: laminate}      # solid glass-fibre sheet G10/FR4, cut in one piece; asked by wiring (gate3/quick-to-move-wiring.md, section 2)
+plate: {t: 22, strip: 60, down: 95, pin: 20, corner_radius: {front: 30, rear: 40}, of: laminate}      # solid glass-fibre sheet G10/FR4, cut in one piece; asked by wiring (gate3/quick-to-move-wiring.md, section 2)
 laminate: {break_mpa: 240, shear_mpa: 90, kg_m3: 1850, E: 18000}      # ASSUMED, crosswise values; the maker's sheet comes first
 rest_z: 8                      # what the lying flight keeps from the floor, on its mat
 spring: {anchor: [[-420, -290], [160, 1000]], crank: [40, 110], hand_n: 60, seat_nm: 20, lie_nm: 10}

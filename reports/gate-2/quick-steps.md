@@ -4,7 +4,7 @@
 
 **Result: one stiff flight, nearly the same at both doors. It turns on two pivots over the sill and lies on the floor inside for the road.** Nobody lifts it, nothing touches the ground, nothing hangs in road spray or on the crash guard. **A step that is up leaves its door free to open,** and one person tips it out from inside. The lowest part stays 162 above the ground. All that carries outside the wall is glass fibre.
 
-**Weight: 16 kg more than what they replace,** with the trailer's arms, the shell's hidden beams, covers and skirts. **The stand on wheels (DEC-092) is no longer needed,** nor are holders, arms and landing rails in the truck.
+**Weight: 6.5 kg more than what they replace,** with the trailer's arms, the shell's hidden beams, covers, skirts and a stay for the front door. **The stand on wheels (DEC-092) is no longer needed,** nor are holders, arms and landing rails in the truck.
 
 **Read twice by a separate reader:** the first drawing was refused (plates through the floor, rear flight wider than its door), the second and third accepted after mends. The mends of the third look are read by their author only.
 
@@ -52,13 +52,13 @@
 | Tightest place on the turn | 41 past the floor's edge; 5 to the bath wall, 21 to the door frame | 5 over the guard bar, 46 past the floor's edge, 5 on each side |
 | Turning weight; two gas springs | 24 kg; 512 N each | 23 kg; 508 N each |
 
-- **While the flight turns, the leaf stands past 90 degrees,** at its second stop: 150 for the glass door, 135 at least at the front. That stop gives way to a push.
+- **Each leaf stands held at 93 degrees, and that is enough for the flight to turn past it.** The wide stop of 150 falls away. [Sums](#the-doors).
 - **The plates cross the sill in slots,** two a door, 30 wide, 60 deep in the floor's edge, about 155 long, with rubber lips. The leaf shuts over them.
 - **Springs** at both sides of the doorway, anchors 1.0 m above the floor and at least 150 inside the wall's face: y 1,903 and x 4,483. Covers against fingers, dampers for the last part both ways.
 - **Catches:** two for lying, two that hold it down in use, the magnet of each switch on its bolt, and one switch more that closes only when the flight is fully down and locked. READY asks for "lying and locked". A red handle at the sill, in reach from outside, frees the catches for lying. In use only about 23 Nm press the flight down by itself, so the catches count.
 - **Against a flight stuck upright,** the one fault that would shut the door: each pivot turns on two surfaces, pin in plate and pin in pedestal, so one that seizes leaves the other. One red cord pulls the clips of both gas springs, for one hand. The flight then falls to the side it is pushed to, with 131 N at most. **A trial with each part blocked decides.** Until then: the other door, then the windows.
 - **A person inside** steps over the lying flight, up to 0.38 high and 1.2 long. Today's folded rear steps are 0.2 high and 1.3 long.
-- **On the road** (SAF-08, 1.5 on top): 0.7 kN up, 0.3 forward, 0.2 sideways for the whole flight; one catch alone holds 0.35. The rear flight ends 178 behind the table's tray, and the crates are gone.
+- **On the road** (SAF-08, 1.5 on top): 0.7 kN up, 0.3 forward, 0.2 sideways for the whole flight; one catch alone holds 0.35. Table and crates no longer ride in the aisle.
 - **Dirt:** a mat with a rim under each flight, washed with the floor.
 
 **Handrail, one lift-off piece a door,** glass fibre from end to end, about 5 kg, in two sockets on the flight's beam, latch side. It goes on after the flight is down and before a second person steps.
@@ -67,6 +67,24 @@
 - Rear: the outdoor units begin at y 1,500 and the leaf's edge passes at 1,460, too narrow for a rail. So the rail begins behind the units, x 5,215, y 1,480. Up to there the units close that side. They keep all their air and can be reached from behind once the rail is lifted off.
 - **Outside handle and release** of the catches: described, their drawing comes with CAD.
 - **Still missing:** a grip for the first step at both doors, and the rail's sums at its new sockets.
+
+## The doors
+
+Sums: `sim/quick-steps/rest.py`. No closer is planned: it would pull against the stay. A person shuts the leaf, and it latches.
+
+- **The glass door keeps its stay from [DEC-092's page](steps-on-and-off.md#the-glass-doors-stay),** a bar from an eye beside the door to a slide on the leaf's foot whose bolt drops in by itself. Its hole moves from 350 to 365 off the hinge line: 93 degrees. **The front leaf gets the same,** its eye at x 782. That bar lies above the floor's level, clear of the storm strap below it.
+- **Room between the leaf and the turning flight:**
+
+| mm | Front | Rear |
+| --- | --- | --- |
+| At the hinge, 1 of wear taken off | 9 | 11 |
+| At the leaf's free edge, 93 degrees | 54 | 51 |
+| Lost there by a gust of 20 m/s on the open leaf, play in the bar, 0.5 degrees of setting, leaf's twist 10, hinge wear 1 | 24 | 22 |
+| **Left** | **30** | **28** |
+| The edge would touch at | 89.3 degrees | 89.1 |
+
+- **So the leaf may fall back almost 4 degrees before it touches.** Twist and give are ASSUMED, and a gust pulls only 0.9 kN in the bar. The mock-up measures both.
+- **Slots:** under each plate a lined trough, 30 wide, 60 deep, 155 long, falling 2 degrees outward so that it drains; two rubber lips on top and one at the outer end. The leaf's foot carries a rubber sweep, because the plates stand 5 over the floor when the step is down.
 
 ## Against electric shock
 
@@ -102,7 +120,7 @@ Two people, 2 kN each, no further factor, worse side. All CALCULATED.
 | Shell | Two spring anchors a door, z 1,000 | 0.6 each |
 | **Trailer** | Two front arms, x 1,243 and 1,853, end y 2,262, z -300, slippery pad; its own sum: yes, 2.1 to yield | **6.3 inward each;** both people at one edge 6.7 |
 | **Trailer** | Guard bar's rear face, y 898 and 1,381, z -290, pads 40 x 60 of plastic, nothing fastened; its own sum: yes | **7.0 toward the house each side,** only while parked |
-| Doors | second stop at 135 to 150; socket for the front rail; number plate ahead of the guard bar's rear face | |
+| Doors | leaf held at 93 degrees; wall plate of the front stay, x 782, z 80: 4.9 along the bar with 890 N at the leaf's edge and 1.5; socket for the front rail; number plate ahead of the guard bar's rear face | |
 
 **Shell's answer (SIMULATED and by hand):** the floor alone is too weak; it holds with a hidden beam under each pedestal that stands on the frame, 5.2 kg for both doors. Lower pivots would ease it; the plates need about 125 to lie flat. **Trailer's covers on the guard bar** stay off the two strips where the plates pass: only 5 are free there.
 
@@ -115,9 +133,11 @@ Two people, 2 kN each, no further factor, worse side. All CALCULATED.
 | Hidden beams, shell's figure | 5.2 | |
 | Rear flight and beam; stops, straps and loops | | 54.9; 9.1 |
 | Sleeves on the frame; their stronger plates | | 17.4; 5.7 |
-| **House** | **103.0** | **87.1** |
+| Stay that holds the front leaf, ASSUMED; the glass door's second bar | 2.5 | 0.3 |
+| Stop bars of the folded steps; two load rings; one stool | | 5.5; 2.1; 4.0 |
+| **House** | **105.5** | **99.0** |
 
-**16 kg more than today.** On the newest base, about 5,642 with fire floor and fast hitching, the middle case becomes about 5,659 kg with the table's tray, **11 under the limit of 5,670.** If the rule asked for one person on the lowest tread instead of two, thinner plates would save about 7 kg more; the rule stays as it is. **Truck:** both landing rails, front flight, arms, holders, boards and the stand stay out.
+**6.5 kg more than today.** Crates' things and chairs, 30.5 kg, leave as well. The shared numbers count the middle case at about 5,655 kg without that last line and about 5,625 with it, 45 under the limit of 5,670. If the rule asked for one person on the lowest tread instead of two, thinner plates would save about 7 kg more; the rule stays as it is. **Truck:** both landing rails, front flight, arms, holders, boards and the stand stay out.
 
 ## Window ladders: quicker, with the same proof
 
@@ -133,20 +153,9 @@ Today about 20 minutes for two at every stop. **Proposed: the place carries the 
 
 **About 9 minutes for two in place of 20, ASSUMED** (6 to 14). It asks that the house stands on its marks within what the pins and the pivoting hooks take up: about 30 lengthwise and 20 in height (ASSUMED). Legs and marks have to show that first. A place without a slab keeps today's full check.
 
-## Table and two stools on the road
+## Table, stools and the aisle's crates
 
-**A latched tray on the aisle's floor, ahead of the lying rear flight:** x 2,490 to 3,240, y 865 to 1,515, up to z 220. Its two rails run on to x 3,884 under the flight, so it hangs on today's strap rings at both ends.
-
-| | A. Tray on the aisle's floor (chosen) | B. Hung on a cupboard door | C. In the truck, as today |
-| --- | --- | --- | --- |
-| Fixing | four of today's strap rings, two hooks and two turning latches, no new hole in the floor | new inserts in a light door | none in the house |
-| Height of the load | 0.1 m over the floor | 1 m or more | |
-| Hands | about 1 minute, ASSUMED | 2 | about 12, by the brief's list |
-
-- **How:** legs off; stools flat side by side, 711 long; tabletop and legs over them; a cross bar folds over and latches. Two aluminium rails 20 high keep the tray above the rings.
-- **Load:** 19 kg. Bump of 3 g, 1.5 on top, gravity off: 0.56 kN up in all; with one of four fixings open at most about 0.28 on each other one (CALCULATED). Forward 0.2 kN.
-- **Weight:** tray 5 kg, ASSUMED. Two flat stools of 1.9 kg each (SOURCED, in [the plan's small places](plan-5-places.md)) in place of the 4 kg booked give 4 back.
-- It is out of the way before the first night. The place it had before, x 3,900 to 4,650, now belongs to the flight.
+**They ride in the truck.** A latched tray in the aisle would have saved about 1:40 each way (ASSUMED) and cost 14.8 kg in the house: table 6, stools 3.8, tray 5. The crates' things and the outside chairs, 30.5 kg, move to the truck too, because the lying flight takes their place. Each thing's place: [loading plan](../gate-4/loading-plan.md). Today's stop bars and the two load rings at x 4,575 leave; the rings at x 3,884 hold the lying rear flight.
 
 ## Rear door: the red bar, and the fall off the front legs
 
@@ -160,7 +169,7 @@ Today about 20 minutes for two at every stop. **Proposed: the place carries the 
 
 | | Up | Down |
 | --- | --- | --- |
-| Front, from outside or inside | rail off, laid inside; free the catch; leaf to its second stop; tip the flight up and over until it lies and two catches click; shut the door | door open; free two catches; tip it out until the lower catches click; rail on; one adult steps on it |
+| Front, from outside or inside | rail off, laid inside; free the catch; tip the flight up and over until it lies and two catches click; shut the door | door open; free two catches; tip it out until the lower catches click; rail on; one adult steps on it |
 | Rear | the same, from inside; the last person leaves by the front, which is then tipped in from outside | the same, from inside |
 | Minutes a door, one person, ASSUMED | 2 | 2 |
 
@@ -175,7 +184,7 @@ Nobody stands within 1.3 m in front of the door while it tips.
 
 ## Next
 
-1. Third look by the separate reader; doors on the second stop and the slots.
+1. Shell on the wall plate of the front stay.
 2. Handrail, grips, catches and the sums still missing.
 3. CAD draws both states and the turn.
 4. Mock-up in wood: tipping, stepping over it, steps in the dark.
