@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Fire heat through the axle hangers: worse than thought, five cures compared (2026-12-29)
+
+- **Unmet: 30 minutes for the floor over the hangers.** As drawn its underside passes 75 °C after about 6 minutes at 800 °C and 5 at 1,000; the 9 in the section below left out the bare ends of the battery's cross tubes. That is under SAF-10's threefold escape time of 7.5. **No minute here is time to stay: everybody leaves at the first alarm.** The rail's hottest spot passes 250 °C after 15 and 9 minutes.
+- **Proposed: covers on all five ways of the heat,** hangers, axle tube, battery's tube ends, knee bars, thicker inner board: 19 and 14 minutes, about 24 kg. Gaps of 3 in 100 bring that down to 10 and 7. An insulating layer in the bolted joint, swelling paint and more bolts are out; a fire board under the glue is the longest together with the covers, 29 and 24, and the shell advises against it.
+- **All minutes stand on ASSUMED steady fire temperatures.** CALCULATED, coarse grid, nothing burned.
+- **Files:** [page](gate-3/rail-heat-at-the-hangers.md), `sim/floor-pack/rail_heat.py`, `rail_heat_covers` in `dec-055.yaml`. A separate reader with an own model found twelve things, all worked in; the new sums are read by the author only. **Next:** shell's run without glue and foam over the hangers; the fire study's reading; the weight; a proposed rule for rails that were hotter than 150 °C.
+
 ## Battery's fire floor makes room for the hangers' knees (2026-12-29)
 
 - **Answer: a notch only at the two rear knees, and only in the loose edge strip.** The front knees end 69 mm ahead of the fire floor. The main board moves its edges 90 mm inward (y 480 to 1,666) and stays whole; a removable closing piece fills the place at each rear knee.

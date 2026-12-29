@@ -163,3 +163,12 @@ def test_fire_floor_makes_room_for_the_knees():
     assert board["y"][0] < d["boxes"]["battery_1"]["y"][0] - 100 and board["y"][1] > d["boxes"]["battery_2"]["y"][1] + 100; q = N.bolt(); assert q["was"] < q["needs"] < q["now"]
     before, bare, kept = (N.heat(800, **a) for a in (dict(knee=False), {}, dict(jacket=25, cap=10))); assert all(u <= v for u, v in zip(kept[-1], before[-1])) and bare[-1][0] > 1.4 * before[-1][0] and N.past(kept, 1, 75) < 30 and N.past(kept, 2, 75) < 15
     assert (ROOT / "sim/floor-pack/knee_notch.txt").read_text(encoding="utf-8") == N.report()
+
+
+def test_covers_slow_the_heat_from_the_hangers():
+    """Cure 3 is the one in the CAD file and more than doubles the floor skin's minutes at 800 and 1,000 C; every cure stays under the 30 asked; covers without the battery's tube ends bring next to nothing; small gaps spoil the cure; the text file is the program's own."""
+    import rail_heat as R
+    c = R.D["rail_heat_covers"]; full = R.FULL; assert (c["hanger_jacket"]["wool"], c["inner_board"]["t"], c["knee_bar_wrap"]["from_the_upper_bolt"], (c["tube_jacket"]["outboard"], c["tube_jacket"]["inboard_of_the_hanger"])) == (full["low"], full["board"], full["knee_bar"], full["tube"]) and c["cross_tube_ends"]["length"] == full["ends"]
+    skin = {f: [R.when("floor skin 75 C", R.run(f, **k)) for k in R.CURES.values()] for f in (800, 1000)}; three = list(R.CURES).index(R.THREE); assert all(v[three] > 2 * v[0] and max(v) < 30 for v in skin.values())
+    assert all(v[i] < v[0] + 1 for v in skin.values() for i, n in enumerate(R.CURES) if n[:2] in ("1.", "2c")) and R.when("floor skin 75 C", R.run(800, **full, bare_part=.03)) < 12
+    assert (ROOT / "sim/floor-pack/rail_heat.txt").read_text(encoding="utf-8") == R.report()
