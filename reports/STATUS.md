@@ -94,7 +94,7 @@
 - **Two dangers entered on 2026-12-29:** on its legs without straps the house holds a real gust of 13 m/s on dry ground, 13.5 before (shell, deep cold); the forecast limit of 6 stays, with nothing to spare. And bare axle hangers lead a battery fire's heat past the fire floor: 5 to 6 minutes instead of 30, and less than three times the slowest way out (SAF-01, SAF-10, unmet; no minute is time to stay).
 - **Known, for the next count:** wiring about 2 kg lighter (two solar controllers in place of four, not taken off yet, so the list is on the careful side); 5 kg for the fire floor at the hangers' knees; build steps F1 and R2 follow the battery's new drawing (packer 10, bolts from the inside); outdoor units 60 mm toward the sun side, and with them new rear steps.
 - **Next:** leaving in about 1½ hours, the owner's newest choice (DEC-094); control program's round 8; house draft 13.
-- **Next free numbers:** DEC-096 (085 and 087 are free again; 081 controls, 094 leaving fast and 095 its trailer parts are given out), HZ-77, SAF-52, SYS-020, P-80, FM-P37, FM-C40, FM-W54, FM-K28, PT-77.
+- **Next free numbers:** DEC-098 (085 and 087 are free again; 081 controls and 097 the folding steps are given out), HZ-78, SAF-52, SYS-020, P-80, FM-P37, FM-C40, FM-W54, FM-K28, PT-77.
 - Still to be copied to Kurt's computer.
 
 ## Climate: the battery mark on a frost night, and the outlet's drip (2026-12-29)

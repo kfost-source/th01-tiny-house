@@ -85,6 +85,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | **SYS-007** Manual control | 5 | **main limits** (IT-16, IT-23) | incomplete | No switches for water heater and warmers, no hand control of the small fans | Choose the missing hand controls | Software and controls |
 | **SAF-39** No chemicals at the power bay | 5 | a piece (IT-01) | needs none | IT-01 looks only at the dosing machine, its spills, the bay and the battery box. Cleaning products, fuel, the heater exhaust, labels and a written acceptance are in no test; places are still to be drawn | Widen IT-01 to every chemical and fuel, then run it on the chosen plan | Electrical power |
 | **SAF-35** Cracked tank | 5 | a piece (IT-17, IT-53) | **none** | **Still to be shown:** on paper the new tray, as high as the tank, holds a cracked tank, also with its drain blocked. Where the drain comes out is still to be drawn; a pipe that bursts outside the tray is not caught | Draw the drain's end, away from any battery; then a trial with water | Water |
+| **SAF-46** Sewage stays out of the rooms | 5 | **main limits** (IT-44) | **none** | IT-44 is written, still to be run. **Fails as specified:** a stop at 90% leaves 12 L in the 120 L tank, the acid rinse needs 25. The controls still stop at 95% | Give the rinse its own container. A lower stop would come before the warning at 80%. Then draw vent and stop | Water |
 | **SAF-16** Stands safely when parked | 4 | a piece (IT-26, IT-48) | **none** | **Front legs fail by hand sum:** 1.5 times the load with one leg 20 mm low, 2.0 asked. It never tips, also with one leg gone. Frame when parked, tilt alarm and lock on the way up are in no test | Front legs of 52 kN or more | Structures |
 | **SAF-29** Snow and people on the roof | 4 | a piece (IT-26, IT-49) | **none** | Snow and one person hold away from the skylight; beside it the sag is 1/116 to 1/177 of the span, 1/180 asked. Hail is in no sum | Plate model with the opening, then an edge beam round the skylight | Structures |
 | **SYS-008** No internet | 4 | a piece (IT-23) | needs none | The run waits for the control design. Clock within 1 minute and 'never asks for a login' are not in IT-23 | Run IT-23 | Software and controls |
@@ -95,7 +96,6 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | **SYS-009** Leaks | 4 | **main limits** (IT-17) | incomplete | A leak at the tank or before the main valve. The spring valve takes up to 25 s, accepted for now, where 8 were counted; the 1.6 L in the pressure tank can feed a leak for about 190 s | Leak times again with the chosen valves | Water |
 | **SAF-24** No ultraviolet light on people | 3 | **main limits** (IT-43) | **none** | IT-43 is written, still to be run. The rule's limit is for 254 nm; the lamps named so far use LEDs, where the limit is about half, 0.1 microwatt/cm² | Ask in the parts search for a lamp with its own cover switch, and for its wavelength | Water |
 | **SAF-13** Caught water is not drinking water | 3 | a piece (IT-11) | incomplete | Age of the water only; lead, copper and germs need a laboratory | Choose filter and lamp | Water |
-| **SAF-46** Sewage stays out of the rooms | 3 | **main limits** (IT-44) | **none** | IT-44 is written, still to be run. **Fails as specified:** a stop at 90% leaves 12 L in the 120 L tank, the acid rinse needs 25. The controls still stop at 95% | Give the rinse its own container. A lower stop would come before the warning at 80%. Then draw vent and stop | Water |
 
 ## Every safety rule and its test
 
@@ -146,7 +146,7 @@ Sorted by harm (5 can kill several people), then by our judgment of urgency.
 | SAF-43 | HZ-26, HZ-65 | IT-26 | words only | none found | needs none |
 | SAF-44 | HZ-67 | IT-26 | words only | At least eight kinds of alarm are asked for | **none** |
 | SAF-45 | HZ-68 | IT-26 | words only | Owner's handbook, cards 1, 2, 6 and 9 | **none** |
-| SAF-46 | HZ-58 | IT-44 | **main limits** | First sum, sim/safety/first_limits.txt | **none** |
+| SAF-46 | HZ-58, HZ-77 | IT-44 | **main limits** | First sum, sim/safety/first_limits.txt | **none** |
 | SAF-47 | HZ-70 | none | **none** | reports/gate-3/network-security.md on its own branch | incomplete |
 | SAF-48 | HZ-29 | none | **none** | none found | **none** |
 | SAF-49 | HZ-73 | none | **none** | none found | **none** |
