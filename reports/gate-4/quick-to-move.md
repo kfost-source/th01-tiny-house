@@ -2,6 +2,8 @@
 
 > 2026-12-29, version 3, after a separate reader. Status: proposal, design stage, on paper only. Sums: `sim/quick-move/quick.py`, results in `results.txt`. **Minutes ASSUMED, sums CALCULATED, weights mostly ASSUMED or ESTIMATED.** No safety rule is loosened here. Where the proposal needs a rule reworded, it says so and waits for the rule's owner. Today's bans stay: nobody tows, sleeps aboard, or takes a flight of steps off or hangs one.
 
+**Second round, from the goal backwards: [quick-to-move-30.md](quick-to-move-30.md), about an hour and a half each way at a prepared place. It replaces the recommendation for the entry steps below.**
+
 **Owner's wish (2026-12-29):** solar on the roof only, and a house that can move at once, without a set-up and a reverse set-up.
 
 **Result: "at once" is out of reach while people live and sleep aboard. The steps' work falls by about three quarters, and the whole of leaving by about two hours.**
