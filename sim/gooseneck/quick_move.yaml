@@ -5,7 +5,8 @@ steps:                               # loads from interior, reports/gate-2/quick
   asked: 1.5                         # to yield
   front:                             # form D: treads fold away under the floor on links, held by a plate on each side that stands out from the rail's web. First sums; loads at the link pins come with interior's drawing
     people: 4.0
-    worse_side: 0.64
+    worse_side: 0.72                  # .5 + 165 / 750 by statics, the cross tube counted as no help
+    rail_kNm: 0.52                   # 890 N on the handrail, all on one side
     edge_y: 1997                     # house y 3,070
     web_y: 728.4
     x: [3557, 4307]                  # house 1,120 and 1,870
@@ -21,7 +22,7 @@ steps:                               # loads from interior, reports/gate-2/quick
     twist_kNm: 2.5                   # both sides together
     y: [-183, 357]
     lever_to_arm: 300                # bar's middle to the four bolts' middle, for the load downward
-    hook: {plates: 2, t: 6, front: 48, top: 60, toe: 20, pivot: [7402, 665], pad_z: 555, contact_z: 615}     # a C of two plates that slides over the bar from the front: over its top, down its front face, a toe under its lower front edge. The step's root leans on the bar's own rear face
+    hook: {plates: 2, t: 8, front: 48, top: 60, toe: 35, toe_high: 30, bar_radius: 15, pivot: [7402, 665], pad_z: 555, contact_z: 615}     # a C of two plates that slides over the bar from the front: over its top, down its front face, a toe under its lower front edge. The step's root leans on the bar's own rear face
 tread_push: {y: 87, wide: 480}       # part of the fixed tread behind the bar, where a pushing block meets it first
 chains:                              # SAF-32: coupler open or broken, truck braking
   masses: [5670, 3700]               # house at the limit, truck; the truck is pulled along (sim/road-and-parking/checks.yaml)
@@ -29,15 +30,16 @@ chains:                              # SAF-32: coupler open or broken, truck bra
   spare: 55                          # mm of chain over the bare need: play of hooks, half a link, and 90 of lift off the ball with the chains on
   turn: 90
   tilt: 6
-  nose_drops: 100                    # an open coupler no longer carries the nose, ASSUMED
+  nose_drops: [100, 238]             # ASSUMED with the coupler open; with the coupler gone the neck beams come down on the bed's sides
+  loaded_truck: 4700                 # pushes harder than the unladen one
   eyes:                              # [x, y] on the house, z over the ball's middle; anchors on the truck
     "at the pin beam (chosen)": {eye: [0, 180, 600], anchor: [0, 130, -60]}
     "at the coupler's collar": {eye: [0, 110, 250], anchor: [0, 130, -60]}
     "at the pin beam, anchors in the truck's rear pucks": {eye: [0, 180, 600], anchor: [280, 280, -60]}      # pucks' place ASSUMED, measure it on the truck
     "at the neck beams, within reach of a hand": {eye: [0, 733, 600], anchor: [0, 130, -60]}
-  cable: {eye: [0, 60, 600], anchor: [0, 130, -60], spare: 15}      # breakaway: switch under the pin beam, own eye on the truck
+  cable: {eye: [0, 110, 250], anchor: [0, 60, -60], long: 415}       # breakaway: switch on a stiff bracket that hangs from the pin beam beside the coupler, own eye on the truck, apart from the chains'
   breaks: 110                        # one chain, 3/8 in grade 70 or better, ASSUMED until bought; SAF-32 asks 55.6 at least
-  soft: 70                           # kN at which a soft link in each chain begins to give
+  soft: 80                           # kN at which a soft link in each chain begins to give
   room: {cab: 827, tailgate: 1276}   # sim/road-and-parking
 reach:
   house_half: 1210                   # half width of the raised part: whoever stands outside it is out from under the house

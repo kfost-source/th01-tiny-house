@@ -11,8 +11,8 @@
 | One driver for all legs and jacks | **Yes on paper,** with a slip adapter at each socket; a maker still has to allow it. The crank stays aboard |
 | Hubs read from indoors | **Yes, by wire.** What counts is the record of the drive: after one hour only 17 to 41% of the extra heat is left |
 | Neck prop | **The neck's strength is fine without it:** 12 times or more to yielding with four people over the pin. **Whether the front legs may be trusted alone is still open,** and that is what the prop is for. SAF-16 stays |
-| New front step, treads under the floor | **Yes,** hung from two side plates on the rail's web, 17 kg in place of 23 in the frame's lists. The loads per side come with interior's drawing |
-| New rear step | **The guard bar carries it, on hooks from the front.** Brackets behind the bar fail in the rule's crash push. The fixed tread behind the bar has to give way at 15 kN |
+| New front step, treads under the floor | **Yes on paper, if interior's form D holds** (first sums only so far): hung from two side plates on the rail's web, 17 kg in place of 23 in the frame's lists. The loads per side come with interior's drawing |
+| New rear step | **The guard bar carries it, on hooks from the front.** Brackets behind the bar fail in the rule's crash push. The fixed tread should end at the bar |
 
 ## Chains, cable, plug
 
@@ -27,11 +27,18 @@ The rule (SAF-32): coupler open, truck braking at 0.8 g, the hitch end stays in 
 
 - **The first version of this page hung them at the coupler's collar.** The reader found that the rule also covers a coupler that breaks, so they moved to the frame. The price is 100 more of run.
 - **Why it is so:** a chain has to be long enough for a right-angle turn. The further its two ends sit from the ball, the more slack that leaves when driving straight.
-- **A soft link in each chain, giving way at 70 kN.** Both chains sharing: the house runs 496 to 629 of the 827 to the cab, the second figure with the nose dropped by 100. **One chain doing all of it: 651 to 778,** a link then stretches up to 196 and takes 14 kJ. A link that gives at 55 kN would let the house reach the cab.
-- **So the chain has to be stronger than the rule asks:** 110 kN each instead of 55.6, about 3/8 in of a high grade. The eyes on frame and truck have to hold the same. **Link, eyes and the truck's anchors are still to be designed or found.** The nose falling on the bed is outside these sums.
-- **The rod:** glass fibre, 1,150 long with its grip, one on each chain hook and one on the breakaway cable, clipped under the neck beam. The person stands outside the edge of the raised part, |y| 1,250, with the hand over the bed's side; hooks lock by themselves. **Whether a person hits an eye 1 m away and half a metre down has to be tried with a mock-up first.**
+- **A soft link in each chain, giving way at 80 kN,** with chain and eyes for 110 kN instead of the rule's 55.6. How far the house runs, of 827 to the cab, for an unladen and a loaded truck:
+
+| | Both chains share | One chain does it all |
+| --- | --- | --- |
+| Coupler open, nose 100 lower | 614 to 630 | 736 to 780 |
+| Coupler gone, nose on the bed's sides, 238 lower | 731 to 747 | **852 to 895, reaches the cab** |
+
+- **So it clears with both chains sharing, also with the coupler broken off. One chain alone then reaches the cab.** Chains of equal length matter, and the pull test has to show the sharing. A link stretches up to 197 in the cases that clear, and takes 16 kJ. Rubbing on the bed's sides would help and is left out; the nose's fall onto the bed is outside these sums.
+- **Still to be designed: link, eyes, the truck's anchors, and the pin beam with this pull.** The reader's rough sum gives the beam 2.0 times to yield at 70 kN a chain and 1.3 at 110; hole and upright pull are left out there.
+- **The rod:** glass fibre, 1,150 long with its grip, one on each chain hook and one on the breakaway cable, clipped under the neck beam. The person stands outside the edge of the raised part, |y| 1,250, with the hand over the bed's side; hooks lock by themselves. **Whether a person hits an eye 1 m away and half a metre down has to be tried with a mock-up first.** On its straight line the rod passes the top of the bed's side almost touching.
 - **The chains can stay on while the coupler rises:** 103 of room, 90 wanted. So the order on the unhitching page stays: chains off last.
-- **Breakaway cable:** its own eyes, 60 from the middle line under the pin beam and 130 from it on the truck, apart from the chains. 702 long, it pulls after 230 of run and stays loose in a right-angle turn. The house's brakes need longer than that to build up, so the sums count them as dead.
+- **Breakaway cable:** its switch sits on a stiff bracket that hangs from the pin beam beside the coupler, its lower eye 60 from the middle line on the truck, apart from the chains. 415 long, it leaves 74 loose in the tightest turn and 102 for lifting the coupler, and pulls after 271 of run, before the chains at 383. The house's brakes need longer than that to build up, so the sums count them as dead.
 - **Plug:** socket and cable on the driver's side of the neck beam, y -790, z about 1,750; the truck's own socket sits in the bed's side wall. Both within reach of a hand. The cable needs a coil for right-angle turns.
 - **Law:** the federal rule for chains, [49 CFR 393.70(d)](https://www.law.cornell.edu/cfr/text/49/393.70), speaks of full trailers and asks for no more slack than turning needs; a trailer on a gooseneck ball is not named there. States differ, still to be read. [393.43](https://www.law.cornell.edu/cfr/text/49/393.43) asks for brakes that hold 15 minutes after a breakaway.
 
@@ -81,14 +88,15 @@ Loads from interior's [two steps](../gate-2/quick-steps.md) (branch `gate2/plan-
 
 **Front, treads that fold away under the floor:** an upright aluminium plate 10 thick on each side, x 3,557 and 4,307 (house 1,120 and 1,870), from the rail's web out to house y 2,283, z 395 to 700. A foot plate of 20 on four M12, a doubler inside the web at 4,307, a cross tube between the plates.
 
-- 3.3 kNm goes into the rail on the worse side. Foot plate 2.0 times to yield, rail's flanges 3.1, web 4.5 with the doubler and 1.6 without.
-- **Weak spot: how the load splits between the sides.** These sums give the worse side 64%. With all of it on one side the foot plate falls to 1.3.
+- 3.7 kNm goes into the rail on the worse side, 72% of the load by plain statics; today's steps bring 3.2. Foot plate 1.8 times to yield, rail's flanges 2.8, web 4.0 with the doubler and 1.4 without.
+- **Weak spot: the foot plate.** With a push on the handrail as well it has 1.57, with all of the load on one side 1.3.
 - 17.3 kg, in place of 23.1 in the frame's lists and 6.3 in interior's.
 - Lowest edge 395 over the road, higher than hangers and battery guard. Road spray reaches it: 24 pins to keep free.
 
 **Rear, 18.3 kN out at the pivot and in at the pad, 2.5 kNm of twist:** the bar holds 12 times, a crush tube with all of it 2.6, an arm plate 1.9, the bolts 2.2 before they slip.
 
-- **Hook:** two plates of 6 shaped like a C that slides over the bar from the front: 60 high over its top, 48 deep in front, a toe under its lower front edge. Pivot at x 4,965, z -180; the step's root leans on the bar's own rear face. **The toe is what holds it:** 12.6 kN a side. 1.8 times to yield, 3.9 kg a pair.
+- **Hook:** two plates of 8 shaped like a C that slides over the bar from the front: 60 high over its top, 48 deep in front, a toe 35 long and 30 high under its lower front edge. Pivot at x 4,965, z -180; the step's root leans on the bar's own rear face. **The toe is what holds it:** 16.6 kN a side. Front leg 1.66 times to yield, toe 2.1, 5.2 kg a pair.
+- **It presses on the bar's front face at mid-height.** Pressing 10 lower it would have 1.26, under the 1.5 asked, so a small raised land has to fix the place.
 - **Still to be drawn:** a stop against sliding along the bar, a bolt that keeps the hook from coming off forward, and what holds the folded step in road shake. No weld on the bar.
 
 **The guard bar in the crash rule's slow push.** Strength over need, 1.0 asked:
@@ -101,8 +109,8 @@ Loads from interior's [two steps](../gate-2/quick-steps.md) (branch `gate2/plan-
 | Brackets welded across the bar | 1.21 | 0.98 |
 
 - **All of this rests on crush tubes that give way at 215 kN each.** That is ASKED; a plain tube reaches about 380 and would bend the bar first. The press test decides.
-- **The fixed tread reaches 153 behind the bar.** A pushing block meets it first and presses on the bar's middle, which can take 15 kN there. So that part of the tread gives way at 15 kN or less when pushed, or it ends at the bar.
-- The bar moves 63 toward the house in a crash. Hooks leave 64 to the line of the rear wall.
+- **The fixed tread reaches 153 behind the bar.** A pushing block meets it first and presses on the bar's middle, which can take 15 kN there. So that part of the tread gives way at 15 kN or less **and drops clear:** 8 mm of rubble behind the bar is all the rule's push allows. **Ending the fixed tread at the bar is the simpler answer.**
+- The bar moves 63 toward the house in a crash. Hooks leave 64 to the line of the rear wall, so 1 mm on paper: in practice none.
 - **The rule read:** a guard's rear face lies [within 305 of the rearmost point](https://www.law.cornell.edu/cfr/text/49/393.86). Ours is 186 ahead of the outdoor units' rear face.
 
 ## Weight
@@ -121,7 +129,7 @@ A new coupler, stronger rear jacks and the eyes on the frame come on top and sti
 
 ## What the reader found
 
-Eleven points, by a separate reader. The heaviest: chains on the coupler leave with it; the first hook held by nothing but an unplaced bolt; the reach was reckoned with a person half under the house; the rear legs stood 500 too far back in the model. All four are mended above. **The mends themselves still need a second look.**
+Eleven points, by a separate reader. The heaviest: chains on the coupler leave with it; the first hook held by nothing but an unplaced bolt; the reach was reckoned with a person half under the house; the rear legs stood 500 too far back in the model. All four are mended above. **A second look** confirmed the sums and found that the breakaway cable would have pulled while the coupler was lifted, that one chain alone reaches the cab, and that the hook's toe was too short for the bar's round edge. These are mended or stated above; it found nothing that stands against handing this over as a provisional paper design. The last sizes of hook and cable came after it.
 
 ## What comes next
 
