@@ -16,7 +16,7 @@
 
 - [ ] Pick, tie vines, mushrooms. Dosing machine, its can empty, its holder looked at, no acid travels. <!-- food, dosing -->
 - [ ] Belongings boxed; box B into the [truck](8-packing-the-truck.md). <!-- guides -->
-- [ ] Waste tanks empty. Last shower over: water heater's breaker off. **It still scalds next morning.** <!-- SAF-34, guides -->
+- [ ] Shore plug out, waste tanks empty, plug in. Water heater's breaker off. **It still scalds next morning.** <!-- SAF-34, guides -->
 - [ ] **Ladders, prop, anchors stay tonight.** <!-- SAF-16, SAF-17, SAF-40 -->
 
 **The day**

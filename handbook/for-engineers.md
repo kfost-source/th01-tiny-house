@@ -6,7 +6,7 @@ Owners need nothing on this page.
 - **`NO RULE`** marks common advice that stands in no document of this project. Each needs a yes from the right professional.
 - **\* provisional. † rests on something still to be designed, or on rules that disagree.** Those are M-33 to M-55 in the [list of mismatches](../interfaces/mismatches.md).
 - Behind card 13, with what the design needs: [leaving a live house](../reports/gate-4/leaving-a-live-house.md). Valid only after the wet test of steps and rail.
-- **Label on the can:** "Rejected plant food. May hold acid. Baking soda first. Empty only when a strip shows pH 7 or more. Never add acid, chlorine or vinegar. Acid in a drain or the dirty tank: everybody out, doors open, call from outside, say: possible hydrogen sulfide."
+- **Label on the can:** "Rejected plant food. May hold acid. Baking soda first. Every drain and dirty tank forbidden. Out only by the garden's own way outdoors, when a strip shows pH 7 or more. Never add acid, chlorine or vinegar. Acid in a drain or the dirty tank: everybody out, doors open, call from outside, say: possible hydrogen sulfide."
 - Pictures still to be drawn: [list](../reports/gate-4/handbook-pictures.md).
 - Rules follow the safety review of 2026-12-24.
 - Still missing from the brief's list of owner documents: the list of protections with their dates (branch `gate3/protections`).

@@ -10,7 +10,7 @@
 
 **The day before**
 
-- [ ] **Both waste tanks empty.** Left after draining, at most: 3 L (3 qt) in front, 2 L (2 qt) at the rear, 4 L (1 gal) in the drinking tank.* <!-- SAF-05, guides -->
+- [ ] **Shore plug out. Both waste tanks empty.** Left after draining, at most: 3 L (3 qt) in front, 2 L (2 qt) at the rear, 4 L (1 gal) in the drinking tank.* <!-- SAF-05, guides -->
 - [ ] Belongings into [the truck](8-packing-the-truck.md): 205 lb (94 kg). Rest: loading plan.*† **Anchors, prop, ladders and drinking water stay until everybody is out.** <!-- SAF-38, SAF-17, SAF-40, M-47, guides -->
 
 **Inside**
@@ -18,7 +18,7 @@
 - [ ] Climate units, hob off, plugs out. <!-- controls -->
 - [ ] **[Garden](9-garden-on-the-road.md) loops filled: stay parked.** Empty: garden pumps off.* <!-- controls, guides -->
 - [ ] Knob to Travel. **Water heater's breaker off the evening before; its water still scalds. House water: mild all the way, [page 15](15-water-after-a-move.md), else [page 11](11-water.md).** **Drinking tank and both waste tanks: waste tanks rinsed, house level to 1° (17 mm in a metre), valve open at least 3 minutes and until one minute after the last run, then shut. Waste tanks after the red switch.** **Slower than before? A blocked hole: clear it, or stay parked.*** <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
-- [ ] Dosing machine: can empty, holder on, both legs tight, no acid aboard, tray dry. Refrigerator stays on. <!-- dosing, SAF-15, controls -->
+- [ ] Dosing machine: can empty, holder on, both legs tight, no acid aboard, tray dry. Refrigerator on. <!-- dosing, SAF-15, controls -->
 - [ ] Every latch, vent, skylight, **window and door shut.*** <!-- SAF-05, windows -->
 - [ ] Garden window fogged **between** its panes? No drive in strong wind or frost.* <!-- windows -->
 

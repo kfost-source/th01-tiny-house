@@ -31,7 +31,7 @@ Alarm for gas, smoke, carbon monoxide or fire outside, a gas fan that stands, th
 
 ## The green lamp at the shower is dark
 
-The hot tank has been too cool, and germs can grow. No shower and no hot water until the lamp is green.† **Today hot water is forbidden also with a green lamp,** until a trial at the tap has passed.* **The hot water has shut itself off: touch no tap,** [water page](../routines/11-water.md). <!-- SAF-12, controls, M-48 -->
+The hot tank has been too cool, and germs can grow. No shower and no hot water until the lamp is green.† **Showers also wait for the dirty tanks' roof vents, [card 14](14-acid-in-a-drain.md).*** **Today hot water is forbidden also with a green lamp,** until a trial at the tap has passed.* **The hot water has shut itself off: touch no tap,** [water page](../routines/11-water.md). <!-- SAF-12, controls, M-48 -->
 
 ---
 \* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-16, M-42 and M-48 in the [list](../../interfaces/mismatches.md).

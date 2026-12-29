@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**The small closed can under the dosing machine may hold acid.** Acid in old dirty water makes a deadly gas. **So keep it out of drains, and into the dirty tank only by this page.** Eye rinse water: [page 22](22-water-of-an-eye-rinse.md).* <!-- dosing, water, SAF-15 -->
+**The small closed can under the dosing machine may hold acid.** Acid in old dirty water makes a deadly gas. **So every drain and both dirty tanks are forbidden for it, also at pH 7. Until the garden's own way straight outdoors is built and tried: machine off, no acid aboard.*** <!-- dosing, water, SAF-15 -->
 
 **No soda in the house: no feeding. No can: no acid aboard.*** <!-- dosing -->
 
@@ -15,8 +15,8 @@ Also after three idle days, before a restart, and before every new acid bottle. 
 3. **Both plugs at the can out first (planned): that shuts the valve. Wait 15 seconds.** Then open the coupling at the can, both ends close by themselves. Tie its hose aside. Trough: sponge, cup. Two thumb screws out, trough, funnel off. **Only then pull, straight and flat:** the rails above leave ⅛ in (4 mm).* <!-- dosing -->
 4. **Dry the hollow round the lid with a cloth, gloves on:** drops from the machine gather there and may be acid. Lid open, face aside. The cup into the can; trough, sponge, funnel rinsed into it. **More than a few drops in the trough: the coupling leaks, machine stays off until mended.** Wait until foaming ends.* <!-- dosing -->
 5. **Stir first,** dip a clear cup, test with a strip for pH 5 to 9. After an alarm or a reset also with the garden's hand meter: **both must show 7 or more.** <!-- dosing -->
-6. **Under 7:** stir 4 oz (120 g) of baking soda into 1 pint (½ L) of water: under half dissolves. Stir all in slowly, rinse the cup into the can. Lid open, test after an hour. **Then still 6 to 7: no more soda, stir and wait.** Still under 6, or always short of 7: leave it full, machine stays off, call the maker. <!-- dosing, NO RULE -->
-7. **7 or more:** has the rear dirty tank room? Over 2 gal (8 L) in the can: take the rest out with a jug first. Pour slowly through the funnel behind the machine, cap on.* <!-- dosing, water -->
+6. **Under 7:** stir 4 oz (120 g) of baking soda into 1 pint (½ L) of water: under half dissolves. Stir all in slowly, rinse the cup into the can. Test after an hour. **Then still 6 to 7: no more soda, stir and wait.** Still under 6, or always short of 7: leave it full, machine stays off, call the maker. <!-- dosing, NO RULE -->
+7. **7 or more:** hand pump (planned) from the can into the port at the garden's front, then 1 qt (1 L) of clean water.* <!-- dosing, water, SAF-46 -->
 
 - [ ] **FRESH SODA IN: 4 oz (120 g) in 1 pint (½ L) of water, stirred, cup rinsed into the can. Tick this before every OK.** Forgotten: acid gets through.* <!-- dosing -->
 
@@ -40,7 +40,7 @@ Also after three idle days, before a restart, and before every new acid bottle. 
 
 - [ ] Can empty. **The machine's holder stays on, both legs.* One off is forbidden without a table underneath.** <!-- dosing, SAF-08 -->
 
-**Every month:** rinse the can with water, chlorine forbidden. Then [six tries](20-testing-an-alarm.md).* <!-- dosing -->
+**Every month:** rinse the can with water, out by step 7, chlorine forbidden. [Six tries](20-testing-an-alarm.md).* <!-- dosing -->
 
 ---
 \* provisional, may still change. No chemist has read it. Source: branch `gate3/garden-safe-food`.

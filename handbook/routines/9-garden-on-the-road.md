@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
-> **GARDEN WATER IS FORBIDDEN IN EVERY DRAIN: shower, basin, toilet, kitchen sink, floor funnel; on the ground too. So a house whose loops are filled STAYS WHERE IT IS.** The water is sour, and in an old dirty tank it frees hydrogen sulfide, a deadly gas. It stays in the loops, also when a change is due. Rinsing water, spills, floor tray: closed bucket. Only the dosing machine's can has [its own rule](17-rejected-food-can.md). Whoever wants to move leaves the loops empty.* <!-- SAF-46, SAF-22, water -->
+> **GARDEN WATER IS FORBIDDEN IN EVERY DRAIN: shower, basin, toilet, kitchen sink, floor funnel; on the ground too. So a house whose loops are filled STAYS WHERE IT IS.** The water is sour, and in an old dirty tank it frees hydrogen sulfide, a deadly gas. It stays in the loops, also when a change is due. Rinsing water, spills, floor tray: closed bucket. The dosing machine's water: the same. **Until their own way straight outdoors is built and tried no loop is filled.*** <!-- SAF-46, SAF-22, water -->
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Tanks, lids and shelves are still to be drawn. That the pumps can feed plants from tanks this low is still to be shown.
 
@@ -37,7 +37,7 @@
 **The next morning**
 
 - [ ] **No acid aboard yet, so no feeding and no "new water":** [Plant food](14-plant-food.md).† <!-- SAF-15, M-55 -->
-- [ ] Once acid may come aboard and the loops have their way out: waste tank nearly empty, 160 L (42 gal) of water at hand. Tell the dosing machine the water is new: [tub, soda first](14-plant-food.md). Feed all three loops, then lamps on. <!-- food, dosing -->
+- [ ] Once acid may come aboard and the loops have their way out: 160 L (42 gal) of water at hand. Tell the dosing machine the water is new: [tub, soda first](14-plant-food.md). Feed all three loops, then lamps on. <!-- food, dosing -->
 
 **After the first drive, then once a year: the pipe behind the dosing machine**
 

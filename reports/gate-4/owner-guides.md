@@ -305,3 +305,23 @@ SAF-45's new sentence (provisional, shared numbers): **after any fire nobody tow
 ## The post's amperes and dry taps (2026-12-29)
 
 Wiring's words (`wiring-program-wires.md`, da71a300, `gate3/wiring-program-wires`), planned: page 12 says that the panel is told the outlet's number, again after every power cut, and that nobody else sets amperes; 12 A for half A alone on 20 or 15, 14 and 10 A on 30. Card 7 names the wind-up clock in the water bay for dry taps after the control program stopped: leak first, and with a dark water lamp no tap.
+
+## Dosing water, showers and outside hoses (2026-12-29)
+
+After plumbing's page `../gate-3/garden-water-out.md` and the stricter SAF-46. **In force today: no loop is filled, no acid comes aboard, the dosing machine stays off, nobody showers, and outside hoses are touched only while the shore plug is out.**
+
+| Page | Now |
+| --- | --- |
+| 17, 3, 14, label in for-engineers | the can's and the tub's water is forbidden in every drain and both dirty tanks, also at pH 7; soda and strip stay; later a hand pump into the port at the garden's front (planned) |
+| 9, 1, guide 1 | loops stay empty until their own way straight outdoors is built and tried |
+| Card 14, found from card 0 | new part "A drain gurgles, or it smells of sewer": tap off, everybody out of the bath; sewer smell, also one that fades: out of the house by steps 1 to 6; only gurgling: no water into any drain until a plumber has looked at the vents |
+| Card 14, 7, page 15, guide 1 | nobody showers before the roof vents of both dirty tanks stand and are tried (FM-W57) |
+| 1, 3, card 3, guide 1 | outside hoses and emptying a tank: only with the shore plug out |
+
+| 15 | new list for emptying the dirty tanks: everybody out, breaker off, cord out at the post, garden first, dirty tanks last, valves shut, cord in, panel told again |
+
+**Plumbing keeps the strict line "garden water in a drain: everybody out"** (bae47473): a litre adds little, yet nobody can see how much acid came with it. Rinsing hands or a harvested plant is outside it. The cleaning tub follows the can's rule: 120 g of soda, hand meter 7 or more, hand pump, 1 L of clean water.
+
+**A separate reader (Claude, a second program run, no person): eight findings, worked in, read by their author only.** The worst: frost draining and emptying the tanks with the shore plug still in; weekly pages that still ran the dosing machine.
+
+**Open:** draining in frost with the plug out also ends the heat, so it is the last job before leaving. An unused shower pipe now stands still (germs): water has to say whether it is shut off. An electrician decides on outside work on the house's own power.

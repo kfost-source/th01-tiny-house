@@ -32,7 +32,7 @@
 
 **For an hour after a drive, or after the house was switched off, the siren rests for heat: read the thermometer.*** <!-- SAF-21, electrical -->
 
-## The dosing machine's own stops, once a month (planned)
+## The dosing machine's own stops, monthly, once it may run (planned)
 
 Machine idle, acid bottle out, [can emptied](17-rejected-food-can.md) by its rules: goggles, gloves, both climate units off, gas fans running. The lamp says: "Stopped. Look at can and tray, may be acid. Then reset." <!-- electrical, dosing, SAF-15, SAF-25 -->
 
