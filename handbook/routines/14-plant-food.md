@@ -2,13 +2,13 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**The dosing machine still has to pass its fault test.** Eye rinse, lock and vent for the acid, leak tape and second hose under the machine still have to be finished and tried. **So no acid comes aboard yet.**† <!-- dosing, SAF-15, M-55 -->
+**The dosing machine still has to pass its fault test.** Eye rinse, lock, vent, and the machine's leak tape and second hose are still to be finished and tried. **So no acid comes aboard yet.**† <!-- dosing, SAF-15, M-55 -->
 
 **When it stops with an alarm, keep your finger off OK.** Find out why first.* <!-- dosing -->
 
 ## New plant food
 
-- [ ] Tanks A, B and C differ by letter **and** shape. Open one, fill it, close it. Only then take the next pack.* <!-- dosing -->
+- [ ] Tanks A, B and C differ by letter **and** shape. Open one, fill, close. Only then the next pack.* <!-- dosing -->
 - [ ] Read the letter aloud. The machine is blind to a mix-up.* <!-- dosing -->
 
 ## At every fill of the house tank
