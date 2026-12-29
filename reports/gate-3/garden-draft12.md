@@ -201,20 +201,38 @@ Plate 3 needs its drain hole no longer; a plate already drawn with it holds as w
 - **The shared list still has plan 4's rear frame:** `interfaces/fixing-points.yaml`, FP-03, x 3,595, z 1,000 and 1,950. Those two go, 3,117 / 690 and 3,117 / 2,335 come. The front frame's two at x 1,585 stay, counted with 2.3 kN.
 - **Rail B's end plate** gets 2 mm of packing, 100 x 36, from z 2,364 to 2,400. The strip above the garden's rear end is closed round the rail with the foam strips drawn there (3178, 3180) and a bead round the plate.
 
+**Shell has said yes to both plates** (gate3/shell-open-points 69d45555): 0.61 and at most 0.80 of the allowed with the dosing machine's shoe beside it. **The back rail's six bolts move for it** to x 1,640, 1,922, 2,204, 2,486, 2,768 and 3,050, z 530. Beyond the last one the rail reaches 80 mm: 3 Nm, 2 of 110 N/mm² (CALCULATED); the last bolt carries 0.33 kN up or down, 0.73 counted.
+
 **To be shown:** pull test of the insert, shaking, reach. **A separate fresh reader** found the up and down load missing in the first state, the lower plate over the gutter's, and rail B's hidden bolt; the mends, block, slots and larger plate, are read by their author only.
 
 ## 7. Does the dosing machine's finished mount suit the garden?
 
-Looked at `gate3/machine-hold` a5ed6229 ([DEC-089](https://github.com/kfost-source/th01-tiny-house/blob/gate3/machine-hold/reports/gate-3/dosing-hold.md)) in the 3D model, mm. **Yes for side wall 1, combs and can. Two things are missing: a support for the drain's valve and hose, and a place for the leak tray. One pipe is too close.**
+Looked at `gate3/machine-hold` a5ed6229 ([DEC-089](https://github.com/kfost-source/th01-tiny-house/blob/gate3/machine-hold/reports/gate-3/dosing-hold.md)) in the 3D model, mm. **Yes for side wall 1, combs and can.** Three points found here were mended there at 609c2e44: support for the drain valve, place for the leak tray, the pipe over the front shoe. **Still missing: a leak stop in that tray.**
 
 | What | In the model | Verdict |
 | --- | --- | --- |
 | Side wall 1, x 3,173 to 3,203 | foot 8 away, shoe and turned wheel 16 | fits; its removable end at y 620 to 760 leaves foot and leg within reach |
 | Combs | the rear one 0.5 from the shoe, 0.4 from the head of a wall screw | fits; it covers that screw |
-| **Return pipe 3532** | **1.0 over the top front corner of the front shoe** (6.8 to the old one) | **too close for the road.** Cut that outer corner 3 x 3 at 45°: about 2.2, and a 1 mm sleeve of polyethylene round the pipe |
+| **Return pipe 3532** | **1.0 over the top front corner of the front shoe** (6.8 to the old one) | mended at 609c2e44: corner cut, 1 mm sleeve of polyethylene, 1.3 free; a look at the sleeve once a year |
 | Can, x 3,640 to 4,165, z 10 to 130 | slides out under the sheet (from z 185); 18 to the rear leg; over the rear foot 2 high | fits, if its runners stay ahead of x 4,117 |
-| **Drain valve 3553 and the hose** | stood on the platform, which is gone: **it hangs in the air at z 178** | needs a bracket on the sheet between the legs, about 0.1 kg (ASSUMED) |
-| **Leak tray, 1.2 kg** | free room above the can: x 3,300 to 4,130, y 75 to 650, z 133 to 173 | 830 x 575 x 40, holds about 18 L level with the rim 2 under the top. **Two rails have to carry it,** still to be designed. Tilted 1° along the house it holds about 14 L: enough for the acid bottle, 4.5 L |
+| Drain valve 3553 and the hose | stood on the old platform, which is gone | bracket drawn at 609c2e44 |
+| Leak tray | 830 x 393 x 25 above the can, on two rails (609c2e44): 7.8 L level, 5.4 L at 1° | **enough with the leak stop below** |
+
+**What can reach that tray (CALCULATED from the machine's papers):**
+
+| Leak | Litres | Where it goes |
+| --- | --- | --- |
+| Any tank or bottle inside the machine | up to 25 | the machine's own tray, 28.6 L |
+| A bottle that is spilled while it is changed | 4.5 | leak tray, 5.4: fits |
+| **Drain hose torn while the machine rejects a batch** | **16 to 26, worst 33, at 7.5 L a minute** | **leak tray full after 43 seconds at 1°** |
+
+**So 5.4 L are enough only with a leak stop, and none is drawn yet:** the garden's leak tape stops the loop pumps, P-501 and XV-104; the machine's own drain pump runs on.
+
+1. **A leak tape along the whole leak tray, in the wire of the can's 13 L float,** on the house's power: it cuts the machine's 24 V and the drain valve and stays off until somebody resets it by hand. A cut tape counts as wet. Wet at 0.5 L (ASSUMED) and valves shut within 15 seconds (ASSUMED, to be measured): about 2.5 L in the tray.
+2. **The hose's upper part, from the elbow at x 3,224, hangs outside the tray, which begins at x 3,300.** It goes inside a second, wider hose that ends over the tray, so that a tear there is caught and seen by the tape too.
+3. **Left over:** hose torn and the machine's own motor valve stuck open as well: up to 19 L run out of the mixing tank, over the tray to the floor. Two faults at once; the trial shows how far that valve closes.
+
+**No tape and second hose, no batch with acid aboard** (with SAF-46). The tray is aluminium, coated: a scratch lets acid at the metal, so a sheet of polyethylene in it would be better.
 
 **By hand, on paper:**
 
