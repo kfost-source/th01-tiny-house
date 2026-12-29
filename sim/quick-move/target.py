@@ -88,6 +88,7 @@ def go(name, s):
 
 before = ("stock", "acid", "can", "bag")
 side, side4 = going(), going(drop=before)
+side4["can"]["needs"] = ["acid"]      # done the evening before, waits for no pump
 for s in (side, side4): s["waste"]["needs"] = ["acid", "bag"]; s["out"]["needs"] += ["tanks", "can"]
 line("as counted before, garden always at 25 L: OUT", steps("leave", fast | T["level"], level))
 o.append("  With the garden's steps and the table, in the best fixed order found:")

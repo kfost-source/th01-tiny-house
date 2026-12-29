@@ -1,22 +1,22 @@
 LEAVING, two people, minutes: quick / likely / slow, from deciding to rolling, no evening before
   as counted before, garden always at 25 L: OUT                        55 / 88 / 155   drawn: middle 99, 8 of 10 91 to 108; within 30: 0%, within 60: 0%
   With the garden's steps and the table, in the best fixed order found:
-  1 BY THE GARDEN'S RULES, nothing the evening before                                       68 / 106 / 185   drawn: middle 120, 8 of 10 111 to 130; within 90: 0%
-  2 as 1, shake trial passed: plant food rides in the machine                                64 / 99 / 167   drawn: middle 110, 8 of 10 102 to 119; within 90: 0%
-  3 as 2, own power, no post to unplug                                                       63 / 97 / 164   drawn: middle 108, 8 of 10 100 to 117; within 90: 0%
-  4 as 1, plant food, acid, can and rinse bag the evening before                             62 / 94 / 159   drawn: middle 105, 8 of 10 97 to 114; within 90: 0%
+  1 BY THE GARDEN'S RULES, nothing the evening before                                       72 / 112 / 195   drawn: middle 127, 8 of 10 118 to 137; within 90: 0%
+  2 as 1, shake trial passed: plant food rides in the machine                               72 / 108 / 186   drawn: middle 122, 8 of 10 113 to 132; within 90: 0%
+  3 as 2, own power, no post to unplug                                                      71 / 106 / 183   drawn: middle 120, 8 of 10 112 to 130; within 90: 0%
+  4 as 1, plant food, acid, can and rinse bag the evening before                             64 / 96 / 166   drawn: middle 109, 8 of 10 100 to 119; within 90: 0%
   5 as 4, garden pumped down that evening too, lamps off                                     51 / 80 / 140   drawn: middle 91, 8 of 10 83 to 99; within 90: 44%
-  6 as 1, a delivery of plant food just begun                                               88 / 136 / 220   drawn: middle 148, 8 of 10 139 to 159; within 90: 0%
-  7 as 1, from a stop by day, no straps or ladders                                           63 / 97 / 169   drawn: middle 110, 8 of 10 101 to 119; within 90: 0%
-  8 as 2, own power, powered legs too                                                        61 / 94 / 160   drawn: middle 105, 8 of 10 98 to 114; within 90: 0%
-  9 as 1, dirty tanks beside the garden's water: needs two sewer openings                   68 / 106 / 185   drawn: middle 120, 8 of 10 111 to 130; within 90: 0%
-  10 as 4, the same                                                                          57 / 85 / 144   drawn: middle 96, 8 of 10 88 to 104; within 90: 17%
-  11 as 1, packing in one piece by both                                                     68 / 106 / 185   drawn: middle 120, 8 of 10 112 to 130; within 90: 0%
-  order of 1: look, stock, measure, tanks, plants, acid, bag, rooms, can, rooms two, waste, table, out, steps, ladders, gas, straps, hoses, under, hitch, tyres, start, go
-  in 1: minutes of the middle if a step fell away, same order: look 3, stock 9, measure 0, tanks 0, plants 0, acid 9, bag 2, rooms 0, can 0, rooms two 0, waste 6, table 0, out 7, steps 5, ladders 6, gas 1, straps 2, hoses 1, under 1, hitch 25, tyres 6, start 6, go 6
-  hands the evening before in 4, one person, likely: 27
+  6 as 1, a delivery of plant food just begun                                               92 / 142 / 230   drawn: middle 155, 8 of 10 146 to 166; within 90: 0%
+  7 as 1, from a stop by day, no straps or ladders                                          67 / 103 / 179   drawn: middle 117, 8 of 10 108 to 126; within 90: 0%
+  8 as 2, own power, powered legs too                                                       69 / 103 / 179   drawn: middle 117, 8 of 10 109 to 126; within 90: 0%
+  9 as 1, dirty tanks beside the garden's water: needs two sewer openings                   72 / 112 / 195   drawn: middle 127, 8 of 10 118 to 137; within 90: 0%
+  10 as 4, the same                                                                          59 / 87 / 150   drawn: middle 99, 8 of 10 91 to 108; within 90: 8%
+  11 as 1, packing in one piece by both                                                     72 / 112 / 195   drawn: middle 128, 8 of 10 119 to 137; within 90: 0%
+  order of 1: look, measure, tanks, stock, acid, can, bag, waste, rooms two, plants, rooms, table, out, steps, ladders, gas, straps, hoses, under, hitch, tyres, start, go
+  in 1: minutes of the middle if a step fell away, same order: look 3, measure 1, tanks 1, stock 5, acid 5, can 7, bag 7, waste 10, rooms two 0, plants 0, rooms 0, table 0, out 7, steps 5, ladders 6, gas 1, straps 2, hoses 2, under 1, hitch 25, tyres 6, start 6, go 6
+  hands the evening before in 4, one person, likely: 28
   today without the public scale, every step likely: 5:06; first round 3:02
-  hands, likely: 177.5
+  hands, likely: 178.5
 ARRIVING, two people, minutes, until ready for the night
   target design, rules reworded                                       64 / 104 / 182   drawn: middle 116, 8 of 10 106 to 127; within 30: 0%, within 60: 0%
   and quick filling of the battery: THE LOWEST                         64 / 98 / 174   drawn: middle 110, 8 of 10 100 to 121; within 30: 0%, within 60: 0%

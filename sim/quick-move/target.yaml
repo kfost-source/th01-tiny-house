@@ -37,18 +37,18 @@ arrive:
   - {id: water, min: [3, 5, 9], needs: [power], text: "Indoor valve opened, two-minute leak test, drinking tank starts to fill by itself; the garden waits for its acid, 5 L by hand into each tank by the next morning, lamps off"}
   - {id: alarms, min: [5, 8, 15], needs: [power], text: "Panel's own report on every alarm, then one press of each group, heard in every room; breakers tested; cards read"}
   - {id: hubs, min: [1, 1, 2], needs: [cool], text: "Panel's record of the hubs for the drive and the first hour read, without a gap; a hand near the hub is forbidden once the house is live"}
-garden:             # garden's steps (gate4/garden-water-outdoors a35980c1, reports/gate-4/quick-move-garden.md) with plumbing's line of its own outdoors (gate3/plumbing-draft13 3223b6e9, reports/gate-3/garden-water-out.md): 25 L all year is out, one button pumps the loops there, past both dirty tanks (SAF-46). Kept beside the list above, because garden/quick_move.py --times starts from that list
+garden:             # garden's steps (gate4/garden-water-outdoors c331fecd, reports/gate-4/quick-move-garden.md) with plumbing's line of its own outdoors (gate3/plumbing-draft13 99a76bd3, reports/gate-3/garden-water-out.md): 25 L all year is out, one button pumps the loops there, past both dirty tanks (SAF-46). Kept beside the list above, because garden/quick_move.py --times starts from that list
   change:
     acid: {min: [4, 6, 12], run: [2, 4, 8], text: "The second person stays in the house meanwhile. Goggles on, bottle closed, carried out in its lidded tub; the machine drains itself. The bottle stays behind only by the place's written yes and only if no collection point is open in time"}
-    tanks: {min: [1, 1, 2], run: [11, 15, 20], needs: [measure]}
+    tanks: {min: [1, 1, 2], run: [13, 17, 27], needs: [measure]}
     waste: {run: [4, 7, 12], needs: [acid, bag, tanks, can]}          # garden first, dirty tanks last (plumbing), each hose in an opening of its own
     hoses: {min: [4, 6, 11], text: "House dead: lead, water hose, sewer hose and the garden's hose off, run out, hung up at one corner, lids shut"}
     out: {needs: [rooms, waste, plants]}
   add:
     - {id: measure, min: [2, 3, 7], needs: [look], text: "Strength and pH of three loops"}
-    - {id: can, min: [2, 5, 8], needs: [acid, tanks], text: "Can stirred with soda, strip at pH 7 or more, hand pump into the port inside, 1 L of clean water after it. The loop pumps are off by then"}
+    - {id: can, min: [4, 6, 10], needs: [acid, tanks], text: "Can stirred with soda, strip at pH 7 or more, hand pump into the port inside, 1 L of clean water after it. The loop pumps are off by then"}
     - {id: plants, min: [6, 10, 17], needs: [look], text: "Look and clips, ripe fruit off, trays tipped, lids, three plugs, 25 L feed tank run out"}
-    - {id: bag, min: [1, 1, 2], run: [3, 5, 8], needs: [acid], text: "Eye rinse bag runs out into the shower, after the acid has left"}
+    - {id: bag, min: [1, 1, 2], run: [3, 5, 8], needs: [acid, can], text: "Eye rinse bag runs out into the shower, after acid and can are done: the can may hold acid"}
   bottles: {id: stock, min: [10, 15, 25], needs: [look], text: "Plant food into closed, labelled bottles, before the acid: today's rule; a shake trial could end it"}
 table: {id: table, min: [2.3, 3.5, 6.5], needs: [acid], text: "Table and stools into the truck, 3:30 for one, after the acid: until then the second person stays in the house (gate2/plan-5-places 70aa11f8, reports/gate-4/loading-plan.md)"}
 rules:              # which line leans on a rule that needs new wording, and what today's rule costs in its place. OPEN, nobody loosened anything
