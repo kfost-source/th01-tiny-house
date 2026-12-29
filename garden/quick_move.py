@@ -10,7 +10,7 @@ L = M.LOOPS; NORMAL, JULY = 22.5, 30.0
 FULL = dict(leaves=38.9, sun_wall=40.0, roots=30.5)          # full marks with the pump at rest, params/th01.yaml garden_full_*
 STEP = 20.0                                                  # L, one delivery; the program starts none under .45 x 43 L of room
 LOW = .25 * 43                                               # L, the level unit's low mark (level_unit/unit_cases.cpp)
-SLOW_LEAF = 6.0                                              # L/min, leaf pump held back while it drains, so that the shower's drain takes all three (12 in all, ASSUMED)
+SLOW_LEAF = 6.0                                              # L/min, leaf pump held back while it drains: 12 in all through the outside line (ASSUMED)
 OPTIONS = {"A, B: 25 L all year": dict(low={n: l["moves"] for n, l in L.items()}, step=0), "C: 25 to 61 L, 12 L a delivery": dict(low={n: l["moves"] for n, l in L.items()}, step=12), "D: levels as today, one button": dict(low={n: FULL[n] - STEP for n in L}, step=STEP)}
 
 
@@ -52,12 +52,12 @@ if __name__ == "__main__":
         sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "sim/quick-move")); import target as T
         lev = T.fast | T.T["level"]; base = T.steps("leave", lev, ("tanks",)); S = lambda m, need, run=(0, 0, 0), **k: dict(min=list(m), run=list(run), needs=list(need), text="", **k)
         def add(run=None, acid=None, garden=None, stock=None, batch=0):
-            """Order by the rules: sewer open and strength measured, then the button; plant food first, acid after it, the rinse bag once the acid is out and the tanks have run; both waste tanks last, their strips read when nothing more comes."""
+            """Order by the rules: outside line seen and strength measured, then the button, which sends the loops past both dirty tanks; plant food first, acid after it, the rinse bag once the acid is out; both waste tanks last, their strips read when nothing more comes."""
             s = copy.deepcopy(base)
-            if run: s["measure"] = S((2, 3, 7), ["look"]); s["tanks"] = S((1, 1, 2), ["measure"], run); s["waste"]["run"] = [4, 7, 12]          # measure: sewer valve open, front tank low, strength and pH of three loops, water into a strong one. 4, 7, 12: target.yaml, tanks emptied first
+            if run: s["measure"] = S((2, 3, 7), ["look"]); s["tanks"] = S((1, 1, 2), ["measure"], run); s["waste"]["run"] = [4, 7, 12]          # measure: outside line in place, strength and pH of three loops, water into a strong one. 4, 7, 12: target.yaml, tanks emptied first
             if stock: s["stock"] = S(stock, ["look"]); s["acid"]["needs"] = ["stock"]
             if acid: s["acid"]["min"] = list(acid)
-            if garden: s["garden"] = S(garden, ["look"]); s["bag"] = S((1, 1, 2), ["acid", "tanks"], (3, 5, 8)); s["out"]["needs"].append("garden"); s["waste"]["needs"].append("bag")
+            if garden: s["garden"] = S(garden, ["look"]); s["bag"] = S((1, 1, 2), ["acid"], (3, 5, 8)); s["out"]["needs"].append("garden"); s["waste"]["needs"].append("bag")
             if batch: s["batch"] = S((0, 0, 0), ["look"], (batch - 10, batch, batch + 5)); s["stock" if stock else "acid"]["needs"] = ["batch"]; s["tanks"]["needs"].append("batch")
             return s
         D = (9, 12, 20); G = (6, 10, 17); A = (6, 11, 20)

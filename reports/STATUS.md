@@ -22,11 +22,11 @@
 
 ## The garden and a quick move (2026-12-29)
 
-- **25 L all year is out** ([page](gate-4/quick-move-garden.md)): with the refill stopped the first tank is too low after 11 hours, 8 in July (CALCULATED), and the unchanged dosing machine starts no delivery under 19.4 L of room (SIMULATED). **Chosen: today's levels, one button pumps them to 25 L in about 11 minutes** into the shower, at a sewer.
-- **Leaving, drawn middle: 1:47 in place of 1:38; 1:57 with can, plants, feed tank and rinse bag, which the time table left out; 2:10 with plant food in bottles, today's rule.** An hour's notice with acid aboard works only where the closed bottle may stay until fetched; otherwise the move waits.
+- **25 L all year is out** ([page](gate-4/quick-move-garden.md)): with the refill stopped the first tank is too low after 11 hours, 8 in July (CALCULATED), and the unchanged dosing machine starts no delivery under 19.4 L of room (SIMULATED). **Chosen: today's levels, one button pumps them to 25 L in about 11 minutes,** by a way of their own through the sun wall to the sewer, past both dirty tanks. **Plumbing draws it; until it is built and tried, loop water is forbidden in every drain (SAF-46, HZ-77), no loop is filled, and a house with filled loops stays where it is.**
+- **Leaving, drawn middle: 1:49 in place of 1:39; 1:53 with can, plants, feed tank and rinse bag, which the time table left out; 2:12 with plant food in bottles, today's rule.** Laying the outside line comes on top. An hour's notice with acid aboard works only where the closed bottle may stay until fetched; otherwise the move waits.
 - Holder's legs and lids stay on all year; the machine's mixing tank empties itself after each delivery. About +1.4 kg (ASSUMED).
-- **Open:** gas from the front dirty tank when 84 L of pH 5.8 water run in, for a specialist and plumbing; the pipes' way to the shower; all trials. Every ban stays.
-- One separate reader, nine findings worked in, mends read by the author only. Branch `gate4/garden-always-ready`. Still to be copied to Kurt's computer.
+- **Shower and kitchen sink are withdrawn as ways** in five places: moving day, loop hygiene, food safety, the quick-move page and the floor tray's emptying in draft 12. **Open:** the way outdoors with its hole, weight, minutes and a place without a sewer; all trials. Handbook page 9 waits for the guides thread. Every ban stays.
+- One separate reader, nine findings worked in, mends and the change of way read by the author only. Branch `gate4/garden-water-outdoors`. Still to be copied to Kurt's computer.
 
 ## Shut-off valves of the outdoor units: settled, none of our own (2026-12-29)
 
