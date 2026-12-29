@@ -1,0 +1,27 @@
+
+as drawn
+  road: hardest pull 0.91 kN at y 2125 z 760 ((0, 0, -4), open 0); along the wall 1.28 kN; unit moves 8.4 mm; upright 58 MPa, arm 57 MPa, haunch 47 MPa, post 113 MPa, post pulls, N 635
+  wind: hardest pull 1.16 kN at y 2125 z 760 (away, no lift, open None); along the wall 0.40 kN; unit moves 7.4 mm; upright 51 MPa, arm 41 MPa, haunch 31 MPa, post 88 MPa, post pulls, N 653
+
+units 55 over, uprights where they are
+  road: hardest pull 0.91 kN at y 1671 z 760 ((0, 0, -4), open 3); along the wall 1.29 kN; unit moves 8.4 mm; upright 60 MPa, arm 57 MPa, haunch 48 MPa, post 116 MPa, post pulls, N 642
+  wind: hardest pull 1.18 kN at y 1671 z 760 (away, no lift, open None); along the wall 0.40 kN; unit moves 7.5 mm; upright 51 MPa, arm 41 MPa, haunch 31 MPa, post 92 MPa, post pulls, N 677
+
+units 55 over, near upright 1,625, far one where it is
+  road: hardest pull 0.90 kN at y 1625 z 760 ((0, 0, -4), open 3); along the wall 1.25 kN; unit moves 8.4 mm; upright 56 MPa, arm 57 MPa, haunch 48 MPa, post 91 MPa, post pulls, N 631
+  wind: hardest pull 1.14 kN at y 1625 z 760 (away, no lift, open None); along the wall 0.39 kN; unit moves 7.4 mm; upright 51 MPa, arm 40 MPa, haunch 31 MPa, post 89 MPa, post pulls, N 616
+
+units 55 over, uprights 11 over: far post straight through its arm, near post in a stub
+  road: hardest pull 0.91 kN at y 1660 z 760 ((0, 0, -4), open 3); along the wall 1.28 kN; unit moves 8.4 mm; upright 58 MPa, arm 57 MPa, haunch 47 MPa, post 113 MPa, post pulls, N 635
+  wind: hardest pull 1.16 kN at y 1660 z 760 (away, no lift, open None); along the wall 0.40 kN; unit moves 7.4 mm; upright 51 MPa, arm 41 MPa, haunch 31 MPa, post 88 MPa, post pulls, N 653
+
+units and uprights 55 over
+  road: hardest pull 0.91 kN at y 2070 z 760 ((0, 0, -4), open 0); along the wall 1.28 kN; unit moves 8.4 mm; upright 58 MPa, arm 57 MPa, haunch 47 MPa, post 113 MPa, post pulls, N 635
+  wind: hardest pull 1.16 kN at y 2070 z 760 (away, no lift, open None); along the wall 0.40 kN; unit moves 7.4 mm; upright 51 MPa, arm 41 MPa, haunch 31 MPa, post 88 MPa, post pulls, N 653
+
+units 55 over, uprights under the feet
+  road: hardest pull 0.90 kN at y 1625 z 760 ((0, 0, -4), open 3); along the wall 1.24 kN; unit moves 8.3 mm; upright 55 MPa, arm 57 MPa, haunch 46 MPa, post 92 MPa, post pulls, N 618
+  wind: hardest pull 1.12 kN at y 1625 z 760 (away, no lift, open None); along the wall 0.39 kN; unit moves 7.4 mm; upright 50 MPa, arm 39 MPa, haunch 31 MPa, post 86 MPa, post pulls, N 599
+
+near upright, mesh 30: road, foam 0.38; road, out 0.09; storm, foam 0.40; storm, out 0.11; storm, one bolt open, foam 0.71; storm, one bolt open, out 0.15
+far upright, mesh 30: road, foam 0.15; road, firm 0.32; road, out 0.06; storm, foam 0.18; storm, firm 0.38; storm, out 0.06; storm, one bolt open, foam 0.25; storm, one bolt open, firm 0.53; storm, one bolt open, out 0.09

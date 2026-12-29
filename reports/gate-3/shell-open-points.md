@@ -219,6 +219,59 @@ Interior's round of d06ae4a8 (`reports/gate-2/steps-on-and-off.md`). `sim/fixing
 - The mat stays. Weight: **+1.2 kg** for the two straps, in interior's list.
 - **Unmet: a whole ring plate torn out.** Then all straps on it go at once, a load still lifts 13 to 55 mm, and the floor sees that blow. The stops' corners reach 95 up, so they should still catch it (by height only). The rings carry 1.36 times their load or more, and their pull test decides.
 
+## 4f. Outdoor units moved toward the sun side
+
+The units stood 53 too wide for the road. **55 toward the sun side: yes from the rear wall.** `sim/rear-units/units_moved.py`, bolts CALCULATED, wall SIMULATED at 30 mm mesh, 1.12 in the shares.
+
+| | Before | Now |
+| --- | --- | --- |
+| Posts under the feet, y | 1,671 and 2,169 | 1,616 and 2,114 |
+| **Uprights and bolts, y** (z 60, 480, 760 stay) | 1,671 and 2,125 | **1,660 and 2,114** |
+| Post straight through its arm / in the stub | door side / corner | corner / door side: the mirror image |
+| Hardest pull, road / storm | 0.91 / 1.16 kN | the same |
+| Wall at the upper two bolts, storm, near / corner upright | about 0.8 at the corner | 0.45 / 0.43 |
+
+- Plates move 11 with the bolts; those at the corner still end at y 2,144. The foam block y 1,960 to 2,146 stays. No weight changes.
+- Beside the climate pipes' hole (y 1,520 to 1,600) 40 stay to the upright. The stubs of the lower arms pass over it about 115 in front of the wall: climate's look. Near side of the unit against door leaf (reaches y 1,448) and handrail: climate and interior.
+- Any other shift: corner upright under its post, the other 454 beside it.
+
+## 4g. The lighter house in wind (DEC-094)
+
+**All three limits stand.** 117 kg less: 5,083 kg with two asleep, 4,578 lived in at the lightest, 4,383 empty. `sim/ground-anchors/lighter.py`, the older runs' model in steps of 0.1 m/s, 1 degree of slope. CALCULATED, quasi-static.
+
+| Real gust, m/s | Limit | Before | Now |
+| --- | --- | --- | --- |
+| Own front legs and chocked wheels, 1.5 kept, wet (grip 0.2), empty / two asleep | 10 | 10.5 / 11.2 | **10.5 / 11.1** |
+| The same, dry (0.4), empty / two asleep | 13.5 | 13.6 / 14.5 | **13.5 / 14.4** |
+| Six straps, one gone, 1.3, wet, empty at -20 °C / lived in at -5 °C | 15 | 15.8 / 16.5 | **15.7 / 16.4** |
+
+- **The house loses about 0.1 m/s. The dry limit of 13.5 has nothing to spare for an empty house;** with people in it 0.3 or more.
+- With the weight 20 higher and 21% of it on the front, as the new design has it, the legs hold 0.8 to 1.1 more and the straps 0.1 to 0.5 more. That stays out of the limits until the house is weighed.
+- **The bans stay: nobody sleeps aboard without six tested anchors (SAF-17).**
+
+## 4h. First look at the two folding steps (DEC-094)
+
+A first yes or no; interior still has to draw them. `sim/fixings/step_places.py`, SIMULATED for 1 kN on a bolt, loads CALCULATED with 1.5 from ASSUMED places, 1.12 in the shares.
+
+**Front: yes, if the step stands on its own legs in use and is held at the door frame as well. As an arm hanging from the floor alone it fails.** The whole folded step stands outside the frame's rail (y 1,823), on the floor's last 320 with a bare edge at the door.
+
+| Load on one of four floor bolts (x 1,180 and 1,806, y 1,950 and 2,110) | kN | A bolt may take |
+| --- | --- | --- |
+| Road, 44 kg, held at the floor alone, one bolt open | 2.3 | outer row 1.4, **fails** |
+| **Road, with two latches at the door frame, z 900 or higher** | **0.6** | holds |
+| A person on the outer tread, legs in the air | 8.7 | inner row 3.6, **fails** |
+| 890 N at the handrail towards the house, held at the floor alone | 3.8 | outer row 1.4, **fails** |
+
+- **So a house that rises or a hole under the legs must have a stop of its own,** or brackets from the frame's rail as today. The fittings at the door frame have to hold the unfolded step's handrail too, 1.34 kN: bolts 60 or more from the hole's edge, 0.55 of our limit.
+- Plate under the floor's inner skin: 786 x 226 x 6, x 1,100 to 1,886, y 1,900 to 2,126. Two plates 120 x 160 x 5 at the door frame. **About 3.8 kg.**
+
+**Rear: treads on the guard bar yes by comparison, latches on the wall yes, handrails on the wall no.**
+
+- **Guard bar:** it was counted for three people on plate and flight, 6 kN, with 4.8 to yield, its arm 1.6. A person on two treads is less. Trailer counts the twist.
+- **Latches, at most about 1 kN with wind (hand sum):** sun side at y 640, 0.41 of our limit; far side at y 1,482, 22 from the door hole, **0.99, at the limit.** Better two on the sun side, or a wider step frame. Plates and bolts about 0.7 kg.
+- **Handrails, 890 N, 1.34 kN with 1.5:** far side 1.3 of our limit, **fails,** and only about 45 of wall stay there beside the outdoor unit. Sun side holds by strength, but the open door leaf (hinge y 700) stands between person and rail. **So both rails stand on the steps' own frame at the guard bar.**
+- **Weak spot for interior: the glass door opens outward, and the folded step stands right outside it.** It has to drop before the door can open, from inside, in the dark. A leaf that opens inward, or a window beside it to reach the latch, would be the ways to look at.
+
 ## 5. Weight, line by line
 
 CALCULATED from sizes unless marked.
