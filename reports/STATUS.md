@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## The garden and a quick move (2026-12-29)
+
+- **25 L all year is out** ([page](gate-4/quick-move-garden.md)): with the refill stopped the first tank is too low after 11 hours, 8 in July (CALCULATED), and the unchanged dosing machine starts no delivery under 19.4 L of room (SIMULATED). **Chosen: today's levels, one button pumps them to 25 L in about 11 minutes** into the shower, at a sewer.
+- **Leaving, drawn middle: 1:47 in place of 1:38; 1:57 with can, plants, feed tank and rinse bag, which the time table left out; 2:10 with plant food in bottles, today's rule.** An hour's notice with acid aboard works only where the closed bottle may stay until fetched; otherwise the move waits.
+- Holder's legs and lids stay on all year; the machine's mixing tank empties itself after each delivery. About +1.4 kg (ASSUMED).
+- **Open:** gas from the front dirty tank when 84 L of pH 5.8 water run in, for a specialist and plumbing; the pipes' way to the shower; all trials. Every ban stays.
+- One separate reader, nine findings worked in, mends read by the author only. Branch `gate4/garden-always-ready`. Still to be copied to Kurt's computer.
+
 ## Shut-off valves of the outdoor units: settled, none of our own (2026-12-29)
 
 - **No valves of our own in the refrigerant pipes** ([section 8](gate-3/rear-wall-leak.md#8-the-shut-off-valves-settled), DEC-088). Without the maker's own emptying they save little, and new joints shake on the road. Price: a resting unit keeps its whole charge over the service place. SAF-25 stays UNMET, the gas valves stay shut until every condition of step C5 is met.
