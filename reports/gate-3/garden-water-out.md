@@ -7,7 +7,7 @@
 1. **The gas is hydrogen sulfide.** It comes from the old dirty water; the garden's sour water sets more of it free and pushes the tank's air out, a litre for each litre.
 2. **Worst on paper: about 2,200 ppm in the tank's air, about 5,500 if a loop also holds a whole bottle of acid.** 500 ppm fells a person within 5 minutes. With the roof vent blocked it comes up in the bath: 46 ppm once mixed, 115 with the bottle, undiluted at the drain itself. 100 ppm counts as danger at once.
 3. **FORBIDDEN from today: water from the garden's loops and from the dosing machine in any drain of the house** (shower, basin, toilet, kitchen sink, floor funnel), by pump, hose, can or bucket. SAF-46 carries it for the loops (`gate4/collect-after-126`); the dosing water is asked for. Pages that still order the old way are listed in section 8.
-4. **The cure: one way of its own through the sun wall to the place's sewer, for all garden and dosing water.** It meets no dirty tank anywhere. +3.35 kg on the house, +2.1 kg in the truck, 3 minutes of hands (2 to 7), 15 minutes of pumping (11 if the trial allows all pumps at once).
+4. **The cure: one way of its own through the sun wall to the place's sewer, for all garden and dosing water.** It meets no dirty tank anywhere. +3.65 kg on the house, +2.1 kg in the truck, 3 minutes of hands (2 to 7), 15 minutes of pumping (11 if the trial allows all pumps at once).
 5. **The dosing machine's rejected plant food and rinse water join it** (section 5). Soda and strip stay; the floor funnel into the rear tank goes.
 6. **The rule stays until that way is built and tried.** Until then the garden has no allowed way to let its water out, so a house with filled loops stays where it is.
 
@@ -130,8 +130,9 @@ It carries plant food: about 180 mg/L of nitrogen and 37 of phosphorus.
 | Funnel, float, lid 0.2; wall pipe, sleeve, flap 0.2; coupling, contact, outside lid 0.25; pan and tape 0.1 | 0.75 | |
 | Level sensors and button (garden's 0.2) | 0.2 | |
 | Hand pump with hose 0.9, its line and port 0.2, valve 0.3 | 1.4 | |
+| Pan of the outside pocket (shell) | 0.3 | |
 | Hose of 5 m with air tube 1.3, two-way piece with funnel 0.8 | | 2.1 |
-| **Sum, ASSUMED** | **3.35, of it 1.95 more than garden's 1.4** | **2.1** |
+| **Sum, ASSUMED** | **3.65, of it 2.25 more than garden's 1.4** | **2.1** |
 
 | Minutes | Hands | Alone |
 | --- | --- | --- |
@@ -149,7 +150,7 @@ The dirty tanks then have their full room for the household, and the shower stay
 - **One litre by mistake into a drain** pushes out one litre of the tank's air, about 0.6 ppm in the bath at the very worst sulfide, more at the drain itself. The handbook's card 14 still says everybody out for any amount, since nobody can see how much acid came with it.
 - **Garden says yes** (2026-12-29) to place, mouths, order, flow, valves and the port. Its wishes on cleaning, pump and splash are in.
 
-- **Shell** judges hole and outside pocket. **Wiring** draws coupling contact, float and end contacts as one chain by wire. **Garden** takes places and minutes over.
+- **Shell says yes** (2026-12-29, `gate3/shell-open-points`, section 4j, SIMULATED): cut 40 with a glued sleeve of 36; pocket x 1,531 to 1,641, z 337 to 447, 60 deep, corners of radius 20, glass-fibre pan glued on; 23 stay free to the garden rail's plate. Leaning on the hose uses 0.07 of 0.15 N/mm². **Wiring** draws coupling contact, float and end contacts as one chain by wire. **Garden** takes places and minutes over.
 - **Trial with clean water before any plant food:** 6, then 12 L/min for 15 minutes; hose with a belly and its end 300 mm up; kinked; coupling opened while running; each contact, tape and valve failed in turn; then a night of frost. The water has only 58 mm of height to push with, flap included.
 - **Measure the sulfide in our own dirty tank** after 3, 7 and 14 days of use, by a laboratory's test strip outdoors.
 - **The tanks' roof vents have to stand before anybody showers aboard:** the push from a shower is the same. A gas meter for hydrogen sulfide on whoever opens a sewer valve is a cheap extra (about $100, ASSUMED).
