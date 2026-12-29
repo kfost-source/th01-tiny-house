@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
-> **NOBODY TAKES A FLIGHT OFF OR HANGS ONE until the stand, a gate on wheels with a hand winch, has passed its trials with a dummy weight: 1 to 7, the front flight 8 too, and shell has said yes.** **Rear flight: a new design first, page 19.*** <!-- SAF-40, interior -->
+> **NOBODY TAKES A FLIGHT OFF OR HANGS ONE until the stand, a gate on wheels with a hand winch, has passed its trials with a dummy weight: 1 to 7, the front flight 8 too, and shell has said yes.** **Newer design for both flights: [DEC-097](../../decisions/DEC-097.md).*** <!-- SAF-40, interior -->
 
 **In danger: out at once, the nearest way without smoke or fire.** <!-- SAF-40 -->
 

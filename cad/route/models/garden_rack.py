@@ -4,7 +4,7 @@
 Joints, bolts, clips, water outlets and cables have no agreed shape and are not drawn; compare.py adds their weight. Not checked for strength.
 """
 import yaml
-from build123d import Align, Box, Cylinder, Location, Pos
+from build123d import Align, Box, Cylinder, Location, Pos, Rot
 from spec import HERE, Model, Part
 from models import places, shapes
 MIN = (Align.MIN,) * 3
@@ -20,6 +20,19 @@ def pan(l, w, rim, t, lip=0):
     """Open box folded from sheet of thickness t; the lip on top turns inward."""
     s = Box(l, w, rim, align=MIN) - Pos(t, t, t) * Box(l - 2 * t, w - 2 * t, rim, align=MIN)
     return s + (Pos(0, 0, rim - t) * Box(l, w, t, align=MIN) - Pos(lip, lip, rim - t - 1) * Box(l - 2 * lip, w - 2 * lip, t + 2, align=MIN)) if lip else s
+
+
+def rear(add, post, at, s):
+    """Rear end frame's wall upright with its two wall bolts straight through its middle; the lower one carries, the upper one lets the upright slide 5 up and down."""
+    q = D["rear_bolts"]; x, off = q["x"], q["stand"]; r = lambda d, a, b, z: Pos(x, (a + b) / 2, z) * Rot(90, 0, 0) * Cylinder(d / 2, b - a); post = Location(at) * post; (so, si), (sw, sh), (wd, wt), (hd, hh) = q["sleeve"], q["slot"], q["washer"], q["head"]; far = at[1] + s; e = .05
+    if abs(at[1] - off) > .01 or abs(at[0] + s / 2 - x) > .5: raise SystemExit(f"rear upright of the rack stands at {at}, its bolts at x {x}, {off} off the wall")
+    for z in (q["up"],): post -= Pos(x, at[1] + s / 2, z) * Box(sw, s + 2, sh - sw) + r(sw, at[1] - 1, far + 1, z + (sh - sw) / 2) + r(sw, at[1] - 1, far + 1, z - (sh - sw) / 2)
+    post -= r(si, at[1] - 1, far + 1, q["low"]); O = [(0, 0, 0)]; steel = ("FIN-QO-STEEL", "stainless"); w, h = q["block"]; k = D["tube"]["small"][1]
+    add("SUN-3028", "Wall upright behind the window, rear end frame, with slots for its upper bolt", post, O)
+    add("SUN-3031", "Block between wall and rear upright, lower bolt", Pos(x, off / 2, q["low"]) * Box(w, off - 2 * e, h) - r(si, -1, off + 1, q["low"]), O)
+    add("SUN-3032", "Round spacer between wall and rear upright, upper bolt", r(q["tube"][0], e, off - e, q["up"]) - r(q["tube"][1], -1, off + 1, q["up"]), O)
+    add("SUN-3033", "Sleeve in the rear upright, lower bolt", r(so, at[1] + k + e, far - k - e, q["low"]) - r(si, 0, 99, q["low"]), O, *steel); add("SUN-3034", "Sleeve through the slots of the rear upright, upper bolt", r(so, off, off + 26, q["up"]) - r(si, 0, 99, q["up"]), O, *steel)
+    for n, z, y in ((3035, q["low"], far), (3036, q["up"], off + 26)): add(f"SUN-{n}", f"Bolt M6 with washer, rear upright to the wall, {'lower' if n == 3035 else 'upper'}", (r(5.95, -q["into"], y + e + wt + 1, z) + r(wd, y + e, y + e + wt, z) + r(hd, y + e + wt, y + e + wt + hh, z)).clean(), O, *steel)
 
 
 def model(p):
@@ -53,7 +66,7 @@ def model(p):
             c = q["packer"]; lo = (x - c / 2, y0_, t["z"]); p_ = Location(tuple(-v for v in lo)) * (Pos(*lo) * Box(c, y1_ - y0_, 120, align=MIN) - off); p_ = min(p_.solids(), key=lambda v: v.bounding_box().min.Z); add(f"SHV-{3041 + i + 4 * k}", f"Packer {i + 1} between {side} rail and root tray", p_, [lo], "FIN-LINER-WHITE", "polyethylene")
     add("SHV-3011", "Front rail", tube("big", e - a, "x"), [(a, F - b, t["z"] - b)]); add("SHV-3012", "Foot under the front rail", tube("big", t["z"] - b, "z"), [(x, F - b, 0) for x in (a + v for v in t["feet"])]); add("SHV-3013", "Back rail on the wall", tube("small", e - a, "x"), [(a, 0, t["z"] - s)])
     high = t["top"] - s - t["z"]; ends = (a, e - s)
-    add("SUN-3021", "Front post beside the window", tube("small", high, "z"), [(x, F - s, t["z"]) for x in ends]); add("SUN-3022", "Wall upright beside the window", tube("small", high, "z"), [(x, w0, t["z"]) for x in ends]); add("SUN-3023", "Tie from wall upright to front post", tube("small", F - w0 - 2 * s, "y"), [(x, w0 + s, z) for x in ends for z in D["ties_z"]])
+    add("SUN-3021", "Front post beside the window", tube("small", high, "z"), [(x, F - s, t["z"]) for x in ends]); add("SUN-3022", "Wall upright beside the window", tube("small", high, "z"), [(ends[0], w0, t["z"])]); rear(add, tube("small", high, "z"), (ends[1], w0, t["z"]), s); add("SUN-3023", "Tie from wall upright to front post", tube("small", F - w0 - 2 * s, "y"), [(x, w0 + s, z) for x in ends for z in D["ties_z"]])
     add("SUN-3024", "Lamp rail between the front posts", tube("small", e - a - 2 * s, "x"), [(a + s, F - s, z) for z in D["lamp_rails_z"]]); add("SUN-3027", "Top rail for the vines' strings", tube("small", e - a, "x"), [(a, D["top_rail_y"], t["top"] - s)])
     g = D["vine_gutter"]; l = g["length"]; gx = a + g["from"]; u = lambda w, h, k: Box(l, w, h, align=MIN) - Pos(-1, k, k) * Box(l + 2, w - 2 * k, h, align=MIN)
     add("SUN-3025", "Vine gutter, folded sheet", u(g["deep"], g["high"], T), [(gx, 0, g["z"])]); add("SUN-3026", "Liner of the vine gutter", u(g["deep"] - 2 * T, g["high"] - T, L), [(gx, T, g["z"] + T)], "FIN-LINER-WHITE", "polyethylene")

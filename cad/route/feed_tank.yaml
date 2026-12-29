@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# The garden's 25 L feed tank in the rear corner and the sheet under the garden. Every place comes from garden/feed_tank.py; here only what the drawing had to choose, mm. Read by models/feed_tank.py. DESIGN STAGE, outlines where no product is chosen.
+plan: gooseneck-7400
+blocks: {}
+parts_of: {}
+angle: 3             # ledge 25 x 13 x 3
+square: {rail: 1.5, cross: 1.5}
+strap: {wide: 20, t: 0.8, gap: 0.1, screws: [4445, 4610]}
+bore: {down: 19, suction: 10, feed: 13, top_up: 9, drain: 9}
+screw: {d: 6, hole: 6.4, head: [10, 3], into: 9}      # M6 with low heads into shell's bushes; straps with heads of 1.5; chosen
+basket: {across: 40, high: 25, t: 1}
+clip: 3              # brackets of pump, filter, lamp and valves on the sun wall
+kg: {pump: 1.2, filter: 0.6, lamp: 0.5, air inlet: 0.05, valve: 0.12, top-up valve: 0.3, switch: 0.03, flap: 0.05, float: 0.05}      # ASSUMED
+undrawn:
+  - ["Screws, collars' seals, strainer, elbows, quick clips, wires, tape on the floor sheet, washers and rings at its bolts", "still to be drawn"]

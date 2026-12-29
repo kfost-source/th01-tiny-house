@@ -1,5 +1,7 @@
 # Solar safety: two inverters or one all-in-one unit?
 
+> **2026-12-29: solar panels are on the roof only ([DEC-093](../../decisions/DEC-093.md)). The ground rows here are history; the choice between controllers stands. Strings, controllers and leads of today: [solar-on-roof-wiring.md](../gate-3/solar-on-roof-wiring.md).**
+
 > 2026-12-24. Status: Concept. Adds to [DEC-024](../../decisions/DEC-024.md) and closes its solar question as far as paper can.
 
 **Question:** which design protects better against solar arcs and earth faults, as a whole house system, and does it fit the new bay above the dosing machine? (SYS-006, HZ-01, HZ-04)

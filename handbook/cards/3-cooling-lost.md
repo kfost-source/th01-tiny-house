@@ -22,7 +22,7 @@ In strong sun that can take only 15 minutes.* <!-- SAF-21, climate -->
 
 ## Only one climate unit is out
 
-**Hissing, an oily smell or a gas alarm: out, [card 6](6-refrigerant-leak.md).** Else the rear dirty tank may be full, the kitchen sink or the thin hose outside blocked. Look at the hose, hands off. **Empty the tank today: everybody out, power off as on [Anchors](../routines/16-anchors.md).** None of these is the reason: out, card 6. Until then the other unit cools on. Shades shut until both run. Over 82 °F (28 °C): as above, leave.* <!-- water, climate, SAF-21 -->
+**Hissing, an oily smell or a gas alarm: out, [card 6](6-refrigerant-leak.md).** Else the rear dirty tank may be full, the kitchen sink or the thin hose outside blocked. Look at the hose, hands off. **Empty the tank today: everybody out, shore plug out, power off as on [Anchors](../routines/16-anchors.md).** None of these is the reason: out, card 6. Until then the other unit cools on. Shades shut until both run. Over 82 °F (28 °C): as above, leave.* <!-- water, climate, SAF-21 -->
 
 ## Hot battery
 

@@ -21,13 +21,13 @@ boot:                # boot, sleeve and cable are one piece that slides up 20 on
   slot: {z: [844, 884], wide: 12, slack: 25, kind: "open slot in the boot's upper end, on the side away from the wall, with a loose foam plug: the cable lies loose in it and bulges out of it when the boot goes up; counted as no heat for the pipe"}
   sleeve: {wall: 1, inside: 33, from: 298, to: 372, kind: aluminium}      # in place of the plastic one
   ring: {z: [884, 905], kind: "soft split foam ring round the pipe over the boot, comes out first"}
-cord_lower_start: [[4869, 1831], [4869, 1875], [4843, 1875], [4843, 2078]]      # touches two sides of the sump, then goes on as drawn
+cord_lower_start: [[4869, 1831], [4869, 1875], [4843, 1875], [4843, 2062]]      # touches two sides of the sump, then goes on as drawn
 bend: {gas: 24, liquid: 14}      # middle line: what lever benders for 3/8 and 1/4 in make on bare soft copper, before the foam goes on
 ways:                # middle of each pair and how its two pipes stand beside each other (y, z in units of 14, as in models/outdoor_units.py); both ends 40 longer inside the valve cover
-  rooms: {points: [[4676, 600, 2100], [4838, 600, 2090], [4838, 650, 2012], [4838, 2179, 1996], [4838, 2179, 665], [4866, 2312, 575], [4915, 2312, 500], [4989, 2312, 500]], beside: [[1, 0.3], [1, 0.3], [1, 1], [1, 1], [1, 0.53], [1, 0.53], [1, 0], [1, 0]]}
+  rooms: {points: [[4676, 600, 2100], [4838, 600, 2090], [4838, 650, 2012], [4838, 2171, 1996], [4838, 2171, 665], [4866, 2252, 575], [4915, 2252, 500], [4989, 2252, 500]], beside: [[1, 0.3], [1, 0.3], [1, 1], [1, 1], [1, 0.53], [1, 0.53], [1, 0], [1, 0]]}
   garden to coil: {points: [[4676, 2020, 2070], [4894, 2020, 2060], [4894, 2020, 1780]], beside: [[1, 0], [1, 0], [1, 0]]}
   coil: {middle: [1909, 1780], radius: 111, straight: 230, x: [4894, 4866]}      # one long loop lying over the upper unit, both pipes, one inside the other: a quarter turn, straight toward the door, a half turn that comes 28 nearer to the wall, straight back; its way out crosses the way in once, 28 behind it, foam to foam 0.5: clip or spacer there and beside the rooms pair. A round coil of 1.75 turns would run through its own pipe
-  garden from coil: {points: [[4866, 1909, 1891], [4866, 2249, 1891], [4866, 2249, 1330], [4866, 2312, 1240], [4915, 2312, 1165], [4989, 2312, 1165]], beside: [[0, 1], [1, 1], [1, 0.53], [1, 0.53], [1, 0], [1, 0]]}
+  garden from coil: {points: [[4866, 1909, 1891], [4866, 2236, 1891], [4866, 2236, 1330], [4866, 2252, 1240], [4915, 2252, 1165], [4989, 2252, 1165]], beside: [[0, 1], [1, 1], [1, 0.53], [1, 0.53], [1, 0], [1, 0]]}
 floor_gap: {x: [1656, 2600], y: [845.2, 846], z: [0, 130], t: 0.8}      # closed: the garden tray's front angle rises from 100 to 130 and meets the covers' lower edge with a soft strip
 funnel: {bore: 25, stub: 53, cup_l: 0.06, push_mbar: 20, tube: {d: 8, long: 900}, syringe_ml: 100}      # stub between flap (82 tall, plumbing.yaml) and rim; cup ASSUMED
 kg:                  # against what the weight list and house draft 12 hold; masses CALCULATED from the sizes here where a size is given, else ASSUMED

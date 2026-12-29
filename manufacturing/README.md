@@ -50,7 +50,7 @@ These are still being designed, so the steps name them but give no bolts, places
 | Share of the weight on the hitch, and so the axle place | 19.4% with floor plan 5, by calculation; the rules allow 21% at most, the frame 1,225 kg | R1, R2 |
 | Ground anchors | Kind, number, test load and the frame for the pull are in review | R10 |
 | Battery in the floor, two MG RS230 in one place | Working design with positions; released drawing, maker's yes and a CAD try of the way in from above between the rails still to come, guard on a jack still to be shown | F4, T3, F1, E2, E1, R3, F2, E6, F3 |
-| Plates for bolts inside the panels | A list of 249 points, about 75 kg; 11 things ask too much, 22 plates collide, 7 things without a place. **No panel is ordered before that is empty** | S1, S2, I2 |
+| Plates for bolts inside the panels | A list of 249 points, about 75 kg; 11 things ask too much, 24 plates collide, 7 things without a place. **No panel is ordered before that is empty** | S1, S2, I2 |
 | Smoke door of the bed | Sketch; 453 mm of stairs left beside it, still to be tried | I5 |
 | Indoor climate units | Troughs and closed boxes are both given up; the units hang bare on the rear wall with gas fans under them; gas test and the maker's yes to stacking open | C2, C5 |
 | Ladder points, glass-fibre ladders, insulated entry steps | Sketches or nothing; no maker found; strength of the wall still to be shown | S2, S9, I3, R12 |

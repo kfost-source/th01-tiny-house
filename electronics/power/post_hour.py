@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Highest draw within one hour on a 30 A post: full garden, renewed household list (branch gate2/household-power, column "on a post"), climate hour by hour.
     python electronics/power/post_hour.py      (5 seconds; needs _scratch/weather, unpacked by budget_check.py)
-The post gives 24 A for hours, 12 A to each inverter. What a half needs beyond that comes from its battery by itself; what is left under it charges the battery again. Without sun, so the careful side.
+The post gives 24 A for hours: 14 A to the inverter of half A and 10 A to that of half B (12 and 12 until 2026-12-29; climate's cold-evenings.md). What a half needs beyond that comes from its battery by itself; what is left under it charges the battery again. Without sun, so the careful side.
 Climate SIMULATED (house of floor plan 5, sim/moisture/air_dryer.py), day's course of cooking, showers and evening ASSUMED."""
 import json, sys
 from concurrent.futures import ProcessPoolExecutor
@@ -9,7 +9,8 @@ from pathlib import Path
 import numpy as np, pandas as pd
 ROOT = Path(__file__).resolve().parents[2]; SITES = ["Denver", "Minneapolis", "Seattle", "Phoenix", "Atlanta"]
 CHARGE, CONV = .93, .95                    # post to battery, battery to 24 V. A
-LIMIT = {"120 V": 1.44, "108 V": 1.296}    # kW each inverter takes at 12 A
+LIMIT = {"120 V": 1.44, "108 V": 1.296}    # kW that 12 A give, half of the post
+SHARE = dict(A=14, B=10)                   # A of each inverter, `shore_limits` in system.yaml; walk() scales LIMIT with it
 HALF, START = 11.8 * .8, .95               # kWh of an aged half (80% left); charged to 95%
 SHED, BACK = (.45, .35, .25, .12), .02     # software/control/settings.yaml, power; on a post a step ends 2 points higher
 # What lets go of a half at each step, as the control program does it today (logic.py): lamps half, then off; the exchanger's fast step with its share of the frost heater; hot water, sockets, cooker; at the last step the inverter, and with it all heat on this half
@@ -49,13 +50,13 @@ def house(site):
     return r, part
 
 
-def walk(site_parts, limit, help=False, levels=False):
-    """Both halves together, hour by hour, with the steps of the control program. help: while half A is 10 points under half B, the garden's unit on B takes half of the heating, except in hours in which it dries. levels: also give the level of each half, hour by hour."""
+def walk(site_parts, limit, help=False, levels=False, share=SHARE, full=START):
+    """Both halves together, hour by hour, with the steps of the control program. help: while half A is 10 points under half B, the garden's unit on B takes half of the heating, except in hours in which it dries. levels: also give the level of each half, hour by hour. limit: kW at 12 A; share: A of each inverter; full: the level the post charges to."""
     r, p = site_parts; h = r.hour.values; N = len(h); lived = r.temp_air.values > 3; heat = p["heating", "A"]; dries = p["drying", "B"] > .005; zero = np.zeros(N); need, light, other = {}, {}, {}
     for b in "AB":
         k = {n: v for (n, c), v in p.items() if c == b}; need[b] = sum(k.values()); pick = lambda s, lamps: sum((v * LETS_GO[n][s] for n, v in k.items() if n in LETS_GO and (n in ("garden lamps", "frost heater, fast step")) == lamps), zero)
         light[b] = [zero] + [pick(s, True) for s in range(4)]; other[b] = [zero] + [pick(s, False) for s in range(4)]
-    x, off, tr = dict(A=START, B=START), dict(A=0, B=0), {b: np.empty(N) for b in "AB"}; lost = {b: dict(lamps_fast_air=0., hot_water_sockets_cooker=0., all_heat=0.) for b in "AB"}; helped = 0
+    top = {b: limit * share[b] / 12 for b in "AB"}; x, off, tr = dict(A=full, B=full), dict(A=0, B=0), {b: np.empty(N) for b in "AB"}; lost = {b: dict(lamps_fast_air=0., hot_water_sockets_cooker=0., all_heat=0.) for b in "AB"}; helped = 0
     hot, drying = p["water heater", "A"], p["drying", "B"]; strict_h = 0
     for i in range(N):
         moved = heat[i] / 2 if help and x["A"] < x["B"] - .1 and not dries[i] and off["B"] < 4 else 0.; helped += moved > 0
@@ -64,7 +65,7 @@ def walk(site_parts, limit, help=False, levels=False):
             while off[b] and x[b] > SHED[off[b] - 1] + BACK: off[b] -= 1
             o = off[b]; strict = max(off.values()) >= 3; strict_h += strict and b == "A"; dark = light[b][max(o, 3) if strict else o][i]      # one half at 25%: the strict saver rests all lamps, hot water and drying
             mine = moved if b == "B" else -moved; rest = other[b][o][i] + (mine if o == 4 else 0.) + ((hot[i] if b == "A" and o < 3 else drying[i] if b == "B" and o < 4 else 0.) if strict else 0.); n = need[b][i] + mine - dark - rest; lost[b]["lamps_fast_air"] += dark; lost[b]["all_heat" if o == 4 else "hot_water_sockets_cooker"] += rest
-            x[b] = min(START, x[b] + ((limit - n) * CHARGE if n < limit else (limit - n) / CHARGE) / HALF); tr[b][i] = x[b]
+            x[b] = min(full, x[b] + ((top[b] - n) * CHARGE if n < top[b] else (top[b] - n) / CHARGE) / HALF); tr[b][i] = x[b]
     both = np.minimum(tr["A"], tr["B"]); at_night = (h >= 21) | (h < 7); frost = r.temp_air.values < 0; night = (np.arange(N) + 12) // 24; nights = lambda m: round(len(set(night[at_night & frost & (both <= m)])) / 3)
     found = {b: dict(lowest_percent=round(tr[b].min() * 100), lowest_over_3C=round(tr[b][lived].min() * 100)) | {f"{n}_kwh_a_year": round(v / 3) for n, v in lost[b].items()} | dict(evenings_under_80_a_year=round(int((tr[b][h == 21] < .8).sum()) / 3)) for b in "AB"} | dict(hours_helped_a_year=round(helped / 3), strict_saver_hours=round(strict_h / 3), frost_nights_wake=nights(.8), frost_nights_all_out=nights(.2))
     return (found, tr) if levels else found
@@ -74,7 +75,7 @@ def one(site):
     r, p = house(site); need = {b: sum(v for (n, k), v in p.items() if k == b) for b in "AB"}; both = need["A"] + need["B"]; warm = r.temp_air.values > 3; out = dict(site=site); names = lambda i: ", ".join(f"{n} {v:.2f}" for n, v in sorted({n: sum(q[i] for (m, _), q in p.items() if m == n) for n in {m for m, _ in p}}.items(), key=lambda x: -x[1])[:6])
     for word, on in (("all", warm | True), ("lived in", warm)):
         i = int(np.argmax(np.where(on, both, 0))); out[word] = dict(kw=round(float(both[i]), 2), amps=round(float(both[i]) / .12, 1), A=round(float(need["A"][i]), 2), B=round(float(need["B"][i]), 2), hour=int(r.hour.values[i]), month=int(r.month.values[i]), outdoors=round(float(r.temp_air.values[i]), 1), made_of=names(i)) | {f"most_{b}": round(float(np.where(on, need[b], 0).max()), 2) for b in "AB"}
-    out["hours_over_24A_a_year"] = round(int((both > 2.88).sum()) / 3); out["hours_over_12A_a_year"] = {b: round(int((need[b] > 1.44).sum()) / 3) for b in "AB"}; out["day_kwh_most"] = round(float(pd.Series(both).groupby(np.arange(len(both)) // 24).sum().max()), 1)
+    out["hours_over_24A_a_year"] = round(int((both > 2.88).sum()) / 3); out["hours_over_own_share_a_year"] = {b: round(int((need[b] > 1.44 * SHARE[b] / 12).sum()) / 3) for b in "AB"}; out["day_kwh_most"] = round(float(pd.Series(both).groupby(np.arange(len(both)) // 24).sum().max()), 1)
     q = both - p["frost heater, everyday", "B"] - p["frost heater, fast step", "B"]; out["worst_month_kwh_a_day"] = [round(float(pd.Series(x).groupby(r.month.values).mean().max() * 24), 1) for x in (both, q)]       # with and without that heater
     for v, l in LIMIT.items():
         for word, on in (("rooms' unit alone", False), ("garden unit helps", True)): out[f"walk, {v}, {word}"] = walk((r, p), l, on)

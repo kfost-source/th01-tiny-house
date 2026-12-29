@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
-> **REAR STEPS: OUT OF USE until a new design has passed its trials ([page 19](19-steps-at-the-doors.md)). Use the front.*** <!-- climate, SAF-40 -->
+> **REAR STEPS: OUT OF USE until the new design, [DEC-097](../../decisions/DEC-097.md), has passed its trials ([page 19](19-steps-at-the-doors.md)). Use the front.*** <!-- climate, SAF-40 -->
 >
 > **NOBODY RELIES ON THESE STEPS YET.** Load test, wet test, trials with people come first. <!-- SAF-40 -->
 

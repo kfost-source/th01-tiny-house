@@ -1,0 +1,14 @@
+FRONT: rises [211, 211, 211, 212]; lying after 220 degrees, along -1414 to -162, z 11 to 346; room on the turn: floor 41.37, one_side 0.00, other_side 21.00
+  one person: edge 657.00, pin_bearing 30.25, pin_tears_out 22.69, sink 8.72, pedestal_knm 0.39, seat_all 4.07, one_side 3.13, pivot_down 1.54, plate_over_sill 8.63, plate_down 9.29, beam 6.81, tread_tube 2.88, bolt_kn 6.46, bearing 8.03, lowest 162.00
+  two people: edge 657.00, pin_bearing 15.12, pin_tears_out 11.34, sink 17.45, pedestal_knm 0.78, seat_all 8.13, one_side 6.27, pivot_down 3.08, plate_over_sill 4.31, plate_down 4.64, beam 3.41, tread_tube 2.88, bolt_kn 12.92, bearing 4.01, lowest 162.00
+  weight 43.7 kg: three treads 4.8, their cross tubes 4.7, two beams with doublers and bolts 6.8, two laminate plates from pivot to seat 6.1, cross bar at the seats 1.5, pivots, cranks, pedestals on the floor, bolts 4.1, handrail that lifts off 5.0, gas springs, dampers, covers, lever 5.0, catches in use and lying, contacts 1.8, covers, skirts, sleeves 1.1, pads, sill lips, mat, red bar 2.8
+  joint bolts 29 inside the plate's edge; 526 free between the plates
+  lying, on the road: up 0.70, forward 0.28, sideways 0.18, one_catch_up 0.35
+  turning 23.9 kg, bare hand 131 N; two gas springs of 512 N, anchor (-380, 1000), crank 110 at 140, 809 to 1002 long: hand 54 N at most, 23 Nm hold it in use, 37 lying; with the lever from outside 128 N at most
+REAR: rises [196, 216, 217, 216]; lying after 215 degrees, along -1405 to -163, z 10 to 381; room on the turn: floor 45.57, one_side 5.00, other_side 5.00, guard_bar 5.00
+  one person: plate_over_bar 35.78, edge 657.00, pin_bearing 27.16, pin_tears_out 20.37, sink 9.68, pedestal_knm 0.44, seat_all 4.16, one_side 3.50, pivot_down 1.68, plate_over_sill 7.65, plate_down 12.39, beam 9.74, tread_tube 3.64, bolt_kn 4.82, bearing 10.75, lowest 166.00
+  two people: plate_over_bar 17.89, edge 657.00, pin_bearing 13.58, pin_tears_out 10.19, sink 19.36, pedestal_knm 0.88, seat_all 8.33, one_side 7.01, pivot_down 3.37, plate_over_sill 3.82, plate_down 6.20, beam 4.87, tread_tube 3.64, bolt_kn 9.64, bearing 5.38, lowest 166.00
+  weight 43.0 kg: three treads 3.7, their cross tubes 3.7, two beams with doublers and bolts 5.7, two laminate plates from pivot to seat 8.9, cross bar at the seats 1.2, pivots, cranks, pedestals on the floor, bolts 4.1, handrail that lifts off 5.0, gas springs, dampers, covers, lever 5.0, catches in use and lying, contacts 1.8, covers, skirts, sleeves 1.1, pads, sill lips, mat, red bar 2.8
+  joint bolts 40 inside the plate's edge; 399 free between the plates; first tread, one foot on one rib: 5.2 to breaking, sinks 1.9
+  lying, on the road: up 0.68, forward 0.27, sideways 0.17, one_catch_up 0.34
+  turning 23.2 kg, bare hand 131 N; two gas springs of 508 N, anchor (-340, 1000), crank 110 at 140, 806 to 995 long: hand 54 N at most, 23 Nm hold it in use, 38 lying; with the lever from outside 127 N at most

@@ -219,6 +219,96 @@ Interior's round of d06ae4a8 (`reports/gate-2/steps-on-and-off.md`). `sim/fixing
 - The mat stays. Weight: **+1.2 kg** for the two straps, in interior's list.
 - **Unmet: a whole ring plate torn out.** Then all straps on it go at once, a load still lifts 13 to 55 mm, and the floor sees that blow. The stops' corners reach 95 up, so they should still catch it (by height only). The rings carry 1.36 times their load or more, and their pull test decides.
 
+## 4f. Outdoor units moved toward the sun side
+
+The units stood 53 too wide for the road. **60 toward the sun side, climate's figure: yes from the rear wall.** `sim/rear-units/units_moved.py`, bolts CALCULATED, wall SIMULATED at 30 mm mesh, 1.12 in the shares.
+
+| | Before | Now |
+| --- | --- | --- |
+| Posts under the feet, y | 1,671 and 2,169 | 1,611 and 2,109 |
+| **Uprights and bolts, y** (z 60, 480, 760 stay) | 1,671 and 2,125 | **1,655 and 2,109** |
+| Post straight through its arm / in the stub | door side / corner | corner / door side: the mirror image |
+| Hardest pull, road / storm | 0.91 / 1.16 kN | the same |
+| Wall at the upper two bolts, storm, near / corner upright | about 0.8 at the corner | 0.45 / 0.43 |
+
+- Plates move 16 with the bolts; those at the corner still end at y 2,144. Ending at 2,128 they would use 0.56 in place of 0.43. The foam block y 1,960 to 2,146 stays. No weight changes.
+- The list's hole "pipes to the rear unit", y 1,520 to 1,600, z 250 to 330, is an old line: climate's holes are at y 2,020, 600 and 1,851. Holes are left out of the wall's model: keep 20 or more to a plate.
+- Any other shift: corner upright under its post, the other 454 beside it.
+
+## 4g. The lighter house in wind (DEC-094)
+
+**Wet 10 and six straps at 15 stand. Dry 13.5 stands only in air of -5 °C or warmer; in deep cold it is 13.** That was so with the older weight too, the cold case had been left out. With two asleep 117 kg less, 5,083 kg; at the lightest, water low and belongings out, 37 less: 4,578 lived in, 4,383 empty. `sim/ground-anchors/lighter.py`, the older runs' model in steps of 0.1 m/s, 1 degree of slope. CALCULATED, quasi-static.
+
+| Real gust, m/s | Limit | Before, -5 °C | Now, -5 °C | **Now, -20 °C** |
+| --- | --- | --- | --- | --- |
+| Own front legs and chocked wheels, 1.5 kept, wet (grip 0.2): empty / lived in / two asleep | 10 | 10.5 / 10.7 / 11.2 | 10.5 / 10.6 / 11.1 | **10.2 / 10.3 / 10.8** |
+| The same, dry (0.4) | 13.5 | 13.6 / 13.8 / 14.5 | 13.5 / 13.8 / 14.4 | **13.1 / 13.4 / 14.0** |
+| Six straps, one gone, 1.3, wet: empty / lived in | 15 | - / 16.5 | - / 16.4 | **15.7 / 16.0** (empty before 15.8) |
+
+- **Please use 13 for dry ground, all year.** Less the 7 for a wrong forecast that still gives the 6 m/s on the anchors page. The lighter house itself costs about 0.1 m/s.
+- With the weight 20 higher and 21% of it on the front, as the new design has it, the legs hold 0.8 to 1.2 more. That stays out of the limits until the house is weighed.
+- **The bans stay: nobody sleeps aboard without six tested anchors (SAF-17).**
+
+## 4h. The two folding steps (DEC-094)
+
+Interior's steps, `reports/gate-2/quick-steps.md` on gate2/plan-5-places (486db8f9). `sim/fixings/step_pivots.py`, SIMULATED, loads with 1.5 on top of interior's: 16.5 kN outward with the handrail's push and 4.5 down on the worse pivot, a third of it on the other; 1.12 for the model in the shares.
+
+> **2026-12-29: the front part is on hold.** Interior now goes for a front step that folds away under the floor and hangs on the trailer's frame, which takes these loads out of the floor. The figures below stay as the reason; build and draw nothing at the front from them. The rear part counts.
+
+**Front pivots: yes for one person. For two at once the floor is over our limit as drawn, 1.1 to 1.25. One change cures it: the seat on the frame 70 lower, z -370 in place of -300.** The pull at the pivot then falls by a fifth, to about 1.0 of our limit at most.
+
+| Plate behind the floor's inner skin, two people | Share of our limit |
+| --- | --- |
+| Interior's 80 x 200 x 6 | 1.5, **fails** |
+| 120 x 200 x 5 | 1.3 to 1.4, **fails** |
+| **160 x 240 x 5 a side, y 1,866 to 2,106, middle x 1,160 and 1,826; pivot's cheeks on it** | **1.1; 1.25 if the side wall holds in place of the rail's glue** |
+| Larger plates, stronger foam, a glass-fibre strip along the door's edge | no better |
+
+- **What 1.25 means:** the foam would break at about 2.4 times two people of 2 kN with the push at the handrail; interior asks 2.5.
+- **Weak spot: the foam at the corner of the door's hole, x 1,050 and 1,936, y 2,116,** and in front of the plate. The skin uses 0.3, the plate's glue 0.43 of 1.0 MPa.
+- **From floor to frame** all of it, 22 kN with 1.5, goes through the glue on the rail: about 0.4 MPa over 1.2 m. With that glue torn the 24 bolts of brackets a and b, right at the pivots, carry 0.9 kN each sideways; 1.3 is the most they see in the storm (by hand).
+- **Slots: yes.** Counted 40 wide and cut right through at both pivots, more than drawn. Line them with 1.5 of glass fibre, glued to both skins; they may end no nearer than 80 to the door hole's corners.
+- **Spring brackets, 1.5 kN: yes, but x 1,098 and 1,925 lie inside the door's opening** (x 1,040 to 1,946). The brackets have to reach in from the wall beside it: plates 120 x 160 x 4 behind the inner skin, x 900 to 1,020 and 1,966 to 2,086, z 160 to 320. Load along the wall, glue 0.2 MPa with the lever, by hand.
+- **Catches when folded, 0.17 kN; rear catches and handle, 0.12 kN: yes,** M6 in plates of 80 x 80 x 4. At the rear wall beside the hole's far edge (22 off) 1 kN would be the limit.
+- **Weight in the shell: 1.7 kg** (two floor plates 1.04, spring plates 0.4, rear and catches 0.25).
+- **Handrails or treads on the walls: only as interior has it.** A step held by the floor alone fails at 8.7 kN a bolt, and a handrail on the rear wall beside the units fails at 1.3 of our limit (`step_places.py`): so frame, guard bar and seats carry.
+
+**For interior to change:**
+
+1. Seat of the front step at z -370.
+2. **The rear handrail, y 1,505, now stands in the outdoor units:** they moved 60 toward the sun side and begin at y 1,500.
+3. Spring brackets as above. The extinguisher (FP-54, x 2,045, z 800 and 1,050) and the stair's handrail (FP-47, x 930, z 1,194) stand beside the door too: keep the front catches clear of both.
+
+**Trailer** counts the lower seat's arms and the twist of 2.4 kNm in the guard bar. Until the load tests nobody relies on either step; today's flights count.
+
+## 4i. Steps that turn over into the house (interior's form E), first answer
+
+Interior's `quick-steps.md` at 7e4846ff: pivots on pedestals 125 above the floor. `sim/fixings/step_pedestals.py`, SIMULATED, two people, 1.5 on top, 1.12 in the shares; bolts and beams by hand. **No separate reader yet.**
+
+**The floor alone: no, at both doors. With a hidden beam under each pedestal that hands the load to the frame: yes, about 5.2 kg in all.**
+
+| Way | Front | Rear |
+| --- | --- | --- |
+| Plate 160 wide, 240 or 300 long, 6 thick | 6 times our limit, **fails** | 8 times, **fails** |
+| Plate 400 or 500 long, 8 thick | 5.6 times, **fails** | 7 times, **fails** |
+| **Beam in the floor, standing on the frame** | **0.15** | **0.6** |
+
+**Why:** the push at 125 height tips the pedestal. Together with the weight its outer end presses 12 to 13 kN on the last centimetres of floor before the door, its inner end lifts 7 to 8. A plate only spreads that over soft foam. The push itself is easy for the floor.
+
+| Part, each side | Front | Rear |
+| --- | --- | --- |
+| Beam: aluminium tube 50 x 50 x 3 right under the inner skin, glued in when the panel is made; 130 to 140 MPa, 160 allowed, no weld on it | y 1,700 to 2,110, middle x 1,243 and 1,851 | x 4,150 to 4,650, middle y 893 and 1,386 |
+| **Strut through the floor,** glass-fibre tube 50 x 50 x 6, so the cold stays out | at y 2,090 down to the frame's arm (z -300), **7.8 kN** | at x 4,640 down to the last cross-member (x 4,612 to 4,714), **7.5 kN** |
+| Inner end | bolt M10 down to the frame's bracket a or b, y 1,733, **3.1 kN**: it takes the place of one of the bracket's own bolts | plate 140 x 160 x 6 under the skin at x 4,180, 2.6 kN lift; the frame has nothing to bolt to there |
+| Weight | 1.2 kg | 1.4 kg |
+
+- **Weak spot: the strut's fit.** It has to be shimmed tight once the house stands on the frame, 0.3 of play at most: with 1 of play the floor takes the load first.
+- **Rear, y 893:** the beam runs 3 beside the dosing machine's floor plate (to y 865), and its inner plate has to give way there: 140 wide from y 868. The crates' rings at x 4,575 clash with it; they leave with the crates.
+- **Cheaper still: lower pivots.** Every 25 less in height takes about a fifth off the tipping.
+- **A push on the handrail and sideways loads are left out so far;** interior has no figure yet. The beams have room for about a fifth more.
+- **Trailer counts:** 7.8 kN down on each front arm beside the 6.3 inward; 7.5 kN down at y 893 and 1,386 on the last cross-member; 3.1 kN up on brackets a and b.
+- Slots 30 x 60 x 150: yes, lined with glass fibre. Spring anchors 0.5 kN at z 1,000: yes, one plate 80 x 80 x 4 each, in the 5.2 kg. Lying flight on the road, 0.8 kN up on all points: yes.
+
 ## 5. Weight, line by line
 
 CALCULATED from sizes unless marked.
@@ -270,3 +360,5 @@ Section 4b: a further fresh reader accepted it with seven mends (strap tension, 
 Sections 4c and 4d: another fresh reader accepted with eight mends (shoe bolts 6 mm off, stiffness of the bars, the model's low reading, movement sideways, the posts beside the straps and smaller ones). All are worked in with new runs, **read by their author only.**
 
 Section 4e: a fresh reader accepted with five mends (a bolt behind the gas pipes, the frame's bar, unlike cases in the strap table, the mat, the size of the blow). All are worked in, the eye with new runs, **read by their author only.**
+
+Water plates and sections 4f to 4h: a fresh reader sent 4g back (deep cold was missing) and accepted the rest with mends (door frame plates against the fixing list, loads without a script, the old pipe hole). Worked in; 4h is new since, with interior's own sizes. **The mends and 4h are read by their author only.**

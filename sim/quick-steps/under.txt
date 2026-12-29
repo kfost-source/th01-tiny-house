@@ -1,0 +1,5 @@
+front 1: link 303, lean in use 171, dips 53 on the way, catch 0.68 of the load, folded link 45 degrees off upright, lowest pin folded z -375, room to -450: 75
+front 2: link 270, lean in use -13, dips 0 on the way, catch 0.00 of the load, folded link 70 degrees off upright, lowest pin folded z -308, room to -450: 142
+front 3: link 271, lean in use -24, dips 0 on the way, catch 0.00 of the load, folded link 70 degrees off upright, lowest pin folded z -343, room to -450: 107
+rear 1: link 213, lean in use 72, dips 13 on the way, catch 0.36 of the load, folded link 57 degrees off upright, lowest pin folded z -446, room to -456: 10
+rear 2: link 270, lean in use -14, dips 0 on the way, catch 0.00 of the load, folded link 70 degrees off upright, lowest pin folded z -450, room to -456: 6

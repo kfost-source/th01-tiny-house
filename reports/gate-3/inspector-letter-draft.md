@@ -21,7 +21,7 @@ We are designing a one-off tiny house on wheels and would like your label for NF
 - A gooseneck trailer, body 7.4 m (24 ft) long and 2.42 m (7 ft 11 in) wide, hitch part extra; for two people. Planned maximum weight 12,500 lb, not yet confirmed by an engineer. The bed is in the raised front part.
 - Frame: aluminium rails with a steel neck, to be checked and stamped by a trailer engineer. The body is glued and bolted to the frame.
 - Walls, floor and roof: bonded sandwich panels bought cut to size, with no studs and no cavity.
-- Power: about 27 kWh of lithium iron phosphate at 48 V, in two separate halves, low under the floor. **Product: [open - maker and model]. Place: [open - with drawing].** Six solar panels on the roof, perhaps eight loose ones for the ground, a shore power inlet. No cooking gas, no fuel heater.
+- Power: about 27 kWh of lithium iron phosphate at 48 V, in two separate halves, low under the floor. **Product: [open - maker and model]. Place: [open - with drawing].** Six solar panels on the roof, a shore power inlet. No cooking gas, no fuel heater.
 - Fresh, grey and waste tanks, two electric heat pumps whose refrigerant can burn, and an indoor garden with a machine that doses plant food and a little acid.
 
 **What is unsolved today, so that you hear it from us**

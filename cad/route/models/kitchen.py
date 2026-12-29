@@ -98,7 +98,7 @@ def model(p):
     pull = soft(rounded(v["rail"][0] - 6, v["rail"][1] - 6, 3, 11), .8, at_z(3)); add(4044, "Grip plate of the refrigerator door", pull, [Location((36 + da[0] - (v["rail"][0] - 6) / 2, da[1] + 16.4, da[2] + dh - 120 - (v["rail"][1] - 6) / 2)) * Location((0, 0, 0), (90, 0, 0))], "FIN-QO-DARK", "aluminium")
     grille = box(fw - 44, 4, vh - 18)
     for i in range(int((fw - 80) // 12)): grille -= box(6, 6, vh - 30, (20 + i * 12, -1, 6))
-    add(4045, "Air grille under the refrigerator door", grille, [(at[0] + 22, at[1] + dt + 7, at[2] + 8)], "FIN-QO-DARK", "aluminium"); axis = (da[0] + fw - dt / 2, da[1] + dt / 2, 0)      # as far in as the door is thick, so the open door stays in front of its own cabinet
+    add(4045, "Air grille under the refrigerator door", grille, [(at[0] + 22, at[1] + dt + 8.95, at[2] + 9.95)], "FIN-QO-DARK", "aluminium"); axis = (da[0] + fw - dt / 2, da[1] + dt / 2, 0)      # as far in as the door is thick, so the open door stays in front of its own cabinet
     for m, pl in (("4042", da), ("4043", (da[0] + 12, da[1] + dt, da[2] + 12)), ("4044", None)):
         o_ = next(z for z in g.parts if z.number == f"TH01-INT-KIT-{m}-A"); st[o_.number] = [swing(o_.at[0], axis, (0, 0, 1), 90, 1)[-1]]
 

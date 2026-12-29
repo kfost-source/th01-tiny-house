@@ -26,7 +26,7 @@ bar: {size: [25.4, 3.0], n: 2, knob: 9}    # garden: two over each pan, each hel
 grid: {leaf: [3, 4], root: [2, 3], loose: [3, 2], low: [6, 4]}      # plants along and across, for the pictures
 strip: {length: 480, kg: 0.35, w: 20, t: 1.6, driver: [70, 21, 16]}  # garden: 0.48 m strip of 23 W on an open aluminium rail of 20 x 20 with a small driver, 0.35 kg together. Here the rail runs from end frame to end frame and carries itself; the two strips of a shelf stand toward opposite ends
 hanger: {down: 80, w: 25.4, t: 3}          # low shelves: from the underside of the rung above down to the rail
-lamps: {long: 1000, z: {upper: 1820, lower: 1320}, x: {upper: 1640, lower: 1965}, y: [180, 255, 330, 405, 480], arms: {upper: [1700, 2580], lower: [2020, 2720]}, arm_y: 150, arm: [25.4, 1.5875], rod: 10, rod_foot: 142, rod_top: [52, 2398]}
+lamps: {long: 1000, z: {upper: 1820, lower: 1320}, x: {upper: 1640, lower: 1965}, y: [180, 255, 330, 405, 480], arms: {upper: [1700, 2580], lower: [2020, 2720]}, arm_y: 150, arm: [25.4, 1.5875], rod: 10, rod_foot: 142, rod_top: [52, 2397.9]}
 # lamps over trays and vines, garden/open_points.py and reports/gate-3/garden-open-points.md, section 4: 28 V, five open rails with two strips each on both levels; x and y low sides of the rails, z their undersides. Arms hang on the rack's front lamp rails, a rod at each arm's rear end goes up to the vines' top rail. The shelf lamps' rail section is used here too; arm's wall as the thin tube of the rack
 string: {d: 1.6, n: 8}
 slab: {size: [680, 116, 55], n: 2, kg: 0.45}

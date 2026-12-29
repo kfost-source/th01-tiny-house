@@ -99,5 +99,6 @@ class Group:
     def add(self, n, name, shape, at, finish, material="", kg=None, label="CALCULATED", points=None, level="L2", **k):
         s = shape.solids()
         if len(s) != 1: raise ValueError(f"{n} {name}: {len(s)} solids")
-        at = [a if a is None or isinstance(a, Location) else Location(tuple(a)) for a in at]
+        placed = lambda v: [a if a is None or isinstance(a, Location) else Location(tuple(a)) for a in v]; at = placed(at)
+        if "states" in k: k["states"] = {st: placed(v) for st, v in k["states"].items()}
         self.parts.append(Part(f"TH01-{self.system}-{n}-A", name, s[0], finish, at, material=material, mass=kg, mass_label=label if kg is not None else "", fidelity=level, points=points or {"corner": corner(s[0])}, **k))

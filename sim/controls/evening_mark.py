@@ -23,7 +23,7 @@ def main():
     for s in M.SITES:
         r, p = P.house(s)
         for post, lim in P.LIMIT.items():
-            x = nights(r, P.walk((r, p), lim, True, levels=True)[1]); ok, early = x[:, 1] >= .9, x[:, 0] >= .9
+            x = nights(r, P.walk((r, p), lim, True, levels=True, share=dict(A=12, B=12))[1]); ok, early = x[:, 1] >= .9, x[:, 0] >= .9
             o.append(f"{s + ', ' + post:22}{len(x) / 3:6.0f}{ok.sum() / 3:14.0f}{(x[:, 2] >= .9).sum() / 3:10.0f}{(x[:, 3] >= .9).sum() / 3:10.0f}  {f'{x[ok, 0].min():.0%}' if ok.any() else 'none':>10}  {f'{ok[early].mean():.0%} of {early.sum() / 3:.0f}' if early.any() else 'none':>40}")
     return "\n".join(o) + "\n"
 

@@ -41,7 +41,7 @@ def tip():
 
 def clear():
     """Room beside the uprights, mm: to the outdoor units on the door side, to the board under the flight's wheels, to the pivots' heads, height under the holders for the feet."""
-    v = STAND["clear"] / 2; return dict(units=1560 - 1080 - v - STAND["tube"], board=v - S.D["foot"]["board"][1] / 2, heads=v - S.LK["v"] - S.LK["wide"] / 2 - S.D["pivot"]["head"])
+    v = STAND["clear"] / 2; return dict(units=1500 - 1080 - v - STAND["tube"], board=v - S.D["foot"]["board"][1] / 2, heads=v - S.LK["v"] - S.LK["wide"] / 2 - S.D["pivot"]["head"])
 
 
 def stay():
