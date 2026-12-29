@@ -11,15 +11,12 @@ from evening_mark import nights
 P = M.P; COP = 2.5               # ASSUMED, careful: heat that resting lamps leave out, made by the rooms' unit in the cold
 EVENING_WATER = {7: .55, 16: .6, 18: .35, 21: .35, 3: .25}      # the same 2.1 kWh a day, showers over by 16:00 in place of 19:00; the heater runs as always
 RESTING = {7: .55, 16: .6, 22: .7, 3: .25}      # the element rests from 17:00 to 22:00 as well. Refused: the separate reader ran the tank (sim/interfaces/gas_and_heater.py), it cools under 55 C and the germ lock shuts the hot valve every evening
-_src = inspect.getsource(P.walk); assert _src.count('x["B"] - .1 and') == 1 and _src.count("START") == 3
-
-
-_line = "((limit - n) * CHARGE if n < limit else (limit - n) / CHARGE)"; assert _src.count(_line) == 1
+_src = inspect.getsource(P.walk); assert _src.count('x["B"] - .1 and') == 1
 
 
 def walk(site, limit, gap=.1, full=.95, amps=(12, 12), found=False):
-    """post_hour.walk() with three numbers opened up: from which difference the garden unit helps, to which level the post charges, and how the post's 24 A are shared between half A and half B."""
-    ns = dict(vars(P), START=full); exec(_src.replace('x["B"] - .1 and', f'x["B"] - {gap} and').replace(_line, _line.replace("limit", "limit[b]")), ns); f, tr = ns["walk"](site, dict(A=limit * amps[0] / 12, B=limit * amps[1] / 12), True, levels=True); return (f, tr) if found else tr
+    """post_hour.walk() with the garden unit's help from another difference than 10 points; full: the level the post charges to; amps: the post's 24 A for half A and half B."""
+    ns = dict(vars(P)); exec(_src.replace('x["B"] - .1 and', f'x["B"] - {gap} and'), ns); f, tr = ns["walk"](site, limit, True, levels=True, share=dict(A=amps[0], B=amps[1]), full=full); return (f, tr) if found else tr
 
 
 def change(site, water=None, sockets_to_b=False, water_to_b=False, lamps=None, rest=0.):
