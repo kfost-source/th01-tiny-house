@@ -1,0 +1,43 @@
+Knees of the axle hangers beside the battery's fire floor. HAND SUMS, CALCULATED from partly ASSUMED inputs. Battery frame at its lower height (lower_frame.yaml).
+
+Air between knee and battery, mm, axles -20 / 0 / +15 (minus is toward the truck); the three nearest
+  front knee, axles -20: 38 foot and heads to web_leg 1; 50 bar to corner_plate_sun_bottom; 52 bar to cross_tube_front
+  front knee, axles +0: 18 foot and heads to web_leg 1; 37 bar to cross_tube_front; 37 bar to corner_plate_sun_bottom
+  front knee, axles +15: 3 foot and heads to web_leg 1; 25 bar to cross_tube_front; 31 bar to corner_plate_sun_bottom
+  rear knee, axles -20: 41 bar to side_beam_sun; 55 block to rear_strip_1; 57 block to rear_foot_1
+  rear knee, axles +0: 41 bar to side_beam_sun; 60 foot and heads to web_leg 3; 75 block to rear_strip_1
+  rear knee, axles +15: 41 bar to side_beam_sun; 45 foot and heads to web_leg 3; 87 foot and heads to tube_leg 3
+
+Along the road, mm, 5 of the tubes' tolerance taken off
+  plugs to front tube, axles back: 12
+  15 at the outlet to rear tube, axles forward: 7
+  guard to front tube, axles back: 32
+  guard to rear tube, axles forward: 12
+  rear hanger as made to the packer, axles back (so it is cut at x 3748): -9
+  the same once cut: 2
+  jacket of 25 round the bar's upper 70 to the battery's steel, front knee, axles -20: 49
+  jacket of 25 round the bar's upper 70 to the battery's steel, front knee, axles +0: 29
+  jacket of 25 round the bar's upper 70 to the battery's steel, front knee, axles +15: 14
+  jacket of 25 round the bar's upper 70 to the battery's steel, rear knee, axles -20: 47
+  jacket of 25 round the bar's upper 70 to the battery's steel, rear knee, axles +0: 47
+  jacket of 25 round the bar's upper 70 to the battery's steel, rear knee, axles +15: 47
+
+Hanger bolt at a knee: M16 x 80, to go in from the inside it needs 90 in front of the foot. Main board's edge at y 390 left 10, the new edge leaves 100
+
+Heat, 30 minutes of flat fire below: rail's web behind the foot, floor's skin over the air gap above it, metal at the rail's top (nothing leaves them, no spread sideways, rail's flange as a heat sink left out: careful). Minutes until the web passes 200 C, skin and rail's top 75 C
+  800 C, hanger alone behind the rail's 10 mm board, as before the knees: web 397, floor over the gap 368, rail's top 380; web 15 min, floor over the gap 12 min, rail's top 8 min
+  800 C, the same, 10 mm cap on the hanger's top: web 397, floor over the gap 138, rail's top 380; web 15 min, floor over the gap 22 min, rail's top 8 min
+  800 C, knee's foot bare: web 579, floor over the gap 585, rail's top 579; web 9 min, floor over the gap 5 min, rail's top 3 min
+  800 C, foot bare, 10 mm cap on top: web 579, floor over the gap 261, rail's top 579; web 9 min, floor over the gap 14 min, rail's top 3 min
+  800 C, jacket of 25 mm wool round foot, ears and 70 mm of bar: web 344, floor over the gap 317, rail's top 328; web 18 min, floor over the gap 12 min, rail's top 9 min
+  800 C, the same jacket and the cap: web 344, floor over the gap 120, rail's top 328; web 18 min, floor over the gap 23 min, rail's top 9 min
+  800 C, the same, jacket only 13 thick everywhere: web 355, floor over the gap 125, rail's top 341; web 17 min, floor over the gap 23 min, rail's top 9 min
+  800 C, jacket, cap, and 25 mm wool on the hanger below the rail too, axle tube left out: web 110, floor over the gap 55, rail's top 110; web over 30, floor over the gap over 30, rail's top 19 min
+  1000 C, hanger alone behind the rail's 10 mm board, as before the knees: web 522, floor over the gap 492, rail's top 501; web 12 min, floor over the gap 10 min, rail's top 7 min
+  1000 C, the same, 10 mm cap on the hanger's top: web 522, floor over the gap 185, rail's top 501; web 12 min, floor over the gap 19 min, rail's top 7 min
+  1000 C, knee's foot bare: web 812, floor over the gap 822, rail's top 812; web 6 min, floor over the gap 4 min, rail's top 2 min
+  1000 C, foot bare, 10 mm cap on top: web 812, floor over the gap 411, rail's top 812; web 6 min, floor over the gap 12 min, rail's top 2 min
+  1000 C, jacket of 25 mm wool round foot, ears and 70 mm of bar: web 454, floor over the gap 427, rail's top 435; web 14 min, floor over the gap 11 min, rail's top 8 min
+  1000 C, the same jacket and the cap: web 454, floor over the gap 159, rail's top 435; web 14 min, floor over the gap 20 min, rail's top 8 min
+  1000 C, the same, jacket only 13 thick everywhere: web 471, floor over the gap 168, rail's top 454; web 13 min, floor over the gap 20 min, rail's top 7 min
+  1000 C, jacket, cap, and 25 mm wool on the hanger below the rail too, axle tube left out: web 143, floor over the gap 65, rail's top 143; web over 30, floor over the gap over 30, rail's top 15 min
