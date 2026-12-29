@@ -5,9 +5,10 @@
 ## The two steps that stay on the house, on paper (2026-12-29)
 
 - **[Page](gate-2/quick-steps.md), files `sim/quick-steps/`, branch `gate2/plan-5-places`.** Answers interior's brief of DEC-094. Both flights hang on the house, their lowest part 147 above the ground.
-- **Weight: 22.7 kg more than today's flights, 44 more than the brief's sum.** No reserve left in the middle case. 7.0 kg of it pay for a landing, today's rises, a full handrail and handles to drop the front step from inside. **Until a trial shows that drop, a step left up by mistake makes the ways out worse than today.**
-- **Next:** shell on the pivots (12.0 kN a side) and slots, trailer on two arms and two brackets on the guard bar, door with a second stop at 135 degrees, then the drawing and a wooden mock-up. Today's flights count until both load tests have passed.
-- One separate reader refused the first drawing, accepted the second after mends and the third as a stage; the last mends are checked by the author only.
+- **Weight: 5.3 kg more than what they replace,** with the trailer's lighter arms; middle case about 5,652 of 5,670 kg.
+- **A front step that folds up into the doorway shuts that door while it is up.** Recommended next: a form that folds away under the floor, first sums done. It needs the trailer's front arms as side plates at x 1,120 and 1,870. Until then a step left up by mistake makes the ways out worse than today.
+- **Next:** trailer on those plates and on 18.3 kN at two hooks over the guard bar; then the new form drawn, summed and read. Today's flights count until load tests and trials have passed.
+- One separate reader refused the first drawing, accepted the second after mends and the third as a stage. The rear's new place and the form under the floor are read by the author only.
 
 ## Making the house quick to move, a proposal (2026-12-29)
 

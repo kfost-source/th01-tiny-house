@@ -30,6 +30,10 @@ def test_enough_everywhere():
     assert min(a["plate_over_sill"], a["plate_down"], a["plate_arm"], a["cross_bar"], b["root"], b["crush_tube"], b["rail_post"], t["front_post"]) >= 1.5
 
 
+def test_form_under_the_floor_first_sums():
+    u = S.under(); assert min(u[f"frame_{i}"] for i in (1, 2, 3)) >= 1.5 and f"about {u['weight']:.0f}**" in TEXT
+
+
 def test_nothing_reaches_the_ground():
     """Every corner, beam ends too, stays over 100 of sinking and the lowest tread's own sag."""
     assert S.lowest(S.F) - S.front()["sinks"] > 130 and S.lowest(S.R) - S.rear()["sinks"] > 140

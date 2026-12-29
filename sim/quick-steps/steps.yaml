@@ -32,15 +32,23 @@ front:
   plate: {t: 8, over_sill: 60, down: 95, down_y: 2350, lug: [310, 110], inner: [[2302, -70], [2302, -215], [2262, -285]]}      # lug: the plate's arm out to the beam; inner: the edge that has to pass the floor while turning
   rail: {x: 1878, out: 62, d: 38, over_nosing: 900, hinge_over_nosing: 25, from_to: [30, 1250], feet: [590, 1190], post: [50, 50, 4], socket: [2283, 860]}      # latch side; two posts square to the slope, cranked outward by 'out' so that the tube passes the door leaf; hinged at the height of the nosings, fold across the treads. from_to, feet: along the slope from the pivot. socket: (y, z) of a flush hole in the door frame; a folding end piece of the rail pins into it
   spring: {n: 2, x: [1098, 1925], body: 22, pin_low: -90, anchor_y: [1860, 2130], anchor_z: [150, 600], radius: [40, 100], seat_nm: 20, hand_n: 89, friction_nm: 5, drop_nm: 10, drop_from: 18}      # gas springs beside both beams, on brackets from the wall's inner face and cranks of the pivots
+under:                                               # OTHER FORM for the front, first sums only: three treads that fold away under the floor on swinging links, so the doorway is never blocked
+  pocket: {y: [1896, 2283], z: [-450, -145]}         # free under the floor between the frame rail's flange and the wall's outer face, x 1,040 to 1,946, but for the two arms
+  tops: [-211, -422, -633]
+  inner: [2290, 2650, 2880]                          # inner edge of each tread
+  deep: [370, 240, 240]
+  frame: [[80, 10, 420], [70, 8, 260], [60, 8, 260]] # steel side frame of each tread: height, thickness, length
+  link: {b: 40, t: 8, long: 200, spacing: [250, 150, 150], pin: 14}      # four links a tread
+  other_kg: {mounts: 4.4, cross tubes: 5.1, springs catches contacts cable: 3.0, handrail as a gate in the doorway: 7.0, sleeves: 1.6}
 rear:
   out: x
   wall_face: 4823
   door: {hinge: [4823, 715], leaf: 745}
   room: {x: [4836, 5160], y: [880, 1440], z: [-60, 1284]}
-  fixed_tread: {x: [4836, 5110], y: [920, 1400], top: -206}      # on the guard bar, never moves
+  fixed_tread: {x: [4886, 5160], y: [920, 1400], top: -206}      # never moves; 63 from the wall, as the bar comes that far in a crash. Grating before and behind the bar, over it a 4 mm strip
   bar: {x: [4935, 5007], z: [-310, -210]}
-  pivot: [5030, -240]
-  first: 5120
+  pivot: [4965, -180]                                # in two hooks over the bar's top and front face, no weld (trailer, 2026-12-29)
+  first: 5150
   tops: [-419, -632]
   go: 240
   deep: 250
@@ -48,6 +56,6 @@ rear:
   stringer_x: [890, 1430]
   lean: 3
   beam: {h: 60, b: 40, t: 5, end_under_tread: 10, start: 110}   # lighter than the front's
-  root: {t: 6, pad: [5030, -370]}                    # steel plate a side; its pad leans on the bracket behind the bar
+  root: {t: 8, pad: [5012, -290]}                   # steel plate a side, round the bar; its pad leans on the bar's own rear face
   rail: {y: 1505, high: 920, post: [50, 50, 4], foot: 480}
-  spring: {torque_nm: 22, friction_nm: 5}            # coil springs on the pivot, slack at upright, this much together in use; friction ASSUMED
+  spring: {torque_nm: 45, friction_nm: 5}            # coil springs on the pivot, slack at upright, this much together in use; friction ASSUMED
