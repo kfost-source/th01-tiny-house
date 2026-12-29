@@ -9,7 +9,7 @@
 ## New plant food
 
 - [ ] Tanks A, B and C differ by letter **and** shape. Open one, fill, close. Only then the next pack.* <!-- dosing -->
-- [ ] Read the letter aloud. The machine is blind to a mix-up.* <!-- dosing -->
+- [ ] Read the letter aloud: the machine is blind to a mix-up.* <!-- dosing -->
 
 ## At every fill of the house tank
 
@@ -35,7 +35,7 @@
 4. All dry: goggles, face shield, gloves. Dosing machine off at its breaker, from dry floor. <!-- dosing, NO RULE -->
 5. Close the acid, take the bottle out. **Only then** the power back on. Go on as if the lamp "Can full" were on: [the can](17-rejected-food-can.md).* <!-- dosing -->
 
-**What the machine throws away** may hold acid. It goes into its own can, emptied every day: [the can](17-rejected-food-can.md). Water in the machine's own tray too: by jug into the can.* <!-- dosing, SAF-15 -->
+**What the machine throws away** may hold acid. It goes into its own can, emptied every day: [the can](17-rejected-food-can.md). Water in the machine's tray too, by jug.* <!-- dosing, SAF-15 -->
 
 ## Cleaning the machine, or telling it that the water is new
 
@@ -53,7 +53,7 @@
 
 **Acid stays off the house on every move, in any weather, also out of the shower.** The can travels empty. A new bottle waits at the new place.* <!-- water, SAF-15 -->
 
-- [ ] Four weeks before: no new bottle goes in.* <!-- dosing -->
+- [ ] Four weeks before: no new bottle.* <!-- dosing -->
 - [ ] Before moving day, as a trip of its own: the rest to a collection point for household chemicals. Bottle shut, upright in a closed tub, strapped in the truck's bed, above 37 °F (3 °C).* <!-- dosing, SAF-08 -->
 - [ ] **Keep it out of every drain and out of the can.** None open in time: the move waits.* <!-- dosing, water, SAF-15 -->
 
