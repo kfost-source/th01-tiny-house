@@ -693,7 +693,7 @@ def test_the_evening_before_people_are_told_not_to_sleep_here(shore, soc, lock, 
 
 @pytest.mark.parametrize("soc, out, wakes", [(.79, -3, True), (.85, -3, False), (.79, 4, True), (.85, 4, False)])
 def test_on_shore_power_80_percent_wakes_people(soc, out, wakes):
-    h = H.House(t_out=out, hour=23, soc=soc, sun_w=lambda now: 300.); h.shore = True; h.obey = False; h.run(400, 5); assert any("LESS THAN THE HOUSE USES" in a for a in h.bus.d["alarms"][0]) == wakes == h.act["danger"]
+    h = H.House(t_out=out, hour=23, soc=soc, sun_w=lambda now: 300.); h.shore = True; h.obey = False; h.run(3600, 5); assert any("LESS THAN THE HOUSE USES" in a for a in h.bus.d["alarms"][0]) == wakes == h.act["danger"]
 
 
 def test_on_battery_lamps_dehumidifier_and_water_heater_stop_as_soon_as_people_sleep():

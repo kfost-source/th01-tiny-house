@@ -267,6 +267,7 @@ taps,out,WTR,"TAPS (lines 905, 906, 911): main valve, house valve and pump may o
 gu_c,out,CLM,"garden unit: set temperature, sent together with ""gu_mode""",degC,,,"the unit keeps its own last setting"
 server_rests,bus,PWR,CLM PNL server,yes/no,,1,"counts as no: a silent forecast is a missing one"
 calm_night,bus,CLM,PWR,yes/no,,1,"counts as no: server and dish stay on"
+low_told,bus,CLM,PWR,degC,,1,"forecast low as the climate controller hears it. Outdoor thermometer and this silent: it counts as cold"
 hob_ask1,sensor,"first request of the hob is in, it keeps the rooms unit off (line 490)",PWR,yes/no,,1,"warning; a stuck START contact would stay unseen"
 hob_ask2,sensor,"second request of the hob is in, it keeps the garden unit off (line 491)",PWR,yes/no,,1,"the same"
 tray_low,sensor,"lower warm tray under the outdoor units: over 0 C at spout and notch, no water at the notch (line 484)",CLM,yes/no,,1,"counts as cold or full once its unit has had power for 45 minutes: look at the rear steps, grit them"
