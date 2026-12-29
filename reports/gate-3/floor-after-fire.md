@@ -67,6 +67,22 @@ The heat page has the rail's web past 250 °C in 15 minutes at 800 °C as drawn.
 3. **Covers of cure 3** buy minutes against gas and flame; the floor's standing does without them.
 4. **After any fire floor, glue and rails count as lost,** whatever they look like, until an engineer has judged them.
 
+## The ends of the middle strip (battery's second question)
+
+Ahead of the fire floor (x 2,150 to 2,584) and behind it (3,732 to 3,990) the middle strip is bare. Lower skin lost there, inner skin over the rails burned through 200 wide, mm of foam left at both ends. The foam's pull in N/mm², we trust 0.20:
+
+| Foam left at both ends | Middle over the gap whole: empty; with people | Middle's lower skin over the gap gone too: empty; with people |
+| --- | --- | --- |
+| **110** | **0.13; 0.27** | 0.21; 0.46 |
+| 70 | 0.26; 0.57 | 0.33; 0.79 |
+| 40 | 0.67; 1.41 | 0.73; 1.66 |
+
+- **110 with a whole gap: yes, empty; fails with people. 70: over our limit, empty too.** Sinking 10 and 18 mm.
+- **So either the ends or the gap may lose their lower skin, both together is a hair over the limit.**
+- **Protecting sheets hang from the rails or the battery's cross tubes, the floor is forbidden for that:** its lower skin is the first thing to let go, and they would drop with it.
+- **Lengthwise metal tubes under the inner skin** in place of the foam were tried on paper and are out: they would hang in the fire themselves once the foam is gone. So the wool under both ends stays the way.
+- **Wheel boxes:** the decision is 40 mm of PVC foam (DEC-027), the model counts the softer XPS of `house.yaml`. The floor stands without their outer skin and foam, so for strength they need no cover.
+
 ## How it was reckoned
 
 - Model: floor plan 5 on frame version 1, 5,670 kg, mesh 100, 2.8 kN/m² on the floor. Everything outside the lost places is as strong as when cold. Soot, blast, burning gas and fire water are left out.

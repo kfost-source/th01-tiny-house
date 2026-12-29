@@ -1,0 +1,6 @@
+person at the hose, foam behind the pan and under its flange, MPa: 0.037 0.069 of 0.15
+rail's bolt with the pocket, mesh 20: plate 0.02 at x 1633 z 540, 134 deep; foam 0.29 at x 1633 z 540, 127 deep; top 0.08 at x 1633 z 520, 137 deep; bot 0.01 at x 1633 z 453, 1 deep
+without it, mesh 20: plate 0.02 at x 1650 z 540, 134 deep; foam 0.28 at x 1650 z 540, 127 deep; top 0.07 at x 1650 z 520, 137 deep; bot 0.01 at x 1630 z 520, 1 deep
+indoor units' strips: plate 0.02; foam 0.46; top 0.12; bot 0.01
+sun wall round the hole, glue whole MPa: {'outer skin': (5.1, 'storm on the far side'), 'inner skin': (5.2, 'storm on the far side')}
+sun wall round the hole, all glue gone MPa: {'outer skin': (5.7, 'storm on the far side'), 'inner skin': (6.1, 'storm on the far side')}

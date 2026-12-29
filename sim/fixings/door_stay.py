@@ -33,6 +33,14 @@ BLOCK = (280, 560, -40, 200)          # stronger foam of 80 kg/m3 round the plat
 JOBS = {f"eye, plate {w} x {q} x {t}{', stronger foam' if b else ''}": (lambda h, w=w, q=q, t=t, b=b: wall(w, q, t, h, b)) for w, q, t, b in ((240, 160, 6, None), (240, 160, 7, None), (240, 160, 8, None), (200, 120, 5, BLOCK))}
 JOBS |= {f"landing, {k} kN": (lambda h, k=k: landing(k, h)) for k in (15, 20)}
 
+def front(w, high, tp, h, block=None, x=782, bar=4.9):
+    """Front leaf's stay on the door side wall: hinge line x 1,062, doorway from x 1,040, slide 365 from the hinge. Drawn with the doorway's edge at 700 as above, so 340 is taken off x."""
+    e = x - 340; a = 1062 - x; long = (a * a + 365 ** 2) ** .5; out, al = bar * 365 / long, bar * a / long; t = al * STAND / APART
+    return G.run([((e - APART / 2, 80), -(out / 2 + t)), ((e + APART / 2, 80), -(out / 2 - t))], box=(-137, 760, -137, 500), plates=[(e - w / 2, e + w / 2, 80 - high / 2, 80 + high / 2)], h=h, tp=tp, firm=block, core="pvc80", hole=(700, 760, 0, 500), cover=None, rail=None, clamp=True, top=.8)
+
+
+JOBS |= {"front eye, plate 240 x 160 x 6": lambda h: front(240, 160, 6., h), "front eye, plate 280 x 160 x 6": lambda h: front(280, 160, 6., h), "front eye, plate 240 x 160 x 6 at x 772": lambda h: front(240, 160, 6., h, x=772), "front eye, plate 200 x 120 x 5, stronger foam": lambda h: front(200, 120, 5., h, (302, 582, -40, 200))}
+
 if __name__ == "__main__":
     h = float(next((a for a in sys.argv[1:] if a.isdigit()), 20)); words = [a for a in sys.argv[1:] if not a.isdigit()]; print("the harder bolt sees", round(-bolts()[0][0][1], 2), "kN")
     for n, f in JOBS.items():

@@ -6,6 +6,7 @@ import numpy as np
 import shell_house as H
 
 HOLES = {"heater's drain": ("floor", 67, 1690), "front tank's vents": ("floor", 565, 1590), "heater's second way": ("floor", 440, 1667), "overflow up": ("floor", 4330, 500), "overflow down": ("floor", 4330, 180), "rooms unit's drain": ("floor", 4440, 110), "frost drains": ("floor", 4560, 110), "tank's vent": ("roof", 4376, 104)}
+WALL = {"garden's outlet": ("sun", 1586, 392)}          # x, height over the floor; asked by garden and plumbing, 2026-12-29
 
 if __name__ == "__main__":
     gone = "gone" in sys.argv; H.use("short"); H.use("plan5"); H.use("frame1"); H.C["skin"]["E"] = float(next((a for a in sys.argv[1:] if a.isdigit()), 18000)); dx = H.openings()["power bay"][2] - 3046; best = {}
