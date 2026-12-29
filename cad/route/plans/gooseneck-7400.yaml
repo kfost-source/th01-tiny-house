@@ -205,7 +205,6 @@ blocks:
   - {name: roof panel far 3, kind: space, number: TH01-PWR-SOL-2005-A, boxes: [[1612, 3666, 1143, 2235, 2600, 2635]], kg: {solar: 14}, label: ASSUMED}
   - {name: 'roof panel rear, crosswise', kind: space, number: TH01-PWR-SOL-2006-A, boxes: [[3675, 4767, 46, 2100, 2600, 2635]], kg: {solar: 14}, label: ASSUMED}
 undrawn:
-  - {line: solar, item: ground panels, kg: 110, at: [2365, 1163, 600]}
   - {line: power_wiring, item: wiring, kg: 55.0, at: [2038, 1073, 1900]}
   - {line: climate, item: ducts, kg: 13.7, at: [2038, 1073, 1900]}
   - {line: interior, item: 'floor, wall and ceiling finishes, trim, lamps', kg: 81, at: [2038, 1073, 1900]}
@@ -242,7 +241,6 @@ undrawn:
   - {line: small_items, item: Dosing machine base and road mounts, kg: 20.0, at: [3704, 355, 715]}
   - {line: small_items, item: Side walls of the dosing machine bay, kg: 4.0, at: [3704, 355, 715]}
   - {line: small_items, item: Dosing machine parts chosen in December, kg: 5.0, at: [3704, 355, 715]}
-  - {line: small_items, item: Outside storage for the ground panels, kg: 8.0, at: [2365, 1163, 600]}
   - {line: small_items, item: Baffle in the drinking tank, kg: 3.0, at: [2642, 400, 345]}
   - {line: small_items, item: Tank and pump for caught water, kg: 4.0, at: [240, 1895, 525]}
   - {line: small_items, item: Ladder at the bed window, kg: 4.0, at: [-1300, 1946, 1249]}
@@ -260,4 +258,4 @@ undrawn:
   - {line: chassis, item: neck, kg: 354.6, at: [-1150, 1073, 900]}
   - {line: chassis, item: lower frame, kg: 827.4, at: [2338, 1073, -290]}
   - {line: chassis, item: axles and wheels, kg: 415.0, at: [3193, 1073, -440]}
-list_kg: {power_wiring: 187.0, interior: 499.8, garden_doser: 382.1, water_system: 171.9, bathroom: 60.3, raised_part: 64.5, climate: 177.0, rear_guard_tape: 37.2, battery: 515.0, automation: 45.5, solar: 194.0, safety: 34.0, shell: 931.9, windows_doors: 321.0, small_items: 157.0, travel_water: 27.0, cargo: 150.0, chassis: 1597.0}
+list_kg: {power_wiring: 187.0, interior: 499.8, garden_doser: 382.1, water_system: 171.9, bathroom: 60.3, raised_part: 64.5, climate: 177.0, rear_guard_tape: 37.2, battery: 515.0, automation: 45.5, solar: 84.0, safety: 34.0, shell: 931.9, windows_doors: 321.0, small_items: 149.0, travel_water: 27.0, cargo: 150.0, chassis: 1597.0}

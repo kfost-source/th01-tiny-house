@@ -150,7 +150,7 @@ put("stair rail, room for it", [230, 1000, 1640, 1680, 1155, 1900], soft=True, k
 put("front steps", [2490, 3240, 860, 1520, 110, 220], soft=True, mode="road", kg={"interior": 12})
 for i_, (x_, y_) in enumerate(((2425, 850), (2425, 1470), (4480, 850), (4480, 1470)), 1): put(f"strap ring {i_}", [x_, x_ + 60, y_, y_ + 60, 0, 15], soft=True, kg={"interior": .5})
 # weights set against the weight thread's list (gate1/weight-gooseneck f75a4c1, 2026-12-25). Theirs counts for the sum, this one for the balance
-C["dropped"] = [*C["dropped"], "Battery box heating", "Fire barrier over the battery", "Ground panel anchors", "House tie-downs"]      # counted with the new battery; in the truck; not on the road
+C["dropped"] = [*C["dropped"], "Battery box heating", "Fire barrier over the battery", "Ground panel anchors", "House tie-downs", "Outside storage for the ground panels"]; C["spread"].pop("ground panels"); C["over_budget"]["solar"] -= 110      # solar on the roof only (owner, DEC-093). The others: counted with the new battery; in the truck; not on the road
 for n_ in ("table", "seat 1", "seat 2"): b[n_]["kg"] = {"interior": .1}      # ride in the truck
 for l_, k_ in (("power_wiring", 33), ("interior", 6)): C["spread"][f"rest of the weight list, {l_}"]["kg"] -= k_; C["over_budget"][l_] -= k_      # battery cables stood twice; cords and chemicals ride in the truck
 C["travel_water"] = {k_: v_ * 27 / 55 for k_, v_ in C["travel_water"].items()}; c["water_kg"] = 27

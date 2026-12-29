@@ -31,7 +31,6 @@ Script and numbers: `sim/loading/` (`plan.yaml`, `loading.py`, `results.txt`). O
 | **Window ladders:** two for the bed 23.1, one short one for the bath 7.3 | 30.4 | CALCULATED in the ladder design (branch `gate2/escape-times`), partly ASSUMED. The dealer read sells this ladder to fire departments only; the fallback is 2.7 kg heavier each |
 | **Four chocks** | 16.4 | SOURCED: [9 lb each](https://www.webstaurantstore.com/wheel-chock-8x8x12-9lb/829WC689B.html), shipping weight |
 | **Neck prop** | 10.9 | SOURCED: [Ultra-Fab tripod, 24 lb](https://www.etrailer.com/p-UF19-950400.html) |
-| Ground panel anchors | 11 | ASSUMED, DEC-028, 3 more by DEC-072. The diesel cans are gone with the heater |
 | Shore cord and surge guard | 7.5 | ASSUMED, electrical list |
 | **Four pads,** 305 x 305 x 19 mm of polyethylene | 6.7 | CALCULATED |
 | Two ramps | 6 | ASSUMED, set-up study |
@@ -117,7 +116,7 @@ The prop comes out before the truck backs under, so it can lie under the neck. T
 - **Over the truck: nothing.**
 - These belongings put 13 kg on the hitch, the older plan of 270 kg put 17 (CALCULATED). The garden's 33 kg of water add 9. By the older sway sums 135 kg at the front wall added 66 kg to the hitch, at the rear wall they took 33 off; the front wall is now forbidden.
 - **Garden water:** 33 kg stay on board, 25 in the storage tanks and about 8 round the plants, as the owner chose on 2026-12-25. Provisional until the garden thread shows that the pumps can draw from tanks that low.
-- **To check by layout:** crates and the ground panels both stand in the aisle; the interior list has them there, no drawing shows both.
+- **Aisle on the road:** the folded rear steps and behind them the two crates. The ground panels, 110 kg, are out (DEC-093).
 
 ## A hook for the bed ladder
 
