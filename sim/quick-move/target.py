@@ -31,18 +31,18 @@ def odds(s, n=4000):       # every step drawn by itself between its quick and sl
 def line(name, s, more=0): q, a, b = odds(s); o.append(f"  {name:66}{' / '.join(f'{x + more:.0f}' for x in three(s)):>16}   drawn: middle {q[1] + more:.0f}, 8 of 10 {q[0] + more:.0f} to {q[2] + more:.0f}" + ("" if more else f"; within 30: {a:.0%}, within 60: {b:.0%}"))
 
 
-fast = T["faster"]["one half filled in a minute, both at once"]
+fast = {i: v for i, v in T["faster"]["both halves filled together"].items() if i in steps("leave")}; quick = {i: v for i, v in T["faster"]["both halves filled together"].items() if i in steps("arrive")}; own = T["faster"]["own power, no post"]
 o.append("LEAVING, two people, minutes: quick / likely / slow, from deciding to rolling, no evening before")
 night = ("ladders", "straps"); level = ("tanks",); legs = T["faster"]["powered legs"]; pick = lambda part: {i: v for i, v in legs.items() if i in steps(part)}
-line("target design, tanks emptied first", steps("leave")); line("and the battery's capacitors fill in 1 to 3 minutes", steps("leave", fast)); line("and tanks stay at travel level all the time: THE LOWEST", steps("leave", fast | T["level"], level))
-line("the same with powered legs", steps("leave", fast | T["level"] | pick("leave"), level)); line("THE LOWEST from a stop by day, no straps or ladders to undo", steps("leave", fast | T["level"], level + night))
+line("target design, tanks emptied first", steps("leave")); line("and both battery halves fill together in 3 minutes", steps("leave", fast)); line("and tanks stay at travel level all the time: THE LOWEST", steps("leave", fast | T["level"], level))
+line("the same with powered legs", steps("leave", fast | T["level"] | pick("leave"), level)); line("on its own power, no post to unplug", steps("leave", fast | T["level"] | T["faster"]["own power, leaving"], level)); line("THE LOWEST from a stop by day, no straps or ladders to undo", steps("leave", fast | T["level"], level + night))
 base = three(steps("leave", fast | T["level"], level))[1]; o.append("  in THE LOWEST: what each step is worth, likely minutes if it fell away: " + ", ".join(f"{i} {base - three(steps('leave', fast | T['level'], level + (i,)))[1]:.0f}" for i in steps("leave")))
 o.append("  today without the public scale, every step likely: " + K.hm(K.leave(K.plan(None, False), 2, 1)) + "; first round " + K.hm(K.leave(K.plan("A", False), 2, 1)))
 o.append(f"  hands, likely: {sum(v['min'][1] for v in T['leave'])}")
 o.append("ARRIVING, two people, minutes, until ready for the night")
-line("target design, rules reworded", steps("arrive")); line("and quick filling of the battery: THE LOWEST", steps("arrive", fast)); line("the same with powered legs", steps("arrive", fast | pick("arrive"))); line("a calm night without straps, SAF-17 reworded", steps("arrive", fast, ("straps",)))
+line("target design, rules reworded", steps("arrive")); line("and quick filling of the battery: THE LOWEST", steps("arrive", quick)); line("the same with powered legs", steps("arrive", quick | pick("arrive"))); line("on its own power, no post", steps("arrive", quick | own)); line("a calm night without straps, SAF-17 reworded", steps("arrive", quick, ("straps",)))
 r = T["rules"]; line("target design, every eye pulled, as today's rule asks", steps("arrive"), r["pull"]["extra_run"]); al = r["alarms"]["devices"] * r["alarms"]["each"] - 8; line("and today's rule: every alarm tested with its own listening time", steps("arrive"), r["pull"]["extra_run"] + al)
-base = three(steps("arrive", fast))[1]; o.append("  in THE LOWEST: what each step is worth, likely minutes if it fell away: " + ", ".join(f"{i} {base - three(steps('arrive', fast, (i,)))[1]:.0f}" for i in steps("arrive")))
+base = three(steps("arrive", quick))[1]; o.append("  in THE LOWEST: what each step is worth, likely minutes if it fell away: " + ", ".join(f"{i} {base - three(steps('arrive', quick, (i,)))[1]:.0f}" for i in steps("arrive")))
 
 w = T["weight"]; Z = T["out"]; K.Q_x.update({n: v["x"] for n, v in {**w, **Z}.items()}); put = [(n, v["kg"]) for n, v in w.items()]; gone = [(n, [-v["kg"]] * 3) for n, v in Z.items()]; start = K.E("hangers") + K.crates + K.E("small")
 o += ["WEIGHT, kg", f"  {'':46}{'likely':>8}{'middle':>8}{'to 5,670':>9}{'under it':>9}{'may leave':>10}{'hitch':>7}{'share':>7}"]
