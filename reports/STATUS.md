@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Making the house quick to move, a proposal (2026-12-29)
+
+- **Owner's wish:** solar on the roof only, no set-up and reverse set-up. **"At once" is out of reach while people sleep aboard.** Two people, likely, ASSUMED minutes: leaving 5:36 today, 3:32 proposed (3:02 once the house's own scale is proven); arriving for a night 4:45 and 3:24, alarm tests of 3:48 on top.
+- **Proposal** ([page](gate-4/quick-to-move.md)): rear steps ride folded on the rear wall; anchors, front steps, ladders, prop stay at the place where people sleep; small parts built in.
+- **Weight without ground panels, axle hangers' 19 kg counted: middle 5,637, 33 under 5,670; likely 5,543; hitch 1,135 kg** (CALCULATED). Front steps on the house as well: 70 over.
+- **Unproven:** hinge, jaws and crank of the rear steps are an idea; the packet leans and stands about 330 deep. A stop by day with the rear steps alone waits for a fire engineer (SAF-01). Rules SAF-05 and SAF-50 need new wording for it. All bans stay.
+- **Rules that cost most time:** pull test of anchors at every arrival, alarm tests after every move. **Next:** the owner's yes, then interior and shell draw the rear steps; shell runs the lighter house in wind.
+- One separate reader, 12 findings worked in, mends read by the author only. **Files:** `sim/quick-move/`. Still to be copied to Kurt's computer.
+
 ## Wiring: a hot room says "leave now" (2026-12-28)
 
 - **Both sirens call at 30 °C in any room, and at 28 °C when cooling is lost** ([the page](gate-3/wiring-heat-alarm.md), [DEC-090](../decisions/DEC-090.md)). With cooling running, 28 °C gives the warning tone only.
