@@ -16,3 +16,9 @@ def test_fits_and_page():
 
 def test_the_check_sees_an_overlap():
     b = F.boxes(); b["table, folded, on edge"][0] = [-1300, -1234]; assert F.L.truck_faults(b)
+
+
+def test_front_flight_is_counted_once():
+    sys.path.insert(0, str(ROOT / "sim/door-steps")); import steps as S
+    parts = F.NEW["front steps, folded, on the spare wheel"][2] + F.RACK["handrail posts and tube, front flight"] + F.NEW["four foot panels of both flights, on the wheel box"][2] / 2
+    assert abs(parts - S.weights()["one flight, all of it"]) < .1
