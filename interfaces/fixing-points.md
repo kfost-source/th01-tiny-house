@@ -3,7 +3,7 @@
 
 2026-12-28. **FIRST LIST, on paper only. Plates are glued in while the panels are made, so nothing on this list can be added later.** Loads CALCULATED by hand sums or taken from the owners' pages; plates from the shell thread, CALCULATED, not reviewed, never pulled. Places from their owners or set here, **checked one by one against floor plan 5. What later decisions withdrew or moved is corrected; the full check against house draft 12 is still to come.**
 
-**86 things, 248 points, about 76 kg of plates. 7 things have no place at all, 11 ask more than their plate may carry, 24 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
+**86 things, 248 points, about 76 kg of plates. 7 things have no place at all, 11 ask more than their plate may carry, 23 plates meet a hole, a corner, a wheel cover or each other.** Do not order panels before these three lists are empty.
 
 x runs from the inside of the front wall to the rear, y from the sun wall to the door wall, z up from the house floor, mm. Load: kN on one point, 1.5 counted in, one neighbour open. Allowed: shell's table with a factor of 2 inside, less near a hole, and less near another plate by how hard that one is pulled.
 
@@ -59,7 +59,6 @@ Under 20 mm to a hole is listed: there a plate loses up to a fifth of its value,
 | Long floor plate 3, x 4,032 to 4,302 | floor, 4,167/685 | plate ends 7 mm from the hole of the overflow, up |
 | Dosing machine, two wall shoes | sun, 3,260/360 | plate meets that of: Water treatment vessels, back |
 | Control cabinet with home server | sun, 1,297/2,125 and 1,297/2,350 | its own plates meet: one longer plate |
-| Side wall 1 beside the dosing machine | sun, 3,188/750 | plate meets that of: Garden rack, lower rear bolt, with the vine gutter's last |
 
 ## Above the battery
 
@@ -111,7 +110,7 @@ The battery's fire floor lies under x 2,584 to 3,732, from rail to rail (DEC-055
 | FP-37 | Linen cabinet, the step to the bath window | Interior | floor | 935, 1,115 | 90, 410 | 0 | 4 | 1.50 | floor, 2.52 | set | somebody stands on it, ASSUMED; the weight goes straight down, the plates stop it tipping and jumping. 24 kg with contents |
 | FP-39 | Bay panels 1 and 2 | Interior | floor | 2,199, 3,351 | 1,790 | 0 | 2 | 0.18 | floor, 2.21 | set | 5.3 kg each; the low shelves may hang on the second |
 | FP-40 | Bay panel 1, back | Interior | door | 2,199 | 2,146 | 300, 850 | 2 | 0.18 | wall, 1.30 | set | the same; counted as one body, though they are two |
-| FP-41 | Side wall 1 beside the dosing machine | Garden | sun | 3,188 | 0 | 750, 1,180 | 2 | 0.19 | wall, 1.20 | set | Garden's place (gate3/garden-tank-stand 883a126a). Bolts sealed, gas-tight to 1,250 mm; weight ASSUMED |
+| FP-41 | Side wall 1 beside the dosing machine | Garden | sun | 3,188 | 0 | 750, 1,180 | 2 | 0.19 | wall, 1.94 | set | Garden's place (gate3/garden-tank-stand 883a126a). The one at z 750 sits in the rack's lower plate, the one at z 1,180 in a plate of 100 x 100 of its own. Bolts sealed, gas-tight to 1,250 mm; weight ASSUMED |
 | FP-42 | Bath wall | Interior | floor | 1,195 | 250, 780 | 0 | 2 | 0.90 | floor, 2.34 | set | the grab bar on it, 0.9 at its lower and upper hold; basin 14 kg hangs on it too |
 | FP-43 | Bath wall, head | Interior | ceiling | 1,195 | 250, 780 | 2,440 | 2 | 0.90 | roof, 1.05 | set | as its foot. The wall is 2,100 high, two square tubes of 25 mm go on to the ceiling |
 | FP-44 | Stair wall | Interior | floor | 100, 1,100 | 1,623 | 0 | 2 | 0.90 | floor, 1.82 | set | somebody leans on it. The plate at x 100 is cut beside the heater's drain hole (DEC-083) |
