@@ -2,7 +2,7 @@
 
 ## Newest list, 2026-12-29: the entry steps stay on the house (DEC-097)
 
-`sim/loading/turning_steps.py`, boxes only, CALCULATED from ASSUMED sizes: **no overlap, tightest 2 mm under the neck. Load 421 kg, 512 before. The truck's rear axle takes 3,858 lb with everything counted on it, 4,059 before,** and 3,661 with each thing in its place. Cab's rack 50 of 75 kg. The buying rule of 4,160 lb stays as it is. This list wins over the older ones below, whose drawing still shows the older load.
+`sim/loading/turning_steps.py`, boxes only, CALCULATED from ASSUMED sizes: **no overlap, tightest 10 mm under the neck. Load 421 kg, 512 before. The truck's rear axle takes 3,858 lb with everything counted on it, 4,059 before,** and 3,661 with each thing in its place. Cab's rack 50 of 75 kg. The buying rule of 4,160 lb stays as it is. This list wins over the older ones below, whose drawing still shows the older load.
 
 | New or moved | kg | Place (from the ball, plus is behind it) |
 | --- | --- | --- |
@@ -145,7 +145,7 @@ The prop comes out before the truck backs under, so it can lie under the neck. T
 - **Over the truck: nothing.**
 - These belongings put 13 kg on the hitch, the older plan of 270 kg put 17 (CALCULATED). The garden's 33 kg of water add 9. By the older sway sums 135 kg at the front wall added 66 kg to the hitch, at the rear wall they took 33 off; the front wall is now forbidden.
 - **Garden water:** 33 kg stay on board, 25 in the storage tanks and about 8 round the plants, as the owner chose on 2026-12-25. Provisional until the garden thread shows that the pumps can draw from tanks that low.
-- **Aisle on the road:** the folded rear steps and behind them the two crates. The ground panels, 110 kg, are out (DEC-093).
+- **Aisle on the road, until DEC-097's steps are built:** the folded rear steps and behind them the two crates. The ground panels, 110 kg, are out (DEC-093).
 
 ## A hook for the bed ladder
 

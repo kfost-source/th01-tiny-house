@@ -11,6 +11,7 @@
 | One driver for all legs and jacks | **Yes on paper,** with a slip adapter at each socket; a maker still has to allow it. The crank stays aboard |
 | Hubs read from indoors | **Yes, by wire.** What counts is the record of the drive: after one hour only 17 to 41% of the extra heat is left |
 | Neck prop | **The neck's strength is fine without it:** 12 times or more to yielding with four people over the pin. **Whether the front legs may be trusted alone is still open,** and that is what the prop is for. SAF-16 stays |
+| **Both steps: replaced by [DEC-097](../../decisions/DEC-097.md), flights that turn over into the house. The two rows below are history** | |
 | New front step, treads under the floor | **Yes on paper, if interior's form D holds** (first sums only so far): hung from two side plates on the rail's web, 17 kg in place of 23 in the frame's lists. The loads per side come with interior's drawing |
 | New rear step | **The guard bar carries it, on hooks from the front.** Brackets behind the bar fail in the rule's crash push. The fixed tread should end at the bar |
 

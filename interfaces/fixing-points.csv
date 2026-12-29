@@ -239,8 +239,8 @@ FP-99,"Feed tank T-501, tie and first strap strip","Garden, Shell",sun,4437,0,11
 FP-100,"Feed tank T-501, second strap strip","Garden, Shell",sun,4610,0,1185,0.07,tank strap,40x370,3,1.2,drawn
 FP-101,"Bar of the rinse bag, over the garden window","Interior, Shell",sun,2950,0,2350,1.24,rinse bar,180x90,4,2.6,drawn
 FP-102,"Rail B over the garden, one plate with the rack's upper bolt","Garden, Shell",sun,3160,0,2365,1.4,rail and rack,150x120,5,2.5,drawn
-FP-103,"Load rings behind the folded steps, crates",Layout,floor,4550,1090,0,2.5,crate ring,160x160,8,2.5,drawn
-FP-103,"Load rings behind the folded steps, crates",Layout,floor,4550,1420,0,2.5,crate ring,160x160,8,2.5,drawn
+FP-103,"Load rings behind the folded steps, crates (until DEC-097's steps are built, then out)",Layout,floor,4550,1090,0,2.5,crate ring,160x160,8,2.5,drawn
+FP-103,"Load rings behind the folded steps, crates (until DEC-097's steps are built, then out)",Layout,floor,4550,1420,0,2.5,crate ring,160x160,8,2.5,drawn
 FP-104,"Garden rack, lower rear bolt, with the vine gutter's last","Garden, Shell",sun,3117.5,0,690,2.7,rack low,235x200,5,2.7,drawn
 FP-105,"Long floor plate 3, x 4,032 to 4,302","Garden, Shell",floor,4167,685,0,3.4,long 3,270x360,6,3.4,drawn
 FP-106,"Water treatment, pressure tank","Plumbing, Shell",sun,4520,0,640,0.64,bay strip,220x80,3,0.66,drawn

@@ -23,7 +23,7 @@
 - **The planned axle place stays at 5,610** (trailer, hand sums, a separate reader still to come): from there the axles can go 35 to the rear, which makes the hitch about 28 kg heavier, and forward by nothing. **So what is too heavy at the hitch has to be cured by load:** 40 kg from the middle of the house to the last metre before the rear wall take about 20 off. It counts once the loading plan names the pieces.
 - **New stop before the rails are drilled:** if real weights show more than about 1,215 kg at 5,670 with those 40 kg already at the rear, axles and battery move forward together on the drawing first.
 - **Truck 91 kg lighter:** front flight, arms, holders, boards, stand and landing rails are out, the crates' things in.
-- **Still outside this count:** a stronger coupler, stronger rear jacks, the garden water's own way outdoors (3.35 in the house, 2.1 in the truck, [page](../gate-3/garden-water-out.md)), and the covers against fire heat at the axle hangers (24), proposed only.
+- **Still outside this count:** a stronger coupler, stronger rear jacks, the garden water's own way outdoors (3.35 in the house, 2.1 in the truck, [page](../gate-3/garden-water-out.md)), and the covers against a battery fire under the floor (about 11, proposed, [page](../gate-3/rail-heat-at-the-hangers.md)). **With the covers: likely 5,565, middle 5,651, 19 under. With garden water's way too: 5,568 and 5,655, 15 under.**
 
 **Before that, revision 33, 2026-12-29: 111 kg less, because the owner wants solar panels on the roof only ([DEC-093](../../decisions/DEC-093.md)). Likely sum 5,544 kg, 126 under the limit; the middle is 42 under.**
 
@@ -218,7 +218,7 @@ The entry steps stay on the house (DEC-097). The crates' things and the chairs r
 | Hitch at its limit as shown, provisional | 1,225 |
 | **Together** | **1,882 kg, 4,149 lb** |
 
-**Wanted: a door sticker of at least 4,500 lb** (SAF-05), which leaves about 159 kg, 109 once both people weigh 100 kg. The rule stays at 4,500 until the folding steps have passed their trials (DEC-097). **No truck is proven yet:** the best single-wheel example in `gooseneck.md` has 3,807 lb. Single rear wheels and a truck rated at most 13,500 lb keep truck and house within 26,000 lb of ratings (legal study, in review). Rear axle rating minus the weighed empty rear axle: the load needs 3,858 lb of it, counted in full on the axle; **4,160 stays the rule for buying since 2026-12-29** ([loading plan](../gate-4/loading-plan.md)). The sticker on the truck itself counts.
+**Wanted: a door sticker of at least 4,500 lb** (SAF-05), which leaves about 159 kg, 109 once both people weigh 100 kg. The rule stays at 4,500 until the folding steps have passed their trials (DEC-097). **No truck is proven yet:** the best single-wheel example in `gooseneck.md` has 3,807 lb. Single rear wheels and a truck rated at most 13,500 lb keep truck and house within 26,000 lb of ratings (legal study, in review). Rear axle rating minus the weighed empty rear axle: the load needs 3,858 lb of it, counted in full on the axle; that is for the 421 kg named with places; with the booked 447 about 3,914; **4,160 stays the rule for buying since 2026-12-29** ([loading plan](../gate-4/loading-plan.md)). The sticker on the truck itself counts.
 
 ## Rules that come with the weight
 

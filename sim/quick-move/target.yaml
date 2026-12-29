@@ -39,7 +39,7 @@ arrive:
   - {id: hubs, min: [1, 1, 2], needs: [cool], text: "Panel's record of the hubs for the drive and the first hour read, without a gap; a hand near the hub is forbidden once the house is live"}
 garden:             # garden's answer (gate4/garden-water-outdoors a35980c1, reports/gate-4/quick-move-garden.md): 25 L all year is out, one button takes the tanks there, by a line of its own outdoors, past both dirty tanks (SAF-46); order and minutes as in its add(). Kept beside the list above, because garden/quick_move.py --times starts from that list
   change:
-    acid: {min: [6, 11, 20], run: [2, 4, 8], text: "Goggles on, bottle closed, carried out in its lidded tub; can stirred, strip at pH 7 or more, emptied. The bottle stays behind only by the place's written yes and only if no collection point is open in time"}
+    acid: {min: [6, 11, 20], run: [2, 4, 8], text: "Goggles on, bottle closed, carried out in its lidded tub; can stirred, strip at pH 7 or more, emptied by hand pump through the garden's own way outdoors once that is built and tried (SAF-46). The bottle stays behind only by the place's written yes and only if no collection point is open in time"}
     tanks: {min: [1, 1, 2], run: [9, 12, 20], needs: [measure]}
     waste: {run: [4, 7, 12], needs: [acid, bag]}
     out: {needs: [rooms, waste, plants]}

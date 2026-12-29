@@ -4,6 +4,13 @@
 
 ## Fire under the floor: weak places and the smallest covers (2026-12-29)
 
+- **SAF-10 stays unmet: no set of covers within the weight left gives the whole house 7.5 minutes with small gaps.** Everybody leaves at the first alarm; no minute here is time to stay.
+- **Weak places, minutes at 800 / 1,000 °C:** wheel boxes 0.6 / 0.5; bare floor between the rails ahead of and behind the battery's fire floor 2.1 / 1.6; floor over the axle hangers 7 / 5.5 (the 9 in the section below is outdated).
+- **Proposed against a battery fire, about 11 kg:** covers on the battery's tube ends, and wool in steel under the floor ahead of and behind the fire floor. Whole 12.5 / 10, with gaps of 3 in 100 9 / 6.7. The rail's outer board has to close the channel from flange to flange, or nothing is gained.
+- **Out:** covers on hangers, axle tubes and wheel boxes, paint, a layer in the bolted joint. In a wheel fire the garden window breaks first.
+- **All minutes stand on ASSUMED steady fire temperatures.** CALCULATED, coarse; nothing burned.
+- **Files:** [page](gate-3/rail-heat-at-the-hangers.md), `sim/floor-pack/rail_heat.py`, `floor_spots.py`, `fire_covers_smallest` in `dec-055.yaml`. Two separate readers, 22 findings worked in; the last corrections are read by the author only. **Next:** shell on the floor sheets, plumbing on the rear tank's height, the fire study's reading, the weight; proposed rules: nobody tows or sleeps in the house after a fire or a rail over 150 °C until an engineer has looked, and a battery half is live only with four loaded legs.
+
 ## Shell: the floor after a fire over the hangers (2026-12-29)
 
 - **Parked on four legs, empty, calm or up to 25 m/s, the floor stays up** without foam, lower skin and glue over both rails (x 2,150 to 3,990). Without the middle's lower skin too, conditionally. **It fails once the middle's whole foam is gone, and with people on it once half is gone.** SIMULATED, separate reader's nine findings worked in; `reports/gate-3/floor-after-fire.md`. Strength only: gas, flame and time to leave belong to the heat and fire pages.
@@ -15,8 +22,8 @@
 - **Hitch 1,176 kg at the likely weight, 49 under the most the scale may show; 1,200 at 5,670, 25 under.** With everything 100 mm further forward it is over. The axles can go to the rear only from the planned 5,610, so load moved to the rear wall is the cure; pieces and places are still to be named.
 - **Truck 1,882 kg, 159 to spare at a sticker of 4,500 lb;** its rear axle takes 3,858 lb, the buying rule of 4,160 stays.
 - **Decisions joined:** leaving in about 1½ hours (DEC-094) with its trailer part (DEC-095), cold evenings on a post (DEC-096), folding steps that stay on the house (DEC-097), water by hand on a clock (DEC-098). **Every safety rule stays in force word for word;** six carry a proposed new wording, marked OPEN.
-- **Failure table 154 rows, 82 can alone hurt somebody or stop something needed.** New: the panel's contact in the main valve's line (FM-P37) and the wind-up water clock (FM-P38), tested by P-80 and P-81; the garden water's own way outdoors (FM-W54 to 56, P-82) and a shower with the tanks' vent blocked (FM-W57). **New hazard HZ-77:** loop and dosing water in a dirty tank let a deadly gas out. **Forbidden in every drain (SAF-46); nobody showers aboard before the tanks' roof vents stand; no loop is filled and no acid comes aboard before the [own way outdoors](gate-3/garden-water-out.md) is built and tried.** Its 3.35 kg are outside the count above.
-- **Next free numbers:** DEC-099 (081 controls; 085 and 087 are free again), HZ-78, SAF-52, SYS-020, P-83, FM-P39, FM-C40, FM-W58, FM-K28, PT-77.
+- **Failure table 155 rows, 83 can alone hurt somebody or stop something needed.** New: the panel's and the program's contact in the main valve's line (FM-P37, FM-P39) and the wind-up water clock (FM-P38), tested by P-80 and P-81; the garden water's own way outdoors (FM-W54 to 56, P-82) and a shower with the tanks' vent blocked (FM-W57). **New hazard HZ-77:** loop and dosing water in a dirty tank let a deadly gas out. **Forbidden in every drain (SAF-46); nobody showers aboard before the tanks' roof vents stand; no loop is filled and no acid comes aboard before the [own way outdoors](gate-3/garden-water-out.md) is built and tried.** **Outside the count above:** its 3.35 kg, and about 11 kg of covers against a battery fire under the floor, proposed. With both the middle would be 5,655 kg, 15 under.
+- **Next free numbers:** DEC-099 (081 controls; 085 and 087 are free again), HZ-78, SAF-52, SYS-020, P-83, FM-P40, FM-C40, FM-W58, FM-K28, PT-77.
 - **Next:** mock-ups of both steps, a timed trial of a departure, the control program's eighth round. Still to be copied to Kurt's computer.
 
 ## Wires the control program asked for (2026-12-29)
@@ -40,15 +47,6 @@
 
 - **No valves of our own in the refrigerant pipes** ([section 8](gate-3/rear-wall-leak.md#8-the-shut-off-valves-settled), DEC-088). Without the maker's own emptying they save little, and new joints shake on the road. Price: a resting unit keeps its whole charge over the service place. SAF-25 stays UNMET, the gas valves stay shut until every condition of step C5 is met.
 - **Stop for buying:** the maker first says what the unit's own fan does at a leak; one R-454B manual starts it, our rule, card 6 and ICD-07 stop it. Still to be copied to Kurt's computer.
-
-## Fire heat through the axle hangers: worse than thought, five cures compared (2026-12-29)
-
-- **SAF-10 stays unmet: no set of covers within the weight left gives the whole house 7.5 minutes with small gaps.** Everybody leaves at the first alarm; no minute here is time to stay.
-- **Weak places, minutes at 800 / 1,000 °C:** wheel boxes 0.6 / 0.5; bare floor between the rails ahead of and behind the battery's fire floor 2.1 / 1.6; floor over the axle hangers 7 / 5.5 (the 9 in the section below is outdated).
-- **Proposed against a battery fire, about 11 kg:** covers on the battery's tube ends, and wool in steel under the floor ahead of and behind the fire floor. Whole 12.5 / 10, with gaps of 3 in 100 9 / 6.7. The rail's outer board has to close the channel from flange to flange, or nothing is gained.
-- **Out:** covers on hangers, axle tubes and wheel boxes, paint, a layer in the bolted joint. In a wheel fire the garden window breaks first.
-- **All minutes stand on ASSUMED steady fire temperatures.** CALCULATED, coarse; nothing burned.
-- **Files:** [page](gate-3/rail-heat-at-the-hangers.md), `sim/floor-pack/rail_heat.py`, `floor_spots.py`, `fire_covers_smallest` in `dec-055.yaml`. Two separate readers, 22 findings worked in; the last corrections are read by the author only. **Next:** shell on the floor sheets, plumbing on the rear tank's height, the fire study's reading, the weight; proposed rules: nobody tows or sleeps in the house after a fire or a rail over 150 °C until an engineer has looked, and a battery half is live only with four loaded legs.
 
 ## The two steps that stay on the house, on paper (2026-12-29)
 

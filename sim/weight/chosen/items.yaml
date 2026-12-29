@@ -66,7 +66,7 @@ items:
   "two arms on the frame for the front step": [trailer, 9, 11.1, 14, "by the trailer (reports/gate-2/quick-steps.md, DEC-097); the old stronger plates, 5.7, are out", "goes into the frame's own list with its next version"]
   "hidden beams in the floor under the steps' pivots": [shell, 4.2, 5.2, 6.8, "both doors, CALCULATED by shell (reports/gate-2/quick-steps.md, DEC-097)", "draw them"]
   "quicker hitching: rods, soft links, stronger chains, camera, adapters, hub sensors": [trailer, 6, 8.8, 13, "ASSUMED (reports/gate-4/quick-move-trailer.md, DEC-095); coupler, stronger rear jacks and eyes still to be weighed", "buy or draw them"]
-  "for leaving fast: motor valves, latch and tyre sensors, voltmeter, earth monitor, quicker filling, small parts": [all, 8, 13.3, 21.5, "valves and sensors 7, wiring's interrupter, filling and switches 3.0, small parts 3.3, ASSUMED (sim/quick-move/target.yaml, DEC-094); none of them drawn yet", "choose and draw them"]
+  "for leaving fast: motor valves, latch and tyre sensors, voltmeter, earth monitor, quicker filling, small parts": [all, 8, 13.3, 21.5, "valves and sensors 7, wiring's interrupter, filling and switches 3.0, small parts 3.3 (quick couplings 2, garden drain pipe 1, rest 0.3, from quick.yaml's line without its leg pads; the 1 falls away once garden water's own way of 3.35 is booked), ASSUMED (sim/quick-move/target.yaml, DEC-094); none of them drawn yet", "choose and draw them"]
   "fire board behind the hob, food drawers": [interior, 12, 18, 26, "layout version 3, ASSUMED; the 12 for rear steps are in their own line", "draw them"]
   "capacitors in the power bay": [electrical, 9, 12, 18, "ASSUMED", "choose them"]
   "bars, flap and brackets at the bed windows": [interior, 14, 18.6, 23, "all hardware of both bed windows by house draft 13, CALCULATED, 23.3 with the bath window's where 15.8 stood; part of it may be in the windows' 204 too, up to 3", "draw them"]
@@ -134,5 +134,5 @@ open:
   night insulation: "the 32 kg of shutters are gone; nobody has shown that blind and curtain replace them"
   skylight hooks: "none planned any more (coordinator, 2026-12-25); no line held them"
   folding steps: "both stay on the house (DEC-097), on paper; mock-up and load tests decide"
-  table and stools: "DEC-040's list had them in the truck, the frozen plan had them in the aisle; in the truck again since DEC-084, on a tray in the aisle since DEC-097"
+  table and stools: "DEC-040's list had them in the truck, the frozen plan had them in the aisle; in the truck again since DEC-084"
   belongings: "gate2/storage (def29bf), ASSUMED, nobody has weighed a household: 215 of 270 kg, 74 in the truck and 141 in the house, plus 14 for a food pull-out in the house. That split puts 155 in the house, 5 more than here. With 120 in the truck as the owner chose, 95 + 14 = 109 would stay, 41 less. 270 is counted"
