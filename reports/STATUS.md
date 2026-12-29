@@ -121,6 +121,16 @@
 - **Rear tank's vent keeps 4.59 and 4.14 m from the two holes that draw air in, 3.05 asked. The front tank's vent has no place yet:** x 2,946 or more at the sun side's edge. The exchanger's outlet stands 2.49 m from the fresh air intake, 3 asked: layout.
 - **Minneapolis:** garden lamps at 80% there bring 95.3% of the hours, 95 asked (SIMULATED, run again), for about 18 g of food a day.
 - One fresh separate reader, twelve findings worked in; the mends are read by their author only. Next: heavy-gas test PT-47. Still to be copied to Kurt's computer.
+## Shell: open points after house draft 12 (2026-12-28, DEC-083)
+
+- **Eight openings for pipes hold with a glued sleeve each:** heater's drain (67/1,690, cut 50) and its second way (440/1,667), one slot of 92 x 42 for the front tank's two vents (x 540 and 590, y 1,590), both holes of the rear tank's overflow (cut 42), rooms unit's drain, frost drains, the tank's vent through the roof (4,376/104). Roof panel 4 may begin at y 160. The trailer agrees by the frame's file; at 4,330/180 only the 32 mm pipe goes on below the floor, beside the rear leg. SIMULATED on cells of 100 mm, holes by hand.
+- **Outdoor units:** posts with walls of 3 mm stay under yield in the 45 m/s storm with one post open (199 of about 205 MPa). Stronger foam behind two wall bolts: about 0.8 of our limit, 1.02 before. **A small spot beside the stubs' welds reaches 114 MPa on the road, 105 is yield; the shaker test PT-55 judges it.**
+- **UNMET: the units' own feet, on the road and in a storm while parked.** Travelling with mounted units stays forbidden until one unit has passed a trial, and nobody stays within 3 m of them once 15 m/s are forecast. Straps over the lid were tried on paper and left.
+- **Fixings:** plates for the garden's tank (CAD waits for garden's 3D check), the bar of the rinse bag, rail B with the rack, both with a block of stronger foam over the garden window. Cupboard FP-14 with 40 kg: bolts to x 1,335 and 1,535. Load rings FP-59 to x 2,440 and 3,884, y 1,090 and 1,420; two more for the crates at x 4,575. The steps' stop bars hold there (2.40 of 4.05 kN, straps tightened to 0.7 kN at most). Air exchanger's cuts: sun x 50 to 190, z 1,980 to 2,250; far x 90 to 310, z 2,215 to 2,395.
+- **Steps and crates in the aisle hold on paper** as interior ties them down (page, section 4d): 2.7 of 4.05 kN on the hardest ring, 1.8 with all loads together at 60%. **SAF-08 stays UNMET there until a pull test.**
+- **Garden rack's rear bolts and the dosing machine's mount hold in wall and floor** (DEC-089, page section 4c): wall plates cut to 340 high, rear floor plate 6 mm. At most 0.9 of our limit, SIMULATED; pull test planned.
+- **Weight: 5.2 kg in,** line by line in [the page](gate-3/shell-open-points.md); the garden floor's 26.9 kg are booked already.
+- **Next:** CAD, fixing list, shared numbers. Pull test PT-56 with the foam block. SAF-08 stays unmet. Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
 

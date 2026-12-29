@@ -15,7 +15,7 @@ DRAIN = (4173, 4211, 527, 565)          # garden tray's drain through plate 3, a
 HALF = 1.13                             # one ring of the narrow tank
 TANK = {(2270, 355): 2.0, (2270, 665): 1.4, (2590, 355): 1.6, (2590, 665): 1.1, (2890, 355): 2.9, (2890, 665): 2.0}
 G = [(2.9, [(1700, 775)]), (2.9, [(1900, 775)]), (HALF, [(2020, 235), (2062, 235)]), (HALF, [(2020, 775), (2062, 775)]), *[(k, [(x, y), (x, y + 60)]) for (x, y), k in TANK.items()],
-     (1.12, [(2114, 780), (2254, 780)]), (1.12, [(2850, 780), (2990, 780)]), (.71, [(2600, 825)]), (.30, [(3188, 355), (3188, 450)]), *[(2.51, [(x, y) for x in X for y in (670, 710)]) for X in ((3231, 3291), (4137, 4197))]]
+     (1.12, [(2114, 780), (2254, 780)]), (1.12, [(2850, 780), (2990, 780)]), (.71, [(2600, 825)]), (.30, [(3188, 355), (3188, 450)]), *[(3.1, [(x, y) for x in X for y in (670, 710)]) for X in ((3231, 3291), (4137, 4197))]]
 FRONT = [((1532, 825), 2.9), ((1630, 825), -1.3), ((3120, 825), -1.3), ((3218, 825), 2.9)]          # glass front's posts: one bolt pulled, the other pressed (garden-front.md)
 ALL = [(b, kn / len(B)) for kn, B in G for b in B] + FRONT; REAR = [q for q in ALL if q[0][0] > 3700]; FORE = [q for q in ALL if q[0][0] < 3700]
 A, B = dict(box=(1100, 3700, 0, 1400), plates=PLATES[:3]), dict(box=(3700, 4660, 0, 1400), plates=PLATES[3:], hole=DRAIN)          # the two parts of the floor stand 640 mm apart
@@ -25,10 +25,10 @@ def grid(a, b, h, marks): out = [a]; [out.extend(np.linspace(p, q, max(1, int(np
 
 
 def run(loads, box, plates, h=30., cover=COVER, hole=None, rail=RAIL, tp=TP, foam="xps", top=3., clamp=False, firm=None, core="pvc"):
-    """loads: [((x, y), kN up)]. firm: a rectangle of firm foam of the kind core instead, x0, x1, y0, y1. Returns per bolt neighbourhood and overall the used share of what is allowed."""
-    x0, x1, y0, y1 = box; ins = lambda v, a, b: sorted({p for p in v if a + 5 < p < b - 5}); X = grid(x0, x1, h, ins([p for q in plates for p in q[:2]] + ([*cover[:2]] if cover else []) + ([*hole[:2]] if hole else []) + ([*firm[:2]] if firm else []), x0, x1)); Y = grid(y0, y1, h, ins([p for q in plates for p in q[2:]] + ([*rail] if rail else []) + ([cover[2]] if cover else []) + ([*hole[2:]] if hole else []) + ([*firm[2:]] if firm else []), y0, y1))
+    """loads: [((x, y), kN up)]. firm: a rectangle of firm foam of the kind core instead, x0, x1, y0, y1. hole: one rectangle x0, x1, y0, y1, or a list of them. Returns per bolt neighbourhood and overall the used share of what is allowed."""
+    holes = [] if not hole else hole if isinstance(hole, list) else [hole]; x0, x1, y0, y1 = box; ins = lambda v, a, b: sorted({p for p in v if a + 5 < p < b - 5}); X = grid(x0, x1, h, ins([p for q in plates for p in q[:2]] + ([*cover[:2]] if cover else []) + [p for q in holes for p in q[:2]] + ([*firm[:2]] if firm else []), x0, x1)); Y = grid(y0, y1, h, ins([p for q in plates for p in q[2:]] + ([*rail] if rail else []) + ([cover[2]] if cover else []) + [p for q in holes for p in q[2:]] + ([*firm[2:]] if firm else []), y0, y1))
     zt = 1.2 + 135; Z = np.array([0, 1.2, 35, 70, 100, zt - tp - 9 if tp else 118, zt - tp if tp else 127, zt, zt + top]); m2 = lambda v: np.unique(np.concatenate([v, (v[1:] + v[:-1]) / 2])); XX, YY, ZZ = m2(X), m2(Y), m2(Z); ny, nz = len(YY), len(ZZ); N = lambda i, j, k: 1 + (i * ny + j) * nz + k
-    out = lambda a, b: cover and cover[0] < a < cover[1] and b < cover[2] or hole and hole[0] < a < hole[1] and hole[2] < b < hole[3]; inp = lambda a, b: any(p[0] < a < p[1] and p[2] < b < p[3] for p in plates)
+    out = lambda a, b: cover and cover[0] < a < cover[1] and b < cover[2] or any(q[0] < a < q[1] and q[2] < b < q[3] for q in holes); inp = lambda a, b: any(p[0] < a < p[1] and p[2] < b < p[3] for p in plates)
     E = {"PLATE": [], "FOAM": [], "TOP": [], "BOT": [], "FIRM": []}; pos = {}; used = set(); e = 0; S = ((0, 0, 0), (2, 0, 0), (2, 2, 0), (0, 2, 0), (0, 0, 2), (2, 0, 2), (2, 2, 2), (0, 2, 2), (1, 0, 0), (2, 1, 0), (1, 2, 0), (0, 1, 0), (1, 0, 2), (2, 1, 2), (1, 2, 2), (0, 1, 2), (0, 0, 1), (2, 0, 1), (2, 2, 1), (0, 2, 1))
     for i in range(len(X) - 1):
         for j in range(len(Y) - 1):
@@ -67,9 +67,21 @@ def single(d=0., n=1, kn=1., size=1600, **kw):
     mid = size / 2; L = [((mid + (i - (n - 1) / 2) * d, mid), kn) for i in range(n)]; p = kw.pop("plate", (300, size - 300, mid - 336, mid + 336)); return run(L, box=(0, size, 0, size), plates=[p], cover=None, rail=None, clamp=True, **kw)
 
 
+PIPES = [(4309, 4351, 479, 521), (4309, 4351, 159, 201)]          # overflow of the rear dirty tank, two holes of 42 as squares
+WINDOW = dict(box=(2600, 3600, 1900, 2440), hole=(2600, 3100, 1900, 2300), cover=None, rail=None, clamp=True, top=.8, tp=5.)          # sun wall over the garden window's rear end, seen as a floor: x along the house, y is the height z
+STRIP = [(2860, 3040, 2305, 2395), (3105, 3235, 2305, 2425)]          # plates of the rinse bag's bar and of rail B with the rack
+
+
+F.FOAM.setdefault("pvc80", (90., .35, 1.0, .9))          # as in garden_thin.py, ASSUMED
+LINTEL = (2850, 3300, 2300, 2440)          # block of that foam over the window's rear end
+
+
+def over_window(rack, bag=.4, rail=.22, h=20., **kw): return run([((2900, 2345), bag), ((3000, 2345), bag), ((3145, 2335), rack), ((3129, 2394), rail / 2), ((3209, 2394), rail / 2)], plates=STRIP, h=h, **WINDOW, **kw)
+
+
 if __name__ == "__main__":
     h = float(next((a for a in sys.argv[1:] if a.isdigit()), 30)); say = lambda r: "; ".join(f"{k.lower()} {v[0]:.2f} at x {v[1][0]:.0f} y {v[1][1]:.0f} z {v[1][2]:.0f}" for k, v in r[0].items())
-    jobs = {"check: one 250 x 350 plate, 8.1 kN, fixing.py says 1.00": lambda: single(kn=8.1, size=1000, plate=(325, 675, 375, 625), h=h), "plate 3, dosing machine's rear foot, with the drain hole": lambda: run(REAR, h=h, **B), "glass front's posts alone, plates 1 and 2": lambda: run(FRONT, h=h, **A),
+    jobs = {"check: one 250 x 350 plate, 8.1 kN, fixing.py says 1.00": lambda: single(kn=8.1, size=1000, plate=(325, 675, 375, 625), h=h), "plate 3, dosing machine's rear foot, with the drain hole": lambda: run(REAR, h=h, **B), "plate 3 of 4 mm, no drain, overflow's two holes": lambda: run(REAR, h=h, tp=4., **dict(B, hole=PIPES)), "over the garden window, rack 1.4 kN": lambda: over_window(1.4), "over the garden window, rack 1.4 kN, firm foam": lambda: over_window(1.4, firm=LINTEL, core="pvc80"), "over the garden window, rack 2.3 kN, firm foam": lambda: over_window(2.3, firm=LINTEL, core="pvc80"), "over the garden window, bag's trial, all on one bolt, 1.24 kN, firm foam": lambda: run([((3000, 2345), 1.24)], plates=STRIP, h=20., firm=LINTEL, core="pvc80", **WINDOW), "glass front's posts alone, plates 1 and 2": lambda: run(FRONT, h=h, **A),
             "plates 1 and 2, all pulls at once": lambda: run(FORE, h=h, **A), "plates 1 and 2, all pulls but the glass front's": lambda: run(FORE[:-4], h=h, **A),
             "one pull of 7.0 kN, 100 mm from the edge": lambda: single(kn=7., h=h, plate=(300, 1300, 700, 1372)), **{f"two pulls of 7.0 kN, {d} apart": (lambda d=d: single(d, 2, 7., h=h)) for d in (165, 250)}}
     words = [a for a in sys.argv[1:] if not a.isdigit()]; jobs = {k: v for k, v in jobs.items() if not words or any(w in k for w in words)}
