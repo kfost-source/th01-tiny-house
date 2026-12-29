@@ -10,7 +10,7 @@
    "bytes": 13000688,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.2,
    "alarms at the end": [
     "water is wanted without end: a tap drips, or its switch is stuck, and the water lamp burns on",
     "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power",
@@ -52,7 +52,7 @@
    "bytes": 13098118,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.2,
    "alarms at the end": [
     "both climate units are out: do not sleep here",
     "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; 3 C or colder before the warm trays are tested; the bed's smoke door does not stand open; the bed fan gives no air",
@@ -100,7 +100,7 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.3,
+   "longest at the door, ms": 0.1,
    "alarms at the end": [
     "water is wanted without end: a tap drips, or its switch is stuck, and the water lamp burns on",
     "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power",
@@ -142,7 +142,7 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.2,
+   "longest at the door, ms": 0.0,
    "alarms at the end": [
     "both climate units are out: do not sleep here",
     "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; 3 C or colder before the warm trays are tested; the bed's smoke door does not stand open; the bed fan gives no air",
@@ -165,7 +165,7 @@
    "bytes": 25920000,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.2,
+   "longest at the door, ms": 0.0,
    "alarms at the end": [
     "the first warming mat of the rear dirty tank is dead, the second one holds",
     "the first warming mat of the front dirty tank is dead, the second one holds",
@@ -190,7 +190,7 @@
    "bytes": 33283957,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.9,
+   "longest at the door, ms": 2.0,
    "alarms at the end": [
     "water is wanted without end: a tap drips, or its switch is stuck, and the water lamp burns on",
     "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power",
@@ -207,7 +207,7 @@
    "bytes": 33091026,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 1.0,
+   "longest at the door, ms": 3.1,
    "alarms at the end": [
     "the first warming mat of the rear dirty tank is dead, the second one holds",
     "the first warming mat of the front dirty tank is dead, the second one holds",
@@ -232,7 +232,7 @@
    "bytes": 33050782,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 1.0,
+   "longest at the door, ms": 1.5,
    "alarms at the end": [
     "both climate units are out: do not sleep here",
     "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; 3 C or colder before the warm trays are tested; the bed's smoke door does not stand open; the bed fan gives no air",
@@ -255,7 +255,7 @@
    "bytes": 33920572,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.9,
+   "longest at the door, ms": 0.3,
    "alarms at the end": [
     "the first warming mat of the rear dirty tank is dead, the second one holds",
     "the first warming mat of the front dirty tank is dead, the second one holds",
@@ -280,7 +280,7 @@
    "bytes": 272185,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.0,
    "alarms at the end": [
     "water is wanted without end: a tap drips, or its switch is stuck, and the water lamp burns on",
     "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power",
@@ -322,7 +322,7 @@
    "bytes": 272092,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.0,
    "alarms at the end": [
     "both climate units are out: do not sleep here",
     "DO NOT SLEEP HERE TONIGHT: both battery halves must be at 95% at bedtime without shore power; 3 C or colder before the warm trays are tested; the bed's smoke door does not stand open; the bed fan gives no air",
@@ -387,7 +387,7 @@
    "bytes": 1321920,
    "words let through": 0,
    "steps that differ": 0,
-   "longest at the door, ms": 0.1,
+   "longest at the door, ms": 0.4,
    "alarms at the end": [
     "the first warming mat of the rear dirty tank is dead, the second one holds",
     "the first warming mat of the front dirty tank is dead, the second one holds",

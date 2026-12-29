@@ -49,7 +49,7 @@ if (HERE / "models/garden_rack.py").exists():
     import spec; from models import garden_rack  # noqa: E702
     hits = 0; cut = G.D["trays"]["leaf"][0]      # the rack's first tray has to begin here: 40 mm shorter than it is drawn there
     for q in garden_rack.model(spec.load()).parts:
-        for l in q.at:
+        for l in (a if a is not None else b for a, b in zip(q.at, q.states.get("home", q.at))):
             m = l * q.shape; mb = m.bounding_box()
             for n, w, s, sb in S:
                 if not near(sb, mb): continue

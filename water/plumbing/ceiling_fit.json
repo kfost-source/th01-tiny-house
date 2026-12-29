@@ -1,6 +1,6 @@
 {
  "parts": 1896,
- "new": 161,
+ "new": 173,
  "meant": [
   [
    "cold 1 water bay",
@@ -311,6 +311,21 @@
    "PS-101",
    "WAT-FRS-2003 water treatment",
    97200
+  ],
+  [
+   "garden way wall",
+   "SHL-WLL-1001 Sun-side wall, outside skin",
+   1047
+  ],
+  [
+   "garden way wall",
+   "SHL-WLL-1002 Sun-side wall, foam",
+   137554
+  ],
+  [
+   "garden way wall",
+   "SHL-WLL-1003 Sun-side wall, inside skin",
+   815
   ],
   [
    "holder rib and foot of the pressure tank 1",

@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Inside of the power bay and the two boxes over the rear door. Every place comes from electronics/power/bay.yaml and rear_boxes.yaml; here only what the drawing had to choose, mm. Read by models/power_bay.py. PROVISIONAL, outlines: no product is chosen and an electrician still has to judge all of it.
+plan: gooseneck-7400
+blocks: {}
+round: 4             # edges of the devices' outlines
+leaf: {t: 2, relay: [60, 70]}      # sheet of a relay leaf, its rows of relays (high, deep) toward the room
+hinge: {d: 10, long: 60}
+carriers: {housing: [2199, 3351], bar: [30, 20, 2], z: [1400, 2320], high: 30}      # bar under the hinges of the relay sheets, brackets of the plate; both reach the ends of the housing (interior's, x of their inner faces). Sizes chosen, they come on top of the bay's 85 kg
+kg: {plate: 8, leaves: 5.9}      # the plate is the list's "Rack"; leaves: the three sheets with hinges as drawn, taken out of the bay's weight before the devices share it
+rear: {lid: 1.5, device: 36, gland: [18, 14], bar_out: 3, eye: [20, 20, 3], hinge: [12, 14], kg: {body: 0.22, lid: 0.08, part: 0.06, gland: 0.01}}
+through: {in: 1.8, out: 14}      # cables stand so far out of the wall on both sides; the rest of their way is still to be drawn
+undrawn:
+  - ["Straps that stop a relay leaf at 50 degrees", "length follows from the mock-up"]
+  - ["Wires and ducts inside the bay, fuses one by one, screws", "wiring's drawings E1 to E9 hold them"]
+  - ["Cables from the rear boxes to the holes and outdoors to units and trays", "their way is written in rear_boxes.yaml, bends still to be drawn"]

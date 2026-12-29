@@ -36,8 +36,8 @@ What the place is good at: low weight, far from the bed, away from the sun, no h
 | Currents used | 100 A for short times, 52 for hours, 69 charging | Cooling, electrical |
 | Drains and tanks | No drain goes down between x 2,540 and 3,760. **The rear dirty tank goes behind the rear axle, from x 3,775** | Plumbing |
 | Axles | 5,610 behind the hitch pin; may move 30 mm either way after the bare house is weighed, no more | Trailer |
-| **Weight** | **533 kg complete:** batteries 190, the rest frame, cradles, guard 41, fire floor, shields, gas pipes, cables. The house: likely sum 5,544 kg, 126 under 5,670; middle of the estimate 5,628, 42 under. READY goes dark at 5,557 shown (12,250 lb) | CALCULATED, `params/th01.yaml` revision 33 |
-| Hitch | 1,172 kg at 5,670 kg, 20.7%; the scale may show at most 1,225 | CALCULATED, weight study |
+| **Weight** | **538 kg complete:** batteries 190, the rest frame, cradles, guard 41, fire floor, shields, gas pipes, cables. The house: likely sum 5,554 kg, 116 under 5,670; middle of the estimate 5,640, 30 under. READY goes dark at 5,557 shown (12,250 lb) | CALCULATED, `params/th01.yaml` revision 34 |
+| Hitch | 1,200 kg at 5,670 kg, 21.2%; the scale may show at most 1,225 | CALCULATED, weight study |
 | Around the parked house | One hour between the end of a drive and anyone sleeping there; bare ground, nothing that burns, 1.5 m round and under it. Wading 15 cm yes, a flood of 1 m no | Road, ASSUMED |
 
 **What a failing battery does** (cell thread and DEC-055's own answers, scaled from other cells, CALCULATED):

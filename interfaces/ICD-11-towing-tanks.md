@@ -6,7 +6,7 @@
 
 ## 1. Weight and balance
 
-Axles 5,610 mm behind the hitch pin. Hitch **1,172 kg at the full 5,670 kg, 20.7%, 1,146 at the likely weight** (CALCULATED); the scale must show 1,070 to 1,225 kg and 18.8% or more. A tank ahead of the axles adds to the hitch, one behind takes away. The likely sum of the house is 5,544 kg, 126 under the limit; the middle of the estimate is 5,628, **42 under.**
+Axles 5,610 mm behind the hitch pin. Hitch **1,200 kg at the full 5,670 kg, 21.2%, 1,176 at the likely weight** (CALCULATED); the scale must show 1,070 to 1,225 kg and 18.8% or more. A tank ahead of the axles adds to the hitch, one behind takes away. The likely sum of the house is 5,554 kg, 116 under the limit; the middle of the estimate is 5,640, **30 under.**
 
 | Tank | Holds | On the road |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ Axles 5,610 mm behind the hitch pin. Hitch **1,172 kg at the full 5,670 kg, 20.7
 
 **Why empty** (older hand sum of 2026-12-25, tanks and axles of that day, kept as the reason for the rule): with everything full the house was **561 kg heavier** than planned, and a full waste tank alone put 20.4% on the hitch. Today's tanks are smaller; the answer is the same, because the house has no weight to spare.
 
-- **Order for emptying:** both dirty tanks, garden to 25 L, then the drinking tank by its hand drain.
+- **Order for emptying:** garden to 25 L by its own way outdoors, then both dirty tanks, then the drinking tank by its hand drain.
 - **No drive to a dump with a full dirty tank** (SAF-05): it is emptied where the house stands.
 - **By hand all water is out in about 38 minutes; the drinking water in 11.9 to 14.5, 10 asked** (SAF-22 unmet, M-52).
 

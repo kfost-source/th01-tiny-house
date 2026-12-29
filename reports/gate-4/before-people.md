@@ -12,14 +12,14 @@
 | --- | --- | --- | --- |
 | **Fire and ways out** | | | |
 | After the smoke alarm everybody has 3 minutes or more to get out | SAF-10 | **Fails:** 30 to 55 seconds are left by the first sum. By a newer one about 114 (36 to 199) for a fire in the bed with today's bedding, and about 36 for two people at the table in a kitchen fire. A first coarse fire simulation of the bed is worse than the sums, 31 to 58 seconds, and decides nothing | Fire |
-| Two ways out of the bed, also when the bed itself burns; steps hung, locked and tried at both doors | SAF-40 | **Fails** for a fire in the bed; no window chosen. Steps on paper only (DEC-062); load test, wet test and trials come next, and two people squeezed to one side fall short | Fire, layout |
+| Two ways out of the bed, also when the bed itself burns; steps hung, locked and tried at both doors | SAF-40 | **Fails** for a fire in the bed; no window chosen. The old steps are out of use, the outdoor units now stand in their way; new ones that turn over into the house are on paper (DEC-097). Wooden mock-up, load test, wet test and trials come next | Fire, layout |
 | A wheel fire under the house wakes sleepers in time | SAF-49 | **Still to be shown:** sensors, siren and lit window still to be drawn; the garden window over the wheels may break first | Fire, controls |
 | Both people are on the ground within 60 seconds | SYS-011 | **Fails:** 53 seconds with a window each, 71 with one jammed, 83 to 99 with a person who needs help; times guessed | Fire, layout |
 | Every alarm sounds different, wakes people and says what to do | SAF-44 | **Still to be shown:** no list of sounds, no sounder chosen; the alarm that wakes people when the house gets cold is designed on paper only | Controls |
 | Going back in after an alarm: who decides, with which meter | SAF-45 | **Still to be shown:** no meters or values chosen | Fire |
 | Every protection can be tested, and is | SAF-41 | **Still to be shown:** half of them have no part chosen | Controls |
 | **Battery and electricity** | | | |
-| A burning battery pack stays in its box, its gas stays out of the house | SAF-01 | **Fails:** two finished batteries low in the floor are chosen (DEC-055), but no way out is shown when their gas pipe is blocked; and bare axle hangers lead the heat past the fire floor, 5 to 6 minutes instead of 30, less than three times the way out (SAF-10) | Battery, fire |
+| A burning battery pack stays in its box, its gas stays out of the house | SAF-01 | **Fails:** two finished batteries low in the floor are chosen (DEC-055), but no way out is shown when their gas pipe is blocked; and bare rails and axle hangers lead the heat past the fire floor, about 2 minutes as drawn instead of 30, less than three times the way out (SAF-10) | Battery, fire |
 | The battery protects itself against frost, heat and overcharging | SAF-02 | **Fails** in the older drafts with one dead part; newer one on paper only | Electrical |
 | No single fault gives anybody a shock, solar panels included | SAF-09 | **Fails** on published data: no fitting earth-fault device found | Electrical |
 | Chemicals and fuel are kept away from the power bay | SAF-39 | **Fails** in the last merged plan: the acid machine is under the power bay. The newest plan parts them | Layout |
@@ -33,7 +33,7 @@
 | **Heat, cold and storm** | | | |
 | The house stays below deadly heat when the cooling stops | SAF-21 | **Fails:** 41 to 49 °C; people must leave | Climate |
 | Heat and unfrozen water for 24 hours with the power lost at -37 °C | SAF-22 | **Fails:** no heat is left when the battery or its inverters fail. Draining takes 8 minutes for drinking water, 38 for all water; 10 allowed | Climate, plumbing |
-| Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 80 of 148 single failures still hurt or stop something; 24 of them can stop the heat | Electrical, controls |
+| Any one failure leaves light, air, alarms and water | SYS-006 | **Fails:** 83 of 155 single failures still hurt or stop something; 24 of them can stop the heat | Electrical, controls |
 | Everything important also works by hand, without the server | SYS-007 | **Fails:** missing are a switch for the water heater and others | Controls |
 | Straps on every night, and they hold the storm; each anchor pull-tested | SAF-17 | **Fails:** three straps a side hold by a careful sum up to a gust of 15 m/s (34 mph), when people must already be gone (still to be reviewed). So no sleeping above a forecast of 8 m/s. The 45 m/s storm is still to be shown, weak ground is too weak. Today's frame has anchor places for two of six; ten fail to fit | Shell |
 | A car or a shelter within reach, and reserve water | SAF-43 | **Still to be shown:** the arriving page asks for it now; nobody has tried it in the cold | Owner's guides |
@@ -65,9 +65,9 @@
 
 | What must be true | Rule | Today | Owner |
 | --- | --- | --- | --- |
-| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Fails** the 10% margin asked on paper: 5,628 kg in the middle of the estimates, 42 under the limit, 0.7%. About 6 estimates in 10 are under the limit, 33% pass the check before a drive. The scale decides, and things come out until it passes | Weight |
+| Loaded house weighs 12,500 lb (5,670 kg) or less, on a scale | SYS-001 | **Fails** the 10% margin asked on paper: 5,640 kg in the middle of the estimates, 30 under the limit, 0.5%. Rather more than half of the estimates are under the limit, 31% pass the check before a drive. The scale decides, and things come out until it passes | Weight |
 | Frame, neck joint, axles, coupler and tyres carry the load | SAF-06 | **Fails:** the neck joint is too weak and is being redesigned; the axle hangers hold three road lives on paper since they have knees, 0.92 of the limit, but miss the code's extra factor at the rear, 1.30 (DEC-074); shaker test to come | Trailer |
-| The hitch carries its right share, measured before each trip | SAF-38 | **Still to be shown:** about 1,172 kg planned, 53 under the most a scale may show; no scale chosen | Sway, weight |
+| The hitch carries its right share, measured before each trip | SAF-38 | **Still to be shown:** about 1,200 kg planned, 25 under the most a scale may show; no scale chosen | Sway, weight |
 | A stone, a kerb or a misplaced jack does not reach the battery under the floor | SAF-51 | **Still to be shown:** the guard's 3 mm sheet holds in simulation, at a slot's edge just at the edge of the mesh rule; the press test PT-54 comes before it is built, and nothing tells the driver of a blow | Structures, fire |
 | The READY lamp stays dark in strong wind, with straps or steps on, with a dead fire board, a warm battery cell or any alarm | SAF-50 | **Fails:** the control program checks none of these but by asking a person | Controls |
 | Dirty tanks are proven empty, every part of them | SAF-48 | **Still to be shown:** no strips drawn, and the controls know one level for each tank | Plumbing, controls |

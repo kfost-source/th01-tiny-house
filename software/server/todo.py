@@ -16,6 +16,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("NO FRESH AIR: the fans wait for a person", DANGER, "Stay outside. The fans start only after somebody has pressed the reset at the house.", AIR),
     ("NO FRESH AIR AT THE BED", DANGER, "Get up and open the bed door. The fan at the bed has failed.", AIR),
     ("carbon monoxide at 9 ppm", DANGER, "Everyone outside now. Then find out why.", CO),
+    ("HEAT WILL NOT LAST, EVERYONE LEAVE NOW", DANGER, "Everybody leaves now, into the warm vehicle or a building.", COLD),
     ("HEAT WILL NOT LAST UNTIL MORNING, WAKE UP: pack and leave", DANGER, "Everybody up, pack and leave now. The frame may be live: touch no cable, plug nothing in.", COLD),
     ("HEAT WILL NOT LAST UNTIL MORNING", DANGER, "Everybody up. Plug in outside power, or pack and leave now.", COLD),
     ("THE POST GIVES LESS", DANGER, "Everybody up. Turn off what you can, or pack and leave now.", COLD),
@@ -73,6 +74,28 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("the START button of the hob", HINT, "Look whether something presses on it. Have it mended if it sticks.", None),
     ("the garden unit was asked for heat and stands", SOON, "Have the garden unit looked at. In frost sleep elsewhere.", COLD),
     ("outside power has failed in the night", SOON, "Look at the charge and at the heating. Leave the cable alone in the dark.", DARK),
+    ("garden tank, use the canister", SOON, "Use the canister. Look at the garden's 25 L tank and its top-up valve, then press the water reset.", WATER),
+    ("ran past five minutes", SOON, "Look at the floats of the garden's 25 L tank and into its pan, then press the water reset.", None),
+    ("garden drain open", SOON, "Shut the drain valve of the garden's 25 L tank once you are done.", None),
+    ("the feed of the water inputs", SOON, "Have the fuse and the wire of the water inputs looked at.", None),
+    ("the power was gone: taps that stay dry", SOON, "Look for wet floors, then press the water reset.", None),
+    ("the program's wire for", SOON, "Have the wire mended.", None),
+    ("the pump's pressure switch says", SOON, "Have the pressure switch looked at, then press the water reset. Use no hot water.", None),
+    ("the house valve says shut while water runs", SOON, "Have the house valve's relay and end switch looked at.", WATER),
+    ("the house valve of the water", SOON, "Use the canister and keep every tap shut. Have valve and wire looked at, then press the water reset and run each tap for a minute.", WATER),
+    ("lets hot water flow is stuck", SOON, "Use no hot water. Have the relay looked at, then press the water reset.", WATER),
+    ("the switch for cold water says", SOON, "Use the canister. Have the pressure switch and the house valve's end switch looked at, then press the water reset.", WATER),
+    ("the relay for filling is stuck", SOON, "Have the relay looked at today. Switch the drinking pump's breaker off when the tank is nearly empty.", None),
+    ("a rinse lasts longer", SOON, "Have the relay looked at. Hot water waits until then.", None),
+    ("the water lock's wire", SOON, "Have the wire mended.", None),
+    ("feed tank was topped up again and again", SOON, "Look into the pan of the garden's feed tank. Dry there: press the seen button, then the water reset, and it is filled again.", None),
+    ("feed tank stays under 24 L", SOON, "Look at the top-up valve of the garden's feed tank and at its float.", None),
+    ("feed pump says for over ten minutes", SOON, "Have the contact and the pump's relay looked at. Look into the pan of the garden's feed tank once a day.", None),
+    ("the contact that says water is wanted says no", SOON, "Have the contact looked at. Drink from the sealed bottles until then.", WATER),
+    ("feed pump is silent", SOON, "Have the wire mended. Look into the pan of the garden's feed tank once a day.", None),
+    ("feed pump runs although", SOON, "Switch the feed pump's breaker off and have its relay looked at.", None),
+    ("reads full from one moment", SOON, "Look under the tank. Have the level sensor looked at.", WATER),
+    ("tells the temperature and no believable gust", SOON, "Page Sleep here: look up the highest gust and type it in.", STORM),
     ("the light sensor of the water lamp", SOON, "Drink from the sealed bottles. Have sensor and lamp relay looked at, then press the water reset.", WATER),
     ("nobody watches the water lamp", SOON, "Have the wire mended. The taps still wait for the lamp by themselves.", WATER),
     ("home server and dish rest", HINT, "Nothing to do. Emergency numbers work from the phone.", None),
@@ -102,6 +125,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("garden fan was asked to run", SOON, "Have the garden fan looked at. Watch the garden for damp corners.", None),
     ("tray of the fresh-air exchanger", SOON, "Empty the exchanger's tray.", None),
     ("rear dirty tank is over three quarters", SOON, "Empty the rear dirty tank before the evening.", None),
+    ("Rooms unit's funnel is full", SOON, "Switch the rooms unit off at the screen and see its gas fans turn. Then clear the funnel from inside, at the water bay, with tube and syringe. Touch no metal. Stay away from the hose outside.", None),
     ("funnel of the rooms unit", SOON, "Empty the funnel and its drain today. The unit cools again half an hour later.", None),
     ("rear dirty tank is full", SOON, "Empty the rear dirty tank and look at the kitchen funnel today.", None),
     ("ROOM UNIT SWITCHED OFF", SOON, "Have its fan step looked at, then press the reset. In a cold night leave now.", GAS),
@@ -177,7 +201,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("water stopped by the panel", SOON, "Look for a leak and at the waste and grey tanks, then press the water reset.", None),
     ("waste tank 80% full", SOON, "Empty the waste tank today.", None),
     ("waste tank full", SOON, "Empty the waste tank now. Kitchen water and flush are off.", None),
-    ("grey tank full", SOON, "Empty the grey tank. Shower and basin are off.", None),
+    ("grey tank full", SOON, "Empty the grey tank. The taps rest until then.", None),
     ("the garden refill never ends", SOON, "Look for a leak or a stuck valve in the garden.", None),
     ("water goes to the garden without", SOON, "Look at the dosing machine and its valves.", None),
     ("loops low and nothing delivered", SOON, "Look at the dosing machine and the loop size entered in it.", None),
@@ -208,7 +232,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
 ELSE = (SOON, "Read the panel by the door.", None)
 
 
-OUTDOORS = re.compile(r"[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook under the tank|[Dd]rain (the|them)|dirty tank|plug and battery|Read another thermometer|Look once whether|waste and grey tanks|garden tank|Refill the heater|weigh again")      # work on steps, tanks and luggage
+OUTDOORS = re.compile(r"garden's 25 L tank|[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook under the tank|[Dd]rain (the|them)|dirty tank|plug and battery|Read another thermometer|Look once whether|waste and grey tanks|garden tank|into (its|the) pan|top-up valve|breaker|Refill the heater|weigh again")      # work on steps, tanks and luggage
 
 ALL_OUT = re.compile(r"(?i)every(one|body) (leaves?|goes outside) now|water and leave now|ready, leave|get out\b|wake up and leave|(?-i:STRONG WIND|LEAVE NOW)")      # the panel's ALL_OUT and strong wind; a test holds them equal
 

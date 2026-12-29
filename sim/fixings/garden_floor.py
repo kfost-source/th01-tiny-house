@@ -24,8 +24,8 @@ A, B = dict(box=(1100, 3700, 0, 1400), plates=PLATES[:3]), dict(box=(3700, 4660,
 def grid(a, b, h, marks): out = [a]; [out.extend(np.linspace(p, q, max(1, int(np.ceil((q - p) / (h if q < b or q - p < 300 else 2 * h) - .01))) + 1)[1:]) for p, q in zip([a, *marks], [*marks, b])]; return np.array(out)          # twice as wide on the far side of the last mark
 
 
-def run(loads, box, plates, h=30., cover=COVER, hole=None, rail=RAIL, tp=TP, foam="xps", top=3., clamp=False, firm=None, core="pvc"):
-    """loads: [((x, y), kN up)]. firm: a rectangle of firm foam of the kind core instead, x0, x1, y0, y1. hole: one rectangle x0, x1, y0, y1, or a list of them. Returns per bolt neighbourhood and overall the used share of what is allowed."""
+def run(loads, box, plates, h=30., cover=COVER, hole=None, rail=RAIL, tp=TP, foam="xps", top=3., clamp=False, firm=None, core="pvc", glued=False):
+    """loads: [((x, y), kN up)], or [((x, y), kN, 1 or 2)] for a push along x or y. firm: a rectangle of firm foam of the kind core instead, x0, x1, y0, y1. hole: one rectangle x0, x1, y0, y1, or a list of them. glued: the rail holds the floor along x and y too, by its glue, and the edge y1 under the side wall holds up and down only. Returns per bolt neighbourhood and overall the used share of what is allowed."""
     holes = [] if not hole else hole if isinstance(hole, list) else [hole]; x0, x1, y0, y1 = box; ins = lambda v, a, b: sorted({p for p in v if a + 5 < p < b - 5}); X = grid(x0, x1, h, ins([p for q in plates for p in q[:2]] + ([*cover[:2]] if cover else []) + [p for q in holes for p in q[:2]] + ([*firm[:2]] if firm else []), x0, x1)); Y = grid(y0, y1, h, ins([p for q in plates for p in q[2:]] + ([*rail] if rail else []) + ([cover[2]] if cover else []) + [p for q in holes for p in q[2:]] + ([*firm[2:]] if firm else []), y0, y1))
     zt = 1.2 + 135; Z = np.array([0, 1.2, 35, 70, 100, zt - tp - 9 if tp else 118, zt - tp if tp else 127, zt, zt + top]); m2 = lambda v: np.unique(np.concatenate([v, (v[1:] + v[:-1]) / 2])); XX, YY, ZZ = m2(X), m2(Y), m2(Z); ny, nz = len(YY), len(ZZ); N = lambda i, j, k: 1 + (i * ny + j) * nz + k
     out = lambda a, b: cover and cover[0] < a < cover[1] and b < cover[2] or any(q[0] < a < q[1] and q[2] < b < q[3] for q in holes); inp = lambda a, b: any(p[0] < a < p[1] and p[2] < b < p[3] for p in plates)
@@ -37,9 +37,9 @@ def run(loads, box, plates, h=30., cover=COVER, hole=None, rail=RAIL, tp=TP, foa
             for k in range(8):
                 e += 1; n = [N(2 * i + s[0], 2 * j + s[1], 2 * k + s[2]) for s in S]; used.update(n); w = "TOP" if k == 7 else "BOT" if k == 0 else "PLATE" if k == 6 and tp and inp(a, b) else "FIRM" if firm and firm[0] < a < firm[1] and firm[2] < b < firm[3] else "FOAM"; E[w].append((e, n)); pos[e] = (w, a, b, (Z[k] + Z[k + 1]) / 2)
     f = {}
-    for (x, y), kn in loads:                       # on the top face of the plate, spread over the corners of its element
+    for (x, y), kn, *way in loads:                       # on the top face of the plate, spread over the corners of its element
         i, j = np.clip(np.searchsorted(X, x) - 1, 0, len(X) - 2), np.clip(np.searchsorted(Y, y) - 1, 0, len(Y) - 2); s, t = (x - X[i]) / (X[i + 1] - X[i]), (y - Y[j]) / (Y[j + 1] - Y[j])
-        for a, b, w in ((0, 0, (1 - s) * (1 - t)), (1, 0, s * (1 - t)), (1, 1, s * t), (0, 1, (1 - s) * t)): n = N(2 * (i + a), 2 * (j + b), 14); f[n] = f.get(n, 0) + kn * 1000 * w
+        for a, b, w in ((0, 0, (1 - s) * (1 - t)), (1, 0, s * (1 - t)), (1, 1, s * t), (0, 1, (1 - s) * t)): n = (N(2 * (i + a), 2 * (j + b), 14), *(way or (3,))); f[n] = f.get(n, 0) + kn * 1000 * w
     mats = {"PLATE": (69000, .33), "FOAM": F.FOAM[foam][:2], "FIRM": F.FOAM[core][:2], "TOP": (18000, .13), "BOT": (18000, .13)}; T = ["*NODE,NSET=ALL"] + [f"{N(i, j, k)},{x:.3f},{y:.3f},{z:.3f}" for i, x in enumerate(XX) for j, y in enumerate(YY) for k, z in enumerate(ZZ) if N(i, j, k) in used]
     for k, v in E.items():
         if v: T += [f"*ELEMENT,TYPE=C3D20R,ELSET={k}"] + [", ".join(map(str, [q, *n[:14]])) + ",\n" + ", ".join(map(str, n[14:])) for q, n in v] + [f"*MATERIAL,NAME=M{k}", "*ELASTIC", f"{mats[k][0]},{mats[k][1]}", f"*SOLID SECTION,ELSET={k},MATERIAL=M{k}"]
@@ -50,9 +50,9 @@ def run(loads, box, plates, h=30., cover=COVER, hole=None, rail=RAIL, tp=TP, foa
             for k in range(nz):
                 n = N(i, j, k)
                 if n not in used: continue
-                if side: bc.append(f"{n},1,3")
-                elif k == 0 and (not clamp and y < y0 + .1 or rail and rail[0] - .1 < y < rail[1] + .1): bc.append(f"{n},3,3")
-    T += ["*BOUNDARY", *bc, "*STEP", "*STATIC", "*CLOAD", *[f"{n},3,{v:.4f}" for n, v in f.items()], *[q for k in E if E[k] for q in (f"*EL PRINT,ELSET={k}", "S")], "*END STEP"]
+                if side: bc.append(f"{n},{3 if glued and y > y1 - .1 else 1},3")
+                elif k == 0 and (not clamp and y < y0 + .1 or rail and rail[0] - .1 < y < rail[1] + .1): bc.append(f"{n},{1 if glued else 3},3")
+    T += ["*BOUNDARY", *bc, "*STEP", "*STATIC", "*CLOAD", *[f"{n},{d},{v:.4f}" for (n, d), v in f.items()], *[q for k in E if E[k] for q in (f"*EL PRINT,ELSET={k}", "S")], "*END STEP"]
     with tempfile.TemporaryDirectory() as d: (Path(d) / "a.inp").write_text("\n".join(T)); p = subprocess.run([F.CCX, "a"], cwd=d, env=F.ENV, capture_output=True, text=True); assert (Path(d) / "a.dat").exists(), p.stdout[-500:]; txt = (Path(d) / "a.dat").read_text()
     rows = np.array([w for w in (l.split() for l in txt.splitlines()) if len(w) == 8 and w[0].isdigit()], float); ids = rows[:, 0].astype(int); s = np.zeros((e + 1, 6)); c = np.zeros(e + 1)
     np.add.at(s, ids, rows[:, 2:]); np.add.at(c, ids, 1); s = s[1:] / c[1:, None]; P = np.array([pos[q][1:] for q in range(1, e + 1)]); kind = np.array([pos[q][0] for q in range(1, e + 1)]); fp, fs = F.FOAM[foam][2:4]

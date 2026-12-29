@@ -8,6 +8,7 @@ sleeve_flats: 15                            # guard_mg.yaml
 rear_sleeve: {from_above: 11}               # 8 of thread and 3 of run-out by guard_mg.yaml, M8 for the 8 below
 foot_corner: 5                              # lower_frame.yaml, corners cut off
 foot_thread: 25                             # M10 in the rear feet, chosen: right through
-weight_kg: {battery: 95, fire_floor: 34, guard: 39}
+weight_kg: {battery: 95, guard: 39}
 pipe: {wall: 1.0, bend: 45, behind_outlet: 11, riser_y: [160, 270]}      # bend: radius of the middle line, tight, chosen here. 11 mm at the outlet are left for a bellows. From y 480 on both pipes lie at their lowest and cross under the sun-side rail. The riser itself stays the plan's block
+edge: {tube_ends: [[2584, 2670], [3646, 3732]], pocket_to: 400, joint: 0.2, tongue_lap: 20, gap: 0.5, fill_kg_m3: 200}      # how far the strips' steel tongue lies under their own edge, air round the knee's steel, pressed ceramic fibre: chosen
 strip_kg_m3: 540                               # 34 kg of the whole fire floor over its volume

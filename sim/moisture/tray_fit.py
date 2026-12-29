@@ -14,16 +14,16 @@ import meltwater as MW  # noqa: E402
 
 UP = 665                                                    # upper tray over the lower one
 SIDE = 10                                                   # foam and skin outside the metal rim; 20 below the floor
-OUT = dict(x=(4867, 5193), y=(1560, 2280))                  # outer edge, 12 clear of the uprights
-TONGUE = {"lower": (4823, 4867, 1815, 2100), "upper": (4823, 4867, 2030, 2100)}      # reaches the wall between the two uprights: under spout and boot, or at the boot alone
-NOTCH = dict(x=(4900, 4960), y=2280, z=285)
+OUT = dict(x=(4867, 5193), y=(1500, 2220))                  # outer edge, 12 clear of the uprights
+TONGUE = {"lower": (4823, 4867, 1815, 2084), "upper": (4823, 4867, 2014, 2084)}      # reaches the wall between the two uprights: under spout and boot, or at the boot alone
+NOTCH = dict(x=(4900, 4960), y=2220, z=285)
 RIM = (300, 317)                                            # upper edge at the notch's end and at the end toward the door
-COLLAR = dict(d=30, z=317, at=[(x, y) for x in (4949, 5159) for y in (1671, 2169)])
+COLLAR = dict(d=30, z=317, at=[(x, y) for x in (4949, 5159) for y in (1611, 2109)])
 FLOOR, FALL = 260, .02
-SPOUT = {"lower": (4840, 1851), "upper": (4857, 2070)}
+SPOUT = {"lower": (4840, 1851), "upper": (4857, 2054)}
 FUNNEL = (4380, 2065, 310)                                  # kitchen funnel's rim: water/plumbing/plumbing.yaml
-REST = lambda q: [(4893, 1580), (4985, 1580), (4985, q), (4893, q), (4893, 2262), (5088, 2262), (5088, 1580), (5178, 1580), (5178, 2262)]
-CABLE = {"lower": [(4843, 1851), (4843, 2078), (4893, 2078), *REST(2150)], "upper": [(4857, 2070), (4843, 2046), (4893, 2046), *REST(2125)]}      # middle of a round heating cord of 5, glued under the sheet: four runs, no crossing; the last one passes between collars and rim
+REST = lambda q: [(4893, 1520), (4985, 1520), (4985, q), (4893, q), (4893, 2202), (5088, 2202), (5088, 1520), (5178, 1520), (5178, 2202)]
+CABLE = {"lower": [(4843, 1851), (4843, 2062), (4893, 2062), *REST(2090)], "upper": [(4857, 2054), (4843, 2030), (4893, 2030), *REST(2065)]}      # middle of a round heating cord of 5, glued under the sheet: four runs, no crossing; the last one passes between collars and rim
 TAIL, TAIL_W = {"lower": .3, "upper": .9}, 10.             # m through the wall and down the boot, W/m: a thin self-regulating cable there, because a cord of constant power inside foam would run hot
 W_M, SHEET, K = 27., .6, 160.                               # W/m, a cord of constant power; mm; W/mK of a common sheet alloy, from memory: ASSUMED
 AIR, FOAM = 12., 1 / (.02 / .034 + .08)                     # W/m2K over the floor; through foam and the air below
@@ -100,7 +100,7 @@ def limit(which, air=AIR, key="floor", wet=1.):
 def pipe_kg_m(): return sum(math.pi * (d - w) * w * 8.94e-3 + math.pi * (d + WRAP) * WRAP * 35e-6 for d, w in PIPE.values()) + .04      # copper, foam of 35 kg/m3, 0.04 for its skin and tape
 
 
-ROUTES = {"garden": [(4676, 2020, 2070), (4838, 2020, 2060), (4838, 2249, 2050), (4838, 2249, 1330), (4866, 2312, 1240), (4950, 2312, 1150)], "rooms": [(4676, 600, 2100), (4838, 600, 2090), (4838, 640, 2020), (4838, 2179, 1996), (4838, 2179, 665), (4866, 2312, 575), (4950, 2312, 485)]}      # middle of the pair, its two pipes side by side along the wall; holes from the plan; valves on the units' corner side ASSUMED
+ROUTES = {"garden": [(4676, 2020, 2070), (4838, 2020, 2060), (4838, 2236, 2050), (4838, 2236, 1330), (4866, 2252, 1240), (4950, 2252, 1150)], "rooms": [(4676, 600, 2100), (4838, 600, 2090), (4838, 640, 2020), (4838, 2171, 1996), (4838, 2171, 665), (4866, 2252, 575), (4950, 2252, 485)]}      # middle of the pair, its two pipes side by side along the wall; holes from the plan; valves on the units' corner side ASSUMED
 
 
 def weights():

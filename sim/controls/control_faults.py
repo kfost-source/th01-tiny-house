@@ -10,7 +10,7 @@ HERE = Path(__file__).parent; sys.path.insert(0, str(HERE))
 import control_house as H  # noqa: E402
 L = H.L
 
-ON = {"PWR": {"danger": False, "room_unit": True, "comfort_a": True, "comfort_b": True, "inverter_a": True, "inverter_b": True, "server": True, "fridge": True, "charge": True, "hot_water": True, "hot_clean": True, "hob_ok": True, "starlink": True}, "WTR": {"danger": False, "main_valve": True, "pump": True, **{f"zone_{z}": True for z in L.ZONES}},
+ON = {"PWR": {"danger": False, "room_unit": True, "comfort_a": True, "comfort_b": True, "inverter_a": True, "inverter_b": True, "server": True, "fridge": True, "charge": True, "hot_water": True, "hot_clean": True, "hob_ok": True, "starlink": True}, "WTR": {"danger": False, "taps": True, "rinse_a": True, "rinse_b": True, "main_valve": True, "pump": True, **{f"zone_{z}": True for z in L.ZONES}},
       "CLM": {"danger": False, "hp": "heat", "backup": True, "fan1": 1.0, "fan2": 1.0, "dehum": True, "garden_flap": True, "garden_fan": 60, "hp_send": True, "hp_keep": "heat", "gu_mode": "dry", "gu_send": True, "damper": True, "hood_ok": True, "shower_ok": True, "mush_ok": True, "bed_fan": True, "garden_unit": True, "screens": False, "screen_garden": False, "tell_out": False, "leave_out": False}, "GDN": {"lamps_a": 1.0, "lamps_b": 1.0, "flood": True, "doser": True, "feed_permit": True},
       "TRV": {"ready": True, "cab_warning": False, "cab_note": False}, "PNL": {"tell_out": False, "warn_out": False, "danger": False, "buzzer": False, "lights_on": False, "water_ok": True, "trip_ok": True, "burner_ok": True, "wet_siren": False, "bay_fan": False}}
 OFF = {n: {k: ("off" if k == "hp" else  False if isinstance(v, bool) else 0) for k, v in d.items()} for n, d in ON.items()}
@@ -101,6 +101,11 @@ def later_faults():
     yield "under_air2_left_rear", "wire broken", {"under_air2_left_rear": None}; yield "under_air2_left_rear", "reads 12 C", {"under_air2_left_rear": 12.0}
 
 
+def lock_faults():
+    """Eighth round: the water lock (lines 494 to 497, 921 to 927) and the garden's feed tank."""
+    for k, v in (("house_valve", "stuck open"), ("wire_921", "broken"), ("relay_khw", "stuck in"), ("ps_102", "stuck on there"), ("relay_kfl", "stuck in"), ("relay_kr1", "stuck in"), ("feed_pump", "stuck on"), ("top_up", "stuck shut"), ("top_up", "stuck open"), ("ps_101", "stuck on pressure")): yield k, v, {k: v}
+
+
 def line_faults():
     for k in H.LINES:
         for v in ("cut", "frozen"): yield f"line_{k}", v, {f"line_{k}": v}
@@ -183,6 +188,10 @@ DEMANDS = {
     "on the road, -20 C, house at 6 C": (3600, 10, None, dict(t_out=-20, knob="TRAVEL", people=0, t_room=7.0)),
     "five cold days, plugged in": (5 * 86400, 120, None, dict(t_out=-20, shore=1500.0)),
     "tank leaks while shore water fills it": (5400, 5, ev(leak={"tank": 1.0}, shore_water=True), {}),
+    "the dosing machine takes a batch": (2400, 5, ev(deliver=True), dict(hour=10.0)),
+    "the garden's feed tank leaks": (9000, 5, ev(feed_leak=.3), dict(hour=10.0)),
+    "the garden's 25 L tank is drained by hand": (2400, 5, ev(garden_drain=True), dict(hour=10.0)),
+    "the water system is filled by its button": (1500, 5, ev(btn={"fill": True}, byp_open=True), dict(hour=10.0)),
     "washing hands twelve times": (1500, 1, "hands", {}),
     "smoke alarm that comes and goes, two asleep": (6 * 3600, 30, "chatter", dict(hour=23.0)),
     "hot day, cooling lost, pet at home": (6 * 3600, 30, ev(faults={"heatpump": "dead"}), dict(t_out=40, t_room=27.0, hour=6.0, knob="AWAY", people=0)),
@@ -336,7 +345,7 @@ def told(rule): return any(w in rule for w in ("nobody is told", "nobody told", 
 WORKERS = 5 if len(sys.argv) < 2 or "--workers" not in sys.argv else int(sys.argv[sys.argv.index("--workers") + 1])
 def all_jobs(second=True, only=""):
     trips = ["leaving: all in order"] + [f"leaving: {k}" for k in UNTRUE]
-    jobs = [("none", "-", {}, d, second) for d in [*DEMANDS, *trips]] + [(*f, d, second) for g in (controller_faults, hardware_faults, later_faults) for f in g() for d in [*DEMANDS, *trips]]
+    jobs = [("none", "-", {}, d, second) for d in [*DEMANDS, *trips]] + [(*f, d, second) for g in (controller_faults, hardware_faults, later_faults, lock_faults) for f in g() for d in [*DEMANDS, *trips]]
     if second: jobs += [(*f, d, second) for f in sensor_faults() if not f[0].endswith(("_yes", "_no")) for d in DEMANDS] + [(*f, d, second) for f in sensor_faults(travel_signal) for d in trips] + [(*f, d, second) for f in line_faults() for d in trips]
     if only: jobs = [j for j in jobs if only in j[3]]
     return jobs

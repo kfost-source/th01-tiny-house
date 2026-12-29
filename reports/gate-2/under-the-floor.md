@@ -1,6 +1,8 @@
 # Plumbing around the floor battery: tanks, drains, leaks
 
 > **Floor plan 5 changed this:** drinking tank 165 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
+>
+> **Since 2026-12-29 (SAF-46): the dosing machine's water and the garden's loop water are forbidden in every drain of the house.** Lines below that pour them into the rear tank describe the older way; [the new one](../gate-3/garden-water-out.md) leads straight outdoors.
 
 **Status: working design for drawing, on paper (floor plan 3, DEC-055). Nothing built or tried. Four separate reviews, 37 points, acted on; this last version, written after the battery's place was frozen, still needs a second review.** x from the front of the low floor, y from the sun-side wall, z from the floor, mm.
 

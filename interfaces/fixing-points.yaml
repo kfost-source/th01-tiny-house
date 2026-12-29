@@ -49,7 +49,9 @@ holes:       # finished holes, same plan; kitchen drain by plumbing.md. [wall, a
   - [sun, 50, 190, 1980, 2250, exchanger outlet]
   - [door, 90, 310, 2215, 2395, bed air intake]
   - [door, 360, 860, 2075, 2295, hood air flap]
-  - [rear, 1520, 1600, 250, 330, pipes to the rear unit]
+  - [rear, 1980, 2060, 2030, 2110, refrigerant pipes of the garden unit]
+  - [rear, 560, 640, 2060, 2140, refrigerant pipes of the rooms unit]
+  - [rear, 1814, 1888, 213, 287, melt water pipe of the outdoor units]
   - [floor, 250, 360, 1170, 1280, toilet drain]
   - [floor, 400, 460, 440, 500, shower drain]
   - [floor, 4310, 4370, 1605, 1665, kitchen drain]
@@ -177,7 +179,7 @@ items:
   - {n: "Feed tank T-501, second strap strip", by: "Garden, Shell", wall: sun, plate: tank strap, x: [4610], z: [1185], kn: .07, place: drawn, why: "DEC-083, x 4,610, same heights"}
   - {n: "Bar of the rinse bag, over the garden window", by: "Interior, Shell", wall: sun, plate: rinse bar, x: [2950], z: [2350], kn: 1.24, place: drawn, why: "DEC-083 and DEC-084: two M6 at x 2,900 and 3,000, z 2,345; 0.43 on the road, 1.24 in the trial with 100 kg. Only with the block of stronger foam x 2,850 to 3,300, z 2,300 to 2,440; bar at most 50 off the wall"}
   - {n: "Rail B over the garden, one plate with the rack's upper bolt", by: "Garden, Shell", wall: sun, plate: rail and rack, x: [3160], z: [2365], kn: 1.4, place: drawn, why: "DEC-083: rail B x 3,129 and 3,209, z 2,394; rack x 3,117, z 2,335, straight through its upright (section 4c), 0.57 to 0.61 of the allowed, 0.66 on garden's finest mesh. With the same foam block"}
-  - {n: "Load rings behind the folded steps, crates", by: Layout, wall: floor, plate: crate ring, x: [4550], y: [1090, 1420], kn: 2.5, place: drawn, why: "rings at x 4,575, 25 off the middle of their plates (DEC-083, section 4b), flush: 50 kg of crates, holders, plate and beam give 0.98 upward, 1.5 are left for tightening, 0.7 a strap at most. A stop against sliding and the cross strap's points are still to be drawn"}
+  - {n: "Load rings behind the folded steps, crates (until DEC-097's steps are built, then out)", by: Layout, wall: floor, plate: crate ring, x: [4550], y: [1090, 1420], kn: 2.5, place: drawn, why: "rings at x 4,575, 25 off the middle of their plates (DEC-083, section 4b), flush: 50 kg of crates, holders, plate and beam give 0.98 upward, 1.5 are left for tightening, 0.7 a strap at most. A stop against sliding and the cross strap's points are still to be drawn"}
   - {n: "Garden rack, lower rear bolt, with the vine gutter's last", by: "Garden, Shell", wall: sun, plate: rack low, x: [3117.5], z: [690], kn: 2.7, place: drawn, why: "DEC-083, section 4c: rack x 3,117, z 690, carries all weight of the rear frame; gutter x 3,050, z 705"}
   - {n: "Long floor plate 3, x 4,032 to 4,302", by: "Garden, Shell", wall: floor, plate: long 3, x: [4167], y: [685], kn: 3.4, place: drawn, why: "garden/floor_points.py: y 505 to 865, the dosing machine's rear foot; back to 6 mm (section 4c)"}
   - {n: "Water treatment, pressure tank", by: "Plumbing, Shell", wall: sun, plate: bay strip, x: [4520], z: [640, 780], kn: 0.64, place: drawn, why: "water_bay_holder in water/plumbing/plumbing.yaml: M6 at x 4,440 and 4,600, z 640 and 780; 12.5 kg with all water, though it rides drained"}

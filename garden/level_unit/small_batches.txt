@@ -1,0 +1,7 @@
+20.0 L a delivery, 22.5 L a day: 0.8 deliveries a day, 16.7 L a day to the loops, 2.4 L a day into the can, lowest below full 20.0 / 20.1 / 19.6 L, busy at most 29 min, machine waits for a person 0, unit alarms 0
+20.0 L a delivery, 30.0 L a day: 1.2 deliveries a day, 23.3 L a day to the loops, 3.2 L a day into the can, lowest below full 21.0 / 20.4 / 20.0 L, busy at most 32 min, machine waits for a person 0, unit alarms 0
+19.5 L a delivery, 22.5 L a day: 1.0 deliveries a day, 19.4 L a day to the loops, 2.8 L a day into the can, lowest below full 19.6 / 19.6 / 19.4 L, busy at most 29 min, machine waits for a person 0, unit alarms 0
+19.0 L a delivery, 22.5 L a day: 0.0 deliveries a day, 0.0 L a day to the loops, 0.0 L a day into the can, lowest below full 41.3 / 41.3 / 19.6 L, busy at most 180 min, machine waits for a person 0, unit alarms 40
+10.0 L a delivery, 22.5 L a day: 0.0 deliveries a day, 0.0 L a day to the loops, 0.0 L a day into the can, lowest below full 41.3 / 41.3 / 19.6 L, busy at most 180 min, machine waits for a person 0, unit alarms 40
+5.0 L a delivery, 22.5 L a day: 0.0 deliveries a day, 0.0 L a day to the loops, 0.0 L a day into the can, lowest below full 41.3 / 41.3 / 19.6 L, busy at most 180 min, machine waits for a person 0, unit alarms 40
+5.0 L a delivery, 30.0 L a day: 0.0 deliveries a day, 0.0 L a day to the loops, 0.0 L a day into the can, lowest below full 41.3 / 41.3 / 26.8 L, busy at most 180 min, machine waits for a person 0, unit alarms 40

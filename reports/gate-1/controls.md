@@ -1,5 +1,20 @@
 # Control system, concept
 
+**TEN FAULTS ARE OPEN IN THIS PROGRAM (separate reader, 2026-12-29). It is a simulation only, unfit for anything more.** The worst is the first: people may hear "leave now" hours late or not at all.
+
+1. **Climate controller dead, house on battery, real cold: the call "heat will not last, leave now" for people who are awake stays out for 13 hours.**
+2. **Outdoor thermometer silent: the same call comes 4 hours late.**
+3. One battery meter stuck high: a low half goes unheard by day.
+4. A weak post that just holds the level: siren up to 15 times a night.
+5. A blink of shore power of 10 seconds wakes a house that is filling.
+6. One battery meter at zero or stuck low: "everybody leaves" from a full house on a good post.
+7. Meters with steps of 1%: a false siren.
+8. Home after midnight, plugged in and full: "do not sleep, 95%" stays until 7:00.
+9. Rooms over 28 °C that swing or fall slowly: "everyone leave" comes late, or comes and goes.
+10. After a blackout a stuck "water wanted" contact is named late; a stuck one with a full rear tank stays unnamed.
+
+Mended on paper for the ninth round; its reader and its fault runs are to come. **Until then people go by the thermometer and the paper cards, whatever the panel says.**
+
 > **Version 2, first step, 2026-12-24. The program is newer than the text and the numbers below.** What changed is in [Version 2](#version-2); how the house behaves now is in [the README](../../software/control/README.md).
 >
 > **Correction: the simulated house counted shore power as sunshine.** A plugged-in house got 180 to 300 W of heat for nothing at night. All results below for a cold house on shore power are too good; do not use them.
@@ -666,7 +681,7 @@ The sixth round's own table says 203 because it left out the five cold days, whi
 
 Open from this round:
 
-- **A second blackout of 2 to 28 seconds within ten minutes of the first starts pump and heater together.** Longer ones, and the first one, are kept apart. A controller that is up for 20 to 24 seconds and dark for 31 to 40, again and again, holds the water off.
+- A second short blackout within ten minutes started pump and heater together: mended in the eighth round.
 - A tray's contact that chatters beside a dead cable delays the warning: closed for half the time about 1.7 hours, for three quarters 4.3 to 4.6 hours (SIMULATED), while water falls after 3 to 7. Closed for more than nine tenths of the time it hides the cable.
 - Beside a live frame "empty the funnel" of the rooms unit is held back with the other errands. Whether that funnel can be reached from indoors is for climate to say.
 - "Freezing and battery low" switches the siren on and off many times in a cold flat house. Older.
@@ -686,3 +701,74 @@ Open from this round:
 - A daily word about the dosing can, and its check after 45 L of cleaning water.
 - The diesel heater's rules can go (DEC-058). They stay behind one switch, off, because other tests still use them.
 - From the handover's "later" list: sleeping travel and garden controllers, taps shut at night, pump pulses on the road.
+
+### Eighth round: the water lock, the rinse, the garden's feed tank
+
+**Ten faults found in this round by a later reader are open: the list at the top of the page.**
+
+2026-12-28, on main `c2ab1f71`, DEC-081. **A simulation, away from people.** It takes in what wiring (DEC-077), garden (DEC-076) and climate (DEC-075) asked of the program. All results SIMULATED, all new times and litres ASSUMED unless a line of the wiring gives them.
+
+| Subject | What the program does now |
+|---|---|
+| House valve (line 494) | It belongs shut while nobody wants water, while the lamp is dark, and while the program holds the taps. Open for 20 s then: TAPS opens, main valve, house valve and pump rest, "use the canister". Where the lamp was dark meanwhile: **"no tap until the water reset, then run each tap for a minute"** |
+| Hot water relay (495) | IN_HOT_SHUT says that both hot contacts are open. Out while nobody wants water: a contact is stuck or a wire broken, water heater off, call. "Use the cold taps only" stands there only while the cold taps may run |
+| Cold water switch (496) | "Cold water is there" and "house valve shut" while water flows for two minutes and nobody wants it: taps shut |
+| House valve says shut while people draw water with the lamp lit | Called after 20 s: its relay or end switch is stuck. Water stays on, for the lamp still guards it |
+| Pressure at the pump (498) | "Pressure" for two minutes in a drained house: PS-101 is stuck, water heater off until the water reset |
+| Garden's filling (499) and high float (930) | "Ran past five minutes": call, locked by wire until the water reset. **"Garden tank, use the canister"**: all taps rest by wire. The words stand until the water reset, also once the float is well again |
+| Blackout of the whole house (903, 904, 928) | Two relays of the water chain and the garden's filling wait for a person then: **"taps that stay dry wait for the water reset"**, until water runs |
+| One fuse for four water inputs (465) | Four contacts silent together: the feed is named, and valve and relay are accused of nothing |
+| Garden drain (HV-106, HV-107) | "Garden drain open": named, and the emptied tank is no split tank |
+| Three limits made stricter | 90% in both halves at bedtime and the wake-up at 80% on every night with shore power under 10 °C, unless the lowest half fills: for the first quarter of an hour the watts tell, then the level itself. At 20% everybody leaves all the same; nobody who needs help alone from 25 °C forecast; the hot water lamp after 60 minutes at 60 °C, dark again after two hours below 55 °C (N-48, N-46, M-48) |
+| Rules of the shared numbers (PR 123) and plumbing (DEC-080) | Cooling lost and 28 °C in any room: everybody out at once (SAF-21). On battery, measured under 10 °C outdoors and one half at 40%: everybody out, awake as well (SAF-22), also when the sun is filling it. Two meters that differ or say nothing count as low only when the voltage agrees. Road water 4, 3 and 2 L (SAF-05, SAF-48). All house taps rest at 75% of the front grey tank, so that the heater's relief water finds room. The alarm test knows four carbon monoxide devices, 19 in all |
+| Filling (497) | In for more than five minutes: call. With the tank's level unknown as well the pump rests |
+| "Water is wanted" says no although water has just run | Named itself, and it accuses no other part |
+| Rinse after a scald trip (RINA, RINB, lines 925 and 926) | The program counts 2 L through the by-pass, then 10 s without flow and with cool probes, then 1.5 L with button 2. Any doubt, a restart or a dead program keeps both contacts open: hot water stays off. **Hot water stays forbidden until the trial with a thermometer; SAF-18 is unmet** |
+| Leaks during a filling or rinse | Water through the by-pass passes no zone meter, so that comparison rests, for eleven minutes at most, and in a rinse only while the by-pass is open |
+| Garden's feed tank (ASK.FEED, line 440) | A delivery begins from 24 L. Topped up twice, or by 12 L, without a delivery: call, and the garden gets no more drinking water until a person has looked into the pan and pressed "seen" |
+| Two short blackouts | The watch of supply B tells a blackout from a controller that restarts alone. Pump after 25 s once the water reset is pressed, heater after 55 s, also at the second blackout within ten minutes; a restarting controller gets water to the taps again |
+| Rooms unit's funnel beside a live frame, strong wind or ice | Climate's text, word for word, **behind the switch `funnel_inside`, off until an electrician has agreed** |
+| Server's gust forecast | Counts only with a fresh pulse. Broken, stuck or zero: said by day after five minutes, or twenty when it stands still |
+| Drinking tank that reads full from one moment to the next | Called: the level sensor is wrong |
+| Home server's rest at night | A leak, or carbon monoxide at 9 ppm, takes the word back, so that the message goes out |
+
+**The simulated house** now has the house valve with its end switch, the hot relay, filling and rinse with by-pass and probes, the feed tank with its pump and top-up, and one rule more (feed tank loses 20 L untold). Its garden is filled at 6.7 L/min, with the five-minute lock and the high float. It has no hot valves and no scald trips, and its PS-101 only says "drained": **these runs say nothing about scalding.**
+
+**Five fresh separate readers (Claude), each on the mends of the one before: 12, 9, 8, 9 and 10 findings.** The worst of each: a feed tank that lost more than a litre a minute emptied the drinking tank without the right call; the very press that the alarm asked for shut off the whole house's water; a house valve stuck open hid behind every ordinary draw, because the simulated relay held five seconds longer than the wired one; after an overfull garden tank the house stayed dry and the reason vanished; one stuck battery meter could keep the cold night call silent on shore power. All are mended with tests, or stand in the list below. **The mends of the last reader are read by their author only.**
+
+**Fault cases (SIMULATED): 43,220 of 185,513 run on the program of `a3734c48`** (what this round touches, every older failure, a random part of the rest; the others stand as they were). Shared numbers were at revision 30 then; the joined state has 33, which changes panels, weights and food, and leaves battery, tanks and air as they were. Counted over demands that the healthy house meets in both rounds:
+
+| | Fail | Silent | Heard but misled |
+|---|---|---|---|
+| Seventh round | 263 | 17 | 97 |
+| **Now** | **306** | **14** | **141** |
+
+- **The rise comes from one new demand: "the garden's feed tank leaks" while something else is broken as well. 44 cases fail there, 3 of them silent.** The feed tank loses 20 L and nobody is told by name: beside a dark lamp, a broken wire at a flow meter, leak tape or tap contact, or a garden meter that stands still or reads zero (silent, as is a panel that lies "all off"). In most of them the other fault is called aloud. Likely reason (ASSUMED, to be checked in round 9): the call counts what is topped up, and while the program holds the water nothing is topped up. The feed tank's own level falling without a delivery would show it.
+- **6 of the 17 silent cases are gone:** the storm forecast broken, stuck or zero (4), and the drinking tank's level sensor stuck or too high while the hose runs (2).
+- **3 cases are mended:** people asleep in cold beyond the limit are woken now with a shore signal that always says yes (2) and with an outdoor thermometer that reads zero (1).
+- **2 older demands fail anew, both heard:** a dead gas sensor at the rooms unit beside slow carbon monoxide (3.2 °C in the room, 4.5 before; a demand with a diesel burner, which this house lacks), and a feed pump stuck on while the hose fills a tank a third full, which runs the drinking tank dry.
+- **The 11 older silent ones left:** smoke sensor 1 dead inside (3), the wind meter at zero before departure (2), truck load stuck (2), a cell thermometer 12% low, the fire board's battery (2), the tilt switch stuck on "well". Each hides behind one sensor that looks healthy: a second sensor or the monthly test finds it.
+- The healthy house fails the same two demands as before: Minneapolis' coldest day and two days in the strict saver at -10 °C.
+
+Open from this round:
+
+- **For wiring, first: a leak that only the program finds has no contact that shuts the main valve.** Line 905 carries TAPS alone, and TAPS stays closed with a dead program. The simulated house has a contact of the program's own there (`main_valve`, open when the program is dead) with the hand switch round it. Either that contact is drawn, or TAPS gets this job and the hand switch a way round it, never round the lamp. The panel's own water contact (`water_ok`) and the garden's zone are missing on the sheet in the same way.
+- **For wiring, new wires asked for:** relays KR1 and KR2, by-pass switch, probes of the rinse, rinse button 2; the feed tank's float at 24 L and a contact that says that P-501 runs; the switches of HV-106 and HV-107 (HV6), and "the house is drained" to the water controller.
+- **For wiring: the program sees neither relay of the water chain (KFW1, KFW2).** A house whose chain waits for the water reset says so after a blackout and after an overfull garden tank, and stays silent after every other cause. A contact of each would mend that. And: does the house have to wait for a person after every blackout?
+- **For wiring:** the leak tape of the heater's new closed box joins the chain by wire (DEC-080); the program hears it with the others. The front grey tank's contact at 75% opens the whole chain, garden included; the program rests kitchen, toilet and bath.
+- A shorter alarm round (SAF-45) can be programmed once the board names the first device of every sound by its own wire. Today: 19 devices, about 3 hours and three quarters.
+- **For wiring: the five-minute clock of the garden's filling runs while the program rests the garden's own zone.** Then no water comes, the lock falls after five minutes, and a person has to press the water reset after "seen". The alarm asks for both. A contact of the garden's zone in the clock's line would spare the second press.
+- After a restart of the power controller the hot water lamp stays dark until the next heating by day has held 60 °C for an hour. With little sun that can be a day.
+- The cold night alarm box wakes at 80% on every night with shore power in its simulation too; whether its wires do is for wiring to say.
+- Taps used again and again with less than about 95 s between draws hide a fault of the lock until the first longer pause.
+- A feed tank that breaks and loses more than a litre a minute is called after about 12 L in a full tank, and later while it is still being refilled after a delivery or the road.
+- After a filling, a pipe that breaks during the four minutes themselves is found by the floor strips alone.
+- The garden controller still guesses blackouts from supply A: at a second short one its pump may start with the refrigerator.
+- For the monthly test or a second sensor, as before: smoke sensor dead inside, `under_batt_ok` and `tilt_ok` stuck on "well", truck load typed wrong, wind meter at zero beside a calm forecast, a cell thermometer 12% low, a level sensor that stands still while a leaking tank stands unused.
+- Plumbing's earlier warning at 8 °C in the front corner (TS-107) waits for a wire of its own.
+- **For round 9, asked by wiring and climate on 2026-12-29 (DEC-090, DEC-091):** the garden unit takes half of the heating while half A stands 10 points under half B; the doorway fan waits for ON beside the main switch; the dosing machine's leak tape stops its 24 V and its drain valve, and its lamp after a blackout asks for a reset. The wake-up at 80% on shore power stays at 80.
+- **Found by climate's reader after the fault run had started, open until round 9:** whether the battery fills at the post is judged for the lowest half alone, so the other half can lose its charger unseen, up to 97 minutes in a leaky house on a weak post (SIMULATED). And at 22:00, right after showers and lamps, the siren sounds on many healthy evenings and ends a quarter of an hour later; from 23:00 on it leaves none. Proposal: each half judged by itself, and until 23:00 a quiet warning, with the siren at 40%, at lost shore power, or when a half goes on falling. Agreed with climate; wiring is still to be asked. "Goes on falling" means lower at 22:30 than at 22:00.
+- **Decided after this round's program was closed, for round 9:** 14 and 10 A only after "30 A" is confirmed (DEC-096); program and panel shut the main valve by wire, with a water clock of 15 minutes (DEC-098); garden and dosing water in no drain of the house, so pumping a loop into sink or shower has to be impossible from the panel (SAF-46).
+- **Asked by the shared numbers thread, for round 9:** water heated before dinner, and garden lamps dimmed in the evening until both halves stand at 90% (`sim/controls/evening_mark.py`).
+- **Asked by climate, for round 9 ("Cold evenings on a post", `reports/gate-3/cold-evenings.md`):** the level to which the post charges becomes a setting. It stays at 95% until the battery maker's word on 100% is read. After that, 100% on a post when the night's forecast is under 10 °C, begun by 13:00 and held until 22:00. The water heater runs as always, for a rest in the evening trips the germ lock. The 90% test and the siren at 80% stay.
+- **Wiring has drawn the wires asked for above** (branch `gate3/wiring-program-wires`, `reports/gate-3/wiring-program-wires.md`, section 3 with the names), after this round's program was closed. For round 9: take in `chain_1`, `chain_2`, `front_cool`, `water_by_hand`, `main_open` and 19 yes/no inputs in place of `first_alarm`; open TAPS together with `main_valve` at a leak; bring the program's limit for the garden's filling from 300 s to about 270 s, for the wired clock is five minutes too; say "wire or tank" where `feed_runs` rests at a refill; rest the pump through `main_valve`; let the house go cold only with `water_drained` and an empty tank; 14 and 10 A only while the panel holds "30 A" and half B has power from the post, else 12 and 12. In that drawing `zone_garden` is open with a dead program; the simulated house has to follow. The house waits for a person after losing all its power, because the lock forgets then whether a tape was wet.

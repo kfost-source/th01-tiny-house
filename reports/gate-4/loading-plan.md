@@ -1,5 +1,34 @@
 # Loading plan for moving day (2026-12-25)
 
+## Newest list, 2026-12-29: the entry steps stay on the house (DEC-097)
+
+`sim/loading/turning_steps.py`, boxes only, CALCULATED from ASSUMED sizes: **no overlap, tightest 10 mm under the neck. Load 421 kg, 512 before. The truck's rear axle takes 3,858 lb with everything counted on it, 4,059 before,** and 3,661 with each thing in its place. Cab's rack 50 of 75 kg. The buying rule of 4,160 lb stays as it is. This list wins over the older ones below, whose drawing still shows the older load.
+
+| New or moved | kg | Place (from the ball, plus is behind it) |
+| --- | --- | --- |
+| **Flat box H:** sport things 15, screen in padding 3, steel box 1.5, the box 6 | 25.5 | on the spare wheel, x -1,310 to -525, driver's side, 135 high; stays packed in the truck |
+| **Two laptops, cables, camera, in a padded bag** | 5 | **in the cab,** on the floor behind the passenger's seat, under a soft bag. Never in the bed: frost, wet, shaking |
+| **Two outside chairs** | 6 | beside box H, on box B and the strap gear |
+| **Table** | 6 | on edge ahead of box D, as before |
+| **Two flat stools** | 8 | **each in an open slot with one rubber strap:** one on box H, one on the chairs. Both ahead of the house's front, open to the sky, so they can be reached while hitched |
+| Box B, strap gear in two parts, leg pads | 34, 43, 6.7 | as before |
+| **Out:** front flight, its arms, both landing rails with beams and posts, ground boards, foot panels, plate holders, the stand | | they are not needed any more |
+
+- **Table and stools, hands of one person, minutes ASSUMED:**
+
+| | Likely | Quick to slow |
+| --- | --- | --- |
+| Legs off the table, stools folded; the same with a tray in the house | 1:20 | 0:50 to 2:30 |
+| Rain cover open and shut | 0:30 | 0:20 to 1:00 |
+| Table: down the steps, about 8 m, over the bed's side into its slot, strap, back | 0:50 | 0:35 to 1:30 |
+| Both stools the same way | 0:50 | 0:35 to 1:30 |
+| **Together** | **3:30** | **2:20 to 6:30** |
+| Tray in the house, for comparison | 1:50 | 1:10 to 3:30 |
+
+  **The truck costs 1:40 more, not 12.** The 12 minutes in [the quick plan](quick-to-move-30.md) are its whole row of loose things on leaving. No tailgate is needed: the slots are filled over the driver's side. That the table goes over the side by reach alone is ASSUMED: the mock-up tries it. It has to be done before the front step turns in.
+- **The price:** sport things and chairs are in the truck. When it drives away, they go with it.
+- **Open:** the bag of laptops is held by the seat and the bag above only; SAF-08 asks for two fixings, as for the other bags in the cab.
+
 **Result: on paper nearly everything has a place, the spare wheel included. The push pole and the driver's bar of the pull test have no place yet. **The house anchors do not ride along** (coordinator, 2026-12-25, provisional): they are 1.22 or 1.52 m long and fit nowhere, so each place keeps its own set with its side plates. The rest fits, with nothing hard behind people and no kilogram more in the house, if the two window ladders ride on a rack over the truck's cab.** Hard things lie in the bed of an 8 ft truck, under a limit of 43 cm. In the cab, bench in, ride six soft bags of 7 kg and 12 L of sealed water in soft pouches. Only two people travel. Everything is still to be tried; most sizes are ASSUMED.
 
 **What stops a real moving day:**
@@ -116,7 +145,7 @@ The prop comes out before the truck backs under, so it can lie under the neck. T
 - **Over the truck: nothing.**
 - These belongings put 13 kg on the hitch, the older plan of 270 kg put 17 (CALCULATED). The garden's 33 kg of water add 9. By the older sway sums 135 kg at the front wall added 66 kg to the hitch, at the rear wall they took 33 off; the front wall is now forbidden.
 - **Garden water:** 33 kg stay on board, 25 in the storage tanks and about 8 round the plants, as the owner chose on 2026-12-25. Provisional until the garden thread shows that the pumps can draw from tanks that low.
-- **Aisle on the road:** the folded rear steps and behind them the two crates. The ground panels, 110 kg, are out (DEC-093).
+- **Aisle on the road, until DEC-097's steps are built:** the folded rear steps and behind them the two crates. The ground panels, 110 kg, are out (DEC-093).
 
 ## A hook for the bed ladder
 

@@ -7,6 +7,7 @@ import math
 from build123d import Align, Axis, RegularPolygon, Cylinder, Location, Plane, Polyline, Pos, Rot, extrude, make_face, revolve
 from spec import Model
 from models import openings, places as holes, trailer
+from models.ceiling_water import cube
 from models.shapes import Group, at_z, box, front, group, pipe, places, rod, rounded, soft
 D = group("outside"); BACK = (0, 0, 180); LESS = ("TH01-CHA-AXL-1002-A", "TH01-CHA-AXL-1003-A", "TH01-SHL-WIN-2001-A")
 
@@ -34,7 +35,7 @@ def holes_x():
 def wheels(g, floor):
     q, w, a = D["wheel"], trailer.D["wheel"], trailer.F["axles"]; R, r, W = w["od"] / 2, w["rim"] / 2, w["wide"]; hub = [(x - 2437, 1073 + s * a["wheel_middle_y"], a["hub_z"] - floor, s) for x in a["hubs"] for s in (-1, 1)]; m = W / 2; rw = q["rim_wide"] / 2; gw, gd = q["groove"]
     shape = lambda pts: revolve(Plane.XZ * make_face(Polyline(*pts, close=True)), axis=Axis.Z)
-    half = [(r + 2, rw - 14), (r + 20, rw + 6), (r + 60, m - 4), (r + 105, m), (R - 42, m - 6), (R - 12, m - 22), (R, m - 38)]; tyre = shape([(x, z) for x, z in half] + [(x, -z) for x, z in reversed(half)] + [(r + 14, -rw + 22), (R - 26, -rw + 6), (R - 26, rw - 6), (r + 14, rw - 22)])
+    half = [(r + .05, rw - 11), (r + 20, rw + 6), (r + 60, m - 4), (r + 105, m), (R - 42, m - 6), (R - 12, m - 22), (R, m - 38)]; tyre = shape([(x, z) for x, z in half] + [(x, -z) for x, z in reversed(half)] + [(r + 14, -rw + 22), (R - 26, -rw + 6), (R - 26, rw - 6), (r + 14, rw - 22)])
     for z in (-54, -18, 18, 54): tyre -= Pos(0, 0, z - gw / 2) * (Cylinder(R + 1, gw, align=(Align.CENTER, Align.CENTER, Align.MIN)) - Cylinder(R - gd, gw + 2, align=(Align.CENTER, Align.CENTER, Align.MIN)))
     turn = lambda s: (90, 0, 0) if s < 0 else (-90, 0, 0)      # own z points away from the house
     at = [Location((x, y, z), turn(s)) for x, y, z, s in hub]; g.add("AXL-4001", "Tyre ST235/80R16, grooved", tyre, at, "FIN-QO-SEAL", kg=25.4, label="ASSUMED")
@@ -54,12 +55,28 @@ def rear(g, B):
     q = D["marker"]; b = B["rear marker lamps"]; x, w, h = q["size"]; ys = [b[2], b[3] - w] + [(b[2] + b[3] - w) / 2 + d for d in (-250, 0, 250)]; g.add("GRD-4021", "Red marker lamp at the rear", soft(box(x, w, h), 6, lambda e: abs((e @ 0).X - x) < 1e-4 and abs((e @ 1).X - x) < 1e-4), [(b[0], y, b[4] + 1) for y in ys], "FIN-QO-LENSRED", kg=.06, label="ASSUMED")
 
 
+def rear_marks(g, B):
+    """Red reflectors beside the tail lamps and the white strips round both upper corners."""
+    q = D["rear_marks"]; r = q["reflector"]; x = B["tail lamp, sun side"][0] - 2.95; g.add("GRD-4051", "Red reflector facing the rear, beside a tail lamp", rod(r["d"] / 2, r["t"], axis="x"), [(x, y, r["z"]) for y in r["y"]], "FIN-QO-LENSRED", kg=.05, label="ASSUMED")
+    T = 137; w = q["white"]; y0, y1 = -T + w["in"], D["body"]["width"] + T - w["in"]; g.add("GRD-4052", "White reflecting strip at an upper rear corner, lying", box(w["t"], w["long"], w["wide"]), [(w["x"], y, w["lying_z"]) for y in (y0, y1 - w["long"])], "FIN-QO-CERAMIC", kg=.01, label="ASSUMED")
+    g.add("GRD-4053", "White reflecting strip at an upper rear corner, standing", box(w["t"], w["wide"], w["long"]), [(w["x"], y, w["standing_z"]) for y in (y0, y1 - w["wide"])], "FIN-QO-CERAMIC", kg=.01, label="ASSUMED")
+
+
 def lights(g, B, _):
     """Flat lamps and reflectors on the long sides, 6 proud, and two clearance lamps on the front wall, which the plan does not have as blocks."""
     q = D["side_lights"]; both = lambda n: [B[f"{n}, {s} side"] for s in ("sun", "door")]; pill = lambda b, h: soft(box(b[1] - b[0], b[3] - b[2], h), 1.5, lambda e: abs((e @ 1 - e @ 0).Y) > b[3] - b[2] - .01); at = lambda bs, z=0: [(b[0], b[2], b[4] + z) for b in bs]
     a = both("front side lamp"); g.add("GRD-4031", "Amber side marker lamp, front", pill(a[0], a[0][5] - a[0][4]), at(a), "FIN-QO-LENSAMBER", kg=.1, label="ASSUMED"); a = both("front side reflector"); g.add("GRD-4032", "Amber side reflector, front", pill(a[0], a[0][5] - a[0][4]), at(a), "FIN-QO-LENSAMBER", kg=.1, label="ASSUMED")
     a = both("rear side lamp and reflector"); h = a[0][5] - a[0][4]; r = q["reflector_high"]; g.add("GRD-4033", "Red side reflector, rear", pill(a[0], r), at(a), "FIN-QO-LENSRED", kg=.05, label="ASSUMED"); g.add("GRD-4034", "Red side marker lamp, rear", pill(a[0], h - r - 1), at(a, r + 1), "FIN-QO-LENSRED", kg=.05, label="ASSUMED")
     c = q["front"]; w = c["y"][0][1] - c["y"][0][0]; g.add("GRD-4035", "Amber clearance lamp on the front wall", soft(box(c["out"], w, c["z"][1] - c["z"][0]), 4, lambda e: abs((e @ 0).X) < 1e-4 and abs((e @ 1).X) < 1e-4), [(c["x"] - c["out"], y[0], c["z"][0]) for y in c["y"]], "FIN-QO-LENSAMBER", kg=.06, label="ASSUMED")
+
+
+def pads(g):
+    """Rubber between each lamp or reflector and what it is screwed to."""
+    for i, q in enumerate([q for q in g.parts if "GRD" in q.number and q.number[13:17] in ("4001", "4021", "4031", "4032", "4034", "4035")]):
+        b = q.shape.bounding_box(); s, m = b.size, b.min; n = q.number[13:17]; side = n in ("4031", "4032", "4034"); t = D["lamp"]["pad"] if n == "4001" else D["wall"]["pad"]; at = []
+        for a in q.at:
+            x, y, z = tuple(a.position); at.append((x + m.X + 3, (y + m.Y + s.Y + .05) if y < 1000 else (y + m.Y - t - .05), z + m.Z + 3) if side else (x + m.X + (s.X + .05 if n == "4035" else -t - .05), y + m.Y + 3, z + m.Z + 3))
+        g.add(f"GRD-404{i + 1}", f"Rubber pad behind: {q.description}", box(s.X - 6 if side else t, t if side else s.Y - 6, s.Z - 6), at, "FIN-QO-SEAL", "rubber")
 
 
 def window(g, p):
@@ -81,9 +98,10 @@ def covers(g):
         o = H[n]; (u0, u1), (v0, v1) = o["u"], o["v"]; w, h = u1 - u0 + 2 * b, v1 - v0 + 2 * b; s = front(w, h, t, 2); k = int((h - 2 * b + q["step"] - q["slot"]) // q["step"])
         for j in range(k): s -= Pos(b, -2, b + 1 + j * q["step"]) * Rot(-35, 0, 0) * box(w - 2 * b, 3 * t, q["slot"] * .8, (0, -t * .6, 0))
         g.add(f"WLL-401{i + 1}", f"Weather grille, {n}", max(s.solids(), key=lambda v: v.volume), [Location((u0 - b, -T - f - t, v0 - b)) if o["side"] == "sun" else Location((u1 + b, W + T + f + t, v0 - b), BACK)], "FIN-QO-LID", kg=round(w * h * 1.6e-6, 2), label="ASSUMED")
+        a, c = (-T - f + .05, -T - .05) if o["side"] == "sun" else (W + T + .05, W + T + f - .05); g.add(f"WLL-402{i + 1}", f"Sealing strip under the weather grille, {n}", cube([u0 - b + 3, u1 + b - 3, a, c, v0 - b + 3, min(v1 + b - 3, 2379)]) - cube([u0, u1, a - 1, c + 1, v0, v1]), [(0, 0, 0)], "FIN-QO-SEAL", "rubber")
 
 
 def model(p):
-    B, _ = places(D); H, body, _ = holes.openings(openings.D); floor = 845; sh = lambda k: p["shell"][k]["value"]; top = 2440 + sh("roof_core") + sh("roof_skin_outside" if "roof_skin_outside" in p["shell"] else "wall_skin_outside") + sh("roof_skin_inside" if "roof_skin_inside" in p["shell"] else "wall_skin_inside")
-    P, F, S = (Group(s) for s in ("PWR", "CHA", "SHL")); roof(P, B, top); lights(F, B, body["length"]); covers(S); wheels(F, floor); rear(F, B); window(S, p)
+    B, _ = places(D); B.update({n: list(v) for n, v in D["moved"].items()}); H, body, _ = holes.openings(openings.D); floor = 845; sh = lambda k: p["shell"][k]["value"]; top = 2440 + sh("roof_core") + sh("roof_skin_outside" if "roof_skin_outside" in p["shell"] else "wall_skin_outside") + sh("roof_skin_inside" if "roof_skin_inside" in p["shell"] else "wall_skin_inside")
+    P, F, S = (Group(s) for s in ("PWR", "CHA", "SHL")); roof(P, B, top); lights(F, B, body["length"]); covers(S); wheels(F, floor); rear(F, B); rear_marks(F, B); pads(F); window(S, p)
     return Model("outside", P.parts + F.parts + S.parts, ("travel", "home"))

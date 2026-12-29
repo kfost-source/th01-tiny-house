@@ -266,3 +266,66 @@ From `../gate-3/solar-on-roof-wiring.md` and `wiring-post-and-relays.md` (7aa739
 **Guide 5's table was far too kind and is replaced.** It still held the older count with 27 kWh and more sun: 115 days with outside power in Denver, 150 in Atlanta. Wiring's count with six roof panels and 23.6 kWh gives 182 and 278 without a garden, 258 and 329 with the garden's machines (SIMULATED, `electronics/power/roof_split.csv`, read here line by line, run by wiring). Seattle and Phoenix are 241 and 256, Minneapolis 266. The page now says that half the year or more needs a post, and that a heat wave without one means leaving: in Phoenix three days without a post hold in 44 of 100 starts, 35 with a worn battery.
 
 Read by their author only.
+
+## Cold evenings on a post: the cure (2026-12-29)
+
+**Climate ran the count again and it holds; the cure is three steps** (`../gate-3/cold-evenings.md`, 07cbc7bc on `gate3/cold-evenings`, SIMULATED there, read here). The winter page now has the one that belongs to the people: showers, once hot water is allowed, over by 16:00, dishes done by 19:00, hob at most 30 minutes and off by 19:30 (60 minutes until then fail on every cold night, climate's second reader), no hair dryer or big tool on the sockets from 17:00 to 22:00. Card 4 points to it. **The test at 20:00 and 22:00 keeps its words and its strictness.**
+
+| Nights a year that pass at 20:00 and still at 22:00, good post | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
+| --- | --- | --- | --- | --- | --- |
+| Cold nights | 207 | 152 | 259 | 110 | 136 |
+| As planned | 55 | 4 | 0 | 75 | 2 |
+| Early showers and the post shared 14 and 10 A (wiring's setting, still to be entered) | 200 | 118 | 211 | 110 | 128 |
+| Charged to 100% as well (maker's word still to be read) | 207 | 151 | 259 | 110 | 136 |
+
+**What stays hard:** a weak post, a leaky house or a strong tool every evening still sends people away on many nights, and with the first two steps alone 33 nights in Minneapolis and 48 in Seattle pass at 20:00 and fail at 22:00.
+
+## After a fire (2026-12-29)
+
+SAF-45's new sentence (provisional, shared numbers): **after any fire nobody tows the house or sleeps in it until an engineer has looked at the frame's rails,** since this aluminium stays weaker after it has cooled. It stands on card 1 behind going back in, and on top of the page before driving off. The pages say "any fire" and leave out the rule's 150 °C, because nobody at the house can tell how hot a rail was. The time the heat needs past the fire floor (5 to 6 minutes, CALCULATED elsewhere) stands on no page: every handbook page was searched, and none gives minutes to stay.
+
+## Garden water out of every drain (2026-12-29)
+
+**In force at once (SAF-46, HZ-77): water from the garden's three loops is forbidden in every drain, so a house whose loops are filled stays where it is.** The older pages pumped that water into the kitchen sink on moving morning. Found and changed:
+
+| Page | Was | Now |
+| --- | --- | --- |
+| 9, garden on the road | three tanks into the kitchen sink | box at the top: forbidden, stays in the loops, house stays; whoever wants to move leaves the loops empty |
+| 10 and `sim/moving/day.yaml` | "garden tanks down to 12, 8, 5 L", "sink washed" | "forbidden today"; the minutes are kept for the later way outdoors |
+| 2, before driving off | tanks at 25 L | loops filled: stay parked |
+| 11 and card 4, frost without heat | garden tanks emptied by hand | only the waste tanks; the loops stay full and may freeze |
+| 14, 4, the dosing machine's cleaning and "new water" | tub emptied through the funnel | stopped, because the tub may hold garden water; settled the same night, next section: the tub follows the can, and both are forbidden in every drain |
+| Card 14 | acid in a drain | garden water in a drain: the same, everybody out (the guides' own strict reading) |
+| Guide 4, end of life | | loops: a water specialist takes that water |
+
+**A separate reader (Claude, a second program run, no person) had eight findings, all worked in, read by their author only. The worst: the weekly page still asked for 20 L of garden water to be changed.** Now the change is forbidden there too; the page on the first day says that a filled house stays; card 0 leads garden water in a drain to card 14; spills go into a closed bucket; the clock for dry taps is ruled out at a leak, bad water, salt, any alarm or after the hot water has shut itself off; adapters give way to a cord for each outlet.
+
+**Open:** the loops' overflow pipes end above the garden's floor tray by `../gate-3/garden-interfaces.md`, while ICD-02 calls it still to be designed. How the loops are changed when they are due: today they have no way out, so nobody should fill them who cannot keep them.
+
+## The post's amperes and dry taps (2026-12-29)
+
+Wiring's words (`wiring-program-wires.md`, da71a300, `gate3/wiring-program-wires`), planned: page 12 says that the panel is told the outlet's number, again after every power cut, and that nobody else sets amperes; 12 A for half A alone on 20 or 15, 14 and 10 A on 30. Card 7 names the wind-up clock in the water bay for dry taps after the control program stopped: leak first, and with a dark water lamp no tap.
+
+## Dosing water, showers and outside hoses (2026-12-29)
+
+After plumbing's page `../gate-3/garden-water-out.md` and the stricter SAF-46. **In force today: no loop is filled, no acid comes aboard, the dosing machine stays off, nobody showers, and outside hoses are touched only while the shore plug is out.**
+
+| Page | Now |
+| --- | --- |
+| 17, 3, 14, label in for-engineers | the can's and the tub's water is forbidden in every drain and both dirty tanks, also at pH 7; soda and strip stay; later a hand pump into the port at the garden's front (planned) |
+| 9, 1, guide 1 | loops stay empty until their own way straight outdoors is built and tried |
+| Card 14, found from card 0 | new part "A drain gurgles, or it smells of sewer": the same steps at once: everybody out, doors open, water off only if it is on the way, no stop at a window (SAF-46, FM-W57); afterwards no water into any drain until a plumber has looked at the vents |
+| Card 14, 7, page 15, guide 1 | nobody showers before the roof vents of both dirty tanks stand and are tried (FM-W57) |
+| 1, 3, card 3, guide 1 | outside hoses and emptying a tank: only with the shore plug out |
+
+| 15 | new list for emptying the dirty tanks: everybody out, breaker off, cord out at the post, garden first, dirty tanks last, valves shut, cord in, panel told again |
+
+**Plumbing keeps the strict line "garden water in a drain: everybody out"** (bae47473): a litre adds little, yet nobody can see how much acid came with it. Rinsing hands or a harvested plant is outside it. The cleaning tub follows the can's rule: 120 g of soda, hand meter 7 or more, hand pump, 1 L of clean water.
+
+**A separate reader (Claude, a second program run, no person): eight findings, worked in, read by their author only.** The worst: frost draining and emptying the tanks with the shore plug still in; weekly pages that still ran the dosing machine.
+
+**Open:** draining in frost with the plug out also ends the heat, so it is the last job before leaving. The unused shower pipe is settled below. An electrician decides on outside work on the house's own power.
+
+**Second round, from the shared numbers thread's reader:** page 12 now says 12 A for each half, 14 and 10 only later and by the program (DEC-096), and forbids setting amperes by hand. Page 8 names the newest packing list (421 kg, `loading-plan.md`) at its top and says that the house's weight holds only with the crates' things and both chairs in the truck; its own lines are the older list with the front steps, whose heights and small parts were shortened. Pages 19, 21 and 23 name DEC-097 as the design that replaces the old flights.
+
+**The unused shower pipe (plumbing's answer, 2026-12-29, on paper, for a water specialist to confirm):** every 3 days 1 L cold through the shower, head low inside a bucket so that nobody breathes spray, bucket poured outdoors. About 0.3 L stands in pipe and hose (ASSUMED). Draining is the worse way: it empties the basin's branch too and ends in bottled water only. Page 3 says it, and asks for little water into any drain with the window open, since each litre in pushes a litre of the tank's air out. By the guides' own reading, the minute at each cold tap on card 7 and page 15 goes into a bucket too. SAF-12's automatic flush stays UNMET: this is done by hand.

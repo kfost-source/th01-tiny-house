@@ -1,8 +1,8 @@
-# TAP WATER AFTER A MOVE
+# TAP WATER AFTER A MOVE, EMPTYING THE DIRTY TANKS
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**BOTTLED WATER ONLY, no shower,** until a laboratory has found the water clean and a water specialist agrees. No germ test was made.* <!-- water, SAF-12 -->
+**BOTTLED WATER ONLY, no shower,** until a laboratory has found the water clean and a water specialist agrees. No germ test was made.* **Nobody showers aboard before the roof vents of both dirty tanks stand and are tried: [card 14](../cards/14-acid-in-a-drain.md).*** <!-- water, SAF-12 -->
 
 ## Which case is it?
 
@@ -28,7 +28,7 @@
 1. **A drain knob is open by itself? Then it was a frost drain.*** <!-- water -->
 2. Heater's breaker still off. Fill the tank, water breaker on. Valve before the heater stays shut until hot water is allowed.* <!-- water, SAF-34 -->
 3. Button RINSE ALL, for one minute, before any shower. **Still to be designed.** Hot water is forbidden anyway until its [trial at the tap](11-water.md).*† <!-- water, M-52 -->
-4. Cold water at every tap for a minute, flush the toilet. The heater's breaker stays off until hot water is allowed. <!-- water -->
+4. Cold water at every tap for a minute, into a bucket, window open; pour it outdoors. Flush the toilet once. The heater's breaker stays off until hot water is allowed. <!-- water -->
 
 ## After a frost drain: peroxide, two days
 
@@ -41,6 +41,14 @@
 - [ ] **Only when the strip shows nothing:** valve before the heater open, vent it, breaker on. Garden valve and acid last. **Sample to the laboratory.*** <!-- water -->
 
 **Heating peroxide water is forbidden. Keep it far from the acid. Keep it off plants and out of streams.*** <!-- water, SAF-15 -->
+
+## Emptying the dirty tanks while parked
+
+**Forbidden while the shore plug is in: a broken earth at the site can put 120 V on the house. Hoses go on before the plug and stay on.*** <!-- electrical, water, SAF-46 -->
+
+1. Everybody out. Post breaker off, cord out at the post, power off as on [Anchors](16-anchors.md).* Whether outside work on the house's own power is allowed: an electrician decides. <!-- electrical -->
+2. Stay upwind of the sewer, face away. Garden water first, once it has its way; dirty tanks last. Valves shut. <!-- water -->
+3. [Cord in](12-shore-power.md), tell the panel the outlet's number again. <!-- electrical -->
 
 ---
 \* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-52 in the [list](../../interfaces/mismatches.md).

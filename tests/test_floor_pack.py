@@ -128,7 +128,7 @@ def test_forward_stop_clears_plugs_and_holds():
 
 
 def test_parts_do_not_meet_and_the_battery_comes_down():
-    """Boxes of dec-055.yaml only: no two solid parts overlap, and a battery with cradle, plugs and 15 mm at the outlet passes straight down between legs, strips and axle tubes moved 20 mm either way."""
+    """Boxes of dec-055.yaml only: no two solid parts overlap, and a battery with cradle, plugs and 15 mm at the outlet passes straight down between legs, strips and axle tubes moved 20 mm forward and 15 back."""
     import itertools, yaml
     d = yaml.safe_load((ROOT / "sim/floor-pack/dec-055.yaml").read_text(encoding="utf-8")); b = d["boxes"]; meet = lambda p, q: all(p[a][0] < q[a][1] - .01 and q[a][0] < p[a][1] - .01 for a in "xyz")
     solid = {n: {a: v[a] for a in "xyz"} for n, v in b.items() if not n.startswith(("battery", "keep_free", "fire_floor_edge"))}; r = d["rail_angles"]
@@ -136,7 +136,7 @@ def test_parts_do_not_meet_and_the_battery_comes_down():
         for i, x in enumerate(r[part]["x"]):
             for side, y in (("sun", r[part]["y"]), ("door", [2146 - v for v in r[part]["y"][::-1]])): solid[f"rail {part} {i} {side}"] = {"x": x, "y": y, "z": r[part]["z"]}
     for i, x in enumerate(d["axle_tubes"]["x"]):
-        for move in (-20, 0, 20): solid[f"axle {i} {move}"] = {"x": [v + move for v in x], "y": [283, 1863], "z": d["axle_tubes"]["z"]}
+        for move in (-d["axles_may_move"]["forward"], 0, d["axles_may_move"]["back"]): solid[f"axle {i} {move}"] = {"x": [v + move for v in x], "y": [283, 1863], "z": d["axle_tubes"]["z"]}
     solid["dirty tank"] = {"x": [3775, 4435], "y": [390, 1756], "z": [547, 697]}; joined = lambda p, q: all(n.startswith(("axle", "rail")) for n in (p, q))
     assert not [(p, q) for (p, u), (q, v) in itertools.combinations(solid.items(), 2) if meet(u, v) and not joined(p, q)]
     for n in (1, 2):
@@ -146,3 +146,48 @@ def test_parts_do_not_meet_and_the_battery_comes_down():
         stay = {k: v for k, v in solid.items() if not k.startswith(("cradle", "guard", "hanger", "box", "front_block", "rear_block"))}
         for down in range(2, 460, 4):
             for p in own: hit = [k for k, v in stay.items() if meet({**p, "z": [v - down for v in p["z"]]}, v)]; assert not hit, (n, down, p, hit)
+
+
+def test_fire_floor_makes_room_for_the_knees():
+    """The hangers' last sizes (DEC-074) are in the battery's CAD file; the knees keep clear of battery, angles and guard within the axles' play; the main board has no notch and leaves room for the bolts; jacket and cap leave rail and floor no warmer than the hanger alone did."""
+    import yaml
+    import knee_notch as N
+    d = N.D; h, f = d["axle_hangers"], N.F1["axles"]; o = N.HOUSE; plate = yaml.safe_load((ROOT / "sim/gooseneck/axle_hanger.yaml").read_text(encoding="utf-8"))["plate"]
+    assert h["plate"] == N.F1["hanger_bolts"]["plate"]["rear"][1] and h["inner_faces_y"] == [N.MID - N.FACE + h["plate"], N.MID + N.FACE - h["plate"]] and h["z"] == f["hangers"]["z"] and [[v + o for v in x] for x in h["x"]] == f["hangers"]["x"] and [v + o for v in h["tube_middles_x"]] == f["tubes"]["x_middle"]
+    b = N.F1["hanger_bolts"]; assert all(sorted(v + o for v in c) == sorted({*b[e]["hanger"], *b[e]["tube"]}) for c, e in zip(h["columns_x"], ("front", "rear"))) and plate["outline"][0][1] == h["z"][1]
+    room = N.room(); assert all(l[0][0] >= 3 for l in room.values()) and min(room["front", d["axles_may_move"]["back"]])[2] == "web_leg 1" and min(N.wrapped(e, m) for e in ("front", "rear") for m in N.MOVES) > 10
+    ends = N.ends(); assert ends.pop("rear hanger as made to the packer, axles back (so it is cut at x 3748)") < 0 < min(ends.values())
+    k = d["fire_floor_at_the_rear_knees"]; board = d["boxes"]["fire_floor"]; j = d["fire_floor_joint"]; p = k["piece"]; foot = N.H["foot"]["x"]; c = h["tube_middles_x"]
+    assert k["steel_through_it"]["x"] == [c[1] + v for v in foot["rear"]] and p["x"][0] < k["steel_through_it"]["with_the_axles_moved_x"][0] == c[1] + foot["rear"][0] - 20 and p["x"][1] > k["steel_through_it"]["with_the_axles_moved_x"][1] == c[1] + foot["rear"][1] + 15
+    assert c[0] + foot["front"][1] + 15 < board["x"][0] and k["steel_through_it"]["y"][1] < p["y"][0] < p["y"][1] == j["lower_board_ends_y"][0] and board["y"] == j["upper_board_ends_y"] and d["boxes"]["fire_floor_edge_sun"]["y"][1] == board["y"][0] and d["boxes"]["fire_floor_edge_door"]["y"][0] == board["y"][1]
+    assert board["y"][0] < d["boxes"]["battery_1"]["y"][0] - 100 and board["y"][1] > d["boxes"]["battery_2"]["y"][1] + 100; q = N.bolt(); assert q["was"] < q["needs"] < q["now"]
+    before, bare, kept = (N.heat(800, **a) for a in (dict(knee=False), {}, dict(jacket=25, cap=10))); assert all(u <= v for u, v in zip(kept[-1], before[-1])) and bare[-1][0] > 1.4 * before[-1][0] and N.past(kept, 1, 75) < 30 and N.past(kept, 2, 75) < 15
+    assert (ROOT / "sim/floor-pack/knee_notch.txt").read_text(encoding="utf-8") == N.report()
+
+
+def test_covers_slow_the_heat_from_the_hangers():
+    """Cures 3 and E match the CAD file; every cure stays under the 30 asked; covers without the battery's tube ends bring next to nothing; small gaps spoil the cure; the text file is the program's own."""
+    import rail_heat as R
+    c = R.D["rail_heat_covers"]; full = R.FULL; assert (c["hanger_jacket"]["wool"], c["inner_board"]["t"], c["knee_bar_wrap"]["from_the_upper_bolt"], (c["tube_jacket"]["outboard"], c["tube_jacket"]["inboard_of_the_hanger"])) == (full["low"], full["board"], full["knee_bar"], full["tube"]) and c["cross_tube_ends"]["length"] == full["ends"]
+    skin = {f: [R.when("floor skin 75 C", R.run(f, **k)) for k in R.CURES.values()] for f in (800, 1000)}; three = list(R.CURES).index(R.THREE); assert all(v[three] > 2 * v[2] and max(v) < 30 for v in skin.values())
+    assert all(v[i] < v[2] + 1.1 for v in skin.values() for i, n in enumerate(R.CURES) if n[:2] in ("1.", "2c")) and R.when("floor skin 75 C", R.run(800, **full, bare_part=.03)) < 12
+    assert (ROOT / "sim/floor-pack/rail_heat.txt").read_text(encoding="utf-8") == R.report()
+
+
+def test_smallest_covers():
+    """Against a battery fire the 11 kg pass 7.5 minutes at 800 and 1,000 C whole, and at 800 C with 3 of 100 open, and miss it at 1,000; wheel box covers miss it at 1,000 C even whole; bare flanges or a rail without its boards spoil the tube ends' covers."""
+    import floor_spots as F, rail_heat as R
+    c = R.D["fire_covers_smallest"]; w = c["sheet"]["wool"]; k = F.kilos(); skin = lambda fire, **a: R.when("floor skin 75 C", R.run(fire, **{**R.ENDS, **a})); through = lambda fire, foam, mm=w, bare=0.: F.run(fire, mm, F.WOOL if mm else None, foam, bare=bare)[1]
+    assert c["tube_ends"]["tube_length"] == R.ENDS["ends"] and [c[n]["kg"] for n in ("tube_ends", "floor_ahead", "floor_behind")] == [round(R.kilos()["E"]), round(k["floor ahead of the fire floor"]), round(k["floor behind it to x 3,990"])]
+    assert all(through(f, 135) > 7.5 and skin(f) > 8 and through(f, 135, 0) < 2.5 and through(f, 40, 0) < 1.2 and skin(f, outer="web") < 4 and skin(f, board=0, outer="none") <= 2 for f in (800, 1000))
+    assert min(through(800, 135, bare=.03), skin(800, bare_part=.03)) > 7.5 > max(through(1000, 135, bare=.03), skin(1000, bare_part=.03)) and through(1000, 40) < 7.5
+    assert (ROOT / "sim/floor-pack/floor_spots.txt").read_text(encoding="utf-8") == F.report()
+
+
+def test_rail_boards_and_wheel_box():
+    """The rail's outer board stands inside the channel, from flange to flange, clear of legs; a steel liner alone buys at most about a minute at a wheel box in a full fire, 13 mm of wool on it over five; the weights are the programs'."""
+    import floor_spots as F, rail_heat as R
+    import yaml
+    F1 = yaml.safe_load((ROOT / "chassis/frame-v1.yaml").read_text(encoding="utf-8")); b = R.D["rail_fire_boards"]; f = F1["rails"]; o = b["outer"]; assert o["y"][0] == 1073 - f["b"] - f["web"][0] and f["z"][0] + f["tf"] + 2 < o["z"][0] and o["z"][1] < f["z"][1] - f["tf"] - 2 and b["lip"]["z"][1] <= 700
+    assert all(not o["x"][0] < F1["legs"][n]["x"] - 2437 < o["x"][1] for n in ("front", "rear")) and b["kg"]["outer_and_lip"] == round(R.kilos()["outer board"]) and R.D["wheel_box_liner"]["kg_each"] == round(F.kilos()["the same with wool 13"])
+    flame = lambda n, **k: F.run(800, *F.BOX[n], 40, limit=300, **k)[1]; assert flame("as drawn") < 1 < flame("steel 0.4 with 15 mm of air") < 2.5 and flame("steel 0.4 with wool 13") > 6 and flame("as drawn", grow=5) > 3

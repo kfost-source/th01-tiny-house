@@ -31,7 +31,7 @@ class ColdAlarm:
         """What the sensor of this watch says right now, True = trouble, with its waiting time."""
         h, f, i = self.h, self.f, x.i; soc = h.charge_of
         if w == "shore": return not h.shore
-        if w == "battery": return any(f.get(f"meter_{k}") == "dead" or (1.0 if f.get(f"meter_{k}") == "reads full" else soc[k]) <= (P["night_wake_shore"] if self.knob.startswith("shore") and h.shore and h.t_out(h.now) < 0 else P["night_wake"]) for k in "ab")
+        if w == "battery": return any(f.get(f"meter_{k}") == "dead" or (1.0 if f.get(f"meter_{k}") == "reads full" else soc[k]) <= (P["night_wake_shore"] if self.knob.startswith("shore") and h.shore else P["night_wake"]) for k in "ab")
         if w in ("unit_1", "unit_2"): return not self.live(int(w[-1]))
         if w == "outside": v = h.t_out(h.now); return f.get(f"out_{i}") == "dead" or (v + 10 if f.get(f"out_{i}") == "reads warm" else v) < self.line(x) + (0 if T["cold_tested"] else .01)          # before the test 3 C itself counts as too cold
         v = h.t_room; return f.get(f"bed_{i}") == "dead" or (v + 10 if f.get(f"bed_{i}") == "reads warm" else v) <= C["bed_wake_c"]
@@ -74,7 +74,7 @@ class ColdAlarm:
 
     def test(self):
         """The evening test: the person cuts the supply of every relay in turn and listens for both sirens."""
-        h, f = self.h, self.f; row, out = KNOB[self.knob]; charge = min(h.charge_of.values()) >= (C["bedtime_full"] if row.startswith("shore") and h.t_out(h.now) < 2 else .5 if row.startswith("shore") else .9)
+        h, f = self.h, self.f; row, out = KNOB[self.knob]; charge = min(h.charge_of.values()) >= C["bedtime_full" if row.startswith("shore") else "bedtime_full_battery"]
         for x in self.c:
             i = x.i; x.tested = h.now; watch = [w for w in WATCHES if w not in out]
             sirens = all(f.get(f"siren_{i}") != "dead" and f.get(f"battery_{i}") != "dead" and f.get(f"relay_{w}_{i}") != "welded" for w in watch)

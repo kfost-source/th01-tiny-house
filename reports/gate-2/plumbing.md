@@ -1,6 +1,8 @@
 # Plumbing of the shorter gooseneck: frost, scalding, germs
 
 > **Floor plan 5 changed this:** drinking tank 165 L, new places. [Plumbing in floor plan 5](plumbing-plan-5.md) counts where the two differ.
+>
+> **Since 2026-12-29 (SAF-46): the dosing machine's water and the garden's loop water are forbidden in every drain of the house.** Lines below that pour them into the rear tank describe the older way; [the new one](../gate-3/garden-water-out.md) leads straight outdoors.
 
 2026-12-25. Concept, on paper. Nothing bought, built, tested or put into CAD; nobody contacted.
 

@@ -33,12 +33,12 @@ def news(old, new):
     """Which fixed messages (software/network/messages.py) a change of the report is worth. Both are lists of alarm words."""
     fresh = [a for a in new.get("alarms") or [] if a not in (old.get("alarms") or [])]; has = lambda *w: any(x in a for a in fresh for x in w); out = []
     kinds = set(new.get("emergency") or []) - set(old.get("emergency") or [])
-    if kinds - {"person"} or has("SMOKE AND", "NO FRESH AIR, BOTH FANS", "AIR IS USED UP", "GAS FANS AT THE CLIMATE UNITS ARE DEAD"): out.append("emergency")
+    if kinds - {"person"} or has("SMOKE AND", "NO FRESH AIR, BOTH FANS", "AIR IS USED UP", "GAS FANS AT THE CLIMATE UNITS ARE DEAD", "carbon monoxide at 9 ppm"): out.append("emergency")
     if "person" in kinds: out.append("person")                              # somebody inside needs help: the other message says do not go in
     if has("LEAVE TODAY", "COOLING LOST", "ROOM IS OVER", "the rooms are over", "NOT ENOUGH POWER TO COOL"): out.append("heat")
     if has("NO HEAT", "freezing and battery low", "HEATING IS OFF", "BATTERY NEARLY EMPTY", "HEAT WILL NOT LAST", "TOO COLD OUTSIDE", "THE ROOM UNIT IS OUT", "NOT WARM ENOUGH", "AND NOTHING HEATS"): out.append("cold")
     if has("leak: ", "DRINKING TANK", "water stopped by the panel"): out.append("leak")
-    if has("salt in the drinking water", "ultraviolet light has failed"): out.append("water")
+    if has("salt in the drinking water", "ultraviolet light has failed", "Untreated water may have passed", "untreated water could pass"): out.append("water")
     go = ((T.LIMITS or {}).get("leave_gust") or {}).get("straps"); gust = lambda v: W.mph(v.get("wind") or 0) + 1      # card 8, with straps, so that nobody is called for every breeze; 1: half a step of the sensor, rounded up
     if go and gust(new) >= go > gust(old) or has("STRONG WIND", "A STRAP IS LOOSE"): out.append("storm")
     if has("outside power needed", "low: plug in", "GIVES LESS THAN", "gives less than"): out.append("battery")
@@ -145,7 +145,7 @@ class Bridge:
         if self.hour is not None and W.MORNING <= hour and (self.hour < W.MORNING or hour < self.hour and not back): self.said.drop(*W.OVER)      # last night's forecast is over
         self.hour = hour; u = self.up()
         seen = [g for k, g in self.gusts.items() if k > u // 60 - 60]
-        for page, x in W.both(self.v, self.said, u, self.limits, seen and (max(seen), len(seen)), blind).items(): out[f"th01/house/{page}"] = json.dumps(x, ensure_ascii=False)
+        for page, x in W.both(self.v, self.said, u, self.limits, seen and (max(seen), len(seen)), blind, hour).items(): out[f"th01/house/{page}"] = json.dumps(x, ensure_ascii=False)
         for k in (*W.TICKS, *W.NUMBERS): out[f"th01/house/said/{k}"] = self.said.show(u, k)
         every = now - self.last_all >= AGAIN_S
         for t, x in out.items():

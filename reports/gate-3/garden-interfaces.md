@@ -235,7 +235,7 @@ The machine stops and waits for a person when alkalinity moves by more than 15% 
 | 2.0 to 0.5 | Twice | Feeds on, no alarm |
 | Between 0.8 and 1.2, every day | Once each time | Feeds on, no alarm |
 
-**Each measurement takes about 27 L of feed water and sends it to the waste tank.** That is more than the feed tank holds (25 L) and more than a day's harvest of water. So:
+**Each measurement takes about 27 L of feed water and sends it into the tub, then by the garden's [own way outdoors](garden-water-out.md)** (2026-12-29)**.** That is more than the feed tank holds (25 L) and more than a day's harvest of water. So:
 
 - **Do not measure daily.** Top up between batches so that the share of drinking water stays near one chosen value. With tap water of 3 meq/L and half of it in the mix, the share may drift between about 39 and 61% with no alarm and no measurement (CALCULATED).
 - Announce a step only for a real change, such as a new place to fill, on a hookup and with an empty waste tank. Measure twice when the water gets much softer. **In this order:** permit open, machine idle, then the new water, then the measurement. If the water changes during a batch, the machine stops at its outlet check. The controls keep `feed_permit` open until it is done.
@@ -300,7 +300,7 @@ Proposal, for the garden calendar to use or change. Ranges SOURCED from [Oklahom
 | **3. Root trays** | Potato, sweet potato | **1.8** | **5.8** | Not in the table; ASSUMED |
 | Not on a loop | Pea shoots, radish microgreens | Plain drinking water | | Harvested within two weeks, in their own trays |
 
-**Scrubbing one loop every two weeks fits this design:** switch it out of use just before its refill, about 21 L go to the waste tank, and two deliveries on two days fill it again. **Nothing in the unit or the machine kills germs.** Washing, cooking and tests stay with the hygiene plan.
+**Scrubbing one loop every two weeks fits this design:** switch it out of use just before its refill, about 21 L leave by the garden's own way outdoors, and two deliveries on two days fill it again. **Nothing in the unit or the machine kills germs.** Washing, cooking and tests stay with the hygiene plan.
 
 The crops behind the plan, per city and month: `garden/spare_weight_mix.csv` (made by `garden/crop_mix.py`).
 
