@@ -226,7 +226,11 @@ The project is being archived (2026-12-29). Floor battery, in this order. **Unti
 4. **Book the weight:** 8 kg more for the boards, 5 kg for jackets and caps at the knees if still missing; 8 kg for the door-side wheel box liner if it is chosen.
 5. **Decide the four rules** above and put them into the requirements and the owner guides.
 6. **Find a way past SAF-10:** 7.5 minutes are asked, about 6 are reckoned. First candidates: covers on the battery's tube ends (`fire_covers_smallest`, 11 kg) and a rear dirty tank that leaves room for a cover.
-7. **Shell:** name the wheel boxes' foam, design the liner's fixing, look again at the floor with a bare rear end.
+7. **Wheel boxes and floor ends, after the shell's last answer** (`reports/gate-3/floor-after-fire.md`, gate3/shell-open-points a2a51d81, SIMULATED, foam limit 0.20 N/mm²):
+   - Ends of the middle strip, lower skin whole in the gap: 110 mm of foam left holds with the house empty (0.13) and is over with people in it (0.27). 70 mm is over both ways (0.26 and 0.57). With that skin gone too, 110 gives 0.21 empty, a hair over. **Plan for at least 110 mm left and nobody inside.**
+   - Fire sheets hang from the frame's rails or cross tubes. **Hanging them from the floor is forbidden:** its lower skin goes first.
+   - The boxes' foam is the 40 mm PVC of DEC-027, so the second, longer figure in the wheel box table is the likelier one; the first stays as the careful one. The floor stands without the boxes' outer skin and foam. Heat into the room through the inner skin stays open.
+   - Still to be summed: a thinner cover inside the box's wall, and the liner's fixing.
 8. **Burn tests PT-45 and PT-49,** with soaked boards, drain gaps and swelling strips; a shake test for clips and pads.
 9. **Before welding the front cross tube:** measure the battery's plug and socket on a real unit; the 135 mm are scaled from a picture. A welder confirms the seams in the 700 steel.
 
