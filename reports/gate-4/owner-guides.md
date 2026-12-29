@@ -266,3 +266,16 @@ From `../gate-3/solar-on-roof-wiring.md` and `wiring-post-and-relays.md` (7aa739
 **Guide 5's table was far too kind and is replaced.** It still held the older count with 27 kWh and more sun: 115 days with outside power in Denver, 150 in Atlanta. Wiring's count with six roof panels and 23.6 kWh gives 182 and 278 without a garden, 258 and 329 with the garden's machines (SIMULATED, `electronics/power/roof_split.csv`, read here line by line, run by wiring). Seattle and Phoenix are 241 and 256, Minneapolis 266. The page now says that half the year or more needs a post, and that a heat wave without one means leaving: in Phoenix three days without a post hold in 44 of 100 starts, 35 with a worn battery.
 
 Read by their author only.
+
+## Cold evenings on a post: the cure (2026-12-29)
+
+**Climate ran the count again and it holds; the cure is three steps** (`../gate-3/cold-evenings.md`, 07cbc7bc on `gate3/cold-evenings`, SIMULATED there, read here). The winter page now has the one that belongs to the people: showers, once hot water is allowed, over by 16:00, hob off by 19:30, no hair dryer or big tool on the sockets from 17:00 to 22:00. Card 4 points to it. **The test at 20:00 and 22:00 keeps its words and its strictness.**
+
+| Nights a year that pass at 20:00 and still at 22:00, good post | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
+| --- | --- | --- | --- | --- | --- |
+| Cold nights | 207 | 152 | 259 | 110 | 136 |
+| As planned | 55 | 4 | 0 | 75 | 2 |
+| Early showers and the post shared 14 and 10 A (wiring's setting, still to be entered) | 200 | 118 | 211 | 110 | 128 |
+| Charged to 100% as well (maker's word still to be read) | 207 | 151 | 259 | 110 | 136 |
+
+**What stays hard:** a weak post, a leaky house or a strong tool every evening still sends people away on many nights, and with the first two steps alone 33 nights in Minneapolis and 48 in Seattle pass at 20:00 and fail at 22:00.
