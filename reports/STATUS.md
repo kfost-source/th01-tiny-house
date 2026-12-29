@@ -9,7 +9,7 @@
 - **Weight without ground panels, axle hangers' 19 kg counted: middle 5,637, 33 under 5,670; likely 5,543; hitch 1,135 kg** (CALCULATED). Front steps on the house as well: 70 over.
 - **Second round, from a target of 30 minutes** ([page](gate-4/quick-to-move-30.md)): out of reach; the lowest found is about 1½ hours each way at a prepared place (drawn middle 1:33 and 1:34). Held there by hitching with its tests, straps and ladders, and power off and on. Bought folding front step, light rear step, tanks and garden at travel level; middle weight 5,625, 45 under; parts about $3,400, ASSUMED. Arriving so has no allowed form until SAF-05, 17, 40, 41, 45, 50 and "no power with straps on" are settled by their owners, an electrician, a fire and a structural engineer. One separate reader, 11 findings in, mends read by the author only.
 - **Unproven:** hinge, jaws and crank of the rear steps are an idea; the packet leans and stands about 330 deep. A stop by day with the rear steps alone waits for a fire engineer (SAF-01). Rules SAF-05 and SAF-50 need new wording for it. All bans stay.
-- **The owner chose the second round's design on 2026-12-29.** The first round's folded rear flight is dropped. **Next:** [who works out what](gate-4/quick-to-move-briefs.md).
+- **The owner chose the second round's design on 2026-12-29, DEC-094.** The first round's folded rear flight is dropped. **Next:** [who works out what](gate-4/quick-to-move-briefs.md).
 - One separate reader, 12 findings worked in, mends read by the author only. **Files:** `sim/quick-move/`. Still to be copied to Kurt's computer.
 ## Solar on the roof only, shared numbers revision 33 (2026-12-29)
 

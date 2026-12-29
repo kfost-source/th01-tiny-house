@@ -1,6 +1,6 @@
 # Quick to move: who works out what
 
-> 2026-12-29. The owner chose the design for about an hour and a half ([quick-to-move-30.md](quick-to-move-30.md)). It carries out SYS-019 (DEC-093). **First draft of the briefs, sizes to be checked by whoever draws them.** Every rule an engineer has to judge stays in force and is marked OPEN. Nobody is contacted for now. mm, house axes of floor plan 5: x from the front wall inside, y from the sun wall, z from the floor; the floor stands about 850 over level ground.
+> 2026-12-29. The owner chose the design for about an hour and a half ([quick-to-move-30.md](quick-to-move-30.md)). It is [DEC-094](../../decisions/DEC-094.md) and carries out SYS-019 (DEC-093). **First draft of the briefs, sizes to be checked by whoever draws them.** Every rule an engineer has to judge stays in force and is marked OPEN. Nobody is contacted for now. mm, house axes of floor plan 5: x from the front wall inside, y from the sun wall, z from the floor; the floor stands about 850 over level ground.
 
 **Common loads.** On the road (SAF-08): 3 g bump, 0.8 g forward, 0.5 g sideways, 0.5 g rearward, one at a time with gravity, and all together at 60%; 1.5 left with one fixing open. In use: 2 kN on the worst place of a tread, 890 N at a handrail in any direction; 1.5 to yield, 2.5 to breaking.
 
