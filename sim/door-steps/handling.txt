@@ -13,13 +13,20 @@ CALCULATED by handling.py from ASSUMED sections. Design stage, trial with a dumm
   pull_out_free: 375.0
   hook_1_over_sill: 938.0
   inner_block_inside: 267.0
-  tie_from: 200.0
-  rollers_until: 440.8
-  middle_inside_then: 207.8
-  outer_block_then: 27.8
+  shoes_down_after: 260.0
+  shoes_on_sill_after: 413.0
+  rollers_until: 500.8
+  middle_inside_then: 267.8
   push: 12.6
   tips_along: 25.9
   tips_across: 24.9
   room_units: 25.0
   room_board: 15.0
   room_heads: 72.5
+  stay_long_bar: 488.0
+  stay_slides_from: 148.0
+  stay_short_bar: 178.8
+  stay_force: 4160.3
+  stay_out_of_wall: 2984.1
+  stay_leaf_to_pipes: 107.4
+  stay_touches_at: 163.6

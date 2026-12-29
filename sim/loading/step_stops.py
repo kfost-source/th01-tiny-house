@@ -5,15 +5,15 @@ One bar across the aisle at each end of the packet: tube 60 x 20 x 3 on edge, tw
 import math
 BARE = 43      # kg, what the flight weighs without posts, rail and foot panels, with its blocks (sim/door-steps/handling.py)
 PACKET = 60                      # kg; without posts, rail and foot panels it is 42 (handling.py), 60 is kept
-CRATES = 66.5                      # kg behind it: two crates 24.5, chairs 6, plate and holders 14, beam 3.5, tub and cans 2, stool 4, landing rail 2.5, the rear flight's posts and tube 9.7
+CRATES = 59                      # kg behind it: two crates 24.5, chairs 6, plate 9, beam 3.5, tub and cans 2, stool 4, the rear flight's posts and tube 9.7. Shell counted 66.5, with plate holders and landing rail, which now ride in the truck
 G = {"forward": .8, "rearward": .5, "sideways": .5}; load = lambda way, kg=PACKET: kg * 9.81 * G[way] * 1.5
 YIELD = {"aluminium": 110, "steel": 235}      # aluminium beside its welds
 FRONT = dict(way="forward", z=84, corner="aluminium", ends=(894, 1511), high=95)      # landing plate's inner edge
 REAR = dict(way="rearward", z=138, corner="steel", ends=(864, 1541), high=165)        # links' ends, z 113 to 163
 CRATE_FRONT = dict(way="forward", z=60, corner="aluminium", ends=(895, 1505), high=95, kg=CRATES, on_rear_feet=True)      # second bar on the packet's rear feet, x 3,925 to 3,945
 CRATE_REAR = dict(way="rearward", z=60, corner="aluminium", ends=(895, 1505), high=95, kg=CRATES)      # x 4,607 to 4,627, behind the rings at 4,575, with two noses of the same tube, 66 long, that reach past the rings to the crates
-UPPER = 34      # kg of it on top of the crates
-HEAP = dict(high=388, long=594, half=274)      # middle of the crates' heap over the floor; its foot; the shorter way from its middle to the foot's side, posts taken 26 off
+UPPER = 26.5      # kg of it on top of the crates
+HEAP = dict(high=355, long=594, half=274)      # middle of the crates' heap over the floor; its foot; the shorter way from its middle to the foot's side, posts taken 26 off
 STRAP = 2200                     # N, working load to buy, on the strap's own label: 25 mm webbing, cam buckle pulled by hand
 TIGHT = 600                      # N, tightened at most; shell allows 700, 600 leaves the loops something
 FEET = (1090, 1420); MIDDLE = 1202.5; FOOT = 120; LEVER = 80; BOLTS = 90      # foot's middle along y, its side, bolts to its far edge, bolts apart
@@ -43,8 +43,8 @@ def heap():
 
 
 def loops():
-    """Two loops from the front rings round the rear end of what lies on the crates, two from the rear rings round its front end, one of each pair lost. N in the other; ends 780 and 920 away from the ring, 560 high."""
-    return dict(rearward=load("rearward", UPPER) * math.hypot(780, 560) / 780, forward=load("forward", UPPER) * math.hypot(920, 560) / 920)
+    """Two loops from the front rings round the rear end of what lies on the crates, two from the rear rings round its front end, one of each pair lost. N in the other; ends 771 and 930 away from the ring, 560 high."""
+    return dict(rearward=load("rearward", UPPER) * math.hypot(771, 560) / 771, forward=load("forward", UPPER) * math.hypot(930, 560) / 930)
 
 
 def ring():
@@ -52,10 +52,15 @@ def ring():
     return 2 * TIGHT + max(straps(BARE) + straps(CRATES), bar(REAR)["pull_one_foot"] + heap()["forward"] / 500 + loops()["rearward"] * 560 / 960)
 
 
-def weight(): return dict(bars=bar(FRONT)["kg"] + bar(REAR)["kg"], crates_bars=bar(CRATE_FRONT)["kg"] + bar(CRATE_REAR)["kg"], bolts=.6, noses=.2, blocks=.7, four_straps=2.4, four_loops=1.6)
+def landing(lift, soft=.024):
+    """One strap of a cross lost: the crates' side has risen by `lift` mm (shell 4d: 26, up to 49) and falls back flat onto its foam mat. Energy, N mm: weight times half the lift, and 1.5 times that again for the other strap, stretched by 3 g, pulling down (upper bound). soft: N/mm2 the mat presses back for each mm, 0.12 at half of its 10 mm, ASSUMED. Returns J, the edge's crush in mm, N on the floor, N/mm2 at the edge."""
+    area = HEAP["long"] * 2 * HEAP["half"]; e = CRATES * 9.81 * lift / 2 * 2.5; crush = (6 * e / soft / area) ** .5; return e / 1000, crush, soft * crush * area / 2, soft * crush
+
+
+def weight(): return dict(bars=bar(FRONT)["kg"] + bar(REAR)["kg"], crates_bars=bar(CRATE_FRONT)["kg"] + bar(CRATE_REAR)["kg"], bolts=.6, noses=.2, blocks=.7, four_straps=2.4, four_loops=1.6, second_belt=.3, mat=.2)
 
 
 if __name__ == "__main__":
     for n, b in (("front", FRONT), ("rear", REAR), ("crates, front", CRATE_FRONT), ("crates, rear", CRATE_REAR)): print(n, {k: round(v, 2) for k, v in bar(b).items()})
     w = weight(); print({k: round(v, 2) for k, v in w.items()}, "sum", round(sum(w.values()), 1), "kg")
-    print("a strap's leg, N, of", STRAP, {"steps": round(straps(BARE)), "crates": round(straps(CRATES))}, {k: round(v) for k, v in heap().items()}, "loops", {k: round(v) for k, v in loops().items()}, "ring", round(ring()))
+    print("a strap's leg, N, of", STRAP, {"steps": round(straps(BARE)), "crates": round(straps(CRATES))}, {k: round(v) for k, v in heap().items()}, "loops", {k: round(v) for k, v in loops().items()}, "ring", round(ring()), "landing", [[round(v, 2) for v in landing(h)] for h in (26, 49)])

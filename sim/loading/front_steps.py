@@ -17,9 +17,13 @@ NEW = {      # [x0, y0, z0], [dx, dy, dz], kg
     "beam with socket, front door, on edge": ([-597, -709, 235], [880, 50, 160], 3.8),
     "landing rail with post, front door, on the arms": ([-557, -189, 436], [90, 1010, 45], 2.5),
     "winch and wheels of the stand, in a bag": ([-442, 351, 0], [120, 171, 300], 6),
+    "ground boards of both flights, four lanes, on the front steps": ([-1025, -599, 423], [400, 1200, 30], 9.8),
+    "four spacer bars of the ground boards, on the front steps": ([-1200, -600, 423], [160, 800, 4], 1.4),
+    "plate holder of the rear door, on edge": ([490, 311, 0], [50, 272, 365], 2.5),
+    "plate holder of the rear door, on box E": ([-472, -669, 400], [272, 365, 50], 2.5),
     "stool, flat, on box D": ([330, -629, 410], [711, 318, 51], 4),
 }
-RACK = {"handrail posts and tube, front flight": 9.7, "stand for the flights, in pieces, without winch and wheels": 12.0}      # kg, on the cab's rack beside ladders and tripod tubes: nothing lies on the steps
+RACK = {"handrail posts and tube, front flight": 9.7, "landing rail with post, rear door": 2.5, "stand for the flights, in pieces, without winch and wheels": 12.0}      # kg, on the cab's rack beside ladders and tripod tubes: nothing lies on the steps
 RACK_LIMIT = 75      # kg, 165 lb, sim/loading/plan.yaml
 PADS = "four pads, on edge"      # stays in its old place beside the curb, open to the sky: needed first on arrival
 
@@ -44,5 +48,14 @@ def way_in():
     return hit
 
 
+def axle():
+    """What the load adds to the empty rear axle, lb: each thing in its place; everything counted in full on it (the buying rule, 4,100)."""
+    keep, T = dict(L.P["truck_items"]), L.P["truck_items"]
+    try:
+        for k in GONE: del T[k]
+        T.update({k: dict(at=p, size=d, kg=m) for k, (p, d, m) in NEW.items()} | {k: dict(kg=m, place="roof") for k, m in RACK.items()}); x = L.axle(); return round(x["placed"]), round(x["full"]), sum(v["kg"] for v in T.values())
+    finally: T.clear(); T.update(keep)
+
+
 if __name__ == "__main__":
-    r = study(); print("faults:", r["faults"] or "none", "| in the flight's way in:", way_in() or "none"); [print(f"  {k}: {v} mm to spare under the neck") for k, v in r["spare_mm"].items()]; print(f"cab's rack {r['rack_kg']:.1f} of {RACK_LIMIT} kg")
+    r = study(); print("faults:", r["faults"] or "none", "| in the flight's way in:", way_in() or "none"); [print(f"  {k}: {v} mm to spare under the neck") for k, v in r["spare_mm"].items()]; print(f"cab's rack {r['rack_kg']:.1f} of {RACK_LIMIT} kg; rear axle, lb, by place and all of it: {axle()}")

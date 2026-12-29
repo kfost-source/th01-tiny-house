@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Taking a flight off with the stand: it holds the flight on both sides of its middle, hands lift little, it passes what stands around, the page's figures (DEC-089)."""
+"""Taking a flight off with the stand: it holds the flight on both sides of its middle, hands lift little, it passes what stands around, the page's figures (DEC-092)."""
 import sys
 from pathlib import Path
 import pytest
@@ -14,8 +14,8 @@ def test_the_middle_lies_between_the_hooks():
 
 
 def test_no_hand_carries_through_the_door():
-    q = H.study(); assert q["inner_block_inside"] > 150 and q["tie_from"] + 100 < q["rollers_until"]      # inner blocks indoors; room to tie the outer ones on
-    assert q["middle_inside_then"] > 100 and q["outer_block_then"] > 0      # when the links leave the rollers both pairs of blocks stand on the sill or behind it, the middle between them
+    q = H.study(); assert q["inner_block_inside"] > 150 and q["shoes_down_after"] < q["shoes_on_sill_after"] < q["rollers_until"] - 50      # inner blocks indoors; outer ones down before the sill and standing on it before the last rollers let go
+    assert q["middle_inside_then"] > 100 and H.STAND["rollers"] >= 50      # two pairs of rollers, the middle between them
     assert H.SILL["inner"] < 0 < H.SILL["outer"] and min(H.tip()) > 20
 
 
@@ -27,6 +27,10 @@ def test_way_into_the_truck():
     assert not F.way_in(); n = F.FIRST; F.FIRST = (*n, "closed box E, on prop and cord")
     try: assert F.way_in()
     finally: F.FIRST = n
+
+
+def test_door_stay_clears_the_gas_pipes():
+    q = H.stay(); assert q["leaf_to_pipes"] > 100 and H.STAY["wide"] < q["touches_at"] and H.STAY["wall"] < H.STAY["pipe"][0][0] - 20
 
 
 def test_kept_results(): assert (ROOT / "sim/door-steps/handling.txt").read_text(encoding="utf-8") == H.report()

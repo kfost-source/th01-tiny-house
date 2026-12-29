@@ -1,11 +1,12 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Taking a flight off and hanging it with a stand on wheels (SAF-40, DEC-089). Hand sums on the folded packet, CALCULATED from the ASSUMED sections of steps.yaml. mm, kg; u outward from the holder's outer face, z over the road, as there.
+"""Taking a flight off and hanging it with a stand on wheels (SAF-40, DEC-092). Hand sums on the folded packet, CALCULATED from the ASSUMED sections of steps.yaml. mm, kg; u outward from the holder's outer face, z over the road, as there.
 The stand's carriage takes the flight by the flat heads of its pivots: hook 1 under tread 2's rear pivots, hook 2 under tread 1's front pivots once the flight is folded. The middle of its weight lies between the two, so it can neither tip nor slide on the stand. For the way through the door it comes down onto rollers at the carriage; its middle is over the sill before the links leave them, so no hand carries.
   python sim/door-steps/handling.py"""
-from math import cos, sin
+from math import atan, cos, degrees, hypot, radians, sin, tan
 import steps as S
-STAND = dict(clear=830, tube=40, high=1250, foot=450, kg=18.0, bar_u=30)      # clear width between the uprights, their height, wheels' contact to each side along u, weight; nearest the uprights come to the house, outside the guard bar, whose outer face is at u -9
-SILL = dict(u=-203, z=845, block=58, inner=-500, outer=180, over=10)      # wall's outer face; blocks under the lower links, places from the packet's middle; the outer pair is tied on once its place has passed the rollers; air over the sill
+STAND = dict(clear=830, tube=40, high=1250, foot=450, kg=18.0, bar_u=30, rollers=60)      # clear width between the uprights, their height, wheels' contact to each side along u, weight, rollers to each side of the uprights' line; nearest the uprights come to the house, outside the guard bar, whose outer face is at u -9
+SILL = dict(u=-203, z=845, block=58, inner=-500, outer=180, over=10)      # wall's outer face; blocks under the lower links, places from the packet's middle; the outer pair hangs on hinges, swung up, and springs down once past the rollers; air over the sill
+STAY = dict(wall=340, leaf=350, wide=150, load=890, factor=1.5, pipe=((380, 590), 112))      # glass door: eyes' distances from the hinge line on wall and leaf; second position, degrees; push at the leaf's outer edge, N; battery gas pipes on the wall, from and to off the hinge line, how far they stand out
 SLOPE = .05                                        # greatest slope of the ground, chosen
 
 
@@ -30,7 +31,7 @@ def study():
     folding = sum(k * (x - mid) for k, x in rows[1:]) / (S.ALONG[2] * cos(S.FOLD))      # winch's pull at hook 1 to fold, plate still on the holders
     lift = SILL["z"] + SILL["block"] + SILL["over"] + S.LK["high"] / 2; b = STAND["bar_u"]; past = S.A0 + (S.ALL + 48) * cos(S.FOLD) - u      # pivots' height over the sill; lower links' outer end from the middle
     return dict(bare=m, middle=u, hook_1_u=h1[0], hook_1_z=h1[1], hook_2_u=h2[0], hook_2_z=h2[1], hook_1_z_at_start=down[1], stand_follows=h1[0] - down[0], winch_folding=folding, winch_all=m + 3, pull_out_free=S.D["holder"]["arm_u"][1] - S.D["plate"]["u"][0], hook_1_over_sill=lift,
-                inner_block_inside=SILL["u"] - (b + SILL["inner"]), tie_from=SILL["outer"] + 20, rollers_until=past, middle_inside_then=SILL["u"] - (b - past), outer_block_then=SILL["u"] - (b - past + SILL["outer"]), push=m * .3)
+                inner_block_inside=SILL["u"] - (b + SILL["inner"]), shoes_down_after=SILL["outer"] + STAND["rollers"] + 20, shoes_on_sill_after=b + SILL["outer"] - SILL["u"], rollers_until=past + STAND["rollers"], middle_inside_then=SILL["u"] - (b - past - STAND["rollers"]), push=m * .3)
 
 
 def tip():
@@ -43,9 +44,15 @@ def clear():
     v = STAND["clear"] / 2; return dict(units=1560 - 1080 - v - STAND["tube"], board=v - S.D["foot"]["board"][1] / 2, heads=v - S.LK["v"] - S.LK["wide"] / 2 - S.D["pivot"]["head"])
 
 
+def stay():
+    """The glass door's two bars between one eye on the wall and one on the leaf: lengths, how far the first slides on the leaf between shut and 90 degrees, force at 90 degrees with the factor, its pull out of the wall, N; air between the leaf's outer face and the gas pipes at the second position."""
+    s = STAY; w, l = s["wall"], s["leaf"]; a = radians(180 - s["wide"]); long = hypot(w, l); force = s["load"] * S.D["doors"]["rear"]["leaf"] / (w * l / long) * s["factor"]
+    return dict(long_bar=long, slides_from=long - w, short_bar=hypot(l * cos(a) - w, l * sin(a)), force=force, out_of_wall=force * l / long, leaf_to_pipes=s["pipe"][0][0] * tan(a) - s["pipe"][1], touches_at=180 - degrees(atan(s["pipe"][1] / s["pipe"][0][0])))
+
+
 def report():
     a, c = tip(); out = ["CALCULATED by handling.py from ASSUMED sections. Design stage, trial with a dummy planned.", ""]
-    return "\n".join(out + [f"  {k}: {v:.1f}" for k, v in (study() | {"tips_along": a, "tips_across": c} | {"room_" + k: v for k, v in clear().items()}).items()]) + "\n"
+    return "\n".join(out + [f"  {k}: {v:.1f}" for k, v in (study() | {"tips_along": a, "tips_across": c} | {"room_" + k: v for k, v in clear().items()} | {"stay_" + k: v for k, v in stay().items()}).items()]) + "\n"
 
 
 if __name__ == "__main__":
