@@ -4,30 +4,32 @@
 
 **Target:** two people, 30 minutes from deciding to rolling, and 30 from stopping to ready for the night.
 
-**Result: 30 minutes is out of reach, and so far 1½ hours are too. Leaving takes about 2:01 with everything done on the day, 1:47 with half an hour of work the evening before, and 1:53 on the day once a shake trial lets the plant food ride along. Arriving takes about 1:48,** alarm tests included. All are drawn middles. Leaving was 1:39 until the garden's answer: 25 L all year would starve the plants, and four of its steps were missing here. Both ways need several rules reworded; arriving for a night has no allowed form by today's rules, and see the box below.
+**Result: 30 minutes is out of reach, and so far 1½ hours are too. Leaving takes about 2:00 with everything done on the day, 1:45 with 27 minutes of work the evening before, and 1:50 on the day once a shake trial lets the plant food ride along. Arriving takes about 1:50,** alarm tests included. All are drawn middles. Leaving was 1:39 until the garden's answer: 25 L all year would starve the plants, and four of its steps were missing here. Both ways need several rules reworded; arriving for a night has no allowed form by today's rules, and see the box below.
 
-> **A house with filled plant loops stays where it is for now** (SAF-46). Plant water is forbidden in every drain of the house, because in old dirty water it sets free a deadly gas. It gets [a line of its own outdoors](https://github.com/kfost-source/th01-tiny-house/blob/gate3/plumbing-draft13/reports/gate-3/garden-water-out.md), settled on paper by plumbing. **Until that line is built and tried, none of the leaving times below can be driven.** They hold its minutes: hose on 2, pumping 15 by itself, hose off 1, and 1 for changing hoses (ASSUMED here).
+> **A house with filled plant loops stays where it is for now** (SAF-46). Plant water is forbidden in every drain of the house, because in old dirty water it sets free a deadly gas. It gets [a line of its own outdoors](https://github.com/kfost-source/th01-tiny-house/blob/gate3/plumbing-draft13/reports/gate-3/garden-water-out.md), settled on paper by plumbing. **Until that line is built and tried, none of the leaving times below can be driven.** They hold its minutes: hose on 2 when arriving, pumping 15 by itself, hose off 1 once the house is dead.
+>
+> **Whoever stands outside keeps their hands off a plugged-in house, for this hose too** (wiring, on paper; an electrician decides). A fault in the place's wiring can put 120 V on the whole frame with no breaker tripping, and the water itself counts as a wire. So the hose goes on once at arrival, before the cord goes into the post, and comes off after the cord is out. All between is worked from inside. **This asks for two sewer openings at the place,** one for the garden's hose and one for the dirty tanks', or a fork that plumbing accepts. OPEN: the hose out in frost, and whether the water breaks into drops before it meets the sewer; a trial decides.
 
 | Two people, minutes drawn from quick to slow | Middle | 8 of 10 draws | Every step quick / likely / slow |
 | --- | --- | --- | --- |
-| **Leaving, everything on the day, plant food into bottles as the garden's rule asks** | **2:01** | 1:52 to 2:11 | 1:08 / 1:46 / 3:06 |
-| **First row, plant food, acid, can and rinse bag done the evening before** | **1:47** | 1:40 to 1:57 | 1:04 / 1:35 / 2:42 |
-| First row, plant food rides in the machine after a passed shake trial | 1:53 | 1:44 to 2:01 | 1:06 / 1:40 / 2:50 |
-| Second row, and the garden pumped down that evening too, lamps off (on paper, mild days only) | 1:33 | 1:25 to 1:41 | 0:52 / 1:21 / 2:22 |
-| Second row, at a place with a second sewer opening (idea, plumbing) | 1:38 | 1:30 to 1:47 | 0:59 / 1:26 / 2:28 |
-| First row, a delivery of plant food just begun | 2:29 | 2:19 to 2:40 | 1:28 / 2:16 / 3:41 |
-| First row, from a stop by day, no straps or ladders to undo | 1:51 | 1:42 to 2:00 | 1:02 / 1:37 / 2:50 |
-| **Arriving for the night, target design, rules reworded** | **1:48** | 1:38 to 1:59 | 1:04 / 1:36 / 2:50 |
-| Arriving, window ladders stand on fixed foot plates of the place | 1:36 | 1:27 to 1:44 | 1:04 / 1:25 / 2:29 |
-| Arriving on the house's own power, no post | 1:45 | 1:35 to 1:55 | 1:04 / 1:32 / 2:45 |
-| Arriving on a calm night without straps, one more rule reworded | 1:30 | 1:21 to 1:39 | 1:04 / 1:18 / 2:21 |
-| Arriving, but every eye pulled and every alarm listened to as today | 6:35 | 6:25 to 6:46 | 5:45 / 6:22 / 7:39 |
+| **Leaving, everything on the day, plant food into bottles as the garden's rule asks** | **2:00** | 1:51 to 2:10 | 1:08 / 1:46 / 3:05 |
+| **First row, plant food, acid, can and rinse bag done the evening before** | **1:45** | 1:37 to 1:54 | 1:02 / 1:34 / 2:39 |
+| First row, plant food rides in the machine after a passed shake trial | 1:50 | 1:42 to 1:59 | 1:04 / 1:39 / 2:47 |
+| Second row, and the garden pumped down that evening too, lamps off (on paper, mild days only) | 1:31 | 1:23 to 1:39 | 0:51 / 1:20 / 2:20 |
+| Second row, dirty tanks and plant water at the same time (plumbing has the word) | 1:36 | 1:28 to 1:44 | 0:57 / 1:25 / 2:24 |
+| First row, a delivery of plant food just begun | 2:28 | 2:19 to 2:39 | 1:28 / 2:16 / 3:40 |
+| First row, from a stop by day, no straps or ladders to undo | 1:50 | 1:41 to 1:59 | 1:03 / 1:37 / 2:49 |
+| **Arriving for the night, target design, rules reworded** | **1:50** | 1:40 to 2:01 | 1:04 / 1:38 / 2:54 |
+| Arriving, window ladders stand on fixed foot plates of the place | 1:37 | 1:29 to 1:46 | 1:04 / 1:26 / 2:33 |
+| Arriving on the house's own power, no post | 1:46 | 1:36 to 1:57 | 1:04 / 1:34 / 2:49 |
+| Arriving on a calm night without straps, one more rule reworded | 1:32 | 1:23 to 1:41 | 1:04 / 1:20 / 2:25 |
+| Arriving, but every eye pulled and every alarm listened to as today | 6:37 | 6:27 to 6:48 | 5:45 / 6:24 / 7:43 |
 
-**Compared like with like, every step at its likely time and without the public scale:** leaving takes 5:06 today plus 2:08 the evening before (2:47 while the ground panels were aboard), 3:02 plus 1:28 in the first round, **1:46 and nothing here.** Arriving takes 4:45 plus 3:48 of alarm tests today, 1:36 here by reworded rules; with every eye still pulled 2:42, with today's alarm tests as well 6:22. Steps slip more often than they gain, so the drawn middle lies higher. It is the figure to plan with.
+**Compared like with like, every step at its likely time and without the public scale:** leaving takes 5:06 today plus 2:08 the evening before (2:47 while the ground panels were aboard), 3:02 plus 1:28 in the first round, **1:46 and nothing here.** Arriving takes 4:45 plus 3:48 of alarm tests today, 1:38 here by reworded rules; with every eye still pulled 2:44, with today's alarm tests as well 6:24. Steps slip more often than they gain, so the drawn middle lies higher. It is the figure to plan with.
 
 **One rule could add about 20 minutes to leaving.** READY wants 30 minutes of measured wind after every stop with the truck in Park (SAF-50). Whether the short brake test starts them anew, and whether the meter counts while the power is off, is OPEN: controls. No table here holds those minutes.
 
-**It counts only at a prepared place:** water and sewer at the house, level marked ground, six fixed eyes, straps, prop and window ladders that live there, mild weather, dry daylight, a truck standing there with its boxes always packed, a load unchanged since it was last weighed. On new ground six anchors add hours.
+**It counts only at a prepared place:** water and two sewer openings at the house, level marked ground, six fixed eyes, straps, prop and window ladders that live there, mild weather, dry daylight, a truck standing there with its boxes always packed, a load unchanged since it was last weighed. On new ground six anchors add hours.
 
 ## The way back toward 1½ hours
 
@@ -35,25 +37,25 @@
 | --- | --- | --- |
 | Pumping the garden down beside packing | already in | the button and the line outdoors |
 | A fixed order of steps, packing cut into two halves that fill gaps | already in | a card with the order |
-| **The evening before:** plant food, acid and can, rinse bag | **14** | about 31 minutes of one person, 4 of them for the hose on and off, and a second person in the house while the acid goes out. The plants keep their full tanks; lamps and feeding stop until there is acid again |
-| Shake trial for the plant food | 8 on the day; none with the evening, which then takes about 16 minutes in place of 31 | 2 L of coloured water in each tank, shaken and tilted |
+| **The evening before:** plant food, acid and can, rinse bag | **15** | about 27 minutes of one person, and a second person in the house while the acid goes out. The plants keep their full tanks; lamps and feeding stop until there is acid again |
+| Shake trial for the plant food | 10 on the day; none with the evening, which then takes about 12 minutes in place of 27 | 2 L of coloured water in each tank, shaken and tilted |
 | Garden pumped down that evening as well | 14 more | garden's hand sum, read by nobody else: only at a forecast of 25 °C or less, drive on the same day, lamps off until fed again; about 29 hours stay in hand, 13 on a hot bright day. **Out until controls has built and tried** a flow alarm for each loop, heard at the bed and in the cab, and a "road" setting with its own low marks |
-| Plant water and dirty tanks at the same time | 9 with the evening, 1 on the day | **No as drawn:** both need the one sewer opening, and plumbing's order is garden first with the dirty tanks shut. Inside the house nothing joins them. A second opening at a prepared place would allow it: plumbing has the word |
-| No acid aboard, garden rests or grows shoots only | 14 | no food from the big plants |
+| Plant water and dirty tanks at the same time | 9 with the evening, none on the day | plumbing's word. Its order today is garden first, dirty tanks shut meanwhile, and the times above keep it. Inside the house nothing joins the two; with an opening for each hose the reason of one shared opening falls away |
+| No acid aboard, garden rests or grows shoots only | 15 | no food from the big plants |
 
-**What holds the morning after such an evening is the water:** hose on, 15 minutes of pumping, hoses changed, dirty tanks. Everything else fits beside it.
+**What holds the morning after such an evening is the water:** 15 minutes of pumping, then the dirty tanks. Everything else fits beside it.
 
 **Leaving at short notice hangs on the acid bottle, whatever the minutes.** It never rides along. Today's rule: a trip to a collection point first. Only if none is open in time may the place keep it, by a written yes. In practice that means a locked, vented box with its own tub at 3 °C or more at every place, one signature and a date, and a drive back to fetch it: the whole way there and back. No such place is found, nobody was asked, the box is without a price, and a chemical safety specialist judges it first. **Without that yes the move waits for the trip.**
 
 ## What holds it there
 
-1. **Hitching with its tests, 25 minutes of leaving; unhitching, 10 of arriving.** The house hangs on one ball. A motorhome has no such step, a trailer does.
+1. **Hitching with its tests, 25 minutes of leaving; unhitching, 11 of arriving.** The house hangs on one ball. A motorhome has no such step, a trailer does.
 2. **The night's own gear: straps and ladders, 10 minutes of leaving and about 30 of arriving.** They hold the house in wind and are the way out in a fire. The ladders are measured and climbed anew after every move.
 3. **The power: off and measured before anybody touches the house, then started again with everybody clear, about 13 minutes of arriving and 11 of leaving with a post, 10 and 9 without.**
 
-4. **The water and the acid:** plant food 8 and acid 6 minutes on the day; without them the pumping holds.
+4. **The water and the acid:** plant food 9 and acid 9 minutes on the day; without them the pumping holds.
 
-Even with nothing to undo from the night, leaving stays at 1:51.
+Even with nothing to undo from the night, leaving stays at 1:50.
 
 **How ordinary owners do it.** In one [owners' forum thread](https://community.goodsam.com/discussions/traveltrailerforum-board/how-long-is-your-tear-downsetup-time/2323188/replies/2323266) most name 20 to 45 minutes each way, a fifth-wheel owner about 30, and about 10 for an emergency (SOURCED, own reports, untimed). They have steps that fold into the doorway, few loose things and full hookups. They sleep without ground anchors, start with the battery on and do without a lift test, a measured frame or 19 alarms. Part of the difference is design, and that part is taken over below. The rest is protection this project chose because the house is light for its side, has a large battery under the floor and a live-frame risk.
 
@@ -67,7 +69,7 @@ Now and target: likely minutes of hands, leaving / arriving. Weight: change in t
 | **Rear entry:** the same, narrower | | | +43.0; old flight, stops, sleeves and plates -87.1 | 2,200 | **OPEN** SAF-40: 399 wide between the plates, no landing, rises 196 to 216, so a hurt person goes out by the front whenever it is free: fire engineer and trials |
 | **Loose things:** crates' things, table and stools ride in the truck; the 120 kg stay packed there or stay at home | 75 evening, 55 morning / 29 | 12, and 3:30 for the table / 0 | crates' things and chairs -30.5, table and stools -9.8 | 0 | None. The price is living without them, or fetching them |
 | **Drinking and waste tanks** at travel level: city water feeds the taps, motor valves empty the waste tanks every night | 51 / 9 | strips read, 2 / 0 | +7 with sensors | 1,200 | None for the levels (SAF-05, 48): the morning's water still has to go, with rinse and tilt read, about 6 minutes. The valves' fault, water to the sewer unseen: water. The store for days without water is smaller: owner, SYS-003 |
-| **Garden:** tanks keep 49 to 109 L, one button pumps them to 25 L; lids on for good, vines tied every week ([garden](https://github.com/kfost-source/th01-tiny-house/blob/gate4/garden-water-outdoors/reports/gate-4/quick-move-garden.md)) | 26 + 20 evening / 8 | measure, hose and button 6, 11 to 20 alone; hoses changed 2; plants, plugs, feed tank 10; rinse bag 1, 3 to 8 alone / next day | +3.35, and 1.7 in the truck | not known | **Forbidden for now** (SAF-46): plant water in any drain of the house. [Its own line](https://github.com/kfost-source/th01-tiny-house/blob/gate3/plumbing-draft13/reports/gate-3/garden-water-out.md) waits for shell, wiring and trials with clean water and in frost. **OPEN: the hose is put on from outside while the house is live, and the handbook ([arriving](../../handbook/routines/1-arriving.md)) says nobody outside touches it then. The dosing machine's can asks for the same every day: electrical** |
+| **Garden:** tanks keep 49 to 109 L, one button pumps them to 25 L; lids on for good, vines tied every week ([garden](https://github.com/kfost-source/th01-tiny-house/blob/gate4/garden-water-outdoors/reports/gate-4/quick-move-garden.md)) | 26 + 20 evening / 8 | measure and button 4, 11 to 20 alone; hose off 1; plants, plugs, feed tank 10; rinse bag 1, 3 to 8 alone / hose on 2, the rest next day | +3.35, and 1.7 in the truck | not known | **Forbidden for now** (SAF-46): plant water in any drain of the house. [Its own line](https://github.com/kfost-source/th01-tiny-house/blob/gate3/plumbing-draft13/reports/gate-3/garden-water-out.md) waits for shell, wiring and trials with clean water and in frost. **Hose on before the cord goes into the post, off after it is out** (wiring). The dosing machine's can is pumped into the same line from inside |
 | **Dosing machine:** legs on all year, tub empties itself after each delivery | 35 evening | acid out and can 11, plant food into bottles 15 | 0 | 0 | SAF-15 stays: acid leaves the house on every move, and the bottle stays behind only as said above. Plant food may ride along after a shake trial |
 | **Trailer:** cordless driver for legs and jacks, camera, a rod for each chain and the cable, soft links ([its page](https://github.com/kfost-source/th01-tiny-house/blob/gate4/quick-move-trailer/reports/gate-4/quick-move-trailer.md)) | hitching 35 / unhitching 6 | 23 / 11, this page's own ASSUMED minutes: the older 6 looks too short for the handbook's list | +8.8 | 1,100 | None. All tests stay. **Whether the rods are quick needs a mock-up** |
 | Neck prop stays at the place, rear jacks by driver | 6 / 7 | 4 / 7 | 0 | 0 | None; SAF-16 keeps the prop, 4 to 5 minutes of the 7. A loose catcher of about 1 minute is trailer's idea to study first, for a structural engineer. A hinged prop was dropped: SAF-05 allows 100 kg over the truck, and the bed uses it up |
@@ -130,7 +132,7 @@ Only living differently: no night in the house at the stop, tanks and night gear
 
 1. **The owner chose this design on 2026-12-29** ("Yes, design for about 1½ hours", picked from three). Who works out what: [quick-to-move-briefs.md](quick-to-move-briefs.md).
 2. First the two entries, because they save most and have the most open rules: the mock-up, the wet test on glass fibre, a fire engineer on both ways out, then CAD.
-3. Electrical on putting the garden's hose on at a live house, plumbing on a second sewer opening, water on the nightly valves, controls on straps and the 30 minutes of wind.
+3. Plumbing on two sewer openings or a fork, a hose that stays on in frost, and the drop at its end, water on the nightly valves, controls on straps and the 30 minutes of wind.
 4. **The steps count only after a wooden mock-up, load tests, the wet test and trials with people.** Until then today's rules and bans stay. A timed trial with a mock-up of doorway, ladders and straps: it replaces our guesses for the longest steps.
 
 ## Separate reader
@@ -139,4 +141,4 @@ One reader: **accept after mends,** 11 findings, all worked in. The worst: the b
 
 **A second reader held the closed table against the pages of interior, trailer and wiring: accept after mends,** 8 findings, all worked in. The worst: the weight margin hung on belongings and the page said so too quietly; people went in before the air was measured; gas pipes could be folded with somebody inside; what gets worse at the front door was left out. Arriving went from 1:47 to 1:48.
 
-**A third reader checked the garden's steps and the order:** 6 findings, all worked in; the clock itself matched the reader's own. The worst: the table went to the truck while the acid was carried out, so nobody stayed in the house; a branch past the dirty tank was credited with 10 minutes it does not save; straps came off with somebody still inside. Leaving went from 2:02 to 2:04. Garden's line outdoors came later: the rinse bag and the dirty tanks no longer wait for the loops. Plumbing's minutes came last: one sewer opening, so garden first, can, then dirty tanks. **Those mends and changes are read by their author only.** **The mends of both readers are read by their author only.**
+**A third reader checked the garden's steps and the order:** 6 findings, all worked in; the clock itself matched the reader's own. The worst: the table went to the truck while the acid was carried out, so nobody stayed in the house; a branch past the dirty tank was credited with 10 minutes it does not save; straps came off with somebody still inside. Leaving went from 2:02 to 2:04. Garden's line outdoors came later: the rinse bag and the dirty tanks no longer wait for the loops. Plumbing's minutes and wiring's word on the hose came last: on at arrival, off at a dead house, two openings; garden first, can, then dirty tanks. **Those mends and changes are read by their author only.** **The mends of both readers are read by their author only.**

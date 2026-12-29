@@ -30,7 +30,7 @@ arrive:
   - {id: gas, min: [4, 8, 14], needs: [jacks], text: "Both battery gas pipes raised, locked, blow test"}
   - {id: ladders, min: [12, 20, 35], needs: [inside], people: 2, text: "Window ladders of the place hooked on, measured, level, feet set, latches pulled, bounced on by two, climbed once by everybody, new tags"}
   - {id: steps, min: [2, 3, 6], needs: [straps], text: "House dead: front door open, front flight tipped out from outside with the lever, rail on, stepped on; red bar off"}
-  - {id: hoses, min: [3, 5, 9], needs: [jacks], text: "Sewer and water hose on, the post's tap opened, all outside work done, shore lead laid ready"}
+  - {id: hoses, min: [4, 7, 13], needs: [jacks], text: "Sewer, water and the garden's hose on BEFORE the cord goes into the post, they stay on (wiring, 2026-12-29; 2 for the garden's), the post's tap opened, all outside work done, shore lead laid ready"}
   - {id: inside, min: [1, 2, 4], needs: [away, steps, gas, hoses], text: "Carbon monoxide under 9 ppm at the door, first person in, ways out opened once"}
   - {id: rear, min: [1, 2, 4], needs: [inside], text: "House dead: rear flight tipped out from inside, rail on, stepped on; red bar off"}
   - {id: power, min: [12, 17, 26], needs: [inside, rear, ladders], together: true, text: "OPEN, forbidden today with straps on: red switch reset, one inside, one 3 m clear; post tested, cord into the house, then into the post, read; both halves, sun on, each read, 'clear'"}
@@ -39,15 +39,14 @@ arrive:
   - {id: hubs, min: [1, 1, 2], needs: [cool], text: "Panel's record of the hubs for the drive and the first hour read, without a gap; a hand near the hub is forbidden once the house is live"}
 garden:             # garden's steps (gate4/garden-water-outdoors a35980c1, reports/gate-4/quick-move-garden.md) with plumbing's line of its own outdoors (gate3/plumbing-draft13 3223b6e9, reports/gate-3/garden-water-out.md): 25 L all year is out, one button pumps the loops there, past both dirty tanks (SAF-46). Kept beside the list above, because garden/quick_move.py --times starts from that list
   change:
-    acid: {min: [4, 6, 12], run: [2, 4, 8], needs: [line on], text: "After the hose is on, so that the second person stays in the house meanwhile. Goggles on, bottle closed, carried out in its lidded tub; the machine drains itself. The bottle stays behind only by the place's written yes and only if no collection point is open in time"}
-    tanks: {min: [1, 1, 2], run: [11, 15, 20], needs: [measure, line on]}
-    waste: {run: [4, 7, 12], needs: [acid, bag, line off]}          # plumbing: one sewer opening, one hose at a time, garden first, dirty tanks shut meanwhile and last
+    acid: {min: [4, 6, 12], run: [2, 4, 8], text: "The second person stays in the house meanwhile. Goggles on, bottle closed, carried out in its lidded tub; the machine drains itself. The bottle stays behind only by the place's written yes and only if no collection point is open in time"}
+    tanks: {min: [1, 1, 2], run: [11, 15, 20], needs: [measure]}
+    waste: {run: [4, 7, 12], needs: [acid, bag, tanks, can]}          # garden first, dirty tanks last (plumbing), each hose in an opening of its own
+    hoses: {min: [4, 6, 11], text: "House dead: lead, water hose, sewer hose and the garden's hose off, run out, hung up at one corner, lids shut"}
     out: {needs: [rooms, waste, plants]}
   add:
-    - {id: line on, min: [1, 2, 4], needs: [look], text: "Garden's hose onto the sun wall, its funnel into the sewer opening, far end looked at. OPEN: somebody outside touches a live house, right after the frame is read in look: electrical"}
     - {id: measure, min: [2, 3, 7], needs: [look], text: "Strength and pH of three loops"}
-    - {id: can, min: [2, 5, 8], needs: [acid, tanks, line on], text: "Can stirred with soda, strip at pH 7 or more, hand pump into the port, 1 L of clean water after it. The loop pumps are off by then"}
-    - {id: line off, min: [2, 2, 5], needs: [tanks, can], text: "Garden's hose off, run out, lid shut, 1 (plumbing); dirty tanks' hose into the same opening, 1 (ASSUMED here)"}
+    - {id: can, min: [2, 5, 8], needs: [acid, tanks], text: "Can stirred with soda, strip at pH 7 or more, hand pump into the port inside, 1 L of clean water after it. The loop pumps are off by then"}
     - {id: plants, min: [6, 10, 17], needs: [look], text: "Look and clips, ripe fruit off, trays tipped, lids, three plugs, 25 L feed tank run out"}
     - {id: bag, min: [1, 1, 2], run: [3, 5, 8], needs: [acid], text: "Eye rinse bag runs out into the shower, after the acid has left"}
   bottles: {id: stock, min: [10, 15, 25], needs: [look], text: "Plant food into closed, labelled bottles, before the acid: today's rule; a shake trial could end it"}

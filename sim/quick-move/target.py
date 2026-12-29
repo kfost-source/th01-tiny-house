@@ -45,7 +45,7 @@ def going(change=None, drop=(), bottles=True, table=True, batch=False, whole=Fal
     r = s["rooms"]; half = dict(r, min=[x / 2 for x in r["min"]]); half.pop("both"); s["rooms two"] = copy.deepcopy(half); s["rooms"] = half
     if whole: s["rooms"] = dict(r, min=[x / 2 for x in r["min"]], people=2); s["rooms two"].update(min=[0, 0, 0])
     s["out"]["needs"] = [n for n in s["out"]["needs"] if n != "rooms"] + ["rooms", "rooms two", "tanks"] + (["table"] if table else [])
-    if bottles: s["acid"]["needs"] = ["stock", "line on"]
+    if bottles: s["acid"]["needs"] = ["stock"]
     if batch: s["batch"] = dict(min=[0, 0, 0], run=[20, 30, 35], needs=["look"]); s["stock" if bottles else "acid"]["needs"] = ["batch"]; s["measure"]["needs"] = ["batch"]
     for i in drop: s[i]["min"] = s[i]["run"] = [0, 0, 0]
     return s
@@ -88,17 +88,17 @@ def go(name, s):
 
 before = ("stock", "acid", "can", "bag")
 side, side4 = going(), going(drop=before)
-for s in (side, side4): s["waste"]["needs"] = ["acid", "bag"]; s["out"]["needs"].append("line off")
+for s in (side, side4): s["waste"]["needs"] = ["acid", "bag"]; s["out"]["needs"] += ["tanks", "can"]
 line("as counted before, garden always at 25 L: OUT", steps("leave", fast | T["level"], level))
 o.append("  With the garden's steps and the table, in the best fixed order found:")
 od, mid = go("1 BY THE GARDEN'S RULES, nothing the evening before", going())
 go("2 as 1, shake trial passed: plant food rides in the machine", going(bottles=False)); go("3 as 2, own power, no post to unplug", going(T["faster"]["own power, leaving"], bottles=False))
 go("4 as 1, plant food, acid, can and rinse bag the evening before", going(drop=before)); go("5 as 4, garden pumped down that evening too, lamps off", going(drop=before + ("measure", "tanks")))
 go("6 as 1, a delivery of plant food just begun", going(batch=True)); go("7 as 1, from a stop by day, no straps or ladders", going(drop=night)); go("8 as 2, own power, powered legs too", going(T["faster"]["own power, leaving"] | pick("leave"), bottles=False))
-go("9 as 1, dirty tanks beside the garden's water: only with a second sewer opening, idea", side); go("10 as 4, the same", side4); go("11 as 1, packing in one piece by both", going(whole=True))
+go("9 as 1, dirty tanks beside the garden's water: plumbing has the word", side); go("10 as 4, the same", side4); go("11 as 1, packing in one piece by both", going(whole=True))
 o.append("  order of 1: " + ", ".join(od))
 s = going(); d = draw(s, 4000, np.random.default_rng(11)); o.append("  in 1: minutes of the middle if a step fell away, same order: " + ", ".join(f"{i} {mid - np.median(clock(s, od, d | {i: [np.zeros(4000)] * 2})):.0f}" for i in od))
-o.append(f"  hands the evening before in 4, one person, likely: {sum(going()[i]['min'][1] for i in before) + 4}, 4 of it for the hose on and off")
+o.append(f"  hands the evening before in 4, one person, likely: {sum(going()[i]['min'][1] for i in before)}")
 o.append("  today without the public scale, every step likely: " + K.hm(K.leave(K.plan(None, False), 2, 1)) + "; first round " + K.hm(K.leave(K.plan("A", False), 2, 1)))
 o.append(f"  hands, likely: {sum(v['min'][1] * (2 if v.get('together') or v.get('people') == 2 else 1) for v in going().values())}")
 o.append("ARRIVING, two people, minutes, until ready for the night")
