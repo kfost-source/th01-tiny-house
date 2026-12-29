@@ -80,7 +80,7 @@ Ahead of the fire floor (x 2,150 to 2,584) and behind it (3,732 to 3,990) the mi
 - **110 with a whole gap: yes, empty; fails with people. 70: over our limit, empty too.** Sinking 10 and 18 mm.
 - **So either the ends or the gap may lose their lower skin, both together is a hair over the limit.**
 - **Protecting sheets hang from the rails or the battery's cross tubes, the floor is forbidden for that:** its lower skin is the first thing to let go, and they would drop with it.
-- **Another way, by hand only:** three aluminium tubes 50 x 50 x 3 lengthwise right under the inner skin, x 2,050 to 4,090, about 9 kg. They carry the middle strip by themselves, 66 N/mm² empty and 120 with two people, without its lower skin and without the lower 85 mm of foam. The fibre wool does more against flame, so it comes first; the tubes are the way out if it proves too weak.
+- **Lengthwise metal tubes under the inner skin** in place of the foam were tried on paper and are out: they would hang in the fire themselves once the foam is gone. So the wool under both ends stays the way.
 - **Wheel boxes:** the decision is 40 mm of PVC foam (DEC-027), the model counts the softer XPS of `house.yaml`. The floor stands without their outer skin and foam, so for strength they need no cover.
 
 ## How it was reckoned
