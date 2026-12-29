@@ -1,0 +1,13 @@
+SIMULATED by evening_mark.py: nights a year with a coldest hour from -5 to +10 C; full garden, batteries worn to 80%, garden unit helps.
+
+                      nights  90% at 22:00  by 23:00  by 24:00  lowest 20:00 level that made it to 90% at 22:00  of nights with 90% at 20:00, still 90% at 22:00
+Denver, 120 V            207            57       182       207         90%                                 79% of 70
+Denver, 108 V            207             7       101       194         90%                                 34% of 21
+Minneapolis, 120 V       152             4        79       146         89%                                  48% of 8
+Minneapolis, 108 V       152             0        17        91        none                                      none
+Seattle, 120 V           259             0        27       250        none                                   0% of 0
+Seattle, 108 V           259             0         1        45        none                                      none
+Phoenix, 120 V           110            77       104       110         90%                                 95% of 79
+Phoenix, 108 V           110            18        89       104         90%                                 60% of 29
+Atlanta, 120 V           136             3        69       135         90%                                  88% of 3
+Atlanta, 108 V           136             0        11        82        none                                   0% of 0
