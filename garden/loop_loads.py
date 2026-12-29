@@ -39,9 +39,9 @@ def without_delivery(low_l=10.75, bottom_l=3, alarm_h=4):
 
 
 # item, number, kg each, W each while on, hours a day, USD each. All ASSUMED sizes and prices except where noted; no order, no quote
-UNIT = [("small industrial controller, RS-485, 24 V, own watchdog relay", 1, .25, 2.5, 24, 110), ("second RS-485 port, isolated", 1, .05, .5, 24, 30), ("level sensor, dry pressure cell on a dip tube, 4 to 20 mA", 3, .15, .6, 24, 45), ("float switches: at 42 L, closed while there is room; at 4 L, closed while there is water", 6, .06, 0, 24, 12), ("floor strip under the loops, cuts pump and valves", 1, .10, .2, 24, 30), ("overflow pipe of each loop to the waste tank", 3, .15, 0, 24, 8),
+UNIT = [("small industrial controller, RS-485, 24 V, own watchdog relay", 1, .25, 2.5, 24, 110), ("second RS-485 port, isolated", 1, .05, .5, 24, 30), ("level sensor, dry pressure cell on a dip tube, 4 to 20 mA", 3, .15, .6, 24, 45), ("float switches: at 42 L, closed while there is room; at 9 L and at 4 L, closed while there is water", 9, .06, 0, 24, 12), ("floor strip under the loops, cuts pump and valves", 1, .10, .2, 24, 30), ("overflow pipe of each loop to the waste tank", 3, .15, 0, 24, 8),
         ("arrival meter, food-grade turbine", 3, .10, .1, 24, 15), ("valve on each feed hose, shut without power, 13 mm", 3, .45, 8, .5, 45), ("pH probe, RS-485", 3, .25, .3, 24, 160), ("salt and temperature probe, RS-485", 3, .25, .3, 24, 175),
-        ("relays for pump, busy and alarm, forced contacts", 3, .05, .5, 24, 15), ("limiter for the feed pump: timer relay, 22 minutes a day, with a spare contact", 1, .10, .5, 24, 60), ("box, fuses, plugs, cable 15 m", 1, 1.6, 0, 0, 120)]
+        ("flow switch by heat, no moving part, on supply A", 3, .15, 1, 24, 60), ("relays for pump, busy, alarm, pH twice and three marks for the move, forced contacts", 8, .05, .5, 24, 15), ("limiter for the feed pump: timer relay, 22 minutes a day, with a spare contact", 1, .10, .5, 24, 60), ("box, fuses, plugs, cable 15 m", 1, 1.6, 0, 0, 120)]
 
 
 def unit():

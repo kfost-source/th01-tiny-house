@@ -61,10 +61,10 @@
   }
  },
  "unit": {
-  "kg": 6.66,
-  "watts_standing": 9.1,
-  "watts_feeding": 17.1,
-  "kwh_day": 0.222,
-  "usd": 1811
+  "kg": 7.54,
+  "watts_standing": 14.6,
+  "watts_feeding": 22.6,
+  "kwh_day": 0.354,
+  "usd": 2102
  }
 }

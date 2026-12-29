@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Garden's answers for its water outdoors by wire (`reports/gate-4/garden-water-controls.md`): place for the relay box in the entrance cupboard, selector on the garden's beam, float at 4 L and a mark for the move in each loop, pH relay that keeps the reading of the start, a flow switch in each loop.
 - Shell, folding steps (`sim/fixings/step_solid.py`): hidden beams, struts and foam blocks under the pedestals, third drawing; garden's outlet, front leaf's stay, strips for the indoor units; next tasks in section 9 of `reports/gate-3/shell-open-points.md`.
 - Shared numbers revision 35, the last before the archive: likely 5,577 kg, middle 5,664, hitch 1,166, loads moved to the rear. Failure rows FM-P40, P41, W58 to W60, protections P-83 and P-84.
 - Garden's water outdoors by wire, on paper (`reports/gate-4/garden-water-wires.md`, new sheet E10): selector and one button indoors, two ways with hose contact, float, tape and clock each, one valve contact in each loop pump's feed, valve for the hand pump. Every single fault tried. 1.4 kg.
