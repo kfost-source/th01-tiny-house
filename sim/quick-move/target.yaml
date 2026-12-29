@@ -12,8 +12,8 @@ leave:
   - {id: hoses, min: [3, 5, 9], needs: [out], text: "Lead, water hose, sewer hose off and hung up at one corner"}
   - {id: steps, min: [3, 4, 8], needs: [out], text: "House dead: both handrails off and in, rear flight tipped in from inside, out by the front, front flight tipped in with the lever, doors shut, catches seen (gate2/plan-5-places 60191639, 2 minutes a door)"}
   - {id: gas, min: [2, 4, 7], needs: [steps], text: "Both battery gas pipes folded, caught, looked at"}
-  - {id: ladders, min: [3, 5, 9], needs: [out], people: 2, text: "Window ladders unhooked and laid down; they belong to the place"}
-  - {id: straps, min: [3, 5, 8], needs: [ladders], text: "Six straps off, lids on the eyes; they belong to the place. Somebody stays with the house now"}
+  - {id: ladders, min: [3, 5, 9], needs: [steps], people: 2, text: "Window ladders unhooked and laid down; they belong to the place"}
+  - {id: straps, min: [3, 5, 8], needs: [ladders, steps], text: "Six straps off, lids on the eyes; they belong to the place. Somebody stays with the house now"}
   - {id: under, min: [3, 4, 8], needs: [straps], text: "Neck prop out from the side and laid down, it belongs to the place; rear jacks up with a cordless driver"}
   - {id: hitch, min: [15, 23, 38], needs: [hoses, steps, gas, under], together: true, text: "Hitching with every test, 35 today: legs by cordless driver, camera over the ball, latch and second latch, lift test, chains and cable within reach, pull test, lamps, brake test"}
   - {id: tyres, min: [3, 5, 9], needs: [hitch], text: "Wheel nuts by torque wrench, tyre pressures read in the cab, one walk round the wheels"}
@@ -34,9 +34,21 @@ arrive:
   - {id: inside, min: [1, 2, 4], needs: [away, steps, gas, hoses], text: "Carbon monoxide under 9 ppm at the door, first person in, ways out opened once"}
   - {id: rear, min: [1, 2, 4], needs: [inside], text: "House dead: rear flight tipped out from inside, rail on, stepped on; red bar off"}
   - {id: power, min: [12, 17, 26], needs: [inside, rear, ladders], together: true, text: "OPEN, forbidden today with straps on: red switch reset, one inside, one 3 m clear; post tested, cord into the house, then into the post, read; both halves, sun on, each read, 'clear'"}
-  - {id: water, min: [3, 5, 9], needs: [power], text: "Indoor valve opened, two-minute leak test, garden and drinking tank start to fill by themselves"}
+  - {id: water, min: [3, 5, 9], needs: [power], text: "Indoor valve opened, two-minute leak test, drinking tank starts to fill by itself; the garden waits for its acid, 5 L by hand into each tank by the next morning, lamps off"}
   - {id: alarms, min: [5, 8, 15], needs: [power], text: "Panel's own report on every alarm, then one press of each group, heard in every room; breakers tested; cards read"}
   - {id: hubs, min: [1, 1, 2], needs: [cool], text: "Panel's record of the hubs for the drive and the first hour read, without a gap; a hand near the hub is forbidden once the house is live"}
+garden:             # garden's answer (gate4/garden-always-ready c46c8887, reports/gate-4/quick-move-garden.md): 25 L all year is out, one button takes the tanks there; order and minutes as in its add(). Kept beside the list above, because garden/quick_move.py --times starts from that list
+  change:
+    acid: {min: [6, 11, 20], run: [2, 4, 8], text: "Goggles on, bottle closed, carried out in its lidded tub; can stirred, strip at pH 7 or more, emptied. The bottle stays behind only by the place's written yes and only if no collection point is open in time"}
+    tanks: {min: [1, 1, 2], run: [9, 12, 20], needs: [measure]}
+    waste: {run: [4, 7, 12], needs: [acid, tanks, bag]}
+    out: {needs: [rooms, waste, plants]}
+  add:
+    - {id: measure, min: [2, 3, 7], needs: [look], text: "Sewer valve open, front dirty tank low, strength and pH of three loops"}
+    - {id: plants, min: [6, 10, 17], needs: [look], text: "Look and clips, ripe fruit off, trays tipped, lids, three plugs, 25 L feed tank run out"}
+    - {id: bag, min: [1, 1, 2], run: [3, 5, 8], needs: [acid, tanks], text: "Eye rinse bag runs out, after the acid has left"}
+  bottles: {id: stock, min: [10, 15, 25], needs: [look], text: "Plant food into closed, labelled bottles, before the acid: today's rule; a shake trial could end it"}
+table: {id: table, min: [2.3, 3.5, 6.5], needs: [acid], text: "Table and stools into the truck, 3:30 for one, after the acid: until then the second person stays in the house (gate2/plan-5-places 70aa11f8, reports/gate-4/loading-plan.md)"}
 rules:              # which line leans on a rule that needs new wording, and what today's rule costs in its place. OPEN, nobody loosened anything
   pull: {arrive: straps, extra_run: 61, text: "each eye pulled at every arrival, 3:24 against 2:23 in quick.py"}
   alarms: {devices: 19, each: 12}
