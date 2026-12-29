@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Controls, version 3, eighth round (simulated, DEC-081, `reports/gate-1/controls.md`): water lock, rinse and garden feed tank watched, dry taps after a blackout or an overfull garden tank named, second short blackout mended; 90% at bedtime on every night with shore power, everybody out at 28 °C without cooling and at 40% on battery in the cold, 25 °C for people who need help, hot water lamp after an hour at 60 °C, taps rest at 75% of the front grey tank, road water 4/3/2 L, four carbon monoxide devices in the alarm test.
 - Axle hangers (DEC-074, `reports/gate-2/axle-hangers.md`): sideways shake of 0.04 g now counted in their long life; two knee braces per axle, all plates 10 mm, tube walls 9.5, rail's web plates at the axles 16; 0.92 of the life limit at most as welded, three road lives in it. 17 kg more, likely sum 5,656.
 - Floor plan 5 without the ground panels (DEC-093): 110 kg and 8 of storage out of the aisle, plan's own list 5,434 kg; their place stays empty for now.
 - Water treatment's own fixings in the rear corner (`water/plumbing/bay_holder.py`, `reports/gate-3/plumbing-open-points.md`, section 6): five wall plates, cradle for the pressure tank, holders for pump and filter; the vessels' old plates go.

@@ -172,7 +172,7 @@ resting,bus,WTR,PNL,list of zones,,10,no zone rests
 batt_wet_a,monitor,water in the case of battery half A,PNL PWR siren TRV,yes/no,,1,"counts as wet: siren, everybody out"
 batt_wet_b,monitor,water in the case of battery half B,PNL PWR siren TRV,yes/no,,1,"counts as wet: siren, everybody out"
 airflow_bed,sensor,behind the bed fan,CLM,yes/no,,1,counts as no air: wakes people
-water_drained,copy,contact of the drain valve,CLM,yes/no,,10,counts as not drained
+water_drained,copy,contact of the drain valve,CLM WTR,yes/no,,10,counts as not drained
 test_days,panel,days since the last monthly test,CLM,days,0..999,3600,counts as due
 gone,bus,PNL,CLM PWR,yes/no,,1,counts as somebody at home
 t_cold,bus,CLM,PWR,degC,-60..60,10,counts as cold
@@ -263,7 +263,7 @@ supply_b,sensor,"24 V supply B is well (line 479)",WTR,yes/no,,1,"warning"
 water_wanted,sensor,"water is wanted: a tap is open or water flows (line 480)",WTR,yes/no,,1,"warning; the lamp is judged no more, the wire still holds water back from a dark lamp"
 hob_pause,sensor,"both pause timers of the hob are in (line 481)",PWR,yes/no,,1,warning
 hob_button,sensor,"the hob's START button has been let go (line 482)",PWR,yes/no,,1,warning
-taps,out,WTR,"the taps may run (TAPS, lines 906 and 911)",yes/no,,,"taps run: the contact stays closed"
+taps,out,WTR,"TAPS (lines 905, 906, 911): main valve, house valve and pump may open",yes/no,,1,"closed while the program is dead (wiring); the simulated house shuts the main valve then, see controls.md"
 gu_c,out,CLM,"garden unit: set temperature, sent together with ""gu_mode""",degC,,,"the unit keeps its own last setting"
 server_rests,bus,PWR,CLM PNL server,yes/no,,1,"counts as no: a silent forecast is a missing one"
 calm_night,bus,CLM,PWR,yes/no,,1,"counts as no: server and dish stay on"
@@ -280,3 +280,26 @@ boots_CLM,said,"how often this controller has started within the last hour",PNL,
 boots_GDN,said,"how often this controller has started within the last hour",PNL,count,,1,"counts as none; a silent controller is named by itself"
 boots_TRV,said,"how often this controller has started within the last hour",PNL,count,,1,"counts as none; a silent controller is named by itself"
 boots_PNL,said,"how often this controller has started within the last hour",PNL,count,,1,"counts as none; a silent controller is named by itself"
+house_shut,sensor,"house valve stands shut (line 494)",WTR,yes/no,,1,"warning; nothing else changes. Says no while the valve belongs shut: taps off, use the canister"
+hot_shut,sensor,"the relay that lets hot water flow has opened all its contacts (line 495)",WTR,yes/no,,1,"warning. Says no at rest: water heater off"
+pump_low,sensor,"PS-101: no pressure on the pump side (line 498)",WTR,yes/no,,1,"warning. Says no in a drained house: water heater off"
+feed_ok,sensor,"garden top-up allowed (line 499)",WTR,yes/no,,1,"warning. Says no: call, the filling is locked by wire"
+garden_level_ok,sensor,"garden tank under its high mark (line 930)",WTR,yes/no,,1,"warning. Says no: call, all taps rest by wire"
+garden_drain_shut,sensor,"drain valves HV-106 and HV-107 stand shut. STILL TO BE ASKED OF THE WIRING",WTR,yes/no,,1,"warning"
+garden_drain,said,"the garden's 25 L tank is being drained by hand",GDN,yes/no,,1,"counts as no"
+cold_there,sensor,"pressure switch PS-102, cold water is there (line 496)",WTR,yes/no,,1,"warning"
+filling,sensor,"relay for filling is in (line 497)",WTR,yes/no,,1,"warning. In for over 5 minutes: call"
+rinsing,sensor,"relay KR1, rinse or filling runs (line 924). STILL TO BE ASKED OF THE WIRING",WTR,yes/no,,1,"counts as no rinse: both contacts stay open"
+rinse_half,sensor,"relay KR2, first half of the rinse done (line 925). STILL TO BE ASKED OF THE WIRING",WTR,yes/no,,1,"counts as no"
+bypass_shut,sensor,"cold by-pass HV-102 has been let go. STILL TO BE ASKED OF THE WIRING",WTR,yes/no,,1,"counts as open"
+probes_cool,sensor,"three probes of the rinse under 40 C, in a row. STILL TO BE ASKED OF THE WIRING",WTR,yes/no,,1,"counts as warm: the count starts anew"
+btn_rinse2,button,"rinse button 2, held. STILL TO BE ASKED OF THE WIRING",WTR,pressed,,1,"counts as let go"
+rinse_a,contact,WTR,"RINA (line 925): 2 L have run, by-pass let go for 10 s, no probe rose",yes/no,,1,"open: the rinse stays in its first half, hot water off"
+rinse_b,contact,WTR,"RINB (line 926): 1.5 L more with button 2",yes/no,,1,"open: the scald trips cannot be reset, hot water off"
+doser,contact,GDN,"ASK.FEED (line 440): feed pump P-501 and lamp UV-501 may run",on/off,,1,"off: a started batch waits for water"
+feed_24,sensor,"float of the garden's feed tank at 24 L. STILL TO BE ASKED OF THE WIRING",GDN,yes/no,,1,"counts as lower: no delivery begins"
+feed_runs,sensor,"feed pump P-501 runs. STILL TO BE ASKED OF THE WIRING",GDN,yes/no,,1,"warning"
+hot_stuck,said,"the relay that lets hot water flow is stuck",PWR,yes/no,,1,"counts as no"
+rinse,said,"a filling or rinse runs, for ten minutes at most",PNL,yes/no,,1,"counts as no"
+forecast_gust_age_s,sensor,"seconds since the home server last told its gust, by a counter that runs only with a new word. THE GATEWAY STILL HAS TO SEND IT",CLM PNL,s,,1,"the gust counts as untold"
+feed_leak,said,"the garden's feed tank seems split",WTR,yes/no,,1,"counts as no: its top-up goes on"

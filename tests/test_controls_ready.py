@@ -29,7 +29,7 @@ def spoil(h, how, k):
     else: h.faults[f"line_{k}"] = how
 
 
-SPOILT = [("bad", k) for k in BAD] + [(how, k) for how in ("cut", "frozen") for k in H.LINES]
+SPOILT = [("bad", k) for k in BAD] + [(how, k) for how in ("cut", "frozen") for k in H.LINES if k != "forecast_gust"]      # the gust at the house is no line of READY, which takes the trip's
 @pytest.mark.parametrize("how, k", SPOILT)
 def test_each_line_alone_keeps_the_lamp_dark_within_ten_seconds_and_is_named(how, k):
     h = R.trip(); assert lit(h, 20); spoil(h, how, k); h.run(10); assert not h.act["ready"] and missing(h), (how, k)

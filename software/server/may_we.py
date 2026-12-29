@@ -25,6 +25,7 @@ TICKS = {
     "s_steps": ("sleep", "Steps at both doors hung, locked, pins seen on both sides, stepped on by an adult today; 9¼ ft clear behind the house; nobody here needs help on steps", 8),
     "s_ways": ("sleep", "Ladders at both bed windows measured and tagged. Each of us has climbed down both by day, without help, somebody beside the ladder", 8),
     "s_exits": ("sleep", "Both bed windows opened once and fully shut again. Ways out and air vents clear, free of snow. No deep snow on the roof", 8),
+    "s_aisle": ("sleep", "Aisle empty from the bed to both doors, floor rings lying flat", 8),
     "s_people": ("sleep", "Everybody here can climb out alone. No child sleeps or plays in the bed over the truck, guests included", 8),
     "s_hubs": ("sleep", "An hour has passed since the drive, and no wheel hub is hotter than the rest", 168),
     "s_gas": ("sleep", "Both battery gas pipes raised, locked, looked at, blown through; no battery sensor silent", 24),
@@ -39,13 +40,15 @@ TICKS = {
     "s_lamps": ("sleep", "Cold night: alarm tested this evening, I see both green lamps NIGHT OK lit", 14),
     "t_storm": ("tow", "No storm watch or warning on the whole way", 3),
     "t_ice": ("tow", "No ice and no snow on the whole way", 3),
-    "t_packed": ("tow", "Packed by the loading plan; garden and dosing machine done by the list, the machine's holder looked at", 24),
+    "t_packed": ("tow", "Packed by the loading plan, no cans with the water of an eye rinse in the truck; garden and dosing machine done by the list, the machine's holder looked at", 24),
     "t_tanks": ("tow", "Tanks rinsed and drained: house level to 1°, valves open 3 minutes and a minute after the last run, as fast as ever, then shut", 24),
     "t_pipes": ("tow", "Both battery gas pipes folded down and caught, each one looked at", 4),
     "t_truck": ("tow", "Truck and its rear axle weighed: at most the numbers on its door label", 24),
     "t_wheels": ("tow", "Tyre pressure and wheel nuts checked. Outdoor units' frame: welds whole, all cross bolts in", 24),
     "t_glass": ("tow", "Garden window clear between its panes. Or fogged, and no strong wind and no frost on the way", 4),
     "t_hitched": ("tow", "Hitched by day and dry, gusts forecast under 13 mph, by the list to its end: lift test, pull test, brakes, lamps", 4),
+    "t_shoe": ("tow", "After the first drive, then once a year: sleeve on the thick pipe behind the dosing machine whole and in place, paint marks on the steel shoe's screws in line", 168),
+    "t_aisle": ("tow", "Aisle empty: no steps, crates or other loose things in it on the road", 4),
     "t_walk": ("tow", "Walked round: nobody and no animal inside; windows, doors, vents, skylight shut and latched; I see the READY lamp lit", 4),
     "t_dry": ("tow", "Road dry, and no rain on the way", 3)}
 NUMBERS = {
@@ -56,7 +59,7 @@ NUMBERS = {
 NET = {"n_low": ("", "", 6, -60, 50, "°C"), "n_gust": ("", "", 6, 0, 200, "mph")}      # from a weather service, only when the owner has added one. It can only make an answer worse: a person must still type the forecast
 LAST_LOOK, BEDTIME = 20, 22      # o'clock, card 4: a half short at LAST_LOOK, leave then. The charge counts for the night from BEDTIME on: a battery read earlier proves nothing about the night, because evening and hot water still take from it (climate: a pass at 19:00 failed later on 67 of 152 frost nights, SIMULATED)
 COLD_TICKS, WIND_TICKS, SPEED_TICKS = ("s_post", "s_room", "s_garden", "s_lamps"), ("s_dry", "s_straps"), ("t_dry",)
-CARD = {"s_gas": "1-arriving", "s_hubs": "1-arriving", "s_placed": "16-anchors", "s_straps": "16-anchors", "s_dry": "16-anchors", "s_ground": "16-anchors", "s_steps": "1-arriving", "s_around": "3-every-day", "s_volts": "13-voltage-or-moved", "s_people": "12-first-evening", "s_fans": "3-every-day", "s_past": "0-which-card", "s_ways": "1-arriving", "s_exits": "1-arriving", "s_alarms": "1-arriving", "s_boxes": T.GAS, "s_heater": T.COLD, "s_storm": T.STORM, "t_packed": "8-packing-the-truck", "t_hitched": "7-hitching", "t_storm": T.STORM}
+CARD = {"s_gas": "1-arriving", "s_hubs": "1-arriving", "s_placed": "16-anchors", "s_straps": "16-anchors", "s_dry": "16-anchors", "s_ground": "16-anchors", "s_steps": "1-arriving", "s_around": "3-every-day", "s_volts": "13-voltage-or-moved", "s_aisle": "3-every-day", "s_people": "12-first-evening", "s_fans": "3-every-day", "s_past": "0-which-card", "s_ways": "1-arriving", "s_exits": "1-arriving", "s_alarms": "1-arriving", "s_boxes": T.GAS, "s_heater": T.COLD, "s_storm": T.STORM, "t_packed": "8-packing-the-truck", "t_hitched": "7-hitching", "t_storm": T.STORM}
 LEAVE, WIND = "2-before-driving-off", "10-sway-or-burst-tyre"
 # alarms that begin like this are a nuisance and no reason to sleep elsewhere. Every other alarm is one, also one that nobody has thought of yet. For towing there is no such list
 CALM = ("home server and dish rest", "waste tank 80%", "waste tank full", "grey tank full", "garden tank low", "top up the garden water", "the garden refill never ends", "water goes to the garden", "loops low", "garden too hot", "PLANTS WITHOUT WATER: garden pump stopped", "main meter reads low")
