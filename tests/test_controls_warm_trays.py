@@ -305,9 +305,9 @@ def test_after_a_second_cut_the_machines_start_one_after_the_other_as_well(betwe
 @pytest.mark.parametrize("what", ({"frame_v": 230.0}, {"wind": 20.0}))
 def test_the_home_servers_screens_hold_the_same_errands_back(what):
     import todo as T
-    h = frost(); h.faults = {"cable_low": "dead", "t_waste": 1.0}; run(h, 7200); do = lambda: " ".join(x["do"] for x in T.todo({"alarms": words(h), "emergency": []}, most=99)); assert "grit them" in do() and "Empty this tank now" in do()
+    h = frost(); h.faults = {"cable_low": "dead", "t_waste": 1.0}; run(h, 7200); do = lambda: " ".join(x["do"] for x in T.todo({"alarms": words(h), "emergency": []}, most=99)); assert "Keep off the rear steps" in do() and "empty this tank" in do()
     for k, v in what.items(): setattr(h, k, v)
-    run(h, 300); assert not any(w in do() for w in ("grit them", "Empty this tank", "Pack today", "pack today")) and "This waits" in do(), do()
+    run(h, 300); assert not any(w in do() for w in ("grit them", "mpty this tank", "Pack today", "pack today")) and "This waits" in do(), do()
 
 
 def test_power_cuts_and_a_dead_thermometer_send_nobody_out_beside_a_live_frame():
@@ -356,7 +356,7 @@ def test_the_screens_know_every_call_to_leave_that_the_panel_knows():
 
 
 def test_smoke_outside_sends_nobody_to_the_tank_on_the_screens():
-    h = frost(); h.faults = {"cable_low": "dead", "t_waste": 1.0}; run(h, 7200); import todo as T; do = " ".join(x["do"] for x in T.todo({"alarms": words(h) + ["SMOKE OUTSIDE: get ready, leave when the way is clear"]}, most=99)); assert "grit" not in do and "Empty this" not in do and "Pack today" not in do and "Hold the rail" in do, do
+    h = frost(); h.faults = {"cable_low": "dead", "t_waste": 1.0}; run(h, 7200); import todo as T; do = " ".join(x["do"] for x in T.todo({"alarms": words(h) + ["SMOKE OUTSIDE: get ready, leave when the way is clear"]}, most=99)); assert "grit" not in do and "Empty this" not in do and "Pack today" not in do and "Keep off the rear steps" in do, do
 
 
 @pytest.mark.parametrize("tray", ("cable_low", "cable_up"))
@@ -433,7 +433,7 @@ def test_the_sleep_page_holds_the_same_errands_back(danger):
     import may_we as W, todo as T
     from test_may_we import HOUSE, NIGHT, SETTLED, TIME, said
     a = ["ICE CAN FORM AT THE REAR STEPS within hours", "THE REAR DIRTY TANK IS ABOUT TO FREEZE: empty it now", "stale air: open a window", "freezing and battery low: get outside power"]; v = {**HOUSE, "t_out": 2, "shore_ok": False, "co2_a": 1500, "alarms": a, "emergency": []}
-    do = lambda v: " ".join(x["do"] for x in W.sleep(v, said({**NIGHT, "s_low": 2}), TIME, SETTLED, (8, 60))["why"]) + " ".join(x["do"] for x in T.todo(v, most=99)); full = do(v); assert "grit" in full and "bed window" in full
+    do = lambda v: " ".join(x["do"] for x in W.sleep(v, said({**NIGHT, "s_low": 2}), TIME, SETTLED, (8, 60))["why"]) + " ".join(x["do"] for x in T.todo(v, most=99)); full = do(v); assert "Keep off the rear steps" in full and "mpty this tank" in full and "bed window" in full
     v = {**v, "alarms": a + danger.get("alarms", []), "emergency": danger.get("emergency", [])}; held = do(v); assert "grit" not in held and "mpty this tank" not in held, held
     if "emergency" in danger: assert "pen a bed window" not in held, held
     else: assert "Plug into" not in held and "Get outside power" not in held, held

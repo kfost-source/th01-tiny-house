@@ -71,7 +71,7 @@ Limit set before the run: no answer but "No" in any bad case, and not one step i
 
 For the test the server's ten minutes of watching the wind were cut to none; they are tried in the test file.
 
-`tests/test_may_we.py`, 104 tests: each value taken away, each answer grown old or dated in the future, every limit from both sides, clock set back and standing still, spoiled files, and 30,000 random evenings against a second plain reading of the rules. Whenever the page found no reason, every rule held.
+`tests/test_may_we.py`, 109 tests: each value taken away, each answer grown old or dated in the future, every limit from both sides, clock set back and standing still, spoiled files, and 30,000 random evenings against a second plain reading of the rules. Whenever the page found no reason, every rule held.
 
 ## Separate review
 
@@ -96,9 +96,9 @@ Steps at both doors and the least hitch weight (2,360 lb, read from page 2 and h
 4. **The voltage question asked half the rule.** Now a box of its own: at most 12 V direct and 5 V alternating, after plugging in.
 5. **A scale under the wheels alone, or a weight in kilograms, passed.** Under 11,200 lb (ASSUMED) the answer is No. A heavy house weighed without its hitch still passes above that.
 6. Asked now: no child in the bed over the truck, no engine within 33 ft, no flame within 10 ft, eye rinse tub empty, bed fan every evening, last night's low, faults left from before, garden window fogged, outdoor units' frame, tanks as fast as ever.
-7. **Boxes repeat numbers of the handbook, and a change there went unseen.** 35 such sentences now stop the build when they change (`ASKED` in `read_handbook.py`).
+7. **Boxes repeat numbers of the handbook, and a change there went unseen.** 39 such sentences now stop the build when they change (`ASKED` in `read_handbook.py`).
 
-Six more unsettled points of the handbook keep the answer at No: gas test for drying, the way to test every alarm, main switch and start lock, starting the battery, rear anchors, tie points in the truck bed. **The page now has 18 boxes, four more on a cold night, and four numbers. Four boxes count for a week. That is long; people have to try it.**
+Six more unsettled points of the handbook keep the answer at No: gas test for drying, the way to test every alarm, main switch and start lock, starting the battery, rear anchors, tie points in the truck bed. **The page now has 20 boxes, four more on a cold night, and four numbers. Four boxes count for a week. That is long; people have to try it.**
 
 The mends were read by another reader, who found three more (last night's low, axles alone, the rest's own notice counted as an alarm). **A third reader went through all mends of that day, a fourth through the third's: 12 and 4 findings.** The worst, now mended:
 
@@ -106,7 +106,7 @@ The mends were read by another reader, who found three more (last night's low, a
 2. Yesterday's heat was asked for nowhere. Now the question names yesterday, and the house's own thermometer counts for 36 hours.
 3. Three texts said that typed numbers stay on the page, though the forecast goes to the house's alarms.
 4. The ladder question asked for one ladder. Now everybody has climbed down both.
-5. Tow page: four more places of the handbook keep the answer at No until each is settled; steps at the doors one more on the sleep page. **23 open points then, 27 on 2026-12-29:** the rear steps out of use, the outdoor units' shaking trials, the stand that hangs the steps, and straps for steps in the aisle came with newer handbook pages.
+5. Tow page: four more places of the handbook keep the answer at No until each is settled; steps at the doors one more on the sleep page. **23 open points then, 28 on 2026-12-29:** garden water without a way out, the rear steps out of use, the outdoor units' shaking trials, the stand that hangs the steps, and straps for steps in the aisle came with newer handbook pages.
 6. Asked now: things stored under the house, ground that can flood, dead trees, deep snow on the roof.
 7. Misprints in one of two units on page 2 stop the build.
 
@@ -117,7 +117,7 @@ The mends of the fourth reader's points are read by their author only, each with
 ## What this cannot show
 
 - **People can tick what is not so.** Then the page is wrong and does not know it.
-- Rules are compared line by line only when a line forbids sleeping, staying or towing. A rule in other words stays unseen, but for the 35 sentences above.
+- Rules are compared line by line only when a line forbids sleeping, staying or towing. A rule in other words stays unseen, but for the 39 sentences above.
 - A house towed with the knob on another place than Travel keeps its week-old answers. Card and page ask for Travel.
 - The wind on the roof, the bed thermometer and the outside power are not on the controllers' bus yet, and the sensor may sit in a lee. Without them the answer is No.
 - Nobody has used the pages. Whether "No reason found against it" is read as a yes must be tried with people.

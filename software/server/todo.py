@@ -53,12 +53,12 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("asks for a new press at the hob", SOON, "After an alarm press END at the hob first, then reset. Have the relay mended.", None),
     ("contact of the hob's contactors is silent", SOON, "Have the wire mended. Until then switch off the hob's breaker after cooking.", None),
     ("NOBODY STAYS ABOARD", SOON, "Pack today and sleep in a warm building. This counts until the warm trays at the rear have passed their cold test.", COLD),
-    ("ICE CAN FORM AT THE REAR STEPS", SOON, "Look at the rear steps now and grit them. Have the tray mended, or pack today while the way is dry. The units heat on.", COLD),
-    ("water stands in the", SOON, "Look at the tray's drain and at the rear dirty tank today, before frost comes.", None),
+    ("ICE CAN FORM AT THE REAR STEPS", SOON, "Keep off the rear steps, they are out of use: front door only. Bar across the rear door. Have the tray mended, or pack today while the way is dry. The units heat on.", COLD),
+    ("water stands in the", SOON, "Look today, before frost comes, hands off: is the way out of the tray free, is the rear dirty tank full?", None),
     ("dirty tank is about to freeze and reads empty", SOON, "Look once whether it truly is empty. Use no water that runs into it.", COLD),
-    ("DIRTY TANK IS ABOUT TO FREEZE", SOON, "Empty this tank now. Use no water that runs into it.", COLD),
-    ("the first warming mat of the", SOON, "Have the mat looked at. Empty this tank before every cold night.", COLD),
-    ("dirty tank is silent", SOON, "Have the thermometer looked at. In frost empty this tank before the evening.", COLD),
+    ("DIRTY TANK IS ABOUT TO FREEZE", SOON, "Use no water that runs into it. Now: everybody out, shore plug out, empty this tank, then the cord in again.", COLD),
+    ("the first warming mat of the", SOON, "Have the mat looked at. Before every cold night: everybody out, shore plug out, empty this tank, then the cord in again.", COLD),
+    ("dirty tank is silent", SOON, "Have the thermometer looked at. In frost, before the evening: everybody out, shore plug out, empty this tank, then the cord in again.", COLD),
     ("no forecast of wind and cold arrives", SOON, "Page Sleep here: look up the highest gust and the lowest temperature and type them in.", STORM),
     ("its coil stays warm", SOON, "Look at the garden unit's remote. Have its gas and the thermometer on its coil looked at.", None),
     ("its level stands still", SOON, "Look under the tank. Have the level sensor looked at.", WATER),
@@ -102,16 +102,16 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("both climate units stand", SOON, "Empty the funnel. In frost or great heat sleep elsewhere.", None),
     ("tells whether the garden unit runs", SOON, "Have the wire mended.", None),
     ("the night timer and the bed switch", SOON, "Have the wire mended. Until then the diesel heater stays off.", None),
-    ("its level stood still", SOON, "Shut the hose. Look under the tank. Dry there: have the level sensor looked at.", WATER),
-    ("the meter of the city water", SOON, "Have the meter looked at. Shut the hose when the tank is full.", None),
+    ("its level stood still", SOON, "Shore plug out, then shut the hose. Look under the tank. Dry there: have the level sensor looked at.", WATER),
+    ("the meter of the city water", SOON, "Have the meter looked at. When the tank is full: shore plug out, shut the hose, then the cord in again.", None),
     ("the dosing machine stands without its 24 V supply", SOON, "Have the supply looked at.", None),
     ("water is wanted without end", SOON, "Look for a dripping tap and shut it. No tap drips: have the switch behind the house valve looked at.", WATER),
-    ("24 V supply A is gone", SOON, "Drink from the sealed bottles. Have the supply looked at. Look at the dosing machine's batch before it goes on.", None),
+    ("24 V supply A is gone", SOON, "Drink from the sealed bottles. Have the supply looked at. Goggles, gloves: dosing machine off, acid bottle out.", None),
     ("24 V supply B is gone", SOON, "Flush with a bucket. Have the supply looked at.", None),
     ("the contact of 24 V supply", SOON, "Have the wire mended.", None),
-    ("the dosing machine stood without its 24 V supply", SOON, "Look at the batch in the dosing machine, then press the seen button.", None),
+    ("the dosing machine stood without its 24 V supply", SOON, "Goggles, gloves: machine off, acid bottle out. It stays off for now.", "17-rejected-food-can"),
     ("AT THE CLIMATE UNITS WITHOUT AIR", SOON, "Do not drive off, and nobody goes in. Have the gas fans mended, then press the reset.", GAS),
-    ("AND NOTHING HEATS", DANGER, "A gas fan at a climate unit has stopped, so no unit heats. Drain the water and leave now for a warm building.", COLD),
+    ("AND NOTHING HEATS", DANGER, "A gas fan at a climate unit has stopped, so no unit heats. Leave now for a warm building. The water comes second: only if nobody is in danger.", COLD),
     ("GAS FANS AT THE CLIMATE UNITS ARE DEAD", DANGER, "Everyone outside now, pets too. No switch, no flame. A leak could gather. Nobody comes back before the fans are mended.", GAS),
     ("A GAS FAN AT A CLIMATE UNIT", SOON, "Nobody sleeps here until it is mended. No heat, cooling, hob or running water until then: in frost or heat leave now.", GAS),
     ("ROOM UNIT COOLS ALTHOUGH", SOON, "Set the rooms unit to heating with its remote, or switch it off. Nobody sleeps here in the cold until it blows warm.", COLD),
@@ -124,10 +124,10 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("garden flap does not move", SOON, "Look at the fuses of the garden fan's line.", None),
     ("garden fan was asked to run", SOON, "Have the garden fan looked at. Watch the garden for damp corners.", None),
     ("tray of the fresh-air exchanger", SOON, "Empty the exchanger's tray.", None),
-    ("rear dirty tank is over three quarters", SOON, "Empty the rear dirty tank before the evening.", None),
+    ("rear dirty tank is over three quarters", SOON, "Before the evening: everybody out, shore plug out, empty the rear dirty tank, then the cord in again.", "15-water-after-a-move"),
     ("Rooms unit's funnel is full", SOON, "Switch the rooms unit off at the screen and see its gas fans turn. Then clear the funnel from inside, at the water bay, with tube and syringe. Touch no metal. Stay away from the hose outside.", None),
     ("funnel of the rooms unit", SOON, "Empty the funnel and its drain today. The unit cools again half an hour later.", None),
-    ("rear dirty tank is full", SOON, "Empty the rear dirty tank and look at the kitchen funnel today.", None),
+    ("rear dirty tank is full", SOON, "Today: everybody out, shore plug out, empty the rear dirty tank, then the cord in again. Look at the kitchen funnel too.", "15-water-after-a-move"),
     ("ROOM UNIT SWITCHED OFF", SOON, "Have its fan step looked at, then press the reset. In a cold night leave now.", GAS),
     ("GARDEN UNIT SWITCHED OFF", SOON, "Have its fan step looked at, then press the reset. In a cold night only one unit is left.", GAS),
     ("NOBODY STARTS IT", SOON, "Leave that battery half off and stay out. A professional has to look at it.", FIRE),
@@ -140,10 +140,10 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("the carbon dioxide alarm at the bed", SOON, "Nobody sleeps there until it works again.", AIR),
     ("has not passed its daily self-check", SOON, "Nobody sleeps here until it does. Have it repaired.", None),
     ("STAYS OFF: the panel by the door has broken", DANGER, "Sleep elsewhere, or have the water drained before it freezes. The panel must be replaced and the cause found, then a press on the reset.", COLD),
-    ("THE DOSING CAN IS FULL", SOON, "It may hold acid. Take the acid bottle out first, then test, empty, fresh soda, and only then its reset.", "14-acid-in-a-drain"),
-    ("the dosing can is not in its place", SOON, "Put the can back under the dosing machine.", None),
-    ("the dosing machine has been cut off", SOON, "Look how full its can is and empty it if need be, then press the can's reset.", None),
-    ("dosing can: test it", SOON, "Test it, empty it, put fresh soda in. Feeding waits until then.", "14-acid-in-a-drain"),
+    ("THE DOSING CAN IS FULL", SOON, "Look from the door. Floor or drain wet, or out of sight: everybody out, card 14. All dry: goggles, gloves, machine off, acid bottle out, can stays shut. No drain or dirty tank takes its water.", "17-rejected-food-can"),
+    ("the dosing can is not in its place", SOON, "Goggles, gloves: machine off, acid bottle out. Put the can back under the dosing machine, shut.", "17-rejected-food-can"),
+    ("the dosing machine has been cut off", SOON, "Goggles, gloves: machine off, acid bottle out, the can stays shut. No drain and no dirty tank takes its water.", "17-rejected-food-can"),
+    ("dosing can: test it", SOON, "Goggles, gloves: machine off, acid bottle out, the can stays shut. No drain and no dirty tank takes its water.", "17-rejected-food-can"),
     ("SMOKE OUTSIDE", SOON, "Get ready and leave while the way is clear. Shut every window and the hand vent.", None),
     ("If you cannot leave safely yet", SOON, "Open the bed window on the side away from the smoke, only as long as you need it.", AIR),
     ("BATTERY NEARLY EMPTY", DANGER, "Everybody up, dress, leave now for a warm building. The heat is about to end.", COLD),
@@ -165,7 +165,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("Nobody goes back in before", DANGER, "Wait outside, far away. The reset button is no permission.", None),
     ("ONE ROOM IS OVER 30 C", DANGER, "Look at that room now. True? Everyone and all pets out, to a cool place.", HOT),
     ("NOBODY ALONE HERE", SOON, "Take pets and anybody who needs help with you.", HOT),
-    ("FROST IS FORECAST", SOON, "Drain the water before you go.", COLD),
+    ("FROST IS FORECAST", SOON, "Before you go: breakers of water heater and water off, shore plug out, only then drain the water by the page.", "11-water"),
     ("the post gives less than", SOON, "Turn off what you can, or look for another post.", None),
     ("the spare fan gives no air", SOON, "Have it repaired. Nobody sleeps here with one fan.", AIR),
     ("BED DOOR WILL SHUT", SOON, "Its small battery is running out. Open the bed window, or sleep elsewhere.", None),
@@ -180,11 +180,11 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     (": tell the site", SOON, "Stay inside and touch no cable. Tell the site's operator that the house will get hot.", HOT),
     ("NOT ENOUGH POWER TO COOL", SOON, "Plug in outside power, or leave with your pets before the heat.", HOT),
     ("NO HEAT", DANGER, "A cold night, or no climate unit heats: everybody up, dress, into the vehicle, leave now, also by day. Somebody must come.", COLD),
-    ("freezing and battery low", DANGER, "Get outside power within hours, or drain the water and leave.", COLD),
+    ("freezing and battery low", DANGER, "Everybody up, leave now for a warm building. The water comes second: only if nobody is in danger, by the card, shore plug out first.", COLD),
     ("NO FRESH AIR", DANGER, "Open a bed window wide. Rear and bath window stay shut while the diesel heater runs.", AIR),
     ("stale air", SOON, "Open a bed window wide. Rear and bath window stay shut while the diesel heater runs.", AIR),
     ("leave it alone, the frame is live", DANGER, "Stay inside and leave the tank alone. Call the operator of the site about the live frame first.", WATER),
-    ("THE DRINKING TANK MAY BE LEAKING", DANGER, "Drain it outside now. No valve can stop it.", WATER),
+    ("THE DRINKING TANK MAY BE LEAKING", DANGER, "Shore plug out, then drain it outside now. No valve can stop it.", WATER),
     ("salt in the drinking water", SOON, "Do not drink, cook or wash with it, boiling does not help. Use the sealed bottles. Have the water tested.", WATER),
     ("ultraviolet light and drinking pump are off because", SOON, "Drink from the sealed bottles. The lamp is not broken: it is off as long as the gas alarm stands.", WATER),
     ("ultraviolet light", SOON, "Drink from the sealed bottles. The taps stay shut until a water specialist has tested the water, also after a new lamp.", WATER),
@@ -195,19 +195,19 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("BURNER DID NOT START", SOON, "Look at its fuel and its stop contacts. Reset it once, not again and again. Deep frost: the card.", COLD),
     ("wire to the panel broken", SOON, "The siren still works. Have the wire repaired.", None),
     ("PLANTS WITHOUT WATER", SOON, "Look at the garden pumps and the floor. Lettuce and basil may wilt within hours.", None),
-    ("pipes close to freezing", SOON, "Warm the room, or drain the pipes.", COLD),
-    ("tanks close to freezing", SOON, "Drain the tanks.", COLD),
+    ("pipes close to freezing", SOON, "Warm the room. Else: Drain by the page: breakers of water heater and water off, shore plug out, only then a knob.", "11-water"),
+    ("tanks close to freezing", SOON, "Leave the house in time. Drain by the page: breakers of water heater and water off, shore plug out, only then a knob.", "11-water"),
     ("leak: ", SOON, "Water is off. Find the leak, dry the floor, then press the water reset.", None),
     ("water stopped by the panel", SOON, "Look for a leak and at the waste and grey tanks, then press the water reset.", None),
-    ("waste tank 80% full", SOON, "Empty the waste tank today.", None),
-    ("waste tank full", SOON, "Empty the waste tank now. Kitchen water and flush are off.", None),
-    ("grey tank full", SOON, "Empty the grey tank. The taps rest until then.", None),
+    ("waste tank 80% full", SOON, "Today: everybody out, shore plug out, empty the waste tank, then the cord in again.", "15-water-after-a-move"),
+    ("waste tank full", SOON, "Kitchen water and flush are off. Now: everybody out, shore plug out, empty the waste tank, then the cord in again.", "15-water-after-a-move"),
+    ("grey tank full", SOON, "The taps rest until it is empty. Everybody out, shore plug out, empty the grey tank, then the cord in again.", "15-water-after-a-move"),
     ("the garden refill never ends", SOON, "Look for a leak or a stuck valve in the garden.", None),
-    ("water goes to the garden without", SOON, "Look at the dosing machine and its valves.", None),
-    ("loops low and nothing delivered", SOON, "Look at the dosing machine and the loop size entered in it.", None),
+    ("water goes to the garden without", SOON, "Dosing machine off. Look at its valves.", None),
+    ("loops low and nothing delivered", SOON, "Leave the loops as they are and the dosing machine off. No loop is filled for now.", "9-garden-on-the-road"),
     ("garden too hot", SOON, "Shade and air the garden. Lamps are off.", None),
-    ("garden tank low", SOON, "Fill the garden tank.", None),
-    ("top up the garden water", HINT, "Fill the garden tank.", None),
+    ("garden tank low", SOON, "Leave it: no garden loop is filled until its water has a way of its own outdoors. Water the plants by hand.", "9-garden-on-the-road"),
+    ("top up the garden water", HINT, "Leave it: no garden loop is filled until its water has a way of its own outdoors. Water the plants by hand.", "9-garden-on-the-road"),
     ("NOT CHARGING", SOON, "Battery too cold or too hot to charge. Look at the battery box warmer.", None),
     ("outside power needed within", SOON, "Plan outside power, or use less.", None),
     ("low: plug in or start the truck", SOON, "Plug in outside power. With the truck: house windows shut and everybody out.", DARK),
@@ -232,10 +232,18 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
 ELSE = (SOON, "Read the panel by the door.", None)
 
 
-OUTDOORS = re.compile(r"garden's 25 L tank|[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook under the tank|[Dd]rain (the|them)|dirty tank|plug and battery|Read another thermometer|Look once whether|waste and grey tanks|garden tank|into (its|the) pan|top-up valve|breaker|Refill the heater|weigh again")      # work on steps, tanks and luggage
+OUTDOORS = re.compile(r"garden's 25 L tank|[Gg]rit |[Pp]ack today|[Ee]mpty (it|the|this)\b|[Ll]ook under the tank|[Dd]rain (the|them)|dirty tank|plug and battery|Read another thermometer|Look once whether|waste and grey tanks|garden tank|into (its|the) pan|top-up valve|breaker|Refill the heater|weigh again|[Ss]hore plug out|acid bottle|[Mm]achine off|breakers of|plants by hand")      # work on steps, tanks and luggage
 
 ALL_OUT = re.compile(r"(?i)every(one|body) (leaves?|goes outside) now|water and leave now|ready, leave|get out\b|wake up and leave|(?-i:STRONG WIND|LEAVE NOW)")      # the panel's ALL_OUT and strong wind; a test holds them equal
 
+
+
+ACID = "Look from the door. Floor or drain wet, or out of sight: everybody out, card 14. All dry: this waits, first follow the other alarm."
+
+
+def title(alarm):
+    """An alarm as a headline. Its own advice is cut off when it is long, or when it is about emptying and draining: there the handbook has newer rules, and the advice below follows them."""
+    head, _, rest = alarm.partition(": "); return "The dosing can is due" if alarm.startswith("dosing can: ") else head if len(alarm) > 90 or re.search(r"(?i)empt|drain|test it", rest) else alarm
 
 
 def no_plug(do):
@@ -254,8 +262,8 @@ def beside(v):
 def hold_back(do, live, go, lv=SOON, alarm=""):
     """The advice as it may stand beside a live frame or a call to leave: errands and windows wait, as on the panel."""
     if "away from the smoke" in do: return do      # the way for people whom the smoke holds inside
-    if (live or go) and do.startswith("Drain it outside"): return "This waits: first follow the other alarm."      # a leak of water is the smaller danger, at any level
-    if (live or go) and lv != DANGER and OUTDOORS.search(do): return "Hold the rail, step slowly." if "ICE CAN FORM" in alarm and not live else "This waits: first follow the other alarm."
+    if (live or go) and "drain it outside" in do: return "This waits: first follow the other alarm."      # a leak of water is the smaller danger, at any level
+    if (live or go) and lv != DANGER and OUTDOORS.search(do): return "Keep off the rear steps. Out by the front door; in bed by the bed window." if "ICE CAN FORM" in alarm and not live else ACID if "DOSING CAN IS FULL" in alarm else "This waits: first follow the other alarm."
     if go and lv != DANGER and re.search(r"(?i)\b(open|latch) (a|the) (bed |rear )?window", do): return "This waits: first follow the other alarm."
     return no_plug(do) if live else do
 
@@ -272,12 +280,12 @@ def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=(), straps=False):
     out = [item(DANGER, *(lambda t, c: (t, "Follow the card. Go back in only when the fire service or a technician says so." if k != "person" else "Ask what is wrong. Call for help.", c))(*EMERGENCY.get(k, (f"EMERGENCY: {k}", FIRE)))) for k in v.get("emergency") or []]
     for a in v.get("alarms") or []:
         lv, do, card = rule(a); do = hold_back(do, live, away, lv, a)      # the panel cuts these errands as well
-        out.append(item(lv, a.split(": ")[0] if len(a) > 90 else a, do, card))
+        out.append(item(lv, title(a), do, card))
     n = lambda k: v.get(k) if isinstance(v.get(k), (int, float)) else None; said = " ".join(v.get("alarms") or [])
     hint = lambda cond, title, do: out.append(item(HINT, title, do)) if cond else None
     soc = [n(k) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b") if n(k) is not None]
-    hint(n("level_fresh") is not None and n("level_fresh") < 35, "Drinking tank under a third", "Fill it soon." if not (live or away) else "This waits: first follow the alarms.")
-    hint(n("level_waste") is not None and 65 <= n("level_waste") <= 80, "Waste tank two thirds full", "Plan to empty it." if not (live or away) else "This waits: first follow the alarms.")
+    hint(n("level_fresh") is not None and n("level_fresh") < 35, "Drinking tank under a third", "Shore plug out first, then fill it soon." if not (live or away) else "This waits: first follow the alarms.")
+    hint(n("level_waste") is not None and 65 <= n("level_waste") <= 80, "Waste tank two thirds full", "Plan to empty it: everybody out, shore plug out, empty it, cord in again." if not (live or away) else "This waits: first follow the alarms.")
     shore = v.get("shore_ok") is True; line = (LIMITS or {}).get("both_c" if shore else "battery_c")      # card 4, read by limits.py
     if line is None: own = (*own, (SOON, "The limits from the handbook are missing on this server", "Use the printed cards."))
     out += [item(*o) for o in own]; cold = line is not None and n("t_out") is not None and n("t_out") < line
@@ -287,7 +295,7 @@ def todo(v, blind_s=0, backup_days=None, hour=12, most=8, own=(), straps=False):
     hint(line is not None and n("t_out") is not None and line < n("t_out") < max(5, line + 5) and not 8 <= hour < 16, "Cold night ahead?", "The house does not know the forecast. Page Sleep here: type it in, and see what speaks against staying.")
     hint(n("t_out") is not None and n("t_out") >= 22 and v.get("screens_down") is False and "HOT DAY" not in said and 7 <= hour < 18, "Warm day", "Outside screens down now: they help only when they are down before the heat.")
     hint(max((n(k) or 0 for k in ("co2_a", "co2_b"))) > 1200 and "air" not in said and not (live or away), "Air is getting stale", "Open a bed window for ten minutes. Rear and bath window stay shut while the diesel heater runs.")
-    hint(len(soc) == 4 and min(soc) >= 95 and (n("charge_w_a") or 0) + (n("charge_w_b") or 0) > 800 and v.get("mode") == "HOME", "Batteries full and the sun shines", "Good time to cook, wash or bake.")
+    hint(len(soc) == 4 and min(soc) >= 95 and (n("charge_w_a") or 0) + (n("charge_w_b") or 0) > 800 and v.get("mode") == "HOME", "Batteries full and the sun shines", "Good time to cook or bake.")
     hint(v.get("mode") == "MAINT", "Maintenance", "Turn the knob back when the work is done.")
     hint(backup_days is None or backup_days > 2, "No fresh backup of this server", "Look at the page Server.")
     out.sort(key=lambda x: -x["level"]); more = len(out) - most
