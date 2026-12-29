@@ -2,6 +2,7 @@
 # What one sees from outside: roof panels with their mounts, wheels, lamps, number plate, frame of the garden window. mm, plan axes. Read by models/outside.py.
 # Outer sizes are the plan's blocks (floor plan 5). Every size without a source word is ASSUMED. Bought things are our own simplified drawings. Nothing here is shown to be strong, tight or legal.
 plan: gooseneck-7400
+moved: {"roof panel rear, crosswise": [3675, 4767, 160, 2214, 2600, 2635]}      # 114 toward the door side: room for the tanks' vent, reports/gate-3/shell-open-points.md
 blocks:              # last read from floor plan 5, 5844de14; the plan file wins when it is there
   roof panel far 1: [-2516, -462, 1143, 2235, 2600, 2635]
   roof panel far 2: [-452, 1602, 1143, 2235, 2600, 2635]
@@ -30,20 +31,23 @@ roof:                # sim/roof-mounts/mounts.py and roof-panel-mounts.md of gat
   box: [110, 60, 14]                 # junction box
   no_wires: ["roof panel rear, crosswise"]        # OPEN: only 9 mm lie between it and panel far 3, a wire's end needs 45
 wheel: {rim_wide: 178, sheet: 8, groove: [9, 9], lugs: 8, circle: 165, hub: 124}      # tyre and rim size: cad/route/trailer.yaml. 8 bolts on 165 mm (6.5 in) are usual for this axle class, ASSUMED
-lamp: {housing: 45, lens: 14}
+lamp: {pad: 2.9, housing: 45, lens: 14}
 plate: {t: 1.5, lamp: [70, 9, 24]}
 marker: {n: 5, size: [22, 95, 22]}
 side_lights: {reflector_high: 28, front: {y: [[-110, -15], [2161, 2256]], z: [2370, 2395], x: -2590, out: 20}}      # front lamps: reports/gate-2/plan-5-ways-out.md, 20 deep chosen here. Legal has to confirm all of them
+rear_marks:          # reports/gate-3/legal-page-finish.md, section 1: what the drawing lacked. Red-white tape along bar and sides still to be drawn
+  reflector: {d: 80, t: 6, y: [140, 2006], z: -260}      # on the guard bar beside each tail lamp, middle 585 over the road; round, size chosen
+  white: {x: 4814.55, t: 0.3, wide: 50, long: 300, in: 2, lying_z: 2513, standing_z: 2038}      # both upper corners: one strip over the lamp, one below it, at least 75 from its lens
 window: {bead: 18}
-wall: {proud: 2.2}     # the shell's outside angles stand up to 2 proud of the skin
+wall: {proud: 2.2, pad: 1.4}     # the shell's outside angles stand up to 2 proud of the skin
 hatch: {gap: 4, t: 40, seal: 12, latch: [90, 34, 3], kg: 4.5}      # bay hatch, hinged at the top; how it opens and seals is not designed
-grille: {border: 22, t: 10, step: 18, slot: 10, names: [exchanger outlet, hood air flap, hood outlet, bed air intake]}      # weather grilles over the plan's holes in the walls; free area and rain not checked
+grille: {border: 22, t: 10, step: 18, slot: 10, names: [hood air flap, hood outlet]}      # weather grilles over the plan's holes in the walls; free area and rain not checked
 openings:            # last read from floor plan 5; the plan file wins when it is there
   bay hatch: {side: far, u: [2246, 3046], v: [1450, 2350]}
-  exchanger outlet: {side: sun, u: [50, 190], v: [1980, 2110]}
+  exchanger outlet: {side: sun, u: [50, 190], v: [1980, 2250]}
   hood air flap: {side: far, u: [360, 860], v: [2075, 2295]}
   hood outlet: {side: far, u: [3866, 3986], v: [2270, 2390]}
-  bed air intake: {side: far, u: [90, 310], v: [2215, 2325]}
+  bed air intake: {side: far, u: [90, 310], v: [2215, 2395]}
 body: {length: 4676, width: 2146}
 not_drawn:
   - ["Two lengthwise wires of each roof panel, all wires of the crosswise one, wire screws, panel cables", "their ends have no agreed place"]

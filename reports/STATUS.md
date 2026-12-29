@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Outdoor climate units inside the road width (2026-12-29)
+
+- **Units, trays and valves move 60 mm toward the sun side:** the valve covers end 7 inside the line of 2,438 (DEC-004); in house draft 13 they stood 53 over it, house 2,491. [The page](gate-3/units-inside-width.md) has the coordinates. Wall plates agreed with the shell.
+- **Open, blocks the rear steps:** the landing's handrail (19 into the units) and the stand that takes the steps off (35) have to be designed anew. First ideas failed the separate reader's check; the rear steps stay out of use until then.
+- Front door's handle (4) and two weather grilles (3) still stand over the line; their owners bring them in.
+- Unproven: the real unit's width with its valve cover, 65 ASSUMED. Next: one full build of the house model. Still to be copied to Kurt's computer.
+
 ## Cold evenings on a post: a cure for the 90% test (2026-12-29)
 
 - **Few cold nights pass the test at 20:00 as planned (Minneapolis 4 of 152, Seattle none), because half A alone falls:** hot water, sockets and heating meet on it. [The page](gate-3/cold-evenings.md), SIMULATED.

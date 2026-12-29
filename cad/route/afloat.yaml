@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Parts that touch nothing in the drawing of the whole house, each with its reason. Read by afloat.py. parts: start of the number; an island counts as known when every part of it is named in one entry. An entry that fits nothing any more fails the check.
+known:
+  - {parts: [PWR-BAT-1], why: "battery pack: 3 mm of air stay between its cradles and the frame until the rear cross tube moves to x 1,404 (trailer's next commit)"}
+  - {parts: [CLI-HPM-4003], why: "air flap of a bought climate unit, its pins are inside the maker's body"}
+  - {parts: [CLI-HPM-4032, CLI-HPM-4052, CLI-HPM-4103], why: "fan wheel of a bought fan: turns on the maker's motor, whose hub is left out of the outline"}
+  - {parts: [INT-BED-4032], why: "lamp glass 2 mm under the hood of a bought lamp, held inside it"}
+  - {parts: [INT-KIT-4015], why: "lever of a bought tap, its pin is inside the tap"}
+  - {parts: [AUT-CTL-4002, AUT-CTL-4], why: "door of the control cabinet with what sits on it: hinge and seal of the bought cabinet are left out"}
+  - {parts: [GRW-DOS-3], why: "dosing machine as its own drawing shows it: brackets of pumps, valves, tray and cable-tied hoses are left out there. The frame itself stands in its holder (dosing_hold_fit.py)"}
+  - {parts: [INT-STP-437], states: [home], why: "handrail post in its socket, 2 mm of play all round; it stands on the socket's floor, still to be drawn"}

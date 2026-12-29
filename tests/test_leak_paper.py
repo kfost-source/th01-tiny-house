@@ -23,7 +23,7 @@ def test_valves_help_the_pump_and_leave_the_face_over():
 
 def test_fans_running_and_landing():
     assert [round(100 * L.blowing(490, n)) for n in (4, 3)] == [33, 41]
-    q = L.landing(); assert round(100 * q["joint_at_head_height"][490.0]) == 279 and q["beside_the_units_mm"] == 65 and q["pans_over_the_doorway_mm"] == (109, 123) and round(100 * q["ground_calm"]["lower"]["one minute"]) == 63
+    q = L.landing(); assert round(100 * q["joint_at_head_height"][490.0]) == 279 and q["beside_the_units_mm"] == 5 and q["pans_over_the_doorway_mm"] == (109, 123) and round(100 * q["ground_calm"]["lower"]["one minute"]) == 63
 
 
 def test_vents_keep_their_distance_from_the_air_we_draw_in():

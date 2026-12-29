@@ -35,7 +35,6 @@ def floor(g):
     q = D["floor"]; top = q["top"] - .02; b = q["bush"]; (cd, ct) = b["collar"]; plates = []; at = {t: [] for t in q["thick"].values()}
     for n, R in FP.PLATES.items():
         t = q["thick"][n]; s = fuse([[*r, top - t, top] for r in R])
-        if n == "3": a, b_, e = *q["drain"]["at"], q["drain"]["side"] / 2; s = s - cube([a - e, a + e, b_ - e, b_ + e, -30, 9])
         for x, y in floor_bolts()[n]: s = s - rod(b["d"] / 2 + .05, 30, (x, y, -20))
         at[t] += floor_bolts()[n]; s = one(s); plates.append(s); g.add(f"FLR-420{n}", f"Plate {n} under the floor's top skin at garden and dosing machine, {t} mm, provisional", s, [A0], "FIN-ALU-MILL", "aluminium")
     for i, (t, P) in enumerate(at.items()):      # from the plate's upper face down, the collar under the plate
@@ -56,6 +55,33 @@ def wall(g):
             if len(at) != 1: raise SystemExit(f"wall plate {side} {j + 1}: {len(at)} bolts")
             s = s - rod(b["d"] / 2 + .05, 20, (x0 - 5, *at[0]), "x"); g.add(f"WLL-42{i}{j + 1}", f"Plate behind the rear wall's outer skin, outdoor units, {side} {j + 1}, provisional", s, [A0], "FIN-ALU-MILL", "aluminium")
     s = rod(b["d"] / 2, b["long"], (-b["long"], 0, 0), "x") + rod(cd / 2, ct, (x0 - x1 - ct - .05, 0, 0), "x") - rod(b["thread"] / 2 + .05, 30, (-20, 0, 0), "x"); g.add("WLL-4221", "Bush M8 with a collar in a wall plate of the outdoor units", s, [(x1, y, z) for y, z in bolts], "FIN-QO-STEEL", "stainless")
+
+
+def inner(g):
+    """Plates behind the inner skin with bushes M6."""
+    q = D["inner"]; b = q["bush"]; cd, ct = b["collar"]; skin = .8; e = q["gap"]; at = {}
+    for i, (name, v) in enumerate(q["plates"].items()):
+        u0, u1, z0, z1 = v["box"]; t = v["t"]; sun = v["wall"] == "sun"; far = skin + e; bolts = v["bolts"]
+        s = cube([u0, u1, -far - t, -far, z0, z1]) if sun else cube([4676 + far, 4676 + far + t, u0, u1, z0, z1])
+        for u, z in bolts:
+            if not (u0 < u < u1 and z0 < z < z1): raise SystemExit(f"plate {name}: bolt {u}, {z} lies outside")
+            s = s - (rod(b["d"] / 2 + .05, 40, (u, -30, z), "y") if sun else rod(b["d"] / 2 + .05, 40, (4670, u, z), "x")); at.setdefault((sun, t), []).append((u, z))
+        g.add(f"WLL-426{i + 1}", f"Plate behind the inner skin: {name}, provisional", one(s), [A0], "FIN-ALU-MILL", "aluminium")
+    for i, ((sun, t), P) in enumerate(at.items()):
+        ax = "y" if sun else "x"; o = lambda n: (0, n, 0) if sun else (n, 0, 0); far = skin + e + t + .05
+        s = rod(b["d"] / 2, b["long"], o(-b["long"]), "y") + rod(cd / 2, ct, o(-far - ct), "y") - rod(b["thread"] / 2 + .05, 40, o(-20), "y") if sun else rod(b["d"] / 2, b["long"], (0, 0, 0), "x") + rod(cd / 2, ct, o(far), "x") - rod(b["thread"] / 2 + .05, 40, o(-20), "x")
+        g.add(f"WLL-427{i + 1}", f"Bush M6 with a collar in a plate of {t} mm behind the {'sun wall' if sun else 'rear wall'}'s inner skin", s, [(u, 0, z) if sun else (4676, u, z) for u, z in P], "FIN-QO-STEEL", "stainless")
+
+
+def door_stay(g):
+    """Plate, sleeves, bolts and foot that hold the glass door's stay to the rear wall."""
+    q = D["door_stay"]; P = q["bolts"]; e = D["inner"]["gap"]; skin = .8; a, b = 4676 + skin + e, 4813; t = q["plate"]["t"]; f = q["foot"]; (sd, sw), (hd, hh), (nw, nh) = q["sleeve"], q["head"], q["nut"]; r = 4.05; at = [(0, y, z) for y, z in P]
+    s = cube([a, a + t, *q["plate"]["box"]]); foot = cube([b + .05, b + f["t"], *f["box"]]) - cube([b, b + f["over_angle"][1], *f["box"][:2], 0, f["over_angle"][0]])
+    for y, z in P: s = s - rod(r, 40, (a - 9, y, z), "x") - rod(hd / 2 + .1, hh + .1, (a, y, z), "x"); foot = foot - rod(r, 40, (b - 9, y, z), "x")
+    g.add("WLL-4281", "Plate behind the inner skin for the stay of the glass door, provisional", one(s), [A0], "FIN-ALU-MILL", "aluminium"); g.add("WLL-4282", "Foot outside for the stay of the glass door, glued and sealed, provisional", one(foot), [A0], "FIN-ALU-MILL", "aluminium")
+    g.add("WLL-4283", "Sleeve round a bolt of the door's stay, from plate to foot", rod(sd / 2, b - a - t - .1, (a + t + .05, 0, 0), "x") - rod(sd / 2 - sw, 200, (a, 0, 0), "x"), at, "FIN-ALU-MILL", "aluminium"); end = b + f["t"] + .05 + nh + 1
+    g.add("WLL-4284", "Bolt M8 of the door's stay, head sunk into the plate", rod(4, end - a - .05, (a + .05, 0, 0), "x") + rod(hd / 2, hh, (a + .05, 0, 0), "x"), at, "FIN-QO-STEEL", "stainless")
+    g.add("WLL-4285", "Lock nut M8 of the door's stay", rod(nw / 2, nh, (b + f["t"] + .05, 0, 0), "x") - rod(r, 30, (b, 0, 0), "x"), at, "FIN-QO-STEEL", "stainless")
 
 
 def edge(p):
@@ -92,8 +118,12 @@ def leads(g, p):
     return k.parts
 
 
+def bead(g):
+    q = D["bead"]; x, (y0, y1), z, (w, h) = q["x"], q["y"], q["z"] + .05, q["size"]; g.add("WHL-4001", "Bead glued along the rear edge of the wheel cover, sun side, so that water runs to the dosing machine's tray", cube([x - w, x, y0, y1, z, z + h]), [A0], "FIN-QO-SEAL", "rubber")
+
+
 def parts(p):
-    g = Group("SHL"); floor(g); wall(g); more = leads(g, p); return g.parts + more
+    g = Group("SHL"); floor(g); wall(g); inner(g); door_stay(g); bead(g); more = leads(g, p); return g.parts + more
 
 
 def work(p, keep, more=()):
@@ -102,7 +132,7 @@ def work(p, keep, more=()):
     def bush(q): return [q.shape.moved(a) for a in q.at]
     inside = [s for q in new if q.number[5:14] in ("SHL-FLR-4", "SHL-WLL-4") for s in bush(q)]; b = D["floor"]["bush"]["thread"] / 2
     fill = [rod(b + .1, D["floor"]["bush"]["long"] + 1, (*v, D["floor"]["top"] - D["floor"]["bush"]["long"] - .9)) for P in floor_bolts().values() for v in P]      # room for the bolts in the bushes
-    wall_ = [rod(D["wall"]["bush"]["thread"] / 2 + .3, 30, (D["wall"]["x"][1] - 12, y, z), "x") for y, z in outdoor_units.wall_bolts()]; tools = [(s, s.bounding_box()) for s in inside + wall_ + [cut, tube, *more_]]; low = [(s, s.bounding_box()) for s in fill]
+    wall_ = [rod(D["wall"]["bush"]["thread"] / 2 + .3, 30, (D["wall"]["x"][1] - 12, y, z), "x") for y, z in outdoor_units.wall_bolts()]; q = D["inner"]["bush"]; wall_ += [rod(q["thread"] / 2 + .05, 11, (u, -10.5, z), "y") if v["wall"] == "sun" else rod(q["thread"] / 2 + .05, 11, (4675.5, u, z), "x") for v in D["inner"]["plates"].values() for u, z in v["bolts"]]; tools = [(s, s.bounding_box()) for s in inside + wall_ + [cut, tube, *more_]]; low = [(s, s.bounding_box()) for s in fill]
     for q in keep:
         if q.number[5:8] != "SHL": continue
         for s, c in tools + (low if "foam" in q.description else []):
@@ -111,7 +141,12 @@ def work(p, keep, more=()):
                 left = q.shape - s; whole = one(left)
                 if left.volume - whole.volume > 60: raise SystemExit(f"{q.number} {q.description}: a hard point cuts it into pieces, {left.volume - whole.volume:.0f} mm3 loose")
                 q.shape = whole
-    return new
+    k = Group("SHL"); B = {n: v for n, v in D["blocks"].items() if n != "kg_m3"}
+    for i, (n, v) in enumerate(B.items()):
+        q = [q for q in keep if q.description == v["foam"]]
+        if len(q) != 1: raise SystemExit(f"foam block {n}: {len(q)} parts are called {v['foam']}")
+        c = cube(v["box"]); s = one(q[0].shape & c); q[0].shape = one(q[0].shape - c); k.add(f"WLL-425{i + 1}", f"Block of PVC foam of 80 kg/m3 in the wall, {n}, provisional", s, [A0], "FIN-FOAM-FIRM", kg=round(s.volume * D["blocks"]["kg_m3"] * 1e-9, 3), label="ASSUMED")
+    return new + k.parts
 
 
 def split_strip(q, p):

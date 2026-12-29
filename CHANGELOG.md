@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Outdoor climate units inside the road width of 2,438 (`reports/gate-3/units-inside-width.md`): units, trays and valves 60 mm nearer to the sun side, widest part 7 inside the line instead of 53 over; mount mirrored, wall plates agreed with the shell. The rear landing's handrail and the steps' stand clash now and have to be designed anew; the rear steps stay out of use until then.
 - Cold evenings on a post (`reports/gate-3/cold-evenings.md`, `sim/controls/evening_cures.py`): the post's 24 A shared 14 and 10, showers over by 16:00 and charging to 100% bring 151 of 152 cold nights in Minneapolis through the 90% test in place of 4, with the garden whole. Proposal; the test stays as strict as it is.
 - Quick to move, trailer (DEC-095, `reports/gate-4/quick-move-trailer.md`, `sim/gooseneck/quick_move.py`): chains from the pin beam with reach rods and soft links, slip adapters for one driver, hub record indoors, side plates and hooks for the two new steps; storm strap point at x 3,305
 - Wiring with solar panels on the roof only (DEC-093, `reports/gate-3/solar-on-roof-wiring.md`, `electronics/power/roof_split.py`): ground strings, leads, inlet and two controllers out of the power files; six roof panels as three rows of two, two rows on half A; hookup days with that row fixed, 182 to 278 a year without a garden. Lid of the low power box lies inside the wall and shuts with the cord in; the cord goes into the post only after that. A tape of its own in the trough under the dosing machine, silent while the can is out.

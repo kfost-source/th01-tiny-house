@@ -2,29 +2,11 @@
 # Places for what wiring's round 8 asks of the drawing (reports/gate-3/wiring-warm-trays.md) and what earlier rounds left open. mm, plan axes. Read by models/electric_places.py. PROVISIONAL.
 # All places and sizes here are ASSUMED, chosen for the drawing; no product is chosen, and an electrician still has to judge all of it.
 plan: gooseneck-7400
-rear_boxes:          # indoors on the rear wall between door and sink: beside the column of air under the leak fans (those start at y 1,612), off the bowl, dry, warm, reached standing, no cable of a service switch outdoors
-  x: [4571, 4675.9]  # lid's side, wall's side
-  y: [1496, 1592]
-  high: 220
-  sheet: 1.2
-  lid: 2
-  halves: {garden: 1540, rooms: 1250}      # low edge z; two closed boxes, 70 of air between them for the cables
-  parts:             # inside, from the box's own low corner: y, z, size x, y, z; two-pole devices 36 wide
-    garden: {5 mA switch of the garden unit: [10, 120, 70, 36, 88], 5 mA switch of the upper tray: [50, 120, 70, 36, 88], relay KYR that picks the lower tray's feed: [10, 22, 65, 36, 80], fuses of the garden half: [50, 22, 60, 36, 80]}
-    rooms: {5 mA switch of the rooms unit: [10, 120, 70, 36, 88], 5 mA switch of the lower tray: [50, 120, 70, 36, 88], fuses of the rooms half: [50, 22, 60, 36, 80]}
-  glands: {d: 20, long: 14, y: [20, 48, 76], x: 4640}      # under each half
-  bridge: {d: 12, y: 76, x: 4600}      # the one short cable from KYR down to the rooms half, in its own two glands
-  kg: {body: 0.25, lid: 0.08, part: 0.06}
-rear_switch:         # opens both feeds with all poles, can be locked; a full wall between its two decks. 70 under the lower box
-  box: [4591, 4675.9, 1496, 1592, 1050, 1180]
-  knob: {d: 52, deep: 22, bar: [12, 60, 14], hole: 7}
-  kg: 0.35
-label: {box: [4675, 4675.9, 1496, 1592, 930, 1030], text: "Trays and units have two feeds. Open the rear switch, lock it, then test."}
 hob_buttons:         # START and END of the hob's request, right of the pan and over the tap; timers and contactors sit in the power bay's block
   box: [4425, 4545, 2106, 2145.9, 1230, 1330]
   button: {d: 24, out: 9, x: [4457, 4513]}
   kg: 0.35
-outdoor_thermostats: {size: [40, 30, 60], under the house: [4560, 700, -199.3], on the door side's wall: [3560, 2283.1, 1250]}      # low corners; two makes, two cables. The second one: shade and distance from lamps still to be checked on the site
+outdoor_thermostats: {size: [40, 30, 60], under the house: [4560, 700, -199.3], under the raised front part: [-1500, 1990, 1021]}      # low corners; two makes, two cables. The second one: electronics/power/bay.yaml, in the shade
 kitchen_frost_sensor: {d: 8, long: 20, at: [4645.3, 2092, 85.1]}      # lowest cold corner of the sink cupboard, on its floor and end board
 tank_mats:           # between tank and foam (30) of both dirty tanks: two mats, a half each; between them two thermostats with cut-out and fuse, and the contact at 2 °C
   foam: 30
@@ -33,6 +15,20 @@ tank_mats:           # between tank and foam (30) of both dirty tanks: two mats,
   mat: {edge: 45, t: 2, gap: 40}
   thermostat: {size: [70, 20, 14], x: [100, 300]}      # from the tank's outline
   contact: {size: [24, 16, 12], x: 450}
+low_box:             # box, hatch and lid's rim: electronics/power/low_box.yaml (4fc5989e). Chosen here: how deep the pocket behind the hatch is, its devices as outlines, hinge and catches
+  kg: 14             # the box with all in it, as the plan has it; the lid comes on top
+  pocket: 100
+  lid: {t: 3, gap: 2, rim_from: 34, hinge: 5, catch: [24, 6, 24], inset: 40}      # sits inside the opening, the rim's edge flush with the wall: the house may grow by 18 in width only. The side rims begin 34 below the hinge line, so that they clear the opening's upper edge as the lid swings up. Open it reaches 222 past the wall
+  lip: 12            # rubber lip along the lower edge, where the cable leaves
+  devices: {shore plug: [225, 295, 60, -330, -260], earth-fault switch: [325, 385, 45, -350, -250], display of the guard: [410, 465, 25, -330, -270]}      # x from, x to, how far out of the pocket's back, z from, z to
+fan_buttons:         # doorway fan's ON and OFF beside the main switch, on the bath wall
+  box: [1210.1, 1232, 800, 890, 1355, 1425]
+  button: {d: 22, out: 9, y: [823, 867]}
+  kg: 0.15
+can_reset:           # reset button and lamp "Stopped" at the dosing machine, on the garden's rear post over its 24 V switch
+  box: [3150, 3186, 844.2, 864.2, 1215, 1295]
+  button: {d: 22, out: 9, z: 1235}
+  lamp: {d: 16, out: 6, z: 1273}
+  kg: 0.15
 not_drawn:
-  - ["Contactors, timers of the hob's request, 20 A converters, change-over relays", "inside the power bay's block, wiring orders them there"]
-  - ["Cables from the rear boxes to units and trays", "through the refrigerant pipes' two holes, one feed each; way still to be drawn"]
+  - ["Stay, cord and hinge pin of the low box's lid, drains in its rim", "wiring; the lid is drawn shut"]

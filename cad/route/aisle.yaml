@@ -1,0 +1,49 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What lies in the aisle on the road and what holds it, the bath's curtain, rinse tub and cans, and the two air slots in the side walls. mm, plan axes. Read by models/aisle.py. PROVISIONAL.
+# places: reports/gate-2/plan-5-places.md; stops: sim/loading/step_stops.py; rings, slots: reports/gate-3/shell-open-points.md section 4b. "chosen": ASSUMED, chosen here for the drawing.
+plan: gooseneck-7400
+blocks:              # last read from the plan of DEC-084; models/shapes.py takes the plan's own places
+  folding cans for rinse water: [1410, 1478, 440, 740, 12, 312]
+  "rinse tub, folded": [1480, 1550, 440, 740, 12, 612]
+  bar over the garden window: [2931, 2969, 40, 800, 2355, 2393]      # drawn by undercarriage.py with the whole rinse
+  "stop bar of the folded steps, front": [2470, 2490, 894, 1511, 0, 60]
+  "stop bar of the folded steps, rear": [3834, 3854, 864, 1541, 0, 60]
+  "stop bar of the crates, front": [3925, 3945, 895, 1505, 0, 60]
+  "stop bar of the crates, rear": [4607, 4627, 895, 1505, 0, 60]
+  handrail posts and tube of the rear steps: [3650, 4655, 870, 1065, 400, 500]
+  "stool, flat, on the crates": [3944, 4655, 1075, 1393, 400, 451]
+  third strap, over the folded steps: [2440, 3884, 1077, 1103, 198, 202]
+  third strap, over the crates: [3944, 4575, 1077, 1103, 521, 525]
+  mat under the crates: [3945, 4539, 900, 1500, 0, 10]
+  "stay of the glass door, against the wall": [4813, 4850, 365, 1080, 40, 115]
+  bath curtain: [1181, 1209, 900, 1608, 20, 2050]
+rings:               # flush cups in plates under the floor's top skin
+  at: [[2440, 1090], [2440, 1420], [3884, 1090], [3884, 1420], [4575, 1090], [4575, 1420]]
+  plate: {side: 160, t: 8, top: -3, rear_x: [4470, 4630]}      # the last two sit 25 off their plates' middle
+  cup: {d: 60, t: 3, deep: 18, ring: [38, 6]}      # depth and ring chosen
+  bolts: 90          # two M8 beside each of the four front rings hold a stop's foot
+stops:
+  tube: 3
+  corner: {long: 50, along: 30, t: 5, high: {front: 95, rear: 165}}
+  foot: {side: 120, t: 8, rib: [8, 40]}
+  crates: {along: 90, noses: [[985, 1005], [1235, 1255]], foot_from: 4541}      # rear bar: noses past the rings to the crates, y chosen; corners long enough to hold the crates sideways, chosen
+crates: {box: [3945, 4539, 900, 1500, 10, 400], t: 3, lid: 12, kg: 1.8}      # two side by side; empty weight ASSUMED, what lies in them is cargo in the list
+tub: {road: [3945, 4545, 1084, 1384, 459.6, 529.6], kg: 1.2}
+cans: {kg: 0.4}      # stay in the entrance cupboard on the road too (plan-5-places.md)
+stay: {wall: 4813, leaf: 4783, x: 4838, tube: [20, 2], y: [420, 868], z: 80, eye: 10, slide: 20, rail: [846, 1074], back: [2.05, 14], foot: 5}      # shell be29d809 section 4e: eye y 420, z 80, at most 25 off the wall; bar 448, slide 168 from the hinge line shut and 350 open. The rest chosen
+straps: {wide: 25, t: 1.5, kg_m: 0.05, kg: 0.6, steps: [[2459, -8.2], [2461, 70], [2492, 200], [3832, 200], [3863, 70], [3865, -8.2]], crates: [[3900, -8.2], [3932, 402], [4554, 402], [4559, -8.2]], third_y: 1090, third: {steps: [5.4, 5], crates: [7.2, 5]}}      # x and z of their middle line; over each load two as a cross, then a third straight along y 1,090 (shell section 4e), drawn that much farther out and higher so that the ends lie on each other in the ring; cam buckle, tightened by hand to 0.6 kN at most. Over the crates they press on the lids; the stool lies on them, since it is longer than the straps' span (interior drew the strap over stool and tub)
+belts: {x: [3990, 4490], wide: 25, t: 1.5, z: 8.4, kg: 0.3, round: [[1502.05, 8.4], [1502.05, 402], [1480.95, 560.95], [1429.05, 560.95], [1083.9, 530.6], [870.05, 500.95], [870.05, 399.5], [899.05, 390], [899.05, 8.4]]}      # round crates and load together, y and z of the inner face; let into the mat; weight ASSUMED, two of them
+curtain: {rail: 12, t: 1.5, open: [1420, 1604], waves: 7, kg: {rail: 0.6, cloth: 1.0}}      # drawn open toward the rear; waves chosen
+slots:               # wall, x, cut in height, slot outside, duct inside. The cut's edges are closed by the house's own strip: that is the glued box
+  exchanger outlet: {side: sun, x: [50, 190], cut: [1980, 2250], out: [1980, 2110], in: [2110, 2250]}
+  bed air intake: {side: far, x: [90, 310], cut: [2215, 2395], out: [2215, 2325], in: [2299, 2395]}
+  plate: 2
+  fall: 8            # floor of a box falls outward so much; chosen
+  blade: {t: 1.5, deep: 24, pitch: 18, close: 6.5, snow: 26}      # blades inside the slot, nothing stands proud of the wall; close ones on the intake's upper 26 against blown snow (climate, 2026-12-28)
+  strip: {x: [310, 360], z: [2190, 2395], t: 2}
+undrawn:
+  - ["Belt round the crates' heap and four loops round what lies on it", "steps-on-and-off.md; SAF-08 stays unmet in the aisle until shell has counted it and a pull test has passed"]
+  - ["Glass door's stay: spring bolt, lever at handle height, flat bar for 150 degrees, stop", "door maker, interior"]
+  - ["Buckles, boards for the flights' wheels, stand for taking the steps off", "later draft"]
+  - ["Four plastic blocks of 58 under the folded steps' links, buckles, screws", "still to be drawn"]
+  - ["Turns of both ducts inside the walls", "drawn as boxes in the walls; the ducts themselves: air_ducts.yaml"]

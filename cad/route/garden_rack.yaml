@@ -14,6 +14,7 @@ liner: 1.5875
 lip: 15              # turned inward: the study takes it off the growing area
 root_tray: {x: [2123, 3098], y: [0, 780], low: 546.1, rim: 60, tilt: 0.04, ribs_x: [2367, 2610, 2854], ribs_y: [27, 756], bar: [80, 3], outlets: [[2140, 720], [2140, 600]], outlet_r: 16, spout: {x: [2125, 2205], deep: 8, to_y: 803}, packers_x: [2170, 2460, 2760, 3060], packer: 40}      # one tray that leans to its corner on the walkway side, garden/open_points.py; packers: eight blocks between rails and tray, their places and length along the rail chosen here
 trays: {short: 40, first: 28, along: 490, deep: 780, rim: 60, ribs: 3, z: 543.1, y: 0, wall: 40, length: 1530, wall_to_front: 800, feet: [565, 1301], top: 2425}
+rear_bolts: {x: 3117.3, stand: 40, low: 690, up: 2335, block: [25, 120], tube: [20, 10], sleeve: [10, 6.4], slot: [10.5, 20], washer: [18, 1.6], head: [10, 5], into: 9.5}      # reports/gate-3/garden-draft12.md section 6; sleeve's bore, washer and head chosen
 ties_z: [560, 1475, 2370]          # chosen here; the study counts three
 lamp_rails_z: [1350, 1850]
 top_rail_y: 40      # clear of the glued angle at the roof's edge; chosen here
@@ -29,7 +30,7 @@ hand:                # [what, kg in the list, parts of the model]
   - [Front rail with its two feet, 3.02, [GRW-SHV-3011, GRW-SHV-3012]]
   - [Back rail, 1.16, [GRW-SHV-3013]]
   - [Flat bar and eight packers under the root tray, 1.43, [GRW-SHV-3007, GRW-SHV-304]]
-  - [End frames beside the window, 8.92, [GRW-SUN-3021, GRW-SUN-3022, GRW-SUN-3023]]
+  - [End frames beside the window, 8.92, [GRW-SUN-3021, GRW-SUN-3022, GRW-SUN-3028, GRW-SUN-3023]]
   - [Lamp rails, 2.24, [GRW-SUN-3024]]
   - [Vine gutter with liner, 2.39, [GRW-SUN-3025, GRW-SUN-3026]]
   - [Top rail for the strings, 1.16, [GRW-SUN-3027]]
