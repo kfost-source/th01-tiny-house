@@ -9,8 +9,8 @@ floor:               # shell, item 8
 wall:                # shell, item 2: behind the outer skin of the rear wall, foam stays whole behind them
   x: [4806.8, 4811.8]
   plates:            # y0, y1, z0, z1
-    door side: [[1631, 1711, 0, 120], [1631, 1711, 420, 540], [1611, 1731, 680, 840]]
-    corner side: [[2024, 2144, 0, 120], [2064, 2144, 420, 540], [2024, 2144, 660, 860]]
+    door side: [[1615, 1695, 0, 120], [1615, 1695, 420, 540], [1595, 1715, 680, 840]]
+    corner side: [[2008, 2144, 0, 120], [2048, 2144, 420, 540], [2008, 2144, 660, 860]]
   bush: {d: 13, long: 10, collar: [20, 1.5], thread: 8}      # M8, 10 long with a collar; diameters chosen
 inner:               # reports/gate-3/shell-open-points.md section 4: behind the inner skin, bushes flush with it, M6
   gap: 0.02
