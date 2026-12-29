@@ -1,5 +1,7 @@
 # Warm trays round shell's uprights: shape, spill, frost, pipes, feet
 
+> **Newer, 2026-12-29: [units-inside-width.md](units-inside-width.md).** Units, trays and posts stand 60 nearer to the sun side; it holds the y values that count.
+
 **2026-12-27. PROVISIONAL, design stage: CALCULATED by hand and small programs, tried against the solids of house draft 11; the cold test is planned. This page wins over [meltwater.md](meltwater.md) on the shape of the trays, their cable, falls when the house leans, refrigerant pipes and the units' feet.** Mounts: [shell-rear-units.md](../gate-2/shell-rear-units.md). **Two fresh readers.** The first stopped the wall bolts and the posts and found nine more points; the second read the mends: trays yes, posts through the arm yes, seven smaller corrections. Those, the struts back in place and the weights of section 7 are read by their author only.
 
 **In short**
@@ -112,7 +114,7 @@ A plane model of the sheet (5 mm grid, sheet alloy with 160 W/mK, ASSUMED) with 
 - **Spare length:** one flat coil, 250 across, on the wall over the upper unit. The [set's manual](https://hvacdirect.com/media/pdf/Infinity-DIYC-LS-R454B-im-en-01-080725.pdf) allows bends of 100 radius and more, at most three times. **This way has more bends than three: the maker has to say whether that means one spot or the whole pipe.** Else a pipe cut to length and filled by the technician.
 - **A sister unit's [manual](https://hvacdirect.com/media/pdf/Infinity-DIYC-MZ-ODU-im-om-en-01-060325(16122300A25232).pdf) asks for 3 m of pipe at least, against shaking and noise.** The garden pair needs its coil for that.
 - **For SAF-25: no joint near the rear door.** The rooms unit's hole lies 100 from the door's side. Its pipes run over the door in one piece, and the joint goes to the sun side of the hole, pressed and permanent, or down to the valves (a screwed one is forbidden indoors, [climate-draft12.md](climate-draft12.md), section 4).
-- **Valves:** ASSUMED on the corner side, as such units usually have them. Then valve cover and pipes stand up to about 65 past the side wall's face: 2,482 wide, 2,591 allowed on the road. The first thing to look for on the real unit.
+- **Valves:** ASSUMED on the corner side, as such units usually have them. **Corrected 2026-12-29:** at the places on this page the cover stands at y 2,345 and the house measures 2,491; **2,438 is allowed** (DEC-004). Units, trays and pipes therefore move 60 toward the sun side: [units-inside-width.md](units-inside-width.md) wins on every y value here. The first thing to look for on the real unit.
 
 ## 5. Feet, and what the maker's data must show
 

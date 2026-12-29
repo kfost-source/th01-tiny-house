@@ -233,9 +233,6 @@ def test_no_list_names_a_thing_twice():
     for f in sorted((spec.ROOT / "cad/route").rglob("*.yaml")): yaml.load(f.read_text(encoding="utf-8"), Strict)
 
 
-WAITING = ("CLI-HPM-428", "CLI-HPM-4291", "CLI-HPM-4292", "CLI-HPM-4299")      # outdoor units' valves and pipes round the corner, up to 53 over: climate and shell look for new places (2026-12-29). They come off this list with them
-
-
 def test_every_part_keeps_inside_the_road_width():
     """2,438 with lamps and everything that stands out, half to each side of the house's middle, which is y 0 in the whole house."""
     from models import house_detail
@@ -245,4 +242,4 @@ def test_every_part_keeps_inside_the_road_width():
             if a is None: continue
             b = q.shape.moved(a).bounding_box(); over = max(b.max.Y - mid, mid - b.min.Y) - top
             if over > .1: bad[q.number[5:17]] = round(over, 1)
-    assert {k: v for k, v in bad.items() if not k.startswith(WAITING)} == {}
+    assert bad == {}

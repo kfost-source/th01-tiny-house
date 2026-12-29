@@ -18,14 +18,22 @@ def shared(a, b): c = a & b; return sum(v.volume for v in c.solids()) if c else 
 
 
 def test_mount_is_shells_list():
-    """reports/gate-2/shell-rear-units.md, section 6, items 1 to 5."""
-    a, b = box(M["HPM-4201"]), box(M["HPM-4202"]); assert a == pytest.approx([4815.2, 5190, 1651, 1691, 35, 905], abs=.01) and b == pytest.approx([4815.2, 5190, 2105, 2190, 35, 905], abs=.01)
-    assert sorted((round(q.position.Y), round(q.position.Z)) for q in M["HPM-4203"].at) == [(y, z) for y in (1671, 2125) for z in (60, 480, 760)]
-    posts = [box(M[n], q) for n in ("HPM-4211", "HPM-4212") for q in M[n].at]; assert len(posts) == 8 and {(round((p[0] + p[1]) / 2), round((p[2] + p[3]) / 2), round(p[4]), round(p[5])) for p in posts} == {(x, y, z, z + 130) for x in (4949, 5159) for y in (1671, 2169) for z in (200, 865)}
-    want = {"4201": (1631, 1711, 0, 120), "4202": (1631, 1711, 420, 540), "4203": (1611, 1731, 680, 840), "4211": (2024, 2144, 0, 120), "4212": (2064, 2144, 420, 540), "4213": (2024, 2144, 660, 860)}
+    """reports/gate-2/shell-rear-units.md, section 6, items 1 to 5, mirrored and moved by reports/gate-3/units-inside-width.md."""
+    a, b = box(M["HPM-4201"]), box(M["HPM-4202"]); assert a == pytest.approx([4815.2, 5190, 1590, 1675, 35, 905], abs=.01) and b == pytest.approx([4815.2, 5190, 2089, 2129, 35, 905], abs=.01)
+    assert sorted((round(q.position.Y), round(q.position.Z)) for q in M["HPM-4203"].at) == [(y, z) for y in (1655, 2109) for z in (60, 480, 760)]
+    posts = [box(M[n], q) for n in ("HPM-4211", "HPM-4212") for q in M[n].at]; assert len(posts) == 8 and {(round((p[0] + p[1]) / 2), round((p[2] + p[3]) / 2), round(p[4]), round(p[5])) for p in posts} == {(x, y, z, z + 130) for x in (4949, 5159) for y in (1611, 2109) for z in (200, 865)}
+    want = {"4201": (1615, 1695, 0, 120), "4202": (1615, 1695, 420, 540), "4203": (1595, 1715, 680, 840), "4211": (2008, 2144, 0, 120), "4212": (2048, 2144, 420, 540), "4213": (2008, 2144, 660, 860)}
     for n, w in want.items(): assert box(H[f"WLL-{n}"])[2:] == pytest.approx(w, abs=.01) and box(H[f"WLL-{n}"])[:2] == pytest.approx([4806.8, 4811.8], abs=.03)
-    for u, side in (("HPM-4201", 1671), ("HPM-4202", 2125)):      # the strut is there: metal on its middle line's face, half way
+    for u, side in (("HPM-4201", 1655), ("HPM-4202", 2109)):      # the strut is there: metal on its middle line's face, half way
         s = M[u].shape; assert all(s.distance_to(Vertex(4872.5, side, z + dz)) < 11 for z, dz in ((240, -67.5), (905, -67.5)))
+
+
+def test_all_of_it_stays_inside_the_road_width():
+    """DEC-004: 2,438, half to each side of the house's middle, y 1,073; at least 5 to spare for everything of the outdoor units."""
+    import yaml
+    half = yaml.safe_load((ROOT / "params/th01.yaml").read_text(encoding="utf-8"))["limits"]["travel_width"]["value"] / 2; wide = {(n, i): box(q, a) for n, q in M.items() for i, a in enumerate(q.at)}
+    over = {k: v[3] for k, v in wide.items() if v[3] > 1073 + half - 5 or v[2] < 1073 - half}; assert over == {}
+    assert max(v[3] for v in wide.values()) == pytest.approx(D["pipes"]["valves"]["y"][1], abs=.1)
 
 
 def test_every_wall_bolt_reaches_its_thread_and_a_tool_reaches_the_bolt():
@@ -52,14 +60,14 @@ def test_water_in_the_drawn_tray_runs_to_the_spout_and_over_the_notch_first(k, n
     """Measured in the solid itself: floor heights by a probe from above; rim against a tilted water face through the notch, at a lean of 3% in every direction."""
     s = M[n].shape; t = D["tray"]; L0 = D["levels"][k == "upper"]; sx, sy = t["spout"][k]; z = {}
     for x in range(4890, 5181, 30):
-        for y in range(1580, 2266, 45):
+        for y in range(1520, 2206, 45):
             if min(math.hypot(x - a, y - b) for a, b in U.posts()) < 20 or math.hypot(x - sx, y - sy) < 60: continue
             r = straight((x, y, L0 + 95), (x, y, L0 + 5), .5) & s; z[x, y] = r.bounding_box().max.Z
     for (x, y), h in z.items(): assert h - U.floor_z(k, x, y) == pytest.approx(0, abs=.15), (x, y)
     for x, y in z:
         d = math.hypot(x - sx, y - sy); u, v = x - (x - sx) / d * 45, y - (y - sy) / d * 45; assert U.floor_z(k, u, v) < z[x, y] - .7
-    nx, ny, nz = 4930, 2270, L0 + t["notch"]["z"]; assert (s & cube([4905, 4955, 2265, 2275, nz + .1, nz + 60])) in (None, []) or shared(s, cube([4905, 4955, 2265, 2275, nz + .1, nz + 60])) < 1e-6
-    rim = [(x, 1570.3) for x in range(4880, 5181, 50)] + [(x, 2269.7) for x in range(4970, 5181, 30)] + [(x, 2269.7) for x in (4880, 4890)] + [(5182.7, y) for y in range(1580, 2270, 40)] + [(4877.3, y) for y in (*range(1580, 1810, 40), *range(2110, 2270, 40))] + [(4833.3, y) for y in range(*(1890, 2085, 30) if k == "lower" else (2045, 2088, 20))]; top = {}
+    nx, ny, nz = 4930, 2210, L0 + t["notch"]["z"]; assert (s & cube([4905, 4955, 2205, 2215, nz + .1, nz + 60])) in (None, []) or shared(s, cube([4905, 4955, 2205, 2215, nz + .1, nz + 60])) < 1e-6
+    rim = [(x, 1510.3) for x in range(4880, 5181, 50)] + [(x, 2209.7) for x in range(4970, 5181, 30)] + [(x, 2209.7) for x in (4880, 4890)] + [(5182.7, y) for y in range(1520, 2210, 40)] + [(4877.3, y) for y in (*range(1520, 1810, 40), *range(2094, 2210, 40))] + [(4833.3, y) for y in range(*(1890, 2069, 30) if k == "lower" else (2029, 2072, 20))]; top = {}
     for x, y in rim: r = cube([x - .25, x + .25, y - .25, y + .25, L0 + 25, L0 + 99]) & s; assert r, (x, y); top[x, y] = r.bounding_box().max.Z
     for i in range(24):
         a = 2 * math.pi * i / 24; g = .03 * math.cos(a), .03 * math.sin(a); assert min(h - nz - g[0] * (x - nx) - g[1] * (y - ny) for (x, y), h in top.items()) > .5, i
@@ -74,7 +82,7 @@ def test_cord_lies_right_under_the_sheet():
 def test_drain_falls_all_the_way_and_meets_the_sink_as_the_kitchen_draws_it():
     w = D["wall_pipe"]["way"]; assert all(a[2] > b[2] and (a[2] - b[2]) / math.dist(a[:2], b[:2]) >= .02 for a, b in zip(w, w[1:])); spout = D["levels"][0] + D["tray"]["under"]; assert box(M["HPM-4240"])[4] <= w[0][2] - 12.5 < spout
     q = next(p for p in kitchen.model(P).parts if p.number[9:17] == "KIT-4013"); a = q.at[0].position; d = kitchen.D["drain"]; mx, my, z0, z1, _ = D["tee"]["sink"]; assert (round(a.X, 3), round(a.Y, 3)) == (mx, my) and [z0, z1] == d["bend_z"] and D["tee"]["at"] == [d["x"], d["y"]] and D["tee"]["drain"] == d["pipe"]
-    e = box(M["HPM-4264"]); rim = D["levels"][0] + D["tray"]["rim"][0]; assert e[4] < rim and e[4] > U.floor_z("lower", 4857, 2070) + 25      # the upper tray's water ends inside the lower tray, in open air
+    e = box(M["HPM-4264"]); rim = D["levels"][0] + D["tray"]["rim"][0]; assert e[4] < rim and e[4] > U.floor_z("lower", 4857, 2054) + 25      # the upper tray's water ends inside the lower tray, in open air
 
 
 def test_refrigerant_pipes_fall_to_the_outside_and_stay_in_one_piece():
@@ -155,7 +163,7 @@ def test_trays_slide_out_to_the_rear(k, t, f):
 
 
 def test_boot_pipe_hangs_on_the_trays_collar_and_the_sleeve_slides():
-    p, c, s = box(M["HPM-4261"]), box(M["HPM-4250"]), box(M["HPM-4264"]); assert p[5] - c[4] > -1 and M["HPM-4250"].shape.distance_to(M["HPM-4261"].shape) < .3; low = (M["HPM-4250"].shape & straight((4857, 2070, 900), (4857, 2070, 924), 14)).bounding_box().min.Z; assert p[5] - low >= 10
+    p, c, s = box(M["HPM-4261"]), box(M["HPM-4250"]), box(M["HPM-4264"]); assert p[5] - c[4] > -1 and M["HPM-4250"].shape.distance_to(M["HPM-4261"].shape) < .3; low = (M["HPM-4250"].shape & straight((4857, 2054, 900), (4857, 2054, 924), 14)).bounding_box().min.Z; assert p[5] - low >= 10
     assert s[4] == 298 and s[5] - p[4] - D["boot"]["slide"] >= 8; b = box(M["HPM-4262"]); assert b[5] + D["boot"]["slide"] < D["levels"][1] and M["HPM-4264"].shape.distance_to(M["HPM-4262"].shape) < .1      # boot and sleeve go up together, the soft ring over them comes out first
 
 

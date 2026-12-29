@@ -48,7 +48,7 @@
 
 ## 2. The rear landing
 
-The landing's holders end 65 beside the outdoor units, the plate itself perhaps 40; the garden pair's screwed joint sits 557 from the door's opening, at a person's head height.
+The landing's holders end 5 beside the outdoor units (65 until these moved, [units-inside-width.md](units-inside-width.md)), the plate reaches about to them or under them; the garden pair's screwed joint sits 557 from the door's opening, at a person's head height.
 
 - **At the joint, at head height, calm air:** 0.4 m below it a one-minute leak gives 280% of the burnable limit, 10 kg an hour 164 (rough, too near for the formula). It can burn there.
 - **In calm air a one-minute leak at the units gives 63% of the burnable limit on the ground under the lower unit, 31 under the upper one, on average** (middle 1.4 times that, 89 and 44); with 10 kg an hour 32 and 16. Wind thins it: about 3% at 1 m/s if it mixes over half a metre by two (ASSUMED), with richer streaks in it. **In calm air the gas can also gather on the ground:** the whole charge in a layer of 0.1 m at a quarter of the limit reaches about 6.4 m from the house.

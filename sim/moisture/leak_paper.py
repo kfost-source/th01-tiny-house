@@ -17,7 +17,7 @@ RCL = dict(new=74 / 1000 / LFL, old=49 / 1000 / LFL)       # breathing limit of 
 FALL = {"face at the screen": .30, "lid of the garden's tank": .257, "pump and lamp": .87, "floor": 1.87}      # m under the fans' holes; face: 0.30 under the tray's underside, ASSUMED, as in the older sums
 SPEED = {"whole charge in half a minute": KG / .5 * 1000, "whole charge in one minute (SAF-25)": KG * 1000, "10 kg/h, most that IEC 60335-2-40 expects in GG.11": 10000 / 60, "whole charge in four minutes": KG / 4 * 1000, "60 g/min, faster rate of the Japanese trial": 60, "10 g/min, its slower rate": 10}
 LEFT = {"running, or at rest without valves: the whole charge": KG, "valves shut, gas and some liquid still indoors": .20, "valves shut after the compressor has emptied the indoor side, careful": .010, "the same, by volume": .72e-3 * LT.GAS * 2}      # kg. 0.72 L of coil and pipes, ASSUMED; 2 bar of gas, SOURCED from a pump-down manual (7 to 14 psi over the air)
-UNITS_OUT = dict(lower=(1560, 2280, 340), upper=(1560, 2280, 1005)); GROUND = -845; LANDING_Y = (885, 1495); DOOR_Y = (700, 1460); PANS = ((0, 809), (1337, 2146)); FAN_BOX = ((80, 660), (1600, 2090))
+UNITS_OUT = dict(lower=(1500, 2220, 340), upper=(1500, 2220, 1005)); GROUND = -845; LANDING_Y = (885, 1495); DOOR_Y = (700, 1460); PANS = ((0, 809), (1337, 2146)); FAN_BOX = ((80, 660), (1600, 2090))
 
 
 def dead(fall, g_min, spread=1):
