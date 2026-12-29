@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Food without a hookup: power savings, ground boards, a small garden and a post in winter compared by month in five cities (`reports/gate-1/food-without-a-hookup.md`, `garden/own_power_food.py`). Design unchanged.
 - Household list renewed from the present design, 28 lines with source, and the off-grid days counted again for no hookup, 4 kWh a day and a hookup (`reports/gate-2/household-power.md`, `electronics/household/`): 187 days a year with outside power in Denver without a garden, was 129; relays draw 74 W.
 - Shared numbers, revision 30: nine branches joined, likely sum 5,638 kg of 5,670, middle 5,727, 57 over; hitch 1,178 unchanged, truck's rear axle about 4,050 lb. Road water at most 4, 3 and 2 L (SAF-05, SAF-48); 28 °C without cooling means leaving at once (SAF-21). Failure table 146 rows, 80 can alone hurt or stop something; protections 74, new P-77 and P-78.
 - Owner's handbook: new pages for the steps at both doors (19, 21) and for testing an alarm (20); hot water forbidden until its trial, no tap while the water lamp is kept dark, one climate unit out on card 3; packing page with the front steps in the truck, provisional (`sim/loading/truck_with_steps.py`); moving-day clock with minutes for the steps (`reports/gate-4/owner-guides.md`).

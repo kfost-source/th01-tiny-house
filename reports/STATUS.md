@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Food without a hookup, compared (2026-12-29)
+
+- **Result, CALCULATED and SIMULATED from ASSUMED yields and loads, mean of five cities, g a day:** six roof panels with all power savings **8** (today 1), one lit shelf of pea shoots 17, with leaves by daylight 28; four ground boards **71**, eight 145; post from November to February and four boards **156**; post all year 202 or 343.
+- **The house alone, all savings built, still needs outside power on 148 to 215 days a year.** No way compared ends the hookup.
+- **Recommended to the owner, design unchanged:** grow on a post, one shelf of shoots away from it, and solve the four ground boards next. Any ground panel stays unconnected until then; first open point is 30 V or 15 V on wet grass, in writing from an electrician.
+- **Weight:** four boards 42 kg less than the panels carried now, eight 51 more (about 30 over 5,670 on the likely sum).
+- **Unproven:** all yields, the savings' circuits, the boards. One separate reader, nine findings; the first version had salad on the climbing wall, where there is no soil. The new count was read by its author only.
+- **Files:** `reports/gate-1/food-without-a-hookup.md`, `garden/own_power_food.py`, `tests/test_own_power_food.py`. Still to be copied to Kurt's computer. **Next:** the owner's choice.
+
 ## Food on the renewed household list (2026-12-28)
 
 - **Result, CALCULATED from ASSUMED yields and loads, mean of five cities, g a day:** hookup that carries the whole house **343** (part garden **202**) for about 8,200 (4,350) kWh a year. With only 12 / 4 / 0 kWh a day set aside for the garden: **202 / 160 / 0** for 5,300 / 3,560 / 2,490 kWh. **With six roof panels and no hookup there is practically no food from the garden.**
