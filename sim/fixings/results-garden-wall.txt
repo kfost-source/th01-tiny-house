@@ -1,4 +1,9 @@
-# python sim/fixings/garden_wall.py, by mesh and words
+# python sim/fixings/garden_wall.py, by mesh and words. First block: right place of the shoes (middles x 3,260 and 4,167), counts. Second: first runs, shoes 6 mm off; upper bolt and feet are unchanged by that
+fine rear shoe in a small piece of wall, mesh 17: plate 0.04 at x 4207, 386; foam 0.76 at x 4192, 386; top 0.21 at x 4192, 386; bot 0.03 at x 3958, 176
+fine rack's lower bolt with the front shoe in a small piece of wall, mesh 17: plate 0.09 at x 3116, 682; foam 0.80 at x 3277, 378; top 0.31 at x 3116, 698; bot 0.05 at x 2858, 795
+fine front foot, hardest 2.6 of 3.1, mesh 17: plate 0.08 at x 3298, 702; foam 0.65 at x 3298, 702; top 0.23 at x 3214, 818; bot 0.04 at x 3264, 768
+fine front foot, hardest 2.02 of 3.1, mesh 17: plate 0.08 at x 3214, 834; foam 0.61 at x 3281, 702; top 0.24 at x 3214, 818; bot 0.04 at x 3264, 768
+# second block
 rack's upper bolt 1.4 kN, plate from x 3,085, mesh 25: plate 0.02 at x 3134, 2339; foam 0.10 at x 3111, 2288; top 0.10 at x 3111, 2432; bot 0.03 at x 3051, 2432; firm 0.52 at x 3111, 2316
 rack's lower bolt, load down, with the tray rail and the front shoe, mesh 25: plate 0.07 at x 3105, 678; foam 0.78 at x 3271, 374; top 0.24 at x 3120, 702; bot 0.10 at x 2612, 795
 rack's lower bolt, load up, with the tray rail and the front shoe, mesh 25: plate 0.07 at x 3105, 702; foam 0.76 at x 3247, 374; top 0.25 at x 3120, 678; bot 0.12 at x 2612, 795
