@@ -68,7 +68,7 @@ def test_leaking_tank_raises_an_alarm_and_normal_use_does_not():
 
 
 def test_bad_light_or_salt_stops_the_drinking_water():
-    for k, bad in (("uv_ok", False), ("uv_ok", None), ("salt_us_cm", 5000.0), ("salt_us_cm", None)): h = H.House().run(30); assert h.act["water"]; h.tap["kitchen"] = True; h.faults = {k: bad}; h.run(12); assert not h.act["water"], k      # the lamp burns only while water is wanted
+    for k, bad in (("uv_ok", False), ("uv_ok", None), ("salt_us_cm", 5000.0), ("salt_us_cm", None)): h = H.House().run(30); assert h.act["water"]; h.tap["kitchen"] = True; h.faults = {k: bad}; h.run(12 + L.CFG["leak"]["valve_close_s"]); assert not h.act["water"], k      # the lamp burns only while water is wanted
 
 
 def test_arrival_tests_the_pipes_before_the_zones_open():
@@ -113,7 +113,7 @@ def test_garden_pump_runs_on_the_road_and_the_cab_hears_when_it_stops():
 
 
 def test_hand_water_ends_by_itself():
-    h = H.House().run(30); h.faults = {"hidden_leak": True}; h.hand = {"main_valve": True, "pump": True}; h.leak = {"tanks": .6}; h.run(850); assert h.act["water"]; h.run(100); assert not h.act["water"]
+    h = H.House().run(30); h.faults = {"salt_us_cm": None}; h.run(60); assert not h.act["water"]; h.hand = {"main_valve": True, "pump": True}; h.run(850); assert h.act["water"]; h.run(100); assert not h.act["water"]
 
 
 def test_one_draw_ends_after_25_litres_or_5_minutes_and_comes_back_when_the_tap_shuts():
@@ -693,7 +693,7 @@ def test_the_evening_before_people_are_told_not_to_sleep_here(shore, soc, lock, 
 
 @pytest.mark.parametrize("soc, out, wakes", [(.79, -3, True), (.85, -3, False), (.79, 4, True), (.85, 4, False)])
 def test_on_shore_power_80_percent_wakes_people(soc, out, wakes):
-    h = H.House(t_out=out, hour=23, soc=soc, sun_w=lambda now: 300.); h.shore = True; h.obey = False; h.run(400, 5); assert any("LESS THAN THE HOUSE USES" in a for a in h.bus.d["alarms"][0]) == wakes == h.act["danger"]
+    h = H.House(t_out=out, hour=23, soc=soc, sun_w=lambda now: 300.); h.shore = True; h.obey = False; h.run(3600, 5); assert any("LESS THAN THE HOUSE USES" in a for a in h.bus.d["alarms"][0]) == wakes == h.act["danger"]
 
 
 def test_on_battery_lamps_dehumidifier_and_water_heater_stop_as_soon_as_people_sleep():

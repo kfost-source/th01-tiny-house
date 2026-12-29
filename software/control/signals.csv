@@ -198,7 +198,7 @@ air_test_h,sensor,carbon dioxide alarm at the bed: hours since its last good sel
 wet_siren,out,PNL,battery siren relay,yes/no,,1,"counts as yes: with the knob at Maintenance and water in a battery the siren sounds at night, and always when the panel is dead"
 frame_live_2,sensor,"second meter between the frame and the soil, on a rod of its own; frame_live is the first",PNL TRV CLM PWR,yes/no,,1,said on the panel; the other meter still watches
 wind and all SAF-50 lines: {line}_age_s,sensor,"seconds since the last pulse of that line: every contact and reading of SAF-50 is fed by pulses, so that a line that stands still shows. The climate controller reads the pulse of the wind",TRV PNL CLM,s,0..1e6,1,not ready
-{place}_yes and {place}_no,sensor,"two-way contact on each travel place of the 6 straps, both sleeves of the front step arms, the rear guard bar and the packet with the rear steps. NOT DRAWN YET",TRV PNL,yes/no,,1,both the same: contact broken and not ready
+{place}_yes and {place}_no,sensor,"two-way contact on each travel place of the 6 straps (still to be drawn) and on each of the four latches of the folded steps (lines 952, 955 to 957)",TRV PNL,yes/no,,1,"both the same or silent: not ready"
 forecast_wind,entry,"wind that the forecast says for this hour, looked up or typed in",TRV PNL CLM,m/s,0..90,,not ready
 forecast_wind_age_h,entry,its age,TRV PNL CLM,h,,,not ready; also after 3 h
 trip_gust,entry,"highest gust forecast for the whole trip, looked up or typed in",TRV PNL,m/s,0..90,,not ready
@@ -267,6 +267,7 @@ taps,out,WTR,"TAPS (lines 905, 906, 911): main valve, house valve and pump may o
 gu_c,out,CLM,"garden unit: set temperature, sent together with ""gu_mode""",degC,,,"the unit keeps its own last setting"
 server_rests,bus,PWR,CLM PNL server,yes/no,,1,"counts as no: a silent forecast is a missing one"
 calm_night,bus,CLM,PWR,yes/no,,1,"counts as no: server and dish stay on"
+low_told,bus,CLM,PWR,degC,,1,"forecast low as the climate controller hears it. Outdoor thermometer and this silent: it counts as cold"
 hob_ask1,sensor,"first request of the hob is in, it keeps the rooms unit off (line 490)",PWR,yes/no,,1,"warning; a stuck START contact would stay unseen"
 hob_ask2,sensor,"second request of the hob is in, it keeps the garden unit off (line 491)",PWR,yes/no,,1,"the same"
 tray_low,sensor,"lower warm tray under the outdoor units: over 0 C at spout and notch, no water at the notch (line 484)",CLM,yes/no,,1,"counts as cold or full once its unit has had power for 45 minutes: look at the rear steps, grit them"
@@ -303,3 +304,17 @@ hot_stuck,said,"the relay that lets hot water flow is stuck",PWR,yes/no,,1,"coun
 rinse,said,"a filling or rinse runs, for ten minutes at most",PNL,yes/no,,1,"counts as no"
 forecast_gust_age_s,sensor,"seconds since the home server last told its gust, by a counter that runs only with a new word. THE GATEWAY STILL HAS TO SEND IT",CLM PNL,s,,1,"the gust counts as untold"
 feed_leak,said,"the garden's feed tank seems split",WTR,yes/no,,1,"counts as no: its top-up goes on"
+main_open,sensor,"main valve stands open (line 947)",WTR,yes/no,,1,"counts as shut"
+water_by_hand,sensor,"wind-up clock for water by hand runs (line 943)",WTR,yes/no,,1,"counts as resting"
+chain_1,sensor,"first relay of the water lock is in (line 931)",WTR,yes/no,,1,"nothing is concluded from a silent wire"
+chain_2,sensor,"second relay of the water lock is in (line 932)",WTR,yes/no,,1,"the same"
+front_cool,sensor,"front corner is over 8 C (line 942)",WTR,yes/no,,1,"warning"
+post_b,sensor,"inverter of half B has power from the post: only the 30 A cord feeds it (lines 308, 309)",PWR,yes/no,,1,"counts as no: 12 and 12 A"
+btn_post_30,button,"panel: a person says that the outlet is one of 30 A",PNL,yes/no,,1,"12 and 12 A"
+told_30,bus,PNL,PWR,yes/no,,1,"12 and 12 A"
+post_30,out,PNL,"panel shows the outlet's number that counts",yes/no,,1,shown only
+shore_now,bus,PWR,PNL,yes/no,,1,"counts as gone: the outlet's number has to be told again"
+pnl_leak,bus,PNL,WTR,yes/no,,1,"counts as no: the panel has its own contact at the main valve"
+amps_a,out,PWR,"inverter A: current it may take from the post",A,"12 or 14",10,"12, stored in the inverter"
+amps_b,out,PWR,"inverter B: current it may take from the post",A,"10 or 12",10,"12, stored in the inverter"
+charge_to,out,PWR,"level to which the post charges",0-1,"0.95 or 1",10,"0.95"

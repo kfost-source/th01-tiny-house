@@ -4,6 +4,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Control program, ninth and last round (2026-12-29)
+
+- **What it is:** the program that runs water, power, climate and garden in a simulated house. **A simulation only, away from people.** Page with the next tasks in order: [controls.md, ninth round](gate-1/controls.md), decision DEC-081.
+- **New:** main valve shut by wire at a leak the program finds alone (DEC-098), 14 A at a post only after "30 A" is told each time (DEC-096), quiet first hour of the night, latches of the folded steps (DEC-097), calls for the garden's feed tank, garden water in a dirty tank, and acid on the floor. Panel and home server speak as the newest handbook does.
+- **Proven in simulation:** all 1,847 control, server, handbook and network tests pass on the final program; so do the home server's long run (634 s) and its 20,000 lines of nonsense. The healthy house does as before: only the coldest day in Minneapolis and two days of strict saver at -10 °C fail.
+- **Unproven:** the fault cases were last run on round 8 (306 of 43,220 fail, 14 silent). The mends of the last twenty findings are read by their author only. No trial on real parts. Hot water and sleeping aboard stay forbidden.
+- **Pick up here:** a fresh reader, then the fault run, then one count for each dirty tank (SAF-46). Still to be copied to Kurt's computer.
+
 ## Concept truck: a Rivian R1T on the house's gooseneck (2026-12-28)
 
 - **The owner asked for it, for a future truck rated for this load** ([the page](gate-2/concept-truck.md), [DEC-100](../decisions/DEC-100.md)). **Today's R1T may not tow this house:** 4,990 kg against up to 5,670, 499 kg on the hitch against about 1,160. The F-350 stays the truck in every rule and guide.
@@ -34,6 +42,15 @@
 - **Checks:** 1,792 control, server and page tests pass on the joined state; the home server's long run passes. The healthy house fails the same two hard cold demands as before.
 - **Next, round 9:** take in the wires that wiring has drawn since, the main valve by wire (DEC-098), 14 and 10 A only after "30 A" is confirmed (DEC-096), loops out of sink and shower (SAF-46), a call for the leaking feed tank, a quieter first hour of the night, a shorter alarm round (SAF-45).
 - Still to be copied to Kurt's computer.
+
+## Fire under the floor: weak places and the smallest covers (2026-12-29)
+
+- **SAF-10 stays unmet: no set of covers within the weight left gives the whole house 7.5 minutes with small gaps.** Everybody leaves at the first alarm; no minute here is time to stay.
+- **Weak places, minutes at 800 / 1,000 °C:** wheel boxes 0.6 / 0.5; bare floor between the rails ahead of and behind the battery's fire floor 2.1 / 1.6; floor over the axle hangers 7 / 5.5 (the 9 in the section below is outdated).
+- **Proposed against a battery fire, about 11 kg:** covers on the battery's tube ends, and wool in steel under the floor ahead of and behind the fire floor. Whole 12.5 / 10, with gaps of 3 in 100 9 / 6.7. The rail's outer board has to close the channel from flange to flange, or nothing is gained.
+- **Out:** covers on hangers, axle tubes and wheel boxes, paint, a layer in the bolted joint. In a wheel fire the garden window breaks first.
+- **All minutes stand on ASSUMED steady fire temperatures.** CALCULATED, coarse; nothing burned.
+- **Files:** [page](gate-3/rail-heat-at-the-hangers.md), `sim/floor-pack/rail_heat.py`, `floor_spots.py`, `fire_covers_smallest` in `dec-055.yaml`. Two separate readers, 22 findings worked in; the last corrections are read by the author only. **Next:** shell on the floor sheets, plumbing on the rear tank's height, the fire study's reading, the weight; proposed rules: nobody tows or sleeps in the house after a fire or a rail over 150 °C until an engineer has looked, and a battery half is live only with four loaded legs.
 
 ## Shell: the floor after a fire over the hangers (2026-12-29)
 

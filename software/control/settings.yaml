@@ -27,6 +27,7 @@ leak:
   rinse_wait_s: 10
   rinse_b_l: 1.5
   wanted_s: 900          # water wanted this long while next to nothing flows (line 480, wiring's page)
+  supply_back_s: 2100    # after a blackout the watch of supply A stays out for 30 minutes and says nothing about the feed. ASSUMED
   supply_s: 60           # a 24 V supply gone for this long (lines 478, 479). ASSUMED
   fill_from: 0.78        # city water fills the drinking tank from here
   fill_to: 0.95
@@ -49,7 +50,11 @@ leak:
   mismatch_s: 25
   dry_level: 0.03        # drinking tank this empty: pump off, it must not run dry
   long_draw_s: 600       # one unbroken draw, all taps together
-  draw_s: {kitchen: 300, toilet: 120, bath: 300, garden: 300}   # and per zone, so that a leak behind an open tap ends sooner. Water design, judgment
+  hand_clock_s: 1200     # the wind-up clock for water by hand ends after 15 minutes: longer is jammed (line 943, DEC-098)
+  chain_s: 30            # the water lock's relays out, or apart, for this long (lines 931, 932). ASSUMED
+  mix_l: 6               # so many litres gone from the garden and turned up in a dirty tank within mix_s: SAF-46. ASSUMED
+  mix_s: 1800
+  draw_s: {kitchen: 300, toilet: 120, bath: 300, garden: 270}   # and per zone, so that a leak behind an open tap ends sooner. Water design, judgment
   draw_warn: 0.8         # lamp at the tap from this share of the limit
   garden_rest_s: 600     # after a draw at the limit the garden zone rests this long, then may go on, twice
   draw_l: 25             # or this many litres in one draw, whichever comes first
@@ -84,8 +89,18 @@ power:                   # state of charge at which each stage of shedding start
   volts_fine: 51.4       # above this, lightly loaded, a half is not nearly empty, whatever one level sensor says
   night_wake: 0.40       # on a cold night on battery this level in either half wakes people, loud at once: the heat will not last until morning. Climate, CALCULATED, under review
   night_wake_shore: 0.80 # on shore power, whatever the forecast (SYS-006, card 4): the post gives less than the house uses
-  post_look_s: 900       # so often the level tells whether the battery fills at the post. ASSUMED
-  awake_room_c: 16       # outdoor thermometer silent: rooms under this count as cold outside. ASSUMED
+  post_look_s: 300       # so often the level of a half at the post is noted, for an hour back. ASSUMED
+  post_grace_s: 900      # after plugging in nobody is woken for a falling half before this. ASSUMED
+  post_blink_s: 120      # shore power away for less than this is a blink. ASSUMED
+  post_fell: 0.02        # a half that stands this much lower than within the last hour falls: 2% of a half is about 0.2 kWh. ASSUMED
+  post_rise: 0.012       # and it fills again once it is this much over its lowest level. ASSUMED
+  post_flat: 0.01        # or once it has held its level this well for an hour. ASSUMED
+  post_amps: {stored: [12, 12], wide: [14, 10]}   # DEC-096, for half A and half B
+  charge_to: 0.95
+  full_on_cold: false    # true once somebody has settled how long a full battery may stand (DEC-096, step 3)
+  full_hours: [13, 22]
+  count_s: 172800        # two meters that differ: for so long the energy counted since they agreed tells which one is right. ASSUMED
+  pack_warm_c: 26        # outdoor thermometer and forecast silent: a pack under the floor this warm means that no frost stands outside. ASSUMED
   night_out: 0.20        # and here everybody goes. In the worst case 1.3 to 1.4 h lie between the two
   night_cold_c: 10       # a night counts as cold below this outdoors, or when nobody knows. ASSUMED
   last: 0.05             # the voltage relay opens a half's contactor here (DEC-024)
@@ -229,6 +244,7 @@ climate:
   post_lost_s: 60        # shore power gone for this long while people sleep on it. ASSUMED
   night_keep_s: 43200    # the last forecast counts this long while the home server rests for a night on battery. ASSUMED
   heating_late_s: 600    # asked for heat and standing still for this long: counts as a climate unit that is out. ASSUMED
+  leave_latest_s: 3600   # a unit that runs and lowers the rooms puts the call off for this long at most. ASSUMED
   leave_after_s: 1800    # everyone leaves if the cooling is not back by then. Our own choice, not a medical rule; never longer
   co2_alarm_own: 2000    # ppm, SAF-14, separate alarm with its own battery
   sensor_disagree_k: 3
@@ -288,6 +304,9 @@ garden:
   top_apart_s: 86400     # two top-ups further apart than this are ordinary losses. ASSUMED
   feed_most_s: 600       # and longer than this it is a contact that lies. ASSUMED
   top_most_l: 12         # litres topped up after the tank has been full once, without a delivery: call. ASSUMED
+  dips: 3                # so many times under 24 L and full again without a delivery, by the float alone: call. ASSUMED
+  dip_apart_s: 120       # closer together is a float that dances on a wave. ASSUMED
+  sag_s: 600             # under 24 L this long without a delivery and without a refill: call. ASSUMED
   top_ups: 2             # so many without a delivery: call. Garden, garden-draft12.md
   feed_low_s: 3600       # under 24 L this long although water is there. ASSUMED; a full top-up takes 5 minutes
   can_l: 16              # the dosing machine drains into a can of its own, DEC-057, never into the dirty tank. Floats at can_stop_l (feed pump off) and can_cut_l (hose valve shut, the machine's 24 V off until a person resets it)
@@ -324,6 +343,9 @@ modes:                   # heat, cool: degC. air: share of 15 L/s. lamps: share 
 ready:                   # SAF-50, dangers that keep READY dark at once. The two steps of the hottest cell are cell_warn_c and cell_leave_today_c above
   gust_m_s: 10           # highest gust measured at the house in the last gust_window_s, and highest gust forecast for the whole trip
   meter_error: 0.13      # the meter may read this much low, so READY goes dark this much earlier. ASSUMED
+  brake_test: false      # OPEN for the rules' owner (SAF-50, DEC-094): may a short brake test halt the count of the 30 minutes in place of starting it anew?
+  brake_km_h: 10
+  brake_test_s: 120
   gust_window_s: 1800    # ASSUMED in SAF-50. Counted in time really watched: after a stop, a restart or a silent meter it begins anew
   turns_m_s: 0.3         # from here on the cups turn. ASSUMED
   meter_still_s: 86400   # a meter that has not turned for a day is not believed

@@ -322,8 +322,9 @@ def test_advice_about_dirty_water_follows_the_pages():
         assert "shower" not in do.lower() and "Fill the garden" not in do and len(do) <= 200, (words, do)
         if "acid bottle" in do or "plug out" in do and "DRINKING TANK" not in words and "freezing and" not in words:
             for live, go in ((True, False), (False, True)): assert not re.search("plug out|acid bottle|achine off", T.hold_back(do, live, go, T.SOON, words)), (words, do)
-    full = "THE DOSING CAN IS FULL AND MAY HOLD ACID: take the acid bottle out first, then test, empty, fresh soda, and only then press its reset"
-    for a in ("dosing can: test it, empty it, fresh soda. Feeding waits", full, "waste tank 80% full: empty it, the toilet cannot be stopped", "tanks close to freezing: drain them"):
+    src = (T.ROOT if hasattr(T, "ROOT") else Path(T.__file__).parents[2]) / "software/control/logic.py"; plug = re.search(r'^PLUG_OUT = "([^"]+)"', src.read_text(encoding="utf-8"), re.M)[1]
+    full = "THE DOSING CAN IS FULL AND MAY HOLD ACID: look from the door. Floor or drain wet: everybody out of the house. Dry: machine off, acid bottle out, and the can stays shut"
+    for a in ("the dosing can is nearly full: machine off, acid bottle out, and the can stays shut until its water has a way out of its own. Feeding waits", full, "waste tank 80% full: empty it, the toilet cannot be stopped. " + plug, "tanks close to freezing: drain them. " + plug):
         [x] = [x for x in T.todo({"alarms": [a], "level_waste": 10, "level_fresh": 90, "t_out": 15}, 0, 0, 12) if x["level"] == T.SOON]; assert not re.search("empty|drain|test it", x["title"].lower()) and "soda" not in json.dumps(x), x
     assert "card 14" in T.hold_back(T.rule(full)[1], True, False, T.SOON, full)      # beside a live frame the look for acid stays
 

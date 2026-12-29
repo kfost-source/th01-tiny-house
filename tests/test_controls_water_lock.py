@@ -328,7 +328,7 @@ def test_ninety_percent_at_bedtime_on_every_night_with_shore_power(low):
 
 
 def test_shore_power_wakes_at_eighty_percent_in_a_mild_cold_night_too():
-    h = H.House(hour=1.0, t_out=6, soc=.79, sun_w=lambda now: 0.0); h.shore = True; h.forecast_low = 6.0; h.run(400, 5); assert says(h, "THE POST GIVES LESS"), words(h)
+    h = H.House(hour=1.0, t_out=6, soc=.79, sun_w=lambda now: 0.0); h.shore = True; h.forecast_low = 6.0; h.run(3600, 5); assert says(h, "THE POST GIVES LESS"), words(h)
 
 
 @pytest.mark.parametrize("high, said", ((24.0, False), (25.0, True)))
@@ -371,7 +371,7 @@ def test_a_lost_feed_of_the_inputs_accuses_neither_valve_nor_relay():
 
 def test_a_battery_that_fills_at_the_post_wakes_nobody():
     h = H.House(hour=23.0, t_out=8, soc=.6, sun_w=lambda now: 3000.0); h.shore = True; h.forecast_low = 8.0; h.run(1500, 5); assert not says(h, "THE POST GIVES LESS"), words(h)
-    h = H.House(hour=23.0, t_out=8, soc=.6, sun_w=lambda now: 0.0); h.shore = True; h.forecast_low = 8.0; h.run(1500, 5); assert says(h, "THE POST GIVES LESS"), words(h)
+    h = H.House(hour=23.0, t_out=8, soc=.6, sun_w=lambda now: 0.0); h.shore = True; h.forecast_low = 8.0; h.run(3600, 5); assert says(h, "THE POST GIVES LESS"), words(h)
 
 
 def test_ninety_percent_is_asked_in_the_evening_only_and_forgotten_once_it_is_there():
@@ -414,7 +414,7 @@ def test_a_tap_left_open_at_a_full_grey_tank_is_no_leak_afterwards(zone):
 
 @pytest.mark.parametrize("faults, soc, low, out", (({"t_out": None}, .38, 18.0, 27.0), ({"soc_shunt_a": .30}, .95, 2.0, 5.0), ({"soc_shunt_a": None, "soc_bms_a": None}, .95, 2.0, 5.0), ({}, .386, 8.0, 17.0)))
 def test_awake_people_are_sent_out_by_real_cold_and_a_real_low_battery_only(faults, soc, low, out):
-    h = H.House(hour=11.0, t_out=out, soc=soc, sun_w=lambda now: 0.0); h.obey = False; h.forecast_low = low; h.faults = faults; h.run(200, 5); assert not says(h, "HEAT WILL NOT LAST"), words(h)
+    h = H.House(hour=11.0, t_out=out, soc=soc, sun_w=lambda now: 0.0); h.obey = False; h.forecast_low = low; h.run(60, 5); h.faults = faults; h.run(200, 5); assert not says(h, "HEAT WILL NOT LAST"), words(h)
 
 
 def test_who_comes_home_after_midnight_hears_of_a_low_battery():

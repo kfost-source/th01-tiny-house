@@ -143,7 +143,6 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("THE DOSING CAN IS FULL", SOON, "Look from the door. Floor or drain wet, or out of sight: everybody out, card 14. All dry: goggles, gloves, machine off, acid bottle out, can stays shut. No drain or dirty tank takes its water.", "17-rejected-food-can"),
     ("the dosing can is not in its place", SOON, "Goggles, gloves: machine off, acid bottle out. Put the can back under the dosing machine, shut.", "17-rejected-food-can"),
     ("the dosing machine has been cut off", SOON, "Goggles, gloves: machine off, acid bottle out, the can stays shut. No drain and no dirty tank takes its water.", "17-rejected-food-can"),
-    ("dosing can: test it", SOON, "Goggles, gloves: machine off, acid bottle out, the can stays shut. No drain and no dirty tank takes its water.", "17-rejected-food-can"),
     ("SMOKE OUTSIDE", SOON, "Get ready and leave while the way is clear. Shut every window and the hand vent.", None),
     ("If you cannot leave safely yet", SOON, "Open the bed window on the side away from the smoke, only as long as you need it.", AIR),
     ("BATTERY NEARLY EMPTY", DANGER, "Everybody up, dress, leave now for a warm building. The heat is about to end.", COLD),
@@ -166,6 +165,18 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("ONE ROOM IS OVER 30 C", DANGER, "Look at that room now. True? Everyone and all pets out, to a cool place.", HOT),
     ("NOBODY ALONE HERE", SOON, "Take pets and anybody who needs help with you.", HOT),
     ("FROST IS FORECAST", SOON, "Before you go: breakers of water heater and water off, shore plug out, only then drain the water by the page.", "11-water"),
+    ("GARDEN WATER RUNS INTO A DIRTY TANK", DANGER, "Everyone out now by the front door, leave it open. Stay out of the bath, touch no pump and no valve. The gas can stun without a smell.", None),
+    ("ACID MAY BE ON THE FLOOR", DANGER, "Everybody out now by the front door. Step in nothing wet, touch no pump and no tank.", "14-acid-in-a-drain"),
+    ("WAIT WITH SLEEPING", SOON, "Stay up and turn off what you can. Both battery halves must fill first. From half past ten on the siren sounds if one goes on falling.", None),
+    ("SHORE POWER IS GONE", DANGER, "Get up. Look at plug and post from the door. If it stays away, pack and leave while the battery still heats.", COLD),
+    ("the garden's water is low", HINT, "Leave it: no garden loop is filled until its water has a way of its own outdoors. Water the plants by hand.", "9-garden-on-the-road"),
+    ("the main valve stands open", SOON, "Shut the lever at the drinking tank by hand. Have the valve and its relay looked at.", None),
+    ("the clock for water by hand", SOON, "Turn the clock in the water bay to zero. If it stays jammed, shut the lever at the drinking tank.", None),
+    ("the water lock has let go", SOON, "Look for water on all floors. All dry: press the water reset.", None),
+    ("one relay of the water lock", SOON, "Water still runs behind the other relay. Have both looked at.", None),
+    ("the garden's feed tank was full and has fallen", SOON, "Look into the pan and at the floor under the garden's feed tank, then press the seen button. Wet: have the tank mended.", None),
+    ("the front corner is under 8 C", SOON, "Open the front cupboard to the warm room. Its pipes freeze first.", COLD),
+    ("the dosing can is nearly full", SOON, "Goggles, gloves: machine off, acid bottle out, the can stays shut. No drain and no dirty tank takes its water.", "17-rejected-food-can"),
     ("the post gives less than", SOON, "Turn off what you can, or look for another post.", None),
     ("the spare fan gives no air", SOON, "Have it repaired. Nobody sleeps here with one fan.", AIR),
     ("BED DOOR WILL SHUT", SOON, "Its small battery is running out. Open the bed window, or sleep elsewhere.", None),
@@ -207,7 +218,6 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("loops low and nothing delivered", SOON, "Leave the loops as they are and the dosing machine off. No loop is filled for now.", "9-garden-on-the-road"),
     ("garden too hot", SOON, "Shade and air the garden. Lamps are off.", None),
     ("garden tank low", SOON, "Leave it: no garden loop is filled until its water has a way of its own outdoors. Water the plants by hand.", "9-garden-on-the-road"),
-    ("top up the garden water", HINT, "Leave it: no garden loop is filled until its water has a way of its own outdoors. Water the plants by hand.", "9-garden-on-the-road"),
     ("NOT CHARGING", SOON, "Battery too cold or too hot to charge. Look at the battery box warmer.", None),
     ("outside power needed within", SOON, "Plan outside power, or use less.", None),
     ("low: plug in or start the truck", SOON, "Plug in outside power. With the truck: house windows shut and everybody out.", DARK),
@@ -242,8 +252,8 @@ ACID = "Look from the door. Floor or drain wet, or out of sight: everybody out, 
 
 
 def title(alarm):
-    """An alarm as a headline. Its own advice is cut off when it is long, or when it is about emptying and draining: there the handbook has newer rules, and the advice below follows them."""
-    head, _, rest = alarm.partition(": "); return "The dosing can is due" if alarm.startswith("dosing can: ") else head if len(alarm) > 90 or re.search(r"(?i)empt|drain|test it", rest) else alarm
+    """An alarm as a headline. Its own advice is cut off when it is long."""
+    head, _, rest = alarm.partition(": "); return head if len(alarm) > 90 else alarm
 
 
 def no_plug(do):
@@ -263,7 +273,8 @@ def hold_back(do, live, go, lv=SOON, alarm=""):
     """The advice as it may stand beside a live frame or a call to leave: errands and windows wait, as on the panel."""
     if "away from the smoke" in do: return do      # the way for people whom the smoke holds inside
     if (live or go) and "drain it outside" in do: return "This waits: first follow the other alarm."      # a leak of water is the smaller danger, at any level
-    if (live or go) and lv != DANGER and OUTDOORS.search(do): return "Keep off the rear steps. Out by the front door; in bed by the bed window." if "ICE CAN FORM" in alarm and not live else ACID if "DOSING CAN IS FULL" in alarm else "This waits: first follow the other alarm."
+    if (live or go) and "SHORE POWER IS GONE" in alarm: return "This waits: first follow the other alarm."
+    if (live or go) and lv != DANGER and OUTDOORS.search(do): return "Keep off the rear steps." if "ICE CAN FORM" in alarm and not live else ACID if "DOSING CAN IS FULL" in alarm else "This waits: first follow the other alarm."
     if go and lv != DANGER and re.search(r"(?i)\b(open|latch) (a|the) (bed |rear )?window", do): return "This waits: first follow the other alarm."
     return no_plug(do) if live else do
 
