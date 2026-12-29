@@ -62,7 +62,7 @@ def model(p):
     if not os.environ.get("TH01_PLAIN"): more = [q for q in more if q.number not in LESS] + [q for g in LIBRARY for q in g.model(p).parts if q.number not in LESS] + power_bay.model(p, bay_kg).parts
     for q in more:                                   # the rear steps' posts and rail ride on the crates now (models/aisle.py), no longer in the packet
         if q.number[5:14] == "INT-STP-4" and 4373 <= int(q.number[13:17]) <= 4379: q.states = {**q.states, "home": q.states.get("home", list(q.at))}; q.at = [None] * len(q.at)
-    lead = [q.shape.moved(q.at[0]) for q in more if q.number[5:12] in ("GRW-DOS", "WAT-FRS") and q.number[13:15] == "35"]
+    lead = [q.shape.moved(q.at[0] or q.states["home"][0]) for q in more if q.number[5:12] in ("GRW-DOS", "WAT-FRS") and q.number[13:15] == "35"]
     for q in keep:                                   # side wall 1 is a plain block: what goes through it takes its room
         if q.description.startswith("side wall 1"): q.shape = max(house.minus(q.shape, lead).solids(), key=lambda v: v.volume)      # without the cores of the hollow pipes
     if not os.environ.get("TH01_PLAIN"):             # the shelf over the bath and the block of the water treatment give room to the new pipes

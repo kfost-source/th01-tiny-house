@@ -12,7 +12,7 @@ hardware,SHL-WIN-2410,"Handle inside, pulls the leaf shut, bath window",1,0.360,
 hardware,SHL-WIN-2411,"Gas spring, outline, bath window",1,0.246,CALCULATED,"hinges, push bars, gas springs of three windows; bars, flap and brackets at the bed windows"
 hardware,SHL-WIN-2412,"Bracket of the gas spring on the fixed frame, bath window",1,0.202,CALCULATED,"hinges, push bars, gas springs of three windows; bars, flap and brackets at the bed windows"
 hardware,SHL-WIN-2413,"Bracket of the gas spring on the leaf, bath window",1,0.095,CALCULATED,"hinges, push bars, gas springs of three windows; bars, flap and brackets at the bed windows"
-hardware,SHL-WIN-2414,"Holder of the red flap with its hinge pin, its two ends stop the flap, bath wind",1,0.246,CALCULATED,"hinges, push bars, gas springs of three windows; bars, flap and brackets at the bed windows"
+hardware,SHL-WIN-2414,"Holder of the red flap with its hinge pin, its two ends stop the flap, bath window",1,0.246,CALCULATED,"hinges, push bars, gas springs of three windows; bars, flap and brackets at the bed windows"
 hardware,SHL-WIN-2415,"Arm that carries the push bar, with its two pins, bath window",2,0.049,CALCULATED,"hinges, push bars, gas springs of three windows; bars, flap and brackets at the bed windows"
 hardware,SHL-WIN-2421,"Hinge, half on the fixed frame with its pin, bed window sun side",3,0.388,CALCULATED,"hinges, push bars, gas springs of three windows; bars, flap and brackets at the bed windows"
 hardware,SHL-WIN-2422,"Hinge, half on the leaf, bed window sun side",3,0.487,CALCULATED,"hinges, push bars, gas springs of three windows; bars, flap and brackets at the bed windows"
@@ -67,7 +67,7 @@ hardware,SHL-DOR-2210,"Handle inside, pulls the leaf shut, rear glass door",1,0.
 hardware,SHL-DOR-2211,"Handle outside, rear glass door",1,0.540,CALCULATED,"windows and rear glass door; heated covers, outside doors"
 hardware,SHL-DOR-2212,"Lever behind the outside handle, draws the latches, rear glass door",1,0.028,CALCULATED,"windows and rear glass door; heated covers, outside doors"
 hardware,SHL-DOR-2213,"Key cylinder, locks the outside lever alone, rear glass door",1,0.024,CALCULATED,"windows and rear glass door; heated covers, outside doors"
-hardware,SHL-DOR-2214,"Holder of the red flap with its hinge pin, its two ends stop the flap, rear glas",1,0.477,CALCULATED,"windows and rear glass door; heated covers, outside doors"
+hardware,SHL-DOR-2214,"Holder of the red flap with its hinge pin, its two ends stop the flap, rear glass door",1,0.477,CALCULATED,"windows and rear glass door; heated covers, outside doors"
 hardware,SHL-DOR-2215,"Arm that carries the push bar, with its two pins, rear glass door",2,0.049,CALCULATED,"windows and rear glass door; heated covers, outside doors"
 hardware,SHL-DOR-2221,"Hinge, half on the fixed frame with its pin, front door",3,0.388,CALCULATED,"windows and rear glass door; heated covers, outside doors"
 hardware,SHL-DOR-2222,"Hinge, half on the leaf, front door",3,0.891,CALCULATED,"windows and rear glass door; heated covers, outside doors"
@@ -82,7 +82,7 @@ hardware,SHL-DOR-2230,"Handle inside, pulls the leaf shut, front door",1,0.360,C
 hardware,SHL-DOR-2231,"Handle outside, front door",1,0.540,CALCULATED,"windows and rear glass door; heated covers, outside doors"
 hardware,SHL-DOR-2232,"Lever behind the outside handle, draws the latches, front door",1,0.028,CALCULATED,"windows and rear glass door; heated covers, outside doors"
 hardware,SHL-DOR-2233,"Key cylinder, locks the outside lever alone, front door",1,0.024,CALCULATED,"windows and rear glass door; heated covers, outside doors"
-hardware,SHL-DOR-2234,"Holder of the red flap with its hinge pin, its two ends stop the flap, front doo",1,0.579,CALCULATED,"windows and rear glass door; heated covers, outside doors"
+hardware,SHL-DOR-2234,"Holder of the red flap with its hinge pin, its two ends stop the flap, front door",1,0.579,CALCULATED,"windows and rear glass door; heated covers, outside doors"
 hardware,SHL-DOR-2235,"Arm that carries the push bar, with its two pins, front door",2,0.049,CALCULATED,"windows and rear glass door; heated covers, outside doors"
 undercarriage,CHA-JCK-4201,Bracket under the rail for a front leg,2,12.000,ASSUMED,chassis (legs)
 undercarriage,CHA-JCK-4202,Pin of a front leg,2,2.000,ASSUMED,chassis (legs)
@@ -99,9 +99,9 @@ undercarriage,CHA-AXL-4213,"Axle arm with its spindle, sun side, outline",2,18.0
 undercarriage,CHA-AXL-4214,"Rubber round an arm's bar in the axle tube, sun side, outline",2,1.600,ASSUMED,chassis
 undercarriage,CHA-AXL-4215,"Hub with brake drum and studs, outline",4,44.000,ASSUMED,chassis
 undercarriage,CHA-AXL-4216,"Back plate of a brake, outline",4,16.000,ASSUMED,chassis
-undercarriage,WAT-GRY-4201,Tube under the treated greywater tank,2,3.424,CALCULATED,"tanks, pumps, pipes, filters, heater"
-undercarriage,WAT-GRY-4202,"Angle on a rail's web that carries a cradle tube, bolts still to be drawn",4,0.350,CALCULATED,"tanks, pumps, pipes, filters, heater"
-undercarriage,WAT-GRY-4203,"Strap over the treated greywater tank, on its tube",2,0.937,CALCULATED,"tanks, pumps, pipes, filters, heater"
+undercarriage,WAT-GRY-4201,Tube under the treated greywater tank,2,3.424,CALCULATED,chassis
+undercarriage,WAT-GRY-4202,"Angle on a rail's web that carries a cradle tube, bolts still to be drawn",4,0.350,CALCULATED,chassis
+undercarriage,WAT-GRY-4203,"Strap over the treated greywater tank, on its tube",2,0.937,CALCULATED,chassis
 undercarriage,INT-STR-4201,Bar over the garden window for the eye rinse,1,0.750,CALCULATED,"rinse bar with yoke, folding rinse tub, bath curtain, closed strip"
 undercarriage,INT-STR-4202,"Plate with a shoe for that bar, on the wall over the window",1,0.143,CALCULATED,"rinse bar with yoke, folding rinse tub, bath curtain, closed strip"
 undercarriage,INT-STR-4203,Shoe for that bar on the front's upper rail,1,0.081,CALCULATED,"rinse bar with yoke, folding rinse tub, bath curtain, closed strip"
@@ -113,7 +113,7 @@ undercarriage,INT-STR-4211,Cord 1 from the yoke to the catch tray,0,0.000,ASSUME
 undercarriage,INT-STR-4212,Cord 2 from the yoke to the catch tray,0,0.000,ASSUMED,"rinse bar with yoke, folding rinse tub, bath curtain, closed strip"
 undercarriage,INT-STR-4213,Cord 3 from the yoke to the catch tray,0,0.000,ASSUMED,"rinse bar with yoke, folding rinse tub, bath curtain, closed strip"
 undercarriage,INT-STR-4214,Cord 4 from the yoke to the catch tray,0,0.000,ASSUMED,"rinse bar with yoke, folding rinse tub, bath curtain, closed strip"
-undercarriage,INT-STR-4208,"Rinse bag, empty and rolled, with its tray strapped up under the yoke for the ro",1,0.500,ASSUMED,"rinse bar with yoke, folding rinse tub, bath curtain, closed strip"
+undercarriage,INT-STR-4208,"Rinse bag, empty and rolled, with its tray strapped up under the yoke for the road",1,0.500,ASSUMED,"rinse bar with yoke, folding rinse tub, bath curtain, closed strip"
 ladder_parts,SHL-WIN-2301,"Wall plate for the bed ladder's hook, slot not drawn",4,1.106,CALCULATED,"hard points, plates, sealant, trim"
 ladder_parts,SHL-WIN-2304,"Wall plate for the bath ladder's hook, slot not drawn",2,1.037,CALCULATED,"hard points, plates, sealant, trim"
 ladder_parts,SHL-WIN-2305,Closed box behind the sunk grab bar,1,1.078,CALCULATED,"hard points, plates, sealant, trim"
@@ -129,7 +129,7 @@ waterways,WAT-WST-4302,Screwed cap over the overflow's flap,1,0.031,CALCULATED,"
 waterways,WAT-WST-4303,"Dry flap in the overflow, outline",1,0.100,ASSUMED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-WST-4304,"Foam round the overflow's end, with its heating cable",1,0.050,ASSUMED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-WST-4305,"Vent of the rear dirty tank, from the overflow's crest to the ceiling",1,0.385,CALCULATED,"tanks, pumps, pipes, filters, heater"
-waterways,WAT-WST-4306,"Vent of the front tank's grey chamber, up the bath's corner and along the ceilin",1,1.221,CALCULATED,"tanks, pumps, pipes, filters, heater"
+waterways,WAT-WST-4306,"Vent of the front tank's grey chamber, up the bath's corner and along the ceiling to the rear vent",1,1.221,CALCULATED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-WST-4307,"Vent of the toilet chamber, joins the grey one over the highest rim",1,0.207,CALCULATED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-WST-4308,"End of the vent over the roof, metal, with its flange",1,0.144,CALCULATED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-WST-4309,Foam round the vent under the ceiling,1,0.020,ASSUMED,"tanks, pumps, pipes, filters, heater"
@@ -166,7 +166,7 @@ waterways,WAT-FRS-4316,"Lamp UV-101, outline",1,0.700,ASSUMED,"tanks, pumps, pip
 waterways,WAT-FRS-4318,"House valve XV-102, outline",1,0.600,ASSUMED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-FRS-4320,"Flow meter FT-101 and flow switch FS-102 over the lamp, outline",1,0.250,ASSUMED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-FRS-4321,Vessel AC-103 that gives the first cold water,1,0.204,SOURCED,"tanks, pumps, pipes, filters, heater"
-waterways,WAT-FRS-4322,Line from the lamp past the vessel and both pressure switches to the riser's foo,1,0.060,CALCULATED,"tanks, pumps, pipes, filters, heater"
+waterways,WAT-FRS-4322,"Line from the lamp past the vessel and both pressure switches to the riser's foot, outline",1,0.060,CALCULATED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-FRS-4323,"Pressure switch PS-102, outline",1,0.100,ASSUMED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-FRS-4324,"Pressure switch PS-104, outline",1,0.100,ASSUMED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-FRS-4325,"Pressure switch PS-101 on the filter's outlet, outline",1,0.100,ASSUMED,"tanks, pumps, pipes, filters, heater"
@@ -181,10 +181,10 @@ waterways,WAT-FRS-4344,"Rubber saddle on foot 1, up to the tank's round bottom",
 waterways,WAT-FRS-4346,Rubber strip between upright 1 and the tank,1,0.004,CALCULATED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-FRS-4345,"Rubber saddle on foot 2, up to the tank's round bottom",1,0.005,CALCULATED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-FRS-4347,Rubber strip between upright 2 and the tank,1,0.004,CALCULATED,"tanks, pumps, pipes, filters, heater"
-waterways,WAT-FRS-3658,"Band that holds the pressure tank back into its two ribs, clasp still to be draw",2,0.070,CALCULATED,"tanks, pumps, pipes, filters, heater"
+waterways,WAT-FRS-3658,"Band that holds the pressure tank back into its two ribs, clasp still to be drawn",2,0.070,CALCULATED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-FRS-4335,Rubber under that band at the tank's front,2,0.002,CALCULATED,"tanks, pumps, pipes, filters, heater"
-waterways,WAT-FRS-4336,"Strap 1 over the pressure tank from a rib's foot to the sheet's upper edge, agai",1,0.045,CALCULATED,"tanks, pumps, pipes, filters, heater"
-waterways,WAT-FRS-4348,"Strap 2 over the pressure tank from a rib's foot to the sheet's upper edge, agai",1,0.045,CALCULATED,"tanks, pumps, pipes, filters, heater"
+waterways,WAT-FRS-4336,"Strap 1 over the pressure tank from a rib's foot to the sheet's upper edge, against the upward jump",1,0.045,CALCULATED,"tanks, pumps, pipes, filters, heater"
+waterways,WAT-FRS-4348,"Strap 2 over the pressure tank from a rib's foot to the sheet's upper edge, against the upward jump",1,0.045,CALCULATED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-FRS-4313,Sheet on the sun wall with the pump's arm and the tongue of the cold switches,1,0.978,CALCULATED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-FRS-4317,"Clip that holds UV-101 to that sheet, outline",1,0.025,CALCULATED,"tanks, pumps, pipes, filters, heater"
 waterways,WAT-FRS-4319,"Clip that holds XV-102 to that sheet, outline",1,0.025,CALCULATED,"tanks, pumps, pipes, filters, heater"
@@ -232,7 +232,7 @@ feed_tank,GRW-DOS-4343,Feed line between filter and lamp,1,0.004,CALCULATED,"gar
 feed_tank,GRW-DOS-4344,Feed line from the lamp to the machine's shut-off valve,1,0.010,CALCULATED,"garden floor tray, feed tank's stand, hand pump, two cans for rinse water"
 feed_tank,GRW-DOS-4345,Top-up branch with its open mouth over the lid,1,0.005,CALCULATED,"garden floor tray, feed tank's stand, hand pump, two cans for rinse water"
 feed_tank,GRW-DOS-4346,"High float LS502 on the standpipe, outline",1,0.050,ASSUMED,"garden floor tray, feed tank's stand, hand pump, two cans for rinse water"
-feed_tank,GRW-SHV-4302,"Front angle of that sheet, closes the garden's floor gap up to the covers; its f",1,0.265,CALCULATED,"garden floor tray, feed tank's stand, hand pump, two cans for rinse water"
+feed_tank,GRW-SHV-4302,"Front angle of that sheet, closes the garden's floor gap up to the covers; its foot of 15 under the sheet still to be drawn",1,0.265,CALCULATED,"garden floor tray, feed tank's stand, hand pump, two cans for rinse water"
 feed_tank,GRW-SHV-4301,"Sheet under the whole garden, rim 100, welded in one piece",1,1.119,CALCULATED,"garden floor tray, feed tank's stand, hand pump, two cans for rinse water"
 aisle,INT-STR-4301,"Plate of a load ring under the floor's top skin, provisional",4,1.958,CALCULATED,"stops of the folded steps, two more load rings with plates; stops for the crates"
 aisle,INT-STR-4302,"Plate of a load ring for the crates under the floor's top skin, provisional",2,0.979,CALCULATED,"stops of the folded steps, two more load rings with plates; stops for the crates"
@@ -241,7 +241,7 @@ aisle,INT-STR-4311,"Stop bar of the folded steps, front, with two feet, road onl
 aisle,INT-STR-4312,"Corner that holds the folded steps, front bar, garden side, road only",1,0.085,CALCULATED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
 aisle,INT-STR-4313,"Corner that holds the folded steps, front bar, kitchen side, road only",1,0.085,CALCULATED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
 aisle,INT-STR-4314,"Screw M8 of a foot of the front stop bar, road only",4,0.053,CALCULATED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
-aisle,INT-STR-4321,"Stop bar of the folded steps, rear, with two feet and the front stop of the crat",1,2.031,CALCULATED,"stops of the folded steps, two more load rings with plates"
+aisle,INT-STR-4321,"Stop bar of the folded steps, rear, with two feet and the front stop of the crates, road only",1,2.031,CALCULATED,"stops of the folded steps, two more load rings with plates"
 aisle,INT-STR-4322,"Corner that holds the folded steps, rear bar, garden side, road only",1,0.508,CALCULATED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
 aisle,INT-STR-4323,"Corner that holds the folded steps, rear bar, kitchen side, road only",1,0.508,CALCULATED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
 aisle,INT-STR-4324,"Screw M8 of a foot of the rear stop bar, road only",4,0.053,CALCULATED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
@@ -257,7 +257,7 @@ aisle,INT-STR-4353,"Stool folded flat, on crates and straps for the road, outlin
 aisle,INT-STR-4354,"Foam mat under the crates, road only",1,0.200,ASSUMED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
 aisle,INT-STR-4331,"Crate behind the folded steps, road only",2,3.600,ASSUMED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
 aisle,INT-STR-4332,"Lid of a crate, road only",2,0.800,ASSUMED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
-aisle,INT-STR-4333,"Rinse tub, folded; at home on edge in the entrance cupboard, on the road flat on",1,1.200,ASSUMED,"rinse bar with yoke, folding rinse tub; garden floor tray (two cans)"
+aisle,INT-STR-4333,"Rinse tub, folded; at home on edge in the entrance cupboard, on the road flat on the crates",1,1.200,ASSUMED,"rinse bar with yoke, folding rinse tub; garden floor tray (two cans)"
 aisle,INT-STR-4334,"Folding can for rinse water, folded, used once",2,0.800,ASSUMED,"rinse bar with yoke, folding rinse tub; garden floor tray (two cans)"
 aisle,INT-STR-4335,"Strap over the folded steps, road only, first of a cross",1,0.600,ASSUMED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
 aisle,INT-STR-4336,"Strap over the folded steps, road only, second of a cross",1,0.600,ASSUMED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
@@ -267,11 +267,11 @@ aisle,INT-STR-4338,"Strap over the crates and what lies on them, road only, seco
 aisle,INT-STR-4360,"Strap over the crates and what lies on them, road only, third, straight",1,0.600,ASSUMED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
 aisle,INT-STR-4355,"Belt round the crates and all that lies on them, road only",2,0.600,ASSUMED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
 aisle,INT-LIN-4301,Rail of the bath's curtain in the wall's opening,1,0.600,ASSUMED,"rinse bar with yoke, folding rinse tub, bath curtain, closed strip"
-aisle,INT-LIN-4302,"Curtain of the bath in place of a door, drawn open; cloth that puts itself out,",1,1.000,ASSUMED,"rinse bar with yoke, folding rinse tub, bath curtain, closed strip"
-aisle,SHL-WLL-4301,"Box in the wall for the exchanger outlet: closes the inner skin beside the duct,",1,0.270,CALCULATED,"small plates, blocks and glued sleeves"
+aisle,INT-LIN-4302,"Curtain of the bath in place of a door, drawn open; cloth that puts itself out, its class still open",1,1.000,ASSUMED,"rinse bar with yoke, folding rinse tub, bath curtain, closed strip"
+aisle,SHL-WLL-4301,"Box in the wall for the exchanger outlet: closes the inner skin beside the duct, floor falls outward",1,0.270,CALCULATED,"small plates, blocks and glued sleeves"
 aisle,SHL-WLL-4302,"Cover flush with the wall's weather side beside the slot, exchanger outlet",1,0.080,ASSUMED,"small plates, blocks and glued sleeves"
 aisle,SHL-WLL-4303,"Blades inside the slot, exchanger outlet, nothing proud of the wall",1,0.047,CALCULATED,"small plates, blocks and glued sleeves"
-aisle,SHL-WLL-4304,"Box in the wall for the bed air intake: closes the inner skin beside the duct, f",1,0.388,CALCULATED,"small plates, blocks and glued sleeves"
+aisle,SHL-WLL-4304,"Box in the wall for the bed air intake: closes the inner skin beside the duct, floor falls outward",1,0.388,CALCULATED,"small plates, blocks and glued sleeves"
 aisle,SHL-WLL-4305,"Cover flush with the wall's weather side beside the slot, bed air intake",1,0.080,ASSUMED,"small plates, blocks and glued sleeves"
 aisle,SHL-WLL-4306,"Blades inside the slot, bed air intake, nothing proud of the wall",1,0.071,CALCULATED,"small plates, blocks and glued sleeves"
 aisle,SHL-WLL-4307,Glass-fibre strip glued on the inner skin between air intake and hood,1,0.037,CALCULATED,"small plates, blocks and glued sleeves"
@@ -280,7 +280,7 @@ aisle,CHA-GRD-4062,Bar of the glass door's stay,1,0.447,CALCULATED,"stops for th
 aisle,CHA-GRD-4063,Rail along the foot of the glass door for the stay's slide,1,0.611,CALCULATED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
 aisle,CHA-GRD-4064,Slide of the glass door's stay with its pin,1,0.076,CALCULATED,"stops for the crates, straps, one stool in the aisle, glass door's stay"
 fastenings,PWR-BAT-4301,"Gas pipe of a battery up the rear wall, outside",2,11.400,ASSUMED,battery system
-fastenings,PWR-BAT-4302,"Upper gas pipe of a battery: on the risers at home, along the rear wall on the r",2,7.400,ASSUMED,battery system
+fastenings,PWR-BAT-4302,"Upper gas pipe of a battery: on the risers at home, along the rear wall on the road",2,7.400,ASSUMED,battery system
 fastenings,PWR-BAT-4303,Clamp that holds a gas riser to the rear wall,6,0.600,ASSUMED,battery system
 fastenings,PWR-BAT-4304,Clamp for an upper gas pipe on the road,6,0.600,ASSUMED,battery system
 fastenings,INT-STR-4401,Packer between the floor and the low power box under it,2,0.263,CALCULATED,"other furniture, inner walls"
@@ -307,8 +307,8 @@ outdoor_units,CLI-HPM-4101,"Outdoor climate unit, housing",2,45.600,ASSUMED,"cli
 outdoor_units,CLI-HPM-4102,"Outdoor climate unit, grille",2,0.800,ASSUMED,"climate units; ducts, mounts"
 outdoor_units,CLI-HPM-4103,"Outdoor climate unit, fan",2,1.600,ASSUMED,"climate units; ducts, mounts"
 outdoor_units,CLI-HPM-4104,"Outdoor climate unit, foot, outline",4,1.600,ASSUMED,"climate units; ducts, mounts"
-outdoor_units,CLI-HPM-4201,"Upright of the outdoor units with two arms and struts, welded, door side, with f",1,2.109,CALCULATED,"uprights, arms, posts and wall plates of the outdoor units"
-outdoor_units,CLI-HPM-4202,"Upright of the outdoor units with two arms and struts, welded, corner side, prov",1,1.894,CALCULATED,"uprights, arms, posts and wall plates of the outdoor units"
+outdoor_units,CLI-HPM-4201,"Upright of the outdoor units with two arms and struts, welded, door side, with four stubs, provisional",1,2.109,CALCULATED,"uprights, arms, posts and wall plates of the outdoor units"
+outdoor_units,CLI-HPM-4202,"Upright of the outdoor units with two arms and struts, welded, corner side, provisional",1,1.894,CALCULATED,"uprights, arms, posts and wall plates of the outdoor units"
 outdoor_units,CLI-HPM-4203,"Wall bolt of an upright, M8 x 55, with washer",6,0.181,CALCULATED,"uprights, arms, posts and wall plates of the outdoor units"
 outdoor_units,CLI-HPM-4204,Sleeve in an upright round a wall bolt,6,0.081,CALCULATED,"uprights, arms, posts and wall plates of the outdoor units"
 outdoor_units,CLI-HPM-4205,Plastic pad behind an upright at a wall bolt,2,0.009,CALCULATED,"uprights, arms, posts and wall plates of the outdoor units"
@@ -346,25 +346,25 @@ outdoor_units,CLI-HPM-4256,"Thermometer near the upper tray's spout, outline",1,
 outdoor_units,CLI-HPM-4257,"Thermometer at the upper tray's notch, outline",1,0.020,ASSUMED,climate units
 outdoor_units,CLI-HPM-4258,"Water contact 5 under the upper tray's notch, outline",1,0.020,ASSUMED,climate units
 outdoor_units,CLI-HPM-4261,"Pipe from the upper tray's spout down into the lower tray, ends in open air",1,0.177,CALCULATED,climate units
-outdoor_units,CLI-HPM-4264,"Aluminium sleeve on that pipe's end, slides up 20 with the boot to free the lowe",1,0.021,CALCULATED,climate units
+outdoor_units,CLI-HPM-4264,"Aluminium sleeve on that pipe's end, slides up 20 with the boot to free the lower tray",1,0.021,CALCULATED,climate units
 outdoor_units,CLI-HPM-4262,"Foamed boot round that pipe, slides up 20 with sleeve and cable",1,0.043,ASSUMED,climate units
 outdoor_units,CLI-HPM-4265,"Loose foam plug in the boot's slot, lets the cable bulge",1,0.001,ASSUMED,climate units
 outdoor_units,CLI-HPM-4266,"Soft split foam ring over the boot, comes out first",1,0.002,ASSUMED,climate units
-outdoor_units,CLI-HPM-4263,"Thin heating cable down the boot, one turn round the sleeve, limits itself, 10 W",1,0.050,ASSUMED,climate units
-outdoor_units,CLI-HPM-4271,"Drain pipe of both warm trays through the wall into the sink's drain, provisiona",1,0.212,CALCULATED,climate units
+outdoor_units,CLI-HPM-4263,"Thin heating cable down the boot, one turn round the sleeve, limits itself, 10 W/m",1,0.050,ASSUMED,climate units
+outdoor_units,CLI-HPM-4271,"Drain pipe of both warm trays through the wall into the sink's drain, provisional",1,0.212,CALCULATED,climate units
 outdoor_units,CLI-HPM-4272,Foam sleeve of the drain pipe in the rear wall,1,0.023,ASSUMED,climate units
 outdoor_units,CLI-HPM-4273,"Thin heating cable along the drain pipe in the wall, limits itself, 10 W/m",1,0.020,ASSUMED,climate units
 outdoor_units,CLI-HPM-4274,Cap in the lower tray's spout for road and storage,1,0.010,ASSUMED,climate units
-outdoor_units,CLI-HPM-4281,"Copper pipe 1/4 in of the garden's climate unit, liquid, one bent line; joints o",1,0.315,CALCULATED,"climate units; ducts, mounts"
+outdoor_units,CLI-HPM-4281,"Copper pipe 1/4 in of the garden's climate unit, liquid, one bent line; joints open until a technician has agreed",1,0.315,CALCULATED,"climate units; ducts, mounts"
 outdoor_units,CLI-HPM-4282,"Foam round that pipe, garden liquid",1,0.038,ASSUMED,"climate units; ducts, mounts"
-outdoor_units,CLI-HPM-4283,"Copper pipe 3/8 in of the garden's climate unit, gas, one bent line; joints open",1,0.530,CALCULATED,"climate units; ducts, mounts"
+outdoor_units,CLI-HPM-4283,"Copper pipe 3/8 in of the garden's climate unit, gas, one bent line; joints open until a technician has agreed",1,0.530,CALCULATED,"climate units; ducts, mounts"
 outdoor_units,CLI-HPM-4284,"Foam round that pipe, garden gas",1,0.049,ASSUMED,"climate units; ducts, mounts"
-outdoor_units,CLI-HPM-4285,"Copper pipe 1/4 in of the rooms' climate unit, liquid, one bent line; joints ope",1,0.422,CALCULATED,"climate units; ducts, mounts"
+outdoor_units,CLI-HPM-4285,"Copper pipe 1/4 in of the rooms' climate unit, liquid, one bent line; joints open until a technician has agreed",1,0.422,CALCULATED,"climate units; ducts, mounts"
 outdoor_units,CLI-HPM-4286,"Foam round that pipe, rooms liquid",1,0.051,ASSUMED,"climate units; ducts, mounts"
-outdoor_units,CLI-HPM-4287,"Copper pipe 3/8 in of the rooms' climate unit, gas, one bent line; joints open u",1,0.663,CALCULATED,"climate units; ducts, mounts"
+outdoor_units,CLI-HPM-4287,"Copper pipe 3/8 in of the rooms' climate unit, gas, one bent line; joints open until a technician has agreed",1,0.663,CALCULATED,"climate units; ducts, mounts"
 outdoor_units,CLI-HPM-4288,"Foam round that pipe, rooms gas",1,0.062,ASSUMED,"climate units; ducts, mounts"
-outdoor_units,CLI-HPM-4291,"Service valves under their cover on an outdoor unit's corner side, outline of th",1,0.300,ASSUMED,"climate units; ducts, mounts"
-outdoor_units,CLI-HPM-4299,"Service valves under their cover on an outdoor unit's corner side, outline of th",1,0.300,ASSUMED,"climate units; ducts, mounts"
+outdoor_units,CLI-HPM-4291,"Service valves under their cover on an outdoor unit's corner side, outline of the room for them",1,0.300,ASSUMED,"climate units; ducts, mounts"
+outdoor_units,CLI-HPM-4299,"Service valves under their cover on an outdoor unit's corner side, outline of the room for them",1,0.300,ASSUMED,"climate units; ducts, mounts"
 outdoor_units,CLI-HPM-4293,Clip round the rooms unit's pair of refrigerant pipes,3,0.091,CALCULATED,"climate units; ducts, mounts"
 outdoor_units,CLI-HPM-4292,Clip round the garden unit's pair of refrigerant pipes,2,0.082,CALCULATED,"climate units; ducts, mounts"
 outdoor_units,CLI-HPM-4294,Clip round the pipes over the rear door,2,0.062,CALCULATED,"climate units; ducts, mounts"
@@ -403,7 +403,7 @@ air_ducts,CLI-HPM-4509,Used air duct to the outlet slot in the wall,1,1.000,ASSU
 air_ducts,CLI-HPM-4510,"Fresh air from the exchanger, sheet of the taper",1,0.100,ASSUMED,"ducts, fans, air exchanger, mounts"
 air_ducts,CLI-HPM-4517,"Soft lining of that taper, air may touch it",1,0.100,ASSUMED,"ducts, fans, air exchanger, mounts"
 air_ducts,CLI-HPM-4511,"Fresh air duct to the bed's silencer, thin sheet",1,0.500,ASSUMED,"ducts, fans, air exchanger, mounts"
-air_ducts,CLI-HPM-4512,"Soft lining all round inside the fresh air duct and both its turns, ahead of the",1,0.700,ASSUMED,"ducts, fans, air exchanger, mounts"
+air_ducts,CLI-HPM-4512,"Soft lining all round inside the fresh air duct and both its turns, ahead of the silencer",1,0.700,ASSUMED,"ducts, fans, air exchanger, mounts"
 air_ducts,CLI-HPM-4513,"Silencer to the bed, soft wall",1,1.000,ASSUMED,"ducts, fans, air exchanger, mounts"
 air_ducts,CLI-HPM-4514,Rubber strip that carries the fresh air duct on the used air duct,1,0.025,CALCULATED,"ducts, fans, air exchanger, mounts"
 air_ducts,CLI-HPM-4515,Rubber strip that carries the fresh air duct on the used air duct,1,0.025,CALCULATED,"ducts, fans, air exchanger, mounts"
@@ -445,13 +445,13 @@ power_bay,PWR-INV-4333,Fixed sheet with the relays looked after least,1,1.525,CA
 power_bay,PWR-INV-4343,"Row of small relays and timers on their rail, outline",8,3.360,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-INV-4353,"Foot of the fixed relay sheet, outline",2,0.060,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4211,"Closed box over the rear door, the rooms unit's feed, provisional",1,0.220,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
-power_bay,PWR-DST-4213,"Lid of that box, screwed, with the label: Units and trays have TWO feeds. Both s",1,0.080,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
+power_bay,PWR-DST-4213,"Lid of that box, screwed, with the label: Units and trays have TWO feeds. Both switches off, bar down, own lock, then test. INSIDE THESE BOXES THE FEEDS STAY LIVE: lock both at the power bay.",1,0.080,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4221,"Switch that locks this feed, outline",1,0.060,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4222,"5 mA switch of the rooms unit, outline",1,0.060,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4223,"5 mA switch of the lower tray, outline",1,0.060,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4224,"Fuses and terminals, outline",1,0.060,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4212,"Closed box over the rear door, the garden unit's feed, provisional",1,0.220,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
-power_bay,PWR-DST-4214,"Lid of that box, screwed, with the label: Units and trays have TWO feeds. Both s",1,0.080,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
+power_bay,PWR-DST-4214,"Lid of that box, screwed, with the label: Units and trays have TWO feeds. Both switches off, bar down, own lock, then test. INSIDE THESE BOXES THE FEEDS STAY LIVE: lock both at the power bay.",1,0.080,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4225,"Switch that locks this feed, outline",1,0.060,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4226,"5 mA switch of the garden unit, outline",1,0.060,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4227,"5 mA switch of the upper tray, outline",1,0.060,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
@@ -459,7 +459,7 @@ power_bay,PWR-DST-4228,"Fuses, outline",1,0.060,ASSUMED,"inverters, controllers,
 power_bay,PWR-DST-4229,"Relay KYR, outline",1,0.060,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4230,"Terminals, outline",1,0.060,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4215,"Cable gland at a box over the rear door, outline",9,0.090,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
-power_bay,PWR-DST-4216,"Red bar that locks both switches at off at once, drawn parked; hinges and padloc",1,0.150,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
+power_bay,PWR-DST-4216,"Red bar that locks both switches at off at once, drawn parked; hinges and padlock's eye to be tried on a mock-up",1,0.150,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4217,"Handle of a lockable switch, outline",2,0.060,ASSUMED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4251,"Cable of the rooms unit through the rear wall, power, end pieces",1,0.020,CALCULATED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4252,"Cable of the rooms unit through the rear wall, tray, end pieces",1,0.008,CALCULATED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
@@ -469,17 +469,17 @@ power_bay,PWR-DST-4255,"Cable of the garden unit through the rear wall, power, e
 power_bay,PWR-DST-4256,"Cable of the garden unit through the rear wall, tray, end pieces",1,0.008,CALCULATED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4257,"Cable of the garden unit through the rear wall, signal, end pieces",1,0.005,CALCULATED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
 power_bay,PWR-DST-4258,"Cable of the garden unit through the rear wall, unit to unit, end pieces",1,0.023,CALCULATED,"inverters, controllers, converters; cables, fuses, boxes, rack; capacitors in the power bay"
-shell_points,SHL-FLR-4201,"Plate 1 under the floor's top skin at garden and dosing machine, 6 mm, provision",1,12.067,CALCULATED,garden floor plates; hard points
-shell_points,SHL-FLR-4202,"Plate 2 under the floor's top skin at garden and dosing machine, 6 mm, provision",1,9.891,CALCULATED,garden floor plates; hard points
-shell_points,SHL-FLR-4203,"Plate 3 under the floor's top skin at garden and dosing machine, 6 mm, provision",1,1.566,CALCULATED,garden floor plates; hard points
+shell_points,SHL-FLR-4201,"Plate 1 under the floor's top skin at garden and dosing machine, 6 mm, provisional",1,12.067,CALCULATED,garden floor plates; hard points
+shell_points,SHL-FLR-4202,"Plate 2 under the floor's top skin at garden and dosing machine, 6 mm, provisional",1,9.891,CALCULATED,garden floor plates; hard points
+shell_points,SHL-FLR-4203,"Plate 3 under the floor's top skin at garden and dosing machine, 6 mm, provisional",1,1.566,CALCULATED,garden floor plates; hard points
 shell_points,SHL-FLR-4211,Bush M8 with a collar in a floor plate of 6 mm,37,0.537,CALCULATED,garden floor plates; hard points
 shell_points,SHL-FLR-4205,"Strip of PVC foam of 80 kg/m3 in the floor over the rail, provisional",1,3.421,ASSUMED,garden floor plates; hard points
 shell_points,SHL-WLL-4201,"Plate behind the rear wall's outer skin, outdoor units, door side 1, provisional",1,0.127,CALCULATED,"hard points; small plates, blocks and glued sleeves"
 shell_points,SHL-WLL-4202,"Plate behind the rear wall's outer skin, outdoor units, door side 2, provisional",1,0.127,CALCULATED,"hard points; small plates, blocks and glued sleeves"
 shell_points,SHL-WLL-4203,"Plate behind the rear wall's outer skin, outdoor units, door side 3, provisional",1,0.256,CALCULATED,"hard points; small plates, blocks and glued sleeves"
-shell_points,SHL-WLL-4211,"Plate behind the rear wall's outer skin, outdoor units, corner side 1, provision",1,0.218,CALCULATED,"hard points; small plates, blocks and glued sleeves"
-shell_points,SHL-WLL-4212,"Plate behind the rear wall's outer skin, outdoor units, corner side 2, provision",1,0.153,CALCULATED,"hard points; small plates, blocks and glued sleeves"
-shell_points,SHL-WLL-4213,"Plate behind the rear wall's outer skin, outdoor units, corner side 3, provision",1,0.364,CALCULATED,"hard points; small plates, blocks and glued sleeves"
+shell_points,SHL-WLL-4211,"Plate behind the rear wall's outer skin, outdoor units, corner side 1, provisional",1,0.218,CALCULATED,"hard points; small plates, blocks and glued sleeves"
+shell_points,SHL-WLL-4212,"Plate behind the rear wall's outer skin, outdoor units, corner side 2, provisional",1,0.153,CALCULATED,"hard points; small plates, blocks and glued sleeves"
+shell_points,SHL-WLL-4213,"Plate behind the rear wall's outer skin, outdoor units, corner side 3, provisional",1,0.364,CALCULATED,"hard points; small plates, blocks and glued sleeves"
 shell_points,SHL-WLL-4221,Bush M8 with a collar in a wall plate of the outdoor units,6,0.052,CALCULATED,"hard points; small plates, blocks and glued sleeves"
 shell_points,SHL-WLL-4261,"Plate behind the inner skin: garden tank ledge, provisional",1,0.132,CALCULATED,"hard points; small plates, blocks and glued sleeves"
 shell_points,SHL-WLL-4262,"Plate behind the inner skin: garden tank rail, provisional",1,0.107,CALCULATED,"hard points; small plates, blocks and glued sleeves"
@@ -503,9 +503,9 @@ shell_points,SHL-WLL-4282,"Foot outside for the stay of the glass door, glued an
 shell_points,SHL-WLL-4283,"Sleeve round a bolt of the door's stay, from plate to foot",2,0.053,CALCULATED,"hard points; small plates, blocks and glued sleeves"
 shell_points,SHL-WLL-4284,"Bolt M8 of the door's stay, head sunk into the plate",2,0.130,CALCULATED,"hard points; small plates, blocks and glued sleeves"
 shell_points,SHL-WLL-4285,Lock nut M8 of the door's stay,2,0.010,CALCULATED,"hard points; small plates, blocks and glued sleeves"
-shell_points,SHL-WHL-4001,"Bead glued along the rear edge of the wheel cover, sun side, so that water runs",1,0.007,CALCULATED,"hard points; small plates, blocks and glued sleeves"
-shell_points,SHL-ROF-4201,"Saddle and box for the roof leads at the roof's edge, moulded glass fibre, provi",1,0.158,CALCULATED,"hard points; small plates, blocks and glued sleeves"
-shell_points,SHL-ROF-4202,"Tube of the roof leads' gland through wall and foam, rises 10 degrees to the pow",1,0.030,CALCULATED,"hard points; small plates, blocks and glued sleeves"
+shell_points,SHL-WHL-4001,"Bead glued along the rear edge of the wheel cover, sun side, so that water runs to the dosing machine's tray",1,0.007,CALCULATED,"hard points; small plates, blocks and glued sleeves"
+shell_points,SHL-ROF-4201,"Saddle and box for the roof leads at the roof's edge, moulded glass fibre, provisional",1,0.158,CALCULATED,"hard points; small plates, blocks and glued sleeves"
+shell_points,SHL-ROF-4202,"Tube of the roof leads' gland through wall and foam, rises 10 degrees to the power bay",1,0.030,CALCULATED,"hard points; small plates, blocks and glued sleeves"
 shell_points,SHL-ROF-4203,"Seal of the roof leads' gland, four holes",1,0.020,CALCULATED,"hard points; small plates, blocks and glued sleeves"
 shell_points,SHL-ROF-4204,"Cover over the roof leads on the wall, open slot at its foot",1,0.053,CALCULATED,"hard points; small plates, blocks and glued sleeves"
 shell_points,PWR-SOL-4201,"Roof lead 1 of 4 over the saddle into the power bay, 1 x 10 mm2, end pieces",1,0.080,ASSUMED,"cables, fuses, boxes, rack, safety parts"
@@ -515,17 +515,21 @@ shell_points,PWR-SOL-4204,"Roof lead 4 of 4 over the saddle into the power bay, 
 electric_places,PWR-DST-4241,"Box of the hob's request, outline",1,0.350,ASSUMED,"cables, fuses, boxes, rack, safety parts"
 electric_places,PWR-DST-4242,Button START of the hob's request,1,0.020,ASSUMED,"cables, fuses, boxes, rack, safety parts"
 electric_places,PWR-DST-4243,Button END of the hob's request,1,0.020,ASSUMED,"cables, fuses, boxes, rack, safety parts"
-electric_places,PWR-DST-4401,"Low power box with a pocket behind its hatch, outline",1,14.000,ASSUMED,"cables, fuses, boxes, rack, safety parts"
+electric_places,PWR-DST-4418,"Rubber seal in the seat round the low box's pocket, front half",1,0.009,CALCULATED,"cables, fuses, boxes, rack, safety parts"
+electric_places,PWR-DST-4419,"Rubber seal in the seat round the low box's pocket, rear half",1,0.006,CALCULATED,"cables, fuses, boxes, rack, safety parts"
+electric_places,PWR-DST-4420,"Rubber lip in the cord's slot, front",1,0.004,CALCULATED,"cables, fuses, boxes, rack, safety parts"
+electric_places,PWR-DST-4421,"Rubber lip in the cord's slot, rear",1,0.004,CALCULATED,"cables, fuses, boxes, rack, safety parts"
+electric_places,PWR-DST-4401,"Low power box with a pocket behind its hatch, outline",1,13.500,ASSUMED,"cables, fuses, boxes, rack, safety parts"
 electric_places,PWR-DST-4402,"Shore inlet behind the low box's hatch, outline",1,0.050,ASSUMED,"cables, fuses, boxes, rack, safety parts"
 electric_places,PWR-DST-4403,"Earth-fault switch behind the low box's hatch, outline",1,0.050,ASSUMED,"cables, fuses, boxes, rack, safety parts"
 electric_places,PWR-DST-4404,"Display of the guard behind the low box's hatch, outline",1,0.050,ASSUMED,"cables, fuses, boxes, rack, safety parts"
-electric_places,PWR-DST-4410,"Carrier plate with seal, holds the shore inlet face down",1,0.014,CALCULATED,"cables, fuses, boxes, rack, safety parts"
-electric_places,PWR-DST-4405,"Lid of the low box's hatch, hinged at the top, opens into a sloping roof with a",1,0.800,ASSUMED,"cables, fuses, boxes, rack, safety parts"
+electric_places,PWR-DST-4410,"Carrier plate with seal, holds the shore inlet face down",1,0.009,CALCULATED,"cables, fuses, boxes, rack, safety parts"
+electric_places,PWR-DST-4405,"Lid of the low box's hatch, hinged at the top, opens into a sloping roof with a rim, drawn shut",1,0.800,ASSUMED,"cables, fuses, boxes, rack, safety parts"
 electric_places,PWR-DST-4406,"Hinge along the lid's upper edge, outline",1,0.040,CALCULATED,"cables, fuses, boxes, rack, safety parts"
 electric_places,PWR-DST-4408,"Plug of the shore cord in its inlet, parked house only, outline",0,0.000,ASSUMED,"cables, fuses, boxes, rack, safety parts"
 electric_places,PWR-DST-4409,"Shore cord, first piece, hangs through the slot, parked house only, outline",0,0.000,ASSUMED,"cables, fuses, boxes, rack, safety parts"
 electric_places,PWR-DST-4407,Quarter-turn catch of the lid,2,0.040,ASSUMED,"cables, fuses, boxes, rack, safety parts"
-electric_places,PWR-DST-4411,"Box of the doorway fan's buttons, ON only while the panel shows the gas sensor w",1,0.150,ASSUMED,"cables, fuses, boxes, rack, safety parts"
+electric_places,PWR-DST-4411,"Box of the doorway fan's buttons, ON only while the panel shows the gas sensor working and quiet, outline",1,0.150,ASSUMED,"cables, fuses, boxes, rack, safety parts"
 electric_places,PWR-DST-4412,Button ON of the doorway fan,1,0.020,ASSUMED,"cables, fuses, boxes, rack, safety parts"
 electric_places,PWR-DST-4413,Button OFF of the doorway fan,1,0.020,ASSUMED,"cables, fuses, boxes, rack, safety parts"
 electric_places,PWR-DST-4414,"Box of the dosing machine's reset, look at can and tray first, outline",1,0.150,ASSUMED,"cables, fuses, boxes, rack, safety parts"
@@ -535,8 +539,8 @@ electric_places,AUT-SEN-4201,"Outdoor thermostat of 10 °C, one of two makes, ou
 electric_places,AUT-SEN-4202,"Frost sensor of the kitchen, in the sink cupboard, outline",1,0.020,ASSUMED,"cables, fuses, boxes, rack, safety parts"
 electric_places,AUT-SEN-4203,"Thermostat of a dirty tank's mat with cut-out at 60 °C and heat fuse, outline",4,0.160,ASSUMED,"cables, fuses, boxes, rack, safety parts"
 electric_places,AUT-SEN-4204,"Contact at 2 °C at a dirty tank, outline",2,0.040,ASSUMED,"cables, fuses, boxes, rack, safety parts"
-electric_places,WAT-WST-4211,"Warming mat of 60 W under the rear dirty tank, one for each battery half, provis",2,1.000,ASSUMED,"tanks, pumps, pipes, filters, heater"
-electric_places,WAT-WST-4212,"Warming mat of 80 W under the front dirty tank, one for each battery half, provi",2,1.200,ASSUMED,"tanks, pumps, pipes, filters, heater"
+electric_places,WAT-WST-4211,"Warming mat of 60 W under the rear dirty tank, one for each battery half, provisional",2,1.000,ASSUMED,"tanks, pumps, pipes, filters, heater"
+electric_places,WAT-WST-4212,"Warming mat of 80 W under the front dirty tank, one for each battery half, provisional",2,1.200,ASSUMED,"tanks, pumps, pipes, filters, heater"
 dosing_hold,GRW-DOS-2106,"End bar, hollow, front end",1,1.652,CALCULATED,"dosing machine base, side walls, can, new parts"
 dosing_hold,GRW-DOS-2101,"End bar, hollow, rear end",1,1.652,CALCULATED,"dosing machine base, side walls, can, new parts"
 dosing_hold,GRW-DOS-2105,"Cap of an end bar, under the rod's nut",2,0.071,CALCULATED,"dosing machine base, side walls, can, new parts"
@@ -558,7 +562,7 @@ dosing_hold,GRW-DOS-2142,"Screw M6 with nut, sheet to leg",6,0.050,CALCULATED,"d
 dosing_hold,GRW-DOS-2144,Sleeve in an end bar round a screw,8,0.071,CALCULATED,"dosing machine base, side walls, can, new parts"
 dosing_hold,GRW-DOS-2146,Screw M8 into the wall plate,8,0.097,CALCULATED,"dosing machine base, side walls, can, new parts"
 dosing_hold,GRW-DOS-2151,"Leak tray under the machine, coated inside",1,1.098,CALCULATED,"dosing machine base, side walls, can, new parts"
-dosing_hold,GRW-DOS-2152,Rail under the leak tray; its hook lies on the wheel cover and holds the tray's,2,0.182,CALCULATED,"dosing machine base, side walls, can, new parts"
+dosing_hold,GRW-DOS-2152,Rail under the leak tray; its hook lies on the wheel cover and holds the tray's back edge down,2,0.182,CALCULATED,"dosing machine base, side walls, can, new parts"
 dosing_hold,GRW-DOS-2153,"Keeper over a rail's hook, glued to the wheel cover",2,0.054,CALCULATED,"dosing machine base, side walls, can, new parts"
 dosing_hold,GRW-DOS-2154,Holder of the tray's front edge,2,0.014,CALCULATED,"dosing machine base, side walls, can, new parts"
 dosing_hold,GRW-DOS-2155,Spacer between rail and tray holder,2,0.010,CALCULATED,"dosing machine base, side walls, can, new parts"
@@ -718,10 +722,10 @@ trailer,CHA-FRM-1032,Steel bar behind a front sleeve's lower bolts,2,0.960,CALCU
 trailer,CHA-AXL-1001,"Axle tube, wall 9.53",2,105.303,CALCULATED,chassis
 trailer,CHA-AXL-1011,"Axle hanger 1, welded round the tube by the axle's maker; its bolts not drawn",2,26.789,CALCULATED,chassis
 trailer,CHA-AXL-1012,"Axle hanger 2, welded round the tube by the axle's maker; its bolts not drawn",2,26.789,CALCULATED,chassis
-trailer,CHA-AXL-1061,"Jacket of wool in steel foil round a knee's upper end, front, door side",1,0.650,ASSUMED,chassis
-trailer,CHA-AXL-1062,"Jacket of wool in steel foil round a knee's upper end, front, sun side",1,0.650,ASSUMED,chassis
-trailer,CHA-AXL-1063,"Cap of insulating board on a hanger's top, front, door side",1,0.200,ASSUMED,chassis
-trailer,CHA-AXL-1064,"Cap of insulating board on a hanger's top, front, sun side",1,0.200,ASSUMED,chassis
+trailer,CHA-AXL-1061,"Jacket of wool in steel foil round a knee's upper end, front, door side",1,0.650,ASSUMED,battery system
+trailer,CHA-AXL-1062,"Jacket of wool in steel foil round a knee's upper end, front, sun side",1,0.650,ASSUMED,battery system
+trailer,CHA-AXL-1063,"Cap of insulating board on a hanger's top, front, door side",1,0.200,ASSUMED,battery system
+trailer,CHA-AXL-1064,"Cap of insulating board on a hanger's top, front, sun side",1,0.200,ASSUMED,battery system
 trailer,CHA-AXL-1021,"Knee of the axle hanger, flat bar with round ends, front, door side",1,1.360,CALCULATED,chassis
 trailer,CHA-AXL-1022,"Knee of the axle hanger, flat bar with round ends, front, sun side",1,1.360,CALCULATED,chassis
 trailer,CHA-AXL-1023,"Slotted block of a knee, welded on the axle tube, front, door side",1,0.627,CALCULATED,chassis
@@ -734,10 +738,10 @@ trailer,CHA-AXL-1029,"Bolt M16 at a knee's low end, front, door side",1,0.126,CA
 trailer,CHA-AXL-1030,"Bolt M16 at a knee's low end, front, sun side",1,0.126,CALCULATED,chassis
 trailer,CHA-AXL-1031,"Bolt M16 at a knee's high end, front, door side",1,0.120,CALCULATED,chassis
 trailer,CHA-AXL-1032,"Bolt M16 at a knee's high end, front, sun side",1,0.120,CALCULATED,chassis
-trailer,CHA-AXL-1071,"Jacket of wool in steel foil round a knee's upper end, rear, door side",1,0.650,ASSUMED,chassis
-trailer,CHA-AXL-1072,"Jacket of wool in steel foil round a knee's upper end, rear, sun side",1,0.650,ASSUMED,chassis
-trailer,CHA-AXL-1073,"Cap of insulating board on a hanger's top, rear, door side",1,0.200,ASSUMED,chassis
-trailer,CHA-AXL-1074,"Cap of insulating board on a hanger's top, rear, sun side",1,0.200,ASSUMED,chassis
+trailer,CHA-AXL-1071,"Jacket of wool in steel foil round a knee's upper end, rear, door side",1,0.650,ASSUMED,battery system
+trailer,CHA-AXL-1072,"Jacket of wool in steel foil round a knee's upper end, rear, sun side",1,0.650,ASSUMED,battery system
+trailer,CHA-AXL-1073,"Cap of insulating board on a hanger's top, rear, door side",1,0.200,ASSUMED,battery system
+trailer,CHA-AXL-1074,"Cap of insulating board on a hanger's top, rear, sun side",1,0.200,ASSUMED,battery system
 trailer,CHA-AXL-1041,"Knee of the axle hanger, flat bar with round ends, rear, door side",1,1.243,CALCULATED,chassis
 trailer,CHA-AXL-1042,"Knee of the axle hanger, flat bar with round ends, rear, sun side",1,1.243,CALCULATED,chassis
 trailer,CHA-AXL-1043,"Slotted block of a knee, welded on the axle tube, rear, door side",1,0.627,CALCULATED,chassis
@@ -750,7 +754,7 @@ trailer,CHA-AXL-1049,"Bolt M16 at a knee's low end, rear, door side",1,0.126,CAL
 trailer,CHA-AXL-1050,"Bolt M16 at a knee's low end, rear, sun side",1,0.126,CALCULATED,chassis
 trailer,CHA-AXL-1051,"Bolt M16 at a knee's high end, rear, door side",1,0.120,CALCULATED,chassis
 trailer,CHA-AXL-1052,"Bolt M16 at a knee's high end, rear, sun side",1,0.120,CALCULATED,chassis
-trailer,CHA-GRD-1001,Rear guard bar,1,34.153,CALCULATED,chassis
+trailer,CHA-GRD-1001,Rear guard bar,1,34.153,CALCULATED,rear guard
 trailer,CHA-GRD-1002,"Arm of the rear guard, one plate with its lap on the rail's web",2,16.074,CALCULATED,chassis
 floor_battery,PWR-BAT-1001,"Battery MG RS230 11.8 kWh, our outline",2,190.000,SOURCED,battery system
 floor_battery,PWR-BAT-1002,Cross tube from rail to rail,2,26.957,CALCULATED,battery system
@@ -766,8 +770,8 @@ floor_battery,PWR-BAT-1013,"Cradle of a battery, first idea",2,28.850,CALCULATED
 floor_battery,PWR-BAT-1015,"Threaded sleeve, 22 high, M10 right through",4,0.095,CALCULATED,battery system
 floor_battery,PWR-BAT-1017,"Threaded sleeve, 19 high, M10 from above, M8 from below",4,0.089,CALCULATED,battery system
 floor_battery,PWR-BAT-1016,Corner plate at the front tube,4,1.809,CALCULATED,battery system
-floor_battery,PWR-BAT-1007,"Fire floor, main board, steel and board as one block, lower layer 20 narrower on",1,34.000,ASSUMED,battery system
-floor_battery,PWR-BAT-1008,"Guard under the batteries, version 5, slotted sheet on twelve runners, shoes und",1,39.000,CALCULATED,battery system
+floor_battery,PWR-BAT-1007,"Fire floor, main board, steel and board as one block, lower layer 20 narrower on each side",1,29.636,ASSUMED,battery system
+floor_battery,PWR-BAT-1008,"Guard under the batteries, version 5, slotted sheet on twelve runners, shoes under the rear strips",1,39.000,CALCULATED,battery system
 floor_battery,PWR-BAT-1009,"Steel angle at the tube's end, ahead of the tube",4,3.899,CALCULATED,battery system
 floor_battery,PWR-BAT-1010,"Steel angle at the tube's end, behind the tube",4,3.899,CALCULATED,battery system
 floor_battery,PWR-BAT-1018,Shoe plate under a tube's end,4,2.060,CALCULATED,battery system
@@ -775,14 +779,22 @@ floor_battery,PWR-BAT-1041,"Closing piece of the fire floor at a rear knee, sun 
 floor_battery,PWR-BAT-1042,"Pressed fibre beside a rear knee's foot, sun side",1,0.026,ASSUMED,battery system
 floor_battery,PWR-BAT-1043,"Cover plate under a rear knee's foot, 1 mm, sun side",1,0.084,CALCULATED,battery system
 floor_battery,PWR-BAT-1044,"Steel tongue of the loose strips under the main board, 1.5 mm, sun side",1,0.676,CALCULATED,battery system
-floor_battery,PWR-BAT-1019,"Loose strip of the fire floor, sun side, piece 1",1,2.265,ASSUMED,battery system
-floor_battery,PWR-BAT-1029,"Loose strip of the fire floor, sun side, piece 2",1,0.406,ASSUMED,battery system
+floor_battery,PWR-BAT-1061,"Pressed fibre in the pocket over a tube's end, sun side, front 1",1,0.024,ASSUMED,battery system
+floor_battery,PWR-BAT-1065,"Pressed fibre in the pocket over a tube's end, sun side, rear 1",1,0.024,ASSUMED,battery system
+floor_battery,PWR-BAT-1019,"Loose strip of the fire floor, sun side, piece 1",1,0.171,ASSUMED,battery system
+floor_battery,PWR-BAT-1029,"Loose strip of the fire floor, sun side, piece 2",1,2.028,ASSUMED,battery system
+floor_battery,PWR-BAT-1039,"Loose strip of the fire floor, sun side, piece 3",1,0.169,ASSUMED,battery system
+floor_battery,PWR-BAT-1049,"Loose strip of the fire floor, sun side, piece 4",1,0.171,ASSUMED,battery system
 floor_battery,PWR-BAT-1051,"Closing piece of the fire floor at a rear knee, door side",1,0.438,ASSUMED,battery system
 floor_battery,PWR-BAT-1052,"Pressed fibre beside a rear knee's foot, door side",1,0.026,ASSUMED,battery system
 floor_battery,PWR-BAT-1053,"Cover plate under a rear knee's foot, 1 mm, door side",1,0.084,CALCULATED,battery system
 floor_battery,PWR-BAT-1054,"Steel tongue of the loose strips under the main board, 1.5 mm, door side",1,0.676,CALCULATED,battery system
-floor_battery,PWR-BAT-1020,"Loose strip of the fire floor, door side, piece 1",1,2.265,ASSUMED,battery system
-floor_battery,PWR-BAT-1030,"Loose strip of the fire floor, door side, piece 2",1,0.406,ASSUMED,battery system
+floor_battery,PWR-BAT-1071,"Pressed fibre in the pocket over a tube's end, door side, front 1",1,0.024,ASSUMED,battery system
+floor_battery,PWR-BAT-1075,"Pressed fibre in the pocket over a tube's end, door side, rear 1",1,0.024,ASSUMED,battery system
+floor_battery,PWR-BAT-1020,"Loose strip of the fire floor, door side, piece 1",1,0.171,ASSUMED,battery system
+floor_battery,PWR-BAT-1030,"Loose strip of the fire floor, door side, piece 2",1,2.028,ASSUMED,battery system
+floor_battery,PWR-BAT-1040,"Loose strip of the fire floor, door side, piece 3",1,0.169,ASSUMED,battery system
+floor_battery,PWR-BAT-1050,"Loose strip of the fire floor, door side, piece 4",1,0.171,ASSUMED,battery system
 floor_battery,PWR-BAT-1021,"Front bar of the guard at the pipes' low point with its foot, hook not drawn",1,1.927,CALCULATED,battery system
 floor_battery,PWR-BAT-1024,Middle bar of that guard with its lug,1,1.151,CALCULATED,battery system
 floor_battery,PWR-BAT-1022,Rear bar of that guard with its post and cap,1,1.886,CALCULATED,battery system

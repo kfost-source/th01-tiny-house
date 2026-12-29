@@ -5,6 +5,7 @@ known:
   - {parts: [CLI-HPM-4032, CLI-HPM-4052, CLI-HPM-4103], why: "fan wheel of a bought fan: turns on the maker's motor, whose hub is left out of the outline"}
   - {parts: [INT-BED-4032], why: "lamp glass 2 mm under the hood of a bought lamp, held inside it"}
   - {parts: [INT-KIT-4015], why: "lever of a bought tap, its pin is inside the tap"}
-  - {parts: [AUT-CTL-4002, AUT-CTL-4], why: "door of the control cabinet with what sits on it: hinge and seal of the bought cabinet are left out"}
-  - {parts: [GRW-DOS-3], why: "dosing machine as its own drawing shows it: brackets of pumps, valves, tray and cable-tied hoses are left out there. The frame itself stands in its holder (dosing_hold_fit.py)"}
+  - {parts: [AUT-CTL-4002, AUT-CTL-4003, AUT-CTL-4004], why: "door of the control cabinet with what sits on it: hinge and seal of the bought cabinet are left out"}
+  - {parts: [GRW-DOS-3005, GRW-DOS-3006, GRW-DOS-3007, GRW-DOS-3022, GRW-DOS-3043, GRW-DOS-3050, GRW-DOS-3053, GRW-DOS-3056, GRW-DOS-3057, GRW-DOS-3061, GRW-DOS-3063, GRW-DOS-3064], why: "dosing machine as its own drawing shows it: brackets of pumps, valves, tray and cable-tied hoses are left out there. The frame itself stands in its holder (dosing_hold_fit.py)"}
+  - {parts: [GRW-DOS-3556], states: [home], why: "short hose on the spigot of the machine's leak tray; the spigot is left out in the machine's drawing. On the road the hose is put away"}
   - {parts: [INT-STP-437], states: [home], why: "handrail post in its socket, 2 mm of play all round; it stands on the socket's floor, still to be drawn"}
