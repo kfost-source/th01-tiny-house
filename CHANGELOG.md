@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Quick to move, trailer (DEC-095, `reports/gate-4/quick-move-trailer.md`, `sim/gooseneck/quick_move.py`): chains from the pin beam with reach rods and soft links, slip adapters for one driver, hub record indoors, side plates and hooks for the two new steps; storm strap point at x 3,305
 - Axle hangers (DEC-074, `reports/gate-2/axle-hangers.md`): sideways shake of 0.04 g now counted in their long life; two knee braces per axle, all plates 10 mm, tube walls 9.5, rail's web plates at the axles 16; 0.92 of the life limit at most as welded, three road lives in it. 17 kg more, likely sum 5,656.
 - Shared numbers, revision 29: DEC-073 to DEC-077 in, likely sum 5,639 kg of 5,670, middle 5,726, 56 over; hitch 1,178. A fresh reader's findings: axle hangers miss their long life (1.02 of the limit at the bolts), garden feed tank's stand overlaps plumbing's pipes, old way of the rear tank's vent withdrawn; all three wait for a redesign, build step R2 has a STOP. Roof vents near doors and windows by height (DEC-078).
 - Axle hangers welded round the axle tubes by the axle's maker (DEC-074, `reports/gate-2/axle-hangers.md`, `sim/gooseneck/axle_hanger.py`): solid model in CalculiX, 1.02 of the life limit at the bolts by hand, 0.79 beside ground welds, no safety factor on top, 4 kg more with a thicker tube; the clamp is withdrawn, it bends the tube's round corners. 47 kg of frame rows out (`light_parts.py`); places for the heater's drain hole and the rear tank's vent.
