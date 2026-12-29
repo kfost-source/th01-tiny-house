@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Garden's part of leaving in about 1½ hours (DEC-094, `reports/gate-4/quick-move-garden.md`, `garden/quick_move.py`, `garden/level_unit/small_batches.cpp`): 25 L all year is out, tanks keep 49 to 109 L and one button pumps them to 25 L in about 11 minutes; leaving 1:57 with the garden's missing steps, 2:10 with plant food in bottles. Rules unchanged.
 - Wiring with solar panels on the roof only (DEC-093, `reports/gate-3/solar-on-roof-wiring.md`, `electronics/power/roof_split.py`): ground strings, leads, inlet and two controllers out of the power files; six roof panels as three rows of two, two rows on half A; hookup days with that row fixed, 182 to 278 a year without a garden. Lid of the low power box lies inside the wall and shuts with the cord in; the cord goes into the post only after that. A tape of its own in the trough under the dosing machine, silent while the can is out.
 - Axle hangers (DEC-074, `reports/gate-2/axle-hangers.md`): sideways shake of 0.04 g now counted in their long life; two knee braces per axle, all plates 10 mm, tube walls 9.5, rail's web plates at the axles 16; 0.92 of the life limit at most as welded, three road lives in it. 17 kg more, likely sum 5,656.
 - Floor plan 5 without the ground panels (DEC-093): 110 kg and 8 of storage out of the aisle, plan's own list 5,434 kg; their place stays empty for now.
