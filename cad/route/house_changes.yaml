@@ -12,6 +12,7 @@ blocks:              # new places or names of blocks that the plan has
   "drip tray, upper unit": {boxes: [[4867, 5193, 1560, 2280, 905, 982]], why: "same page: warm tray"}
 gone:                # blocks of the plan that are not drawn
   water treatment: "its parts are drawn one by one from plumbing.yaml, models/waterways.py"
+  low power box: "drawn with its hatch, models/electric_places.py"
   catch tank: "DEC-076: the garden's 25 L tank stands in the rear corner over the water bay; the place under the stairs is the heater bay now"
   frost pipe under the floor, out: "drawn as a pipe, models/waterways.py"
   frost pipe under the floor, forward: "same"

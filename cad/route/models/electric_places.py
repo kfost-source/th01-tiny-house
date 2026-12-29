@@ -1,10 +1,11 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0 OR GPL-3.0-or-later
 """Places for wiring's parts: the hob's START and END, both outdoor thermostats, the kitchen's frost sensor, two warming mats with their thermostats and one contact at each dirty tank. Outlines, plan axes. Sizes: cad/route/electric_places.yaml. PROVISIONAL.
 """
-from spec import Model
+import yaml
+from spec import ROOT, Model
 from models.ceiling_water import cube, one
 from models.shapes import Group, box, group, rod, soft
-D = group("electric_places"); A0 = (0, 0, 0)
+D = group("electric_places"); A0 = (0, 0, 0); LOW = yaml.safe_load((ROOT / "electronics/power/low_box.yaml").read_text(encoding="utf-8"))
 
 
 def small(g, a):
@@ -12,6 +13,26 @@ def small(g, a):
     for i, (words, look) in enumerate((("START of the hob's request", "FIN-QO-BUTTON"), ("END of the hob's request", "FIN-QO-LENSRED"))): g.add(f"DST-424{i + 2}", f"Button {words}", rod(b["d"] / 2, b["out"], axis="y"), [(b["x"][i], r[2] - b["out"] - .1, (r[4] + r[5]) / 2)], look, kg=.02, label="ASSUMED")
     q = D["outdoor_thermostats"]; a.add("SEN-4201", "Outdoor thermostat of 10 °C, one of two makes, outline", box(*q["size"]), [q["under the house"], q["under the raised front part"]], "FIN-QO-LID", kg=.1, label="ASSUMED", level="L1")
     q = D["kitchen_frost_sensor"]; a.add("SEN-4202", "Frost sensor of the kitchen, in the sink cupboard, outline", rod(q["d"] / 2, q["long"]), [q["at"]], "FIN-QO-BLACK", kg=.02, label="ASSUMED", level="L1")
+
+
+def low_box(g):
+    """The low power box with a pocket behind its hatch; the lid hangs from its upper edge, rim outward."""
+    q, b = D["low_box"], LOW["box"]; (x0, x1), (z0, z1) = LOW["hatch"]["x"], LOW["hatch"]["z"]; back = b[2] + q["pocket"]; l = q["lid"]; o, t, rim = l["over"], l["t"], LOW["lid"]["rim"]; y = b[2] - .05
+    g.add("DST-4401", "Low power box with a pocket behind its hatch, outline", one(cube(b) - cube([x0, x1, b[2] - 1, back, z0, z1])), [A0], "FIN-QO-LINER", kg=q["kg"], label="ASSUMED", level="L1")
+    for i, (n, (u0, u1, out, w0, w1)) in enumerate(q["devices"].items()): g.add(f"DST-440{i + 2}", f"{n[0].upper()}{n[1:]} behind the low box's hatch, outline", cube([u0, u1, back - out, back - .05, w0, w1]), [A0], "FIN-QO-BLACK", kg=.05, label="ASSUMED", level="L1")
+    a, c, d, e = x0 - o, x1 + o, z0 - o, z1 + o; dr = LOW["lid"]["drains"]; sheet = cube([a, c, y - t, y, d, e])
+    for r in ([a, a + t, y - t - rim, y - t + .1, d + dr, e - 12], [c - t, c, y - t - rim, y - t + .1, d + dr, e - 12], [a + dr, c - dr, y - t - rim, y - t + .1, d, d + t]): sheet = sheet + cube(r)
+    g.add("DST-4405", "Lid of the low box's hatch, hinged at the top, opens into a sloping roof with a rim, drawn shut", one(sheet), [A0], "FIN-GFRP-GREY", kg=LOW["extra_kg"], label="ASSUMED"); h = l["hinge"]
+    g.add("DST-4406", "Hinge along the lid's upper edge, outline", rod(h / 2, c - a - 20, (a + 10, y - h / 2, e + h / 2 + .05), "x"), [A0], "FIN-QO-STEEL", "stainless"); k = l["catch"]
+    g.add("DST-4407", "Quarter-turn catch of the lid", box(*k), [(x, y - t - .05 - k[1], d + 14) for x in (a + l["inset"], c - l["inset"] - k[0])], "FIN-QO-BLACK", kg=.02, label="ASSUMED")
+
+
+def buttons(g, a):
+    """ON and OFF of the doorway fan; reset and lamp of the can and tray stop."""
+    q = D["fan_buttons"]; r = q["box"]; b = q["button"]; g.add("DST-4411", "Box of the doorway fan's buttons, ON only while the panel shows the gas sensor working and quiet, outline", cube(r), [A0], "FIN-QO-STEELTYPED", kg=q["kg"], label="ASSUMED", level="L1")
+    for i, (w, look) in enumerate((("ON", "FIN-QO-BUTTON"), ("OFF", "FIN-QO-LENSRED"))): g.add(f"DST-441{i + 2}", f"Button {w} of the doorway fan", rod(b["d"] / 2, b["out"], axis="x"), [(r[1] + .05, b["y"][i], (r[4] + r[5]) / 2)], look, kg=.02, label="ASSUMED")
+    q = D["can_reset"]; r = q["box"]; x = (r[0] + r[1]) / 2; g.add("DST-4414", "Box of the dosing machine's reset, look at can and tray first, outline", cube(r), [A0], "FIN-QO-STEELTYPED", kg=q["kg"], label="ASSUMED", level="L1")
+    for n, w, k, look in ((4415, "Reset button of the dosing machine", "button", "FIN-QO-BLACK"), (4416, "Lamp: stopped, may be acid, look at can and tray", "lamp", "FIN-QO-LENSAMBER")): b = q[k]; g.add(f"DST-{n}", w, rod(b["d"] / 2, b["out"], axis="y"), [(x, r[3] + .05, b["z"])], look, kg=.02, label="ASSUMED")
 
 
 def mats(g, a):
@@ -35,4 +56,4 @@ def work(keep, own):
 
 
 def model(p):
-    g, a, w = Group("PWR"), Group("AUT"), Group("WAT"); small(g, a); mats(w, a); return Model("electric_places", g.parts + a.parts + w.parts, ("travel", "home"))
+    g, a, w = Group("PWR"), Group("AUT"), Group("WAT"); small(g, a); low_box(g); buttons(g, a); mats(w, a); return Model("electric_places", g.parts + a.parts + w.parts, ("travel", "home"))

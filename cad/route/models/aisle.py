@@ -2,7 +2,7 @@
 """The aisle on the road: flush load rings in their floor plates, stop bars at both ends of the folded rear steps, two crates with tub and cans on them, straps. At home: tub and cans in the entrance cupboard. Also the bath's curtain and the two air slots in the side walls. Plan axes. Sizes and sources: cad/route/aisle.yaml. PROVISIONAL.
 """
 import math
-from build123d import Location, Plane, Polyline, Pos, Torus, Wire, extrude, make_face
+from build123d import Kind, Location, Plane, Polyline, Pos, Torus, Wire, extrude, make_face, offset
 from spec import Model
 from models.ceiling_water import cube, one
 from models.shapes import Group, box, group, places, rod, soft
@@ -62,8 +62,11 @@ def on_top(g, B):
     """What rides on the glass door's plate over the crates, outlines, and the mat below them."""
     road = {"home": [None]}; b = B["handrail posts and tube of the rear steps"]; w, h, L = b[3] - b[2], b[5] - b[4], b[1] - b[0]; post = one(tube(L, 60, h - .1, 5)); a = [(b[0], b[2] + 1, b[4] + .05), (b[0], b[2] + 63, b[4] + .05)]
     g.add("STR-4351", "Post of the rear steps' handrail, laid on the plate for the road, outline", post, a, "FIN-QO-LID", kg=3.6, label="ASSUMED", states={"home": [None, None]}, level="L1"); g.add("STR-4352", "Handrail tube of the rear steps, laid beside its posts for the road, outline", rod(25, L, axis="x") - rod(22, L + 2, (-1, 0, 0), "x"), [(b[0], b[2] + 150, b[4] + 25.05)], "FIN-QO-LID", kg=2.5, label="ASSUMED", states=road, level="L1")
-    b = B["stool, flat, on the plate"]; g.add("STR-4353", "Stool folded flat, on the plate for the road, outline", soft(box(b[1] - b[0], b[3] - b[2], b[5] - b[4] - .1), 12), [(b[0], b[2], b[4] + .05)], "FIN-QO-DARK", kg=4, label="ASSUMED", states=road, level="L1")
-    b = B["mat under the crates"]; g.add("STR-4354", "Foam mat under the crates, road only", cube([*b[:4], .05, b[5] - .05]), A0, "FIN-FOAM-FIRM", kg=.2, label="ASSUMED", states=road)
+    b = B["stool, flat, on the plate"]; g.add("STR-4353", "Stool folded flat, on plate and straps for the road, outline", soft(box(b[1] - b[0], b[3] - b[2], b[5] - b[4] - .1), 12), [(b[0], b[2], b[4] + 8.4)], "FIN-QO-DARK", kg=4, label="ASSUMED", states=road, level="L1")
+    b = B["top plate at the glass door"]; g.add("STR-4356", "Door's plate on tub and crates, carries posts, beam and stool on the road, outline", cube([*b[:4], b[4] + .05, b[5] - .05]), A0, "FIN-GFRP-GREY", kg=3, label="ASSUMED", states=road, level="L1")
+    b = B["mat under the crates"]; q = D["belts"]; m = cube([*b[:4], .05, b[5] - .05])
+    for x in q["x"]: m = m - cube([x - q["wide"] / 2 - .05, x + q["wide"] / 2 + .05, b[2] - 1, b[3] + 1, q["z"] - q["t"] - .05, b[5]])
+    g.add("STR-4354", "Foam mat under the crates, road only", one(m), A0, "FIN-FOAM-FIRM", kg=.2, label="ASSUMED", states=road)
 
 
 def stay(g):
@@ -84,11 +87,12 @@ def load(g, B):
     a, h = D["tub"], B["rinse tub, folded"]; r = a["road"]
     flat = soft(box(r[1] - r[0], r[3] - r[2], r[5] - r[4] - .1), 12); stand = lambda b: Location((b[0], b[2], b[5]), (0, 90, 0)); g.add("STR-4333", "Rinse tub, folded; at home on edge in the entrance cupboard, on the road flat on the crates", flat, [(r[0], r[2], r[4] + .05)], "FIN-QO-TANKTYPED", kg=a["kg"], label="ASSUMED", states={"home": [stand(h)]})
     a, h = D["cans"], B["folding cans for rinse water"]; r = a["road"]; t = (r[5] - r[4]) / 2; can = soft(box(r[1] - r[0], r[3] - r[2], t - .1), 8); g.add("STR-4334", "Folding can for rinse water, folded, used once", can, [(r[0], r[2], r[4] + .05 + i * t) for i in (0, 1)], "FIN-QO-LINER", kg=a["kg"], label="ASSUMED", states={"home": [stand([h[0] + i * t, 0, h[2], 0, 0, h[5] - 1.95]) for i in (0, 1)]})
-    q = D["straps"]; ys = sorted({y for _, y in D["rings"]["at"]})
+    q = D["straps"]; ys = sorted({y for _, y in D["rings"]["at"]}); lift = q["t"] + .7
     for i, (k, words) in enumerate((("steps", "Strap over the folded steps, road only"), ("crates", "Strap over the crates and what lies on them, road only"))):
-        P = q[k]; x0, dx = P[0][0], P[-1][0] - P[0][0]; L = math.hypot(dx, ys[1] - ys[0]); turn = math.degrees(math.atan2(ys[1] - ys[0], dx)); at = []
-        for h, y in ((0, ys[0]), (1, ys[1])):      # the second one lies over the first where they cross
-            line = Polyline(*[((x - x0) * L / dx, z + h * (q["t"] + .1) * (z > 100)) for x, z in P]); band = extrude(Plane.XZ * make_face(Wire(line.edges()).offset_2d(q["t"] / 2)), q["wide"] / 2, both=True); g.add(f"STR-433{5 + 2 * i + h}", f"{words}, {('first', 'second')[h]} of a cross", one(band), [Location((x0, y, 0), (0, 0, turn if h == 0 else -turn))], "FIN-QO-BLACK", kg=q["kg"], label="ASSUMED", states={"home": [None]})
+        P = q[k]; x0, dx = P[0][0], P[-1][0] - P[0][0]; L = math.hypot(dx, ys[1] - ys[0]); turn = math.degrees(math.atan2(ys[1] - ys[0], dx))
+        for h, (y, l, a, n) in enumerate(((ys[0], L, turn, "first of a cross"), (ys[1], L, -turn, "second of a cross"), (q["third_y"], dx, 0, "third, straight"))):      # each lies over the one before
+            line = Wire(Polyline(*[((x - x0) * l / dx + (h == 2) * q["third"][k][0] * (1 if x - x0 > dx / 2 else -1), z + (0, lift, q["third"][k][1])[h] * (z > 100)) for x, z in P]).edges()); band = extrude(Plane.XZ * make_face(line.offset_2d(q["t"] / 2)), q["wide"] / 2, both=True); g.add(f"STR-43{(35, 36, 39)[h] + 2 * i if h < 2 else 39 + 21 * i}", f"{words}, {n}", one(band), [Location((x0, y, 0), (0, 0, a))], "FIN-QO-BLACK", kg=q["kg"], label="ASSUMED", states={"home": [None]})
+    q = D["belts"]; f = make_face(Polyline(*q["round"], close=True)); ring = offset(f, q["t"], kind=Kind.ARC) - f; g.add("STR-4355", "Belt round the crates and all that lies on them, road only", one(Plane.YZ * extrude(ring, q["wide"])), [(x - q["wide"] / 2, 0, 0) for x in q["x"]], "FIN-QO-BLACK", kg=q["kg"], label="ASSUMED", states={"home": [None, None]})
 
 
 def curtain(g, b):

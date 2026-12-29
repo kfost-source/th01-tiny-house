@@ -15,4 +15,20 @@ tank_mats:           # between tank and foam (30) of both dirty tanks: two mats,
   mat: {edge: 45, t: 2, gap: 40}
   thermostat: {size: [70, 20, 14], x: [100, 300]}      # from the tank's outline
   contact: {size: [24, 16, 12], x: 450}
+low_box:             # box, hatch and lid's rim: electronics/power/low_box.yaml (4fc5989e). Chosen here: how deep the pocket behind the hatch is, its devices as outlines, hinge and catches
+  kg: 14             # the box with all in it, as the plan has it; the lid comes on top
+  pocket: 100
+  lid: {t: 3, over: 12, hinge: 5, catch: [24, 6, 24], inset: 40}      # laps 12 over the hatch's edge all round; the rim stands 25 proud of the wall while the lid is shut, since it has to be on top when the lid is a roof
+  lip: 12            # rubber lip along the lower edge, where the cable leaves
+  devices: {shore plug: [225, 295, 60, -330, -260], earth-fault switch: [325, 385, 45, -350, -250], display of the guard: [410, 465, 25, -330, -270]}      # x from, x to, how far out of the pocket's back, z from, z to
+fan_buttons:         # doorway fan's ON and OFF beside the main switch, on the bath wall
+  box: [1210.1, 1232, 800, 890, 1355, 1425]
+  button: {d: 22, out: 9, y: [823, 867]}
+  kg: 0.15
+can_reset:           # reset button and lamp "Stopped" at the dosing machine, on the garden's rear post over its 24 V switch
+  box: [3150, 3186, 844.2, 864.2, 1215, 1295]
+  button: {d: 22, out: 9, z: 1235}
+  lamp: {d: 16, out: 6, z: 1273}
+  kg: 0.15
 not_drawn:
+  - ["Stay, cord and hinge pin of the low box's lid, drains in its rim", "wiring; the lid is drawn shut"]
