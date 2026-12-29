@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""The last towing check: frame version 1 (gate1/neck-frame d4b363aa), floor plan 5 (fffbbb7e), weights of the shared numbers' revision 15 (gate2/plan-5-numbers 17405af2), axles 5.61 m behind the pin and 20 mm either way. Do the speed and wind tables of reports/gate-2/sway-88.md still stand, and what must the hitch scale show?
-layout_plan5.csv: the plan's list, each budget line scaled to the shared number, the frame part by part. Other totals: every part scaled alike, so the balance stays. Light case: no belongings, no water, no ground panels, no channel water.
+"""Towing check of the house on the road, rerun of 2026-12-29: final frame with hangers and knees (gate2/hanger-reserve cb97d395), floor plan 5 with the folding steps lying inside, solar panels on the roof only, weights of the shared numbers' revision 34, axles 5.61 m behind the pin and 20 mm either way. Do the speed and wind tables of reports/gate-2/sway-88.md still stand, what must the hitch scale show, and is moving 40 kg to the rear good?
+layout_plan5.csv: written by make_plan5.py. Other totals: every part scaled alike, so the balance stays. Light case: no belongings, no water, no channel water.
 CALCULATED (hitch) and SIMULATED (3D model) from ASSUMED weights, places, tyres, springs and trucks.
-Run with the toolset loaded:  python sim/towing/plan5_check.py [hitch|sway|water|tip|wind|bends]     writes results/plan5_<name>.{txt,json}"""
+Run with the toolset loaded:  python sim/towing/plan5_check.py [hitch|sway|water|tip|wind|bends] [rear40]     writes results/plan5_<name>[_rear40].{txt,json}; rear40: with the 40 kg moved"""
 import csv, json, sys
 import numpy as np
 from scipy.optimize import brentq
@@ -12,7 +12,8 @@ from hitch_window import wave
 from loads import props
 AX, PIN, NAME = 5.61, 2.437, S.NAME; LIGHT, HEAVY, WARN = 5100, 5670, 5951; SHOWN, TRUE, LOW, FLOOR = 1225, 1250, .18, 1070 * .98      # kg on the scale, true kg with 2% error, least true share
 ROWS = [(r["budget_line"], r["item"], float(r["kg"]), r["room_x_mm"], float(r["y_mm"]), float(r["above_road_mm"]) / 1e3, float(r["length_mm"]) / 1e3) for r in csv.DictReader(open(A.HERE / "layout_plan5.csv", encoding="utf-8"))]
-OUT = lambda g, n: g in ("cargo", "water") or n.startswith("ground panels") or n.startswith(("Water left in channels", "Wet root media"))
+CARGO = sum(r[2] for r in ROWS if r[0] == "cargo"); OUT = lambda g, n: g in ("cargo", "water") or n.startswith(("Water left in channels", "Wet root media"))
+REAR40 = "rear40" in sys.argv; TAIL = "_rear40" if REAR40 else ""      # interior's proposal of 2026-12-29: 40 kg from room x 1,500 to 4,300. ASSUMED at 1.3 m height, same side
 OFF = sum(r[2] * (r[4] - 1073) for r in ROWS) / sum(r[2] for r in ROWS) / 1e3                                           # m, centre of mass beside the middle, minus: sun side
 
 
@@ -23,8 +24,9 @@ def items(kg=HEAVY, light=False, move=(), add=()):
         if light and OUT(g, n): continue
         x, ln = ("axle", ln) if x == "axle" else A.place(g, n, float(x) / 1e3 + PIN, ln)
         out.append((m, x, z, ln))
-    out += A.FRONT; k = kg / sum(i[0] for i in out); out = [(m * k, x, z, ln) for m, x, z, ln in out]; cargo = [(r[2], float(r[3]) / 1e3 + PIN, r[5], r[6]) for r in ROWS if r[0] == "cargo"]; tot = sum(c[0] for c in cargo)
+    k = kg / sum(i[0] for i in out); out = [(m * k, x, z, ln) for m, x, z, ln in out]; cargo = [(r[2], float(r[3]) / 1e3 + PIN, r[5], r[6]) for r in ROWS if r[0] == "cargo"]; tot = sum(c[0] for c in cargo)
     for q, x, z in move: out += [(-q * c[0] / tot, *c[1:]) for c in cargo] + [(q, x, z, .6)]
+    if REAR40: out += [(-40, 1.5 + PIN, 1.3, .6), (40, 4.3 + PIN, 1.3, .6)]
     return out + [(q, x, z, .6) for q, x, z in add]
 
 
@@ -33,7 +35,7 @@ def at(kg, share, a=AX, light=False):
     it = items(kg, light); w = A.REAR - .4 if share < props(it, a)["frac"] else A.F + .4; f = lambda m: props(it + [(-m, A.MID, 1.3, .8 * (A.REAR - A.F)), (m, w, 1.3, .6)], a); return f(brentq(lambda m: f(m)["frac"] - share, 0, 3000))
 
 
-def save(n, out, res): (R.OUT / f"plan5_{n}.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n"); (R.OUT / f"plan5_{n}.json").write_text(json.dumps(res, indent=1), encoding="utf-8", newline="\n")
+def save(n, out, res): (R.OUT / f"plan5_{n}{TAIL}.txt").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n"); (R.OUT / f"plan5_{n}{TAIL}.json").write_text(json.dumps(res, indent=1), encoding="utf-8", newline="\n")
 def top(v): assert all(x == x for x in v), "unread run"; return max(v)
 def start(): A.use("short"); Q.air(A.REAR); return [], {}, []
 def ax_cases(kg, light): return {f"{kg} kg, planned": (kg, None, AX), f"{kg} kg, 18% on the hitch": (kg, LOW, AX), f"{kg} kg, {TRUE} kg on the hitch": (kg, TRUE / kg, AX), **{f"{kg} kg, 18%, axles {a:.2f}": (kg, LOW, a) for a in (5.59, 5.63)}}
@@ -45,7 +47,7 @@ def hitch():
     for kg, li in ((LIGHT, True), (HEAVY, False), (WARN, False)):
         for a in (5.59, AX, 5.63): p = props(items(kg, li), a); res[f"{kg}|{a}"] = p; ms = [(r[2], r[4]) for r in ROWS if not (li and OUT(r[0], r[1]))]; off = sum(m * (y - 1073) for m, y in ms) / sum(m for m, _ in ms); res[f"{kg}|off_mm"] = off; say(f"{kg} kg, axles {a:.2f} m: {p['tongue']:.0f} kg = {p['frac']:.1%}, centre {p['x']:.3f} m behind the pin, {p['z']:.2f} m high, {abs(off):.0f} mm to the {'sun' if off < 0 else 'door'} side; the scale must show {.188 * kg:.0f} to {SHOWN} kg{'  OVER' if p['tongue'] > SHOWN else ''}")
     p = props(items(), AX)["tongue"]
-    for n, k in (("25 kg of the belongings at the front wall instead of their places", dict(move=[(25, *fr)])), ("25 kg of them on the bed deck", dict(move=[(25, *bed)])), ("25 kg more, brought to the front wall", dict(add=[(25, *fr)])), ("25 kg more, brought to the bed deck", dict(add=[(25, *bed)])), ("half the belongings, 75 kg, at the front wall: the OLD packing rule", dict(move=[(75, *fr)])), ("all 150 kg of belongings in the aisle by the wheels, 5.1 m behind the pin", dict(move=[(150, 5.1, 1.2)])), ("all belongings at the rear wall", dict(move=[(150, A.REAR - .4, 1.3)])), ("all belongings at the front wall", dict(move=[(150, *fr)]))):
+    for n, k in (("25 kg of the belongings at the front wall instead of their places", dict(move=[(25, *fr)])), ("25 kg of them on the bed deck", dict(move=[(25, *bed)])), ("25 kg more, brought to the front wall", dict(add=[(25, *fr)])), ("25 kg more, brought to the bed deck", dict(add=[(25, *bed)])), ("half the belongings, 50 kg, at the front wall: the OLD packing rule", dict(move=[(50, *fr)])), ("all belongings in the aisle by the wheels, 5.1 m behind the pin", dict(move=[(CARGO, 5.1, 1.2)])), ("all belongings at the rear wall", dict(move=[(CARGO, A.REAR - .4, 1.3)])), ("all belongings at the front wall", dict(move=[(CARGO, *fr)]))):
         q = props(items(**k), AX); res[n] = q; say(f"{HEAVY} kg, {n}: hitch {q['tongue'] - p:+.0f} kg, {q['tongue']:.0f} kg = {q['frac']:.1%}{'  OVER' if q['tongue'] > SHOWN else ''}")
     save("hitch", out, res)
 
@@ -79,7 +81,7 @@ def water():
     save("water", out, res)
 
 
-REAL = dict(off=.053, up=0, hz=1.75); BAD = dict(off=.07, up=.05, hz=1.75); MANY = dict(off=.07, up=.05, hz=1.4); GV = T.GIVE
+REAL = dict(off=.056, up=0, hz=1.75); BAD = dict(off=.073, up=.05, hz=1.75); MANY = dict(off=.073, up=.05, hz=1.4); GV = T.GIVE
 def bend_rig(kg, c):
     ov, zh = C.setup(C.C["trailers"][NAME]); t = at(kg, LOW, light=kg == LIGHT) if c.get("low") else props(items(kg, kg == LIGHT), AX); t["z"] += c["up"]; g = Q.rig(t, AX, A.SHORT, tk=dict(overhang=ov))
     def job(k, v, secs=10, **kw): j = {**Q.job(k, g, t, v / 3.6, **kw), "zh": zh, "hz2": c["hz"], "T": secs}; j["track2"] -= 2 * (GV + c["off"]); return j
@@ -89,7 +91,7 @@ def bend_rig(kg, c):
 def tip():
     out, res, js = start(); say = lambda s: (print(s), out.append(s)); cs = {}
     for kg in (LIGHT, HEAVY, WARN):
-        for n, c in (("as listed, 53 mm off as the light house", REAL), ("bad: 70 mm off, 50 mm higher", BAD), ("several troubles: bad and soft springs", MANY)): job, t = bend_rig(kg, c); cs[f"{kg} kg, {n}"] = t["z"]; js.append(job(f"{kg} kg, {n}", 88, 17, hold=dict(amp=.16, ramp=16.0)))
+        for n, c in (("as listed, 56 mm off", REAL), ("bad: 73 mm off, 50 mm higher", BAD), ("several troubles: bad and soft springs", MANY)): job, t = bend_rig(kg, c); cs[f"{kg} kg, {n}"] = t["z"]; js.append(job(f"{kg} kg, {n}", 88, 17, hold=dict(amp=.16, ramp=16.0)))
     o = R.chrono(js); say("Side pull that lifts a house wheel, slowly tightening bend at 88 km/h")
     for n, z in cs.items(): h = np.array(o[n]["hist"]); i = np.nonzero(h[:, 7] <= .01)[0]; res[n] = float(abs(h[i[0], 5])) if len(i) else None; say(f"{n}, centre {z:.2f} m high: {res[n]:.3f} g")
     save("tip", out, res)
@@ -128,9 +130,9 @@ def wind():
 def bends():
     """The braking tables that set the wet and dry bend speeds, with this house: rules() and dry() of brake_turn.py, written as plan5_*."""
     start(); K.NEW = ((NAME, AX),)
-    for tag, f in (("", lambda load: props(items(HEAVY, move=[(150, A.REAR - .4, 1.3)] if load == "rear" else ()), AX)), ("_light_18", lambda load: at(LIGHT, LOW, light=True)), ("_heavy_18", lambda load: at(HEAVY, LOW))):
+    for tag, f in (("", lambda load: props(items(HEAVY, move=[(CARGO, A.REAR - .4, 1.3)] if load == "rear" else ()), AX)), ("_light_18", lambda load: at(LIGHT, LOW, light=True)), ("_heavy_18", lambda load: at(HEAVY, LOW))):
         C.state = lambda d, a, load="planned", f=f: f(load); K.save = lambda n, out, res, tag=tag: save(n + tag, [f"plan 5 house{tag}: this heading counts, not the weight in the next line"] + out, res); K.rules(); K.dry()
 
 
 if __name__ == "__main__":
-    for f in sys.argv[1:] or ("hitch", "sway", "water", "tip", "wind", "bends"): globals()[f]()
+    for f in [a for a in sys.argv[1:] if a != "rear40"] or ("hitch", "sway", "water", "tip", "wind", "bends"): globals()[f]()

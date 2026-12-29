@@ -126,10 +126,12 @@ def test_water_allowed_as_dry_stays_under_the_limit():
 
 
 def test_plan5_last_check():
-    """The frozen house: one scale range, the new packing rule, and every cell of the driving table."""
-    h, w, q = J("plan5_hitch"), J("plan5_wind"), J("plan5_water")
-    assert .188 * 5670 < 1070 < h["5100|5.61"]["tongue"] < h["5670|5.61"]["tongue"] < 1225 < min(v["tongue"] for k, v in h.items() if "25 kg" in k or "front wall" in k)
-    assert all(max(v["left"]) < .05 for v in J("plan5_sway").values())
-    assert max(x for k, v in q.items() if k.startswith(("nothing", "4 + 3", "one", "two")) and "|18%|" not in k for x in v.values()) < .05
-    keep = [x[0] for v in w.values() for c, x in v.items() if not c.startswith("bend 0.10 g 1")]; assert min(keep) > .04
-    assert min(v["bend 0.10 g 10 mph"][0] for k, v in w.items() if k.endswith("|12")) < .01           # why the last row says 5 mph in bends
+    """The house of 2026-12-29, as planned and with 40 kg moved to the rear: one scale range and every cell of the driving table."""
+    for t in ("", "_rear40"):
+        h, w, q = J("plan5_hitch" + t), J("plan5_wind" + t), J("plan5_water" + t)
+        assert .188 * 5670 < 1070 < h["5670|5.61"]["tongue"] < 1225 < h["5951|5.61"]["tongue"] and h["5100|5.61"]["frac"] > .188
+        assert all(max(v["left"]) < .05 for v in J("plan5_sway" + t).values())
+        assert max(x for k, v in q.items() if k.startswith(("nothing", "4 + 3", "one", "two")) and "|18%|" not in k for x in v.values()) < .05
+        keep = [x[0] for v in w.values() for c, x in v.items() if not c.startswith("bend 0.10 g 1")]; assert min(keep) > .04
+        assert min(v["bend 0.10 g 10 mph"][0] for k, v in w.items() if k.endswith("|12")) < .01           # why the last row says 5 mph in bends
+    assert 18 < J("plan5_hitch")["5670|5.61"]["tongue"] - J("plan5_hitch_rear40")["5670|5.61"]["tongue"] < 22

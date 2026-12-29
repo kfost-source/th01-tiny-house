@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Towing checked again with the final frame, folding steps and solar on the roof only (`reports/gate-2/sway-88.md`, `sim/towing/make_plan5.py`, `plan5_check.py`): all rows of the speed and wind tables and the hitch scale range of 1,070 to 1,225 kg stand; hitch 1,203 kg at 5,670 kg, 1,183 with 40 kg moved to the rear. Next tasks are listed there.
 - Garden's answers for its water outdoors by wire (`reports/gate-4/garden-water-controls.md`): place for the relay box in the entrance cupboard, selector on the garden's beam, float at 4 L and a mark for the move in each loop, pH relay that keeps the reading of the start, a flow switch in each loop.
 - Shell, folding steps (`sim/fixings/step_solid.py`): hidden beams, struts and foam blocks under the pedestals, third drawing; garden's outlet, front leaf's stay, strips for the indoor units; next tasks in section 9 of `reports/gate-3/shell-open-points.md`.
 - Shared numbers revision 35, the last before the archive: likely 5,582 kg, middle 5,669, hitch 1,166, loads moved to the rear. Failure rows FM-P40, P41, W58 to W60, protections P-83 and P-84.
