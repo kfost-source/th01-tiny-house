@@ -55,7 +55,7 @@ Sources: `reports/gate-3/plumbing-open-points.md`, `garden-draft12.md`, `dosing-
 | Item | Water side | Dosing side | State |
 | --- | --- | --- | --- |
 | Rinse and rejects | By hand pump from the can through the port, at pH 7 or more (DEC-057). The rear tank's sum still counts the 4.2 L a day, the careful side | About 2.8 L after each delivery | M-12 agreed |
-| Cleaning every 30 days | Outside hose on, or four free cans outdoors | About 40 L in one go, by the tub of 60 L | M-12 agreed |
+| Cleaning every 30 days | Way outdoors free, or four free cans indoors | About 40 L in one go, by the tub of 60 L | M-12 agreed |
 | Batch thrown away | Can of 16 L, emptied twice or more | 16 to 23 L for a 20 L delivery, 26 to 33 L for a 29 L one | M-05 |
 | Flow | Loops 6 L/min, 12 after a trial | Into the can up to 7.5 L/min | Agreed on paper |
 | Old nutrient water | About 17 L a week, by the loops' own pumps, outdoors | none | Agreed, ASSUMED |
@@ -81,9 +81,9 @@ From the garden thread, `garden/moving-day.md`, 2026-12-25. CALCULATED by hand f
 | When | Garden | Water and waste | Dosing machine |
 | --- | --- | --- | --- |
 | Evening before the last day | Last feeding | | Feeds, then stops |
-| Morning | Tanks down to 12 L (leaf shelves), 8 (sun wall), 5 (root trays); lids on, plugs in the overflow pipes | Each loop's pump lifts about 45 L, up to 75, through its own line outdoors, **only with the outside hose in the place's sewer** | Loops "out of use" only after that; empty and locked |
+| Morning | Tanks down to 12 L (leaf shelves), 8 (sun wall), 5 (root trays); lids on, plugs in the overflow pipes | The loops' pumps lift 24 to 84 L together through their own line outdoors, **only with the outside hose in the place's sewer** | Loops "out of use" only after that; empty and locked |
 | On the road | Every 5 minutes shelves 20 s and sun wall 30 s, root trays 30 s only at stops. **Always pulses, never a steady run, at stops too.** The next pulse waits until the tank is back within 1 L, read in its middle and averaged over 30 s. Alarm in the cab after two bad pulses; then pulses only at stops, for 10 minutes every 2 hours. The three low shelves across the walkway are on no loop: watered by hand | Main valve shut | Off |
 | Arrival | Plugs out, lamps off. 5 L of clean water by hand into each tank once there is a tap or the house tank is filled, the next morning at the latest | 130 to 160 L needed by the next day, waste tank almost empty | Off |
 | Next morning | Lamps on only after all loops are fed | Eye rinse water first, then the acid | Told that the water is new; 20 L for each loop |
 
-**Still to be settled:** two measurements of the new water pass the 110 L a day of pump P-501, so one feeding may slip a day; plant food water goes through the sink where food is washed, so hose, sink and tap need a rinse and the hose end must stay below the rim; no design keeps the garden at 25 °C on a sunny drive, **M-60**; nobody owns what holds the garden's glass front on the road, **M-61**. The rack is on paper in `reports/gate-3/garden-rack.md`, 95.8 kg by `garden-draft12.md`. **In main since:** the front stands on rails, and its hardest post uses 0.56 of what we allow (`reports/gate-2/shell-rear-units.md`); a pull test still has to show the anchors.
+**Still to be settled:** two measurements of the new water pass the 110 L a day of pump P-501, so one feeding may slip a day; no design keeps the garden at 25 °C on a sunny drive, **M-60**; nobody owns what holds the garden's glass front on the road, **M-61**. The rack is on paper in `reports/gate-3/garden-rack.md`, 95.8 kg by `garden-draft12.md`. **In main since:** the front stands on rails, and its hardest post uses 0.56 of what we allow (`reports/gate-2/shell-rear-units.md`); a pull test still has to show the anchors.

@@ -56,7 +56,9 @@ At the latest every second day, and always before the machine runs again after t
 1. **Look at the screen. An alarm: write it down first. Not idle: wait,** or the batch is lost and fills two cans. Then machine off. Goggles and gloves on. Window open or fan on. Pull the can out, lid open, wait until nothing foams, face not over it.
 2. **Stir first,** then dip a clear cup and test it with a strip for pH 5 to 9. Acid can lie in layers.
 3. **Under 7:** add 120 g, slowly, dry or stirred into half a litre of water. Stir, leave the lid open, stir and test again after an hour. **Still between 6 and 7: only stir and wait,** the gas has to leave. Do not add more and more soda.
-4. **7 or more:** outside hose on, its far end looked at, loop pumps off. Pump into the can, end into the port, pump it empty. **1 L of clean water after it.** Hose off, lid shut. No sewer: the same into a can outdoors, 13 L at most in each. No free can: machine off, acid bottle out.
+4. **7 or more:** loop pumps off, the hand pump into the can, its end into the port, pump it empty. **1 L of clean water after it. Loop pumps on again, flow seen.** The outside hose has lain there since arriving; laying or touching it with the shore plug in is forbidden (wiring's shock rule).
+   - **No sewer:** by the same pump into a labelled can indoors, 13 L at most in each; a can that stood at 13 L needs two, because of the rinse. No free can: machine off, acid bottle out.
+   - **Power out:** the port's valve stays shut. Leave the can shut, machine off, acid bottle out, and wait, or use a can indoors.
 5. **Fresh soda in, tick it off.** Lid on, can back until the switch clicks, machine on, **press OK.** It then drains about 1 L and is ready.
 
 - **The lamp "Can full" is on: always treat it as a stuck acid pump.** The machine is dark and forgets its alarms, so it cannot tell you.
@@ -68,12 +70,23 @@ At the latest every second day, and always before the machine runs again after t
 - **Before every new bottle of acid:** test, empty, fresh soda, because 120 g are enough for one bottle only.
 - **Cleaning needs 40 L in one go.** Stopped in the middle, the machine starts it again from the beginning, for ever. So it goes into a tub of 60 L on the walkway, with hose and floats moved over and somebody beside it all the time:
   1. No cleaning after an acid alarm until an ordinary drain has gone into the can and tested 7 or more.
-  2. **Outside hose on and looked at first,** or four free cans outdoors. Acid bottle out. **120 g of dissolved soda into the tub first.**
+  2. **The way outdoors free, no fault lamp,** or four free cans indoors. Acid bottle out. **120 g of dissolved soda into the tub first.**
   3. Afterwards stir and test with the **hand meter,** because the cleaner bleaches strips. 7 or more: by hand pump through the port, 1 L of clean water after it.
   4. **Where to stand** (climate thread, `gate2/cold-nights` b592cef, provisional): pour in the cleaner and press Start with both climate units off, gas sensor quiet, gas fans seen running, glass door open. Then shut the machine and watch from the aisle toward the front door, x 2,600 or less. The units stay off for the 35 minutes, so no cleaning when it is much colder than -5 °C outdoors.
   5. **The tub stands on the floor before the machine, about x 3,300 to 3,900, y from 720.** From x 2,600 it is 0.7 m away and in plain sight, and the way to the front door stays free. The way to the glass door does not: so everybody else stays on the front door's side.
 - **Measuring new water** (27 L) goes into the same tub, soda first, the same test. **Here the acid bottle stays in,** because the machine doses acid down to about pH 4.5 to measure. So nobody leaves the room.
 - **Once a month** rinse the can with water against slime, never with chlorine.
+
+## Acid in a loop, or on the garden's floor
+
+A loop under pH 5, an acid alarm since the last test, or water of unknown origin in the floor tray: **the button and the port stay untouched.** On paper, a chemical safety specialist has still to read it.
+
+1. **Acid bottle out of the machine first,** goggles, face shield and gloves on, window open. That loop's pump and lamps off, so the plants get no more of it.
+2. **120 g of baking soda, a spoon at a time, stirred in,** face away. The whole bottle needs 84 g. Wait an hour.
+3. Strip and hand meter. **Under 7:** another 60 g, stir, wait. **7 or more, twice, from the top and from the bottom:** by the hand pump through the port, or into cans.
+4. That loop's plants out, scrub, refill. **Nothing from it is eaten.**
+
+**Floor tray:** strip before every pumping. 5 to 6.5 is ordinary loop water and goes through the port. Under 5: the steps above. Another chemical than ours: out of the port too, by [the eye rinse's way](garden-draft12.md#3-root-tray-spout-catch-tray), into closed cans for a collection point.
 
 **Rules:** no soda in the house, no feeding. No can, no acid aboard. Only 1 N acid.
 

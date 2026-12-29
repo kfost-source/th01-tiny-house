@@ -2,13 +2,13 @@
 
 > 2026-12-29, garden thread, for [DEC-094](../../decisions/DEC-094.md). **Design stage, on paper.** Sums: `python garden/quick_move.py --times`, results in `garden/quick_move.txt`. CALCULATED from ASSUMED drinking, pumps and minutes; what is SIMULATED or SOURCED says so. Every rule stays word for word, today's bans too: nobody tows, no acid aboard.
 
-**Result: 25 L all year is out: the plants would stand dry by the next morning if the refill stopped, and the dosing machine cannot serve so little. The tanks keep today's levels, 49 to 109 L, and one button pumps them to 25 L in about 15 minutes, by a way of their own straight outdoors.** The machine's holder and the lids stay on all year.
+**Result: 25 L all year is out: the plants would stand dry by the next morning if the refill stopped, and the dosing machine cannot serve so little. The tanks keep today's levels, 49 to 109 L, and one button pumps them to 25 L in about 17 minutes, by a way of their own straight outdoors.** The machine's holder and the lids stay on all year.
 
 **That way is designed on paper. Until it is built and tried, a house with filled loops stays where it is** (SAF-46, HZ-77, 2026-12-29): their water is forbidden in every drain of the house, because in old dirty water it sets free a deadly gas.
 
 **Leaving takes longer than the 1:39 of the time table** (drawn middles, two people):
 
-- **1:53** with the button, its hose, the measuring before it and the dirty tanks last.
+- **1:53** with the button, the measuring before it and the dirty tanks last.
 - **2:04** with four things the table left out: can, plants, feed tank, eye rinse bag.
 - **2:11 by today's rules,** because the plant food also goes into bottles first. A trial could take that out.
 
@@ -16,7 +16,7 @@
 
 | | Before leaving, one person | After arriving, one person | Weight on the road |
 | --- | --- | --- | --- |
-| Tanks to 25 L by button | 7 (5 to 16): hose on, strength and pH measured, button, hose off; between them 11 to 25 alone | that evening 1 (plugs out); by next morning 8 (5 L of water into each tank) | 25 kg as today; the way outdoors +3.35 on the house, +1.7 in the truck (ASSUMED) |
+| Tanks to 25 L by button | 5 (4 to 12): strength and pH measured, button; 13 to 27 alone; hose off after the shore plug | hose on before the plug 2 (1 to 4); that evening 1 (plugs out); by next morning 8 (5 L of water into each tank) | 25 kg as today; the way outdoors +3.35 on the house, +2.1 in the truck (ASSUMED) |
 | Acid out, can emptied | 12 (8 to 22) | another day, about 60 of hands, before the first feeding | 0; about -14 if the can was full |
 | Plants, lids, plugs, feed tank | 10 (6 to 17) | 2 | 0; the feed tank's 25 kg go out |
 | Rinse bag | 1, then 3 to 8 alone | 10, before any acid | -22.5 |
@@ -44,7 +44,7 @@ All minutes ASSUMED. The work after arriving can wait until the next day, so arr
 | A: 25 L, plain water by float | after one to two days the loops starve | 11 h | 0 | 1:39 | No |
 | B: 25 L, by the machine | | | | | Impossible with the unchanged machine |
 | C: 25 to 61 L, 12 L a delivery | none by sum | 11 h, July 8 | 36 L, 4 min | a few minutes under D | Too thin a reserve; about 2 deliveries a day and 5 L for the can |
-| **D: today's 49 to 109 L, one button** | **none** | **34 h, July 26** | **up to 84 L, 15 min; 11 after a trial** | **1:53** | **Chosen** |
+| **D: today's 49 to 109 L, one button** | **none** | **34 h, July 26** | **up to 84 L, 17 min; 13 after a trial** | **1:53** | **Chosen** |
 
 Each move sends up to 84 L down the drain, with about 170 g of plant food salts, some four days' use. The food table stays: about 0.7 kg lost in a move.
 
@@ -52,11 +52,11 @@ Each move sends up to 84 L down the drain, with about 170 g of plant food salts,
 
 - **Each loop's own pump lifts its water, through a change-over valve and a pipe of its own, through the sun wall to the sewer, past both dirty tanks,** with an open drop at the sewer, so neither sewage nor gas comes back. Three pipes, so a sick root stays in its loop. Sun wall 32 L at 3 L a minute: 10.7 minutes, roots 8.5, leaves 4.5 when held to 6 L a minute. Pumps stop at 12, 8 and 5 L; after a rest of 2 minutes, when the shelves have run back, a second short run trims them.
 - **The earlier choice, the shower, is withdrawn, and so is the kitchen sink before it.** Loop water stands at pH 5.8 to 6.0. In old dirty water that sets free more hydrogen sulfide, and each litre in pushes a litre of the tank's air out. Plumbing found it serious enough for a ban at once.
-- **Plumbing's way** ([page](../gate-3/garden-water-out.md)): three mouths in open air at z 500 over a small funnel at x 1,564 to 1,608, then one pipe through the sun wall at x 1,586, z 392, and a hose of 5 m to a funnel in the sewer's opening. The mouths stand above the tanks' rims, so no tank can siphon empty. **6 L a minute until a trial allows 12: leaves alone first, then sun wall and roots together, 15 minutes.** Hose on 2 minutes, off 1.
+- **Plumbing's way** ([page](../gate-3/garden-water-out.md)): three mouths in open air at z 500 over a small funnel at x 1,564 to 1,608, then one pipe through the sun wall at x 1,586, z 392, and a hose of 5 m to a funnel in the sewer's opening. The mouths stand above the tanks' rims, so no tank can siphon empty. **6 L a minute until a trial allows 12: leaves alone first, then sun wall and roots together, 15 minutes, 17 with the rest before the trim.** The hose goes on when arriving, before the shore plug, 2 minutes, and comes off after the plug is out, 1 minute: outdoors, a hand on a plugged-in house can get a shock (wiring).
 - **Only at a sewer:** the button works only with the hose's contact made, and stops at a full funnel, a wet pan or water on the garden's floor. A person looks at the hose's far end. No sewer: the water stays in the loops, and the house stays.
 - **Each loop has a time of its own,** worked out from its level at the start, a fifth more at most, and its lower stop is a second sensor. One stop at 20 minutes for all would let a stuck level reading run the root tank dry in 10.
 - **What can go wrong:** a valve stuck toward the outside while parked would pump a loop away. So each valve reports "to the plants", and without that report its pump gets no current outside the button's run. A pump that is dead: that tank goes out by hand pump through the same outside line, about 10 minutes.
-- **Water with acid in it stays out:** if a loop's pH reads under 5 or an acid alarm has come since the last test, the button is dead and the [acid page](../gate-3/dosing-rejects.md) counts.
+- **Water with acid in it stays out:** if a loop's pH reads under 5 or an acid alarm has come since the last test, the button is dead and [acid in a loop](../gate-3/dosing-rejects.md#acid-in-a-loop-or-on-the-gardens-floor) counts.
 
 ## 2. The dosing machine
 
@@ -93,7 +93,7 @@ In frost the box needs heat, or the bottle a room that the owner of the place na
 **Missing in the time table until now:**
 
 1. **The 25 L feed tank in the rear corner** hangs a metre up and has to be empty: two valves and a plug, 1 minute, runs out in 3. It holds drinking water. The road weight counts 27 kg of water, all of it elsewhere.
-2. **The eye rinse bag, 22.5 L,** goes empty after the acid has left the house, 1 minute, then 3 to 8 alone. It is drinking water that nobody has used, so the shower takes it. It needs an outlet cock wide enough for 5 L a minute, into the shower. Only unused water: after a rinse of eyes its own page counts.
+2. **The eye rinse bag, 22.5 L,** goes empty after the acid has left the house and the can is done, 1 minute, then 3 to 8 alone. It is drinking water that nobody has used, so the shower takes it. It needs an outlet cock wide enough for 5 L a minute, into the shower. Only unused water: after a rinse of eyes its own page counts.
 3. **The can:** inside the acid line above.
 4. **The plant food tanks A, B, C.** Today's rule: before a move into closed, labelled bottles, with goggles, one tank at a time, 10 to 25 minutes, and before the acid, while the eye rinse is still full. That is the step from 2:04 to 2:11. **The cure to try: 2 L at most in each, shut-off closed and cap on, riding in the machine.** A shake and tilt trial with coloured water decides. Until it has passed, the bottles stay.
 
@@ -107,7 +107,7 @@ In frost the box needs heat, or the bottle a room that the owner of the place na
 
 The can waits for the loops, because its valve opens only with their pumps off. **Which times count:** the [30-minutes page](quick-to-move-30.md) of the quick-to-move thread sets the steps in a better order and comes out lower; these rows show what the garden adds.
 
-**The order in these sums, by the rules:** outside line in place, measure, button; plant food, then the acid; the can once the loops have run out; the rinse bag once the acid is out; both dirty tanks last, and their strips are read when nothing more comes. **With an evening's notice** bottles, acid and can go the evening before, and the morning drops back toward 1:53.
+**The order in these sums, by the rules:** outside line in place, measure, button; plant food, then the acid; the can once the loops have run out; the rinse bag only when the can is done too, because its water may hold acid; both dirty tanks last, and their strips are read when nothing more comes. **With an evening's notice** bottles, acid and can go the evening before, and the morning drops back toward 1:53.
 
 ## 4. Lids on for good, vines tied every week
 
@@ -117,7 +117,7 @@ The can waits for the loops, because its valve opens only with their pumps off. 
 
 ## Weight
 
-**The way outdoors: +3.35 kg on the house, +1.7 kg in the truck** (plumbing, ASSUMED), of it 1.95 more than the 1.4 this page had counted, because the dosing machine's water goes with it. One hand pump serves the can and the floor tray, so the 0.5 kg pump in the garden's floor line can go once both have been tried with it. Of the 36 kg free that is about a tenth.
+**The way outdoors: +3.35 kg on the house, +2.1 kg in the truck** (plumbing, ASSUMED), of it 1.95 more than the 1.4 this page had counted, because the dosing machine's water goes with it. The older hand pump of 0.5 kg stays, for the eye rinse alone. Of the 36 kg free that is about a tenth.
 
 ## Still to be tried
 
@@ -131,12 +131,12 @@ The can waits for the loops, because its valve opens only with their pumps off. 
 
 ## For the others
 
-- **Quick to move:** the steps and their order as in `add()` of `garden/quick_move.py`: new rows "measure" with the hose 3, 5, 11, can 4, 6, 10 after the loops, hose off 1, 1, 3, garden 6, 10, 17, rinse bag 1 + 3 to 8, plant food 10, 15, 25; "tanks" run 11, 15, 25; "acid" 4, 6, 12; "waste" run 4, 7, 12, after all of them. "Garden starts to fill by itself" on arriving comes out: it waits for the acid. The prepared place gets the acid's keeping place, once judged.
+- **Quick to move:** the steps and their order as in `add()` of `garden/quick_move.py`: new rows "measure" 2, 3, 7, can 4, 6, 10 after the loops, hose off 1, 1, 3 after the shore plug (hose on 1, 2, 4 at arrival, before it), garden 6, 10, 17, rinse bag 1 + 3 to 8 after the can, plant food 10, 15, 25; "tanks" run 13, 17, 27; "acid" 4, 6, 12; "waste" run 4, 7, 12, after all of them. "Garden starts to fill by itself" on arriving comes out: it waits for the acid. The prepared place gets the acid's keeping place, once judged.
 - **Plumbing:** has answered; trials are in its page.
 - **Controls:** button with its conditions, "leave soon" switch, lamps off at the low mark, low mark of the root tank 8 L.
 - **Wiring:** three valves with end contacts, 24 V.
 - **Guides, last:** pages 9 and 14, once the above is settled. Until then their two days without feeding stay.
-- **Shared numbers:** SAF-15 unchanged; +3.35 kg on the house and 1.7 in the truck, plumbing's figures.
+- **Shared numbers:** SAF-15 unchanged; +3.35 kg on the house and 2.1 in the truck, plumbing's figures.
 
 ## Separate reader
 

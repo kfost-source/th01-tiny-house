@@ -18,7 +18,7 @@ Axles 5,610 mm behind the hitch pin. Hitch **1,172 kg at the full 5,670 kg, 20.7
 
 **Why empty** (older hand sum of 2026-12-25, tanks and axles of that day, kept as the reason for the rule): with everything full the house was **561 kg heavier** than planned, and a full waste tank alone put 20.4% on the hitch. Today's tanks are smaller; the answer is the same, because the house has no weight to spare.
 
-- **Order for emptying:** both dirty tanks, garden to 25 L, then the drinking tank by its hand drain.
+- **Order for emptying:** garden to 25 L by its own way outdoors, then both dirty tanks, then the drinking tank by its hand drain.
 - **No drive to a dump with a full dirty tank** (SAF-05): it is emptied where the house stands.
 - **By hand all water is out in about 38 minutes; the drinking water in 11.9 to 14.5, 10 asked** (SAF-22 unmet, M-52).
 

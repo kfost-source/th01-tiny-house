@@ -44,7 +44,7 @@ The garden uses about 0.12 L of each plant food stock and 0.03 L of acid a day (
 6. **Only now empty the rinse water,** after the acid is locked away. At the new place it is refilled and tried **before** the acid box is opened. Two sealed bottles of eye rinse (about 1 kg) travel just inside the entrance, where they do not freeze, for a leak on the road.
 7. Bottles upright, lids tight, boxes locked. The departure list asks for it.
 
-**Nothing goes on the ground, into a storm drain, a ditch or a pond.** Nutrient water left in the loops goes by that way into the place's sewer, or onto plants at the site, if the owner of the site allows it.
+**Nothing goes on the ground, into a storm drain, a ditch or a pond.** Nutrient water left in the loops goes by that way into the place's sewer, once it is built and tried.
 
 ## What must never travel together
 
