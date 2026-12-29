@@ -123,7 +123,7 @@ How the house is earthed: one bar on the frame; battery minus joined to it once;
 | --- | --- | --- | --- | --- | --- | --- |
 | **Solar plus**, roof or ground, up to 116 V | Current runs through the frame to battery minus | 43 A at most: 2 V | Difference of the two solar wires, trips at 0.3 A (SOURCED) | Time not read in the maker's paper | GFPD-150V cuts plus and minus of that half | Yes; the time is **open** |
 | **Solar minus** to frame | A second path for the current | under 2 V | The same, only while the sun shines | the same | the same | Yes, by day |
-| **Ground lead or plug damaged on wet grass** (the panels have no metal frame) | The person or the grass becomes the way to earth | **up to 116 V** | The 0.3 A device only, **far too much to protect a person** | too slow | Nothing | **OPEN.** Section 7. Until then: no ground panels on wet ground |
+| **History (DEC-093): ground lead or plug damaged on wet grass** (the panels have no metal frame) | The person or the grass becomes the way to earth | **up to 116 V** | The 0.3 A device only, **far too much to protect a person** | too slow | Nothing | **OPEN.** Section 7. Until then: no ground panels on wet ground |
 | **48 V plus**, hard short | Battery short through the bond | up to tens of volts for a moment | Overcurrent | within the fuse's time; packs also cut at over 300 A in under 0.1 ms (SOURCED) | Branch fuse, or the packs | Yes |
 | **48 V plus**, weak leak through damp | Slow heating and corrosion, no shock at 57 V in dry conditions | under 1 V | **Nothing: a fuse does not see it** | never | none | **OPEN.** Proposed: a current sensor on the one earth link, alarm at 0.5 A |
 | **48 V minus** touching the frame elsewhere | Frame carries working current | under 1 V | Same sensor, if fitted; else a yearly clamp-meter test | alarm only | nobody is shocked; a person repairs | Yes, with the sensor |
@@ -228,6 +228,8 @@ The full report is not public. The tester's two-page [summary](https://eg4electr
 
 ## 7. Ground panels on wet grass
 
+**History since 2026-12-29: solar panels are on the roof only ([DEC-093](../../decisions/DEC-093.md)).**
+
 Added 2026-12-25, reviewed once, corrected since. The lead and mount are now worked on as a task of their own; this is what we have. 116 V direct current through a wet body can kill. **What our panel's sheet says (SOURCED, [Sunman SMF430F](https://www.vvsg.be/system/files/2025-02/SMF430F-12X12UW.pdf)):** frameless, 2 mm thick, application class A, junction box IP68. Class A in the panel standard goes with double insulation (class II; found by search, the standard is unread). **So there is no frame to earth. The weak spots are the lead, the plugs, a cut panel, and a metal backing if we give it one.** The earlier wording "116 V on the panel's frame" was wrong for this panel.
 
 **Which voltage is safe when wet?** A [summary of the international limits](https://www.ieee802.org/3/ad_hoc/PDCC/public/2021/ES1_LPS_SELV_1_0821.pdf) gives 60 V direct current in dry places without large contact and **15 V everywhere else.** For US rules 30 V when wet is quoted. **Still to be settled: neither was read in the original.** We use 15 V until then.
@@ -317,7 +319,7 @@ Added 2026-12-25, **reviewed once by a separate reviewer; the corrections since 
 | --- | --- | --- |
 | **A. The one link between battery minus and frame is broken, and a solar plus wire rubs through to the frame.** The frame stands at up to 122 V against battery minus | Someone inside who touches a metal case **and** a bare minus wire. 122 to 244 mA through the body, which can kill | Two, but **the first is not noticed by anybody** |
 | **B. The link is whole, the earth-fault device has tripped.** The panels are now cut off from the battery, with their plus still on the frame. **So their own minus wire stands up to 122 V from the frame** | Someone who opens the solar wiring ahead of the contactors | **One.** Until the shutdown units act, up to 30 s; then up to 30 V (maker's sheet) |
-| **C. A damaged ground lead feeds current into wet soil.** Legs, jacks or straps join the frame to the same soil. Soil near the damage and house can then be up to 122 V apart, **with the earth link whole** | Someone on the grass who touches the house, or the lead itself | **One.** This is the reason for the ban on wet ground, section 7 |
+| **C. History since DEC-093: a damaged ground lead feeds current into wet soil.** Legs, jacks or straps join the frame to the same soil. Soil near the damage and house can then be up to 122 V apart, **with the earth link whole** | Someone on the grass who touches the house, or the lead itself | **One.** This is the reason for the ban on wet ground, section 7 |
 | **D. A roof lead that comes down the wall is bared within reach** | Someone on wet grass who touches it: about 100 to 170 mA, back through soil and legs, or through the earth wire of the shore cable, even with the house on its tyres. **That is under the 0.3 A of the earth-fault device, so it never trips** | **One** |
 | **E. Someone holds a bared plus wire and any metal of the house,** for example on a ladder at the roof | That person: up to 122 V, 122 to 244 mA. No wet ground needed, and nothing trips | **One** |
 

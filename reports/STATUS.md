@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Leaving in about an hour and a half: wiring's four answers (2026-12-29)
+
+- [The page](gate-3/quick-to-move-wiring.md), on paper, sums CALCULATED on ASSUMED resistances. **Today's bans stay until an electrician has said yes.**
+- **Power with six ground straps on:** on the house's own power with the cord out, a list of conditions is ready for the electrician. **On a post only with a device that also opens the post's earth wire;** makers have announced such devices, we found none to buy.
+- **Front step in glass fibre, hanging clear of the ground.** A metal step standing on the ground makes a hand on a live door frame deadly.
+- **Both halves fill together in about 3 minutes** with a converter of 8 A each (+0.7 kg); a dead short is still found. To try on a bench.
+- **Six contacts for the folded steps,** two of them say "down and locked".
+- One separate reader, ten findings worked in, mends read by their author only. Still to be copied to Kurt's computer.
+
 ## Making the house quick to move, a proposal (2026-12-29)
 
 - **Owner's wish:** solar on the roof only, no set-up and reverse set-up. **"At once" is out of reach while people sleep aboard.** Two people, likely, ASSUMED minutes: leaving 5:36 today, 3:32 proposed (3:02 once the house's own scale is proven); arriving for a night 4:45 and 3:24, alarm tests of 3:48 on top.
@@ -11,6 +20,16 @@
 - **Unproven:** hinge, jaws and crank of the rear steps are an idea; the packet leans and stands about 330 deep. A stop by day with the rear steps alone waits for a fire engineer (SAF-01). Rules SAF-05 and SAF-50 need new wording for it. All bans stay.
 - **The owner chose the second round's design on 2026-12-29.** The first round's folded rear flight is dropped. **Next:** [who works out what](gate-4/quick-to-move-briefs.md).
 - One separate reader, 12 findings worked in, mends read by the author only. **Files:** `sim/quick-move/`. Still to be copied to Kurt's computer.
+
+## Wiring with solar panels on the roof only (2026-12-29)
+
+- **The ground panels are out of the power files, and all six roof panels are placed:** four on half A, two on half B, two controllers in place of four, at most 122 V in place of 183 ([the page](gate-3/solar-on-roof-wiring.md)). On paper; an electrician still has to judge it.
+- **Days on which outside power is needed, no garden: 182 / 266 / 241 / 256 / 278** (Denver, Minneapolis, Seattle, Phoenix, Atlanta; SIMULATED). The older 187 to 272 counted on a switch between the halves that no drawing holds. With the garden's machines running: 258 to 329.
+- **Open:** the type of solar controller; the one that detects arcs weighs 8.3 kg more than the list counts.
+- **Lid of the low power box:** lies in a pocket of the wall now, flush with it; as first written it stood out by 28. The inlet faces down, so the lid shuts with the cord in, **and it is shut before the cord goes into the post.**
+- **Leak tape under the dosing machine:** the trough has a tape of its own; taking it out every day with the can ends without a stop (sheet E4).
+- Still to be copied to Kurt's computer.
+
 ## Solar on the roof only, shared numbers revision 33 (2026-12-29)
 
 - **The owner decided: solar panels on the roof only, and a house that moves without a set-up routine ([DEC-093](../decisions/DEC-093.md)).** The eight ground panels, their straps, anchors, two controllers and leads leave the design. New rule SYS-019: no part may need a set-up or pack-away step for a move, unless that step protects people.

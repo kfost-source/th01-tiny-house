@@ -1,7 +1,7 @@
 <!-- written by wiring.py, do not edit -->
 # One fault at a time
 
-SIMULATED by `electronics/power/wiring.py` on the plan as written: 362 lines, 189 relays and contactors, 1319 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
+SIMULATED by `electronics/power/wiring.py` on the plan as written: 363 lines, 190 relays and contactors, 1325 contacts, both halves and both boards. Timers count as finished. **It checks the plan, not a real house.**
 
 | What happens | All parts well | One wire broken | One contact stuck closed, and what then still runs | One relay stuck in, and what then still runs | One whole sensor or switch says "well" for ever |
 | --- | --- | --- | --- | --- | --- |
@@ -24,9 +24,11 @@ SIMULATED by `electronics/power/wiring.py` on the plan as written: 362 lines, 18
 | **Lamp switch at the bed** | as planned | nothing | BEDL.A in line 602A: BARSA, STRIPSA; BEDL.B in line 602B: BARSB, STRIPSB; KL2A in line 603A: STRIPSA; KL2B in line 603B: STRIPSB; KL4A in line 604A: BARSA; KL4B in line 604B: BARSB | KL2A: STRIPSA; KL2B: STRIPSB; KL4A: BARSA; KL4B: BARSB | BEDL: BARSA, BARSB, STRIPSA, STRIPSB |
 | **Doorway fan, OFF pressed** | as planned | nothing | KDF in line 334: DOORFAN; DFOFF in line 330: DOORFAN | KDF: DOORFAN | DFOFF: DOORFAN |
 | **Can of the dosing machine at 9 L** | as planned | nothing | CAN9 in line 444: GARDENFEED | nothing | CAN9: GARDENFEED |
-| **The same can at 13 L** | as planned | nothing | CAN13 in line 331: DOSING, XVREJECT; KCAN in line 333: XVREJECT; KCAN in line 425: DOSING | KCAN: DOSING, XVREJECT | CAN13: DOSING, XVREJECT |
-| **The same can taken out** | as planned | nothing | CANIN.1 in line 333: XVREJECT; CANIN.2 in line 425: DOSING | nothing | CANIN: DOSING, XVREJECT |
+| **The same can at 13 L** | as planned | nothing | CAN13 in line 331: DOSING, XVREJECT; /KDP in line 331: DOSING, XVREJECT; KCAN in line 333: XVREJECT; KCAN in line 425: DOSING | KCAN: DOSING, XVREJECT | CAN13: DOSING, XVREJECT |
+| **The same can taken out** | as planned | nothing | CANIN.1 in line 337: XVREJECT; KDP in line 333: XVREJECT | KDP: XVREJECT | CANIN: DOSING, XVREJECT |
 | **Leak tray under the dosing machine wet** | as planned | nothing | DTAPE in line 331: DOSING, GARDENFEED, XVREJECT; KCAN in line 333: XVREJECT; KCAN in line 444: GARDENFEED; KCAN in line 425: DOSING | KCAN: DOSING, GARDENFEED, XVREJECT | DTAPE: DOSING, GARDENFEED, XVREJECT |
+| **A plug at the can pulled for the daily emptying** | as planned | nothing | nothing | nothing | nothing |
+| **Trough under the drain coupling wet** | as planned | 337: GARDENFEED | DTROF in line 331: DOSING, GARDENFEED, XVREJECT; /KDP in line 331: DOSING, GARDENFEED, XVREJECT; KCAN in line 333: XVREJECT; KCAN in line 444: GARDENFEED; KCAN in line 425: DOSING | KCAN: DOSING, GARDENFEED, XVREJECT | DTROF: DOSING, GARDENFEED, XVREJECT |
 | **Floor wet** | as planned | nothing | nothing | nothing | FLOOR: FLUSHPUMP, WATERPUMP, XV101+XV102, XVIN |
 | **Fire outside** | as planned | nothing | nothing | nothing | nothing |
 
@@ -60,11 +62,11 @@ Over 10 °C outdoors a full drain takes the power of its own unit. Under 10 °C 
 
 | What stands full | Warm outdoors: stops | runs on | Cold outdoors: has power | Single faults that let it run on in warmth | that take power in the cold which a free drain would leave | that stop a unit with a free drain | Single faults that leave no unit in warmth |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Rooms unit's funnel full, or its wire cut** | rooms | garden | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | 49 of 2065 |
-| **Kitchen funnel full, or its wire cut** | garden | rooms | garden, rooms | LVG.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LVG stuck | none | none | 49 of 2065 |
-| **Rear dirty tank at 90%, or its wire cut** | garden | rooms | garden, rooms | LR90.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LR90 stuck | none | none | 49 of 2065 |
-| **Drinking pipe leaks, all tapes wet** | none | garden, rooms | garden, rooms | none | none | none | 26 of 2065 |
-| **Everything full** | garden, rooms | none | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRG stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | all: both stop of 2065 |
+| **Rooms unit's funnel full, or its wire cut** | rooms | garden | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | 49 of 2075 |
+| **Kitchen funnel full, or its wire cut** | garden | rooms | garden, rooms | LVG.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LVG stuck | none | none | 49 of 2075 |
+| **Rear dirty tank at 90%, or its wire cut** | garden | rooms | garden, rooms | LR90.1 in line 525 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KDRG stuck; KOC1 stuck; KOC2 stuck; LR90 stuck | none | none | 49 of 2075 |
+| **Drinking pipe leaks, all tapes wet** | none | garden, rooms | garden, rooms | none | none | none | 26 of 2075 |
+| **Everything full** | garden, rooms | none | garden, rooms | KDRR in line 513 stuck; KOC1 in line 513 stuck; KOC2 in line 513 stuck; LVR.1 in line 524 stuck; OUT10.1 in line 526 stuck; OUT10.2 in line 527 stuck; KRU in line 514 stuck; KDRG stuck; KDRR stuck; KOC1 stuck; KOC2 stuck; KRU stuck; LVR stuck | none | none | all: both stop of 2075 |
 
 **Broken wires that take the heating of BOTH units by themselves, full drains or free ones: 26** (lines 427, 428, 429, 430, 432, 433, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 442, 443, 809 on board 1, 809 on board 2). They belong to gas, smoke, fire, parking and air alarms, where a broken wire has to count as the alarm. The frost valves in the pipes need neither unit nor power.
 
@@ -86,7 +88,7 @@ CALCULATED from the list `load24` in `wiring.yaml`, most of it ASSUMED. Everythi
 
 | Part | Number | kg | W held, day on a post | W held, off the grid, room unit only | W held, night on battery, both units |
 | --- | --- | --- | --- | --- | --- |
-| Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A) | 114 | 6.8 | 33.8 | 28.1 | 29.5 |
+| Small relay with linked contacts, 3 make + 1 break or 2 + 2, Elesta SIR 4 sensitive, full coil power (coil S; weight with holder A) | 115 | 6.9 | 34.2 | 28.4 | 29.9 |
 | Sealed contactor Gigavac GV200, 48 V, about 2 W held (S), with own contact | 12 | 4.6 | 12.0 | 12.0 | 4.0 |
 | The same with six contacts, Elesta SIR 6 sensitive | 68 | 4.4 | 27.0 | 26.0 | 26.0 |
 | Contactor inside the maker's box: counted with the battery | 2 | 0.0 | 0.0 | 0.0 | 0.0 |
@@ -96,4 +98,4 @@ CALCULATED from the list `load24` in `wiring.yaml`, most of it ASSUMED. Everythi
 | Voltage watch relay for 24 V, lets go under 23.6 V on A, 22.8 on B, 21 at KHD; KVA pulls in 30 min late, KVB 1 min (A, none chosen; KHD needs 7 contacts, so with a helper relay) | 3 | 0.2 | 1.8 | 1.8 | 1.2 |
 | Half of a mechanically locked pair of the same make (weight and 0.9 W: A) | 4 | 2.2 | 1.8 | 1.8 | 1.8 |
 | Relay with a 120 V coil and two mechanically linked change-over poles of 10 A, for the lower warm tray (A, none chosen) | 1 | 0.1 | 1.2 | 0.0 | 1.2 |
-| **Together** | 245 | 30.4 | 105 | 80 | 80 |
+| **Together** | 246 | 30.4 | 105 | 81 | 80 |

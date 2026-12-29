@@ -5,10 +5,26 @@ ice: [50, 190]                                 # x of the exchanger's outlet in 
 ice_z: 1980                                    # its lower edge at the lowest
 window: [500, 1160]                            # bath window; its short ladder hangs in here
 hatch: {x: [205, 485], z: [-440, -170]}        # the only opening for people; the rest of the front is screwed on
-lid:                                           # glass fibre 3 mm, hinged along its top edge
+lid:                                           # a flat tray of glass fibre 3 mm, open side out, hinged along its top edge. Shut, it lies wholly inside the wall: nothing over the wall's face (DEC-091)
+  recess: 28                                   # depth of the pocket behind the wall's face; the lid's plate rests on its floor, 12 mm of seat with a seal at the sides and the bottom
+  seat: 12
+  back: 0                                      # rim's edge flush with the wall's face when shut, as house draft 13 draws it; heads of catches and stay lie inside the tray, 22 high at most
+  t: 3
+  gap: 2                                       # round the lid in its pocket
+  rim_starts: 34                               # below the hinge: the side rims begin here, so that the open lid clears the wall over the hatch
   props: 20                                    # degrees below level while it is held open, outer edge low
-  rim: 25                                      # high, on the outer edge and both sides; ice stays on it
+  rim: 25                                      # high, on the outer edge and both sides, on the lid's outer face: on top when it is open, so ice stays on it
   drains: 10                                   # gaps in the rim at both outer corners
   open: "one folding stay, lifted out by hand; a cord stops the lid at this angle; it falls shut by its own weight"
-  shut: "two quarter-turn catches; the cable leaves through a rubber lip in the bottom edge"
-extra_kg: 0.5                                  # A: over the plain cover that the box's 14 kg already hold
+  shut: "two quarter-turn catches; the cable leaves through the slot"
+  slot: {x: [400, 424], y: [0, 105], cable: 20}      # y: behind the wall's face. Through the pocket's floor and the box's underside, open to the front in the 13 mm of wall under the lid, so that the cord goes in sideways. The lid stays whole. Two rubber lips meet in it, a clamp takes the pull. Cable's thickness ASSUMED; to be tried on a mock-up
+  ledge: 5                                     # degrees the pocket's floor falls outward, so that water leaves under the rim
+plugged_in:                                    # room behind the shut lid with the cord in. The lid HAS to shut then: ice, rain and the way under the window's ladder
+  pocket: 130                                  # from the wall's face to the pocket's back; the first 28 are the lid's
+  inlet: {x: [355, 469], z: [-285, -190], y: 83}      # faces DOWN, so the cord needs no bend and water runs out. SmartPlug 30 A inlet 114 x 83 x 95 (S, etrailer.com question 665272), the choice stays open
+  plug: {x: [374, 450], z: [-387, -285], y: 76}       # its plug 76 x 76 x 102, straight (S, same page), drawn as if none of it went into the inlet
+  wires: 35                                    # over the inlet for terminals and wires, A: whether the 95 hold the terminals is unread, the maker's drawing decides
+  pull: 40                                     # way down to unplug, A
+  free: 10                                     # between plug or inlet and the shut lid, at least
+  others: {earth-fault switch: [225, 285], display: [290, 345]}      # x; they move to the side of the ice
+extra_kg: 0.8                                  # A: 0.3 of it the pocket; over the plain cover that the box's 14 kg already hold

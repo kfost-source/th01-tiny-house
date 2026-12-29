@@ -1,5 +1,7 @@
 # Electrical power, concept design
 
+> **2026-12-29: solar panels are on the roof only ([DEC-093](../../decisions/DEC-093.md)). Everything here about ground panels, four controllers and energy with 5.59 kW is history. Strings, controllers and leads of today: [solar-on-roof-wiring.md](../gate-3/solar-on-roof-wiring.md).**
+
 **Question (brief 4.4, SYS-003, SYS-006):** what electrical system carries the house, and what still works when a part fails?
 **Answer:** two equal halves that **run apart**. Each has three battery packs, a 3 kVA inverter/charger, two solar controllers and a 24 V supply. With the present 30.7 kWh battery and 5.59 kW of solar **every string, wire, charging setting and normal load combination checked passes**. Losing one inverter, one battery half, one controller or one 24 V supply leaves lights, alarms and a fresh-air fan working, and the water shut off or still controlled. **After a battery fire or the red switch, only what has its own battery works; fresh air then means opening a window.**
 **Three days without sun:** with an aged battery they hold in only **15% of January starts in Minneapolis and 39% in Denver, and in none if cold takes 10% of the capacity.** With a new one in all, or 87 and 100% with that loss. "Aged" means 80% of the capacity is left. **In years this is still unknown;** ten years is a guess (ASSUMED), and storage in heat makes it shorter. Strict mode, diesel heater, thicker foam round the battery, full start, SIMULATED.

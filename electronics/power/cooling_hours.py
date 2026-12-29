@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """W the room unit and its fan draw in every hour of April to October, three years, rooms at 27 C.   python electronics/power/cooling_hours.py [folder with the frozen files]   writes cooling_hours.csv
-Takes the climate study's frozen files frozen_cooling_*.csv (SIMULATED there, commit 7552f8e, not reviewed) and adds the sun on the tilted ground panels from the same weather."""
+Takes the climate study's frozen files frozen_cooling_*.csv (SIMULATED there, commit 7552f8e, not reviewed) and adds the sun on the tilted ground panels from the same weather. Its column sun_ground is history since DEC-093: hot.py counts the roof alone."""
 import sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT / "sim/moisture"))

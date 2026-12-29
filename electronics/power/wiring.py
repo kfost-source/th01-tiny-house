@@ -164,6 +164,8 @@ CASES = {
     "The same can at 13 L": (dict(CAN9=False, CAN13=False), {"GARDENFEED", "DOSING", "XVREJECT"}, {"GARDENPUMPS", "CANLAMP"}),
     "The same can taken out": (dict(CANIN=False), {"DOSING", "XVREJECT"}, {"GARDENPUMPS"}),
     "Leak tray under the dosing machine wet": (dict(DTAPE=False), {"GARDENFEED", "DOSING", "XVREJECT"}, {"GARDENPUMPS", "CANLAMP"}),
+    "A plug at the can pulled for the daily emptying": (dict(DPLG=False, DTROF=False, CAN13=False, CAN9=False), {"DOSING", "XVREJECT"}, {"GARDENPUMPS"}),
+    "Trough under the drain coupling wet": (dict(DTROF=False), {"GARDENFEED", "DOSING", "XVREJECT"}, {"GARDENPUMPS", "CANLAMP"}),
     "Floor wet": (dict(FLOOR=False), {"XV101+XV102", "WATERPUMP", "FLUSHPUMP", "XVIN"}, set()),
     "Fire outside": (dict(WHEEL=False), AIR | UNITS | TRAYS | HEAT | GASFANS | {"DOORMAGNET"}, SIRENS),
 }

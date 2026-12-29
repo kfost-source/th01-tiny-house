@@ -237,7 +237,7 @@ From the [manual, version 2.0](https://manuals.plus/_mg/master-lv-battery-manage
 - Buttons, lamps, key switches, start timers and the emptying resistor, about 2.5 kg (A), are not in it.
 - The capacitor row (12 kg, A) and the alarm boards (9 kg, A) are not in it.
 - **For the weight list:** with the capacitors 172 kg, before savings. The shared number, 177 after savings, stays high enough; do not lower it before the cable routes are drawn.
-- W08, the loose panels' leads, still counts although they may not be connected.
+- Since 2026-12-29 the ground panels and their leads are out (DEC-093): 153.1 kg with today's relays, [solar-on-roof-wiring.md](solar-on-roof-wiring.md).
 
 ## Floor plan 5
 
