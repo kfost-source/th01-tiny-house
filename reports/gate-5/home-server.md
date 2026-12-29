@@ -14,6 +14,8 @@ Limit set before the run: not one step may differ between the two houses, unless
 
 ## Results
 
+Figures of the run of 2026-12-28, 23:12 UTC. Repeated on 2026-12-29 after new words in one question: 61 of 61 again, within a few seconds of these, twin 0 of 1,548. The newest figures stand in `sim/server/results.json`.
+
 | Try | Result |
 | --- | --- |
 | Every value on the screens equals the house's | after 8.6 s |

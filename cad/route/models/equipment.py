@@ -42,7 +42,4 @@ def model(p):
     # inverters: the electrical file gives width, height, depth; width is laid along the house here
     b = E["built"]["inverters"]; el = read(b["from"]); w, h, d = el["locker"]["inverter"]; at = [(*spot(w, d), 0) for _ in range(el["inverter"]["count"])]
     add(b["n"], "Inverter/charger 48 V, 3 kVA, 120 V", [w, d, h], at, "FIN-SPACE-POWER", mass=el["inverter"]["kg"], mass_label="SOURCED", fidelity="L1", supplier="Victron")
-    # ground panels on edge as they stand in the aisle on the road
-    b = E["built"]["ground_panels"]; l, w, h = read("layout/layouts.yaml")["panel_stack"]; x, y = spot(l, w); one = w / b["count"]
-    add(b["n"], "Ground solar panel 430 W with backing", [l, one, h], [(x, y + i * one, 0) for i in range(b["count"])], "FIN-SPACE-POWER", mass=b["kg"], mass_label="ASSUMED", fidelity="L1")
     return Model("equipment", parts)

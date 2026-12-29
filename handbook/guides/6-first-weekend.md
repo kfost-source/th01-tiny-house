@@ -15,7 +15,7 @@ The electrician has made sure: unplugged, battery, inverters, solar off. <!-- el
 | | Do | Right |
 | --- | --- | --- |
 | 1 | Read cards 0 to 9, 11, 13, 14 aloud. Write number, address, meeting place on card 0 <!-- NO RULE --> | Phone, extinguisher in place |
-| 2 | Legs, chocks, vents; both doors' steps, pins seen, one person at a time. **No load test: nobody steps on them** <!-- SAF-16, SAF-14, SAF-40 --> | Locked, tight, free |
+| 2 | Legs, chocks, vents; front steps (rear: stopped), pins seen, one person at a time. **No load test: nobody steps on them** <!-- SAF-16, SAF-14, SAF-40 --> | Locked, tight, free |
 | 3 | **Water heater's breaker off, taped, tagged. All weekend** <!-- SAF-34 --> | An empty heater burns |
 | 4 | Find red switch, main water valve, mode knob. Red: hands off† <!-- SAF-41, M-39 --> | Smoke or fire yes; smell, hissing, gas alarm: hands off |
 | 5 | Each window that is a way out: flap, bar; then the three red pulls, back in, shut. Bed windows also with the screen down† <!-- SAF-40, windows, M-53 --> | Opens in one push. Nobody leans on it |
@@ -26,7 +26,7 @@ The electrician has made sure: unplugged, battery, inverters, solar off. <!-- el
 
 ## Sunday: with the electrician
 
-**The main switch and meter inside are still missing. Until then only a dry run: everything off, say each step aloud.**† <!-- electrical, M-46 -->
+**Main switch, meter inside and rear steps are still missing. Until then only a dry run: everything off, say each step aloud.**† <!-- electrical, M-46 -->
 
 | | Do | Right |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ The electrician has made sure: unplugged, battery, inverters, solar off. <!-- el
 
 **Tap water: forbidden for drinking, washing and cooking, boiled too.** <!-- water, SAF-12 -->
 
-**Leave out:** hot water, acid, ground panels, power bay. <!-- SAF-15, SAF-09, SAF-34 -->
+**Leave out:** hot water, acid, power bay. <!-- SAF-15, SAF-34 -->
 
 **All ticked? Sleeping in it stays forbidden until the** [quick start](1-quick-start.md) **allows it.** <!-- NO RULE -->
 

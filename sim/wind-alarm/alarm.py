@@ -12,7 +12,7 @@ ERROR = 3.5                                # one standard error of a gust foreca
 TURB, MEMORY, NIGHTS = 0.28, 12.0, 400     # gustiness near the ground, seconds a gust lasts, nights per case
 RISE = {"slow rise": 2.0, "front": 6.0, "sharp front": 15.0}       # mean wind, m/s more each hour
 LEAVE = {"3 minutes": 180, "7 minutes": 420}                       # alarm to everybody out and clear; nobody has tried it
-CASES = {"no straps, wet": (8.0, 10.0), "no straps, dry": (11.0, 13.5), "six straps": (12.0, 15.0)}      # alarm, shell's limit; six straps lowered from 18 on 2026-12-25, no figure for dry ground
+CASES = {"no straps, wet": (8.0, 10.0), "no straps, dry": (11.0, 13.0), "six straps": (12.0, 15.0)}      # alarm, shell's limit; six straps lowered from 18 on 2026-12-25, no figure for dry ground; dry without straps lowered from 13.5 on 2026-12-29, deep cold
 
 
 def late(alarm, limit, rise, leave, seed=50):

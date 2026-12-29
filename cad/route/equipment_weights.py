@@ -31,7 +31,7 @@ def equipment(p):
         out.append([n, d["description"], d["copies"], round(got, 2), round(want, 2) if where else "", round(got - want, 2) if where else "", kind, where or "no row of its own", note])
     for q in E["parts"]: add(q.get("n", B[q["block"]]["n"]), *listed(q), q.get("why", "" if "material" in q else "weight taken from the list"))
     b = E["built"]; bat = sum(r[2] for r in LIST if r[0] == "battery"); six = 6 * b["battery"]["pack_kg"]; add(B["battery box"]["n"], bat - six, "battery line less six packs"); add(b["battery"]["pack_n"], six, "battery line", "EG4 product page")
-    add(b["inverters"]["n"], 38, "part of the 85 kg power bay row, DEC-024", "maker's sheet"); add(b["ground_panels"]["n"], *listed(dict(block="ground panels")), b["ground_panels"]["why"]); return out
+    add(b["inverters"]["n"], 38, "part of the 85 kg power bay row, DEC-024", "maker's sheet"); return out
 
 
 def angle_glue(): return 1.2 * .3        # kg/m2 under a leg: 0.3 mm at 1,200 kg/m3, as sim/shell-joints/step.py

@@ -124,7 +124,7 @@ What the house itself holds is **only a reserve for people who are late**. Real 
 - **Test pull at every stop:** along the strap to 14 kN (3,150 lb). Pull to 1 kN, mark, go on to 14. Movement along the strap's line, first pull, **30 mm at most.** The sum allows 35.
 - **Chocks in front of and behind the wheels are a condition.**
 - Turned end straps do not help: with soft anchors they cost 2 m/s sideways.
-- **Without anchors nobody sleeps.** Front legs and chocked wheels alone keep 1.5 up to 10 m/s on wet and 13.5 on dry ground.
+- **Without anchors nobody sleeps.** Front legs and chocked wheels alone keep 1.5 up to 10 m/s on wet and 13 on dry ground (13.5 until 2026-12-29, without deep cold).
 - **Withdrawn:** that a 9 kN test pull is enough, and that rough pads with the rear jacked up hold 21 m/s. Both were wrong.
 
 ## Open

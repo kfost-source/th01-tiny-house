@@ -2,19 +2,19 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
-> **NOBODY TAKES A FLIGHT OFF OR HANGS ONE until the stand, a gate on wheels with a hand winch, has passed its trials with a dummy weight: 1 to 7, the front flight 8 too, and shell has said yes.** Below is the order they will test.* <!-- SAF-40, interior -->
+> **NOBODY TAKES A FLIGHT OFF OR HANGS ONE until the stand, a gate on wheels with a hand winch, has passed its trials with a dummy weight: 1 to 7, the front flight 8 too, and shell has said yes.** **Rear flight: a new design first, page 19.*** <!-- SAF-40, interior -->
 
 **In danger: out at once, the nearest way without smoke or fire.** <!-- SAF-40 -->
 
 **Two people, by day, dry. One alone: forbidden.*** <!-- SAF-40 -->
 
-**Driving with steps or crates in the aisle is forbidden until straps and stops have passed a pull test. Crates, chairs stay at home.*** <!-- SAF-08, interior -->
+**Driving with steps or crates in the aisle is forbidden until straps and stops have passed a pull test. Then the crates always come, even empty.*** <!-- SAF-08, interior -->
 
 **The stand** takes all the weight, 93 lb (42 kg), before a latch opens. Firm ground, slope at most 5%. **Nobody stands under a flight; hands reach in from the side, winch at rest.** Down: one winds, one holds the catches' cord; let go, and it stops.* <!-- SAF-40, interior -->
 
-First the meter inside, then power off, as at the top of [Hitching](7-hitching.md). Red switch off for one minute, then **measure frame to stake: over the limit, hands off.*** <!-- electrical -->
+First meter, then power off, as on [Hitching](7-hitching.md). Red switch off for one minute, then **measure frame to stake: over the limit, hands off.*** <!-- electrical -->
 
-## Rear flight, first
+## Rear flight, first (stopped today, page 19)
 
 1. Crates, chairs, tub, cans down. Front stop bar bolted in the aisle. Everybody out, glass door shut, red-tagged bar across the doorway. <!-- SAF-40, interior -->
 2. Landing rail, handrail and its two posts off. <!-- SAF-40 -->
@@ -25,9 +25,9 @@ First the meter inside, then power off, as at the top of [Hitching](7-hitching.m
 7. Brakes off, roll straight out 20 in (500 mm), brakes on. Turn it level, pin. Four blocks and both belts on, outer blocks swung up. Rear: bar off, glass door open to its second stop, pinned. <!-- interior -->
 8. Wind up until the blocks clear the sill by ⅜ in (10 mm). Roll in to ¾ in (20 mm) from the guard bar, **brakes on.** Down until the inner blocks stand on the floor, then lower the hooks: it lies on rollers. <!-- interior -->
 9. Push in to the painted mark. **Both outer blocks down? One is up: pull back out.** Push on, about 28 lb (13 kg); over 33 lb (15 kg): stop. <!-- interior -->
-10. One goes in by the front door and stays **in front of the flight, only there.** Slide it to the door side between the marks, then forward to the stop bar. Rear stop bar, two straps crossed, one straight, **by hand, at most 130 lb (60 kg) of pull, ratchets forbidden. Nothing rides on these steps.** <!-- interior, SAF-08 -->
+10. One goes in by the front door and stays **in front of the flight, only there.** Slide it to the door side between the marks, then forward to the stop bar. Rear stop bar, two straps crossed, one straight by the garden, **by hand, at most 130 lb (60 kg) of pull, ratchets forbidden. Nothing rides on these steps.** <!-- interior, SAF-08 -->
 11. Stand away. Plate holders off, to the truck; beam off: **the guard bar is bare.** <!-- SAF-40 -->
-12. Behind the steps, from the ground: two belts laid first, stop bars, crates on their mat; on them beam, rear handrail, a stool, tub, cans. Belts round all, four loops, two straps crossed, one straight; ¾ in (20 mm) free to the rear wall. **Crates at home: the rear handrail has no place yet.*** <!-- interior, SAF-08 -->
+12. Behind the steps, from the ground: two belts laid first, stop bars, crates on their mat; on them beam, rear handrail, a stool, tub, cans. Belts round all, four loops, two straps crossed, one straight; ¾ in (20 mm) free to the rear wall. **The crates carry the handrail.*** <!-- interior, SAF-08 -->
 13. Glass door shut from the ground (assumed to latch). **The one inside looks: every latch home? In doubt: stay parked.*** <!-- SAF-40, SAF-05 -->
 
 ## Front flight, last

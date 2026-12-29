@@ -1,19 +1,20 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Known-answer tests for electronics/power/size.py, by hand sums and by breaking the design on purpose."""
-import copy, sys
+import copy, csv, sys, yaml
 from pathlib import Path
 import json, pytest
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "electronics/power"))
 import size as S  # noqa: E402
+TH = yaml.safe_load((ROOT / "params/th01.yaml").read_text(encoding="utf-8"))["power"]
 
 
 def test_cold_string_voltage_by_hand():
     """2 panels x 49.8 V x (1 + 0.28% x 59 degrees) = 116.1 V."""
-    assert S.strings()["ground A"]["v_cold"] == pytest.approx(116.1, abs=.1); assert all(r["ok"] for r in S.strings().values())
+    assert S.strings()["roof A"]["v_cold"] == pytest.approx(116.1, abs=.1); assert all(r["ok"] for r in S.strings().values())
 
 
 def test_three_panels_on_the_small_controller_are_refused(monkeypatch):
-    c = copy.deepcopy(S.C); c["strings"]["roof 3"]["mppt"] = "150/35"; monkeypatch.setattr(S, "C", c); assert not S.strings()["roof 3"]["ok"]
+    c = copy.deepcopy(S.C); c["strings"]["roof B"]["s"] = 3; monkeypatch.setattr(S, "C", c); assert not S.strings()["roof B"]["ok"]
 
 
 def test_cable_drop_agrees_with_the_brief():
@@ -30,7 +31,7 @@ def test_thin_wire_behind_a_big_fuse_is_caught(monkeypatch):
 
 
 def test_solar_size_matches_the_shared_file():
-    assert sum(r["watts"] for r in S.strings().values()) / 1000 == pytest.approx(S.P["power"]["solar_total"]["value"], abs=.01); assert S.autonomy(6)["nominal_kwh"] == pytest.approx(30.72)
+    assert sum(r["watts"] for r in S.strings().values()) / 1000 == pytest.approx(TH["solar_total"]["value"], abs=.01) == TH["solar_roof"]["value"]; assert {s["where"] for s in S.C["strings"].values()} == {"roof"}; assert S.autonomy(6)["nominal_kwh"] == pytest.approx(30.72)
 
 
 def test_a_failed_pause_overloads_and_is_reported():
@@ -38,7 +39,7 @@ def test_a_failed_pause_overloads_and_is_reported():
 
 
 def test_shore_and_charging_settings_hold_and_a_bad_one_is_caught(monkeypatch):
-    l = S.limits(6); assert all(x["ok"] for x in l["shore"].values()) and l["charge_ok"]
+    l = S.limits(6); assert all(x["ok"] for x in l["shore"].values()) and l["charge_ok"] and l["charge_per_half"]["A, with truck"] == pytest.approx(34 + 25 + 360 / 51.2) and max(l["charge_per_half"].values()) <= 69
     c = copy.deepcopy(S.C); c["shore_limits"]["20 A outlet, post or truck"].update(A=8, B=8); monkeypatch.setattr(S, "C", c); assert not S.limits(6)["shore"]["20 A outlet, post or truck"]["ok"]
 
 
@@ -47,7 +48,7 @@ def test_with_one_battery_half_lost_only_one_inverter_may_run():
 
 
 def test_fuse_outside_the_makers_range_is_caught(monkeypatch):
-    c = copy.deepcopy(S.C); next(x for x in c["circuits"] if x["id"] == "W05")["fuse"] = 50; monkeypatch.setattr(S, "C", c); assert not {r["id"]: r for r in S.circuits(6)}["W05"]["ok"]
+    c = copy.deepcopy(S.C); next(x for x in c["circuits"] if x["id"] == "W06")["fuse"] = 50; monkeypatch.setattr(S, "C", c); assert not {r["id"]: r for r in S.circuits(6)}["W06"]["ok"]
 
 
 def test_fault_current_by_hand_and_why_the_tie_stays_open():
@@ -60,12 +61,15 @@ def test_every_essential_supply_exists_on_both_halves():
     assert sorted(l["n"] for l in S.C["loads"] if l["shed"] == 0 and l["half"] != "AB") == sorted(["Drinking-water pump", "Essential: bed-space supply fan", "Refrigerator", "Essential: water, salt and refrigerant sensors"])
 
 
-def test_solar_is_shared_between_the_halves():
-    w = {h: sum(r["watts"] for n, r in S.strings().items() if S.C["strings"][n]["half"] == h) for h in "AB"}; assert min(w.values()) / sum(w.values()) > .4
+def test_the_half_that_uses_more_gets_more_sun():
+    """Rows of two fixed on half A: nearly the days of the switched row; fixed on half B the house needs a post every day."""
+    w = {h: sum(r["watts"] for n, r in S.strings().items() if S.C["strings"][n]["half"] == h) for h in "AB"}; assert w == {"A": 1720, "B": 860}
+    R = [r for r in csv.DictReader(open(S.HERE / "roof_split.csv", encoding="utf-8")) if r["case"] == "no garden" and r["worn"] == "False"]; d = lambda way: [int(r["short_days"]) for r in R if r["way"] == way]
+    assert d("third pair fixed on half A") == [182, 266, 241, 256, 278] and d("third pair changes over") == [187, 272, 252, 250, 269] and min(d("third pair fixed on half B")) == 365 and all(float(r["use_a_kwh_day"]) > 1.5 * float(r["use_b_kwh_day"]) for r in R)
 
 
-def test_a_lost_pack_needs_the_ground_panels_off():
-    c = S.limits(6)["charge_per_pack"]; assert c["one pack lost in A, nothing switched off"] == pytest.approx((18 + 34 + 30 + 360 / 51.2) / 2, abs=.1) and max(v for k, v in c.items() if "its ground group off" in k) <= 30
+def test_a_lost_pack_in_half_a_needs_its_sun_off():
+    c = S.limits(6)["charge_per_pack"]; assert c["one pack lost in A, nothing switched off"] == pytest.approx((34 + 25 + 360 / 51.2) / 2, abs=.1) and max(v for k, v in c.items() if "nothing" not in k) <= 30
 
 
 def test_locker_by_hand():
@@ -96,9 +100,9 @@ def test_hours_by_a_simple_loop():
     w = np.array([[100., 300., 200.] * 60]); h = W.hours(1000, w); assert h[0, 0] == pytest.approx(5.0) and h[0, 1] == pytest.approx(4.5)      # from 300: 300 + 200 + 100 + 300, then half of 200
 
 
-def test_a_dark_august_in_phoenix_fails_and_the_ground_panels_matter():
+def test_a_dark_august_in_phoenix_fails_and_the_half_with_more_sun_lasts_longer():
     import hot as W
-    a = W.sunny("Phoenix", "screens", .64, "B"); b = W.sunny("Phoenix", "screens", .64, "B", ground=False); assert a["worst_h"] < 72 and a["hold_pct"] > 95 and b["hold_pct"] < 40
+    a = W.sunny("Phoenix", "screens", .64, "A"); b = W.sunny("Phoenix", "screens", .64, "B"); assert a["worst_h"] < 72 and 40 < a["hold_pct"] < 60 and b["hold_pct"] < 5
 
 
 def test_people_only_step_in_deep_cold():
@@ -132,7 +136,7 @@ def test_winter_strict_mode_by_hand():
 
 def test_solar_panels_per_half_match_the_system_file():
     import hot as W
-    assert sum(W.ROOF.values()) == 5 and sum(W.ROOF.values()) + sum(W.GROUND.values()) == round(S.P["power"]["solar_total"]["value"] * 1000 / S.PV["w"])
+    assert W.ROOF == {"A": 4, "B": 2} and 6 == round(TH["solar_roof"]["value"] * 1000 / S.PV["w"])
 
 
 def test_hot_water_correction_uses_the_file_the_house_model_reads():

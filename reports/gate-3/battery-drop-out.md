@@ -1,5 +1,7 @@
 # When a battery drops out in full sun, and the ground panels for wet weather
 
+> **2026-12-29: solar panels are on the roof only ([DEC-093](../../decisions/DEC-093.md)). Section 3, ground panels in the wet, is history; sections on the voltage peak stand. Strings, controllers and leads of today: [solar-on-roof-wiring.md](../gate-3/solar-on-roof-wiring.md).**
+
 2026-12-25. Hand sums on ASSUMED parts ([dropout.py](../../electronics/power/dropout.py)). **Reviewed once and corrected; the corrections still need a review. No product chosen, nothing tested.**
 
 ## 1. The voltage peak

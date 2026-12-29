@@ -54,15 +54,14 @@ People arriving late will be tempted to skip them. **Until something faster is f
 
 ## What "Home mode" means
 
-The brief: Arrival is "level, stabilize, deploy, check for leaks, connect, warm up"; Home is "full comfort and growing". Our SYS-002 stops the clock earlier, when people may go in, with power on, fresh air running and alarms tested. It puts tanks, leak check, hot water and ground panels on a second list. Both clocks are shown here, because the brief says Home mode.
+The brief: Arrival is "level, stabilize, deploy, check for leaks, connect, warm up"; Home is "full comfort and growing". Our SYS-002 stops the clock earlier, when people may go in, with power on, fresh air running and alarms tested. It puts tanks, leak check and hot water on a second list. Both clocks are shown here, because the brief says Home mode.
 
 | Before people may go in | Before Home mode | Before the night | Not needed for Home |
 | --- | --- | --- | --- |
-| Forecast gust, level on ramps, chocks, front legs locked, truck 10 m clear, fans on and **10 minutes of airing**, rear jacks, steps, meter below 9 ppm, every way out with its ladder, vents clear, alarms and breakers tested. **Anchors too, when ground or gust asks for them** | Table, benches and cords from the truck, hose on, leak test with somebody at the sinks, shore power if there is any, cupboards, drinking water in, dosing machine running | **Six anchors,** neck prop if somebody sleeps over the pin, tank full, garden refilled, hose off, belongings from the truck, phone check, plan for heat or cold, emergency cards | Eight ground panels, outside screens |
+| Forecast gust, level on ramps, chocks, front legs locked, truck 10 m clear, fans on and **10 minutes of airing**, rear jacks, steps, meter below 9 ppm, every way out with its ladder, vents clear, alarms and breakers tested. **Anchors too, when ground or gust asks for them** | Table, benches and cords from the truck, hose on, leak test with somebody at the sinks, shore power if there is any, cupboards, drinking water in, dosing machine running | **Six anchors,** neck prop if somebody sleeps over the pin, tank full, garden refilled, hose off, belongings from the truck, phone check, plan for heat or cold, emergency cards | Outside screens |
 
 - **No water source near by, no Home mode:** the house arrives without house water, except for the 12 L of sealed drinking water.
 - **The clock counts people's work, not the machines' own time.** Hot water comes about 60 to 90 minutes after the heater starts. A cold house takes longer to warm; not studied here.
-- **Leaving the ground panels for the next day needs a full battery on arrival.** The electrical study must confirm that for winter.
 - The newest frame study leaves the house at road height with most of its weight on the tyres. So levelling is done with ramps or pads under the wheels, and the light rear jacks only steady it (SIMULATED there, review still due).
 
 ## The changes
