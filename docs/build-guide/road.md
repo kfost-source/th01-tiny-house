@@ -21,13 +21,13 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Line laser, long tape, and a string line]{Qty: 1, Cat: tool}
 * [Level build stands]{Qty: 1, Cat: tool}
 
-1. Empty the house tanks. **The garden stands as on the road: 25 L left in all its storage tanks together, roots wet** (owner, 2026-12-25). Put sandbags in place of the cargo that rides in the house, the battery units, the ground panels, garden water still to come and every part that is still missing, each at its drawn place, the battery's cradles and guard too. The 120 kg of belongings that ride in the truck stay out.
+1. Empty the house tanks. **The garden stands as on the road: 25 L left in all its storage tanks together, roots wet** (owner, 2026-12-25). Put sandbags in place of the cargo that rides in the house, the battery units, garden water still to come and every part that is still missing, each at its drawn place, the battery's cradles and guard too. The 120 kg of belongings that ride in the truck stay out.
 2. Lift one stand at a time by a few millimetres and slide in a load cell. **Every support that touches the house needs one,** the two front legs too: a stand without a cell hides its load and gives a wrong axle place.
 3. Read all cells, turn them round by one place and read again.
 4. Work out the weight and its middle, along and across. Work out the axle place for the planned hitch load.
 5. Compare it with the drawn place, the middle between the axles 5,630 mm behind the pin. **The axles may stand at most 20 mm to either side of it.** More than that, stop: the battery's place, the rear dirty tank, the gas pipes and closed linings would all have to move.
 
->i **The planned share on the hitch is open.** The weight study comes out at 20.6%, by calculation, 1,167 kg at 5,670; the scale must show 1,070 to 1,225 kg, so that it neither sways nor overloads the neck. The axles are therefore planned at 5,610, the forward end of that play. **On paper the house weighs 5,739 kg in the middle of the estimates, 69 over the limit: this step's 3% fails on paper today,** and things have to come out. The mount must reach the place that comes out.
+>i **The planned share on the hitch is open.** The weight study comes out at 20.7%, by calculation, 1,172 kg at 5,670; the scale must show 1,070 to 1,225 kg, so that it neither sways nor overloads the neck. The axles are therefore planned at 5,610, the forward end of that play. **On paper the house weighs 5,618 kg in the middle of the estimates, 52 under the limit, 0.9%: this step's 3% fails on paper today,** and things have to come out. The mount must reach the place that comes out.
 
 **Hold point:** Weight, middle, and axle place. **Limit:** The two readings agree within 0.5%, which leaves the hitch load about 15 to 30 kg unsure. Total with axles, garden water and cargo 5,670 kg or less, with 3% to spare. The trailer engineer signs the axle place. (Source: SYS-001, chassis.md)
 
@@ -228,7 +228,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Pull tester for inserts and glue]{Qty: 1, Cat: tool}
 
 1. **Days before: have the buried lines marked, and get the land owner's yes.** Without marks nothing goes into the ground.
-2. Before entry steps, hose and cables: post unplugged, roof solar off, ground panels stowed and unconnected, batteries and inverters off by the red switch, truck's 12 V plug out, lock or tag on the switch, wait a minute. The line stays well clear of solar wires and battery terminals: they stay live. Forbidden in a thunderstorm. **Then measure direct and alternating voltage between frame and a metal stake at least 2 m from wheels, legs and anchors. Over 12 V direct or 5 V alternating: fit nothing, touch nothing, call the electrician.**
+2. Before entry steps, hose and cables: post unplugged, roof solar off, batteries and inverters off by the red switch, truck's 12 V plug out, lock or tag on the switch, wait a minute. The line stays well clear of solar wires and battery terminals: they stay live. Forbidden in a thunderstorm. **Then measure direct and alternating voltage between frame and a metal stake at least 2 m from wheels, legs and anchors. Over 12 V direct or 5 V alternating: fit nothing, touch nothing, call the electrician.**
 3. Set the six anchors at the places and angles the engineer draws, each with its listed side plate.
 4. **Pull each one with the test stand; pulling against the house is forbidden:** one line round a block, from the anchor on the other side to a hoist under a tripod. **The scale shows only the upward part. Stop at 11.3 kN for the rear anchors, 11.5 middle, 11.8 front sun side, 12.7 front door side; 14 is forbidden.**
 5. Shield or long lever at the hoist, blankets over the line on both sides. Stand beside the wall on the side of the tripod towards the far anchor; behind the anchor and over the block are forbidden places. A second person keeps the other side clear, nobody is in or under the house. Look at each shaft: a bent one is scrap.
@@ -348,7 +348,7 @@ Now the house is weighed, the axles get their place, and every protection is tri
 * [Common hand tools]{Qty: 1, Cat: tool}
 
 1. **Before every drive: acid and stock bottles out of the house, or locked in a carrier the engineer accepts; machine drained; only then the rinse emptied; red switch pressed; shore lead out.** At the new place the rinse is filled and tried before acid is opened.
-2. Load the house as for a real trip: garden planted, its roots wet and 25 L left in all its storage tanks together, house tanks empty, 120 kg of belongings in the truck, the eight ground panels stowed if they ride along. **They are cargo: nothing in this plan connects them.**
+2. Load the house as for a real trip: garden planted, its roots wet and 25 L left in all its storage tanks together, house tanks empty, 120 kg of belongings in the truck.
 3. Go through the moving list of step R9: straps off, prop and jacks stowed, legs up and pinned, **both gas pipe tops folded down and caught and the cab lamp says so,** entry steps off, coupler, second latch and chains tried, chocks out last.
 4. A carrier with a permit takes it to the scale, or the scale comes to the house. **Towing it yourself is still forbidden.**
 5. Weigh hitch, each axle and each side.

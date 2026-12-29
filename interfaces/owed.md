@@ -22,7 +22,6 @@ Each needs one answer or one edit, no new study.
 | Plumbing | Electrical, Garden, Controls | `water/system.yaml` still draws zones, coil water into the feed tank, a drain from the dosing machine and the 5 L tank | M-21 |
 | Electrical | Numbers | `electronics/power/system.yaml` still has six older packs (30.7 kWh), lamps of 760 W and the tie between the halves; `wiring.yaml` lists a shower fan that climate has taken out | M-13 |
 | Guides, Controls | Climate | Label 7 and the program's message on smoke outdoors still name the hand vent in the door, which is out; card 1 leaves out the button for smoke outdoors | M-30 |
-| Trailer, Electrical | Guides | The build plan wires and practises the ground panels, the power system keeps their leads; DEC-039 connects none | M-57 |
 | Guides, Network | Numbers | Older report pages still say leave at 22 m/s ([wind-limits.md](wind-limits.md)) | M-45 |
 
 ## Battery
@@ -67,7 +66,6 @@ Each needs one answer or one edit, no new study.
 | Shell, Garden | Trailer | The feed tank's stand is redrawn on two walls with 0 overlaps (DEC-079). Open: plates in both walls (DEC-083), a mock-up, its overflow holes through the floor | ICD-02 |
 | Controls | Guides | Outside screens tried in wind over 10 m/s | N-33 |
 | Layout | Guides | Ladder that takes 71 s with one window jammed, 60 allowed | M-53 |
-| Layout, Shell | Electrical, Guides | A storm place for the eight loose panels that holds SAF-08 and SAF-17 | M-43 |
 
 ## Water
 

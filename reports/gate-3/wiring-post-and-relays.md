@@ -73,7 +73,7 @@ The box hangs under the floor on the sun side, x 100 to 1,100, its front flush w
 - **Shut at once after plugging in,** with two catches. Open, it is an edge 0.6 m over the road beside a way out. "Hatch shut" joins the evening round. The cable leaves through a rubber lip at the bottom. Shut, the lid is flush with the wall for the road and leaves the way under the window's ladder free.
 - Behind the hatch: shore plug, earth-fault switch, the guard's display. The rest of the front is screwed on.
 - **The lid protects hands and plug. A head bent over the hatch is still under the ice, and 4 J there hurt and can cut.** So the broom comes first: ice off the sill, from the side, before anybody bends there. Ice out of reach: wait for warmer hours or wear a helmet.
-- **A condition: the sill drips at x 100 or less, away from the hatch.** Climate's page has x 190, chosen to keep the red switch dry; both are to be met.
+- **A condition: the sill drips at x 100 or less, away from the hatch.** Climate agrees: x 90 to 95, clear of the red switch as well ([rear-wall-leak.md](rear-wall-leak.md), section 5).
 - **Trial:** a steel ball of 0.2 kg from 2.2 m, ten times, at -20 °C, on the open lid; then rain on the open lid with the plug in.
 - **A warm cable of 2 to 4 W in the outlet's sill** is drawn only if climate's trial shows icicles.
 - **Weight:** 0.5 kg more (ASSUMED).
@@ -113,10 +113,10 @@ Asked by the garden: a torn drain hose brings 7.5 L a minute, the tray holds 5.4
 - **It stays off until a person presses reset at the machine,** after can and tray are empty and the acid bottle is out. A blackout of supply B or a gas alarm asks for the same look and press.
 - **The can taken out for its daily emptying** darkens machine and valve through the switch under it, without lamp and reset. They come back when the can clicks into place.
 - **From the 3% refrigerant warning on, all of it is dark:** machine, valve, floats, tape, lamp and button, by relays outside the gas area (335). The valve also shuts whenever the machine loses its power for another reason.
-- **The tape:** round the whole tray and along its middle, x 3,300 to 4,130, y 257 to 650, z 147, 12 mm wide, with a branch into the drip cup under coupling 3554. **Asked: wet at 0.5 L, all shut within 15 s.** On paper yes: tape unit 3 s, relay 0.02, valve 10 s (ASSUMED). Then 0.5 and 1.9 L lie in a tray for 5.4. Buying conditions: valve shut within 10 s by its own stored force, tape unit within 3 s, its contact open when it is dead.
+- **The tape:** round the whole tray and along its middle, x 3,300 to 4,130, y 257 to 650, z 147, 12 mm wide, with a branch into the trough of 2.66 L under coupling 3554 (`gate3/machine-hold`). The branch has a plug, and a pulled plug counts as wet. **Asked: wet at 0.5 L, all shut within 15 s.** On paper yes: tape unit 3 s, relay 0.02, valve 10 s (ASSUMED). Then 0.5 L and what runs in 13 s, 1.6 L, lie in a tray for 5.4. **The trough is the tight place:** full about 19 s after a hose tears, so 6 s are left for the water to reach the tape. The tape there lies at the lowest point. Buying conditions: valve shut within 10 s by its own stored force, tape unit within 3 s, its contact open when it is dead.
 - **One fault:** a contact stuck in the machine's line leaves the valve, which still shuts. With the whole relay stuck in, machine and valve run on: at a full can the 9 L float still stops the water, at a wet tray nothing does. With a stuck reset button or holding contact the first stop comes, and the machine then starts by itself when the row is dry again.
-- **So once a month, five tries, machine idle:** 9 L float up, 13 L float up, tape wet with a damp cloth, each until pump, machine and valve are off and the lamp shines; dry again, the machine has to stay dark until reset; can out, machine dark.
-- **Trial:** a cup of 0.5 L poured under each hose joint: seconds until the valve is shut.
+- **So once a month, five tries, machine idle:** 9 L float up: the feed pump alone stops, no lamp. 13 L float up, then tape wet with a damp cloth: each time pump, machine and valve are off and the lamp shines. Float down and tape dry again: the machine has to stay dark until reset. Can out: machine and valve off, no lamp.
+- **Trial:** a cup of 0.5 L poured under each hose joint, and 7.5 L a minute into the trough: seconds until the valve is shut, 19 at most in the trough. Plug pulled: machine dark.
 
 ## For the others
 

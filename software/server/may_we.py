@@ -39,7 +39,7 @@ TICKS = {
     "s_lamps": ("sleep", "Cold night: alarm tested this evening, I see both green lamps NIGHT OK lit", 14),
     "t_storm": ("tow", "No storm watch or warning on the whole way", 3),
     "t_ice": ("tow", "No ice and no snow on the whole way", 3),
-    "t_packed": ("tow", "Packed by the loading plan; garden and dosing machine done by the list, the machine's two legs and diagonal on", 24),
+    "t_packed": ("tow", "Packed by the loading plan; garden and dosing machine done by the list, the machine's holder looked at", 24),
     "t_tanks": ("tow", "Tanks rinsed and drained: house level to 1°, valves open 3 minutes and a minute after the last run, as fast as ever, then shut", 24),
     "t_pipes": ("tow", "Both battery gas pipes folded down and caught, each one looked at", 4),
     "t_truck": ("tow", "Truck and its rear axle weighed: at most the numbers on its door label", 24),

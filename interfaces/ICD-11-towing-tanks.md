@@ -6,7 +6,7 @@
 
 ## 1. Weight and balance
 
-Axles 5,610 mm behind the hitch pin. Hitch **1,167 kg at the full 5,670 kg, 20.6%** (CALCULATED); the scale must show 1,070 to 1,225 kg and 18.8% or more. A tank ahead of the axles adds to the hitch, one behind takes away. The likely sum of the house is 5,650 kg, 20 under the limit; the middle of the estimate is 5,739, **69 over.**
+Axles 5,610 mm behind the hitch pin. Hitch **1,172 kg at the full 5,670 kg, 20.7%, 1,144 at the likely weight** (CALCULATED); the scale must show 1,070 to 1,225 kg and 18.8% or more. A tank ahead of the axles adds to the hitch, one behind takes away. The likely sum of the house is 5,535 kg, 135 under the limit; the middle of the estimate is 5,618, **52 under.**
 
 | Tank | Holds | On the road |
 | --- | --- | --- |

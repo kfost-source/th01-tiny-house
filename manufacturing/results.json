@@ -76,14 +76,14 @@
  },
  "cost": {
   "parts": [
-   192700,
-   237000,
-   288100
+   189300,
+   233200,
+   283800
   ],
   "shipping, tax, forgotten things": [
-   37700,
-   64700,
-   102900
+   37000,
+   63700,
+   101300
   ],
   "paid professionals": [
    67300,
@@ -96,9 +96,9 @@
    70000
   ],
   "all bills": [
-   342100,
-   457500,
-   604000
+   338100,
+   452600,
+   598100
   ],
   "builders' own hours, if they were paid": [
    104400,
@@ -108,46 +108,46 @@
  },
  "share": {
   "owners": {
-   "parts and materials": 182400,
+   "parts and materials": 178500,
    "chassis": 31500,
    "tools and jigs": 14400,
    "tests and reviews": 39200,
    "licensed trades": 72800,
    "hall rent": 52400,
-   "shipping and tax": 26100,
-   "reserve": 38900,
+   "shipping and tax": 25700,
+   "reserve": 38300,
    "builders": 0
   },
   "paid": {
-   "parts and materials": 182700,
+   "parts and materials": 178900,
    "chassis": 31500,
    "tools and jigs": 14400,
    "tests and reviews": 39500,
    "licensed trades": 73200,
    "hall rent": 52200,
-   "shipping and tax": 26000,
-   "reserve": 39300,
-   "builders": 172200
+   "shipping and tax": 25600,
+   "reserve": 38700,
+   "builders": 172100
   },
   "owners_total": [
-   342100,
-   457500,
-   604000
+   338100,
+   452600,
+   598100
   ],
   "paid_total": [
-   455800,
-   630700,
-   861400
+   451800,
+   625800,
+   855600
   ],
   "no_hall": [
-   301800,
-   405100,
-   537300
+   297800,
+   400300,
+   531200
   ],
   "guesses": [
    [
     "Things forgotten so far",
-    45200
+    44600
    ],
    [
     "Paid: electrician",
@@ -163,7 +163,7 @@
    ],
    [
     "Shipping and tax",
-    24100
+    23700
    ]
   ]
  },
@@ -222,12 +222,12 @@
    "ASSUMED"
   ],
   [
-   "14 solar panels",
+   "6 solar panels",
    "house",
    [
-    4500,
-    6200,
-    9500
+    1900,
+    2700,
+    4100
    ],
    "ASSUMED"
   ],
@@ -402,7 +402,7 @@
    "ASSUMED"
   ],
   [
-   "Extinguishers, more alarms, anchors, straps, panel store",
+   "Extinguishers, more alarms, anchors, straps",
    "house",
    [
     1200,
