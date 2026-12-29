@@ -83,7 +83,7 @@ One flight a door. x and y in house axes, z from the floor. Weights as counted o
 
 **Out of the drawing:** both old flights with arms, sleeves, holders, beams, landing rails; the stand; stop bars; the two rings at x 4,575; the crates; the glass door's short bar and stop for 150 degrees.
 
-**Still to be placed by the drawing itself:** the front pedestals and spring posts beside the bath wall, where only 5 are free next to the beam; two canisters with their rings in the rear corner ([loading plan](../gate-4/loading-plan.md)); the rear road hooks beside the lying beam at y 1,420.
+**Still to be placed by the drawing itself:** the front pedestals and spring posts beside the bath wall, where only 5 are free next to the beam; the rear road hooks beside the lying beam at y 1,420.
 
 ## Wooden mock-up
 

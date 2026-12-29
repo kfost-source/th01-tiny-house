@@ -114,7 +114,7 @@ battery_pack:                     # DEC-055, sim/floor-pack/dec-055.yaml at afbe
   bay_rear_x:       {value: 3732, unit: mm, owner: electrical, label: CALCULATED, basis: "rear of the rear cross tube"}
   fire_floor_top_z: {value: 689.5, unit: mm, owner: electrical, label: CALCULATED, basis: "41 thick, 10 of air to the floor of the house"}
   guard_low_z:      {value: 280.5, unit: mm, owner: electrical, label: CALCULATED, basis: "lowest point under the battery, guard versions 4 and 5; 280 is the limit of step R4, packers at fitting hold it; the axle tubes hang 50 lower"}
-  middle_x:         {value: 3090, unit: mm, owner: electrical, label: CALCULATED, basis: "centre of mass of the whole 528 kg; guard version 5 makes it 533, place kept"}
+  middle_x:         {value: 3090, unit: mm, owner: electrical, label: CALCULATED, basis: "centre of mass of the whole 528 kg; guard version 5 makes it 533, place kept. OPEN: the towing plan's parts give 3233, 14 kg on the hitch (reports/gate-2/sway-88.md)"}
   guard_slots:      {value: 0.030, unit: m2, owner: electrical, label: CALCULATED, basis: "PROVISIONAL; slots in the guard's sheet, version 5, 132 of 14 x 16.5 every 50 mm; was 0.068. Way out for battery gas: the fire study still has to judge it, reports/gate-3/battery-guard.md"}
 
 materials:

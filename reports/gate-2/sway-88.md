@@ -56,8 +56,8 @@ At 5 mph a bend pulls no harder than the street corner in the same row.
 ### Next tasks, for whoever picks this up
 
 1. **House further off centre.** The bad cases stand 73 mm off, 17 more than the list. Run `tip` and `wind` with 90 mm (`BAD` and `MANY` in `plan5_check.py`); 40 kg carried across the house is enough for that. Until then nothing in the wind table may be raised.
-2. **Drinking water on the road: in the house or in the truck?** Interior's list puts two canisters, 21.6 kg, in the rear corner; the shared numbers (revision 34) count that water in the truck. In the house it adds its weight and takes only 16 kg off the hitch instead of 20.
-3. **Weights still to enter:** steps 7.5 kg, garden pipe 3.35, heat covers about 11. They change the hitch by a few kg; the limit of 5,670 kg is what they press on. Then run `make_plan5.py` and `plan5_check.py hitch` again.
+2. **Drinking water on the road: in the house or in the truck?** Interior's list puts two canisters, 21.6 kg, in the rear corner; the shared numbers (revision 34) count that water in the truck. In the house it adds its weight and takes only 16 kg off the hitch instead of 20. **Settled with revision 35: it rides in the truck (SAF-43), the canisters are off interior's list; 11 kg of belongings moved to the rear stay on it.**
+3. **Weights still to enter:** steps 7.5 kg, garden pipe 3.35, heat covers about 11. They change the hitch by a few kg; the limit of 5,670 kg is what they press on. Revision 35 carries the first two and brings the hitch to 1,166 kg likely, 1,185 at 5,670 (hand sum on the weight list). Then run `make_plan5.py` and `plan5_check.py hitch` again.
 4. **Middle of the battery:** the shared numbers say room x 3,090, the plan's parts 3,233. That is 14 kg on the hitch. Electrical has to say which.
 5. **Rough places:** bed door, deck parts and kitchen are spread over their budget lines. Partly they cancel; the reader's own places give 17 kg less on the hitch. Take them from the drawing.
 6. **A light house may show less than 1,070 kg** with a good share. Then it is turned away for nothing, on the safe side. A rule by share needs the leftover-water runs again.
