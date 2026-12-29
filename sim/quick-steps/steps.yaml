@@ -39,7 +39,9 @@ under:                                               # OTHER FORM for the front,
   deep: [370, 240, 240]
   frame: [[80, 10, 420], [70, 8, 260], [60, 8, 260]] # steel side frame of each tread: height, thickness, length
   link: {b: 40, t: 8, long: 200, spacing: [250, 150, 150], pin: 14}      # four links a tread
-  other_kg: {mounts: 4.4, cross tubes: 5.1, springs catches contacts cable: 3.0, handrail as a gate in the doorway: 7.0, sleeves: 1.6}
+  other_kg: {hooks and heel plates of tread 1: 3.0, cross tubes: 5.1, springs catches contacts cable: 3.0, handrail that lifts off: 5.5, cover against spray: 1.5, sleeves: 1.6}
+  plate: {y: 2283, hook_z: -200, heel_z: -430, x: [1120, 1870], kg: 15, one_edge: 200}      # trailer's side plates, 12 mm aluminium; tread 1 hooks into their upper outer corner and leans on the lower one. one_edge: both people at one edge, their middle this far off the step's
+  strap: {y: 1896, z: -272, x: 1453, angles: [30, 60], d: 50}                               # storm strap from the frame's lower corner piece, degrees from upright
 rear:
   out: x
   wall_face: 4823

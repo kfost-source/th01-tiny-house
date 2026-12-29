@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# One stiff flight for both doors that turns over into the house and lies on the floor for the road (DEC-094). mm, kg, N, Nm. Loads, materials, beam, joint and cross tubes as in steps.yaml. DESIGN STAGE, sections and weights ASSUMED.
+# Along: out of the house, 0 at the wall's outer face; z from the floor. Front: y = 2283 + along; rear: x = 4823 + along.
+pivot: [-207, 125]             # on two pedestals inside, at the sides of the doorway
+first: 7
+go: 230
+deep: 240
+tread_t: 30
+fix_out: 8                     # what stands outside a side beam: countersunk bolts and the outer doubler; the steel plate lies on the beam's inner face
+front: {wide: 548, joint: [-374, -244], start: 414, tops: [-211, -422, -633], x: [1243, 1851], free: [1215, 1902], arm_z: -300,
+  plate: {outline: [[-240, 95], [-240, 155], [-172, 155], [-90, 5], [114, 5], [114, -120], [300, -250], [240, -340], [114, -270], [70, -320], [-21, -320], [-21, -285], [19, -215], [19, -55], [-150, -55], [-150, 0], [-200, 95]]}}
+rear: {wide: 436, joint: [-140, -10], start: 180, tops: [-196, -412, -629], y: [893, 1386], free: [865, 1414], arm_z: -290, bar: {along: [112, 184], z: [-310, -210]}, first_tread_t: 8,
+  plate: {outline: [[-240, 95], [-240, 155], [-172, 155], [-90, 5], [60, 5], [300, -90], [400, -340], [300, -330], [280, -310], [189, -310], [189, -280], [193, -202], [19, -202], [19, -55], [-150, -55], [-150, 0], [-200, 95]]}}      # free: between push bar's side, clear door width, aisle and walls. The first rear tread is a thin plate, as it lies over the guard bar; the plates lead over the bar and lean on its rear face in use only
+plate: {t: 8, strip: 60, down: 95}
+rest_z: 8                      # what the lying flight keeps from the floor, on its mat
+spring: {anchor: [[-420, 60], [160, 1000]], crank: [40, 110], hand_n: 89, seat_nm: 20, lie_nm: 10}
+lever: 500                     # hand lever that plugs into the pivot at the sill, for turning from outside

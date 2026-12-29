@@ -38,6 +38,6 @@ TURNING rear: 15.9 kg, most 89 Nm, bare hand at the lowest edge 109 N, in use 67
   front gas springs: two of 2110 N, anchors y 1890, z 540, crank 60 at 170 degrees, 569 to 655 between pins; hand 74 N at most from -20 degrees to a hot day, 20 Nm at least press it on its seats; pushed from inside: 18 N to start, falls by itself after 18 degrees with 11 Nm left at least, friction of 5 taken off
   rear coil springs: hand 80.99, least 9.90, start -1.05
   one front spring empty, the other at -20 degrees: hand 155 N
-UNDER THE FLOOR, front, first sums: edge 3070.00, frame_1 1.93, link_1_kn 9.33, pin_1_mpa 60.62, frame_2 2.25, link_2_kn 8.37, pin_2_mpa 54.40, frame_3 4.95, link_3_kn 3.79, pin_3_mpa 24.61, weight 44.67
+UNDER THE FLOOR, front, first sums: edge 3070.00, frame_1 1.93, link_1_kn 9.33, pin_1_mpa 60.62, frame_2 2.25, link_2_kn 8.37, pin_2_mpa 54.40, frame_3 4.95, link_3_kn 3.79, pin_3_mpa 24.61, weight 43.27; at the side plates: edge 3070.00, share_usual 0.72, hook_usual_kn 9.85, down_usual_kn 2.88, share_one_edge 0.77, hook_one_edge_kn 10.49, down_one_edge_kn 3.07, strap_room 59.10
 ROAD front: one_catch 0.20, pivots_down 2.41, pivots_up 1.21
 ROAD rear: one_catch 0.12, pivots_down 0.94, pivots_up 0.47

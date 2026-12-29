@@ -4,11 +4,11 @@
 
 ## The two steps that stay on the house, on paper (2026-12-29)
 
-- **[Page](gate-2/quick-steps.md), files `sim/quick-steps/`, branch `gate2/plan-5-places`.** Answers interior's brief of DEC-094. Both flights hang on the house, their lowest part 147 above the ground.
-- **Weight: 5.3 kg more than what they replace,** with the trailer's lighter arms; middle case about 5,652 of 5,670 kg.
-- **A front step that folds up into the doorway shuts that door while it is up.** Recommended next: a form that folds away under the floor, first sums done. It needs the trailer's front arms as side plates at x 1,120 and 1,870. Until then a step left up by mistake makes the ways out worse than today.
-- **Next:** trailer on those plates and on 18.3 kN at two hooks over the guard bar; then the new form drawn, summed and read. Today's flights count until load tests and trials have passed.
-- One separate reader refused the first drawing, accepted the second after mends and the third as a stage. The rear's new place and the form under the floor are read by the author only.
+- **[Page](gate-2/quick-steps.md), files `sim/quick-steps/`, branch `gate2/plan-5-places`.** Answers interior's brief of DEC-094. **Chosen: one stiff flight a door that turns over into the house and lies on the floor for the road.** A step that is up leaves its door free; one person tips it out from inside. Lowest part 162 above the ground.
+- **Dropped:** a flight that stands in the doorway (shuts the door), treads on links under the floor (reader: clash with the frame, ice). Their sums stay in the folder.
+- **Weight: 20 kg more than what they replace,** with the trailer's lighter arms; middle case about 5,667 of 5,670 kg.
+- **Today's rear steps stay out of use:** the outdoor units moved to y 1,500, so landing rail and stand of DEC-092 clash there. The stand falls away with the new flights.
+- **Next:** shell on pivots (6.3 to 7.0 kN a side, 125 above the floor), trailer on arms at x 1,243 and 1,851, doors on a second stop and slots in the sill; then handrail, catches, drawing, wooden mock-up. No step counts as a way out before its trial.
 
 ## Making the house quick to move, a proposal (2026-12-29)
 

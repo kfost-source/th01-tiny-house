@@ -31,7 +31,7 @@ def test_enough_everywhere():
 
 
 def test_form_under_the_floor_first_sums():
-    u = S.under(); assert min(u[f"frame_{i}"] for i in (1, 2, 3)) >= 1.5 and f"about {u['weight']:.0f}**" in TEXT
+    u = S.under(); assert min(u[f"frame_{i}"] for i in (1, 2, 3)) >= 1.5 and S.under_mount()["strap_room"] > 50
 
 
 def test_nothing_reaches_the_ground():
@@ -57,5 +57,26 @@ def test_springs_leave_the_step_down():
 
 
 def test_page_and_results_are_current():
-    F, H, R = (sum(w.values()) for w in S.weights()); assert f"| {F:.1f}; {H:.1f} |" in TEXT and f"| {R:.1f} | |" in TEXT and f"**{F + H + R:.1f}**" in TEXT
-    assert (S.HERE / "results.txt").read_text(encoding="utf-8") == S.report()
+    E = turnover(); F, R = (sum(E.weights(d).values()) for d in ("front", "rear")); assert f"| {F:.1f}; 11.2 |" in TEXT and f"| {R:.1f} | |" in TEXT and f"**{F + R + 11.2:.1f}**" in TEXT
+    assert (S.HERE / "results.txt").read_text(encoding="utf-8") == S.report() and (S.HERE / "turnover.txt").read_text(encoding="utf-8") == E.report()
+
+
+def turnover():
+    sp = importlib.util.spec_from_file_location("turnover", ROOT / "sim/quick-steps/turnover.py"); E = importlib.util.module_from_spec(sp); sp.loader.exec_module(E); return E
+
+
+def test_flight_that_turns_over():
+    """By hand, front: 4,000 x (657 + 207) / 425 = 8.13 kN on both arms. Lies on the floor, passes everything, holds, stays down and lying, and one hand turns it."""
+    E = turnover(); assert E.forces("front")["seat_all"] == pytest.approx(8.13, abs=.01)
+    for d in ("front", "rear"):
+        f, s, (a, room) = E.forces(d), E.springs(d), E.lying(d); assert min(E.passing(d).values()) > -.5 and E.passing(d)["floor"] > 15 and room[2] >= 8 and room[3] < 400 and f["lowest"] > 150
+        assert min(f["beam"], f["bearing"], f["tread_tube"]) >= 2.5 and min(f["plate_over_sill"], f["plate_down"]) >= 1.5 and s and s[5] <= 89 and s[6] >= 20 and s[7] >= 20
+    assert E.passing("rear")["guard_bar"] >= 5
+
+
+def test_treads_that_fold_away_swing_and_stay_above_the_lowest_parts():
+    sp = importlib.util.spec_from_file_location("under", ROOT / "sim/quick-steps/under.py"); U = importlib.util.module_from_spec(sp); sp.loader.exec_module(U)
+    for side, ls in (("front", U.FRONT), ("rear", U.REAR)):
+        d = [U.level(l) for l in ls]; assert all(x["pin_folded"] > U.LOW[side] for x in d) and all(x["lean"] < 0 for x in d[1:]) and 0 < d[0]["catch"] < 1
+        for l, x in zip(ls, d): dx = (l[2][0] - l[4][0]) - (l[1][0] - l[3][0]); dz = (l[2][1] - l[4][1]) - (l[1][1] - l[3][1]); assert math.hypot(x["lean"] - dx, l[5] + dz) == pytest.approx(x["link"])      # the same length folded and in use
+    assert (U.HERE / "under.txt").read_text(encoding="utf-8") == U.report()

@@ -162,6 +162,18 @@ def under(N=4000):
     kg = sum(2 * h * t * long * st for h, t, long in u["frame"]) + 12 * (L["b"] * L["t"] * L["long"] * st + .15) + sum(u["deep"]) * F["wide"] * 1e-6 * P["grating_kg_m2"] + sum(u["other_kg"].values()); return dict(edge=edge, **out, weight=kg)
 
 
+def under_mount(N=4000):
+    """Form D: what the worse side plate gets at its outer edge; the links of tread 1 if both catches are lost; and the room between the storm strap and the treads in use, at its flattest and steepest."""
+    u = P["under"]; q = u["plate"]; edge = u["inner"][-1] + u["deep"][-1] - 50; out = {}
+    for n, off in (("usual", P["load"]["off_middle"]), ("one_edge", q["one_edge"])): s = .5 + off / (q["x"][1] - q["x"][0]); out |= {f"share_{n}": s, f"hook_{n}_kn": N * s * (edge - q["y"]) / (q["hook_z"] - q["heel_z"]) / 1e3, f"down_{n}_kn": N * s / 1e3}
+    room = []
+    for a in u["strap"]["angles"]:
+        t = math.radians(a)
+        for y, top, d in zip(u["inner"], u["tops"], u["deep"]):
+            for yy, z in ((y, top - 110), (y + d, top - 110)): room.append((z - (u["strap"]["z"] - (yy - u["strap"]["y"]) / math.tan(t))) * math.sin(t) - u["strap"]["d"] / 2)
+    return dict(edge=edge, **out, strap_room=min(room))
+
+
 def report():
     L = []; add = L.append; nums = lambda d: ", ".join(f"{k} {v:.2f}" for k, v in d.items())
     for n, q in (("FRONT", F), ("REAR", R)):
@@ -174,7 +186,7 @@ def report():
     for n, q in (("front", F), ("rear", R)): t, arm = gravity(q); add(f"TURNING {n}: {moving(q):.1f} kg, most {max(abs(m) for _, m in t):.0f} Nm, bare hand at the lowest edge {max(abs(m) for _, m in t) / arm:.0f} N, in use {t[0][1]:.0f}, folded {t[-1][1]:.0f} Nm")
     s = front_springs(); add("  front gas springs: " + (f"two of {s[0]:.0f} N, anchors y {s[1][0]}, z {s[1][1]}, crank {s[2]} at {s[3]} degrees, {s[4][0]:.0f} to {s[4][1]:.0f} between pins; hand {s[5]:.0f} N at most from -20 degrees to a hot day, {s[6]:.0f} Nm at least press it on its seats; pushed from inside: {s[8] / (math.dist((F['first'] + 3 * F['go'] + F['deep'], F['tops'][-1]), F['pivot']) / 1e3):.0f} N to start, falls by itself after {F['spring']['drop_from']} degrees with {s[7]:.0f} Nm left at least, friction of 5 taken off" if s else "NONE FOUND")); add("  rear coil springs: " + nums(rear_drop()))
     if s: add(f"  one front spring empty, the other at -20 degrees: hand {one_spring_dead():.0f} N")
-    add("UNDER THE FLOOR, front, first sums: " + nums(under()))
+    add("UNDER THE FLOOR, front, first sums: " + nums(under()) + "; at the side plates: " + nums(under_mount()))
     for n, d in road().items(): add(f"ROAD {n}: {nums(d)}")
     return "\n".join(L) + "\n"
 
