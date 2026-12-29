@@ -56,7 +56,7 @@ House straps, meter and red switch as on page 23. The front stop bar is already 
 1. Moves 1 to 6 as at the rear, without a sill. The front steps are the last to come off, so nobody is inside.
 2. Wind it down low and roll the stand to the truck. **On soft ground the wheels need boards.**
 3. Wind up until the blocks clear the tailgate, about 0.95 m (ASSUMED); feet under the bumper; inner blocks onto the tailgate. Then move 8: the outer blocks stand on the tailgate before the last rollers let go.
-4. **In the truck before it:** spare wheel, box B, all strap gear, box D, ground panel anchors, the four foot panels. **Everything else after it:** boxes E, F and G, prop, cord, the pull test's bag and pads, pads, chocks, jack, stool, table. With them in, only 637 are free for a flight of 685.
+4. **In the truck before it:** spare wheel, box B, all strap gear, box D, the four foot panels. **Everything else after it:** boxes E, F and G, prop, cord, the pull test's bag and pads, pads, chocks, jack, stool, table. With them in, only 637 are free for a flight of 685.
 5. **Over the hitch ball:** the two bed ladders lie side by side from the tailgate up to the spare wheel, 235 high; the flight slides on them, 160 over the bed at the ball (ball lower than 150: ASSUMED). On the deck of wheel, box B and strap gear, all 232 to 235 high, it is turned across. `front_steps.py` checks lane and turn against what is in by then: nothing in the way.
 6. Arms, 12 kg each, behind it. Tie down.
 
@@ -167,7 +167,7 @@ The handbook's own thread puts it in. Read against both pages as they stand on m
 | Arms | The front landing rail on them, its beam on edge beside box E |
 | Box E | One plate holder of the rear door flat on it, beside the tripod's pads |
 | Box G, blanket bag | One flat stool on box D. The other plate holder on edge beside the blanket bag. The stand's winch and wheels in a bag, curb side |
-| Wheel box, driver's side | Panel anchors, and behind them the four foot panels |
+| Wheel box, driver's side | The four foot panels; the room in front of them is empty |
 | Cab's rack | Window ladders, tripod's tubes, folding step, front handrail's posts and tube, rear landing rail, frame of the stand. **Nothing more: 164 of 165 lb (74.2 of 75 kg).** No stool, no beam, no front landing rail |
 | Heights | Over 16 inches (41 cm): steps and arms 17¼ (44), ground boards and plate holder 17¾ (45), stool 18¼ (46), foot panels 18½ (47), landing rail 19 (48), tripod's pads 19½ (49). **Nothing else** |
 | Aisle row in the house's table | Same 67 lb (30.5 kg), with the pull test as the condition. The crates themselves always ride, even empty |

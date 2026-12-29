@@ -168,7 +168,7 @@
   "bed air intake": {
    "m": 4.65,
    "level_m": 4.61,
-   "over_its_top_m": 0.55,
+   "over_its_top_m": 0.57,
    "ok": true
   },
   "hood air flap": {
