@@ -190,7 +190,8 @@
 - **Fixings:** plates for the garden's tank (CAD waits for garden's 3D check), the bar of the rinse bag, rail B with the rack, both with a block of stronger foam over the garden window. Cupboard FP-14 with 40 kg: bolts to x 1,335 and 1,535. Load rings FP-59 to x 2,440 and 3,884, y 1,090 and 1,420; two more for the crates at x 4,575. The steps' stop bars hold there (2.40 of 4.05 kN, straps tightened to 0.7 kN at most). Air exchanger's cuts: sun x 50 to 190, z 1,980 to 2,250; far x 90 to 310, z 2,215 to 2,395.
 - **Steps and crates in the aisle hold on paper** as interior ties them down (page, section 4d): 2.7 of 4.05 kN on the hardest ring, 1.8 with all loads together at 60%. **SAF-08 stays UNMET there until a pull test.**
 - **Garden rack's rear bolts and the dosing machine's mount hold in wall and floor** (DEC-089, page section 4c): wall plates cut to 340 high, rear floor plate 6 mm. At most 0.9 of our limit, SIMULATED; pull test planned.
-- **Weight: 5.2 kg in,** line by line in [the page](gate-3/shell-open-points.md); the garden floor's 26.9 kg are booked already.
+- **Glass door's stay:** its eye holds with two through-bolts and a plate 240 x 160 x 6 in the wall (0.92 of our limit, eye at y 420). **A third strap over crates and steps** keeps both down when one is lost; without it the floor would be over our limit where they land (page, section 4e).
+- **Weight: 6.1 kg in,** line by line in [the page](gate-3/shell-open-points.md); the garden floor's 26.9 kg are booked already.
 - **Next:** CAD, fixing list, shared numbers. Pull test PT-56 with the foam block. SAF-08 stays unmet. Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
