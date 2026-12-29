@@ -5,11 +5,13 @@
 ## Solar on the roof only, shared numbers revision 33 (2026-12-29)
 
 - **The owner decided: solar panels on the roof only, and a house that moves without a set-up routine ([DEC-093](../decisions/DEC-093.md)).** The eight ground panels, their straps, anchors, two controllers and leads leave the design. New rule SYS-019: no part may need a set-up or pack-away step for a move, unless that step protects people.
-- **Weight: 5,618 kg in the middle, 52 under 5,670; the likely weights add up to 5,535, 135 under.** 9 of 10 draws lie between 5,361 and 5,880; 63% under the limit, 36% through the departure check. The margins of 10 and 7% stay unmet. CALCULATED from mostly ASSUMED weights ([line by line](gate-1/gooseneck-weight.md)).
-- **Hitch 1,144 kg at the likely weight, 74 over the least of 1,070;** 100 mm further to the rear for everything and it only just reaches that. Truck 1,973 kg, 68 to spare at a sticker of 4,500 lb.
+- **Weight: 5,628 kg in the middle, 42 under 5,670; the likely weights add up to 5,544, 126 under.** 9 of 10 draws lie between 5,371 and 5,890; 60% under the limit, 33% through the departure check. The margins of 10 and 7% stay unmet. CALCULATED from mostly ASSUMED weights ([line by line](gate-1/gooseneck-weight.md)).
+- **Hitch 1,146 kg at the likely weight, 76 over the least of 1,070;** 100 mm further to the rear for everything and it only just reaches that. Truck 1,973 kg, 68 to spare at a sticker of 4,500 lb.
 - **Failure table 147 rows, 80 can alone hurt somebody or stop something needed;** the ground panels' leads (FM-P16) are out, hazards HZ-24, 50 and 71 fall away. **Cost about $453,000, 5,000 less** (ASSUMED prices).
 - **Joined too:** wiring on a 30 A post (DEC-091), third straps in the aisle and the plate counted once (DEC-092), fixing of the glass door's stay (DEC-083), the comparison of ways to food without a hookup.
-- **Water treatment vessels have places again:** three holders in the rear corner (plumbing, `water/plumbing/bay_holder.py`), shell's yes to their plates is asked. Fixing points now 87 things, 249 points, 75 kg; 7 without a place, 11 ask too much.
+- **Axle hangers with knees against sideways shake (DEC-074), 17 kg, are in the count.** They hold three road lives on paper, 0.92 of the limit; with the code's extra factor the rear one stands at 1.30. SAF-06 stays unmet, building step R2 stays stopped until shaker test PT-58.
+- **Separate reader, 16 findings:** the arithmetic of the weight holds; the take-out list keeps the empty crates aboard, 8 kg of panel storage is out, SYS-001 stays "fails", the older cooling hours counted ground panels (Phoenix heat wave: 15 of 100 starts hold three days instead of 96), page 17 has the leak tape's plug, 90% counts only at 22:00. Mends read by their authors only.
+- **Water treatment vessels have places again:** three holders in the rear corner (plumbing, `water/plumbing/bay_holder.py`), shell agrees to their plates, its own reader is due. Fixing points now 87 things, 249 points, 75 kg; 7 without a place, 11 ask too much.
 - **Next:** power system files, house model, owners' pages and set-up times without the ground panels; the review of the moving day; control program's round 8; axle hangers.
 - **Next free numbers:** DEC-094 (085 and 087 are free again; 081 controls is given out), HZ-77, SAF-52, SYS-020, P-79, FM-P36, FM-C40, FM-W54, FM-K28, PT-77.
 - Still to be copied to Kurt's computer.
@@ -244,6 +246,15 @@
 - **Glass door's stay:** its eye holds with two through-bolts and a plate 240 x 160 x 6 in the wall (0.92 of our limit, eye at y 420). **A third strap over crates and steps** keeps both down when one is lost; without it the floor would be over our limit where they land (page, section 4e).
 - **Weight: 6.1 kg in,** line by line in [the page](gate-3/shell-open-points.md); the garden floor's 26.9 kg are booked already.
 - **Next:** CAD, fixing list, shared numbers. Pull test PT-56 with the foam block. SAF-08 stays unmet. Still to be copied to Kurt's computer.
+
+## Axle hangers get knee braces against sideways shake (2026-12-28)
+
+- **What a reader found:** the long-life sums had left out the shake from side to side. With it welded plates of 10 mm alone stand at 1.4 of their life limit in front and 2.6 at the rear.
+- **Cure, free to draw but for one notch in the battery's fire floor:** two short knees per axle, all hanger plates 10 mm, both axle tubes with 9.5 mm walls, rail's web plates at the axles 16 mm. Hardest place 0.92 as welded, 0.73 with ground edges; beside the rear bolts 0.86; rail's web 0.81, 0.90 with the floor's glue gone; riser's foot 0.86 to 0.92. SIMULATED and CALCULATED from ASSUMED sections, at 0.20 g up and down and 0.04 sideways, three road lives in the limit.
+- **Unproven:** both shakes until a logger rides along; the place beside the rear bolts goes over 1 (1.11) if they press only over their washers and the sideways shake is a quarter higher; the Eurocode's extra 1.35 on top of the three lives is missed at the rear (1.30); the rest of the frame under sideways shake. SAF-06 stays unmet, **R2 keeps its STOP** until drawing, shaker test and an axle maker's word.
+- **Weight: 17 kg more.** Likely sum 5,656 of 5,670 kg, 14 under; middle 5,743, 73 over; hitch 1,173 kg at the likely sum. CALCULATED on a private copy; the shared numbers still have to take it over: chassis 1,567 / 1,691 / 1,831 in `sim/weight/chosen/items.yaml`, 17 more in `params/th01.yaml`.
+- **Floor holes:** 67/1,690, 4,330/500 and 4,330/180 are free from the frame's side. The rear leg now has a fixed space, `legs` in `chassis/frame-v1.yaml`.
+- **Files:** [page](gate-2/axle-hangers.md), `sim/gooseneck/axle_hanger.*`, `hanger_bolts.*`, `rail_local.py`, `chassis/frame-v1.yaml`, DEC-074. **Next:** the crash run of the rear guard's crush tube.
 
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
 

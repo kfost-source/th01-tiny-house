@@ -82,7 +82,7 @@ Each needs one answer or one edit, no new study.
 
 | Owes | To | What | Point |
 | --- | --- | --- | --- |
-| Trailer | Shell, Guides | **Axle hangers redesigned** (life 1.02 of the limit, 1.37 with the code's extra; build step R2 is stopped) and one joint run of frame and shell | N-07 |
+| Trailer | Shell, Guides | **Axle hangers' workshop drawing** (redesigned with knees, 0.92 of the life limit; step R2 waits for shaker test PT-58) and one joint run of frame and shell | N-07 |
 | Shell | Trailer | Bolts with all glue gone: strength, life and the mark that shows movement; the storm set for the empty house | N-06, N-08 |
 | Shell | Electrical, Guides | Roof panels: pull tests. Roof anchor: 22 kN calculated, a platform in the plan | N-12, N-13 |
 | Shell | Garden, Layout | Pull test of the plates under the garden's glass front, 3.5 kN on a bolt | M-61 |

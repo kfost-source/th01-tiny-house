@@ -63,11 +63,18 @@ def test_guard_and_clamps_show_what_holds_and_what_fails():
 
 def test_axle_hanger_file_frame_and_result_agree():
     H = yaml.safe_load((R / "sim/gooseneck/axle_hanger.yaml").read_text(encoding="utf-8")); t = (R / "sim/gooseneck/axle_hanger.txt").read_text(encoding="utf-8"); h, p, u = D["axles"]["hangers"], H["plate"], H["tube"]
-    assert h["z"] == [p["outline"][-1][1], p["outline"][0][1]] and all(b - a == 2 * p["outline"][0][0] for a, b in h["x"]) and u["z"] == D["axles"]["tubes"]["z"] and u["wall"] == pytest.approx(3 / 8 * 25.4, abs=.01)
+    assert h["z"] == [p["outline"][-1][1], p["outline"][0][1]] and all(b - a == 2 * p["outline"][0][0] for a, b in h["x"]) and u["z"] == D["axles"]["tubes"]["z"] and D["axles"]["tubes"]["wall"] == u["wall"] == pytest.approx({"front": 3 / 8 * 25.4, "rear": 3 / 8 * 25.4}, abs=.01) and all(h["plate"][k] == f"450 x {v}" and D["hanger_bolts"]["plate"][k] == [450, v] for k, v in p["t"].items())
     for n, mid in zip(("front", "rear"), D["axles"]["tubes"]["x_middle"]): assert p["bolts"][n] == [x - mid for x in D["hanger_bolts"][n]["hanger"]]
     assert p["bolt_z"] == D["hanger_bolts"]["z"] and p["outline"][-1][1] < u["z"][0] - 30 and all(x > u["half"] + 60 for x, _ in p["outline"])      # the plate closes round the tube with room for the weld
-    life = [float(x) for x in re.findall(r"use (\d\.\d\d)", t.split("LIFE,")[1].split("STRENGTH")[0])]; assert len(life) == 19 and max(life) < 1.05 and "UNDER 1.5" not in t; ground = [float(x) for x in re.findall(r"(\d\.\d\d) ground smooth", t)]; assert len(ground) == 3 and max(ground) < .85
-    kg = [next(q["kg"][1] for q in D["parts"] if q["part"].startswith(n)) for n in ("axle hangers", "two 7000 lb axles")]; assert f"of weld {kg[0]:.1f}, thicker wall of both axle tubes {kg[1] - 291:.1f}" in t
+    life = t.split("\nLIFE,")[1].split("\nKNEE, bar")[0]; rows = {k: [float(x) for x in re.findall(r" (\d\.\d\d) and \d\.\d\d \(", life.split(f"  {k}: ")[1].split("\n")[0])] for k in ("front", "rear", "front, WITHOUT ITS KNEES, for comparison", "check with 148306 tetrahedra, rear")}
+    assert all(len(v) == 8 for v in rows.values()) and max(rows["front"] + rows["rear"] + rows["check with 148306 tetrahedra, rear"]) < 1 < max(rows["front, WITHOUT ITS KNEES, for comparison"]) and "UNDER 1.5" not in t
+    assert all(float(x) < 1 for x in re.findall(r"use (\d\.\d\d)", t.split("\nKNEE, bar")[1].split("STRENGTH")[0]))
+    import axle_hanger as A
+    k, q = H["knee"], D["axles"]["knees"]["bar"]; assert q["size"] == "{} x {}".format(*k["bar"])
+    for n, (e, m) in enumerate(zip(("front", "rear"), D["axles"]["tubes"]["x_middle"])):
+        a, b = A.ends_of_knee(e); f = k["foot"]["x"][e]; assert [m, *k["low"]] == [q["low_bolt"]["x"][n], q["low_bolt"]["y"], q["low_bolt"]["z"]] and q["high_bolt"]["x"][n] == pytest.approx(m + b[0], abs=.1) and [q["high_bolt"]["y"], q["high_bolt"]["z"]] == k["high"]
+        assert sum(f[0] + 20 <= c <= f[1] - 20 for c in p["bolts"][e]) == 2 and abs(b[2] + (A.Y0 - 4 - b[1]) * (b - a)[2] / (b - a)[1] - sum(p["bolt_z"]) / 2) < 2      # each bracket under two columns, the bar aims between the bolt rows
+    kg = [next(q["kg"][1] for q in D["parts"] if q["part"].startswith(n)) for n in ("axle hangers", "two 7000 lb axles")]; a, b, c = (float(re.search(n + r" (\d+\.\d)", t)[1]) for n in ("of weld", "thicker wall of both axle tubes", "four knees")); assert kg == pytest.approx([a + c, 291 + b], abs=.11)
 
 
 def test_a_clamp_with_a_strong_pull_bends_the_tube_past_yield():
