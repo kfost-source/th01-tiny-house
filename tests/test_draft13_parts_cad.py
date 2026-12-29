@@ -171,6 +171,10 @@ def test_rear_end_as_the_legal_page_asks():
     assert math.degrees(math.atan2(low - top, out - face)) > 30
 
 
-def test_low_box_lid_covers_its_hatch_and_opens_into_the_free():
-    E = importlib.import_module("models.electric_places"); m = group("electric_places"); lid = by(m, "DST-4405")[0].bounding_box(); (x0, x1), (z0, z1) = E.LOW["hatch"]["x"], E.LOW["hatch"]["z"]
-    assert lid.min.X < x0 and lid.max.X > x1 and lid.min.Z < z0 and lid.max.Z > z1 and lid.min.X > E.LOW["ice"][1] and lid.max.X < E.LOW["window"][0]
+def test_low_box_lid_lies_flush_and_swings_up_free():
+    """Shut it ends at the wall; on its way up by 70 degrees it meets nothing of the box; open it reaches at least 200 past the wall and clears ice and bath window."""
+    from build123d import Axis
+    E = importlib.import_module("models.electric_places"); m = group("electric_places"); s = by(m, "DST-4405")[0]; b = s.bounding_box(); body = by(m, "DST-4401")[0]; pin = by(m, "DST-4406")[0].bounding_box(); wall = E.LOW["box"][2]; assert b.min.Y >= wall - .01
+    ax = Axis((0, (pin.min.Y + pin.max.Y) / 2, (pin.min.Z + pin.max.Z) / 2), (1, 0, 0)); turn = 90 - E.LOW["lid"]["props"]
+    for d in range(0, turn + 1, 5): assert shared(s.rotate(ax, -d), body) < 1, d
+    o = s.rotate(ax, -turn).bounding_box(); assert wall - o.min.Y > 200 and o.min.X > E.LOW["ice"][1] and o.max.X < E.LOW["window"][0] and o.max.Z < E.LOW["box"][5] + 30

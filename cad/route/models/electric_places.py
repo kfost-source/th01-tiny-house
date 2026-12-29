@@ -17,14 +17,19 @@ def small(g, a):
 
 def low_box(g):
     """The low power box with a pocket behind its hatch; the lid hangs from its upper edge, rim outward."""
-    q, b = D["low_box"], LOW["box"]; (x0, x1), (z0, z1) = LOW["hatch"]["x"], LOW["hatch"]["z"]; back = b[2] + q["pocket"]; l = q["lid"]; o, t, rim = l["over"], l["t"], LOW["lid"]["rim"]; y = b[2] - .05
+    q, b = D["low_box"], LOW["box"]; (x0, x1), (z0, z1) = LOW["hatch"]["x"], LOW["hatch"]["z"]; back = b[2] + q["pocket"]; l = q["lid"]; o, t, rim = l["gap"], l["t"], LOW["lid"]["rim"]; y = b[2] + rim + t
     g.add("DST-4401", "Low power box with a pocket behind its hatch, outline", one(cube(b) - cube([x0, x1, b[2] - 1, back, z0, z1])), [A0], "FIN-QO-LINER", kg=q["kg"], label="ASSUMED", level="L1")
     for i, (n, (u0, u1, out, w0, w1)) in enumerate(q["devices"].items()): g.add(f"DST-440{i + 2}", f"{n[0].upper()}{n[1:]} behind the low box's hatch, outline", cube([u0, u1, back - out, back - .05, w0, w1]), [A0], "FIN-QO-BLACK", kg=.05, label="ASSUMED", level="L1")
-    a, c, d, e = x0 - o, x1 + o, z0 - o, z1 + o; dr = LOW["lid"]["drains"]; sheet = cube([a, c, y - t, y, d, e])
-    for r in ([a, a + t, y - t - rim, y - t + .1, d + dr, e - 12], [c - t, c, y - t - rim, y - t + .1, d + dr, e - 12], [a + dr, c - dr, y - t - rim, y - t + .1, d, d + t]): sheet = sheet + cube(r)
-    g.add("DST-4405", "Lid of the low box's hatch, hinged at the top, opens into a sloping roof with a rim, drawn shut", one(sheet), [A0], "FIN-GFRP-GREY", kg=LOW["extra_kg"], label="ASSUMED"); h = l["hinge"]
+    h = l["hinge"]; a, c, d, e = x0 + o, x1 - o, z0 + o, z1 - h - .1; g.add("DST-4405", "Lid of the low box's hatch, hinged at the top, opens into a sloping roof with a rim, drawn shut", lid(a, c, d, e, y), [A0], "FIN-GFRP-GREY", kg=LOW["extra_kg"], label="ASSUMED")
     g.add("DST-4406", "Hinge along the lid's upper edge, outline", rod(h / 2, c - a - 20, (a + 10, y - h / 2, e + h / 2 + .05), "x"), [A0], "FIN-QO-STEEL", "stainless"); k = l["catch"]
     g.add("DST-4407", "Quarter-turn catch of the lid", box(*k), [(x, y - t - .05 - k[1], d + 14) for x in (a + l["inset"], c - l["inset"] - k[0])], "FIN-QO-BLACK", kg=.02, label="ASSUMED")
+
+
+def lid(a, c, d, e, y):
+    """Sheet with a rim outward along the lower edge and both sides; y: its inner face."""
+    l, t, rim, dr = D["low_box"]["lid"], D["low_box"]["lid"]["t"], LOW["lid"]["rim"], LOW["lid"]["drains"]; sheet = cube([a, c, y - t, y, d, e]); up = e - l["rim_from"]
+    for r in ([a, a + t, y - t - rim, y - t + .1, d + dr, up], [c - t, c, y - t - rim, y - t + .1, d + dr, up], [a + dr, c - dr, y - t - rim, y - t + .1, d, d + t]): sheet = sheet + cube(r)
+    return one(sheet)
 
 
 def buttons(g, a):

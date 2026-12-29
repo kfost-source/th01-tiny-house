@@ -18,7 +18,7 @@ tank_mats:           # between tank and foam (30) of both dirty tanks: two mats,
 low_box:             # box, hatch and lid's rim: electronics/power/low_box.yaml (4fc5989e). Chosen here: how deep the pocket behind the hatch is, its devices as outlines, hinge and catches
   kg: 14             # the box with all in it, as the plan has it; the lid comes on top
   pocket: 100
-  lid: {t: 3, over: 12, hinge: 5, catch: [24, 6, 24], inset: 40}      # laps 12 over the hatch's edge all round; the rim stands 25 proud of the wall while the lid is shut, since it has to be on top when the lid is a roof
+  lid: {t: 3, gap: 2, rim_from: 34, hinge: 5, catch: [24, 6, 24], inset: 40}      # sits inside the opening, the rim's edge flush with the wall: the house may grow by 18 in width only. The side rims begin 34 below the hinge line, so that they clear the opening's upper edge as the lid swings up. Open it reaches 222 past the wall
   lip: 12            # rubber lip along the lower edge, where the cable leaves
   devices: {shore plug: [225, 295, 60, -330, -260], earth-fault switch: [325, 385, 45, -350, -250], display of the guard: [410, 465, 25, -330, -270]}      # x from, x to, how far out of the pocket's back, z from, z to
 fan_buttons:         # doorway fan's ON and OFF beside the main switch, on the bath wall
