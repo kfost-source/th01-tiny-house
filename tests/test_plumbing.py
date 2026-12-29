@@ -239,3 +239,9 @@ def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"
 def test_the_tanks_drain_pipe_clears_the_ties():
     import leak_path as X; d = X.TANK_DRAIN; z = lambda x: 55 - d["fall"] * (d["start"] - x)      # mm, bottom of the pipe over the floor
     assert z(2590 - 30) > 25 + 5 and z(2590 - 30) < 40 and all(q["id"] != "D6" for q in D["used"])      # solid ties 25 high; one 40 high would be hit at x 2,590; the dosing machine has no pipe to the tank (DEC-057)
+def test_water_treatment_has_its_own_fixings():
+    import bay_holder as X; r = X.main(); H = X.H
+    assert all(q["pull_kn"] < .8 * q["allowed_kn"] for q in r["plates"].values()) and all(a < b for a, b in r["bending_n_mm2"].values()) and max(r["bands"]["one_strap_n_mm2"], r["bands"]["one_band_n_mm2"]) < 50
+    assert all(g["kg"] >= sum(g["parts"].values()) for g in H["groups"].values()) and sum(g["kg"] for g in H["groups"].values()) == 24.5
+    assert min(v[0] for v in r["room"]["piece_to_nearest_neighbour"].values()) >= 1 and min(r["room"]["plates"].values()) >= 50 and r["room"]["machine_ends_before_the_first_plate_mm"] == 118 and r["room"]["bolt_to_plate_edge_mm"] >= 20 and r["room"]["plates_end_before_the_corner_angle_mm"] == 6
+    m = 12.5 * 9.81 * 4 * 1.5 * .113 / .14 / 1000; assert .5 * m < r["pull_on_the_hardest_bolt_kn"]["pressure tank"] < m + .37      # by hand: 0.59 kN pair on two upper bolts, all of it on one if the other is open, with half the weight

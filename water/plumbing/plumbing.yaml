@@ -399,7 +399,7 @@ places:                      # for CAD, 2026-12-27: middle of each part, mm; hei
     DV-106: [4560, 170, 40]
     DV-104: [4600, 150, 40]
     DV-102: [4540, 90, 40]
-    AC-101: {port: [4547, 113, 530], body: [4444, 4650, 10, 216, 560, 895], strap_z: [650, 800], strap_to: "two inserts in the sun wall, x 4,440 and 4,654, at each height"}
+    AC-101: {port: [4547, 113, 530], body: [4444, 4650, 10, 216, 560, 895], strap_z: [664, 804], strap_to: "the upper sheet of water_bay_holder"}
     F-101: {port: [4590, 150, 420], body: [4531, 4649, 95, 213, 120, 455]}
     VB-104: [4590, 45, 450]
     XV-102: {port: [4590, 45, 450], body: [4555, 4625, 15, 85, 420, 510]}
@@ -464,3 +464,48 @@ loop_shower:                 # left out of the first version (coordinator, 2026-
   parts_kg: {"screen and pump": 2.5, "fine filter": 2.0, "two UV lamps": 0.6, "loop heater": 2.5, "dump valve, sensors, pipes": 2.0}
   now_kg: {"empty conduit": 0.0}       # 0.15 until 2026-12-27, taken out for the weight; the loop then needs its cable led in the open
   drinking_l_day: 71         # 200 L last 2.8 days, water study
+water_bay_holder:            # 2026-12-29: what holds the water treatment in the rear corner, on paper. Read by bay_holder.py (loads, bending, neighbours) and ceiling_fit.py (3D check). Boxes: x, x, y, y, z, z. Aluminium 6082, all edges broken, a rubber strip wherever steel or pipe would touch it
+  groups:                    # kg with water and holder, rounded up; at: its middle. bolts: M6 into closed bushes behind the inner skin, every one of a with every one of z
+    pressure tank: {wall: sun, a: [4440, 4610], z: [640, 780], kg: 12.5, at: [4547, 113, 720], parts: {AC-101 with its T-piece: 2.7, water when full: 8.0, sheet with two ribs: 1.0, bands and straps with rubber: 0.4}}
+    "pump, lamp, house valve, switches": {wall: sun, a: [4440, 4610], z: [230, 490], kg: 7.5, at: [4500, 100, 340], parts: {"P-101 with strainer and water": 2.4, "XV-102 with its end switch": 0.83, "UV-101 with its driver": 0.3, "AC-103 full": 0.36, "PS-102, PS-104": 0.3, "FS-102, FT-101": 0.3, "pipes with water": 0.6, sheet with arm: 1.0}}
+    "filter with PS-101": {wall: rear, a: [120, 190], z: [480, 530], kg: 4.5, at: [4590, 154, 320], parts: {F-101: 2.0, water in it: 1.2, PS-101: 0.15, angle: 0.4, pipe: 0.3}}
+  wall_plates:               # aluminium between inner skin and foam, glued in when the panel is made: they have to be ordered with the panels. Four strips on the sun wall, one on the rear wall
+    upper top: {wall: sun, a: [4410, 4630], z: [740, 820], t: 3}
+    upper low: {wall: sun, a: [4410, 4630], z: [600, 680], t: 3}
+    lower top: {wall: sun, a: [4410, 4630], z: [450, 530], t: 3}
+    lower low: {wall: sun, a: [4410, 4630], z: [190, 270], t: 3}
+    filter: {wall: rear, a: [80, 230], z: [440, 570], t: 4}
+  limit_kn: 1.2              # one M6 in shell's plate of 80 x 80 x 4, taken as equal for these (ASSUMED until shell says yes)
+  pieces:
+    sheet of the pressure tank: [4425, 4630, 0.1, 5, 527, 820]
+    rib and foot of the pressure tank 1: [4499.5, 4504.5, 5, 125, 527, 557]      # L-shaped plate on edge, welded to the sheet: the foot below, its upright (next line) goes up behind the tank and is the cradle. Shaped rubber saddle on the foot, up to the round bottom; the tank SITS on it before any band is pulled
+    rib and foot of the pressure tank 2: [4589.5, 4594.5, 5, 125, 527, 557]
+    upright of rib 1: [4499.5, 4504.5, 5, 18.5, 557, 820]      # tank's skin at y 20.3 here, 1.8 of rubber between
+    upright of rib 2: [4589.5, 4594.5, 5, 18.5, 557, 820]
+    sheet of lamp, valve and pump: [4420, 4630, 0.1, 4, 205, 515]
+    pump's arm: [4428, 4433, 4, 117, 370, 440]      # upright on its edge, past the garden's down pipe on its front side
+    pump's back plate: [4428, 4508, 113, 117, 262, 440]      # the pump sits on its own rubber feet
+    tongue over the two cold switches: [4467, 4502, 0.1, 126, 197, 200]      # both hang from it on one thin band
+    tongue's root: [4467, 4502, 0.1, 4, 200, 205]
+    filter's angle, wall side: [4671, 4675.9, 100, 210, 457.5, 550]
+    filter's angle, finger 1: [4560, 4671, 100, 134, 457.5, 462.5]      # PS-101 stands between the fingers
+    filter's angle, finger 2: [4560, 4671, 174, 210, 457.5, 462.5]
+  band: {wide: 16, thick: 0.5, at_z: [664, 804], why: "stainless, holds the tank back into the two ribs; carries no weight. Ends on lugs of the sheet at x 4,469 and 4,622, 16 clear of the bolt heads; clasp at the front corner x 4,474, y 186. Rubber at the front only: beside the garden's down pipe (x 4,442) the bare band leaves 1.5 mm"}
+  over_the_top: {count: 2, wide: 16, thick: 0.5, x: [4502, 4592], why: "against the upward jump: from the tip of each foot up the front, over the shoulder beside the gas valve and down to the sheet's upper edge. One alone holds it. Top at z 896 under the garden's tubes at 907; its ledge at 897 reaches out to y 14 only"}
+  neighbours:                # x, x, y, y, z, z of what others own: dosing machine by gate3/machine-hold 5a21689c, garden tank by gate3/garden-tank-stand 883a126a, plates by gate3/shell-open-points be29d809
+    dosing machine: [3206, 4203, 50, 660, 175, 1255]
+    machine's rear foot: [4117, 4217, 650, 730, 0, 8]
+    machine's leak tray: [3250, 4130, 257, 650, 146, 171]
+    garden's down pipe, upright 1: [4420, 4442, 90, 112, 548, 845]
+    garden's down pipe, slant 1: [4420, 4481, 90, 112, 525, 559]
+    garden's dry flap: [4448, 4492, 79, 123, 450, 530]
+    garden's down pipe, slant 2: [4459, 4526, 90, 112, 389, 457]
+    garden's down pipe, upright 2: [4504, 4526, 90, 112, 210, 400]
+    garden's down pipe, foot: [4504, 4567, 90, 133, 77, 210]
+    garden tank's ledge: [4419, 4635, 1, 14, 897, 922]
+  neighbour_plates:          # behind the inner skin: wall, along from, to, z from, to
+    dosing machine's rear shoe: [sun, 4042, 4292, 190, 530]
+    garden tank's ledge: [sun, 4410, 4630, 870, 945]
+    garden tank's front rail: [rear, 181, 281, 862, 962]
+    glass door's stay: [rear, 300, 540, 0, 160]
+  neighbour_bolts: {garden tank's ledge: [0.28, 1.2], garden tank's front rail: [0.42, 1.2]}      # kN on the hardest bolt, allowed
