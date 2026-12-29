@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1230 640" font-family="Helvetica, Arial, sans-serif">
 <rect width="1230" height="640" fill="#fff"/>
 <text x="60" y="30" font-size="18" text-anchor="start" fill="#222" font-weight="bold">Three floor plates under garden and dosing machine, from above (mm, to scale)</text>
-<text x="60" y="50" font-size="13" text-anchor="start" fill="#222" font-weight="normal">CALCULATED places for floor plan 5, not for ordering. Aluminium, plates 1 and 2 of 6 mm, plate 3 of 4. Number at each pull: kN upward, factor 1.5. Red ring: over our limit</text>
+<text x="60" y="50" font-size="13" text-anchor="start" fill="#222" font-weight="normal">CALCULATED places for floor plan 5, not for ordering. Aluminium, all three of 6 mm. Number at each pull: kN upward, factor 1.5. Red ring: over our limit</text>
 <rect x="493.2" y="82.6" width="463.6" height="319.2" fill="#fdf1e3" stroke="none" />
 <text x="499" y="396" font-size="12" text-anchor="start" fill="#8a4b00" font-weight="normal">Battery below, x 2,540 to 3,760: no bolt through the floor, only blind ones</text>
 <rect x="376.5" y="82.6" width="729.6" height="50.2" fill="#d9d9d9" stroke="none" />
@@ -61,12 +61,12 @@
 <circle cx="755.8" cy="306.8" r="4.5" fill="#b3261e"/>
 <circle cx="778.6" cy="291.6" r="4.5" fill="#b3261e"/>
 <circle cx="778.6" cy="306.8" r="4.5" fill="#b3261e"/>
-<text x="787" y="303" font-size="12" text-anchor="start" fill="#222" font-weight="normal">2.5</text>
+<text x="787" y="303" font-size="12" text-anchor="start" fill="#222" font-weight="normal">3.4</text>
 <circle cx="1100.1" cy="291.6" r="4.5" fill="#b3261e"/>
 <circle cx="1100.1" cy="306.8" r="4.5" fill="#b3261e"/>
 <circle cx="1122.9" cy="291.6" r="4.5" fill="#b3261e"/>
 <circle cx="1122.9" cy="306.8" r="4.5" fill="#b3261e"/>
-<text x="1131" y="303" font-size="12" text-anchor="start" fill="#222" font-weight="normal">2.5</text>
+<text x="1131" y="303" font-size="12" text-anchor="start" fill="#222" font-weight="normal">3.4</text>
 <circle cx="737.9" cy="171.9" r="4.5" fill="#555"/>
 <circle cx="737.9" cy="208.0" r="4.5" fill="#555"/>
 <text x="746" y="194" font-size="12" text-anchor="start" fill="#222" font-weight="normal">0.3</text>

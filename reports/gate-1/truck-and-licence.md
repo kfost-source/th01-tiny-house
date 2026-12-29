@@ -10,7 +10,7 @@ The house is rated 12,500 lb. The driver's home state is not assumed; states are
 2. **Every double-wheel pickup found, 2025 and newer, is rated 14,000 lb.** With the house that is 26,500 lb. Texas, Pennsylvania, North Carolina and Nevada then want a Class A licence, and New York wants more than its ordinary one. Three states exempt recreational vehicles in private use, but a house lived in all year may not count as one.
 3. **Driving lighter does not help.** The higher of rating and real weight counts.
 4. **The door sticker is the tightest point: at least 4,500 lb** (newest load, 2026-12-25). [Which trucks still pass](#newest-load-which-trucks-still-pass). On paper only Ford's F-350 with its largest tyres does. See [Payload](#payload-the-tight-point).
-5. **The rear axle:** its rating minus its weighed empty load, full tank, at least **4,100 lb.** The gas Ford and the gas Chevrolet reach that on paper, but the Chevrolet misses the sticker by 28 lb. Avoid Ford's 17 in and 18 in all-season tyres. See [Rear axle and tyres](#rear-axle-and-tyres). **Both limits hold only if the hitch is kept to 1,225 kg.**
+5. **The rear axle:** its rating minus its weighed empty load, full tank, at least **4,160 lb.** The gas Ford and the gas Chevrolet reach that on paper, but the Chevrolet misses the sticker by 28 lb. Avoid Ford's 17 in and 18 in all-season tyres. See [Rear axle and tyres](#rear-axle-and-tyres). **Both limits hold only if the hitch is kept to 1,225 kg.**
 6. **Only one plain truck passes on paper: a basic Ford F-350 with the 7.3 l gas engine** and all-terrain or 20 in tyres, with 296 lb left for options at the sticker. **The rear axle may be the tighter one:** 250 lb left, or only about 55 if the published empty weight leaves out the fuel. So weigh it before buying. The diesel Ford counts only after weighing. All others found are out. See [Two exact setups](#two-exact-setups-that-pass-on-paper-only-when-lightly-equipped).
 
 Two states ask for more whichever truck is used, because they look at the trailer's rating alone: **California** wants a restricted Class A from residents above 10,000 lb, and **Nevada** wants a J endorsement with an extra written and driving test.
@@ -40,6 +40,20 @@ Footnote: Ram's [2026 chassis cab](https://www.stellantisfleet.com/content/dam/f
 
 ## Newest load: which trucks still pass
 
+**IN FORCE since 2026-12-29: rear axle rating less the weighed empty rear axle, full tank and all options on, at least 4,160 lb (4,100 before). The door sticker stays at 4,500 lb or more.** The stand for the entry steps, the ground boards and other parts ride in the truck now (DEC-092). Counted in full on the rear axle the load is 4,070 lb with 94 kg of belongings, 4,126 with the booked 120; by each thing's place it is 3,828 (CALCULATED, `sim/loading/front_steps.py`). **That is for two people of 75 kg. Heavier people: ask 0.85 lb more for each kilogram;** two of 100 kg with 120 kg of belongings need 4,169 lb.
+
+| Ford F-350 2025, 7.3 l gas, larger tyres | Left on the rear axle, lb | Against 4,160 |
+| --- | --- | --- |
+| Rating 7,230 less 2,880 empty, fuel counted in the empty weight, as US rules define it | 4,350 | **190 to spare, passes on paper** |
+| The same, if the published weight leaves the fuel out | 4,155 | **5 short, fails** |
+
+- **So the scale decides, before buying.** The empty weight comes from a car listing site; options over the axle use up the 190.
+- **A truck that shows less than 4,160 stays out.** The packing page allows 94 kg of belongings, which leaves about 90 lb unused.
+- **Sticker:** the whole load is 1,978 kg, 4,361 lb, with two people of 75 kg and 120 kg of belongings: 63 kg to spare at 4,500 lb. **With two people of 100 kg 13 are left.** The gas Ford's 4,796 before options leaves more.
+- The gas Chevrolet has 172 to spare here and misses the sticker; the diesel Ford has about 20 by a guessed weight, so it counts as failing until weighed; both Rams fail.
+
+**Older, with 4,100 lb; its rear-axle column reads against the old limit:**
+
 **2026-12-25, replaces every older limit on this page.** The owner's guides thread now counts 488 kg of things in the truck, because the test gear for the ground anchors, the battery driver and side plates ride there (`reports/gate-4/loading-plan.md`, branch `gate4/driver-cards`). With two people 150 kg, hitch kit 60 and at most 1,225 on the hitch that is 1,923 kg, **4,240 lb; 4,350 with two people of 100 kg.** The rear axle needs up to 4,007 lb. **So ask for 4,500 lb at the sticker and 4,100 lb at the rear axle.** CALCULATED, mostly from ASSUMED weights.
 
 | Basic truck, single wheels, crew cab, 8 ft bed, 4x4 | Door sticker before options, lb | Over 4,500 | Rear axle: rating less empty, lb | Over 4,100 | Result on paper |
@@ -53,12 +67,12 @@ Footnote: Ram's [2026 chassis cab](https://www.stellantisfleet.com/content/dam/f
 | Ram diesel | 4,310 | -190 | 4,007 | -93 | Out |
 
 - **Every option lowers the sticker.** 296 lb is about what a rich trim eats. A real label and a scale decide.
-- **May ease soon, not in force:** it is provisionally agreed that no house anchors ride in the truck; each place gets its own set that stays in the ground. That takes off 52 kg (115 lb). With the same reserves the limits would be about 4,400 and 4,000 lb (CALCULATED: 4,350 - 115 = 4,235; 4,007 - 115 = 3,892). Then the gas Chevrolet passes on the dealer's figures with 72 lb left, the diesel Ford has 172, and the gas Ram 40; the last two only after weighing. The guides thread sets the limit once this is final. Until then 4,500 and 4,100 stand.
+- **May ease soon, not in force:** it is provisionally agreed that no house anchors ride in the truck; each place gets its own set that stays in the ground. That takes off 52 kg (115 lb). With the same reserves the limits would be about 4,400 and 4,000 lb (CALCULATED: 4,350 - 115 = 4,235; 4,007 - 115 = 3,892). Then the gas Chevrolet passes on the dealer's figures with 72 lb left, the diesel Ford has 172, and the gas Ram 40; the last two only after weighing. The guides thread sets the limit once this is final. 4,500 stands; 4,100 became 4,160 on 2026-12-29.
 - **The battery in the floor will move the hitch load.** Then these figures must be made again.
 
 ## Payload, the tight point
 
-> **Limits in this section and the next are older: 4,300 and 4,000 lb. In force are 4,500 and 4,100,** [above](#newest-load-which-trucks-still-pass). The measured and published truck figures still hold.
+> **Limits in this section and the next are older: 4,300 and 4,000 lb. In force are 4,500 and 4,160,** [above](#newest-load-which-trucks-still-pass). The measured and published truck figures still hold.
 
 > **2026-12-25, latest: the final loading plan.** 429 kg of things, 150 kg of people (75 each), 60 kg of hitch hardware and at most 1,225 kg on the hitch make 1,864 kg, about **4,110 lb** instead of 3,933. With two people of 100 kg it is 4,220 lb. **So the least sticker is 4,300 lb instead of 4,200.** On the rear axle the load adds 3,679 lb with each thing in its place, 3,877 if all of it counted there. **So the axle needs 4,000 lb instead of 3,900:** rating minus the weighed empty rear axle, full tank, all options on. Left on bare trucks: gas Ford 671 lb, diesel Ford 501 (empty axle guessed), gas Chevrolet 653, gas Ram 415, diesel Ram 328. If the published empty weights leave out the fuel, a full tank takes about 195 lb (gas) or 226 (diesel) more. **The diesel Ram drops out,** and the gas Ram and the diesel Ford count only after weighing: with that fuel they have about 3,900 and 3,950, under the 4,000. **The hitch limit is still open. 4,300 and 4,000 hold only at 1,225 kg or less:** at 1,276 kg the load is 4,222 lb, and 4,332 with two people of 100 kg, over the 4,300. The tables below keep the older load unless a row says otherwise. CALCULATED and reviewed by the owner's guides thread (the newest `loading-plan.md` on the branch `gate4/moving-day`; the one merged so far is older and lighter).
 
@@ -128,7 +142,7 @@ The 358 kg is what is left of the 3,933 lb above after the hitch load and the pe
 | 18 in, LT275/70R18, index 125 (same page) | 7,276 | Holds; the axle rating is lower |
 | 20 in, LT275/65R20, index 126 (same page) | 7,496 | Holds; the axle rating is lower |
 
-- **What to ask for when buying:** rear axle rating **minus the weighed empty rear axle** of at least **4,100 lb** (older text said 4,000). The bare need is up to 4,007. On paper: Ford with 20 in tyres 4,350 gas and about 4,180 diesel, Chevrolet gas 4,332, Ram 4,094 gas and 4,007 diesel.
+- **What to ask for when buying:** rear axle rating **minus the weighed empty rear axle** of at least **4,160 lb** (older text said 4,000 and 4,100). The bare need was up to 4,007 with the older load. On paper: Ford with 20 in tyres 4,350 gas and about 4,180 diesel, Chevrolet gas 4,332, Ram 4,094 gas and 4,007 diesel.
 - **How to weigh:** full fuel, all options fitted, nobody aboard. If the hitch is already fitted, do not count it twice. Then check the front axle rating, the truck's whole rating, the wheel rims' rating and the cold tyre pressure on the label. None of these was checked here for the loaded truck.
 - **Loose items go ahead of the rear axle.** Weight behind it loads the axle by more than itself.
 - **Weak sources:** the Ford and Chevrolet axle weights come from car listing sites. Ram's sheet is preliminary and its layout came through scrambled. An older Ram safety sheet seemed to show 2,339 lb on the rear, about 570 less, so the heavier figure is used. The label and a scale decide.
@@ -147,9 +161,9 @@ Both: single rear wheels, crew cab, 8 ft bed, four-wheel drive. Loads as in the 
 | Truck rating (13,500 at most) | 11,900 | 11,440 |
 | Door sticker before options (4,500 at least) | 4,796 | 4,440 |
 | Left for options down to 4,500 | 296 | **-60** |
-| Left for options over the rear axle, down to 4,100 | 250, or about 55 with the fuel on top | **-6, worse if the fuel is not in the empty weight** |
+| Left for options over the rear axle, down to 4,160 | 190, or **5 short** with the fuel on top | **-66, worse if the fuel is not in the empty weight** |
 | Whole truck, empty plus 4,240 (4,350 with people of 100 kg) | 11,344 (11,454) of 11,900 | 11,244 (11,354) of 11,440 |
-| Rear axle rating minus empty (4,100 at least) | 7,230 - 2,880 = 4,350 | 7,000 - 2,906 = 4,094 |
+| Rear axle rating minus empty (4,160 at least) | 7,230 - 2,880 = 4,350 | 7,000 - 2,906 = 4,094 |
 | Front axle: empty, plus 55% of the people and 1% of the hitch load (214 lb), older load | 4,333 of 5,200 | 4,311 of 5,500 |
 | Tyre pair at the rear against the axle load | 7,496 or 7,276 against 6,887 | 7,276 against 6,913 |
 | Trailer allowed (12,500 needed) | Gooseneck 21,500; about 17,500 with 3.73 | 16,800; 14,560 with 3.73. The sheet does not say for which hitch |

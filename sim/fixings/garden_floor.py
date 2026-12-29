@@ -15,7 +15,7 @@ DRAIN = (4173, 4211, 527, 565)          # garden tray's drain through plate 3, a
 HALF = 1.13                             # one ring of the narrow tank
 TANK = {(2270, 355): 2.0, (2270, 665): 1.4, (2590, 355): 1.6, (2590, 665): 1.1, (2890, 355): 2.9, (2890, 665): 2.0}
 G = [(2.9, [(1700, 775)]), (2.9, [(1900, 775)]), (HALF, [(2020, 235), (2062, 235)]), (HALF, [(2020, 775), (2062, 775)]), *[(k, [(x, y), (x, y + 60)]) for (x, y), k in TANK.items()],
-     (1.12, [(2114, 780), (2254, 780)]), (1.12, [(2850, 780), (2990, 780)]), (.71, [(2600, 825)]), (.30, [(3188, 355), (3188, 450)]), *[(2.51, [(x, y) for x in X for y in (670, 710)]) for X in ((3231, 3291), (4137, 4197))]]
+     (1.12, [(2114, 780), (2254, 780)]), (1.12, [(2850, 780), (2990, 780)]), (.71, [(2600, 825)]), (.30, [(3188, 355), (3188, 450)]), *[(3.4, [(x, y) for x in X for y in (670, 710)]) for X in ((3231, 3291), (4137, 4197))]]
 FRONT = [((1532, 825), 2.9), ((1630, 825), -1.3), ((3120, 825), -1.3), ((3218, 825), 2.9)]          # glass front's posts: one bolt pulled, the other pressed (garden-front.md)
 ALL = [(b, kn / len(B)) for kn, B in G for b in B] + FRONT; REAR = [q for q in ALL if q[0][0] > 3700]; FORE = [q for q in ALL if q[0][0] < 3700]
 A, B = dict(box=(1100, 3700, 0, 1400), plates=PLATES[:3]), dict(box=(3700, 4660, 0, 1400), plates=PLATES[3:], hole=DRAIN)          # the two parts of the floor stand 640 mm apart

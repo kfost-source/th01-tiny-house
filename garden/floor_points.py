@@ -5,9 +5,9 @@ mm; x from the front wall, y from the sun wall. Loads kN upward with the factor 
 from math import hypot
 from pathlib import Path
 OUT = Path(__file__).resolve().parents[1] / "reports/gate-3/floor-under-garden.svg"
-THICK = {"1": 6, "2": 6, "3": 4}                                               # mm, aluminium 6061; foam strip of 80 kg/m3 over the rail, x 1,430 to 3,400, y 252 to 420 (reports/gate-2/shell-rear-units.md, sections 2, 4 and 6)
+THICK = {"1": 6, "2": 6, "3": 6}                                               # mm, aluminium 6061; foam strip of 80 kg/m3 over the rail, x 1,430 to 3,400, y 252 to 420 (reports/gate-2/shell-rear-units.md, sections 2, 4 and 6); plate 3 back to 6: sim/fixings/garden_wall.py
 ONE, PAIR, SINGLE, EDGE, APART = 7.3, 6.3, 5.3, 100, 250                       # kN for a pull with all its near neighbours, for two nearer than 250 mm, for two on a separate plate of 160 x 160; mm to the plate's edge and to the next pull's nearest bolt. 6.3: shell's limit for post and ring, 100 mm apart, SIMULATED. 7.3: with every pull at once shell's run uses 0.89 of what we allow, and the hardest group here is 6.55 kN: 6.55 / 0.89
-WITH = 25.4                                                                    # kg, shell's count: plates, bushes with collars, filling, foam strip less the plain foam it replaces
+WITH = 25.9                                                                    # kg, shell's count: plates, bushes with collars, filling, foam strip less the plain foam it replaces
 STRIP = 1.13                                                                   # kN on one ring of the narrow garden tank: 51 kg, 3 g, factor 1.5, half at each side, the other strap lost
 TANK = {(2270, 355): 2.0, (2270, 665): 1.4, (2590, 355): 1.6, (2590, 665): 1.1, (2890, 355): 2.9, (2890, 665): 2.0}   # kN at each place of the drinking tank, one strap of a pair lost, plumbing df3da6da
 PLATES = {"1": [(1430, 2233, 135, 925), (2233, 2400, 252, 925)], "2": [(2480, 3391, 252, 925)], "3": [(4032, 4302, 505, 865)]}   # each as rectangles side by side; 3 is a little more than shell's 250 x 350, 8.1 kN in its middle
@@ -17,7 +17,7 @@ G = [  # who, kN of the whole group, its bolts. Bolts of one group count as one 
     *[("drinking tank", k, [(x, y), (x, y + 60)]) for (x, y), k in TANK.items()],
     ("garden tray foot", 1.12, [(2114, 780), (2254, 780)]), ("garden tray foot", 1.12, [(2850, 780), (2990, 780)]),
     ("glass front, front post", 2.6, [(1532, 825), (1630, 825)]), ("glass front, middle foot", .71, [(2600, 825)]), ("glass front, rear post", 2.6, [(3120, 825), (3218, 825)]),
-    *[("dosing machine, foot", 2.51, [(x, y) for x in X for y in (670, 710)]) for X in ((3231, 3291), (4137, 4197))], ("side wall 1", .30, [(3184, 355), (3184, 450)])]
+    *[("dosing machine, foot", 3.4, [(x, y) for x in X for y in (670, 710)]) for X in ((3231, 3291), (4137, 4197))], ("side wall 1", .30, [(3184, 355), (3184, 450)])]
 HOLES = [(2440, 660, 30), (2440, 480, 24), (4192, 546, 21), (4352, 590, 21)]      # drinking tank's pipes in the gap; garden tray's drain, through plate 3; funnel for the can: x, y, radius
 PACK = (2540, 3760)                                                             # between these x no bolt goes through the floor
 CAN = (3640, 4165, 310, 640)                                                    # the can for rejected water; it slides out to larger y
@@ -57,7 +57,7 @@ def draw():
     S, W, H = .38, 1230, 640; X, Y = lambda x: (x - 1400) * S + 60, lambda y: (y - 100) * S + 75; T = lambda x, y, s, z=13, a="start", c="#222", w="normal": f'<text x="{x:.0f}" y="{y:.0f}" font-size="{z}" text-anchor="{a}" fill="{c}" font-weight="{w}">{s}</text>'
     box = lambda a, b, c, d, f, st="none", e="": f'<rect x="{X(a):.1f}" y="{Y(c):.1f}" width="{(b - a) * S:.1f}" height="{(d - c) * S:.1f}" fill="{f}" stroke="{st}" {e}/>'
     C = {"drinking tank": "#1f5fa8", "long garden tanks, ring": "#c2189b", "narrow garden tank, rings": "#7a4fb0", "garden tray foot": "#2e7d32", "glass front, front post": "#8a5a00", "glass front, middle foot": "#8a5a00", "glass front, rear post": "#8a5a00", "dosing machine, foot": "#b3261e", "side wall 1": "#555"}
-    L = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="Helvetica, Arial, sans-serif">', f'<rect width="{W}" height="{H}" fill="#fff"/>', T(60, 30, "Three floor plates under garden and dosing machine, from above (mm, to scale)", 18, w="bold"), T(60, 50, f"CALCULATED places for floor plan 5, not for ordering. Aluminium, plates 1 and 2 of 6 mm, plate 3 of 4. Number at each pull: kN upward, factor 1.5. Red ring: over our limit"),
+    L = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="Helvetica, Arial, sans-serif">', f'<rect width="{W}" height="{H}" fill="#fff"/>', T(60, 30, "Three floor plates under garden and dosing machine, from above (mm, to scale)", 18, w="bold"), T(60, 50, f"CALCULATED places for floor plan 5, not for ordering. Aluminium, all three of 6 mm. Number at each pull: kN upward, factor 1.5. Red ring: over our limit"),
          box(PACK[0], PACK[1], 120, 960, "#fdf1e3"), T(X(PACK[0]) + 6, Y(960) - 6, "Battery below, x 2,540 to 3,760: no bolt through the floor, only blind ones", 12, c="#8a4b00"), box(COVER[0], COVER[1], 120, COVER[2], "#d9d9d9"), T(X(2300), Y(195), "Wheel cover", 12)]
     L.append(box(*CAN, "#e8f0fb", "#1f5fa8", 'stroke-dasharray="5 4"') + T(X(CAN[0]) + 8, Y(430), "Can, slides out", 12, c="#1f5fa8"))
     for n, R in PLATES.items():

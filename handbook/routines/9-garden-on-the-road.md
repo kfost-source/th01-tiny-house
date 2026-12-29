@@ -19,7 +19,7 @@
 - [ ] **Then wash sink, tap, drain rim, counter and hose with soap, rinse, keep wet with 3% peroxide for 10 minutes, rinse with bottled water.** No food near the sink before that. With peroxide, vinegar and every other cleaner are forbidden.* <!-- food -->
 - [ ] **Keep the water in the plant beds.** <!-- food -->
 - [ ] Three loops to "out of use", lids on, plugs in the overflow pipes. Look for drips. <!-- food, controls -->
-- [ ] Dosing machine and [its can](17-rejected-food-can.md) emptied, the machine's two legs and diagonal on: eight bolts, 15 minutes.* **No acid travels.** <!-- dosing, SAF-15 -->
+- [ ] Dosing machine and [its can](17-rejected-food-can.md) emptied, the machine's holder looked at: both legs, sheet, paint marks. It stays on, always.* **No acid travels.** <!-- dosing, SAF-15 -->
 - [ ] Garden pumps on. Their lamps in the cab lit? <!-- food, controls -->
 
 **On the way, one day at most**
@@ -35,7 +35,13 @@
 **The next morning**
 
 - [ ] **No acid aboard yet, so no feeding and no "new water":** [Plant food](14-plant-food.md).† <!-- SAF-15, M-55 -->
-- [ ] Once acid may come aboard: waste tank nearly empty, 160 L (42 gal) of water at hand. Tell the dosing machine the water is new: [tub, soda first](17-rejected-food-can.md). Feed all three loops, then lamps on. <!-- food, dosing -->
+- [ ] Once acid may come aboard: waste tank nearly empty, 160 L (42 gal) of water at hand. Tell the dosing machine the water is new: [tub, soda first](14-plant-food.md). Feed all three loops, then lamps on. <!-- food, dosing -->
+
+**After the first drive, then once a year: the pipe behind the dosing machine**
+
+- [ ] Take off side wall 1's end piece at the walkway. With a lamp and a mirror on a stick look along the wall behind the machine's front end. **The thick pipe just above the steel shoe wears a plastic sleeve: whole and in its place?*** <!-- dosing -->
+- [ ] **Worn through, slipped or gone, or the mirror leaves you in doubt: garden pumps and garden lamps off, and the house stays parked until the sleeve is new.** By hand water the vines within 12 hours, the leaves within 24; in heat within 6 and 12. That helps for days only. For that the machine is rolled out.* <!-- dosing, food -->
+- [ ] Paint marks on the shoe's screws still in line? Two of them lie behind a comb and show only with the machine out. One has turned: stay parked, call a mechanic.* <!-- dosing, SAF-08 -->
 
 ---
 \* provisional, may still change. † rests on something still to be designed: see M-55 in the [list](../../interfaces/mismatches.md).

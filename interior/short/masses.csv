@@ -54,9 +54,9 @@ interior,seat 1,0.1,1430,1080,1070,360
 interior,seat 2,0.1,1700,1510,1070,360
 climate,preheater,4.5,260,1446,3170,292
 climate,straight duct,1,280,1151,3170,186
-climate,silencer to the bed,1,95,660,3193,180
-climate,silencer for used air,1,465,790,3045,180
-climate,flat duct over the stairs,1,230,1879,3230,220
+climate,silencer to the bed,1,95,665,3193,180
+climate,silencer for used air,1,465,870,3045,180
+climate,flat duct over the stairs,1,200,1879,3192,220
 interior,inside main switch,2,1250,845,2420,80
 interior,grab bar at the bath window,1,1125,165,2055,30
 interior,coat hooks,1,890,1529,2270,540
@@ -116,28 +116,29 @@ automation,alarm box 1,3,1520,2081,3095,300
 interior,top plate at the glass door,3,4084,1190,1328,247
 water_system,"kitchen frost pipe under the floor, out",0.3,4540,2154,605,50
 water_system,"kitchen frost pipe under the floor, forward",0.4,4332,2246,605,365
-interior,"plate holder, sun side",2.5,4150,1001,1365,365
-interior,"plate holder, door side",2.5,4150,1281,1365,365
 raised_part,grip at the top stairs,0.5,-65,1580,2345,70
-climate,"cold duct, taper",0.1,230,1600,3223,220
+climate,"cold duct, taper",0.1,215,1600,3208,250
 climate,"cold duct, bend",0.2,280,936,3207,186
 climate,cold duct to the exchanger,0.5,376,735,3207,378
-climate,"used air to the exchanger, bend",0.2,465,220,3025,180
-climate,used air to the exchanger,0.2,465,220,3025,180
-climate,"used air duct, from the exchanger",0.2,780,198,3025,140
-climate,used air duct to the outlet,1,450,75,3025,800
-climate,"fresh air, from the exchanger",0.2,925,198,3170,140
-climate,fresh air duct to the silencer,1.1,500,75,3170,990
-climate,"fresh air, bend to the silencer",0.1,95,152,3172,180
+climate,used air to the exchanger,0.3,470,370,3055,190
+climate,"used air duct, from the exchanger",0.2,790,208,3030,160
+climate,used air duct to the outlet,1,460,85,3030,820
+climate,"fresh air, from the exchanger",0.2,935,208,3195,160
+climate,fresh air duct to the silencer,1.3,510,85,3195,1010
 interior,folding cans for rinse water,0.8,1444,590,1007,68
 interior,beam of the rear landing's rail,3.5,4245,1455,1420,770
+interior,mat under the crates,0.2,4242,1200,850,594
+interior,handrail posts and tube of the rear steps,9.7,4152,968,1390,1005
+interior,"stool, flat, on the plate",4,4300,1234,1366,711
 interior,closed strip beside the linen cabinet,0.5,1150,250,1070,60
 interior,bar over the garden window,1.9,2950,420,3219,38
-interior,"rinse tub, folded",1.2,1515,590,1157,70
-interior,strap ring 5,0.5,4610,1090,852,60
-interior,strap ring 6,1.6,4610,1420,852,60
+interior,"rinse tub, folded",1.4,1515,590,1157,70
+interior,strap ring 5,0.5,4575,1090,852,60
+interior,strap ring 6,1.6,4575,1420,852,60
 interior,"stop bar of the folded steps, front",2.2,2480,1202,875,20
 interior,"stop bar of the folded steps, rear",3.3,3844,1202,875,20
+interior,"stop bar of the crates, front",2.2,3935,1200,875,20
+interior,"stop bar of the crates, rear",5.5,4617,1200,875,20
 interior,bath curtain,1.6,1195,1254,1880,28
 rear_guard_tape,"front side lamp, sun side",0.1,-2492,-143,2072,95
 rear_guard_tape,"front side lamp, door side",0.1,-2492,2289,2072,95
@@ -145,6 +146,7 @@ rear_guard_tape,"front side reflector, sun side",0.1,-72,-143,1065,95
 rear_guard_tape,"front side reflector, door side",0.1,-72,2289,1065,95
 rear_guard_tape,"rear side lamp and reflector, sun side",0.1,4738,-143,1065,95
 rear_guard_tape,"rear side lamp and reflector, door side",0.1,4738,2289,1065,95
+rear_guard_tape,"stay of the glass door, against the wall",1.6,4829,605,900,28
 solar,ground panels,110,2365,1163,1445,2050
 power_wiring,wiring,63,2038,1073,2745,4676
 climate,ducts,13.7,2038,1073,2745,4676
@@ -178,7 +180,7 @@ automation,"rest of the weight list, automation",7,2038,1073,2745,4676
 safety,"rest of the weight list, safety",9,2038,1073,2745,4676
 interior,"rest of the weight list, interior",18,2038,1073,2745,4676
 power_wiring,capacitors,12,2775,1841,2725,1182
-interior,"insulated steps, more than the packets",20,3162,1202,944,1344
+interior,"insulated steps, more than the packets",5.9,3162,1202,944,1344
 interior,bars at the bed windows,11,-1300,1946,2094,500
 interior,ladder parts that stay in the house,9,1125,685,1795,100
 interior,"smoke door, more than a plain leaf",16,250,2118,2564,500

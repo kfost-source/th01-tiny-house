@@ -44,7 +44,7 @@ Wet clay and roots, mats, plants and water come on top, as before.
 | Floor, under a front foot, pulled up | 1,124 N | 1,117 |
 | Back rail, up or down, six fixings | 670 N | 674 |
 | **Front end frame,** pulled out | 1,046 N | 1,042 |
-| **Rear end frame,** pulled out | 595 N | 1,042 |
+| **Rear end frame,** pulled out | 604 N | 1,042 |
 | High shelf, pulled out / up or down | 411 N / 199 N | 650 / 412 |
 | Low shelves, each wall nut | 853 N | 871 |
 | Back rail, pulled out when braking | 282 N | 284 |
@@ -56,12 +56,12 @@ Wet clay and roots, mats, plants and water come on top, as before.
 | Part | x | z |
 | --- | --- | --- |
 | Front end frame | 1,585 | 1,000 and 1,950, beside the window |
-| **Rear end frame** | **3,145** | **700 and 2,370,** below and above the window's hole. The upper one shares a plate with the garden front's rail B: x 3,109 to 3,229, z 2,330 to 2,430 ([front's head](garden-front-head.md)) |
-| Back rail | 1,640, 1,930, 2,220, 2,510, 2,800, 3,090 | 530 |
+| **Rear end frame** | **3,117,** through the upright | **690 and 2,335,** below and above the window's hole ([garden page](garden-draft12.md), section 6). The upper one shares a plate with the garden front's rail B: x 3,085 to 3,235, z 2,305 to 2,425 |
+| Back rail | **1,640, 1,922, 2,204, 2,486, 2,768, 3,050** (282 apart; the last one 40 forward, so that its plate x 2,990 to 3,110, z 485 to 585 stays under the rack's lower plate) | 530 |
 | High shelf | 3,219 and 4,190 | 1,630 and 1,920 |
 | Vine gutter | 1,700, 2,150, 2,600, 3,050 | 705 |
 
-**The rear plate stays outside the window:** hole to z 2,300, plate from 2,330.
+**The rear plate stays above the window:** hole to z 2,300, plate from 2,305.
 
 **Still to come:** joints, twist, loads in two directions at once, FEM, the pull test of an insert, the damp test of the light strips.
 

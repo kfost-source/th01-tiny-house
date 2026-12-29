@@ -745,7 +745,7 @@
    },
    "Relays and contactors of sheets E1 to E9": {
     "now": 0,
-    "new": 29.134999999999998
+    "new": 29.465
    },
    "Four charge meters with shunts, earth-fault switch": {
     "now": 0,
@@ -785,7 +785,7 @@
    }
   },
   "now": 116,
-  "new": 163.86506015999998
+  "new": 164.19506016
  },
  "saver": {
   "saver": {

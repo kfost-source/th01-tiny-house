@@ -2,6 +2,28 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shared numbers revision 32 (2026-12-29)
+
+- **In:** stand on wheels for the steps, crates' stops, glass door's stay (DEC-092), heat alarm at 28 °C (DEC-090), dosing machine's holder (DEC-089), shell's last plates (DEC-083), food on the renewed household list, climate's ducts, garden, owners' pages. **All of it is on paper, nobody sleeps aboard or tows yet.**
+- **Weight: 5,745 kg in the middle, 75 over 5,670; the likely weights add up to 5,655, 15 under.** 9 of 10 draws lie between 5,482 and 6,012; 32% under the limit, 13% through the departure check. 5.2 kg came in ([line by line](gate-1/gooseneck-weight.md)). **Hitch 1,164 kg at 5,670, 3 less;** about 83 kg of loose load in the last metre at the rear wall, 134 allowed. CALCULATED from mostly ASSUMED weights.
+- **Truck: 34 kg more.** 1,978 kg with two people, 63 to spare at a sticker of 4,500 lb, 13 with two people of 100 kg. **Rear axle: at least 4,160 lb free with a full tank, 4,100 before;** the load asks about 4,126. The gas Ford F-350 has 190 to spare on paper, or misses by 5 if its published weight leaves the fuel out. The scale decides ([trucks](gate-1/truck-and-licence.md)).
+- **Separate reader, 8 findings:** the dosing machine's holder stays on for good (pages said "legs back on"); an open drain coupling overfills its drip cup about 20 times, so the cup has to grow or the tape shut within a second; heat alarm's monthly test and its silent first hour are on the pages; the rest worked in, mends read by their author only. Interior has to say whether the 9 kg plate in the aisle is a part of its own.
+- **Acid:** a leak tape with its own circuit, second hoses, a drip cup and a boot come before any acid is aboard (SAF-15); the trial with water is new, PT-76. 76 real tests, 30 without a price.
+- **Fixing points:** 86 things, 248 points, 77 kg in one list (`interfaces/fixing-points.yaml`); 9 without a place, 12 ask too much. **Newly open: the water treatment vessels' plates,** whose old place is the dosing machine's now.
+- **Unmet and open:** driving with steps or crates in the aisle stays forbidden until the straps are pulled in a trial (SAF-08); no flight is taken off until a trial with a dummy has passed; axle hangers; the heat alarm in the program (SAF-44).
+- **Next:** control program's round 8, axle hangers, wiring on a 30 A post (DEC-091).
+- **Next free numbers:** DEC-093 (085 and 087 are free again; 081 controls and 091 wiring are given out), HZ-77, SAF-52, P-79, FM-P36, FM-C40, FM-W54, FM-K28, PT-77.
+- Still to be copied to Kurt's computer.
+
+## Wiring: a hot room says "leave now" (2026-12-28)
+
+- **Both sirens call at 30 °C in any room, and at 28 °C when cooling is lost** ([the page](gate-3/wiring-heat-alarm.md), [DEC-090](../decisions/DEC-090.md)). With cooling running, 28 °C gives the warning tone only.
+- It runs from the two alarm batteries, without the program. "Cooling lost" is the rooms unit's coil, warm for 8 minutes; the program reads it on line 823, `IN_ROOMS_COOLS`.
+- **SAF-21 stays unmet:** nothing here keeps a room cool. **SAF-44 stays open** until the program speaks the same words.
+- **Control program next:** cooling starts at 26.5 °C at the latest while people are aboard; today some modes wait for 27.3.
+- **Weight +1.5 kg.** No thermostat is chosen; trials on real parts come next.
+- Still to be copied to Kurt's computer.
+
 ## Home server: clean stop, forecast to the controllers, sleep and tow pages (2026-12-28)
 
 - **Clean stop (DEC-086):** at the control program's word `server_rests` the phones get a message and Home Assistant ends by itself, 19 s of the 300 in simulation, history whole. When the word goes away the screens come back by themselves (28 s). SIMULATED with the real Home Assistant.
@@ -19,9 +41,27 @@
 - **75 real tests:** PT-75 is new, windows and ladders beside that outlet after three nights at -20 °C. Until it has passed neither window on that wall counts as a sure way out in frost (SAF-40).
 - **Household power renewed:** relays draw 74 W, so outside power is needed on 187 to 272 days a year without a garden (SIMULATED), where 129 to 203 stood. The food runs still use the older list.
 - **Unmet and open:** a stop for the crates and the size of every strap in the aisle, so nobody drives with steps or crates there, and crates stay at home (SAF-08); who opens the steps' pins while two people hold 55 kg, so no flight is taken off until a trial; a place for the front handrail's posts and the foot panels; axle hangers.
-- **Next:** control program's round 8, heat alarm at 28 °C (DEC-090), hangers, the dosing machine's mount (DEC-089), food on the new list, the crates' stop.
-- **Next free numbers:** DEC-091 (085 and 087 are free again; 081 controls, 089 dosing mount, 090 heat alarm are given out), HZ-77, SAF-52, P-79, FM-P36, FM-C40, FM-W54, FM-K28, PT-76.
-- Still to be copied to Kurt's computer.
+- **Merged** as pull request 124. The newer state stands in the section on revision 32.
+
+## Food on the renewed household list (2026-12-28)
+
+- **Result, CALCULATED from ASSUMED yields and loads, mean of five cities, g a day:** hookup that carries the whole house **343** (part garden **202**) for about 8,200 (4,350) kWh a year. With only 12 / 4 / 0 kWh a day set aside for the garden: **202 / 160 / 0** for 5,300 / 3,560 / 2,490 kWh. **With six roof panels and no hookup there is practically no food from the garden.**
+- **Replaces** 343 / 205 / 32 and 316 / 198 / 32 of 25 December and the closing check's 282 / 173 / 12.
+- **Why:** the house itself takes 15.2 kWh a day on a post and 12.8 otherwise, garden pumps and dosing machine included; the food model had 7.9.
+- **Relays at 37 W less:** no more food where the post carries all, 350 kWh a year less; +13 g with 12 kWh set aside, +2 with 4 or none.
+- **Unmet:** Minneapolis holds the humidity band 92.7% of the hours, 95 asked; lamps at 80% mend it for about 18 g there.
+- **How sure:** losses are counted a little twice and rooms a little too cool for the drying, so A with 12 kWh may be 10 to 15 g better. A separate reader traced the list: it counts once. **Files:** `garden/new_household_food.py`, last section of `reports/gate-2/plan-5-food.md`, `reports/gate-1/food-choices.md`.
+- **Next:** shared numbers take the figures; real yields wait for the grow trial, the relays' and converters' draw for a measurement; the highest hourly draw on a 30 A post with the full garden is still to be checked.
+
+## Household list renewed, off-grid days counted again (2026-12-28)
+
+- **Replaces the off-grid table of 25 December for quoting** (`reports/gate-2/household-power.md`, `electronics/household/`). SIMULATED from a list that is mostly ASSUMED.
+- **Without a garden, no hookup, 23.6 kWh, six roof panels:** outside power needed on 187 days a year in Denver, 272 Minneapolis, 252 Seattle, 250 Phoenix, 269 Atlanta (was 129, 197, 203, 174, 187). With the garden's pumps, dosing machine and fan 208 to 293.
+- **Why:** relays 74 W day and night where the table had 12, then the converters' draw at rest and a fuller list.
+- **4 kWh a day from outside:** 118, 165, 163, 86, 109 days still short. **Hookup:** 2,800 to 4,550 kWh a year from the post without a garden.
+- **Wins most without new panels:** relays at half their draw 21 to 40 days, shorter showers 15 to 31, converters that rest at 5 W 6 to 19. Eight ground boards 98 to 206, forbidden for now.
+- **Next:** food model runs once on the new list; wiring looks at relay coils and reads one converter at rest; shared numbers take the list.
+- Separate reader: twelve findings, worked in; mends read by the author only. Still to be copied to Kurt's computer.
 
 ## Nine branches joined, shared numbers revision 30 (2026-12-28)
 
@@ -44,15 +84,21 @@
 - **Review:** one separate reader, 20 findings, worked in, corrections still to be read again; battery gas left out.
 - **Unproven:** everything here is on paper. 30 of 59 loads have a gap. The fixing points are still to be read against house draft 12. Left out: branches that were unmerged on 2026-12-28.
 
-## Household list renewed, off-grid days counted again (2026-12-28)
+## The dosing machine is held to floor and wall (2026-12-28)
 
-- **Replaces the off-grid table of 25 December for quoting** (`reports/gate-2/household-power.md`, `electronics/household/`). SIMULATED from a list that is mostly ASSUMED.
-- **Without a garden, no hookup, 23.6 kWh, six roof panels:** outside power needed on 187 days a year in Denver, 272 Minneapolis, 252 Seattle, 250 Phoenix, 269 Atlanta (was 129, 197, 203, 174, 187). With the garden's pumps, dosing machine and fan 208 to 293.
-- **Why:** relays 74 W day and night where the table had 12, then the converters' draw at rest and a fuller list.
-- **4 kWh a day from outside:** 118, 165, 163, 86, 109 days still short. **Hookup:** 2,800 to 4,550 kWh a year from the post without a garden.
-- **Wins most without new panels:** relays at half their draw 21 to 40 days, shorter showers 15 to 31, converters that rest at 5 W 6 to 19. Eight ground boards 98 to 206, forbidden for now.
-- **Next:** food model runs once on the new list; wiring looks at relay coils and reads one converter at rest; shared numbers take the list.
-- Separate reader: twelve findings, worked in; mends read by the author only. Still to be copied to Kurt's computer.
+- **Found by the owner in the web demo:** the parked machine hung 175 mm over the floor. Its platform was a line in the weight list and never drawn; the clash check cannot see a part that touches nothing.
+- **New holder that stays on, road and parked (DEC-089):** four arms under the wheels' plates, eight tongues in the machine's base tubes, two bars, two wall shoes, two legs, every screw, plate and bush. 143 pieces, 18.2 kg with leak tray, rails and the drain valve's bracket, 20 in the weight list. The machine is unchanged; screen, stop and door stay free.
+- **Loads of SAF-08 with any one fixing open, factor 1.5:** every part under its limit, the hardest at 88% (leg's plate at a knee screw). SIMULATED with book values, nothing built.
+- **New check:** `cad/route/dosing_hold_fit.py` follows the pieces from the machine to floor and wall and stops when one hangs in the air. No overlaps in a copy of draft 12.
+- **Read four times by a separate reader:** all worked in or named in the report.
+- **Leak tray starts at y 257, not 75:** the wheel cover fills the rest; a strip leads drops into the tray, glued only, as the shell asks; a bead round the cover's other edges is agreed, not drawn.
+- **Leak protection:** second hoses round both ends of the drain with a boot over the machine's outlet, polyethylene sheet in the tray, room for a leak tape. Wiring draws its circuit, with a branch into the drip cup under the coupling, the one place that still misses the tray. **No acid aboard before tape, hoses and boot are in and tried.**
+- **Shell's yes** (gate3/shell-open-points, section 4c): 1.6 kN a wall screw, 3.4 kN a foot, 2.9 kN a floor screw; used 91, 90 and 86%. Needs the 6 mm floor plate from that branch, and an aluminium strip 80 x 1.5 mm under each wheel when the machine rolls over the wheel cover.
+- **Unproven:** the machine's own frame on the road, long life and shaking, pull test of the shell's inserts. SAF-08 stays unmet.
+- **Next:** the next whole-house drawing takes in `models/dosing_hold.py` and calls `dosing_hold.work` after `shell_points.work`; the web demo follows the drawing.
+- **Files:** `reports/gate-3/dosing-hold.md`, `cad/route/dosing_hold.yaml`, `sim/dosing-hold/`. DEC-089 is taken.
+- Still to be copied to the main folder on Kurt's computer.
+
 
 ## Ten failure rows for hot water, drains and the rear boxes (2026-12-28)
 
@@ -71,19 +117,21 @@
 
 - **Five new pages, 44 in all:** hanging the steps at both doors, taking them off, living with them, testing an alarm, the water of an eye rinse. Hot water is forbidden on every page that names it, until the trial at the tap. No tap while the water lamp is kept dark, until the reset. One climate unit out has its own lines on card 3.
 - **Moving-day clock 40 minutes longer:** the steps have minutes of their own (ASSUMED). 100 miles with two people: ready at about 18:15, 23:05 if every step is slow. Arrive 6 hours before sunset. **The alarm tests come on top, 3 hours or more:** requirements has to say whether one listening time may cover several alarms.
-- **Packing page follows DEC-084;** rear axle counted, about 4,050 of 4,100 lb, heights provisional until measured on a real truck; new picture `sim/loading/truck-with-steps.svg`.
+- **Packing page follows DEC-084 and DEC-092 (2026-12-29):** 517 kg, rack 74.2 of 75 kg, at least 4,160 lb left on the truck's rear axle, heights provisional until measured on a real truck; new picture `sim/loading/truck-with-steps.svg`.
+- **Steps at both doors, with the stand (2026-12-29):** pages 19 and 23 give the order the trial will test. Nobody takes a flight off or hangs one before that. A separate reader's 15 findings are worked in or listed; the mends are read by their author only. Open: the rear handrail has no place while the crates stay at home; the clock leaves out the stand's minutes.
 - **One separate reader, 30 findings worked in or passed on, before the packing page changed; a second reader found 12 more in the mends and the packing page, worked in; those last mends are read by their author only.** Everything is still to be tried.
 - **Files:** `handbook/`, `sim/moving/`, `reports/gate-4/owner-guides.md` (last part: fifteen points for the owners of the designs), `reports/gate-4/moving-day.md`. Still to be copied to Kurt's computer.
 
 ## Floor plan 5: places for the small things, daylight (2026-12-28)
 
 - **Every small thing left over has a place, no wall or big block moves ([the page](gate-2/plan-5-places.md), [DEC-084](../decisions/DEC-084.md)).** Laptops and filters from the shelf over the rear door go into the entrance cupboard, never charging there. The rinse bag hangs from a bar over the garden window, its water falls into a folding tub of 36 L. The bath gets a curtain with 496 cm² for the exchanger's air; **fire still has to agree to curtain and laptops.** The folded rear steps lie with their middle at y 1,202.5, 11 mm free on each side.
-- **The front steps have a place in the truck on paper** (`sim/loading/front_steps.py`, 0 overlaps, tightest 4 mm), with the table; landing rails and two flat stools go on the cab's rack.
+- **The front steps have a place in the truck on paper** (`sim/loading/front_steps.py`, 0 overlaps, tightest 4 mm), with the table; the loose parts have places, the cab's rack holds 74.2 of 75 kg. The ground boards are now lanes, 11.2 kg for both flights, in the truck. The glass door has a stay on paper, 90 and 150 degrees.
 - **Storage counted anew for floor plan 5:** 118.6 kg of named things in the house, 130 booked; 94.4 in the truck. Every place is about nine tenths full.
-- **Weight, for the shared numbers:** house 3.1 kg more, truck 0.5 less, hitch 9 to 11 less, line by line on the page.
+- **Weight, for the shared numbers:** house 7.4 kg more, truck 34.1 more, hitch 13 to 15 less, line by line on the page. That is 5.4 less in the house than at 018b0330. The truck's rear axle reaches 4,070 to 4,126 lb; our buying rule is now 4,160, which the gas Ford F-350 meets on paper with 190 to spare, or misses by 5 if its published weight leaves the fuel out.
 - **Added the same day:** leg pads back within first reach in the truck; two folding cans take the caught rinse water, garden agrees with conditions.
 - **Bath window as a way out (SAF-40):** in frost the exchanger's damp air could have iced up its latches and ladder. The outlet moves to a flush slot at x 50 to 190, 1.0 m from them, 3.10 m from the intake. Shell says yes to the cuts; a frost trial decides.
-- **Folded steps on the road:** nothing rides on them any more; two stop bars (5.5 kg) hold them, crates and plate stand on the floor behind. Shell counts the pull. Crates' stop and strap sizes are open, SAF-08 unmet there.
+- **Taking the steps off ([page](gate-2/steps-on-and-off.md), [DEC-092](../decisions/DEC-092.md)):** a stand on wheels with a hand winch takes all of the weight before a latch opens; no hand carries it, about 13 kg of push (CALCULATED). The separate reader refused a first version and accepted the second after mends; those are read by their author only. **The handbook's stop stays until a trial with a dummy has passed.**
+- **Folded steps and crates on the road:** four stop bars, four hand-pulled straps, four loops, two belts, a foam mat. Shell has counted it, it holds on paper; SAF-08 unmet there until a pull test.
 - **Read by one separate reader,** 11 findings, all worked in or named on the page; a second one read the later additions, 12 findings, worked in; the last mends are read by their author only.
 - **Daylight, SIMULATED for plan 5:** 86% of daytime hours with 300 lux on three quarters of the room in Seattle, 89% in Denver.
 - **Acid stays forbidden aboard (SAF-46)** until rinse, bar and tub have been tried and the chemicals owner has said where the caught water goes.
@@ -103,10 +151,12 @@
 
 ## Garden's 25 L feed tank: stand on two walls, second version (2026-12-28)
 
-- **The tank hangs on the sun wall and the rear wall, nothing of its stand below z 872** ([the page](gate-3/garden-draft12.md), [DEC-079](../decisions/DEC-079.md)). It replaces the posts that stood before the drinking pump and touched its suction pipe. Joined with plumbing's newest branch: `garden/feed_tank_fit.py` and `water/plumbing/ceiling_fit.py` **PASS, 0 overlaps,** against house draft 12.
+- **The tank hangs on the sun wall and the rear wall, nothing of its stand below z 872** ([the page](gate-3/garden-draft12.md), [DEC-079](../decisions/DEC-079.md)). It replaces the posts that stood before the drinking pump and touched its suction pipe. Joined with plumbing 44308753: `garden/feed_tank_fit.py` and `water/plumbing/ceiling_fit.py` **PASS, 0 overlaps,** against house draft 12.
 - **One stop before a frost:** HV-106 empties the tank, the new HV-107 filter, lamp and feed line, a plug the pump. SAF-22 stays unmet until the cold trial.
 - **Open:** plates inside both walls (shell, DEC-083); a second float, a 5 minute limit and HV-107's switch are drawn by wiring (gate3/wiring-last-points) and still to be joined; climate's yes to top-up valve and suction line beside the first leak fan is provisional, about 215% of the burnable limit on the lid with every fan off, SAF-25 unmet; hands, assembly, filled tank, cold and priming trials.
 - **Rinse bar on the garden front's rail: yes,** 1.66 times to yield, 1.5 asked, by a straight line between two runs. **Rinse water:** own tub, then closed cans for a collection point (water's decision); two folding cans of 19 L, each used once and standing in the tub, still to be tried with thinned acid. Acid aboard stays forbidden (SAF-46).
+- **Dosing machine's finished mount (gate3/machine-hold 609c2e44):** suits side wall 1, combs and can. **Open: its leak tray holds 5.4 L at 1°, a torn drain hose brings up to 26 at 7.5 L a minute.** Asked for: a leak tape that cuts the machine's 24 V and the drain valve, and a second hose round the drain's upper part (section 7).
+- **Rack's rear frame:** wall bolts straight through the upright, x 3,117, z 690 and 2,335; upper plate from x 3,085, new lower plate 235 x 200 for shell, 0.66 and 0.74 of the allowed (section 6). In no list yet: lower plate 0.63 kg, sheet for the rinse cans 0.2.
 - **Weight:** 3.68 kg in place of 3.86 for this line of the list, before shell's wall plates.
 - One fresh separate reader, 15 points worked in or named; the mends are read by their author only. Still to be copied to Kurt's computer.
 
@@ -139,7 +189,7 @@
 - **Rules that count now:** the place under the unit is for short service only, unit off, gas fans seen running; no flame within 3 m at least of the outdoor units, landing included, engines 10 m from the house; at a gas alarm out by the front door or a bed window, because both leak trays reach over the rear doorway.
 - **Next design step: shut-off valves outdoors.** After a regular stop pump and lamp then stay at roughly 6 to 12% with every fan off, the face at 35 to 67; little help after a power cut or alarm, none in a fast leak while the unit runs. SAF-25 stays unmet with them too. About 2 kg, maker and technician first.
 - **Gas fans:** run at refrigerant alone, stop at smoke, battery gas, unknown gas or carbon monoxide, also when both sound; the units' own fans stop with their compressors. New trial before any gas valve is opened: each of those detectors held in the real gas has to stay silent.
-- **Rear tank's vent keeps 4.61 and 4.14 m from the two holes that draw air in, 3.05 asked;** the front tank's vent joins it. The exchanger's outlet becomes a slot at the sun wall's front end, 3.105 m from the intake as a string over the roof (3 asked, the maker 3.048). **Climate and shell agree with the larger slots for drawing; 45 L/s need 169 of the 180 Pa there are, on paper, and SAF-40 stays unmet until a frost trial at the bath and bed window** (`sim/moisture/outlet_slots.py`).
+- **Rear tank's vent keeps 4.61 and 4.14 m from the two holes that draw air in, 3.05 asked;** the front tank's vent joins it. The exchanger's outlet becomes a slot at the sun wall's front end, 3.105 m from the intake as a string over the roof (3 asked, the maker 3.048). **Climate and shell agree with the larger slots for drawing; with the ducts interior fitted 45 L/s need 132 of the 181 Pa there are, about 167 with dirty filters, on paper; the bench decides, 40 L/s or more is accepted (Minneapolis then misses its 95% of hours by 0.2 at even light); and SAF-40 stays unmet until a frost trial at the bath and bed window** (`sim/moisture/outlet_slots.py`).
 - **New weak point: if one gas fan of four gets the whole one-minute leak, its stream reaches 86% of the burnable limit on average, 118 in the middle, fans running.** The older 33 to 47% count on an even share. The gas test now lets gas out over each fan in turn. The yes to the garden tank's stand is for drawing only.
 - **Minneapolis:** garden lamps at 80% there bring 95.3% of the hours, 95 asked (SIMULATED, run again), for about 18 g of food a day.
 - One fresh separate reader, twelve findings worked in; the mends are read by their author only. Next: heavy-gas test PT-47. Still to be copied to Kurt's computer.
@@ -149,9 +199,10 @@
 - **Eight openings for pipes hold with a glued sleeve each:** heater's drain (67/1,690, cut 50) and its second way (440/1,667), one slot of 92 x 42 for the front tank's two vents (x 540 and 590, y 1,590), both holes of the rear tank's overflow (cut 42), rooms unit's drain, frost drains, the tank's vent through the roof (4,376/104). Roof panel 4 may begin at y 160. The trailer agrees by the frame's file; at 4,330/180 only the 32 mm pipe goes on below the floor, beside the rear leg. SIMULATED on cells of 100 mm, holes by hand.
 - **Outdoor units:** posts with walls of 3 mm stay under yield in the 45 m/s storm with one post open (199 of about 205 MPa). Stronger foam behind two wall bolts: about 0.8 of our limit, 1.02 before. **A small spot beside the stubs' welds reaches 114 MPa on the road, 105 is yield; the shaker test PT-55 judges it.**
 - **UNMET: the units' own feet, on the road and in a storm while parked.** Travelling with mounted units stays forbidden until one unit has passed a trial, and nobody stays within 3 m of them once 15 m/s are forecast. Straps over the lid were tried on paper and left.
-- **Fixings:** plates for the garden's tank (CAD waits for garden's 3D check), the bar of the rinse bag, rail B with the rack, both with a block of stronger foam over the garden window. Cupboard FP-14 with 40 kg: bolts to x 1,335 and 1,535. Load rings FP-59 to x 2,440 and 3,884, y 1,090 and 1,420; two more for the crates at x 4,575. The steps' stop bars hold there (2.40 of 4.05 kN, straps tightened to 0.7 kN at most), a stop for the crates is still to be drawn. Air exchanger's cuts: sun x 50 to 190, z 1,980 to 2,250; far x 90 to 310, z 2,215 to 2,395.
-- **UNMET: steps and crates in the aisle on the road.** The steps' stops are drawn (interior) and hold on paper. A stop for the crates (0.59 kN forward, 0.37 rearward and sideways) and points for their cross strap are still to be drawn; pull test planned.
-- **Weight: 4.0 kg in,** line by line in [the page](gate-3/shell-open-points.md); the garden floor's 26.9 kg are booked already.
+- **Fixings:** plates for the garden's tank (CAD waits for garden's 3D check), the bar of the rinse bag, rail B with the rack, both with a block of stronger foam over the garden window. Cupboard FP-14 with 40 kg: bolts to x 1,335 and 1,535. Load rings FP-59 to x 2,440 and 3,884, y 1,090 and 1,420; two more for the crates at x 4,575. The steps' stop bars hold there (2.40 of 4.05 kN, straps tightened to 0.7 kN at most). Air exchanger's cuts: sun x 50 to 190, z 1,980 to 2,250; far x 90 to 310, z 2,215 to 2,395.
+- **Steps and crates in the aisle hold on paper** as interior ties them down (page, section 4d): 2.7 of 4.05 kN on the hardest ring, 1.8 with all loads together at 60%. **SAF-08 stays UNMET there until a pull test.**
+- **Garden rack's rear bolts and the dosing machine's mount hold in wall and floor** (DEC-089, page section 4c): wall plates cut to 340 high, rear floor plate 6 mm. At most 0.9 of our limit, SIMULATED; pull test planned.
+- **Weight: 5.2 kg in,** line by line in [the page](gate-3/shell-open-points.md); the garden floor's 26.9 kg are booked already.
 - **Next:** CAD, fixing list, shared numbers. Pull test PT-56 with the foam block. SAF-08 stays unmet. Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
@@ -607,6 +658,10 @@
 - **CHECKED AGAIN 2026-12-28, against shared numbers revision 29: 343 / 205 stand if the hookup carries the house's own extra power too (340 / 203 with every change), about 1,150 / 960 kWh a year more. Out of the same limit food falls to at most about 282 / 173, and without extra power to at most about 12.** Cause: safety relays and climate standby, 94 W more day and night. Skylight box, trays, lamps at 28 V and the drying without its duct cost 5 g or less each. A separate reader read it; the household list under these sums is still the older house's and probably 2 to 4 kWh a day too small, so the inside figures are upper values. `garden/still_true.py`, last section of `reports/gate-2/plan-5-food.md`. **Next:** energy study with one renewed household list, then food once more; relays that draw less.
 - **Result, CALCULATED from ASSUMED yields:** g a day on a hookup / at most 4 kWh a day extra / without extra power: **343 / 205 / 32** (12 since the check above), if the hookup also gives the drying's extra power; **316 / 198 / 32** if it comes out of the same limit. Garden lamps full, drying from 53% all year. A separate dryer would give 357 / 205 / 34, none and lamps at 60% 277 / 196 / 32. So 66 of the 80 g come back. The older plan gave 412 / 208 / 31.
 - **Power from outside, mean, as counted then:** 5,040 / 2,400 / 980 kWh a year on top, 4,330 / 2,290 / 980 inside; now 6,190 / 3,360 / 1,630 and 4,720 / 2,840 / 1,630.
+
+- **OVERTAKEN on 2026-12-28 by "Food on the renewed household list" at the top of this page:** 343 / 202 if the post carries everything, 202 / 160 / 0 with 12 / 4 / 0 kWh a day set aside. The figures below use the older household.
+- **Result, CALCULATED from ASSUMED yields:** g a day on a hookup / at most 4 kWh a day extra / without extra power: **343 / 205 / 32**, if the hookup also gives the drying's extra power; **316 / 198 / 32** if it comes out of the same limit. Garden lamps full, drying from 53% all year. A separate dryer would give 357 / 205 / 34, none and lamps at 60% 277 / 196 / 32. So 66 of the 80 g come back. The older plan gave 412 / 208 / 31.
+- **Power from outside, mean:** 5,040 / 2,400 / 980 kWh a year on top, 4,330 / 2,290 / 980 inside.
 - **Fails:** Minneapolis holds the humidity band 92.5% of the hours at the light these plants get (95 asked); lamps at 80% mend it for 18 g. With 4 kWh a day Denver (93.5%) and Phoenix (91.5%) miss it on the dry side. Silent nights cost 3 to 5 g but leave Atlanta at 79% and Minneapolis at 87, lamps trimmed and at the light these plants get; the climate study's 78 and 87.5 are for even light all year.
 - **More shoots:** 0.4 m² bring +29 g a day on a hookup, for 14.7 kg of bought pea seed a year (1.2 kg a month aboard): 40 g of dry seed a day, more than the gain. Advice: stay at 0.5 m².
 - **Open:** water a real climate unit catches per kWh (if 1.3 L, 299 g inside the limit or 730 kWh a year more), yields, noise, SAF-25.

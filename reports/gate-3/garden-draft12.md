@@ -16,7 +16,7 @@
 
 Measure: x from the front wall, y from the sun wall, z over the lower floor, mm.
 
-**Tried in the house's 3D model:** joined with plumbing's newest branch (141af8cc): 1,891 parts of the house, 138 pieces of plumbing, 90 pieces of ours: **PASS, 0 overlaps; all eight ways for hands and parts free.** Plumbing's own check on the same state, without our tank: PASS, 0 overlaps. Both know house draft 12 only.
+**Tried in the house's 3D model:** joined with plumbing's newest branch (44308753, with the front tank's vent under the ceiling): 1,891 parts of the house, 148 pieces of plumbing, 94 pieces of ours, the rack's two wall bolts among them: **PASS, 0 overlaps; all eight ways for hands and parts free.** The bolts are in it as block, tube and the way for the key. Both know house draft 12 only.
 
 ## 1. The 25 L tank
 
@@ -107,15 +107,15 @@ It is the garden's feed tank, T-501: drinking water falls into it through open a
 **Where the caught rinse water goes: into closed cans, and with them to a collection point for chemicals** (water's decision, 2026-12-28, SAF-46). The folding tub of 36 L catches the 22.5 L; no pipe leads from it anywhere. The rear dirty tank stays closed to it: a splash can come from any bottle, and 22.5 L are a third of that tank. The way of the [can for rejected plant food](dosing-rejects.md) holds for the machine's own water only.
 
 1. **The person comes first:** rinse for 15 minutes, get medical help. The tub can wait. Everybody else stays off, window open or fan on.
-2. Goggles and gloves on. If the bottle was our acid of 1 N: **strew 120 g of dry baking soda in slowly, a spoon at a time, and stir,** face away. The whole bottle needs 84 g; up to 24 L of carbon dioxide come out. Any other bottle: nothing is added.
-3. Wait an hour, until nothing foams, or the closed can could swell. Then pump it with the hand pump of section 2 into two folding cans, unfolded on the floor beside the tub, **about 12 L in each of 19.** Rinse tub and pump with 2 L of clean water, into the cans too. **As soon as the tub is empty, lift both cans into it, one at a time, 13 kg each:** the tub is their second wall, because a folding can may leak at a fold. Caps a quarter turn loose for a day, then shut. **A can that bulges is opened and left loose for another day.**
-4. Write on the cans: what bottle, date, "rinse water, may hold acid, only for the collection point". Tub and cans stand outdoors in the shade, away from the doors; in frost they go to the collection point first or stand where it stays over 0 °C.
+2. Goggles and gloves on. If the bottle was our acid of 1 N: **strew 120 g of dry baking soda in slowly, a spoon at a time, and stir,** face away. The whole bottle needs 84 g; up to 24 L of carbon dioxide come out. Any other bottle: nothing is added. **After our acid, once the hour of step 3 is over, a pH strip has to read 6 or more; about 8 is usual with spare soda and fine.** Under 6: another 60 g, wait until it stops foaming, test again. A bottle marked "1 M" can hold twice the acid.
+3. Wait an hour, until nothing foams, or the closed can could swell. Then pump it with the hand pump of section 2 into two folding cans, unfolded on a sheet with raised edges beside the tub, **at most 12.5 L in each of 19.** Rinse tub and pump twice with half a litre of clean water, into the cans too: that brings what the pump leaves (0.4 L, ASSUMED) down to a fifth. **As soon as the tub is empty, lift both cans into it, one at a time, 13 kg each, caps shut:** the tub is their second wall, because a folding can may leak at a fold. Outdoors: tub first, then one can at a time, caps shut on the way. There a quarter turn loose for a day, then shut. **A can that bulges is opened and left loose for another day.**
+4. Write on the cans: what bottle, date, "rinse water, may hold acid, only for the collection point". Tub and cans stand outdoors in the shade, away from the doors, under a loose cover against rain, open at the sides; in frost they go to the collection point first or stand where it stays over 0 °C.
 5. **To the collection point:** upright in the tub, strapped, in the truck's bed, away from people and food; the house stays parked while they are in it. Ask there first whether folding cans are taken; if only rigid ones are, buy a rigid one with a lid and set the can inside it.
 6. While the tub stands full, the bottle stays shut and the machine off. The tub leaves 386 mm of the aisle: nobody sleeps aboard with it full. **Acid comes aboard again only with a tub and two new, empty cans in place:** each can is used once.
 
-**Folding cans: yes, with these conditions** (the interior thread's proposal, `reports/gate-2/plan-5-places.md`, 0.8 kg for two, kept beside the folded tub). Polyethylene bears our acid of 1 N, and the rinse thins it to 0.04 N at most even without soda (CALCULATED: 1 mole in 24.5 L). A cube is 287 wide, two are 574 long, the tub 600 x 300: 26 and 13 mm to spare on paper. **To ask for when buying:** can, cap and seal all of polyethylene or another plastic that bears acid, no metal; the kind of plastic is still ASSUMED. The drinking canisters are forbidden for this, and folding cans look different and carry the label from the first day.
+**Folding cans: yes, with these conditions** (the interior thread's proposal, `reports/gate-2/plan-5-places.md`, 0.8 kg for two, kept beside the folded tub). Polyethylene bears our acid of 1 N, and the rinse thins it to 0.04 N at most even without soda (CALCULATED: 1 mole in 23.5 L). A cube is 287 wide, two are 574 long, the tub 600 x 300: 26 and 13 mm to spare on paper. **To ask for when buying:** can, cap and seal all of polyethylene or another plastic that bears acid, no metal; the kind of plastic is still ASSUMED. **The sheet under the cans** is polyethylene of 0.5 mm, about 900 x 500, edges clipped up, 0.2 kg (ASSUMED, in no list), kept inside the folded tub. The drinking canisters are forbidden for this, and folding cans look different and carry the label from the first day.
 
-**Still to be tried:** each can filled to 12 L, folded and unfolded ten times before, a day with thinned acid and a day with thinned, neutralised acid, lying on its side for an hour, dry outside; both cans in the tub; bar, tub, blind walk, 15 minutes of water from a 22.5 L bag (1.5 L a minute), and these steps. **Until then acid aboard is forbidden (SAF-46).**
+**Still to be tried:** each can filled to 12.5 L, folded and unfolded ten times before, a day with thinned acid and a day with thinned, neutralised acid, lying on its side for an hour, dry outside; both cans in the tub; bar, tub, blind walk, 15 minutes of water from a 22.5 L bag (1.5 L a minute), and these steps. **Until then acid aboard is forbidden (SAF-46).**
 
 ## 4. Floor under the garden
 
@@ -160,7 +160,92 @@ Plate 3 needs its drain hole no longer; a plate already drawn with it holds as w
 
 **Balance:** 7.5 kg move from x 240 to 4,470: 5.6 kg less on the hitch.
 
-## 6. For the drawing and the others
+## 6. Rack's rear frame: bolts straight through the upright
+
+**Both wall bolts of the rear end frame now pass through the middle of the wall upright, x 3,117: the lower one at z 690 carries the weight, the upper one at z 2,335 holds against pulling only.** Before, the bolts stood at x 3,145 on a tab, 28 mm beside the pull, and could see 2.3 kN where the frame pulls with 1.4. Shell asked for a bracket that pulls straight ([its page](https://github.com/kfost-source/th01-tiny-house/blob/gate3/shell-open-points/reports/gate-3/shell-open-points.md), section 4).
+
+| Way | Pull on the upper bolt | Verdict |
+| --- | --- | --- |
+| Tab with the bolt at x 3,145, as before | 1.4, up to 2.3 kN by prying | at shell's limit |
+| Stiff angle along the top tie, bolt at x 3,145 | 1.4 if the tie takes 39 Nm; 1.8 to 2.4 by a rough sum | uncertain |
+| **Bolt through the upright, x 3,117** | **1.4 kN straight** | **taken** |
+
+**Parts:** M6 stainless A4-70, locked against shaking, wide washers, about 0.5 kg in all, inside the rack's spare.
+
+- **Lower bolt:** aluminium block 25 wide, 120 high, 40 deep between wall and upright, z 630 to 750, the bolt in its middle; a sleeve inside the upright; 8 Nm.
+- **Upper bolt:** round tube 20 x 5, 40 long, between wall and upright. The upright has upright slots 10.5 x 20; a sleeve 10 round and 26 long passes through them, so the bolt is tight and the upright still slides 5 mm up and down. All weight goes to the lower bolt.
+- **The frame's own joint bolts** run crosswise through the upright at z 2,310 and 2,375. **Rail B goes on first:** its bolt at x 3,129 lies behind the upright, later reached only with an open wrench through the 40 mm gap. Reach is tried on the mock-up.
+
+**Loads (CALCULATED):**
+
+- Pull from the frame: 0.61 kN, about 0.85 with the vines' rail, now that the bolts stand 1,645 apart. Shell's 1.4 comes from plan 4's 950 and stays as the upper bolt's figure.
+- Up and down with a foot gone, 3 g: 1.78 kN, 53 mm off the wall, all on the lower bolt: 1.84 kN more pull. The bolt sees 2.7 kN, 134 of 450 N/mm², as long as it is tight. A loose one bends: a yearly check with the torque wrench.
+- Braking: about 0.15 kN at a bolt, 0.8 kN more pull at the upper one, one direction at a time. All together at 60% (SAF-08): 1.3 kN, below 1.4.
+- Upright over the upper bolt: 10 of 110 N/mm², about 15 beside the slot.
+
+**What the wall says** (SIMULATED, CalculiX 2.21, `garden/rack_wall_check.py` on shell's own model; share of what is allowed; bag, rail B and vine gutter pull too):
+
+| Case | Mesh 20 | 14 | 10 mm |
+| --- | --- | --- | --- |
+| Shell's case again: bolt x 3,145, plate from 3,105 | 0.55, as on shell's page | | |
+| Upper bolt x 3,117, plate from 3,105 | **1.01 FAIL** | | |
+| **Upper bolt x 3,117, plate from 3,085,** 1.4 kN | **0.57** | **0.61** | **0.66** |
+| The same with up and down load as well, 0.85 kN | **1.09 FAIL** | | **1.23 FAIL,** hence the slots |
+| Lower bolt z 700, plate 177 x 120, all up and down load | **1.16 FAIL** | | **1.46 FAIL** |
+| **Lower bolt z 690, plate 235 x 200,** all up and down load | | **0.70** | **0.74** |
+
+**For shell:**
+
+- **The shared upper plate begins at x 3,085 instead of 3,105,** 5 thick, z 2,305 to 2,425: 0.03 kg more. It lies above the window's hole (z 2,300), inside the block of strong foam.
+- **A new lower plate: x 3,000 to 3,235, z 590 to 790, 5 thick, 0.63 kg,** in plain foam, under the hole's corner (x 3,100, z 800). It takes the vine gutter's bolt at 3,050 / 705 too. This weight stands in no list yet.
+- **The shared list still has plan 4's rear frame:** `interfaces/fixing-points.yaml`, FP-03, x 3,595, z 1,000 and 1,950. Those two go, 3,117 / 690 and 3,117 / 2,335 come. The front frame's two at x 1,585 stay, counted with 2.3 kN.
+- **Rail B's end plate** gets 2 mm of packing, 100 x 36, from z 2,364 to 2,400. The strip above the garden's rear end is closed round the rail with the foam strips drawn there (3178, 3180) and a bead round the plate.
+
+**Shell has said yes to both plates** (gate3/shell-open-points 69d45555): 0.61 and at most 0.80 of the allowed with the dosing machine's shoe beside it. **The back rail's six bolts move for it** to x 1,640, 1,922, 2,204, 2,486, 2,768 and 3,050, z 530. Beyond the last one the rail reaches 80 mm: 3 Nm, 2 of 110 N/mm² (CALCULATED); the last bolt carries 0.33 kN up or down, 0.73 counted.
+
+**Side wall 1's two bolts move with the wall** (plan 4 had x 3,621): M6 through its fold toward the garden, **x 3,188, z 750** into the rack's lower plate, 93 from the rack's bolt, **and x 3,188, z 1,180** in a plate of its own, x 3,138 to 3,238, z 1,130 to 1,230, 38 from the window's hole. 0.17 kN each (3 g, 1.5, on 4 kg, CALCULATED), sealed, because gas must stay out. Both go in from the garden's side with the root tray out; the fold and its bolts are still to be drawn. On the floor: heads at x 3,184, y 355 and 450.
+
+**To be shown:** pull test of the insert, shaking, reach. **A separate fresh reader** found the up and down load missing in the first state, the lower plate over the gutter's, and rail B's hidden bolt; the mends, block, slots and larger plate, are read by their author only.
+
+## 7. Does the dosing machine's finished mount suit the garden?
+
+Looked at `gate3/machine-hold` a5ed6229 ([DEC-089](https://github.com/kfost-source/th01-tiny-house/blob/gate3/machine-hold/reports/gate-3/dosing-hold.md)) in the 3D model, mm. **Yes for side wall 1, combs and can.** Three points found here were mended there at 609c2e44: support for the drain valve, place for the leak tray, the pipe over the front shoe. **Still missing: a leak stop in that tray.**
+
+| What | In the model | Verdict |
+| --- | --- | --- |
+| Side wall 1, x 3,173 to 3,203 | foot 8 away, shoe and turned wheel 16 | fits; its removable end at y 620 to 760 leaves foot and leg within reach |
+| Combs | the rear one 0.5 from the shoe, 0.4 from the head of a wall screw | fits; it covers that screw |
+| **Return pipe 3532** | **1.0 over the top front corner of the front shoe** (6.8 to the old one) | mended at 609c2e44: corner cut, 1 mm sleeve of polyethylene, 1.3 free; a look at the sleeve once a year |
+| Can, x 3,640 to 4,165, z 10 to 130 | slides out under the sheet (from z 185); 18 to the rear leg; over the rear foot 2 high | fits, if its runners stay ahead of x 4,117 |
+| Drain valve 3553 and the hose | stood on the old platform, which is gone | bracket drawn at 609c2e44 |
+| Leak tray | 830 x 393 x 25 above the can, on two rails (609c2e44): 7.8 L level, 5.4 L at 1° | **enough with the leak stop below** |
+
+**What can reach that tray (CALCULATED from the machine's papers):**
+
+| Leak | Litres | Where it goes |
+| --- | --- | --- |
+| Any tank or bottle inside the machine | up to 25 | the machine's own tray, 28.6 L |
+| A bottle that is spilled while it is changed | 4.5 | leak tray, 5.4: fits |
+| **Drain hose torn while the machine rejects a batch** | **16 to 26, worst 33, at 7.5 L a minute** | **leak tray full after 43 seconds at 1°** |
+
+**So 5.4 L are enough only with a leak stop, and none is drawn yet:** the garden's leak tape stops the loop pumps, P-501 and XV-104; the machine's own drain pump runs on.
+
+1. **A leak tape along the whole leak tray, in the wire of the can's 13 L float,** on the house's power: it cuts the machine's 24 V and the drain valve and stays off until somebody resets it by hand. A cut tape counts as wet. Wet at 0.5 L (ASSUMED) and valves shut within 15 seconds (ASSUMED, to be measured): about 2.5 L in the tray.
+2. **The hose's upper part, from the elbow at x 3,224, hangs outside the tray, which begins at x 3,300.** It goes inside a second, wider hose that ends over the tray, so that a tear there is caught and seen by the tape too.
+3. **Left over:** hose torn and the machine's own motor valve stuck open as well: up to 19 L run out of the mixing tank, over the tray to the floor. Two faults at once; the trial shows how far that valve closes.
+
+**No tape and second hose, no batch with acid aboard** (with SAF-46). The tray is aluminium, coated: a scratch lets acid at the metal, so a sheet of polyethylene in it would be better.
+
+**By hand, on paper:**
+
+- **Can:** from the walkway, kneeling, under the sheet: open the coupling (100 x 100 clear), lift off drip cup and funnel, pull. Two hands.
+- **Leak tray:** comes out the same way after coupling and funnel. Its short hose goes down a slot of 38 between machine and sheet: feed it from above, catch it from below.
+- **Drain valve:** from below, behind the sheet.
+- **Pipes behind the machine: only with the machine rolled out,** as before. The front shoe's outer screws lie behind comb and pipes. Order: shoe and screws, paint marks, comb, pipes, then the machine. A yearly look at those marks needs a mirror; tightening needs machine and comb out.
+
+Reach comes from the model, a mock-up still has to show it.
+
+## 8. For the drawing and the others
 
 - **CAD:** all places of sections 1 to 3; rack liners 1.0 mm; covers before the garden tanks 0.6 mm. Out: the block "catch tank" under the stairs, D5 with its passage, D8 and its floor hole at 440/1,667, plate 3's hole. The plan's block "water treatment" ends at z 1,000 as before, tank and pump come above it.
 - **Drawn in the trial as plain blocks or left out:** straps in front, elbows, the strainer, wires, the seals at the bolts; frost valves DV-102, 104 and 106 as rods 24 round.
@@ -168,7 +253,7 @@ Plate 3 needs its drain hole no longer; a plate already drawn with it holds as w
 - **Climate:** the fan over the lid; the gas test's points; the floor gap ahead of x 2,600: drawn open, while the [gas page](gas-leak-fix.md) says closed. The tray's rim leaves 30 mm of it open.
 - **Wiring:** line 910 and P-501 to the rear corner, P-501, UV-501 and XV-104 on KSPK1 and KSPK2, tape in the common wire, the switches of HV-106 and HV-107 in series on wire HV6; second float and 5 minute timer: drawn by wiring on 2026-12-28, still to be joined.
 - **Control program:** a delivery begins at 24 L instead of 23; top-up twice without a delivery: call.
-- **Shell:** plates with threaded bushes behind the inner skin for ledge, rear plate, tie and straps, sizes in DEC-083. The floor needs no spreader any more.
+- **Shell:** plates with threaded bushes behind the inner skin for ledge, rear plate, tie and straps, sizes in DEC-083. **New: the plate shared by rail B and the rack begins at x 3,085, and one more plate for the rack's lower bolt, section 6.** The floor needs no spreader any more.
 - **Interior:** yes to the shoe on the upper rail, section 3. The rinse tub needs a line on the acid card.
 - **Layout and interior:** a white column 220 wide, 235 deep up to z 1,583 beside the glass door, on top of the water cabinet; reach by mock-up.
 - **Shared numbers:** line "garden floor tray, feed tank's stand, hand pump" 3.68 instead of 3.86 kg, and whether the list held D5, D8 and the two posts; rack 95.8 kg; feed tank at x 4,526, y 116, z 1,280; floor tray 60 L at 1°; `tank_catch` is a feed tank for drinking water until a laboratory clears the water from the air.

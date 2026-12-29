@@ -1,5 +1,7 @@
 # A lighter base for the dosing machine
 
+**Replaced on 2026-12-28 by [dosing-hold.md](dosing-hold.md) (DEC-089).** This page stays as the first study; its holder and its platform are not built.
+
 **New place, 2026-12-25: 450 mm further forward,** block x 3,206 to 4,203, y 50 to 660, so that a person can reach the screen and stop button on its rear end.
 
 2026-12-25. Hand sums, no CAD, nothing built. `python garden/dosing_base.py` gives the forces. The machine stays as it is.

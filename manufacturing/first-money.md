@@ -76,6 +76,6 @@ Dosing machine with plain water (PT-09): needs the machine, $18,450. Water board
 
 - Only 5, 9 and 10 rest partly on published prices. The logger: [comparison of 14, by one of the makers](https://info.endaq.com/vibration-data-logger-comparison-guide), MadgeTech Shock300 $599 and Convergence VSEW $574; whether these two keep the whole curve is still to be read. [MSR165](https://www.interworldna.com/msr/insert/msr165_webshop_module_en_moduleadjusted.php) writes 1,600 values a second and weighs 69 g.
 - A borrowed trailer is not ours: tyres, springs and load change the shake. It tells 0.2 from 0.3 g, not our exact figure. The same logger on our own frame (PT-13, PT-31) decides.
-- PT-46, PT-47 and PT-48 stand in the [list of real tests](../reports/gate-4/physical-tests.md), which since 2026-12-28 has 75 tests in the order that people's safety asks for.
+- PT-46, PT-47 and PT-48 stand in the [list of real tests](../reports/gate-4/physical-tests.md), which since 2026-12-28 has 76 tests in the order that people's safety asks for.
 - Test 8 was first written for a closed box round the climate unit. That box was turned down on 2026-12-25; the copy now shows the bare units over fixed furniture, with their gas fans.
 - Checked by a separate reader, 8 findings, worked in; then by a fresh one, 6 findings, worked in.

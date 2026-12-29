@@ -43,7 +43,7 @@ Any one of these is enough:
 
 1. **Our own sums say people could die in it,** by fire, gas, heat, shock or on the road.
 2. **The parts still clash with each other.** Some reports still describe older trailers and floor plans. Where two files differ, treat both as wrong.
-3. **All testing lies ahead.** Each of the [25 computer tests](reports/gate-4/virtual-tests.md) still has to pass in full, and all [75 real tests](reports/gate-4/physical-tests.md) are waiting to start.
+3. **All testing lies ahead.** Each of the [25 computer tests](reports/gate-4/virtual-tests.md) still has to pass in full, and all [76 real tests](reports/gate-4/physical-tests.md) are waiting to start.
 4. **Every professional signature is still missing.** What needs a professional is in [SAFETY.md](SAFETY.md).
 
 ## How far each thing is

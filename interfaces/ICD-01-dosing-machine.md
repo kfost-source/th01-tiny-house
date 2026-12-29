@@ -49,7 +49,7 @@ Read 2026-12-24 from the public repository `kfost-source/nutrient-dosing-machine
 
 **Owner's choice (DEC-002): this machine is used as it is.** The rows marked "does not fit" are open work, not reasons to change it. For the layout: reserve 1,000 x 610 x 1,080 mm plus access, over the axles, and empty it before towing.
 
-**Place in the house (floor plan 5, replaces DEC-013's place):** sun side, x 3,206 to 4,203 mm from the inside of the front wall. Taking it out needs a ramp or lift. Its mount for the road, a diagonal tube and three pins, is in `reports/gate-3/garden-dosing-base.md`; both are still to be built and tried.
+**Place in the house (floor plan 5, replaces DEC-013's place):** sun side, x 3,206 to 4,203 mm from the inside of the front wall. Taking it out needs a ramp or lift. Its holder stays on, road and parked: two bars, two legs, a sheet, shoes at the wall (`reports/gate-3/dosing-hold.md`, DEC-089); both are still to be built and tried.
 
 **Three signals cut its power from outside, by a relay that latches on house power; the machine itself is not changed:**
 

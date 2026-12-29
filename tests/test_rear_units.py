@@ -98,3 +98,20 @@ def test_rings_in_the_aisle_carry_steps_crates_and_stops():
     front, both, new = AR.lift()
     assert both + AR.STOP["rear"][0] + 2 * .7 < 4.05 and front + AR.STOP["front"][0] + .7 < 4.05 and new + .7 < 2.5          # kN, straps tightened to 0.7; 4.05 from fixing_points.py
     assert all(x1 <= 4636 for x0, x1, y0, y1 in AR.plates(AR.FAR)) and AR.shear()["glue"] < 1          # clear of the wall's inside angle
+
+
+def test_garden_wall_plates_clear_each_other_and_the_wheel_cover():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "sim/fixings"))
+    import garden_wall as GW
+    P = [GW.RACK, GW.TRAYS, *GW.SHOES]; apart = lambda a, b: max(a[0] - b[1], b[0] - a[1], a[2] - b[3], b[2] - a[3])
+    assert min(apart(a, b) for i, a in enumerate(P) for b in P[i + 1:]) >= 5 and all(p[2] >= GW.COVER[2] + 15 for p in GW.SHOES) and GW.RACK[3] <= GW.HOLE[2] - 10
+
+
+def test_steps_and_crates_tied_down_stay_inside_their_ring_plates():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "sim/fixings"))
+    import aisle_loads as AL
+    r, p, u, _ = AL.solve(AL.CRATES, AL.ties(AL.CRATES, 3884, 4575, True), (0, 0, -1)); down = p["floor"] + sum(-v[2] for v in r.values())
+    assert abs(down - 1.5 * 9.81 * 66.5) < 1 or abs(p["floor"] - sum(v[2] for v in r.values()) - 1.5 * 9.81 * 66.5) < 1          # floor carries the weight and the straps' pull
+    w = AL.worst(); assert not [n for n in w if "come to rest" in n]
+    assert max(v for n, (v, _) in w.items() if n.startswith("ring x 3884")) < 4050 > 1000 and max(v for n, (v, _) in w.items() if n.startswith("ring x 4575")) < 2500
+    assert max(v for n, (v, _) in w.items() if "corner lifts" in n) < 95          # height of the stops' corners
