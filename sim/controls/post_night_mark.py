@@ -47,14 +47,27 @@ def first_call(x, rule):
         if called(x[j], x[max(0, j - 3)] - x[j], rule): return j
 
 
+def nights(r, tr, coldest, under):
+    """Nights a year with a call at 80%, by the hour from which it counts and by the program's eighth round (a lowest half that fills at the post wakes nobody). The coldest hour of the night lies in [coldest, under)."""
+    h, t = r.hour.values, r.temp_air.values; low = np.minimum(tr["A"], tr["B"]); up = np.diff(low, prepend=low[0]); night = (np.arange(len(h)) + 3) // 24; ok, least = [], 1.
+    for k in range(1, night.max() + 1):
+        i = np.flatnonzero((night == k) & ((h >= 21) | (h < 7)))      # walk() keeps the level at the END of each hour: entry 0 is the clock at 22:00, the last one 7:00
+        if len(i) < 10 or not coldest <= t[i].min() < under: continue
+        under80, falls, full = low[i] <= .8, up[i] <= 0, np.flatnonzero(low[i] >= .9); g = full[0] if len(full) else 99; least = min(least, low[i][g:].min()) if g < 10 else least
+        ok.append((1, under80.any(), under80[1:].any(), (under80 & falls).any(), (under80 & falls)[1:].any(), (under80 & (up[i] < .04))[1:].any(), g < 10 and under80[g:].any(), g <= 0, g <= 1, g <= 2, g <= 3, g == 99))
+    names = "nights,mark_alone_from_22,mark_alone_from_23,round_8_from_22,round_8_from_23,round_8_from_23_meter_in_whole_percent,after_90_percent_was_reached,full_90_by_22,by_23,by_24,by_1,without_90_all_night".split(","); return dict(zip(names, (round(float(v) / 3, 1) for v in np.sum(ok, axis=0)))) | dict(least_level_after_90=round(float(least), 2)) if ok else None
+
+
 def main():
-    house = {s: P.house(s) for s in SITES}; out = dict(false_calls={}, failures={})
+    house = {s: P.house(s) for s in SITES}; out = dict(false_calls={}, round_8={}, failures={})
     for s in SITES:
         r, p = house[s]; leaky = (r, p | {("heating", "A"): np.minimum(p["heating", "A"] * 1.5, P.UNIT_A)}); h = r.hour.values; t = r.temp_air.values; night = (np.arange(len(h)) + 3) // 24; at = (h >= 21) | (h < 7)
         cold = np.full(night.max() + 1, 99.); np.minimum.at(cold, night[at], t[at]); cold = cold[night]
         for post, lim in P.LIMIT.items():
             for help, tight in ((False, True), (True, True), (False, False), (True, False)):
-                tr = P.walk(house[s] if tight else leaky, lim, help, levels=True)[1]; low = np.minimum(tr["A"], tr["B"]); fall = np.maximum(*(-np.diff(tr[b], prepend=tr[b][0]) for b in "AB")) / 2
+                tr = P.walk(house[s] if tight else leaky, lim, help, levels=True)[1]; low = np.minimum(tr["A"], tr["B"])
+                out["round_8"][f"{s}, {post}, {'garden unit helps' if help else 'rooms unit alone'}{'' if tight else ', half as much heat lost again'}"] = dict(all_frost=nights(r, tr, -99, 0), minus_5_to_10=nights(r, tr, -5, 10))
+                fall = np.maximum(*(-np.diff(tr[b], prepend=tr[b][0]) for b in "AB")) / 2
                 hit = lambda rule, floor: round(len(set(night[at & (t < 0) & (cold >= floor) & called(low, fall, rule)])) / 3)
                 out["false_calls"][f"{s}, {post}, {'garden unit helps' if help else 'rooms unit alone'}{'' if tight else ', half as much heat lost again'}"] = dict(biggest_fall_in_30_min_points=round(fall[at & (t < 0)].max() * 100, 1), **{n: dict(all_frost=hit(v, -99), down_to_minus_10=hit(v, -10), down_to_minus_5=hit(v, -5)) for n, v in RULES.items()})
     # real failures on nights people may be aboard after every trial (-10 C is the widest line ever named), every third hour, from the level of that hour and from 95%

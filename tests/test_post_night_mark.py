@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""The proposal for the battery mark on frost nights on a post: numbers as post-night-alarm.md prints them, and the rule itself."""
+"""The battery mark on cold nights on a post: numbers as post-night-alarm.md prints them, and the rule itself."""
 import json, sys
 from pathlib import Path
 
@@ -37,3 +37,21 @@ def test_a_dead_charger_flat_out_is_called_by_the_mark():
     x = M.after_failure(need, [np.zeros(60)] * 5, 0, .95)
     j = M.first_call(x, M.RULES["70%"])
     assert x[j] <= .7 < x[j - 1] and M.first_call(x, M.RULES["70% or fall"]) == 3
+
+
+def test_the_false_calls_come_at_22_and_end_by_23():
+    q = RUN["round_8"]
+    good = [v["minus_5_to_10"] for k, v in q.items() if "120 V" in k]
+    assert len(good) == 20 and all(v["round_8_from_23"] == 0 for v in good)
+    every = [w for v in q.values() for w in v.values()]
+    assert all(w["after_90_percent_was_reached"] == 0 and w["least_level_after_90"] >= .84 for w in every)
+    m = q["Minneapolis, 120 V, garden unit helps"]["minus_5_to_10"]
+    assert [m[k] for k in ("round_8_from_22", "full_90_by_22", "by_23", "by_24")] == [66.7, 4.3, 78.7, 145.7]
+
+
+def test_the_first_entry_of_a_night_is_the_clock_at_22():
+    import pandas as pd
+    h = np.arange(72) % 24
+    level = np.where(h == 21, .75, .95)      # low only at the end of hour 21, so at 22:00
+    n = M.nights(pd.DataFrame(dict(hour=h, temp_air=5.)), dict(A=level, B=level), -5, 10)
+    assert n["round_8_from_22"] > 0 and n["round_8_from_23"] == 0 and n["full_90_by_22"] == 0 and n["by_23"] > 0
