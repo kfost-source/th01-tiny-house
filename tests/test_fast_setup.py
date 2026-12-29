@@ -30,7 +30,7 @@ def test_safety_comes_before_going_in(people, windy, changes):
         mine = sorted((a, b) for a, b, who in out.values() if w in who); assert all(x[1] <= y[0] + 1e-9 for x, y in zip(mine, mine[1:])), "one job at a time"
 
 def test_same_steps_as_the_older_list():
-    assert set(fast.OLD) - set(fast.STEPS) == {"S15", "S17"}
+    assert set(fast.OLD) - set(fast.STEPS) == {"S17"}
     assert all(fast.STEPS[i]["clock"] == "enter" for i, x in fast.OLD.items() if x["stage"] == "enter")
 
 def test_changes_never_remove_a_step_or_add_time():

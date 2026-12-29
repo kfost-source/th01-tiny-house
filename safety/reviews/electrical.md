@@ -38,7 +38,7 @@
 | E6 | Can wrong shore wiring, a generator or a truck lead make any metal part live? | |
 | E7 | Does the frost lock stop every source with any one part broken? | |
 | E8 | What does the battery do if the packs switch off in full sun? | |
-| E9 | Eight loose ground panels ride along; connecting them is forbidden for now. What would make them acceptable with visitors and children near? | |
+| E9 | No longer asked: the ground panels left the design (DEC-093), solar panels are on the roof only | |
 | E10 | Does the red switch leave anything alive that a fire fighter could touch? What must the sign outside say? | |
 | E11 | May the dosing machine and water pipes stay where they are drawn? | |
 | E12 | Which measurements do you want before first power, and which each year? | |

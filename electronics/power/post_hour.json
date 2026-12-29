@@ -1,0 +1,627 @@
+[
+ {
+  "site": "Denver",
+  "all": {
+   "kw": 3.96,
+   "amps": 33.0,
+   "A": 2.81,
+   "B": 1.15,
+   "hour": 19,
+   "month": 1,
+   "outdoors": -22.1,
+   "made_of": "heating 1.10, water heater 0.60, garden lamps 0.43, frost heater, everyday 0.40, sockets 0.30, lights and devices 0.23",
+   "most_A": 2.83,
+   "most_B": 1.83
+  },
+  "lived in": {
+   "kw": 3.25,
+   "amps": 27.0,
+   "A": 1.73,
+   "B": 1.52,
+   "hour": 18,
+   "month": 8,
+   "outdoors": 15.4,
+   "made_of": "cooking 0.70, garden lamps 0.48, water heater 0.35, sockets 0.30, heating 0.27, drying 0.24",
+   "most_A": 2.43,
+   "most_B": 1.53
+  },
+  "hours_over_24A_a_year": 221,
+  "hours_over_12A_a_year": {
+   "A": 1233,
+   "B": 32
+  },
+  "day_kwh_most": 55.1,
+  "worst_month_kwh_a_day": [
+   39.6,
+   37.0
+  ],
+  "walk, 120 V, rooms' unit alone": {
+   "A": {
+    "lowest_percent": 46,
+    "lowest_over_3C": 72,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 78
+   },
+   "B": {
+    "lowest_percent": 91,
+    "lowest_over_3C": 94,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 0,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 63,
+   "frost_nights_all_out": 0
+  },
+  "walk, 120 V, garden unit helps": {
+   "A": {
+    "lowest_percent": 63,
+    "lowest_over_3C": 72,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 49
+   },
+   "B": {
+    "lowest_percent": 85,
+    "lowest_over_3C": 94,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 277,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 39,
+   "frost_nights_all_out": 0
+  },
+  "walk, 108 V, rooms' unit alone": {
+   "A": {
+    "lowest_percent": 22,
+    "lowest_over_3C": 65,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 163
+   },
+   "B": {
+    "lowest_percent": 89,
+    "lowest_over_3C": 92,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 0,
+   "strict_saver_hours": 1,
+   "frost_nights_wake": 100,
+   "frost_nights_all_out": 0
+  },
+  "walk, 108 V, garden unit helps": {
+   "A": {
+    "lowest_percent": 43,
+    "lowest_over_3C": 65,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 123
+   },
+   "B": {
+    "lowest_percent": 71,
+    "lowest_over_3C": 92,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 547,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 77,
+   "frost_nights_all_out": 0
+  }
+ },
+ {
+  "site": "Minneapolis",
+  "all": {
+   "kw": 3.96,
+   "amps": 33.0,
+   "A": 2.78,
+   "B": 1.18,
+   "hour": 19,
+   "month": 1,
+   "outdoors": -24.6,
+   "made_of": "heating 1.10, water heater 0.60, frost heater, everyday 0.44, garden lamps 0.39, sockets 0.30, lights and devices 0.23",
+   "most_A": 2.9,
+   "most_B": 1.84
+  },
+  "lived in": {
+   "kw": 3.31,
+   "amps": 27.6,
+   "A": 1.78,
+   "B": 1.54,
+   "hour": 18,
+   "month": 10,
+   "outdoors": 13.0,
+   "made_of": "cooking 0.70, garden lamps 0.50, water heater 0.35, heating 0.31, sockets 0.30, drying 0.25",
+   "most_A": 2.48,
+   "most_B": 1.56
+  },
+  "hours_over_24A_a_year": 572,
+  "hours_over_12A_a_year": {
+   "A": 1641,
+   "B": 210
+  },
+  "day_kwh_most": 69.4,
+  "worst_month_kwh_a_day": [
+   49.4,
+   43.8
+  ],
+  "walk, 120 V, rooms' unit alone": {
+   "A": {
+    "lowest_percent": 19,
+    "lowest_over_3C": 71,
+    "lamps_fast_air_kwh_a_year": 1,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 161
+   },
+   "B": {
+    "lowest_percent": 84,
+    "lowest_over_3C": 94,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 0,
+   "strict_saver_hours": 2,
+   "frost_nights_wake": 106,
+   "frost_nights_all_out": 1
+  },
+  "walk, 120 V, garden unit helps": {
+   "A": {
+    "lowest_percent": 50,
+    "lowest_over_3C": 71,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 131
+   },
+   "B": {
+    "lowest_percent": 73,
+    "lowest_over_3C": 94,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 495,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 83,
+   "frost_nights_all_out": 0
+  },
+  "walk, 108 V, rooms' unit alone": {
+   "A": {
+    "lowest_percent": 9,
+    "lowest_over_3C": 63,
+    "lamps_fast_air_kwh_a_year": 22,
+    "hot_water_sockets_cooker_kwh_a_year": 11,
+    "all_heat_kwh_a_year": 3,
+    "evenings_under_80_a_year": 248
+   },
+   "B": {
+    "lowest_percent": 80,
+    "lowest_over_3C": 92,
+    "lamps_fast_air_kwh_a_year": 17,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 0,
+   "strict_saver_hours": 83,
+   "frost_nights_wake": 120,
+   "frost_nights_all_out": 9
+  },
+  "walk, 108 V, garden unit helps": {
+   "A": {
+    "lowest_percent": 20,
+    "lowest_over_3C": 63,
+    "lamps_fast_air_kwh_a_year": 2,
+    "hot_water_sockets_cooker_kwh_a_year": 1,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 233
+   },
+   "B": {
+    "lowest_percent": 32,
+    "lowest_over_3C": 92,
+    "lamps_fast_air_kwh_a_year": 2,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 7
+   },
+   "hours_helped_a_year": 809,
+   "strict_saver_hours": 4,
+   "frost_nights_wake": 116,
+   "frost_nights_all_out": 0
+  }
+ },
+ {
+  "site": "Seattle",
+  "all": {
+   "kw": 3.78,
+   "amps": 31.5,
+   "A": 2.84,
+   "B": 0.95,
+   "hour": 19,
+   "month": 12,
+   "outdoors": 5.2,
+   "made_of": "heating 0.90, garden lamps 0.82, water heater 0.60, sockets 0.30, drying 0.29, lights and devices 0.23",
+   "most_A": 2.84,
+   "most_B": 1.7
+  },
+  "lived in": {
+   "kw": 3.78,
+   "amps": 31.5,
+   "A": 2.84,
+   "B": 0.95,
+   "hour": 19,
+   "month": 12,
+   "outdoors": 5.2,
+   "made_of": "heating 0.90, garden lamps 0.82, water heater 0.60, sockets 0.30, drying 0.29, lights and devices 0.23",
+   "most_A": 2.84,
+   "most_B": 1.7
+  },
+  "hours_over_24A_a_year": 501,
+  "hours_over_12A_a_year": {
+   "A": 1674,
+   "B": 174
+  },
+  "day_kwh_most": 49.9,
+  "worst_month_kwh_a_day": [
+   38.3,
+   38.3
+  ],
+  "walk, 120 V, rooms' unit alone": {
+   "A": {
+    "lowest_percent": 54,
+    "lowest_over_3C": 54,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 247
+   },
+   "B": {
+    "lowest_percent": 92,
+    "lowest_over_3C": 92,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 0,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 9,
+   "frost_nights_all_out": 0
+  },
+  "walk, 120 V, garden unit helps": {
+   "A": {
+    "lowest_percent": 54,
+    "lowest_over_3C": 54,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 237
+   },
+   "B": {
+    "lowest_percent": 92,
+    "lowest_over_3C": 92,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 317,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 6,
+   "frost_nights_all_out": 0
+  },
+  "walk, 108 V, rooms' unit alone": {
+   "A": {
+    "lowest_percent": 44,
+    "lowest_over_3C": 44,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 328
+   },
+   "B": {
+    "lowest_percent": 90,
+    "lowest_over_3C": 90,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 0,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 11,
+   "frost_nights_all_out": 0
+  },
+  "walk, 108 V, garden unit helps": {
+   "A": {
+    "lowest_percent": 44,
+    "lowest_over_3C": 44,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 327
+   },
+   "B": {
+    "lowest_percent": 90,
+    "lowest_over_3C": 90,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 552,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 11,
+   "frost_nights_all_out": 0
+  }
+ },
+ {
+  "site": "Phoenix",
+  "all": {
+   "kw": 3.61,
+   "amps": 30.1,
+   "A": 1.93,
+   "B": 1.68,
+   "hour": 18,
+   "month": 12,
+   "outdoors": 13.9,
+   "made_of": "garden lamps 0.82, cooking 0.70, water heater 0.35, heating 0.31, sockets 0.30, drying 0.23",
+   "most_A": 2.38,
+   "most_B": 1.68
+  },
+  "lived in": {
+   "kw": 3.61,
+   "amps": 30.1,
+   "A": 1.93,
+   "B": 1.68,
+   "hour": 18,
+   "month": 12,
+   "outdoors": 13.9,
+   "made_of": "garden lamps 0.82, cooking 0.70, water heater 0.35, heating 0.31, sockets 0.30, drying 0.23",
+   "most_A": 2.38,
+   "most_B": 1.68
+  },
+  "hours_over_24A_a_year": 204,
+  "hours_over_12A_a_year": {
+   "A": 1082,
+   "B": 139
+  },
+  "day_kwh_most": 39.9,
+  "worst_month_kwh_a_day": [
+   37.3,
+   37.3
+  ],
+  "walk, 120 V, rooms' unit alone": {
+   "A": {
+    "lowest_percent": 67,
+    "lowest_over_3C": 67,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 8
+   },
+   "B": {
+    "lowest_percent": 92,
+    "lowest_over_3C": 92,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 0,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 0,
+   "frost_nights_all_out": 0
+  },
+  "walk, 120 V, garden unit helps": {
+   "A": {
+    "lowest_percent": 67,
+    "lowest_over_3C": 67,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 8
+   },
+   "B": {
+    "lowest_percent": 92,
+    "lowest_over_3C": 92,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 12,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 0,
+   "frost_nights_all_out": 0
+  },
+  "walk, 108 V, rooms' unit alone": {
+   "A": {
+    "lowest_percent": 59,
+    "lowest_over_3C": 59,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 45
+   },
+   "B": {
+    "lowest_percent": 91,
+    "lowest_over_3C": 91,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 0,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 0,
+   "frost_nights_all_out": 0
+  },
+  "walk, 108 V, garden unit helps": {
+   "A": {
+    "lowest_percent": 59,
+    "lowest_over_3C": 59,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 44
+   },
+   "B": {
+    "lowest_percent": 91,
+    "lowest_over_3C": 91,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 52,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 0,
+   "frost_nights_all_out": 0
+  }
+ },
+ {
+  "site": "Atlanta",
+  "all": {
+   "kw": 3.61,
+   "amps": 30.0,
+   "A": 1.92,
+   "B": 1.68,
+   "hour": 18,
+   "month": 12,
+   "outdoors": 9.8,
+   "made_of": "garden lamps 0.82, cooking 0.70, water heater 0.35, heating 0.31, sockets 0.30, drying 0.24",
+   "most_A": 2.65,
+   "most_B": 1.68
+  },
+  "lived in": {
+   "kw": 3.61,
+   "amps": 30.0,
+   "A": 1.92,
+   "B": 1.68,
+   "hour": 18,
+   "month": 12,
+   "outdoors": 9.8,
+   "made_of": "garden lamps 0.82, cooking 0.70, water heater 0.35, heating 0.31, sockets 0.30, drying 0.24",
+   "most_A": 2.64,
+   "most_B": 1.68
+  },
+  "hours_over_24A_a_year": 394,
+  "hours_over_12A_a_year": {
+   "A": 1326,
+   "B": 243
+  },
+  "day_kwh_most": 42.0,
+  "worst_month_kwh_a_day": [
+   36.5,
+   36.5
+  ],
+  "walk, 120 V, rooms' unit alone": {
+   "A": {
+    "lowest_percent": 66,
+    "lowest_over_3C": 66,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 88
+   },
+   "B": {
+    "lowest_percent": 92,
+    "lowest_over_3C": 92,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 0,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 9,
+   "frost_nights_all_out": 0
+  },
+  "walk, 120 V, garden unit helps": {
+   "A": {
+    "lowest_percent": 66,
+    "lowest_over_3C": 66,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 78
+   },
+   "B": {
+    "lowest_percent": 92,
+    "lowest_over_3C": 92,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 137,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 5,
+   "frost_nights_all_out": 0
+  },
+  "walk, 108 V, rooms' unit alone": {
+   "A": {
+    "lowest_percent": 58,
+    "lowest_over_3C": 59,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 201
+   },
+   "B": {
+    "lowest_percent": 91,
+    "lowest_over_3C": 91,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 0,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 22,
+   "frost_nights_all_out": 0
+  },
+  "walk, 108 V, garden unit helps": {
+   "A": {
+    "lowest_percent": 59,
+    "lowest_over_3C": 59,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 185
+   },
+   "B": {
+    "lowest_percent": 91,
+    "lowest_over_3C": 91,
+    "lamps_fast_air_kwh_a_year": 0,
+    "hot_water_sockets_cooker_kwh_a_year": 0,
+    "all_heat_kwh_a_year": 0,
+    "evenings_under_80_a_year": 0
+   },
+   "hours_helped_a_year": 287,
+   "strict_saver_hours": 0,
+   "frost_nights_wake": 17,
+   "frost_nights_all_out": 0
+  }
+ }
+]

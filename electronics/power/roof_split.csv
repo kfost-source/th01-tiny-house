@@ -1,0 +1,61 @@
+way,case,worn,city,normal_days,saving_days,short_days,outside_kwh_year,use_a_kwh_day,use_b_kwh_day
+third pair changes over,no garden,False,Denver,71,108,187,1412,9.5,5.2
+third pair fixed on half A,no garden,False,Denver,46,137,182,1401,9.5,5.2
+third pair fixed on half B,no garden,False,Denver,0,0,365,1988,9.5,5.2
+three panels on each half,no garden,False,Denver,4,85,276,1547,9.5,5.2
+third pair changes over,no garden,True,Denver,27,97,242,1573,9.5,5.2
+third pair fixed on half A,no garden,True,Denver,13,116,236,1560,9.5,5.2
+third pair fixed on half B,no garden,True,Denver,0,0,365,2138,9.5,5.2
+three panels on each half,no garden,True,Denver,0,35,330,1737,9.5,5.2
+third pair changes over,with the garden's machines,False,Denver,21,137,208,1560,9.5,7.6
+third pair fixed on half A,with the garden's machines,False,Denver,0,107,258,1574,9.5,7.6
+third pair fixed on half B,with the garden's machines,False,Denver,0,0,365,2066,9.5,7.6
+three panels on each half,with the garden's machines,False,Denver,4,85,276,1646,9.5,7.6
+third pair changes over,no garden,False,Minneapolis,14,79,272,2734,11.1,5.9
+third pair fixed on half A,no garden,False,Minneapolis,11,88,266,2714,11.1,5.9
+third pair fixed on half B,no garden,False,Minneapolis,0,0,365,3180,11.1,5.9
+three panels on each half,no garden,False,Minneapolis,0,37,328,2849,11.1,5.9
+third pair changes over,no garden,True,Minneapolis,4,48,314,2917,11.1,5.9
+third pair fixed on half A,no garden,True,Minneapolis,5,63,297,2890,11.1,5.9
+third pair fixed on half B,no garden,True,Minneapolis,0,0,365,3290,11.1,5.9
+three panels on each half,no garden,True,Minneapolis,0,14,351,3002,11.1,5.9
+third pair changes over,with the garden's machines,False,Minneapolis,5,71,289,2926,11.1,8.3
+third pair fixed on half A,with the garden's machines,False,Minneapolis,0,55,310,2926,11.1,8.3
+third pair fixed on half B,with the garden's machines,False,Minneapolis,0,0,365,3284,11.1,8.3
+three panels on each half,with the garden's machines,False,Minneapolis,0,37,328,2979,11.1,8.3
+third pair changes over,no garden,False,Seattle,42,71,252,1686,9.5,4.6
+third pair fixed on half A,no garden,False,Seattle,33,91,241,1676,9.5,4.6
+third pair fixed on half B,no garden,False,Seattle,0,0,365,2085,9.5,4.6
+three panels on each half,no garden,False,Seattle,1,71,294,1773,9.5,4.6
+third pair changes over,no garden,True,Seattle,11,77,277,1831,9.5,4.6
+third pair fixed on half A,no garden,True,Seattle,7,93,266,1815,9.5,4.6
+third pair fixed on half B,no garden,True,Seattle,0,0,365,2204,9.5,4.6
+three panels on each half,no garden,True,Seattle,0,40,325,1914,9.5,4.6
+third pair changes over,with the garden's machines,False,Seattle,10,90,265,1865,9.5,7.0
+third pair fixed on half A,with the garden's machines,False,Seattle,0,97,268,1849,9.5,7.0
+third pair fixed on half B,with the garden's machines,False,Seattle,0,0,365,2188,9.5,7.0
+three panels on each half,with the garden's machines,False,Seattle,1,71,294,1903,9.5,7.0
+third pair changes over,no garden,False,Phoenix,57,58,250,1143,9.4,6.1
+third pair fixed on half A,no garden,False,Phoenix,29,81,256,1138,9.4,6.1
+third pair fixed on half B,no garden,False,Phoenix,0,0,365,1757,9.4,6.1
+three panels on each half,no garden,False,Phoenix,1,62,302,1252,9.4,6.1
+third pair changes over,no garden,True,Phoenix,18,63,284,1396,9.4,6.1
+third pair fixed on half A,no garden,True,Phoenix,6,68,291,1397,9.4,6.1
+third pair fixed on half B,no garden,True,Phoenix,0,0,365,1925,9.4,6.1
+three panels on each half,no garden,True,Phoenix,0,18,347,1495,9.4,6.1
+third pair changes over,with the garden's machines,False,Phoenix,17,83,266,1316,9.4,8.4
+third pair fixed on half A,with the garden's machines,False,Phoenix,0,65,300,1335,9.4,8.4
+third pair fixed on half B,with the garden's machines,False,Phoenix,0,0,365,1798,9.4,8.4
+three panels on each half,with the garden's machines,False,Phoenix,1,62,302,1360,9.4,8.4
+third pair changes over,no garden,False,Atlanta,7,89,269,1106,9.4,6.0
+third pair fixed on half A,no garden,False,Atlanta,7,80,278,1092,9.4,6.0
+third pair fixed on half B,no garden,False,Atlanta,0,0,365,1653,9.4,6.0
+three panels on each half,no garden,False,Atlanta,0,24,341,1225,9.4,6.0
+third pair changes over,no garden,True,Atlanta,1,41,323,1380,9.4,6.0
+third pair fixed on half A,no garden,True,Atlanta,1,47,317,1364,9.4,6.0
+third pair fixed on half B,no garden,True,Atlanta,0,0,365,1800,9.4,6.0
+three panels on each half,no garden,True,Atlanta,0,12,354,1452,9.4,6.0
+third pair changes over,with the garden's machines,False,Atlanta,2,71,293,1311,9.4,8.3
+third pair fixed on half A,with the garden's machines,False,Atlanta,0,36,329,1310,9.4,8.3
+third pair fixed on half B,with the garden's machines,False,Atlanta,0,0,365,1719,9.4,8.3
+three panels on each half,with the garden's machines,False,Atlanta,0,24,341,1349,9.4,8.3

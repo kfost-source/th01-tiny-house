@@ -118,15 +118,15 @@
   "one_mat_holds_5_c_down_to_c": -27
  },
  "overflow": {
-  "metres": 1.33,
-  "kg": 0.21,
+  "metres": 1.26,
+  "kg": 0.2,
   "litres_a_second_before_the_notch": 0.39,
   "the_same_one_degree_out": 0.32,
   "falls": true,
-  "pipe_ends_from_the_door_m": 1.01
+  "pipe_ends_from_the_door_m": 0.9
  },
  "overflow_end": {
-  "open_down_to_c": -31
+  "open_down_to_c": -39
  },
  "vent": {
   "bath window": {
@@ -168,7 +168,7 @@
   "bed air intake": {
    "m": 4.65,
    "level_m": 4.61,
-   "over_its_top_m": 0.55,
+   "over_its_top_m": 0.57,
    "ok": true
   },
   "hood air flap": {

@@ -29,7 +29,6 @@ truck_items:            # at: [x0, y0, z0], size: [dx, dy, dz], or place: cab or
   shore cord and surge guard:           {kg: 7.5, at: [-430, -420, 0], size: [700, 110, 200], label: ASSUMED, why: "electronics/power/system.yaml; size ASSUMED"}
   "closed box E, on prop and cord":     {kg: 17, own: 4, at: [-430, -622, 200], size: [800, 310, 200], label: ASSUMED, why: "13 kg of belongings"}
   "closed box F, by the tailgate":      {kg: 12.5, own: 3.5, at: [920, 325, 0], size: [250, 400, 300], label: ASSUMED, why: "9 kg of belongings"}
-  "ground panel anchors, on the wheel box": {kg: 11, at: [-440, -845, 230], size: [500, 130, 150], label: ASSUMED, why: "DEC-028, 3 kg more by DEC-072; size a guess"}
   "strap gear, battery driver": {kg: 43, at: [-1310, 272, 0], size: [850, 330, 380], label: ASSUMED, why: "strap gear 23, battery driver with its bar 20 (sim/service/anchors.yaml, gate4/anchor-stand-in-plan); size a guess. The house anchors stay at each place, coordinator 2026-12-25, provisional"}
   "pads and small parts of the test tripod, on box E": {kg: 8.9, at: [-200, -762, 400], size: [450, 450, 90], label: ASSUMED, why: "18 kg for the tripod in the same report less tubes, head plate and chain; three pads of 450 x 450 mm, 30 each with their steel plate"}
   "closed box G, hoist, scale and tools of the pull test": {kg: 17, at: [370, -640, 0], size: [269, 328, 400], label: ASSUMED, why: "21 kg in the same report less 4 for the blankets; the push pole does not fit in; size a guess, about 30 litres inside"}

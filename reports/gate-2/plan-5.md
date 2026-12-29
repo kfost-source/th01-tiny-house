@@ -10,8 +10,8 @@
 
 | | Value | Evidence |
 | --- | --- | --- |
-| Weight on the road | about 5,547 kg of 5,670, with 120 kg of belongings in the truck | CALCULATED; the weight study's list (`sim/weight/chosen/`, 5,655 likely, 5,745 in the middle, with frame version 1.1, no separate dryer and the new door steps) counts for the sum, this one for the balance |
-| Hitch share | 19.3% by this list; the weight study counts 20.6% and that one goes; at least 18.8 asked | CALCULATED, axles 5.63 m behind the pin; the whole play of the axles is left for the weighing |
+| Weight on the road | about 5,547 kg of 5,670, with 120 kg of belongings in the truck | CALCULATED; the weight study's list (`sim/weight/chosen/`, 5,544 likely, 5,628 in the middle, with frame version 1.1, no separate dryer and the new door steps) counts for the sum, this one for the balance |
+| Hitch share | 19.3% by this list; the weight study counts 20.7% and that one goes; at least 18.8 asked | CALCULATED, axles 5.63 m behind the pin; the whole play of the axles is left for the weighing |
 | Load over the truck | 141 kg of 145 | CALCULATED |
 | Growing area | trays 1.10 m², vine wall 1.61, high shelf 0.56, low shelves 1.20 | CALCULATED; the garden study's own count differs, it leaves out what cannot be reached |
 | Storage | 1.0 m³ by share of box, not measured in real litres | CALCULATED, shares ASSUMED |
@@ -93,14 +93,14 @@ Share of daytime hours when three quarters of the lower room has 300 lux or more
 - The battery leads' duct shares the space behind the food drawers with the bay's air pipe. Electrical and fire still have to read it.
 - The machine's front mount needs garden's longer floor plate, still to be drawn. Its 24 V switch hangs on the garden front's rear post. A folding tub of 36 L stands in the entrance cupboard for the rinse ([places](plan-5-places.md)); whether the machine's cleaning needs its own of 60 L is for its thread to say.
 - Outdoor units one above the other: the 150 mm between them is ASSUMED and the maker's yes to stacking is needed before buying. Gas from a leak outdoors could reach that door.
-- How the doors open after the front has slid down, where the eight loose panels go in a storm, and headroom at the bed: still to be worked out.
+- How the doors open after the front has slid down and headroom at the bed: still to be worked out.
 - A frame part crosses the front dirty tank (trailer study).
 - Upper gas pipes are drawn in their road position only. Steps are drawn as packets.
 - The full test suite, which GitHub runs with the pull request. Nothing is in Onshape.
 
 ## Checks
 
-- Plan check: nothing missing. FreeCAD to STEP 4653 of 4653, to Blender 5583 of 5583, PASS. Clash check PASS, 597 close pairs, 0 unplanned.
-- The drawing tool ends with FAIL on weight, 5,764 kg: for each budget line it takes the largest of drawn, planned and old budget.
+- Plan check: nothing missing. FreeCAD to STEP 4638 of 4638, to Blender 5565 of 5565, PASS. Clash check PASS, 597 close pairs, 0 unplanned.
+- The drawing tool's weight check passes since the ground panels are out (DEC-093): 5,652 kg of 5,670. For each budget line it takes the largest of drawn, planned and old budget.
 - Plan 3 and plan 4 were read by the interior thread. Plan 5 was read by the compliance thread (`reports/gate-3/plan-5-against-rules.md`, commit 7aada45), before the dosing machine moved. It read the state fffbbb7e again and called it good enough to draw (024dbb9d). **The changes after that are still to be read.**
 - Run it: `PANELS=6 python interior/short/plan.py`, then `interior/short/cad_plan.py`, `interior/short/finalists.py short daylight`, `pytest tests/test_interior_short.py`.

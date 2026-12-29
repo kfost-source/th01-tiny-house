@@ -202,18 +202,67 @@ On `gate3/collect-after-124` 094eb6be, after the interior's DEC-092 (`../gate-2/
 | --- | --- |
 | 23, taking off | A stand with a winch takes 42 kg before a latch opens; strip of paper as the sign, cords clipped on last, blocks, belts, painted mark. Crates between two stop bars, two belts, four loops, straps at 60 kg of pull at most, **two crossed and a third straight along the house over the steps and over the crates each** (y 1,090, shell's be29d809, `../gate-3/shell-open-points.md` section 4e: with one strap lost nothing lifts), 20 mm free to the rear wall. Both people outside; one goes in by the front door |
 | 19, hanging | The stand carries, two long boards under the wheels, hook 1 opens only when every wheel stands. Handrail named |
-| 8, packing | 517 kg (1,140 lb); rack 74.2 of 75 kg; rear axle 4,160 lb left at least, weighed with a full tank; highest places one by one; ground boards on the front steps |
+| 8, packing | 512 kg (1,129 lb); rack 74.2 of 75 kg; rear axle 4,160 lb left at least, weighed with a full tank; highest places one by one; ground boards on the front steps |
 | 6, 7, 10, 21 | Front steps out of the truck only after boxes and boards; the two long ladders are the slide and go on the rack last; box F goes in after the steps; push the glass door until its stay clicks |
+
+**Wiring's lines, added the same night (`gate3/wiring-post-and-relays` 4fc5989e, `reports/gate-3/wiring-post-and-relays.md`, still to be merged):** the shore plug's hatch is shut right after plugging in (page 12) and looked at in the evening round (page 3); ice off the sill with a broom before anybody bends there (pages 5, 12); the doorway fan's button (card 3); five monthly tries at the dosing machine (page 20, linked from 17), and its lamp after a blackout (page 17). For wiring: page 20 lets the 9 L float stop the feed pump alone, as its section 5 draws it, while its list of tries asks for machine, valve and lamp as well. These lines are read by their author only.
 
 **A separate reader (Claude, a second program run, no person): 15 findings, worst a height limit up to 6 cm too generous on the packing page, ladders on the rack while they are needed as a slide, and a hook that opened before the wheels stood.** Worked in or listed here; the mends are read by their author only.
 
 **Open, for the interior**
 
-1. **Crates at home: the rear handrail (1,005 long, x 3,650 to 4,655) then lies 400 lower and runs about 184 mm into the folded steps.** `steps-on-and-off.md` lays it straight on the floor; it has no place in that case. CALCULATED from its own figures.
+1. **Settled by the interior (378c700d):** without the crates the rear handrail (1,005 long) has no place, so both crates always ride along, empty or full. Pages 8 and 23 say it. Driving with them stays forbidden until the pull test.
 2. How hands take boards and foot panels off, and put blocks and belts on, while the flight hangs on the stand: the pages say from the side, winch at rest.
 3. Can the one on the ground reach the rear stop bar at x 3,834, about 0.8 m inside the door?
 4. Where the two stand while the flight is turned in the truck's bed.
-5. The stand's minutes: set up, used twice, taken apart, bars and belts. The clock of 18:16 leaves them out, and its page says so.
-6. The rear door's loose plate (9 kg on the crates) against plate and flight as one piece: still two answers, point 11 above.
+5. The stand's minutes: the interior now gives 95 for taking both flights off and 90 for hanging them (`../gate-2/steps-on-and-off.md`), against 20 and 20 in the clock of 18:16. The review of the moving day decides first; until then page 10 says the steps need more.
+6. **Settled by the interior:** one landing plate, part of the folded flight; the loose one was a leftover.
 
 Points 4, 12 and 14 above are answered on paper by the stand, apart from the trial.
+
+## Solar panels on the roof only (2026-12-29)
+
+On `gate3/solar-on-roof` ddf641e4, after the owner's decision DEC-093. **The ground panels are out of card 8, pages 1, 2 and 10, guides 1, 5 and 6, the moving-day clock and the service counts.** The evening before a move takes 2 hours 10 in place of 2 hours 50: 24 minutes for the panels, 15 for the dosing machine's bolts, since its holder stays on. The day itself stays at 18:16 for 100 miles. One person alone: set-up 3.2 hours in place of 3.6, pack-down 3.0 in place of 3.4. Every minute ASSUMED.
+
+Page 17 read with the new trough: its water goes into a cup with a sponge **before** the trough comes off, then into the can. Read by its author only.
+
+**A separate reader's findings, passed on by the shared numbers thread, mended the same night on 349bf375:** the leak tape's plug on page 17 (out before the trough, in before the reset) and on page 20 (tape in the tray, tape in the trough, plug, each on its own); the ban on panels on the ground back in guide 5 (SAF-09); what to do when the hitch is too light on page 2; 87 kg of solar panels in guide 4. **Bedtime on a post, second state of the same night:** the evening decides early. A half under 90% at 20:00: leave then. The reading at 22:00, after the last hot water, only confirms; short even then: into the vehicle and leave.
+
+The mark at 20:00 is PROVISIONAL and SIMULATED (`../../sim/controls/evening_mark.py`, nights with a coldest hour from -5 to +10 °C). On a weak or a good post, of the nights that showed 90% at 22:00 none had less than 89% at 20:00. **The price: with the full garden few nights pass.** Denver 57 of 207 on a good post, Phoenix 77 of 110, Minneapolis 4 of 152, Atlanta 3 of 136, Seattle none of 259. **And 90% at 20:00 is no promise:** at 22:00 it still holds on 48 to 95% of such nights on a good post in four cities; Seattle has almost none. Waiting until midnight would pass 146 of 152 in Minneapolis, at the price of leaving at midnight when it fails. The cure is climate's next try, the water heated before dinner. Read by their author only.
+
+## Rear steps out of use (2026-12-29)
+
+**The rear steps stay out of use until a new design has passed its trials.** The outdoor climate units moved 60 mm toward the sun side (climate, `../gate-3/units-inside-width.md` at 01da80ca on `gate3/units-inside-width`, section 3). On paper the landing's handrail now runs 19 mm into them and the stand 35 mm (CALCULATED by climate, read here).
+
+**What follows today: nobody sleeps, cooks or plugs in,** because the pages ask for steps at both doors before each of these. That rule stays as strict as before.
+
+| Page | Now |
+| --- | --- |
+| 19, 23, 21 | Box at the top: rear flight stays off; the front one's order stays, itself stopped until the stand's trials |
+| Signs, page 21 | Inside one sign in place of the gas sign, which returns with the new steps: no steps, a drop of 3 ft (0.85 m), use the front door; blocked: bar off, jump clear, feet together, walk on upright. Outside: keep off |
+| Cards 1, 6 | The rear glass door stays the last way when the front is blocked, now with the drop named. Card 13 says how to jump and names the bar |
+| 1, 4, guides 1 and 6, first page | "Stopped" or "new design" beside each line that asks for the rear steps; the red bar stays across the open glass door during work under the units |
+
+**The rear door is outside the count of ways out** (`../gate-3/rear-wall-leak.md`): bed windows, front door and bath window carry that count.
+
+**A separate reader (Claude, a second program run, no person) had ten findings, the worst: the fire card sent people to the rear door without a word on the red bar across it.** Nine are worked in, read by their author only. The tenth, "by the front door" in place of "by a door with steps", is left: the words stay right when the rear steps return.
+
+**Open:** when the front legs fail, the rear doorway may stand higher than 0.85 m (no calculation yet). The red bar has to lift off with one hand from inside, in the dark; it has no drawing yet (interior). Where the rear flight is kept meanwhile: page 19 keeps it out of the house. A jump of 0.85 m past two leak trays 528 mm apart is untried.
+
+**Wind without straps:** shell's limit for the house on its own legs on dry ground is 13 m/s in place of 13.5 (4d959df2, CALCULATED). Less 7 for a wrong forecast it gives 6 as before, and card 8 is stricter: without straps nobody sleeps, and everybody leaves at 8. So only the table in [anchors-or-not.md](anchors-or-not.md) changes.
+
+## Wiring's last answers (2026-12-29)
+
+From `../gate-3/solar-on-roof-wiring.md` and `wiring-post-and-relays.md` (7aa739a9, `gate3/wiring-roof-only`); an electrician still has to judge both.
+
+| Page | Now |
+| --- | --- |
+| 12 | House end first, hatch shut, hands off; the cord goes into the post only when one sits at the meter and the other stands clear; read before and after the breaker. Hatch found open at night: shore off, breaker off, cord out of the post, then shut it |
+| 3 | The hatch is looked at from 3 ft (1 m), hands off |
+| 17 | Both plugs at the can out first, 15 seconds, then the coupling; both plugs back last. No lamp, no reset on an ordinary day; a real stop still needs the reset |
+| 20 | Six tries: tray and trough one after the other |
+| Guide 5 | Table anew |
+
+**Guide 5's table was far too kind and is replaced.** It still held the older count with 27 kWh and more sun: 115 days with outside power in Denver, 150 in Atlanta. Wiring's count with six roof panels and 23.6 kWh gives 182 and 278 without a garden, 258 and 329 with the garden's machines (SIMULATED, `electronics/power/roof_split.csv`, read here line by line, run by wiring). Seattle and Phoenix are 241 and 256, Minneapolis 266. The page now says that half the year or more needs a post, and that a heat wave without one means leaving: in Phoenix three days without a post hold in 44 of 100 starts, 35 with a worn battery.
+
+Read by their author only.

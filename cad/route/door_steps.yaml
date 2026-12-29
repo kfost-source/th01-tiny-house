@@ -5,7 +5,6 @@
 plan: gooseneck-7400
 blocks:              # last read from the plan file of DEC-084; the plan file wins when it is there
   rear steps: [2490, 3834, 860, 1545, 0, 198]
-  top plate at the glass door: [3960, 4207, 860, 1520, 470, 495]
 holder: {bar: [50, 8], leg_z: [486, 708], play: 1, hole: 26}      # legs end 2 under the jaws' floor
 pin: {d: 25, z: 521, past: 10}
 arm: {side: 60, wall: 5, y: [760, 1407], z: 547, pin: [16, 930], plates: [90, 6]}      # y was from 745: thicker base plate and doubler push the sleeve's floor out to 758.4

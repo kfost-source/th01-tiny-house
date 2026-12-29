@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""What the rule "no ground panels on wet or dewy ground" takes away in each month, for five cities.   python electronics/power/ground_ban.py
+"""HISTORY since DEC-093, solar panels on the roof only. What the rule "no ground panels on wet or dewy ground" takes away in each month, for five cities.   python electronics/power/ground_ban.py
 Writes ground_ban_months.csv. A day is wet if the air reaches the limit between midnight and 11; the panels stay away all that day. The limit is ASSUMED: the weather files hold no dew and no rain."""
 import csv
 from pathlib import Path

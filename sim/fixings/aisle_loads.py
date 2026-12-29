@@ -13,10 +13,10 @@ STEPS = dict(kg=60, at=(3162, 1202, 99), foot=(2490, 3834, 894, 1511), top=198, 
 CRATES = dict(kg=66.5, at=(4247, 1200, 388), foot=(3950, 4544, 926, 1474), top=655, bars=(60, 60))          # top: over what lies on the crates
 
 
-def ties(b, x0, x1, loops=False):
+def ties(b, x0, x1, loops=False, third=False):
     """[name, points along the tie, tension before the drive]. The straps lie as a cross; the four loops start at one pair of rings and go round the far end of what lies on the crates."""
     a, c, _, _ = b["foot"]; t = b["top"]; m = b["at"][1]
-    out = [("strap " + n, [(x0, p, 0), (a, p + (q - p) * .1, t), (c, q - (q - p) * .1, t), (x1, q, 0)], TIGHT) for n, p, q in (("1", *Y), ("2", *Y[::-1]))]
+    out = [("strap " + n, [(x0, p, 0), (a, p + (q - p) * .1, t), (c, q - (q - p) * .1, t), (x1, q, 0)], TIGHT) for n, p, q in (("1", *Y), ("2", *Y[::-1]), *([("3", Y[0], Y[0])] if third else []))]          # 3: straight along y 1,090, the side nearer the middle
     if loops: out += [(f"loop, {w}, {i + 1}", [(x, p, 0), (e, p, 560)], SNUG) for w, x, e in (("holds rearward", x0, 4664), ("holds forward", x1, 3655)) for i, p in enumerate(Y)]
     return out
 
@@ -59,8 +59,8 @@ def lifted(b, push, end):
     return push * b["bars"][end] / 80
 
 
-def worst(low=False, **k):
-    A, B = ties(STEPS, FRONT, SHARED), ties(dict(CRATES, top=400) if low else CRATES, SHARED, REAR, True); out = {}; see = lambda n, v, why: out.__setitem__(n, (v, why)) if v > out.get(n, (0,))[0] else None
+def worst(low=False, third=False, **k):
+    A, B = ties(STEPS, FRONT, SHARED, third=third), ties(dict(CRATES, top=400) if low else CRATES, SHARED, REAR, True, third); out = {}; see = lambda n, v, why: out.__setitem__(n, (v, why)) if v > out.get(n, (0,))[0] else None
     lost = [None, *(n for n, _, _ in A), *("crates' " + n for n, _, _ in B), *((x, y) for x in (FRONT, SHARED, REAR) for y in Y)]
     for name, cases in (("one at a time", P.CASES[:6]), ("all at 60%", P.CASES[6:])):
         for c in cases:
@@ -74,10 +74,10 @@ def worst(low=False, **k):
                 for w in ("front bar", "rear bar"): see(f"push on the crates' {w}, {name}", pb[w], why); see(f"push on the steps' {w}, {name}", pa[w], why)
                 see(f"push sideways, crates, {name}", max(pb["sun side"], pb["door side"]), why)
                 for w, b, u in (("steps", STEPS, ua), ("crates", CRATES, ub)):
-                    a, e, l, r = b["foot"]; top = [u[:3] + np.cross(u[3:], (np.array(q_, float) - b["at"]) / 1000) for q_ in ((x, y, b["top"]) for x in (a, e) for y in (l, r))]; see(f"{w}: top moves lengthwise, mm, {name}", max(abs(t[0]) for t in top), why); see(f"{w}: top moves sideways, mm, {name}", max(abs(t[1]) for t in top), why); see(f"{w}: a corner lifts, mm, {name}", max(t[2] for t in top), why)
+                    a, e, l, r = b["foot"]; top = [u[:3] + np.cross(u[3:], (np.array(q_, float) - b["at"]) / 1000) for q_ in ((x, y, b["top"]) for x in (a, e) for y in (l, r))]; see(f"{w}: top moves lengthwise, mm, {name}", max(abs(t[0]) for t in top), why); see(f"{w}: top moves sideways, mm, {name}", max(abs(t[1]) for t in top), why); see(f"{w}: a corner lifts, mm, {name}", max(t[2] for t in top), why); isinstance(o, str) and see(f"{w}: a corner lifts with a strap or loop lost, mm, {name}", max(t[2] for t in top) + 1e-3, why)
     return out
 
 
 if __name__ == "__main__":
-    for title, k in (("as chosen", {}), ("webbing half as stiff", dict(ea=EA / 2)), ("webbing twice as stiff", dict(ea=EA * 2)), ("bars twice as stiff", dict(k_bar=2 * along(), k_side=4000.)), ("bars half as stiff", dict(k_bar=along() / 2, k_side=1000.)), ("bars twice as stiff, webbing half", dict(k_bar=2 * along(), k_side=4000., ea=EA / 2)), ("no play", dict(gap=0.)), ("3 of play", dict(gap=3.)), ("webbing over the crates alone, 400 high", dict(low=True))):
+    for title, k in (("as chosen", {}), ("webbing half as stiff", dict(ea=EA / 2)), ("webbing twice as stiff", dict(ea=EA * 2)), ("bars twice as stiff", dict(k_bar=2 * along(), k_side=4000.)), ("bars half as stiff", dict(k_bar=along() / 2, k_side=1000.)), ("bars twice as stiff, webbing half", dict(k_bar=2 * along(), k_side=4000., ea=EA / 2)), ("no play", dict(gap=0.)), ("3 of play", dict(gap=3.)), ("webbing over the crates alone, 400 high", dict(low=True)), ("a third strap over each load", dict(third=True)), ("a third strap, webbing half as stiff", dict(third=True, ea=EA / 2))):
         print("==", title); [print(f"{n}: {v:.0f}   {w}") for n, (v, w) in sorted(worst(**k).items())]

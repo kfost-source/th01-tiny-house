@@ -52,6 +52,6 @@ def test_results_are_current():
 
 
 def test_rear_axle_by_hand():
-    """Whole load on the axle: 1,225 x 0.989 + 150 x 0.385 + 439 + 60 kg = 1,768 kg = 3,898 lb; a bare gas Ford has 7,230 - 2,880 = 4,350."""
-    a = L.axle(); assert a["full"] == pytest.approx(3898, abs=6) and a["left"]["Ford F-350 gas"][2] == pytest.approx(452, abs=6) and a["placed"] < a["full"]
+    """Whole load on the axle: 1,225 x 0.989 + 150 x 0.385 + 428 + 60 kg = 1,757 kg = 3,874 lb; a bare gas Ford has 7,230 - 2,880 = 4,350."""
+    a = L.axle(); assert a["full"] == pytest.approx(3874, abs=6) and a["left"]["Ford F-350 gas"][2] == pytest.approx(476, abs=6) and a["placed"] < a["full"]
     assert min(v[1] for v in a["left"].values()) > 0        # every truck listed, bare, even if its published weight left the fuel out

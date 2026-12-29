@@ -4,13 +4,13 @@
 
 **Question:** in what order would the house be built, with which jigs, tools, skills and hours, who must be licensed, where does somebody else look, and what might it cost?
 
-**Answer:** in 84 steps on 11 pages, for the shorter gooseneck the owner chose on 2026-12-25. About **3,300 hours of work**, of which 740 by paid professionals (builders alone about 2,600, range 1,400 to 4,550). With two people at full time and one or two helpers on about 15 days, **about 20 months** (15 to 30). **All bills together about $458,000** (8 of 10 draws between $342,000 and $604,000; [why, and what would be cheaper](why-it-costs.md); [what to do first with real money](first-money.md)), without the builders' own time, a truck, land, or this design work. The build still has to wait.
+**Answer:** in 84 steps on 11 pages, for the shorter gooseneck the owner chose on 2026-12-25. About **3,300 hours of work**, of which 740 by paid professionals (builders alone about 2,600, range 1,400 to 4,550). With two people at full time and one or two helpers on about 15 days, **about 20 months** (15 to 30). **All bills together about $453,000** (8 of 10 draws between $338,000 and $598,000; [why, and what would be cheaper](why-it-costs.md); [what to do first with real money](first-money.md)), without the builders' own time, a truck, land, or this design work. The build still has to wait.
 
 **Cost is a wide guess, quotes still to come.** The lines with a shop price behind them are a small part. This is one house, built once, with bought panels, a vacuum glass skylight, a dosing machine and paid engineers. A plain owner-built tiny house is reported at $25,000 to 45,000 for its shell materials and $60,000 to 95,000 finished ([Beancount, a bookkeeping blog](https://beancount.io/blog/2026/09/25/pricing-tiny-home-build-true-cogs-lumber-labor-guide.md)).
 
 **Changed on 2026-12-25,** likely values before shipping, tax and reserve: diesel heater and its cans out, -$3,700 and one step (another was added since, for switching on after the ground anchors); kitchen window out, -$1,200; a floor battery (23.6 kWh) for six packs. More visits of an inspector and a second high-voltage test, +$4,000. Windows counted as designed, triple glass in glass-fibre frames instead of vacuum glass, -$4,900; the second climate unit is the same ACiQ. **Newest: both batteries lie side by side in one place low in the floor, between the axle tubes** (`reports/gate-3/floor-pack.md`). The fire floor, gas pipes, guard and the insulated entry steps bring five new steps, about 160 hours of yours, 30 of professionals and one month: $438,000 became $444,000. The welded battery ring (F4) and the smoke door of the bed (I5) are two more, and $3,500 for the battery's ring, tubes, fire floor, guard and pipes was too little: $8,000 by a rough sum. **Together about $457,000 now.** Still without a price: the glass-fibre ladders and entry steps. The battery has no public price, so $11,600 is the price of another one. **No spare heater is counted.** What to do when both climate units stop in frost is with the owner.
 
-**The eight ground panels are cargo only.** The sum still holds them, about $3,500, because the owner wants to keep them, but **no step wires them** (DEC-039). Connecting them is an option, forbidden until the electrical design and a licensed electrician agree in writing; then they get their own steps and step R6 is repeated.
+**Solar panels on the roof only since 2026-12-28** (owner, DEC-093): the eight ground panels are out, about $5,000 less with shipping and reserve. The two solar controllers they needed are still in the sum.
 
 **Places and sizes follow floor plan 5, frozen on 2026-12-25** (`reports/gate-2/plan-5.md`, on branch `gate2/interior-short` until it is merged).
 
@@ -50,7 +50,7 @@ These are still being designed, so the steps name them but give no bolts, places
 | Share of the weight on the hitch, and so the axle place | 19.4% with floor plan 5, by calculation; the rules allow 21% at most, the frame 1,225 kg | R1, R2 |
 | Ground anchors | Kind, number, test load and the frame for the pull are in review | R10 |
 | Battery in the floor, two MG RS230 in one place | Working design with positions; released drawing, maker's yes and a CAD try of the way in from above between the rails still to come, guard on a jack still to be shown | F4, T3, F1, E2, E1, R3, F2, E6, F3 |
-| Plates for bolts inside the panels | A list of 248 points, about 77 kg; 11 things ask too much, 23 plates collide, 7 things without a place. **No panel is ordered before that is empty** | S1, S2, I2 |
+| Plates for bolts inside the panels | A list of 249 points, about 75 kg; 11 things ask too much, 22 plates collide, 7 things without a place. **No panel is ordered before that is empty** | S1, S2, I2 |
 | Smoke door of the bed | Sketch; 453 mm of stairs left beside it, still to be tried | I5 |
 | Indoor climate units | Troughs and closed boxes are both given up; the units hang bare on the rear wall with gas fans under them; gas test and the maker's yes to stacking open | C2, C5 |
 | Ladder points, glass-fibre ladders, insulated entry steps | Sketches or nothing; no maker found; strength of the wall still to be shown | S2, S9, I3, R12 |
@@ -78,21 +78,21 @@ Middle amounts, from [results.md](results.md):
 
 | | |
 | --- | --- |
-| Parts and materials | $182,200 |
+| Parts and materials | $178,500 |
 | Chassis: frame, axles, brakes, coupler, legs | $31,500 |
 | Licensed trades | $72,800 |
 | Tests, inspections, engineers' reviews | $39,200 |
 | Tools and jigs | $14,400 |
 | Hall rent, 20 months | $52,400 |
-| Shipping and tax | $26,100 |
-| Reserve for forgotten things | $38,900 |
-| **Two owners do all work that needs no licence** | **$457,300** (341,900 to 603,700) |
-| Building work, if it is paid at $60 an hour | $172,200 |
-| **Everybody is paid** | **$630,500** (455,600 to 861,100) |
+| Shipping and tax | $25,700 |
+| Reserve for forgotten things | $38,300 |
+| **Two owners do all work that needs no licence** | **$452,600** (338,100 to 598,100) |
+| Building work, if it is paid at $60 an hour | $172,100 |
+| **Everybody is paid** | **$625,800** (451,800 to 855,600) |
 
 **Left out:** most of the 76 real tests, $44,000 to 130,000 for the 44 that have a price, in [the test plan](../reports/gate-4/physical-tests.md) (only $3,000 is counted here), the ball in the truck bed, the truck, the new neck's bent corners, legs with more lift.
 
-The first total is the one quoted everywhere: it always left out the owners' own hours. With a hall of their own, two owners come to about $404,800. "Licensed trades" follows this plan as well as the law: some states may let an owner do part of it.
+The first total is the one quoted everywhere: it always left out the owners' own hours. With a hall of their own, two owners come to about $400,300. "Licensed trades" follows this plan as well as the law: some states may let an owner do part of it.
 
 **Why so much more than the parts list:** that list prices 33 of 44 lines, about $26,800, and has no body panels, windows, frame, furniture, wiring, tanks or dosing machine.
 

@@ -1,6 +1,6 @@
 {
  "parts": 1896,
- "new": 148,
+ "new": 161,
  "meant": [
   [
    "cold 1 water bay",
@@ -311,6 +311,51 @@
    "PS-101",
    "WAT-FRS-2003 water treatment",
    97200
+  ],
+  [
+   "holder rib and foot of the pressure tank 1",
+   "WAT-FRS-2003 water treatment",
+   28800
+  ],
+  [
+   "holder rib and foot of the pressure tank 2",
+   "WAT-FRS-2003 water treatment",
+   28800
+  ],
+  [
+   "holder upright of rib 1",
+   "WAT-FRS-2003 water treatment",
+   22699
+  ],
+  [
+   "holder upright of rib 2",
+   "WAT-FRS-2003 water treatment",
+   22699
+  ],
+  [
+   "holder pump's arm",
+   "WAT-FRS-2003 water treatment",
+   39200
+  ],
+  [
+   "holder pump's back plate",
+   "WAT-FRS-2003 water treatment",
+   56960
+  ],
+  [
+   "holder tongue over the two cold switches",
+   "WAT-FRS-2003 water treatment",
+   12705
+  ],
+  [
+   "holder filter's angle, finger 1",
+   "WAT-FRS-2003 water treatment",
+   15810
+  ],
+  [
+   "holder filter's angle, finger 2",
+   "WAT-FRS-2003 water treatment",
+   16740
   ]
  ],
  "among_themselves": [

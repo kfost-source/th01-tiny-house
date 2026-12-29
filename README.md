@@ -7,7 +7,7 @@ TH-01 is an open design for one towable house for two people. It is meant to gro
 
 ## What fails today, and what is still to be shown
 
-We keep a list of [59 things that must be true before anyone sleeps in the house or tows it](reports/gate-4/before-people.md). By our own sums **29 fail, 24 are still to be shown and 6 hold in part. All of them still need proof.** The worst among them:
+We keep a list of [60 things that must be true before anyone sleeps in the house or tows it](reports/gate-4/before-people.md). By our own sums **29 fail, 25 are still to be shown and 6 hold in part. All of them still need proof.** The worst among them:
 
 **Sleeping in it**
 

@@ -6,7 +6,7 @@ from math import atan, cos, degrees, hypot, radians, sin, tan
 import steps as S
 STAND = dict(clear=830, tube=40, high=1250, foot=450, kg=18.0, bar_u=30, rollers=60)      # clear width between the uprights, their height, wheels' contact to each side along u, weight, rollers to each side of the uprights' line; nearest the uprights come to the house, outside the guard bar, whose outer face is at u -9
 SILL = dict(u=-203, z=845, block=58, inner=-500, outer=180, over=10)      # wall's outer face; blocks under the lower links, places from the packet's middle; the outer pair hangs on hinges, swung up, and springs down once past the rollers; air over the sill
-STAY = dict(wall=340, leaf=350, wide=150, load=890, factor=1.5, pipe=((380, 590), 112))      # glass door: eyes' distances from the hinge line on wall and leaf; second position, degrees; push at the leaf's outer edge, N; battery gas pipes on the wall, from and to off the hinge line, how far they stand out
+STAY = dict(wall=280, leaf=350, wide=150, load=890, factor=1.5, pipe=((380, 590), 112))      # glass door: eyes' distances from the hinge line on wall and leaf; second position, degrees; push at the leaf's outer edge, N; battery gas pipes on the wall, from and to off the hinge line, how far they stand out
 SLOPE = .05                                        # greatest slope of the ground, chosen
 
 
