@@ -76,7 +76,7 @@ House straps, meter and red switch as on page 23. The front stop bar is already 
 
 **Rack: 74.2 of 75 kg,** its own 10 counted in. That is full.
 
-**Truck's rear axle:** 3,852 lb by the places of the load, 4,101 with everything named here counted on it in full (`front_steps.py`), 4,100 is the buying rule; with belongings at the booked 120 kg about 56 more. **So the rule has to go up by about 60 lb, or that much stays out of the truck.** The loading plan decides.
+**Truck's rear axle:** 3,852 lb by the places of the load, 4,101 with everything named here counted on it in full (`front_steps.py`), 4,157 with belongings at the booked 120 kg. **The buying rule went up from 4,100 to 4,160 lb for it** ([trucks against it](../gate-1/truck-and-licence.md#newest-load-which-trucks-still-pass)).
 
 **Crates left at home?** Then plate, beam, posts and stool lie in the same order straight on the floor, 400 lower, between the same bars and straps.
 

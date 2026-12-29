@@ -157,18 +157,18 @@ The front steps are no longer on this list: with their plate, arms and the landi
 - **The hitch scale must still show 1,070 to 1,225 kg, house level** (provisional; the frame that carries it is still to be proven). **About 20.6% are expected: 1,167 kg at 5,670 kg, the heaviest house allowed to drive, 58 under the most the scale may show, and 1,182 at the middle weight.** Both count crates and chairs aboard; while they stay at home the hitch gets about 6 kg more (CALCULATED with the take-out list). It was 1,178 in revisions 29 and 30, before the crates moved behind the folded steps, and 1,196 before that: neck steel went out, and the garden's feed tank moved to the rear corner. Read it to one point of share either way, about 60 kg. The axles are planned at 5,610 mm behind the pin, 20 further forward than drawn. The sway study's own sum gives 1,222 at 5,670. An earlier count said 1,150 to 1,175: a separate reader found belongings, furniture and cables placed too far back in it. Rough, from hand positions, `sim/weight/chosen/balance.py`.
 - **Weigh near home first.** At a public scale nothing can be left behind.
 - **Never:** fire extinguishers, alarms, escape ladders, eye rinse, first aid, entry steps, house anchors and straps, chocks, the 20 L of drinking water, the water around the roots, the battery, any part that holds the house together.
-- **Not simply into the truck:** it has about 97 kg to spare by a sticker of 4,500 lb, and by the loading plan no room.
+- **Not simply into the truck:** it has about 49 kg to spare by a sticker of 4,500 lb, and by the loading plan no room.
 
 ## The truck
 
 | | kg |
 | --- | --- |
 | Two people, hitch kit | 210 |
-| Load: loading plan 439, less seats and other things 21 and boxes A and C 11, plus front steps with plate and arms 80, landing rails 9, table and stools 14 | 510 |
+| Load: loading plan 439, less seats and other things 21 and boxes A and C 11, plus front steps with plate and arms 80, landing rails 9, table and stools 14; and by DEC-092 stand for the steps 18, ground boards 11.2, plate holders 5, foot panels, handrail's posts; summed by `sim/loading/front_steps.py`, 531 with 94 kg of belongings, here with 120. **Careful side: the front flight's posts and foot panels, 14 kg, may be in it twice** | 557 |
 | Hitch at its limit as shown, provisional | 1,225 |
-| **Together** | **1,945 kg, 4,287 lb** |
+| **Together** | **1,992 kg, 4,391 lb** |
 
-**Wanted: a door sticker of at least 4,500 lb** (SAF-05), which leaves about 97 kg; 4,200 lb were enough until the front steps grew. **No truck is proven yet:** the best single-wheel example in `gooseneck.md` has 3,807 lb. Single rear wheels and a truck rated at most 13,500 lb keep truck and house within 26,000 lb of ratings (legal study, in review). Rear axle rating minus the weighed empty rear axle: the load needs about 4,050 lb of it with the heavier front steps and the landing rails, counted in full on the axle; 4,100 is the rule for buying, so 50 lb are left ([loading plan](../gate-4/loading-plan.md)). The sticker on the truck itself counts.
+**Wanted: a door sticker of at least 4,500 lb** (SAF-05), which leaves about 49 kg, and nothing once both people weigh 100 kg; 4,200 lb were enough until the front steps grew. **No truck is proven yet:** the best single-wheel example in `gooseneck.md` has 3,807 lb. Single rear wheels and a truck rated at most 13,500 lb keep truck and house within 26,000 lb of ratings (legal study, in review). Rear axle rating minus the weighed empty rear axle: the load needs 4,101 lb of it, 4,157 with 120 kg of belongings, counted in full on the axle; **4,160 is the rule for buying since 2026-12-29** ([loading plan](../gate-4/loading-plan.md)). The sticker on the truck itself counts.
 
 ## Rules that come with the weight
 

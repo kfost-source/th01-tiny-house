@@ -49,7 +49,7 @@ def way_in():
 
 
 def axle():
-    """What the load adds to the empty rear axle, lb: each thing in its place; everything counted in full on it (the buying rule, 4,100)."""
+    """What the load adds to the empty rear axle, lb: each thing in its place; everything counted in full on it (the buying rule, 4,160)."""
     keep, T = dict(L.P["truck_items"]), L.P["truck_items"]
     try:
         for k in GONE: del T[k]
