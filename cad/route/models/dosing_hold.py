@@ -110,9 +110,16 @@ def small(add, al, ss):
     try: add(2171, "Second hose round the drain's upper part, ends over the leak tray", G.tube("_outer", G.D["bend"], [tuple(s0), B, tuple(last)]), pe)
     finally: del G.D["tubes"]["_outer"]
     ring = lambda r, r1, at, way, n: Plane(origin=at, z_dir=way) * (Cylinder(r, n, align=MID) - Pos(0, 0, -1) * Cylinder(r1, n + 2, align=MID)); r1 = own / 2 + FIT
-    add(2172, "Plug between drain and second hose, closes it above", ring(i / 2 - FIT, r1, s0, u, q["plug"]), ("FIN-QO-SEAL", "rubber")); way = last - Vector(*B); n = 6; at = last - way.normalized() * 12; P_ = Plane(origin=at, z_dir=way)
-    star = P_ * (Cylinder(i / 2 - FIT, n, align=MID) & (Cylinder(r1 + 1.2, n, align=MID) + Box(i + 2, 3, n, align=MID) + Box(3, i + 2, n, align=MID))) - P_ * Pos(0, 0, -1) * Cylinder(r1, n + 2, align=MID)
-    add(2173, "Star that keeps the second hose off the drain and lets water pass", star, ("FIN-QO-SEAL", "rubber"))
+    seal = ("FIN-QO-SEAL", "rubber"); lead = lambda end, way: ring(i / 2 - FIT, r1, end - way.normalized() * 12, way, 6) & Plane(origin=end - way.normalized() * 13, z_dir=way) * (Cylinder(r1 + 1.2, 8, align=MID) + Box(i + 2, 3, 8, align=MID) + Box(3, i + 2, 8, align=MID))
+    b = D["boot"]; ro, t = b["outlet"] / 2, b["wall"]; bx = b["x"]; way = u.normalized(); long = (s0 - Vector(*A)).length + b["over"]; run = lambda r, n: Plane(origin=A, z_dir=u) * Cylinder(r, n, align=MID); on = (A[1], A[2])
+    add(2172, "Boot over the machine's outlet, the elbow and the second hose's top", rod(2 * (ro + t), *bx, on, "x") + run(o / 2 + FIT + t, long) - rod(2 * ro, bx[0] + t, bx[1] + 1, on, "x") - run(o / 2 + FIT, long + 1), seal)
+    add(2173, "Star that keeps the upper second hose off the drain and lets water pass", lead(last, last - Vector(*B)), seal)
+    pts = dr[2][1]; a, b = Vector(*C), Vector(*pts[1]); s1 = Vector(*B) + (a - Vector(*B)) * ((q["low_x"] - B[0]) / (C[0] - B[0])) if q["low_x"] < C[0] else a + (b - a) * ((q["low_x"] - C[0]) / (b.X - C[0])); foot = Vector(b.X, b.Y, q["low_z"])
+    G.D["tubes"]["_outer"] = (o, i)
+    try: add(2174, "Second hose round the drain's lower part, open over the leak tray", G.tube("_outer", dr[2][0], [tuple(s1), tuple(b), tuple(foot)]), pe)
+    finally: del G.D["tubes"]["_outer"]
+    add(2175, "Plug that closes the lower second hose over the coupling", ring(i / 2 - FIT, r1, foot, Vector(0, 0, 1), q["plug"]), seal); add(2176, "Star that keeps the lower second hose off the drain and lets water pass", lead(s1, s1 - b), seal)
+    q = D["bead"]; add(2177, "Bead of sealant on the wheel cover's edge beside the tray", box(q["x"], q["y"], (cover, cover + q["high"])), seal)
 
 
 def model(p):
