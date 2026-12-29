@@ -30,7 +30,7 @@ def test_way_into_the_truck():
 
 
 def test_door_stay_clears_the_gas_pipes():
-    q = H.stay(); assert q["leaf_to_pipes"] > 100 and H.STAY["wide"] < q["touches_at"] and H.STAY["wall"] < H.STAY["pipe"][0][0] - 20
+    q = H.stay(); assert q["leaf_to_pipes"] > 100 and H.STAY["wide"] < q["touches_at"] and H.STAY["wall"] < H.STAY["pipe"][0][0] - 45 - 20      # 45: bolts beside the eye
 
 
 def test_kept_results(): assert (ROOT / "sim/door-steps/handling.txt").read_text(encoding="utf-8") == H.report()

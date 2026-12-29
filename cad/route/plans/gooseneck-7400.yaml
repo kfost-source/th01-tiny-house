@@ -189,6 +189,8 @@ blocks:
   - {name: 'stop bar of the folded steps, rear', kind: space, number: TH01-INT-STR-2031-A, boxes: [[3834, 3854, 864, 1541, 0, 60]], kg: {interior: 3.3}, label: ASSUMED}
   - {name: 'stop bar of the crates, front', kind: space, number: TH01-INT-STR-2032-A, boxes: [[3925, 3945, 895, 1505, 0, 60]], kg: {interior: 2.2}, label: ASSUMED}
   - {name: 'stop bar of the crates, rear', kind: space, number: TH01-INT-STR-2033-A, boxes: [[4607, 4627, 895, 1505, 0, 60]], kg: {interior: 5.5}, label: ASSUMED}
+  - {name: 'third strap, over the folded steps', kind: space, number: TH01-INT-STR-2034-A, boxes: [[2440, 3884, 1077, 1103, 198, 202]], kg: {interior: 0.6}, label: ASSUMED}
+  - {name: 'third strap, over the crates', kind: space, number: TH01-INT-STR-2035-A, boxes: [[3944, 4575, 1077, 1103, 546, 550]], kg: {interior: 0.6}, label: ASSUMED}
   - {name: bath curtain, kind: space, number: TH01-INT-LIN-2010-A, boxes: [[1181, 1209, 900, 1608, 20, 2050]], kg: {interior: 1.6}, label: ASSUMED}
   - {name: 'front side lamp, sun side', kind: space, number: TH01-CHA-GRD-2006-A, boxes: [[-2540, -2445, -146, -140, 1215, 1240]], kg: {rear_guard_tape: 0.1}, label: ASSUMED}
   - {name: 'front side lamp, door side', kind: space, number: TH01-CHA-GRD-2007-A, boxes: [[-2540, -2445, 2286, 2292, 1215, 1240]], kg: {rear_guard_tape: 0.1}, label: ASSUMED}
@@ -196,7 +198,7 @@ blocks:
   - {name: 'front side reflector, door side', kind: space, number: TH01-CHA-GRD-2009-A, boxes: [[-120, -25, 2286, 2292, 190, 250]], kg: {rear_guard_tape: 0.1}, label: ASSUMED}
   - {name: 'rear side lamp and reflector, sun side', kind: space, number: TH01-CHA-GRD-2010-A, boxes: [[4690, 4785, -146, -140, 190, 250]], kg: {rear_guard_tape: 0.1}, label: ASSUMED}
   - {name: 'rear side lamp and reflector, door side', kind: space, number: TH01-CHA-GRD-2011-A, boxes: [[4690, 4785, 2286, 2292, 190, 250]], kg: {rear_guard_tape: 0.1}, label: ASSUMED}
-  - {name: 'stay of the glass door, against the wall', kind: space, number: TH01-CHA-GRD-2012-A, boxes: [[4815, 4843, 345, 865, 40, 70]], kg: {rear_guard_tape: 1.6}, label: ASSUMED}
+  - {name: 'stay of the glass door, against the wall', kind: space, number: TH01-CHA-GRD-2012-A, boxes: [[4815, 4838, 405, 868, 65, 95]], kg: {rear_guard_tape: 1.6}, label: ASSUMED}
   - {name: roof panel far 1, kind: space, number: TH01-PWR-SOL-2001-A, boxes: [[-2516, -462, 1143, 2235, 2600, 2635]], kg: {solar: 14}, label: ASSUMED}
   - {name: roof panel far 2, kind: space, number: TH01-PWR-SOL-2002-A, boxes: [[-452, 1602, 1143, 2235, 2600, 2635]], kg: {solar: 14}, label: ASSUMED}
   - {name: roof panel sun 1, kind: space, number: TH01-PWR-SOL-2003-A, boxes: [[-2516, -462, -64, 1028, 2600, 2635]], kg: {solar: 14}, label: ASSUMED}
@@ -259,4 +261,4 @@ undrawn:
   - {line: chassis, item: neck, kg: 354.6, at: [-1150, 1073, 900]}
   - {line: chassis, item: lower frame, kg: 827.4, at: [2338, 1073, -290]}
   - {line: chassis, item: axles and wheels, kg: 415.0, at: [3193, 1073, -440]}
-list_kg: {power_wiring: 187.0, interior: 501.6, garden_doser: 382.1, water_system: 171.9, bathroom: 60.3, raised_part: 64.5, climate: 177.0, rear_guard_tape: 37.2, battery: 515.0, automation: 45.5, solar: 194.0, safety: 34.0, shell: 931.9, windows_doors: 321.0, small_items: 157.0, travel_water: 27.0, cargo: 150.0, chassis: 1597.0}
+list_kg: {power_wiring: 187.0, interior: 502.8, garden_doser: 382.1, water_system: 171.9, bathroom: 60.3, raised_part: 64.5, climate: 177.0, rear_guard_tape: 37.2, battery: 515.0, automation: 45.5, solar: 194.0, safety: 34.0, shell: 931.9, windows_doors: 321.0, small_items: 157.0, travel_water: 27.0, cargo: 150.0, chassis: 1597.0}

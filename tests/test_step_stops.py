@@ -18,7 +18,7 @@ def test_corners_clear_of_links_and_pivots():
 
 def test_page():
     page = (ROOT / "reports/gate-2/plan-5-places.md").read_text(encoding="utf-8"); f, r = S.bar(S.FRONT), S.bar(S.REAR)
-    w = S.weight(); assert f"{sum(w.values()):.1f}" == "13.4" and f"{f['pull_one_foot'] / 1000:.2f} kN in front, {r['pull_one_foot'] / 1000:.2f} at the rear" in page and f"{f['factor']:.1f} times to yield" in page
+    w = S.weight(); assert f"{sum(w.values()):.1f}" == "14.6" and f"{f['pull_one_foot'] / 1000:.2f} kN in front, {r['pull_one_foot'] / 1000:.2f} at the rear" in page and f"{f['factor']:.1f} times to yield" in page
 
 
 def test_crates_and_straps():
