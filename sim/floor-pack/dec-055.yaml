@@ -134,13 +134,20 @@ fire_covers_smallest:      # RESTS, for a battery fire between the rails, about 
   floor_behind: {x: [3732, 3990], y: [352, 1794], z: [674, 700], clash: "rear dirty tank, x from 3775, lid at z 697: tank about 25 lower, or it stays open there", kg: 3}
 wheel_box_covers:      # OUT for now: 20 kg or more, about 4 mm beside the tire, and the garden window breaks first
   tried: {wool: 25, x: [2293, 4093], inward: 252, both_sides: true}
-rail_fire_boards:      # in the design since the road study and in DEC-055's weight list (19 kg), shape PROPOSED 2026-12-29; without them the floor over the rails has about 2 minutes. Sun side; the door side mirrored at y 1073
-  outer: {t: 25, x: [2158, 4158], y: [250, 276], z: [409.5, 684.5], material: "microporous board in stainless, 0.5 outside, 0.1 inside", closes: "the rail's channel from flange to flange, face level with the flanges' edges; on the web alone it is useless", removable: "by hand, for the yearly look at the hangers' nuts", drain: "flame-tight, lowest point", ends: "caps of the same board at x 2158 and 4158; open ends make it as good as bare", pieces: "2 or 3, joints stepped, sealed round with a strip that swells"}
+rail_fire_boards:      # in the design since the road study and in DEC-055's weight list (19 kg), shape PROPOSED 2026-12-29 with the trailer's four changes; without them the floor over the rails has about 2 minutes. Sun side; the door side mirrored at y 1073
+  outer: {t: 25, x: [2158, 4158], y: [250, 276], z: [409.5, 684.5], material: "microporous board in stainless, 0.5 outside, 0.1 inside", closes: "the rail's channel from flange to flange, face level with the flanges' edges; on the web alone it is useless", behind_it: "about 52 free to the web's plate at the axles by the drawn places, about 28 behind a nut with washer (trailer to confirm), bolt ends cut to length; hoses and wires 25 from every board edge and out of the channel", removable: "by hand, for the yearly look at nuts and wet boards", pieces: "2 or 3, joints stepped"}
+  drain: {lower_joint: "open for 30 every 500, else sealed", under_the_end_caps: 5, strip_that_swells: "only on the upper side of each gap", web: "coated first", holes_in_the_flange: "none, frame x 2300 to 6300"}
+  end_caps: {x: [2158, 4158], why: "open ends make it as good as bare"}
   lip: {x: [2158, 4158], y: [224, 250], z: [675, 700], before: "the upper flange's edge, close under the house floor", check: "tire and arm at full travel, trailer"}
-  inner: {t: 10, on: "the web's inner face, hangers and under the lower flange", x: [2158, 4158], cut_round: "rail angles, knees' feet, floor bracket c at x 3868 to 4218", why: "against a battery fire it matters first"}
-  kg: {outer_and_lip: 18, inner: 6, booked: 19}
-wheel_box_liner:      # PROPOSED, door side first; floor_spots.py. Waits for trailer (about 14 beside the tire) and weight
+  inner: {t: 10, on: "the web's inner face and under the lower flange", x: [2158, 4158], top_z: {beside_the_fire_floor_x_2584_to_3732: 648, ahead_of_it_and_behind_it: "699, up to the house floor, notched round foot and angle"}, stops_at: "hanger plates, knees' feet, rail angles, floor bracket c; nothing under a foot or between plate and web", why: "against a battery fire it matters first"}
+  hanger_pad: {wool: 13, on: "the inner face of all four hanger plates, over the bolt heads too", z: [400, 648], front_hanger_x_2394_to_2584: "up to 699, the fire floor begins only at 2584; bare there costs 2.4 minutes", in: "foil all round with one small drain at the lowest point, lower edge clear of the axle tube's weld", removable: "by hand, weld look", clear: "about 18 behind the knees' ears, so 13 passes on paper; trailer to confirm", why: "bare hangers and tube stretches take the floor from 6.6 to 4.4 minutes, the rail's web from 10.8 to 3.1"}
+  bracket_pad: {wool: 13, over: "the aluminium leg, short leg and bolt heads of floor bracket c", x: [3868, 4158], z: [548, 699], why: "bare it lets the floor over it reach 75 C after 3.4 minutes, covered 5.9"}
+  tube_wrap: {soft_wool: 6, under: "the lower flange over the axle tubes, 12.5 free", x: [[2529, 2704], [3429, 3604]], instead_of: board}
+  held: "clips over the LOWER flange's edge only (0.5 free over the upper one), with a heat-proof insulating layer, because the rail is aluminium; the top on brackets under bolts already there; shake test; no hole in flanges or web"
+  kg: {outer_and_lip: 19, inner: 5, pads_and_wraps: 3, booked: 19}      # with end caps and bracket pads
+wheel_box_liner:      # PROPOSED, door side first; floor_spots.py. Trailer: fits if one piece without loose edges, 15 or more measured beside the real tire, no tire chains; tire, arm and hoses ASSUMED. Waits for weight
   steel: 0.4
   wool: 13
+  wool_in: closed foil with a drain
   x: [2293, 4093]
   kg_each: 8

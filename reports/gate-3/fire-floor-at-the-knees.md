@@ -8,7 +8,7 @@
 2. **Only the two rear knees need the place.** The front ones end at x 2,515, or 2,530 with the axles back; the fire floor starts at 2,584, 54 mm further back.
 3. **A closing piece fills the place at each rear knee.** It is made when the axles stand for good, and it comes out again for the yearly look at the bolts.
 4. **All four knees need a jacket and all four hangers a cap,** or the bare steel carries heat into the rail and the house floor.
-5. **Newer and worse, wins over the minutes on this page:** [the heat through the hangers](rail-heat-at-the-hangers.md) counts the battery's bare tube ends too and finds about 7 minutes at 800 °C with the rail's fire boards on, 2 as drawn without them.
+5. **Newer and worse, wins over the minutes on this page:** [the heat through the hangers](rail-heat-at-the-hangers.md) counts the battery's bare tube ends too and finds about 6 minutes at 800 °C with the rail's fire boards and pads on, 2 as drawn without them.
 6. **Still unmet: 30 minutes along the rails at the hangers.** On paper the metal at the rail's top, where the house floor is glued on, passes 75 °C after about 9 minutes at 800 °C; before the knees it was 8. The main board's own 30 minutes stay as they were.
 
 ## Why the edge moves

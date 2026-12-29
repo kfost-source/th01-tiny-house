@@ -5,11 +5,11 @@
 ## Fire under the floor: the rail's fire boards are missing in the drawing; wheel boxes (2026-12-29)
 
 - **As drawn, a full fire heats the floor over the rails past 75 °C in about 2 minutes and the bare rail past 250 °C in 0.5 to 1.5.** SAF-10 and the 30 minutes stay unmet. Everybody leaves at the first alarm; no minute here is time to stay.
-- **Why:** the boards on the rails stand in DEC-055's weight (19 kg), ICD-14 and the build plan; the battery's CAD file left them out. Now in it, `rail_fire_boards`, PROPOSED: 10 inside, 25 outside closing the channel from flange to flange and at both ends, about 24 kg. Then 7 / 5.5 minutes at 800 / 1,000 °C.
+- **Why:** the boards on the rails stand in DEC-055's weight (19 kg), ICD-14 and the build plan; the battery's CAD file left them out. Now in it, `rail_fire_boards`, PROPOSED: 10 inside, 25 outside closing the channel from flange to flange and at both ends, with wool pads on hangers and floor bracket c, soft wraps over the axle tubes and drain gaps, as the trailer lets it fit; about 27 kg, 8 beyond the booked. Then about 6 minutes at 800 °C, 4.5 to 5 at 1,000; soaked by water about 1 less, without the pads 2.5 to 4.5.
 - **The 11 kg of covers at tube ends and floor rest:** they need these boards first, and the rear end stays open beside the dirty tank.
 - **Tire fire at a wheel box:** flame may enter after 0.6 to 4 minutes of full fire, 4 to 7 if it grows. People awake need 1 by a door, 2 to 3 by a bed window. **Proposed:** a wheel check after every drive before anybody goes in; later a steel liner with 13 mm of wool on the door side, 8 kg.
 - **All minutes stand on ASSUMED fire temperatures.** CALCULATED, coarse; nothing burned.
-- **Files:** [page](gate-3/rail-heat-at-the-hangers.md), `sim/floor-pack/rail_heat.py`, `floor_spots.py`, `dec-055.yaml`. Three separate readers, 32 findings worked in; the last corrections are read by the author only. **Next:** CAD draws the boards; trailer looks at the room beside tire and arm; requirements take the four rules; the fire study reads the page.
+- **Files:** [page](gate-3/rail-heat-at-the-hangers.md), `sim/floor-pack/rail_heat.py`, `floor_spots.py`, `dec-055.yaml`. Four separate readers, 38 findings worked in; the last corrections are read by the author only. **Next:** CAD draws the boards; trailer confirms pads behind the knees' ears and the axle maker's drawing; requirements take the four rules; the fire study reads the page. The whole list for a later start: "Next tasks for whoever picks this up" in the page.
 
 ## Control program, eighth round (2026-12-28)
 

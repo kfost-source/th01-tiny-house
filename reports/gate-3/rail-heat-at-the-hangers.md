@@ -8,7 +8,7 @@
 
 1. **As the house is drawn, the floor over the rails has about 2 minutes in a full fire, and the bare rail loses most of its strength in 0.5 to 1.5. It may melt within 2 to 4.** The slowest way out takes 2.5. SAF-10 (7.5 minutes) and the 30 minutes stay unmet.
 2. **Why: the fire boards on the rails are in the design and missing in the drawing.** DEC-055 books 19 kg for them, ICD-14 names them, the build plan fits them. `dec-055.yaml` left them out, and draft 13 draws none. Our earlier 7, 12 and 19 minutes assumed a board that closes the rail's channel.
-3. **Proposed: draw both boards.** Inside, 10 mm, first against a battery fire. Outside, 25 mm, closing the rail's channel from flange to flange and at both ends, against a tire or grass fire. About 24 kg, 19 of them booked. The floor over the hangers then has 7 minutes at 800 °C and 5.5 at 1,000. A board on the web alone gives 3 and 2.
+3. **Proposed: draw both boards.** Inside, 10 mm, first against a battery fire. Outside, 25 mm, closing the rail's channel from flange to flange and at both ends, against a tire or grass fire. About 27 kg, 19 of them booked. **The trailer has it fitting on paper, with four changes. They hold only with wool pads on the hanger plates and on one floor bracket: the floor then has about 6 minutes at 800 °C and 4.5 to 5 at 1,000.** Without the pads 3.5 to 4.5 and 2.5 to 3.5; soaked boards and pads cost about 1 minute, a hot day 1.5. A board on the web alone gives 3 and 2.
 4. **The 11 kg of covers rest.** They need the rail's boards first, and the floor's rear end stays open because the dirty tank stands there.
 5. **Wheel boxes, tire or brake fire:** flame could enter the room 0.6 to 4 minutes after a full fire starts, 4 to 7 if it grows over 5. People awake need about 1 minute from the first hot air at a sensor by a door, 2 to 3 by a bed window. **In the harsh case that is no margin.**
 6. **What helps there, lightest first:** a wheel check after every drive before anybody goes in, 0 kg. After that the first thing that buys real time is a steel liner with 13 mm of wool, about 8 kg a side, door side first. Bare steel with an air gap, 5 kg, buys about 1 minute.
@@ -49,13 +49,43 @@ For CAD: `sim/floor-pack/dec-055.yaml`, `rail_fire_boards`. House axes, sun side
 | Outer board | 25 mm microporous board in stainless, 0.5 outside, 0.1 inside. x 2,158 to 4,158, y 250 to 276, z 409.5 to 684.5: it stands **inside** the channel, its face level with the flanges' edges, sealed round with a strip that swells. In 2 or 3 pieces with stepped joints, so that it comes out past the tires |
 | **End caps** | the same board across the channel at x 2,158 and 4,158. **With open ends flame runs in behind it and the outside is as good as bare: 2.5 / 2 minutes** |
 | Lip | the same board, 25 high and 25 thick, close under the house floor before the upper flange's edge: y 224 to 250, z 675 to 700 |
-| Inner board | 10 mm in foil on the web's inner face and under the lower flange, as booked; cut round rail angles, knees' feet and floor bracket c (x 3,868 to 4,218), whose aluminium leg is a way for heat that the sum leaves out |
-| Weight | about 18 outside and 6 inside for both rails, ESTIMATED; 19 are booked, so about 5 more |
+| Inner board | 10 mm in foil on the web's inner face and under the lower flange. Top at z 648 beside the fire floor (x 2,584 to 3,732); ahead of it and behind it up to the house floor. It stops at hanger plates, knees' feet, rail angles and floor bracket c |
+| Hanger pads | 13 mm wool in foil on the inner face of the four hanger plates, z 400 to 648, over the bolt heads too, off by hand, one small drain, lower edge clear of the axle tube's weld. **Front hangers, x 2,394 to 2,584: up to the house floor,** because the fire floor begins only at 2,584 |
+| Bracket pads | the same wool over floor bracket c, legs and bolt heads, x 3,868 to 4,158, z 548 to 699: its bare aluminium leads heat straight to the floor |
+| Tube wraps | 6 mm of soft wool under the lower flange over the axle tubes, x 2,529 to 2,704 and 3,429 to 3,604, where only 12.5 mm are free |
+| Weight | outside with end caps 19, inside 5, pads and wraps 3: **about 27 for both rails,** ESTIMATED; 19 are booked, so about 8 more |
 
-- **Room beside wheels and arms:** below the lip nothing stands farther out than the rail's own flanges, so a board there needs no new room beside the wheel. **Hoses, wires and the bolts' nuts that use the channel have to be looked at.** The lip reaches 26 further, at z 675 to 700. The tire's inner face is at about house y 180 (235 mm wide, ASSUMED), so about 45 stay there. The swinging arm works far lower, near z 230 to 490. **The trailer has to confirm arm and tire at full travel.**
+**The trailer's four changes** (by hand from the drawn places, without a separate reader; tire, arm and hoses ASSUMED until an axle maker's drawing is there):
+
+1. **Water can leave:** the joint to the lower flange stays open for 30 mm every 500, and 5 mm under both end caps. The strip that swells sits only on the upper side of each gap. The web is coated first; the boards are looked at for water every year. No hole in the flange.
+2. **At the axle tubes** the soft wrap takes the board's place, and within 180 mm of a tube's middle it comes off by hand for the welds.
+3. **At hanger plates and knees' feet the board stops,** nothing lies under a foot or between plate and web. The pad sits on the plate's open face. Behind the knees' ears about 18 mm are free by the drawn places, so 13 pass on paper; the trailer has to confirm.
+4. **Held by clips over the lower flange's edge,** with a heat-proof insulating layer, because the rail is aluminium; over the upper flange only 0.5 mm are free, so the top hangs on brackets under bolts already there. Shake test. Behind the outer board are about 52 mm at the axles, about 28 behind a nut (trailer to confirm), so long bolt ends are cut. Hoses and wires stay out of the channel.
+
+**What they cost.** Minutes until the floor passes 75 °C, then the rail's web 250, 800 / 1,000 °C, fire below and beside. This table reads between the half minutes; the other tables round up to the next half, so their 7 / 5.5 is the 6.8 / 5.3 here.
+
+| Boards | Floor | Rail's web |
+| --- | --- | --- |
+| Everywhere, as reckoned before | 6.8 / 5.3 | 12.5 / 7.1 |
+| The four changes alone: hanger plates and tube stretches bare | **4.4 / 3.6** | **3.1 / 1.5** |
+| Pads on the hangers, tube stretches bare | 6.4 / 5.1 | 5.6 / 2.4 |
+| Front hanger, pad only up to z 648 | **4 / 3** | 8.9 / 4.7 |
+| Floor bracket c bare | **3.4 / 2.6** | 3.8 / 1.6 |
+| **Proposed, rear hanger** | **6.6 / 5.2** | **10.8 / 6.1** |
+| **Proposed, front hanger, pad up to the floor** | **6.4 / 5.1** | **10.8 / 6.1** |
+| **Proposed, at floor bracket c, web 7.4 thick** | **5.9 / 4.7** | **6.5 / 3.9** |
+| Front hanger, strips fail, five times the gas through the drains | 6.1 / 4.8 | 10 / 5.8 |
+| Front hanger, strips fail, boards, pads and wraps spoiled by water | 5.6 / 4.5 | 7.5 / 4.4 |
+| And 3 of 100 of the covers open as well | 5.1 / 4.1 | 6.8 / 4 |
+| Front hanger on a hot day, 50 °C at the start | 5.1 / 4.1 | 9.9 / 5.6 |
+| Proposed, fire between the rails only | 6.6 / 5.2 | 13.4 / 7.7 |
+
+- **So the result holds with pads and wraps, less about half a minute to one, and falls without them.** It stays under the 7.5 minutes of SAF-10 in every line. Spoiled boards at bracket c have no line of their own and would be the shortest.
+- **Drain gaps:** four slots 30 x 3 and two of 5 x 70 a rail, hot gas at 1 m/s through them (ASSUMED); the strips shut after 2 minutes (ASSUMED). A jet or strong wind is outside the sum.
+- **Wet boards, pads and wraps:** three times worse for good (ASSUMED, no source). Water that boils away would help a little and is left out. A board that has crumbled counts as missing.
+- **Bracket c:** its short leg under the floor and the clips are outside the sum; both make it a little worse.
 - **Legs and steps:** the front steps' sleeves (house x 1,213 and 1,773) and the legs (house x -87 and 4,293) stand outside the board's length.
-- **What it hides:** the nuts of the hangers' bolts. It has to come off by hand for the yearly look. Behind it water must drain, through an opening that flame cannot pass; a wet board is ruined.
-- **The channel's lower edge stays bare** and is in the sum.
+- **The channel's lower edge stays bare** and is in the sum. The lip reaches 26 further out than the flange, at z 675 to 700; about 45 stay to the tire.
 
 ## The 11 kg of covers
 
@@ -128,9 +158,9 @@ First flame, minutes, harsh end: 800 °C at once / 1,000 °C at once / growing.
 | **1. Wheel check after every drive, before anybody goes in** | takes away the start of the fire that comes from our own wheels | 0 | nothing against dry grass, a neighbour's fire or arson |
 | 2. Steel liner, 0.4 stainless, 15 mm of air | 1.8 / 1.1 / 5.3 | 5 a side | buys about 1 minute, still no margin |
 | 3. Fire paint that swells, 3 mm | roughly 1.5 to 2.5 more in a [laboratory test](https://pmc.ncbi.nlm.nih.gov/articles/PMC5455531) at 50 kW/m², a milder fire: back of a glass-epoxy sheet at 180 °C after 166 to 222 s instead of 76 | about 5 a side | one of three coats lost its effect after a day in water; spray and stones untried |
-| **4. Steel liner with 13 mm of wool** | **11 / 6.3 / 14** | **8 a side** | about 14 mm stay beside the tire (width ASSUMED), so the trailer has to say yes; edges must be tight; water in the wool |
+| **4. Steel liner with 13 mm of wool** | **11 / 6.3 / 14** | **8 a side** | about 16 mm stay beside the tire and 100 above it (trailer, ASSUMED sizes): one piece without loose edges, wool in closed foil with a drain, at least 15 measured on the real wheel, no tire chains |
 
-**Recommended: 1 as a rule now. 4 on the door side when trailer and weight say yes, 8 kg.** On the sun side the window breaks first, so a liner makes sense there only with the window's curtain.
+**Recommended: 1 as a rule now. 4 on the door side when the weight allows it, 8 kg; the trailer has said yes with the limits above.** On the sun side the window breaks first, so a liner makes sense there only with the window's curtain.
 
 **Rule proposed, "wheels first":** after every drive, before anybody goes in, one person walks round the wheels and reads the hub, tire and wheel-air sensors from outside. Go in only when all of this is true, twice, 15 minutes apart:
 
@@ -182,12 +212,28 @@ Limits from the trailer (by message) for covers on the tube ends, if they come b
 
 ## Open
 
-- **Trailer:** room for the board, its lip and the liner beside tire, arm, hoses and wires at full travel. **CAD:** draw the rail's boards. **Shell:** which foam the wheel boxes have; fixing of the liner; the floor with a bare rear end. **Weight:** about 5 kg for the boards beyond the 19 booked, 8 for one liner. **Build plan:** "with a skirt" is outdated. **Fire study:** has to read this page. **Requirements:** the four rules.
+- **Trailer:** pads beside the knee bars; tire, arm and hoses on an axle maker's drawing. **CAD:** draw the rail's boards. **Shell:** which foam the wheel boxes have; fixing of the liner; the floor with a bare rear end. **Weight:** about 8 kg for the boards beyond the 19 booked, 8 for one liner. **Build plan:** "with a skirt" is outdated. **Fire study:** has to read this page. **Requirements:** the four rules.
 - **The rear dirty tank stays as drawn;** whether it can hang lower rests as an open question.
 - Left out: moving gas, melting or shrinking covers, wet wool, a bursting tire, wind. If the fire is longer than the rail's boards, heat runs in along the bare rail (12 minutes at 800 °C in the first reader's model of a better covered rail).
+
+## Next tasks for whoever picks this up
+
+The project is being archived (2026-12-29). Floor battery, in this order. **Until 1 is done nobody sleeps aboard with this battery, and starting a battery half stays forbidden.**
+
+1. **A fire engineer judges the battery's gas and this page.** Before buying: the maker's written yes and test report for this use. Contacting anyone needs Kurt's yes.
+2. **Draw the rail's fire boards** (`rail_fire_boards` in `sim/floor-pack/dec-055.yaml`): boards, end caps, lip, pads on hangers and bracket c, tube wraps. Run the clash check again.
+3. **Trailer confirms** the 13 mm pad beside the knees, the space behind the outer board, clips on the lower flange, and tire, arm and hoses on an axle maker's drawing.
+4. **Book the weight:** 8 kg more for the boards, 5 kg for jackets and caps at the knees if still missing; 8 kg for the door-side wheel box liner if it is chosen.
+5. **Decide the four rules** above and put them into the requirements and the owner guides.
+6. **Find a way past SAF-10:** 7.5 minutes are asked, about 6 are reckoned. First candidates: covers on the battery's tube ends (`fire_covers_smallest`, 11 kg) and a rear dirty tank that leaves room for a cover.
+7. **Shell:** name the wheel boxes' foam, design the liner's fixing, look again at the floor with a bare rear end.
+8. **Burn tests PT-45 and PT-49,** with soaked boards, drain gaps and swelling strips; a shake test for clips and pads.
+9. **Before welding the front cross tube:** measure the battery's plug and socket on a real unit; the 135 mm are scaled from a picture. A welder confirms the seams in the 700 steel.
+
+Read by the author only: the mends after the fourth reader. Everything here is on branch gate2/battery-notch until it is collected into main.
 
 ## Evidence
 
 `sim/floor-pack/rail_heat.py` and `.txt`: one rail with hangers every 900 mm as two flat layers in 25 mm squares, axle tube, the battery's tube end as a rod, glue, skin and foam on top. `floor_spots.py` and `.txt`: wheel box, floor ahead and middle as one line of layers; hub cooling as one lump. Tests: `tests/test_floor_pack.py`.
 
-**Separate readers, 2026-12-29:** the first found twelve things (the battery's tube ends left out), the second ten (twice the steel in a sum, bare floor and breaking window left out; the question whether the rail's board closes the channel), the third ten on this text (the thin liner's minutes twice too long by a wrong gap, the channel's open ends, the thin web behind the wheels, ways out that led round the wrong corner, a hub rule that let a warming wheel pass). All worked in; the last corrections are read by the author only.
+**Separate readers, 2026-12-29:** the first found twelve things (the battery's tube ends left out), the second ten (twice the steel in a sum, bare floor and breaking window left out; the question whether the rail's board closes the channel), the third ten on this text (the thin liner's minutes twice too long by a wrong gap, the channel's open ends, the thin web behind the wheels, ways out that led round the wrong corner, a hub rule that let a warming wheel pass). All worked in. **A fourth read the board as the trailer lets it fit** and found six: the front hangers bare above the pad, bracket c, dry pads in the wet case, clips on aluminium, end caps left out of the weight, two clearances. Worked in; the last corrections are read by the author only.
