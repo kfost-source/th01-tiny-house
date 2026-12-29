@@ -32,7 +32,7 @@ Prices: read on 2026-12-25, SOURCED from the page linked, before tax and shippin
 
 **A, can kill sleeping people without a warning, last barrier:** P-68, P-69, P-53, P-71, P-03, P-04, P-05, P-12, P-60, P-07, P-30, P-11, P-70, P-26, P-25, P-65.
 
-**B, can kill, but there is another barrier, or people are awake:** P-14, P-18, P-49, P-21, P-28, P-50, P-33, P-36, P-66, P-20, P-15, P-62, P-48, P-73, P-77, P-08, P-09, P-82, P-17, P-43, P-55, P-57, P-46.
+**B, can kill, but there is another barrier, or people are awake:** P-14, P-18, P-49, P-21, P-28, P-50, P-33, P-36, P-66, P-20, P-15, P-62, P-48, P-73, P-77, P-08, P-09, P-82, P-84, P-83, P-17, P-43, P-55, P-57, P-46.
 
 **C, makes ill, or damages the house first:** P-38, P-74, P-56, P-78, P-10, P-51, P-52, P-63, P-64, P-67, P-80, P-81.
 
