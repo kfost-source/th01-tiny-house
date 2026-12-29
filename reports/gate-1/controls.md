@@ -755,3 +755,38 @@ Open from this round:
 - **Asked by the shared numbers thread, for round 9:** water heated before dinner, and garden lamps dimmed in the evening until both halves stand at 90% (`sim/controls/evening_mark.py`).
 - **Asked by climate, for round 9 ("Cold evenings on a post", `reports/gate-3/cold-evenings.md`):** the level to which the post charges becomes a setting. It stays at 95% until the battery maker's word on 100% is read. After that, 100% on a post when the night's forecast is under 10 °C, begun by 13:00 and held until 22:00. The water heater runs as always, for a rest in the evening trips the germ lock. The 90% test and the siren at 80% stay.
 - **Wiring has drawn the wires asked for above** (branch `gate3/wiring-program-wires`, `reports/gate-3/wiring-program-wires.md`, section 3 with the names), after this round's program was closed. For round 9: take in `chain_1`, `chain_2`, `front_cool`, `water_by_hand`, `main_open` and 19 yes/no inputs in place of `first_alarm`; open TAPS together with `main_valve` at a leak; bring the program's limit for the garden's filling from 300 s to about 270 s, for the wired clock is five minutes too; say "wire or tank" where `feed_runs` rests at a refill; rest the pump through `main_valve`; let the house go cold only with `water_drained` and an empty tank; 14 and 10 A only while the panel holds "30 A" and half B has power from the post, else 12 and 12. In that drawing `zone_garden` is open with a dead program; the simulated house has to follow. The house waits for a person after losing all its power, because the lock forgets then whether a tape was wet.
+
+### Ninth round: calls for what nobody noticed, the main valve by wire, the first night hour
+
+2026-12-29, branch `gate3/controls-9`, on round 8 and shared numbers 34, with DEC-096 to DEC-098. **The last round before the project's archive. A simulation, away from people.** All results SIMULATED, all new times and litres ASSUMED unless a wiring line gives them. `NIGHT_SWITCH`, `night_switch`, `TRAY_TESTED`, `cold_tested`, `funnel_inside`, `full_on_cold` and `brake_test` stay off.
+
+| Point | Now |
+|---|---|
+| Main valve (DEC-098) | Program and panel each shut it by wire. A leak that only the program finds shuts it and opens TAPS as well, also beside a broken salt meter and a running hand clock. A valve that stays open, a hand clock jammed over 20 minutes and a water lock that waits or disagrees are named |
+| 30 A post (DEC-096) | 14 and 10 A only while a person has told the panel "30 A" and half B has post power, else 12 and 12. The word is dropped after every loss of the post, also with the panel silent or the house dark |
+| First hour of the night | 22 to 23 h: "WAIT WITH SLEEPING" without the siren, unless a half falls on after half past ten. Siren at 40% or less, or two minutes after shore power goes. Each half is judged by itself, by its two meters and the counted energy |
+| Garden's feed tank | Called by its own float when it falls again and again without a delivery |
+| Garden water in a dirty tank (SAF-46) | 6 L gone from the garden and found in the dirty tanks within half an hour: everybody out |
+| READY | Folded steps by four latches (DEC-097), a wind meter that stands still, the truck's sticker, and contacts that have not moved in the fire board's daily test. A brake test may pause the wind's count once SAF-50 allows it |
+| Dosing can full and the floor at it wet | "ACID MAY BE ON THE FLOOR, EVERYONE LEAVE NOW" |
+| Words | Rear steps, dosing can, dirty tanks and drinking tank only with the shore plug out, no filling of garden loops: as in the newest handbook, on the panel and on the home server. No old wording is known to be left on the panel |
+
+**Readers:** one read round 8's last mends (ten findings, all mended), two read this round (twenty findings). The two worst, both made by this round and mended with tests: beside a live frame at night the words sent sleepers out over the frame, and a silent battery meter let the 40% siren come at 25%. **The mends of these last twenty are read by their author only.**
+
+**Tests:** all 1,847 control, server, handbook and network tests pass on the final program; so do the home server's long run (634 s) and its 20,000 lines of nonsense. The healthy house does as before: only the coldest day in Minneapolis and two days of strict saver at -10 °C fail.
+
+**Fault cases: none were run on this program.** The table of the eighth round (43,220 cases, 306 fail, 14 silent, 141 misled) belongs to the program of round 8. Of its 14 silent ones the feed tank cases are mended; wind meter, truck sticker, fire board battery and tilt contact are caught when the fault stands for longer than the last seconds before leaving; three with a smoke sensor dead inside and one with a cell thermometer 12% low need a monthly test or a second sensor.
+
+**Next tasks, in this order:**
+
+1. **A fresh reader on the last twenty mends, then the fault run** on a fresh clone: `python3 sim/controls/rerun_failed.py --count`, then `--workers 4` (about 170 cases a minute on 4 cores). Only then renew the fault numbers.
+2. **Garden water in a dirty tank is still missed in two ways (deadly gas):** while the front tank is being drained the rear one can take 25 L unseen, because both are counted together; a slow way in at 10 L an hour stays unseen. One book for each tank, and a second, longer count. Better, by wire: wiring's `pan_dry` and `funnel_free`.
+3. **Wiring's thirteen newer inputs** (branch `gate4/wiring-garden-water-out` 9bc7ccc6, `reports/gate-4/garden-water-wires.md` section 3, and `reports/gate-4/wiring-start-and-contacts.md` section 2): `pan_dry` or `funnel_free` open stops all three loop pumps, call at once; while `way_shut` is open order no water for the loops; one input with four states for each step latch.
+4. **A battery meter that freezes** (still sending, the number stands) can still delay the 40% siren: seen at 25% in place of 40%. Treat watts that stand unchanged for an hour as silent.
+5. **"SHORE POWER IS GONE" also sounds when somebody pulls the plug at night** to empty a tank. The seen button ends it. A press beforehand should hold it for half an hour.
+6. **Front corner's warning at 8 °C chatters** in cold weather with the knob at Away (up to 44 times a day at -12 °C, on an ASSUMED corner 4 K under the room). Settle the mark with plumbing.
+7. **"The water lock has let go"** should name a full dirty tank, an empty drinking tank or frost as the cause where one of them opened it.
+8. **Still wind meter on the READY list:** on a calm day with a forecast over zero the confirmation does not help; confirmed too early it holds for two hours in place of half an hour. Each cause needs its own words, and the word counts only once the meter has stood still for 30 minutes.
+9. **Night switch:** at 23 h with the switch still on "awake" and people aboard a loud "turn the night switch or leave". The program has no signal of the switch's position: a wire for wiring.
+10. **Asked by others, to be programmed:** 19 yes/no inputs in place of `first_alarm` and the shorter alarm round (SAF-45); garden unit takes half the heating while half A stands 10 points under half B; doorway fan waits for ON; the dosing machine's own leak tape; hot water before dinner and garden lamps dimmed until both halves show 90%; "the house may go cold" only once it is drained; "wire or tank" for `feed_runs`.
+11. **Straps and the crank** still need contacts for their travel places before READY can see them.

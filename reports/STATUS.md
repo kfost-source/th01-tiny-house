@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Control program, ninth and last round (2026-12-29)
+
+- **What it is:** the program that runs water, power, climate and garden in a simulated house. **A simulation only, away from people.** Page with the next tasks in order: [controls.md, ninth round](gate-1/controls.md), decision DEC-081.
+- **New:** main valve shut by wire at a leak the program finds alone (DEC-098), 14 A at a post only after "30 A" is told each time (DEC-096), quiet first hour of the night, latches of the folded steps (DEC-097), calls for the garden's feed tank, garden water in a dirty tank, and acid on the floor. Panel and home server speak as the newest handbook does.
+- **Proven in simulation:** all 1,847 control, server, handbook and network tests pass on the final program; so do the home server's long run (634 s) and its 20,000 lines of nonsense. The healthy house does as before: only the coldest day in Minneapolis and two days of strict saver at -10 °C fail.
+- **Unproven:** the fault cases were last run on round 8 (306 of 43,220 fail, 14 silent). The mends of the last twenty findings are read by their author only. No trial on real parts. Hot water and sleeping aboard stay forbidden.
+- **Pick up here:** a fresh reader, then the fault run, then one count for each dirty tank (SAF-46). Still to be copied to Kurt's computer.
+
 ## Control program, eighth round (2026-12-28)
 
 - **What it is:** the program that runs water, power, climate and garden, tried in a simulated house. **A simulation only, away from people.** Page: [controls.md, eighth round](gate-1/controls.md), decision DEC-081.
