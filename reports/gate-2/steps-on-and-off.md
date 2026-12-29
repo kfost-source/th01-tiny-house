@@ -76,7 +76,7 @@ House straps, meter and red switch as on page 23. The front stop bar is already 
 
 **Rack: 74.2 of 75 kg,** its own 10 counted in. That is full.
 
-**Truck's rear axle:** 3,828 lb by the places of the load, 4,070 with everything named here counted on it in full (`front_steps.py`), 4,126 with belongings at the booked 120 kg. **The buying rule went up from 4,100 to 4,160 lb for it** ([trucks against it](../gate-1/truck-and-licence.md#newest-load-which-trucks-still-pass)).
+**Truck's rear axle:** 3,805 lb by the places of the load, 4,046 with everything named here counted on it in full (`front_steps.py`), 4,102 with belongings at the booked 120 kg. **The buying rule went up from 4,100 to 4,160 lb for it** ([trucks against it](../gate-1/truck-and-licence.md#newest-load-which-trucks-still-pass)).
 
 **The drive needs both crates aboard, empty or full.** They carry the plate, the beam, the stool and the rear handrail. Without them the handrail has no place: its posts are 1,005 long, from the folded steps' end to the rear wall there are 820, and nothing may ride on the steps. An earlier version of this page laid it on the floor; that was wrong. If the things from the crates stay at home, the empty crates still go in, with the same bars, straps, loops and belts.
 

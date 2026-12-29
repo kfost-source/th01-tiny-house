@@ -4,7 +4,7 @@
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains, legs and the tie points in the bed are still to be settled.
 
-## The truck, about 1,140 lb (517 kg)*
+## The truck, about 1,116 lb (506 kg)*
 
 **Rear axle, weighed with a full tank: at least 4,160 lb left.*** <!-- guides, SAF-38 -->
 
@@ -17,7 +17,7 @@
 
 **Part 1: everybody out for good, BEFORE the truck backs under**
 
-- [ ] Spare wheel bolted at the front, driver's side. Box B beside it, 8 L water in it when frost-free. **House straps off:** half the strap gear beside B, the rest under box D by the tailgate. Panel anchors, four foot panels on the wheel boxes. **Lids locked.** <!-- SAF-43, SAF-17, guides, interior -->
+- [ ] Spare wheel bolted at the front, driver's side. Box B beside it, 8 L water in it when frost-free. **House straps off:** half the strap gear beside B, the rest under box D by the tailgate. Four foot panels on the wheel box. **Lids locked.** <!-- SAF-43, SAF-17, guides, interior -->
 - [ ] **Only then the front steps ([stopped until tried](23-taking-the-steps-off.md)), across all three.** Table on edge behind, both arms across box B and the strap gear, front landing rail on them. **On the steps only the ground boards, bars, with two straps of their own.*** <!-- SAF-40, guides, interior -->
 - [ ] Neck prop, shore cord, box E on them; on E the tripod's pads and a rear plate holder, flat. Front beam on edge beside E. Box G in front of box D, stool flat on D. Curb side: box F, the stand's winch and wheels in a bag, second plate holder on edge, blanket bag, head plate, chain. **Push pole, driver's bar: no place.**† <!-- SAF-16, guides, interior, M-45 -->
 - [ ] **Window ladders** onto the cab rack (open) with the tripod's tubes, folding step, rear landing rail, front handrail, the stand's frame: **full, 164 of 165 lb (74.2 of 75 kg).*** Two people. Two ties each, nothing behind the cab's back wall. <!-- SAF-40, SAF-28, SAF-08, guides -->
