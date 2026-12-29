@@ -45,5 +45,5 @@ def test_weight_ends_even_on_certain_lines_alone():
 def test_floor_uses_the_thinner_plates():
     import yaml
     drawn = yaml.safe_load((ROOT / "cad/route/shell_points.yaml").read_text(encoding="utf-8"))["floor"]["thick"]; assert drawn in (F.THICK, {**F.THICK, "3": 4})          # CAD still has to follow with plate 3 of 6 mm (DEC-083, 2026-12-29)
-    assert F.misses() == ([], [], []) and max(g[1] + sum(h[1] for h in F.near(g)) for g in F.G) == pytest.approx(6.82)          # 6.55 before the dosing machine's feet of 3.1 kN
+    assert F.misses() == ([], [], []) and max(g[1] + sum(h[1] for h in F.near(g)) for g in F.G) == pytest.approx(7.12)          # 6.55 before the dosing machine's feet of 3.4 kN
     assert re.search(r"6\.55 \| 7\.3", PAGE)

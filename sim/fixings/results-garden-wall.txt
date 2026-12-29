@@ -21,3 +21,7 @@ fine rear foot, plate of 6, hardest 2.6 of 3.1, mesh 20: plate 0.07 at x 4196, 7
 fine rear foot, hardest 2.02 of 3.1, mesh 13: plate 0.13 at x 4193, 706; foam 0.87 at x 4193, 706; top 0.29 at x 4193, 706; bot 0.02 at x 4193, 706
 fine rear foot, hardest 2.6 of 3.1, mesh 13: plate 0.16 at x 4193, 706; foam 0.96 at x 4193, 706; top 0.35 at x 4193, 706; bot 0.03 at x 4193, 706
 fine rear foot, plate of 6, hardest 2.6 of 3.1, mesh 13: plate 0.09 at x 4206, 718; foam 0.56 at x 4193, 706; top 0.23 at x 4193, 706; bot 0.02 at x 4218, 406
+# feet at 3.4 kN, hardest screw 2.9
+foot of 3.4 front, hardest 2.9, mesh 17: plate 0.09 at x 3298, 702; foam 0.70 at x 3298, 702; top 0.24 at x 3214, 818; bot 0.04 at x 3264, 768
+foot of 3.4 rear, plate of 6, hardest 2.9, mesh 13: plate 0.10 at x 4206, 718; foam 0.62 at x 4193, 706; top 0.26 at x 4193, 706; bot 0.02 at x 4218, 406
+foot of 3.4 front with all of plate 2, hardest 2.9, mesh 30: plate 0.05 at x 3288, 732; foam 0.66 at x 3288, 702; top 0.20 at x 3288, 702; bot 0.14 at x 3200, 762; firm 0.75 at x 2877, 408
