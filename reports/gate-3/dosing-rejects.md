@@ -23,15 +23,13 @@ The machine's simulator forgets acid that is pumped while nothing flows. We let 
 ## The can
 
 - **Box: x 3,640 to 4,165, y 310 to 640, z 10 to 130,** flat on the floor under the dosing machine (new place, x 3,206 to 4,203). The garden tray's drain pipe passes behind it, y 255 to 305. It slides out to the walkway like a drawer. About 16.5 L inside; 13 L and 14 kg when the second float stops it. Two handles, **a sealed screw lid,** a wide mouth. The platform's tubes leave z up to 137 free. No pipe may lie on the floor before it. The machine's legs are off when parked.
-- **The lid sits sunk** (2026-12-29): the rails of the machine's leak tray pass 4 mm over the can. A lid 90 wide stands up 15 to 25 (ASSUMED), so its mouth stands in a round well in the can's top, 140 wide and 20 deep, middle at x 3,900, y 480; lid, handles and everything else on top end at most 2 above z 130. Room for fingers round the lid: 17. The well takes 0.3 L; its floor at z 110 stays above the water at 13 L (z 98, 103 on a leaning floor). Float cables leave through the walkway face, above z 110. The can is made to measure, welded polyethylene. **Dry the well before opening:** drops from above gather there.
-- **Before the can comes out: open the coupling, tie the drain hose aside,** funnel and drip cup off.
 - **At 9 L a float switch cuts the feed pump P-501.** The machine may still begin a batch; it then finds no water, stops and drains.
 - **At 13 L a second float, of another make, shuts a valve in the hose and cuts the machine's 24 V by the same contact.** Never the valve alone: the machine would push against it for up to 7 minutes in cleaning (read in its program). The valve shuts without power, because the machine's own motor valves need about a minute of power before they can close by themselves, and may stay partly open in a power cut; its solenoid valve SV-01 shuts at once. So a power cut, a pulled plug or a missing can also shuts it. A stuck acid pump stops with the 24 V.
 - **The cut stays until a person resets it by hand,** with a lamp: "Can full. May be acid." Without that, power coming back erases the machine's acid alarm, and a stuck acid pump runs on before anybody has pressed OK (SIMULATED by the reader).
 - **Both floats in the middle of the can,** because on a floor 3% off level one at the end is wrong by about 1 L. Tried once a month with a finger.
 - **A switch under the can:** can not in its place, valve shut and machine off.
-- **The hose:** from the machine's drain, a push fitting for 12.7 mm tube at x 3,247, y 247, z 667, only 44 mm from side wall 1, through a tight elbow, leaning toward the walkway, down to z 242, then over the platform, falling all the way, to x 3,750, y 680 and **into the can's walkway face at z 115** ([outlet-hoses.md](outlet-hoses.md), agreed with plumbing). About 1 m, falling all the way, ending above the water at 13 L (z 98, on a floor 3% off level about 103), so no acid stands in it. **The coupling closes both ends by itself,** in sight, behind a guard against feet, with a drip cup under it. Uncouple before the can slides out. Hose, clamps and valve for 6 bar; the pumps reach about 3.
-- **120 g of baking soda, stirred into half a litre of water, after every emptying.** Only about 50 g dissolve in that at once; the rest lies on the bottom, dissolves in the first litres that come and is part of what the stirring reaches (from memory, 96 g a litre at 20 °C; the trial with thinned acid shows it). Rinse the cup out into the can. The whole bottle needs 84 g. Up to about 44 kg a year if it is emptied every day; money still to be priced.
+- **The hose:** from the machine's drain, a push fitting for 12.7 mm tube at x 3,247, y 247, z 667, only 44 mm from side wall 1, through a tight elbow, leaning toward the walkway, down to z 242, then over the platform, falling all the way, to x 3,750, y 680 and **into the can's walkway face at z 115** ([outlet-hoses.md](outlet-hoses.md), agreed with plumbing). About 1 m, falling all the way, ending above the water at 13 L (z 98, on a floor 3% off level about 103), so no acid stands in it. **The coupling closes both ends by itself,** in sight, behind a guard against feet, with a trough of 2.7 L under it (since 2026-12-28, [dosing-hold.md](dosing-hold.md)). Uncouple before the can slides out. Hose, clamps and valve for 6 bar; the pumps reach about 3.
+- **120 g of baking soda, dissolved in half a litre of water, after every emptying.** The whole bottle needs 84 g. Up to about 44 kg a year if it is emptied every day; money still to be priced.
 - **Air:** a small screened hole in the lid, plugged for carrying. The whole bottle gives off up to 24 L of carbon dioxide, under 0.1% of the air in the house (CALCULATED for 35 m³), so no pipe outside is needed.
 - All of polyethylene, nothing of metal. A shallow tray with a leak sensor under it. On the road it is empty.
 - **The funnel:** straight down into the rear dirty tank at x 4,352, y 590, in the free space behind the machine, with a trap and a gas-tight cap flush with the floor, so that nobody trips over it. Plumbing draws it.
@@ -46,15 +44,13 @@ The machine's simulator forgets acid that is pumped while nothing flows. We let 
 
 **So it takes two slips at once after a fault: soda forgotten and the test skipped.** The weak point is pressing OK again and again without fresh soda. That is why the soda is ticked off on the card before every OK.
 
-**Water from the eye rinse goes another way,** from its own folding tub into closed cans for a collection point: [steps](garden-draft12.md#3-root-tray-spout-catch-tray).
-
 ## Emptying, every day, about five minutes
 
 At the latest every second day, and always before the machine runs again after three idle days, because it then flushes 8 L.
 
 1. **Look at the screen. An alarm: write it down first. Not idle: wait,** or the batch is lost and fills two cans. Then machine off. Goggles and gloves on. Window open or fan on. Pull the can out, lid open, wait until nothing foams, face not over it.
 2. **Stir first,** then dip a clear cup and test it with a strip for pH 5 to 9. Acid can lie in layers.
-3. **Under 7:** add 120 g, slowly, dry or stirred into half a litre of water. Stir, leave the lid open, stir and test again after an hour. **Still between 6 and 7: only stir and wait,** the gas has to leave. Do not add more and more soda.
+3. **Under 7:** add 120 g, dissolved, slowly. Stir, leave the lid open, stir and test again after an hour. **Still between 6 and 7: only stir and wait,** the gas has to leave. Do not add more and more soda.
 4. **7 or more:** look whether the rear dirty tank has room. More than 8 L in the can: take the rest out with a jug first. Pour slowly through the funnel, close its cap.
 5. **Fresh soda in, tick it off.** Lid on, can back until the switch clicks, machine on, **press OK.** It then drains about 1 L and is ready.
 
