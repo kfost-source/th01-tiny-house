@@ -37,7 +37,7 @@ near:        # share of the value that is left, by free distance in mm; between 
 house: {length: 4676, width: 2146, height: 2440, deck: 1149, nose: -2437, wheel_x: [2233, 4153], wheel_y: [252, 1894], wheel_z: 172}
 battery: {x: [2584, 3732], y: [323, 1823]}      # DEC-055: fire floor, cross tube to cross tube, rail middle to rail middle. Plates in the floor above it are blind
 holes:       # finished holes, same plan; kitchen drain by plumbing.md. [wall, along from, to, z from, to]; floor and ceiling: x from, to, y from, to
-  - [sun, 1665, 3515, 800, 2300, garden window]
+  - [sun, 1665, 3100, 800, 2300, garden window]
   - [sun, 500, 1160, 860, 2020, bath window]
   - [sun, -2050, -1100, 1390, 2190, bed window sun side]
   - [door, -1800, -850, 1390, 2190, bed window door side]
@@ -112,7 +112,7 @@ items:
   - {n: "Shower tray and curtain rail", by: Interior, wall: any, place: gone, why: "no plate: glued, the rail screws to the casing over the bath; the curtain must come off its hooks before 200 N, ASSUMED"}
   - {n: "Bay panels 1 and 2", by: Interior, body: panels, wall: floor, x: [2199, 3351], y: [1790], kg: 10.6, at: [2775, 1866, 668], place: set, why: "5.3 kg each; the low shelves may hang on the second"}
   - {n: "Bay panel 1, back", by: Interior, body: panels, wall: door, x: [2199], z: [300, 850], place: set, why: "the same; counted as one body, though they are two"}
-  - {n: "Side wall 1 beside the dosing machine", by: Garden, body: sidewall, wall: sun, x: [3621], z: [800, 1180], kg: 6, at: [3638, 310, 625], place: set, why: "Garden's place, plan 4 draws the wall at x 3,623 to 3,653. Bolts sealed, gas-tight to 1,250 mm; weight ASSUMED"}
+  - {n: "Side wall 1 beside the dosing machine", by: Garden, body: sidewall, wall: sun, x: [3188], z: [750, 1180], kg: 6, at: [3188, 310, 625], place: set, why: "Garden's place (gate3/garden-tank-stand 883a126a). Bolts sealed, gas-tight to 1,250 mm; weight ASSUMED"}
   - {n: "Bath wall", by: Interior, wall: floor, x: [1195], y: [250, 780], kn: .9, place: set, why: "the grab bar on it, 0.9 at its lower and upper hold; basin 14 kg hangs on it too"}
   - {n: "Bath wall, head", by: Interior, wall: ceiling, x: [1195], y: [250, 780], kn: .9, place: set, why: "as its foot. The wall is 2,100 high, two square tubes of 25 mm go on to the ceiling"}
   - {n: "Stair wall", by: Interior, wall: floor, x: [100, 1100], y: [1623], kn: .9, place: set, why: "somebody leans on it. The plate at x 100 is cut beside the heater's drain hole (DEC-083)"}
@@ -148,7 +148,7 @@ items:
   - {n: "Garden glass front, rear post head", by: Interior, wall: ceiling, x: [3650], y: [775, 875], kn: 0.46, place: set, why: "garden-front.md, sideways; both bolts behind the post, clear of the skylight"}
   - {n: "Bay panel 2, back", by: Interior, body: panels, wall: door, x: [3351], z: [300, 950], shares: Fridge, place: set, why: "at z 300 one plate with the fridge, x 3,291 to 3,501"}
   - {n: "Stair wall, head", by: Interior, wall: ceiling, x: [100, 1100], y: [1623], kn: .9, place: set, why: "as its foot; the same square tubes as at the bath wall"}
-  - {n: "Side wall 1, floor", by: Garden, body: sidewall, wall: floor, x: [3621], y: [355, 450], stands: 2, place: set, why: "the same body"}
+  - {n: "Side wall 1, floor", by: Garden, body: sidewall, wall: floor, x: [3184], y: [355, 450], stands: 2, place: set, why: "the same body"}
   - {n: "Climate unit at the sun side of the rear wall", by: Climate, wall: rear, y: [130, 659], z: [2070, 2230], kg: 10.8, at: [4576, 394, 2144], place: set, why: "box y 30 to 759, the same heights; as the other one"}
   - {n: "Pots pull-out", by: Interior, wall: door, x: [2330, 2550], z: [300, 780], kg: 44, at: [2416, 1865, 575], place: set, why: "new in plan 4: 14 kg and 30 of contents, x 2,216 to 2,616"}
   - {n: "Eye and skin rinse", by: Interior, wall: any, place: gone, why: "the bag now hangs from the bar over the garden window, line \"Bar of the rinse bag\" (DEC-084)"}
