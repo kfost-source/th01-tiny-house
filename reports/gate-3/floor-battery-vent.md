@@ -37,7 +37,7 @@ Worked back from 95 ppm of hydrogen fluoride at the way out: lasting harm or tro
 
 ## The outlets compared
 
-One cell in 30 seconds, hydrogen fluoride in ppm at front door / nearer bed window. Shares of gas from [gas-in-wind.md](https://github.com/kfost-source/th01-tiny-house/blob/gate3/battery-carts/reports/gate-3/gas-in-wind.md). Bold: over 95.
+One cell in 30 seconds, hydrogen fluoride in ppm at front door / nearer bed window. Shares of gas from [gas-in-wind.md](gas-in-wind.md). Bold: over 95.
 
 | Outlet | 100 Ah cell | 280 Ah cell | Verdict |
 | --- | --- | --- | --- |

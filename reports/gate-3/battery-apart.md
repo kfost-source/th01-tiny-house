@@ -42,7 +42,7 @@ What sits where, for each cart:
 
 ## 2. Lead batteries on the frame
 
-Taken: eight 12 V batteries, two strings, about 105 Ah each, about 10 kWh, of which half should be used ([box study](https://github.com/kfost-source/th01-tiny-house/blob/gate2/battery-box/reports/gate-2/battery-hookup-box.md)).
+Taken: eight 12 V batteries, two strings, about 105 Ah each, about 10 kWh, of which half should be used ([box study](../gate-2/battery-hookup-box.md)).
 
 - **Inverters:** yes, at the lower edge. The maker asks for [100 to 400 Ah for each unit](https://www.victronenergy.com/media/pg/MultiPlus-II_120V/en/installation.html) (by a search summary). So eight batteries, not four. The hob draws about 40 A from one string, 0.4 of its capacity in an hour; the voltage will sag and much less than 10 kWh comes out.
 - **At most 5 A into each string, from all sources together** (hydrogen study). **Setting the chargers to 5 A is the wrong way:** the house itself takes about 4.3 A of each half on average, so almost nothing would be left for the battery. The limit must be measured at the string. A program may steer to 5 A; a separate relay without a program opens the sources when it is passed.

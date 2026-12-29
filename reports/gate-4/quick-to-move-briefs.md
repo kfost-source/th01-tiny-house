@@ -6,7 +6,7 @@
 
 ## Interior
 
-> **Answered:** form E, glass-fibre flights that turn in over the sill at both doors ([quick-steps.md](https://github.com/kfost-source/th01-tiny-house/blob/gate2/plan-5-places/reports/gate-2/quick-steps.md), 60191639). It replaces the shapes in this brief; what each step has to show still counts.
+> **Answered:** form E, glass-fibre flights that turn in over the sill at both doors ([quick-steps.md](../gate-2/quick-steps.md), 60191639). It replaces the shapes in this brief; what each step has to show still counts.
 
 | | Front step | Rear step, second way out |
 | --- | --- | --- |

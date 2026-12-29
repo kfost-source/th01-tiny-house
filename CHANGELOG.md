@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shared numbers revision 35, the last before the archive: likely 5,577 kg, middle 5,665, hitch 1,157, loads moved to the rear. Failure rows FM-P40, P41, W58 to W60, protections P-83 and P-84.
 - Garden's water outdoors by wire, on paper (`reports/gate-4/garden-water-wires.md`, new sheet E10): selector and one button indoors, two ways with hose contact, float, tape and clock each, one valve contact in each loop pump's feed, valve for the hand pump. Every single fault tried. 1.4 kg.
 - DEC-101: a filling late by 4½ minutes locks the battery half.
 - Battery start on paper (`reports/gate-4/wiring-start-and-contacts.md`, sheets E1 and E4): both halves fill together in about 3 minutes with 8 A; a filling short of FULL after 4½ minutes ends and locks the half; a stuck cut-off is found at the next start; the row is held at the battery's own voltage. Start lock searched again, no way past it (`electronics/power/wiring/lock-walk.md`). Contacts of the folded steps, step down and locked, alarm boxes' word on heat, tilt alarm. Places for the larger converters. 1.9 kg.

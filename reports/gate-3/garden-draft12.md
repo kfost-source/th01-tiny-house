@@ -162,7 +162,7 @@ Plate 3 needs its drain hole no longer; a plate already drawn with it holds as w
 
 ## 6. Rack's rear frame: bolts straight through the upright
 
-**Both wall bolts of the rear end frame now pass through the middle of the wall upright, x 3,117: the lower one at z 690 carries the weight, the upper one at z 2,335 holds against pulling only.** Before, the bolts stood at x 3,145 on a tab, 28 mm beside the pull, and could see 2.3 kN where the frame pulls with 1.4. Shell asked for a bracket that pulls straight ([its page](https://github.com/kfost-source/th01-tiny-house/blob/gate3/shell-open-points/reports/gate-3/shell-open-points.md), section 4).
+**Both wall bolts of the rear end frame now pass through the middle of the wall upright, x 3,117: the lower one at z 690 carries the weight, the upper one at z 2,335 holds against pulling only.** Before, the bolts stood at x 3,145 on a tab, 28 mm beside the pull, and could see 2.3 kN where the frame pulls with 1.4. Shell asked for a bracket that pulls straight ([its page](shell-open-points.md), section 4).
 
 | Way | Pull on the upper bolt | Verdict |
 | --- | --- | --- |
@@ -209,7 +209,7 @@ Plate 3 needs its drain hole no longer; a plate already drawn with it holds as w
 
 ## 7. Does the dosing machine's finished mount suit the garden?
 
-Looked at `gate3/machine-hold` a5ed6229 ([DEC-089](https://github.com/kfost-source/th01-tiny-house/blob/gate3/machine-hold/reports/gate-3/dosing-hold.md)) in the 3D model, mm. **Yes for side wall 1, combs and can.** Three points found here were mended there at 609c2e44: support for the drain valve, place for the leak tray, the pipe over the front shoe. **Still missing: a leak stop in that tray.**
+Looked at `gate3/machine-hold` a5ed6229 ([DEC-089](dosing-hold.md)) in the 3D model, mm. **Yes for side wall 1, combs and can.** Three points found here were mended there at 609c2e44: support for the drain valve, place for the leak tray, the pipe over the front shoe. **Still missing: a leak stop in that tray.**
 
 | What | In the model | Verdict |
 | --- | --- | --- |

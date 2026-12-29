@@ -45,7 +45,7 @@ Kinds: **law** on the road; **label** = RV or tiny-house inspection; **house** =
 
 1. **Gas pipes and guard bar want the same place (own; the bar is law).** Plan 5 has the bar at x 4,848 to 4,920. Both pipes end at x 4,840 and go on at the same x as the bar, above it.
    - Between the bar's top (620 above the road) and the house's underside (697) are 77. A pipe is 82.
-   - Under the bar it does not work either: the battery decision (branch `gate2/floor-pack`, not merged here yet; its sizes: [list](https://github.com/kfost-source/th01-tiny-house/blob/gate2/floor-pack/sim/floor-pack/dec-055.yaml)) has the pipe's middle at 505 there, so its top is at 546. The bar begins at 520.
+   - Under the bar it does not work either: the battery decision (branch `gate2/floor-pack`, not merged here yet; its sizes: [list](../../sim/floor-pack/dec-055.yaml)) has the pipe's middle at 505 there, so its top is at 546. The bar begins at 520.
    - **Cure:** the battery decision's own proposal, bar at x 4,935 to 5,007 and both pipes rising between bar and wall. By our sum it fits the law better: 186 instead of 273 ahead of the units' rear face, 305 allowed. The steps of the glass door, drawn from x 4,950, then move back too.
    - **The same pipes are drawn too high under the dirty tank:** 6 of air. The battery decision has them lower, with 50 and a steel shield.
 2. **Both outdoor units beside the second way out (own).** The length is fine, see below. But:

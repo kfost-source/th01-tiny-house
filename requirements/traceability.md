@@ -71,7 +71,7 @@ No numbered test is asked for here, so these are not counted as gaps, nor as rul
 | **SYS-016** Overheating | Not studied on floor plan B | [2-moisture-heat-water](../reports/gate-1/2-moisture-heat-water.md), [layout](../reports/gate-1/layout.md), [shades-and-shutters](../reports/gate-2/shades-and-shutters.md) | VT-23 (still to be started) | PT-27 | – | Building physics |
 | **SYS-017** Any heading | Not studied | [2-moisture-heat-water](../reports/gate-1/2-moisture-heat-water.md) | VT-23 (still to be started) | PT-27 | – | Building physics |
 | **SYS-018** Public rebuild | Not started | [DEC-001](../decisions/DEC-001.md), [DEC-026](../decisions/DEC-026.md) | VT-25 (part) | **none** | – | Release manager |
-| **SYS-019** Quick to move | Not met | [DEC-093](../decisions/DEC-093.md), [DEC-094](../decisions/DEC-094.md), [quick-to-move-briefs](../reports/gate-4/quick-to-move-briefs.md), [wiring-start-and-contacts](../reports/gate-4/wiring-start-and-contacts.md) | VT-20 (misses) | PT-26 | failures: HZ-75 | Industrial design |
+| **SYS-019** Quick to move | Not met | [DEC-093](../decisions/DEC-093.md), [DEC-094](../decisions/DEC-094.md), [DEC-100](../decisions/DEC-100.md), [concept-truck](../reports/gate-2/concept-truck.md), [quick-to-move-briefs](../reports/gate-4/quick-to-move-briefs.md), [wiring-start-and-contacts](../reports/gate-4/wiring-start-and-contacts.md) | VT-20 (misses) | PT-26 | failures: HZ-75 | Industrial design |
 
 ## Safety
 

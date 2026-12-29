@@ -30,7 +30,7 @@ SOURCED = published, read through a summarizing page reader, not word for word. 
   By day the danger is smaller, not gone.
 
 ## 2. Which failure?
-- SOURCED: [European ship guidance](https://emsa.europa.eu/tags/download/7643/5061/23.html) wants one cell set off in three witnessed tests without the next one going; if modules may follow, the gas must be shown to be led away. The common battery standard IEC 62619 passes if no fire comes out; it does not count cells ([battery-spread](https://github.com/kfost-source/th01-tiny-house/blob/gate3/battery-spread/reports/gate-3/battery-spread.md)).
+- SOURCED: [European ship guidance](https://emsa.europa.eu/tags/download/7643/5061/23.html) wants one cell set off in three witnessed tests without the next one going; if modules may follow, the gas must be shown to be led away. The common battery standard IEC 62619 passes if no fire comes out; it does not count cells ([battery-spread](battery-spread.md)).
 - ASSUMED: a maker's "no spread" claim lowers the odds, not the design case, until we have read the report. After a crash, flood or scrape: every cell. No design here covers that, so everybody stays 40 m away and nobody sleeps aboard until the battery has been checked.
 
 ## 3. Which limits?
@@ -38,7 +38,7 @@ SOURCED = published, read through a summarizing page reader, not word for word. 
 - **Least bad choice:** treat the gas as not passed, whatever battery is chosen. The sleeping ban rests on this.
 
 ## 4. Pipe above the roof?
-- **The pipe itself is settled by the gas thread** in [gas-pipe-decision.md](https://github.com/kfost-source/th01-tiny-house/blob/gate3/floor-battery-vent/reports/gate-3/gas-pipe-decision.md): one round 80 mm pipe for each battery, up to 1.5 m above the panels, no filter counted, nothing opening under the floor. Two cells venting at once are already over the pressure we believe the battery allows, and a whole module is not covered. We take their answer and have nothing to add.
+- **The pipe itself is settled by the gas thread** in [gas-pipe-decision.md](gas-pipe-decision.md): one round 80 mm pipe for each battery, up to 1.5 m above the panels, no filter counted, nothing opening under the floor. Two cells venting at once are already over the pressure we believe the battery allows, and a whole module is not covered. We take their answer and have nothing to add.
 - SOURCED: ship guidance leads the gas straight to open air, through steel ducts that do not pass the living rooms, and treats 1.5 m round an outlet as an area for burnable gas.
 - ASSUMED: yes, as the least bad way. **Its own dangers:** blocked by ice, wasps or a slipped joint; a leak low by the front door; the 1.5 m round the mouth.
 - So: steel, outside the rooms, one pipe a battery, never joined; second mouth higher up behind a membrane; blow test at dusk and through the night. A failed blow test means nobody stays aboard.
@@ -49,7 +49,7 @@ SOURCED = published, read through a summarizing page reader, not word for word. 
 - **Left out:** an automatic safety filter stopped our work on the gas amounts, so there is no answer here. The gas thread has its own answer in gas-pipe-decision.md, also still to be reviewed; the laboratory test of question 9 decides in the end.
 
 ## 6. Gas filter?
-- ASSUMED, and the same in [gas-pipe-decision.md](https://github.com/kfost-source/th01-tiny-house/blob/gate3/floor-battery-vent/reports/gate-3/gas-pipe-decision.md): counts as zero until a laboratory shows otherwise. None is fitted: a clogged filter is a blocked pipe.
+- ASSUMED, and the same in [gas-pipe-decision.md](gas-pipe-decision.md): counts as zero until a laboratory shows otherwise. None is fitted: a clogged filter is a blocked pipe.
 
 ## 7. The floor above?
 - SOURCED: the [European ship guidance](https://emsa.europa.eu/tags/download/7643/5061/23.html) is good practice, not binding, and asks a 60 minute rating (A-60) for the **boundaries of the battery space itself**. Between battery and people it sets no rating at all: it says to keep the battery out of the accommodation. That is a point against our whole arrangement, not a target we miss by 30 minutes.
