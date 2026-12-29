@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## The two steps that stay on the house, on paper (2026-12-29)
+
+- **[Page](gate-2/quick-steps.md), files `sim/quick-steps/`, branch `gate2/plan-5-places`.** Answers interior's brief of DEC-094. Both flights hang on the house, their lowest part 160 above the ground.
+- **Weight: 15.7 kg more than today's flights, 38 more than the brief's sum.** About 7 kg stay to the limit in the middle case.
+- **Next:** shell on the pivots (9.4 kN a side) and slots, trailer on two arms and two brackets on the guard bar, door with a second stop at 135 degrees, then the drawing and a wooden mock-up. Today's flights count until both load tests have passed.
+- One separate reader refused the first drawing and accepted the second after mends; those last mends are checked by the author only.
+
 ## Making the house quick to move, a proposal (2026-12-29)
 
 - **Owner's wish:** solar on the roof only, no set-up and reverse set-up. **"At once" is out of reach while people sleep aboard.** Two people, likely, ASSUMED minutes: leaving 5:36 today, 3:32 proposed (3:02 once the house's own scale is proven); arriving for a night 4:45 and 3:24, alarm tests of 3:48 on top.

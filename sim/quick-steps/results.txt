@@ -1,0 +1,42 @@
+FRONT: rises [211, 211, 211, 212], slope 42.5, lowest part 162 over the ground; folded, turned 133 degrees, y 1906 to 2168 of [1700, 2223], z 172 to 1080 of [5, 1349]
+REAR: rises [206, 213, 213, 213], slope 41.6, lowest part 173 over the ground; folded, turned 129 degrees, x 4958 to 5154 of [4836, 5160], z -159 to 477 of [-60, 1284]
+FRONT turning, room left: floor 35.33, flap 49.50, leaf_at_90 -65.00, leaf_at_fold 47.59; across: spring_to_foot 11.00, foot_to_beam 7.00, spring_to_hole 10.00, doorway 793.00
+FRONT handrail from y 2661, z 569 to y 3251, z 28; post 755, worse post takes 1.59; folded to x 1221, y 1862, z 5 to 805
+FRONT one person, 2 kN: edge 2940.00, seat_all 6.28, seat_one 4.70, pivot_out 4.70, pivot_down 1.50, rail_adds 1.57, plate_over_sill 5.73, plate_down 6.77, beam 6.93, cross_bar 8.98, sinks 4.32, bolt_kn 6.34, bearing 8.18, bolt_mpa 15.76
+FRONT two people, 4 kN: edge 2940.00, seat_all 12.57, seat_one 9.40, pivot_out 9.40, pivot_down 2.99, rail_adds 1.57, plate_over_sill 2.87, plate_down 3.39, beam 3.47, cross_bar 4.49, sinks 8.64, bolt_kn 12.67, bearing 4.09, bolt_mpa 31.51
+REAR one person, 2 kN: edge 5560.00, pivot_and_pad 6.57, down 1.61, root 7.03, beam 6.46, bar_twist 1.18, crush_tube 9.01, bracket_weld_mpa 19.11, rail_post 3.19, sinks 1.91, bolt_kn 4.15, bearing 11.79, bolt_mpa 10.33
+REAR two people, 4 kN: edge 5560.00, pivot_and_pad 13.14, down 3.22, root 3.51, beam 3.23, bar_twist 2.36, crush_tube 4.51, bracket_weld_mpa 38.22, rail_post 3.19, sinks 3.82, bolt_kn 8.31, bearing 5.89, bolt_mpa 20.66
+TREADS AND RAIL: light_tube 2.64, light_tube_rear 3.25, rail_on_strong_tubes 2.85, front_post 2.45
+WEIGHT front: 44.3 kg
+  three treads, grating: 5.3
+  their cross tubes: 5.1
+  two beams with doublers and bolts: 6.8
+  two steel plates from pivot to seat: 9.2
+  cross bar at the seats: 3.0
+  pivots, cranks, hinge plates on the floor, bolts: 3.5
+  handrail: two posts, rail tube, hinged feet with locks: 5.2
+  two gas springs with mounts on the wall: 2.8
+  catches up and down, contacts: 1.8
+  sleeves, pads, lips of the slots, screws: 1.6
+WEIGHT frame's arms for it: 6.3 kg
+  two arms in the frame's sleeves, tube 60 x 60 x 4, 360 long, seats, catches: 6.3
+WEIGHT rear: 29.2 kg
+  fixed tread over the bar: 2.6
+  two treads, grating: 3.0
+  their cross tubes: 2.2
+  two beams with doublers and bolts: 4.0
+  two steel roots: 4.3
+  pivots: 0.8
+  brackets on the guard bar: 3.1
+  fixed handrail post, its foot and rail: 3.4
+  folding rail with its strut: 1.5
+  catches up and down, contacts, cable: 1.8
+  coil springs, push spring, damper: 1.6
+  sleeves, pads, screws: 0.8
+TURNING front: 34.6 kg, most 240 Nm, bare hand at the lowest edge 219 N, in use 191, folded -23 Nm
+TURNING rear: 15.0 kg, most 68 Nm, bare hand at the lowest edge 97 N, in use 49, folded 6 Nm
+  front gas springs: two of 1376 N, anchors y 2130, z 240, crank 70 at 110 degrees, 214 to 338 between pins; hand 75 N at most from -20 degrees to a hot day, 51 Nm at least press it on its seats
+  rear coil springs: hand 83.95, least 9.69, start 0.55
+  one front spring empty, the other at -20 degrees: hand 144 N
+ROAD front: one_catch 0.17, pivots_down 2.04, pivots_up 1.02
+ROAD rear: one_catch 0.12, pivots_down 0.88, pivots_up 0.44

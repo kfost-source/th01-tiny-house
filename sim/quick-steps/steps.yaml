@@ -1,0 +1,52 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# The two steps that stay on the house (DEC-094): front flight folds up into the doorway, rear flight folds up over the guard bar. mm, kg, N.
+# House axes: x from the front wall inside, y from the sun wall, z from the finished floor, 845 over level ground. DESIGN STAGE: load tests and trials with people come next. Sections and weights ASSUMED.
+floor_over_ground: 845
+load: {person: 2000, two: 4000, rail: 890, off_middle: 165}      # 2,000 already holds 1.5 x 300 lb; 1.5 to yield and 2.5 to breaking come on top, as for version 2
+glass: {break_mpa: 207, bearing_mpa: 90, E: 17000, kg_m3: 1850}      # pultruded tube, lengthwise; E on the low side for shear
+steel: {yield_mpa: 355, kg_m3: 7850}
+alu: {yield_mpa: 250, kg_m3: 2700}
+beam: {h: 80, b: 40, t: 6, end_under_tread: 20, start: 110}      # glass-fibre box, runs through the middle of the treads' sides; its lower end is cut level this far under the lowest tread
+joint: {bolt: 16, at: [-70, 60], doubler: 6}            # at: along the slope from the first tread's middle. Beam bolted to the steel plate: two bolts through both walls, a glued doubler of glass fibre outside and inside each wall
+cross: {light: [32, 5], strong: [38, 6.35]}          # glass-fibre tubes under a tread, two each; strong where the front rail has its feet
+tread_t: 30
+grating_kg_m2: 12.2
+front:
+  out: y                                             # the way the flight leads
+  wall_face: 2283
+  door: {hinge: [1062, 2283], leaf: 835, thick: 60, flap: 83, bar_from_hinge: 100, inner_face: 2223, clear_x: [1084, 1902], fold_at: 135}      # fold_at: second stop of the leaf, only for turning the step
+  room: {x: [1133, 1853], y: [1700, 2223], z: [5, 1349]}      # when folded; floor plan 5 is empty there from y 1,690
+  push_bar: {y: 2140, z: [850, 1150]}                # flap over the bar with the leaf shut; height ASSUMED
+  pivot: [2076, -25]
+  first: 2290                                        # inner edge of the first tread
+  tops: [-211, -422, -633]
+  go: 230
+  deep: 240
+  wide: 600
+  stringer_x: [1160, 1826]                           # middles
+  lean: 0                                            # degrees short of upright when folded
+  seat: [2262, -300]                                 # one steel plate a side from the pivot over the floor's edge down to here, joined by a cross bar that leans on two arms of the frame
+  arm_x: [1213, 1773]
+  bar: [40, 40, 4]
+  plate: {t: 10, over_sill: 60, down: 95, down_y: 2350, inner: [[2302, -70], [2302, -215], [2262, -285]]}      # inner: the edge that has to pass the floor while turning
+  rail: {x: 1878, d: 38, over_nosing: 900, hinge_over_nosing: 25, from_to: [30, 830], feet: [300, 760], post: [50, 50, 4]}      # latch side; two posts square to the slope, hinged at the height of the nosings, fold across the treads. from_to, feet: along the slope from the pivot
+  spring: {n: 2, x: [1098, 1925], body: 22, pin_low: -90, anchor_y: [1860, 2130], anchor_z: [150, 600], radius: [40, 100], seat_nm: 20, hand_n: 80}      # gas springs beside both beams, on brackets from the wall's inner face and cranks of the pivots
+rear:
+  out: x
+  wall_face: 4823
+  door: {hinge: [4823, 715], leaf: 745}
+  room: {x: [4836, 5160], y: [880, 1440], z: [-60, 1284]}
+  fixed_tread: {x: [4836, 5110], y: [920, 1400], top: -206}      # on the guard bar, never moves
+  bar: {x: [4935, 5007], z: [-310, -210]}
+  pivot: [5030, -240]
+  first: 5120
+  tops: [-419, -632]
+  go: 240
+  deep: 250
+  wide: 500
+  stringer_x: [890, 1430]
+  lean: 3
+  beam: {h: 60, b: 40, t: 5, end_under_tread: 10, start: 110}   # lighter than the front's
+  root: {t: 6, pad: [5030, -370]}                    # steel plate a side; its pad leans on the bracket behind the bar
+  rail: {y: 1505, high: 920, post: [50, 50, 4], foot: 480}
+  spring: {torque_nm: 22, friction_nm: 5}            # coil springs on the pivot, slack at upright, this much together in use; friction ASSUMED
