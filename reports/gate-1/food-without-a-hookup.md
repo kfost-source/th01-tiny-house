@@ -8,7 +8,23 @@
 
 - **Ways 2a, 2b, 3c, 4b and 4c are out,** and the work on ground panels ends. They stay below as the record of the comparison.
 - **What remains:** grow on a post (343 g a day, part garden 202, winter only 79). Away from a post one lit shelf of pea shoots, about 17 g, or the garden rests.
-- **The eight loose panels no longer have a use.** They stand in the parts list with 110 kg. Without them the likely weights add up to about 5,540 kg, 130 under the limit, and the middle estimate to about 5,629, 41 under (CALCULATED by subtraction from revision 31; the weight books are still to be run again). The 140 kg used further below included gear that the parts list leaves out.
+- **The eight loose panels leave the design.** The weight count already has this case ([line by line](gooseneck-weight.md)): the middle estimate falls from 5,739 to **5,619 kg, 51 under the limit,** the likely sum from 5,650 to about 5,533, 137 under (CALCULATED, revision 31; shared numbers run it again).
+
+**What goes with them:**
+
+| Part | Weight | Where it stands |
+| --- | --- | --- |
+| Eight panels with backing | 110 kg | parts list E-24, about $3,500 |
+| Their straps and what is left of the anchors | 4 kg | small items |
+| Two of the four solar controllers with cut-offs and breakers (ground A and B) | about 2.5 kg, the controllers alone | power system file |
+| Leads and plugs (W08), inlet at the house wall | about 0.5 kg on the house, the rest in the truck | power system file |
+| **House together** | **about 117 kg** | |
+| Anchors, and leads, riding in the truck | 11 kg, and up to 6 | truck's load |
+
+The 140 kg used further below is the whole set, truck included, by an older and rougher count.
+
+- **Go too:** isolated converters, their box, the earth-fault device for both directions, insulation tester, wet-grass test and bench test ($900), the stack's place in the aisle and its storm place, the ban and its warnings in the owner's pages.
+- **Stay:** everything that guards the roof panels: shutdown units, two-pole switches, the earth-fault search for the roof wires, and what protects the 48 V side if a battery drops out in sun.
 
 ## The answer, as compared before that decision
 

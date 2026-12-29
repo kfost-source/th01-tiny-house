@@ -9,7 +9,7 @@
 - **Recommended to the owner, design unchanged:** grow on a post, one shelf of shoots away from it, and solve the four ground boards next. Any ground panel stays unconnected until then; first open point is 30 V or 15 V on wet grass, in writing from an electrician.
 - **Weight:** four boards 42 kg less than the panels carried now, eight 51 more (about 30 over 5,670 on the likely sum).
 - **Unproven:** all yields, the savings' circuits, the boards. One separate reader, nine findings; the first version had salad on the climbing wall, where there is no soil. The new count was read by its author only.
-- **Files:** `reports/gate-1/food-without-a-hookup.md`, `garden/own_power_food.py`, `tests/test_own_power_food.py`. Still to be copied to Kurt's computer. **Decided by the owner on 28 December (Pacific time): solar panels on the roof only, the house movable at once.** Ground panels are out, the eight loose ones included (110 kg in the parts list). **Next:** shared numbers take them out and run the weight again; what else needs setting up before a move is listed.
+- **Files:** `reports/gate-1/food-without-a-hookup.md`, `garden/own_power_food.py`, `tests/test_own_power_food.py`. Still to be copied to Kurt's computer. **Decided by the owner on 28 December (Pacific time): solar panels on the roof only, the house movable at once.** Ground panels are out, the eight loose ones included: about 117 kg off the house, middle 5,619, 51 under (CALCULATED); list on the page. **Next:** shared numbers take them out and run the weight again; what else needs setting up before a move is listed.
 
 ## Food on the renewed household list (2026-12-28)
 
