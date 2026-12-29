@@ -66,6 +66,10 @@ The other way round, 20,000 lines of nonsense from the house's side: no unfit va
 
 **Hand check:** with one change in 15 minutes at most, and 12 a day at most, half a day may show 12 changes. It showed 11, all before the daily limit.
 
+## The list "What to do now" and the new water rules (2026-12-29)
+
+24 advice texts sent people to work that the handbook now forbids: test and empty the dosing can, fill the garden tank, empty a dirty tank with the shore plug in, grit the rear steps, drain before leaving a freezing house. They follow pages 9, 11, 15, 17, 19 and card 14 now. An alarm's own words about emptying and draining are cut from the headlines, because the control program still has the old ones until its round 9. Beside a live frame or a call to leave, all work with plug, hose and acid waits; only the look for acid from the door stays. A separate reader found 10 points; the mends are read by their author only.
+
 ## Found on the way
 
 1. **The encrypted page would have been lost after five minutes.** This version of Home Assistant tries new page settings only on trial. The settings are now in place before the first start.

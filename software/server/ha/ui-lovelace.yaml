@@ -122,6 +122,8 @@ views:
               - {entity: switch.th01_s_exits, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Aisle empty from the bed to both doors, floor rings lying flat"}
               - {entity: switch.th01_s_aisle, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "No drain gurgled, no sewer smell. Or it did: the fire service has measured the air, a plumber has looked at the tanks' roof vents. Just now? Everybody out, card 14"}
+              - {entity: switch.th01_s_drain, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Everybody here can climb out alone. No child sleeps or plays in the bed over the truck, guests included"}
               - {entity: switch.th01_s_people, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "An hour has passed since the drive, and no wheel hub is hotter than the rest"}
@@ -273,7 +275,7 @@ views:
           - {type: tile, entity: sensor.th01_flow_main, name: "Water running"}
           - {type: tile, entity: sensor.th01_hot_tank_t, name: "Hot tank"}
           - {type: tile, entity: sensor.th01_pipe_t, name: "Coldest pipe"}
-          - {type: markdown, grid_options: {columns: full}, content: "**Shower only when the green lamp there is lit.** Only that lamp decides. After a leak: find it, dry the floor, press the water reset by the panel. Only the button there does that."}
+          - {type: markdown, grid_options: {columns: full}, content: "**No shower and no hot water for now, also with a green lamp:** card 7. **A drain gurgles, or it smells of sewer, even once: everybody out at once,** card 14. After a leak: find it, dry the floor, press the water reset by the panel. Only the button there does that."}
       - cards:
           - {type: heading, heading: Last week, icon: mdi:chart-line}
           - {type: history-graph, hours_to_show: 168, entities: [{entity: sensor.th01_level_fresh, name: Drinking}, {entity: sensor.th01_level_waste, name: Waste}, {entity: sensor.th01_level_grey, name: Grey}], grid_options: {columns: full}}
@@ -290,7 +292,7 @@ views:
           - {type: tile, entity: sensor.th01_level_garden, name: Garden tank, icon: mdi:water}
           - {type: tile, entity: sensor.th01_t_garden, name: Temperature}
           - {type: tile, entity: sensor.th01_rh_garden, name: Humidity}
-          - {type: markdown, grid_options: {columns: full}, content: "The dosing machine has its own screen and is on no network. The house only shows here when its deliveries fail."}
+          - {type: markdown, grid_options: {columns: full}, content: "**For now the dosing machine stays off, no acid comes aboard, and no garden loop is filled or changed:** that water has no allowed way out yet, in any drain. The dosing machine has its own screen and is on no network. The house only shows here when its deliveries fail."}
       - cards:
           - {type: heading, heading: Last two days, icon: mdi:chart-line}
           - {type: history-graph, hours_to_show: 48, entities: [{entity: sensor.th01_t_garden, name: Temperature}, {entity: sensor.th01_rh_garden, name: Humidity}], grid_options: {columns: full}}
@@ -354,6 +356,9 @@ views:
               - [9. Stale-air alarm](/local/house/9-stale-air-alarm.html)
               - [10. Sway or a burst tyre](/local/house/10-sway-or-burst-tyre.html)
               - [11. Somebody is hurt](/local/house/11-somebody-hurt.html)
+              - [12. First evening](/local/house/12-first-evening.html)
+              - [13. Voltage, or the house has moved](/local/house/13-voltage-or-moved.html)
+              - [14. Acid in a drain, sewer smell](/local/house/14-acid-in-a-drain.html)
 
               **The printed cards count.** They work when this screen is dark.
       - cards:

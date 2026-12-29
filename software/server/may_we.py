@@ -26,6 +26,7 @@ TICKS = {
     "s_ways": ("sleep", "Ladders at both bed windows measured and tagged. Each of us has climbed down both by day, without help, somebody beside the ladder", 8),
     "s_exits": ("sleep", "Both bed windows opened once and fully shut again. Ways out and air vents clear, free of snow. No deep snow on the roof", 8),
     "s_aisle": ("sleep", "Aisle empty from the bed to both doors, floor rings lying flat", 8),
+    "s_drain": ("sleep", "No drain gurgled, no sewer smell. Or it did: the fire service has measured the air, a plumber has looked at the tanks' roof vents. Just now? Everybody out, card 14", 8),
     "s_people": ("sleep", "Everybody here can climb out alone. No child sleeps or plays in the bed over the truck, guests included", 8),
     "s_hubs": ("sleep", "An hour has passed since the drive, and no wheel hub is hotter than the rest", 168),
     "s_gas": ("sleep", "Both battery gas pipes raised, locked, looked at, blown through; no battery sensor silent", 24),
@@ -59,7 +60,7 @@ NUMBERS = {
 NET = {"n_low": ("", "", 6, -60, 50, "°C"), "n_gust": ("", "", 6, 0, 200, "mph")}      # from a weather service, only when the owner has added one. It can only make an answer worse: a person must still type the forecast
 LAST_LOOK, BEDTIME = 20, 22      # o'clock, card 4: a half short at LAST_LOOK, leave then. The charge counts for the night from BEDTIME on: a battery read earlier proves nothing about the night, because evening and hot water still take from it (climate: a pass at 19:00 failed later on 67 of 152 frost nights, SIMULATED)
 COLD_TICKS, WIND_TICKS, SPEED_TICKS = ("s_post", "s_room", "s_garden", "s_lamps"), ("s_dry", "s_straps"), ("t_dry",)
-CARD = {"s_gas": "1-arriving", "s_hubs": "1-arriving", "s_placed": "16-anchors", "s_straps": "16-anchors", "s_dry": "16-anchors", "s_ground": "16-anchors", "s_steps": "1-arriving", "s_around": "3-every-day", "s_volts": "13-voltage-or-moved", "s_aisle": "3-every-day", "s_people": "12-first-evening", "s_fans": "3-every-day", "s_past": "0-which-card", "s_ways": "1-arriving", "s_exits": "1-arriving", "s_alarms": "1-arriving", "s_boxes": T.GAS, "s_heater": T.COLD, "s_storm": T.STORM, "t_packed": "8-packing-the-truck", "t_hitched": "7-hitching", "t_storm": T.STORM}
+CARD = {"s_drain": "14-acid-in-a-drain", "s_gas": "1-arriving", "s_hubs": "1-arriving", "s_placed": "16-anchors", "s_straps": "16-anchors", "s_dry": "16-anchors", "s_ground": "16-anchors", "s_steps": "1-arriving", "s_around": "3-every-day", "s_volts": "13-voltage-or-moved", "s_aisle": "3-every-day", "s_people": "12-first-evening", "s_fans": "3-every-day", "s_past": "0-which-card", "s_ways": "1-arriving", "s_exits": "1-arriving", "s_alarms": "1-arriving", "s_boxes": T.GAS, "s_heater": T.COLD, "s_storm": T.STORM, "t_packed": "8-packing-the-truck", "t_hitched": "7-hitching", "t_storm": T.STORM}
 LEAVE, WIND = "2-before-driving-off", "10-sway-or-burst-tyre"
 # alarms that begin like this are a nuisance and no reason to sleep elsewhere. Every other alarm is one, also one that nobody has thought of yet. For towing there is no such list
 CALM = ("home server and dish rest", "waste tank 80%", "waste tank full", "grey tank full", "garden tank low", "top up the garden water", "the garden refill never ends", "water goes to the garden", "loops low", "garden too hot", "PLANTS WITHOUT WATER: garden pump stopped", "main meter reads low")
@@ -148,7 +149,7 @@ def house(p, v, calm=()):
     p.live, p.go = T.beside(v)
     for a in v.get("alarms") or ():
         lv, do, card = T.rule(a); do = T.hold_back(do, p.live, p.go, lv, a)
-        if lv == T.DANGER or not a.startswith(calm or "\0"): p.no(FIRST if lv == T.DANGER else FIRM, "Alarm: " + a[:110], do, card)
+        if lv == T.DANGER or not a.startswith(calm or "\0"): p.no(FIRST if lv == T.DANGER else FIRM, "Alarm: " + T.title(a)[:110], do, card)
     if v.get("alarms") is None: p.no(UNKNOWN, "The house keeps silent about its alarms", "Read the panel by the door.")
     if v.get("burner_on") is None: p.no(UNKNOWN, "The house keeps silent about its burner", "Look whether the heater with a flame is off.", T.COLD)
     if v.get("burner_on"): p.no(FIRM, "A heater with a flame runs", "Nobody sleeps while it runs, and nobody tows with it.", T.COLD)
@@ -212,7 +213,7 @@ def sleep(v, said, now, L, measured=None, hour=None):
         soc = [num(v.get(k)) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b")]; bed = num(v.get("t_room2"))
         if None in soc: p.no(UNKNOWN, "Cold night, and a battery half keeps silent about its charge", "It has to carry you if the outside power fails.", T.COLD)
         elif early(p, hour, soc, L["shore_pct"], T.COLD): pass
-        elif min(soc) - .5 < L["shore_pct"]: p.no(FIRM, f"Cold night, and a battery half is too low: {min(soc)}%", f"Into the vehicle, leave now: it takes more than {L['shore_pct']:g}% in both. It has to carry you if the outside power fails.", T.COLD)
+        elif min(soc) - .5 < L["shore_pct"]: p.no(FIRM, f"Cold night, and a battery half is too low: {min(soc)}%", ("Stay inside and touch nothing outside. Call the site's operator; too cold: the emergency number." if p.live else "Nobody goes to bed on this. Asleep already: the alarm counts, and at 80% everybody leaves." if hour is not None and hour < MORNING and min(soc) > 80.5 else f"Into the vehicle, leave now: it takes more than {L['shore_pct']:g}% in both. It has to carry you if the outside power fails."), T.COLD)
         if bed is None: p.no(UNKNOWN, "Cold night, and the thermometer at the bed is silent", "", T.COLD)
         elif bed <= L["bed_c"]: p.no(FIRST, f"Only {deg(bed)} at the bed on a cold night", "Asleep already? Dress, go to the vehicle, then pack.", T.COLD)
         if not have("s_lamps"): p.no(UNTOLD, "Cold night, and nobody has told that both green lamps NIGHT OK are lit", "Do the evening test at the bed. Only you can see them: this page is blind to them.", T.COLD)
@@ -240,7 +241,7 @@ def tow(v, said, now, L, measured=None, hour=None):
     for k, name in (("waste", "Waste tank"), ("grey", "Grey tank"), ("fresh", "Drinking tank")):
         y = num(v.get(f"level_{k}")); most = 100 * L["left_l"][k] / L["tanks_l"][k]
         if y is None: p.no(UNKNOWN, f"{name}: its level is unknown", "Look, and empty it.", LEAVE)
-        elif y > most: p.no(FIRM, f"{name}: still {y:.0f}% full", "Empty it. A part-full tank swings the house most, and a gauge at zero is no proof.", LEAVE)
+        elif y > most: p.no(FIRM, f"{name}: still {y:.0f}% full", "Everybody out, shore plug out, then empty it. A part-full tank swings the house most, and a gauge at zero is no proof.", LEAVE)
     miss = v.get("missing")
     if miss is None: p.no(UNKNOWN, "The house keeps silent about what the READY lamp waits for", "", LEAVE)
     elif miss: p.no(FIRM, "Not ready: " + ", ".join(map(str, miss))[:120], "The READY lamp stays dark.", LEAVE)
