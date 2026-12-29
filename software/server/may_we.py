@@ -54,7 +54,7 @@ NUMBERS = {
     "t_gust": ("tow", "Strongest gust on the whole way today, in mph", 3, 0, 200, "mph"),
     "t_total": ("tow", "Whole house on the scale, wheels and hitch together, in lb", 24, 1000, 30000, "lb"), "t_hitch": ("tow", "Hitch weight on the scale, house level, in lb", 24, 50, 10000, "lb")}
 NET = {"n_low": ("", "", 6, -60, 50, "°C"), "n_gust": ("", "", 6, 0, 200, "mph")}      # from a weather service, only when the owner has added one. It can only make an answer worse: a person must still type the forecast
-BEDTIME = 22      # o'clock, card 4: a battery read earlier proves nothing about the night, because evening and hot water still take from it (climate: a pass at 19:00 failed later on 67 of 152 frost nights, SIMULATED)
+LAST_LOOK, BEDTIME = 20, 22      # o'clock, card 4: a half short at LAST_LOOK, leave then. The charge counts for the night from BEDTIME on: a battery read earlier proves nothing about the night, because evening and hot water still take from it (climate: a pass at 19:00 failed later on 67 of 152 frost nights, SIMULATED)
 COLD_TICKS, WIND_TICKS, SPEED_TICKS = ("s_post", "s_room", "s_garden", "s_lamps"), ("s_dry", "s_straps"), ("t_dry",)
 CARD = {"s_gas": "1-arriving", "s_hubs": "1-arriving", "s_placed": "16-anchors", "s_straps": "16-anchors", "s_dry": "16-anchors", "s_ground": "16-anchors", "s_steps": "1-arriving", "s_around": "3-every-day", "s_volts": "13-voltage-or-moved", "s_people": "12-first-evening", "s_fans": "3-every-day", "s_past": "0-which-card", "s_ways": "1-arriving", "s_exits": "1-arriving", "s_alarms": "1-arriving", "s_boxes": T.GAS, "s_heater": T.COLD, "s_storm": T.STORM, "t_packed": "8-packing-the-truck", "t_hitched": "7-hitching", "t_storm": T.STORM}
 LEAVE, WIND = "2-before-driving-off", "10-sway-or-burst-tyre"
@@ -152,9 +152,9 @@ def house(p, v, calm=()):
 
 
 def early(p, hour, soc, need, card):
-    """True, with a reason, while it is too early in the day to judge the battery. From bedtime until morning a reading counts."""
-    if hour is not None and (hour >= BEDTIME or hour < MORNING): return False
-    p.no(FIRM if hour is not None else UNKNOWN, f"Not yet: the battery counts from {BEDTIME}:00 on, after the last hot water. Now {min(soc)}%, it takes more than {need:g}%", f"Look again at {BEDTIME}:00, or leave now.", card); return True
+    """True, with a reason, while it is too early in the day to say yes to the battery. From LAST_LOOK on a half that is short is a plain no, for the caller to say."""
+    if hour is not None and (hour >= BEDTIME or hour < MORNING or hour >= LAST_LOOK and min(soc) - .5 < need): return False
+    p.no(FIRM if hour is not None else UNKNOWN, f"Not yet: the battery counts from {BEDTIME}:00 on, after the last hot water. Now {min(soc)}%, it takes more than {need:g}%", f"Look at {LAST_LOOK}:00: short then, leave. Read it again at {BEDTIME}:00, and nobody in bed before.", card); return True
 
 
 def gusts(p, v, sources, measured):
@@ -209,7 +209,7 @@ def sleep(v, said, now, L, measured=None, hour=None):
         soc = [num(v.get(k)) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b")]; bed = num(v.get("t_room2"))
         if None in soc: p.no(UNKNOWN, "Cold night, and a battery half keeps silent about its charge", "It has to carry you if the outside power fails.", T.COLD)
         elif early(p, hour, soc, L["shore_pct"], T.COLD): pass
-        elif min(soc) - .5 < L["shore_pct"]: p.no(FIRM, f"Cold night, and a battery half has room left: {min(soc)}%", f"More than {L['shore_pct']:g}% in both. It has to carry you if the outside power fails.", T.COLD)
+        elif min(soc) - .5 < L["shore_pct"]: p.no(FIRM, f"Cold night, and a battery half is too low: {min(soc)}%", f"Into the vehicle, leave now: it takes more than {L['shore_pct']:g}% in both. It has to carry you if the outside power fails.", T.COLD)
         if bed is None: p.no(UNKNOWN, "Cold night, and the thermometer at the bed is silent", "", T.COLD)
         elif bed <= L["bed_c"]: p.no(FIRST, f"Only {deg(bed)} at the bed on a cold night", "Asleep already? Dress, go to the vehicle, then pack.", T.COLD)
         if not have("s_lamps"): p.no(UNTOLD, "Cold night, and nobody has told that both green lamps NIGHT OK are lit", "Do the evening test at the bed. Only you can see them: this page is blind to them.", T.COLD)

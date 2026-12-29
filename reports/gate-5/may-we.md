@@ -38,7 +38,7 @@ Since 2026-12-25 card 8 has two tables, and the page reads both (handbook 682912
 **With the handbook's batch `gate4/driver-cards-2` (21d1b37), not yet read by a second person:**
 
 - Colder limits, read there as always: on a 30 A post a forecast low of at least 32 °F (0 °C) with both climate units, 41 °F (5 °C) with the room unit alone. Under 23 °F (-5 °C) nobody stays, by day either, and the page now says so.
-- Both battery halves need more than 90% at bedtime, on battery and on a cold night at a post. **Since 2026-12-29 the page counts them only from 22:00 on, after the last hot water;** before that it says "Not yet". The climate thread found that a pass at 19:00 failed later on 67 of 152 frost nights (SIMULATED there). The hour comes from the server's own clock. Card 4 and guide 5 must say the same number, or the build stops.
+- Both battery halves need more than 90% at bedtime, on battery and on a cold night at a post. **Since 2026-12-29 the page counts them only from 22:00 on, after the last hot water;** before that it says "Not yet", and from 20:00 on a half that is short means "leave now", as card 4 says. The climate thread found that a pass at 19:00 failed later on 67 of 152 frost nights (SIMULATED there). The hour comes from the server's own clock. Card 4 and guide 5 must say the same number, or the build stops.
 - Two more points keep the answer at No: no wind meter with an alarm that wakes people exists yet, and neither do the two alarm boxes.
 - New box to tick every evening: both alarm boxes green, no unrepaired gas leak, refrigerator on battery half B. Other boxes ask for more: climate units on high all night, bed and mixing fans running, bed door standing open by itself, the dosing machine's legs and diagonal on before a drive.
 - "Nobody stays" now counts as a rule to compare, like "nobody sleeps". Before, such a line could have been added without the page noticing.
@@ -96,7 +96,7 @@ Steps at both doors and the least hitch weight (2,360 lb, read from page 2 and h
 4. **The voltage question asked half the rule.** Now a box of its own: at most 12 V direct and 5 V alternating, after plugging in.
 5. **A scale under the wheels alone, or a weight in kilograms, passed.** Under 11,200 lb (ASSUMED) the answer is No. A heavy house weighed without its hitch still passes above that.
 6. Asked now: no child in the bed over the truck, no engine within 33 ft, no flame within 10 ft, eye rinse tub empty, bed fan every evening, last night's low, faults left from before, garden window fogged, outdoor units' frame, tanks as fast as ever.
-7. **Boxes repeat numbers of the handbook, and a change there went unseen.** 34 such sentences now stop the build when they change (`ASKED` in `read_handbook.py`).
+7. **Boxes repeat numbers of the handbook, and a change there went unseen.** 35 such sentences now stop the build when they change (`ASKED` in `read_handbook.py`).
 
 Six more unsettled points of the handbook keep the answer at No: gas test for drying, the way to test every alarm, main switch and start lock, starting the battery, rear anchors, tie points in the truck bed. **The page now has 18 boxes, four more on a cold night, and four numbers. Four boxes count for a week. That is long; people have to try it.**
 
@@ -117,7 +117,7 @@ The mends of the fourth reader's points are read by their author only, each with
 ## What this cannot show
 
 - **People can tick what is not so.** Then the page is wrong and does not know it.
-- Rules are compared line by line only when a line forbids sleeping, staying or towing. A rule in other words stays unseen, but for the 34 sentences above.
+- Rules are compared line by line only when a line forbids sleeping, staying or towing. A rule in other words stays unseen, but for the 35 sentences above.
 - A house towed with the knob on another place than Travel keeps its week-old answers. Card and page ask for Travel.
 - The wind on the roof, the bed thermometer and the outside power are not on the controllers' bus yet, and the sensor may sit in a lee. Without them the answer is No.
 - Nobody has used the pages. Whether "No reason found against it" is read as a yes must be tried with people.
