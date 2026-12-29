@@ -15,9 +15,9 @@
 
 ## Climate: the battery mark on a frost night, and the outlet's drip (2026-12-29)
 
-- **Proposal, 80% still in force:** on a post in frost wake people at 70% in either half, once the garden unit helps with the heating ([the page](gate-3/post-night-alarm.md)). SIMULATED: 12 false calls a year in Minneapolis in place of 83. After a dead charger at least 2.0 h of heat are left with one further fault in a leaky house (80%: 2.5), 1.8 with two. A first proposal of 60% fell through with the separate reader.
+- **The mark stays at 80%** ([the page](gate-3/post-night-alarm.md)). The false calls come at 22:00, right after showers and lamps: 67 of 152 nights between -5 and +10 °C in Minneapolis, good post, garden unit helping, SIMULATED. From 23:00 on the control program's rule that a filling half wakes nobody (round 8) leaves none on a good post. Our lower marks, 60 and 70%, are withdrawn: less time to leave.
 - **The exchanger's outlet drips at x 90 to 95,** clear of the new hatch and the red switch.
-- **Next:** yes or no from control program and wiring; then program, wired relay, SYS-006, card 4 and ICD-13 change together. Still to be copied to Kurt's computer.
+- **Next, paused:** what the first hour of the night should do (climate with the control program); hot water before dinner, because the 90% for bedtime are there by 23:00 on only about half of those nights. The last mends wait for a separate reader. Still to be copied to Kurt's computer.
 
 ## Shared numbers revision 32 (2026-12-29)
 

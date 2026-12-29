@@ -161,7 +161,7 @@ Trials PT-47 (plywood copy) and PT-20 (finished house), before any gas valve is 
 - **Wiring and control program:** the units' own fans stop with their compressors at refrigerant; ICD-07 left that to climate.
 - **Layout, interior and CAD:** shell's final cuts, grille at the intake, soft lining ahead of the bed-side silencer (section 5).
 - **Order sheet 06:** bench run at 45 L/s with 135 Pa outside the box, clean filters first, then half-loaded ones; 40 L/s or more is accepted.
-- **Wiring:** the hatch's lid as a roof (DEC-091); the sill drips at x 90 to 95, clear of hatch and red switch. **Yes to the frost heater's order on a weak post:** its fast step may rest, the everyday step goes on. At which battery level a frost night on a post wakes people: [post-night-alarm.md](post-night-alarm.md), a proposal.
+- **Wiring:** the hatch's lid as a roof (DEC-091); the sill drips at x 90 to 95, clear of hatch and red switch. **Yes to the frost heater's order on a weak post:** its fast step may rest, the everyday step goes on. At which battery level a frost night on a post wakes people: [post-night-alarm.md](post-night-alarm.md), it stays at 80%.
 - **Guides:** after the cold tests: both sun-side windows opened evening and morning at 0 °C or colder, seals wiped dry; ice off the sill before anybody bends over the power box.
 - **Fire:** order of the fans, places of the smoke alarms.
 - **Buying:** ask first for a unit whose maker allows shut-off valves outdoors.
