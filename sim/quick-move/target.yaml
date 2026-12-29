@@ -30,23 +30,25 @@ arrive:
   - {id: gas, min: [4, 8, 14], needs: [jacks], text: "Both battery gas pipes raised, locked, blow test"}
   - {id: ladders, min: [12, 20, 35], needs: [inside], people: 2, text: "Window ladders of the place hooked on, measured, level, feet set, latches pulled, bounced on by two, climbed once by everybody, new tags"}
   - {id: steps, min: [2, 3, 6], needs: [straps], text: "House dead: front door open, front flight tipped out from outside with the lever, rail on, stepped on; red bar off"}
-  - {id: hoses, min: [3, 5, 9], needs: [jacks], text: "Sewer and water hose on, the post's tap opened, all outside work done, shore lead laid ready"}
+  - {id: hoses, min: [4, 7, 13], needs: [jacks], text: "Sewer, water and the garden's hose on BEFORE the cord goes into the post, they stay on (wiring, 2026-12-29; 2 for the garden's), the post's tap opened, all outside work done, shore lead laid ready"}
   - {id: inside, min: [1, 2, 4], needs: [away, steps, gas, hoses], text: "Carbon monoxide under 9 ppm at the door, first person in, ways out opened once"}
   - {id: rear, min: [1, 2, 4], needs: [inside], text: "House dead: rear flight tipped out from inside, rail on, stepped on; red bar off"}
   - {id: power, min: [12, 17, 26], needs: [inside, rear, ladders], together: true, text: "OPEN, forbidden today with straps on: red switch reset, one inside, one 3 m clear; post tested, cord into the house, then into the post, read; both halves, sun on, each read, 'clear'"}
   - {id: water, min: [3, 5, 9], needs: [power], text: "Indoor valve opened, two-minute leak test, drinking tank starts to fill by itself; the garden waits for its acid, 5 L by hand into each tank by the next morning, lamps off"}
   - {id: alarms, min: [5, 8, 15], needs: [power], text: "Panel's own report on every alarm, then one press of each group, heard in every room; breakers tested; cards read"}
   - {id: hubs, min: [1, 1, 2], needs: [cool], text: "Panel's record of the hubs for the drive and the first hour read, without a gap; a hand near the hub is forbidden once the house is live"}
-garden:             # garden's answer (gate4/garden-water-outdoors a35980c1, reports/gate-4/quick-move-garden.md): 25 L all year is out, one button takes the tanks there, by a line of its own outdoors, past both dirty tanks (SAF-46); order and minutes as in its add(). Kept beside the list above, because garden/quick_move.py --times starts from that list
+garden:             # garden's steps (gate4/garden-water-outdoors c331fecd, reports/gate-4/quick-move-garden.md) with plumbing's line of its own outdoors (gate3/plumbing-draft13 99a76bd3, reports/gate-3/garden-water-out.md): 25 L all year is out, one button pumps the loops there, past both dirty tanks (SAF-46). Kept beside the list above, because garden/quick_move.py --times starts from that list
   change:
-    acid: {min: [6, 11, 20], run: [2, 4, 8], text: "Goggles on, bottle closed, carried out in its lidded tub; can stirred, strip at pH 7 or more, emptied by hand pump through the garden's own way outdoors once that is built and tried (SAF-46). The bottle stays behind only by the place's written yes and only if no collection point is open in time"}
-    tanks: {min: [1, 1, 2], run: [9, 12, 20], needs: [measure]}
-    waste: {run: [4, 7, 12], needs: [acid, bag]}
+    acid: {min: [4, 6, 12], run: [2, 4, 8], text: "The second person stays in the house meanwhile. Goggles on, bottle closed, carried out in its lidded tub; the machine drains itself. The bottle stays behind only by the place's written yes and only if no collection point is open in time"}
+    tanks: {min: [1, 1, 2], run: [13, 17, 27], needs: [measure]}
+    waste: {run: [4, 7, 12], needs: [acid, bag, tanks, can]}          # garden first, dirty tanks last (plumbing), each hose in an opening of its own
+    hoses: {min: [4, 6, 11], text: "House dead: lead, water hose, sewer hose and the garden's hose off, run out, hung up at one corner, lids shut"}
     out: {needs: [rooms, waste, plants]}
   add:
-    - {id: measure, min: [2, 3, 7], needs: [look], text: "Outside line of the loops seen in place, strength and pH of three loops. LAYING AND TAKING OFF THE LINE IS OUTSIDE THESE SUMS: plumbing owes its minutes"}
+    - {id: measure, min: [2, 3, 7], needs: [look], text: "Strength and pH of three loops"}
+    - {id: can, min: [4, 6, 10], needs: [acid, tanks], text: "Can stirred with soda, strip at pH 7 or more, hand pump into the port inside, 1 L of clean water after it. The loop pumps are off by then"}
     - {id: plants, min: [6, 10, 17], needs: [look], text: "Look and clips, ripe fruit off, trays tipped, lids, three plugs, 25 L feed tank run out"}
-    - {id: bag, min: [1, 1, 2], run: [3, 5, 8], needs: [acid], text: "Eye rinse bag runs out, after the acid has left"}
+    - {id: bag, min: [1, 1, 2], run: [3, 5, 8], needs: [acid, can], text: "Eye rinse bag runs out into the shower, after acid and can are done: the can may hold acid"}
   bottles: {id: stock, min: [10, 15, 25], needs: [look], text: "Plant food into closed, labelled bottles, before the acid: today's rule; a shake trial could end it"}
 table: {id: table, min: [2.3, 3.5, 6.5], needs: [acid], text: "Table and stools into the truck, 3:30 for one, after the acid: until then the second person stays in the house (gate2/plan-5-places 70aa11f8, reports/gate-4/loading-plan.md)"}
 rules:              # which line leans on a rule that needs new wording, and what today's rule costs in its place. OPEN, nobody loosened anything
@@ -67,7 +69,7 @@ weight:             # All of it but the last three lines is booked in sim/weight
   fire floor: {kg: [4, 5.0, 7], x: 3090, usd: [0, 0, 0], why: "the battery's, more of it at the hangers' knees, known for the next count (reports/STATUS.md, solar on the roof only); its price belongs to the battery"}
   wiring: {kg: [2, 3.0, 4.5], x: 1500, usd: [700, 1450, 2500], why: "grounding monitor interrupter 1.5, faster filling 0.7, latch switches 0.8 (gate4/quick-to-move-wiring 422603c1); price of the switches at $100 each, ASSUMED"}
   buttons: {kg: [4, 7, 12], x: 2600, usd: [700, 1200, 2200], why: "three motor valves, latch, hub and tyre sensors, voltmeter; ASSUMED"}
-  garden line: {kg: [1, 1.4, 2.5], x: 1610, usd: [0, 0, 0], why: "three valves, pipes, sensors (garden, ASSUMED); the line outdoors itself has no weight, price or minutes yet: plumbing"}
+  garden line: {kg: [2.4, 3.35, 5], x: 1590, usd: [0, 0, 0], why: "three valves with contacts, lines, funnel, float, pan, wall pipe, coupling, hand pump (plumbing, ASSUMED; range ASSUMED here); 1.7 more in the truck; without a price"}
   crates and chairs: {kg: [30.5, 30.5, 30.5], x: 4242, usd: [0, 0, 0], why: "ride in the truck; here only to show what it costs to take them aboard again"}
 no_straps_nights: {file: sim/twin/night_gusts.csv, factor: "1.86", error: "3.5"}
 level:              # tanks at travel level all the time: city water feeds taps and garden, waste valves empty the tanks by themselves every night, the morning's water still has to go; what is left to do at leaving. The machine keeps its tub empty between batches
