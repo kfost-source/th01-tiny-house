@@ -1,0 +1,64 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Backwards from 30 minutes: a design in which leaving and arriving are short. Read by target.py. IDEA, DESIGN STAGE, on paper only.
+# min: hands of one person, [quick, likely, slow]. run: goes on by itself afterwards. people 2 / together / both: as in sim/moving/day.yaml. All minutes ASSUMED; those that keep an older figure say so.
+# Place: water and sewer hookup, six fixed eyes, window ladders and straps that live there. Two people. The truck stands beside the house, fuelled, its boxes always packed. Mild weather. Load unchanged since the last public scale.
+leave:
+  - {id: look, min: [2, 3, 5], needs: [], text: "Gust forecast for the trip read; house's own frame voltmeter and hand meter read inside"}
+  - {id: acid, min: [3, 5, 10], run: [2, 4, 8], needs: [look], text: "Dosing machine: goggles, acid bottle capped and carried out in its lidded box; machine drains itself, rest neutral"}
+  - {id: tanks, min: [1, 1, 2], run: [6, 10, 18], needs: [look], text: "One button: garden tanks to 25 L through a fixed pipe, drinking tank opened. Roots stay wet"}
+  - {id: rooms, min: [6, 12, 22], needs: [look], both: true, text: "Everything into its latched place, hob and climate units off, plugs out, windows and vents shut; the panel names what is open"}
+  - {id: waste, min: [1, 2, 4], run: [4, 7, 12], needs: [acid, tanks], text: "Both waste tanks: motor valves into the sewer hose that is always on, level strips read zero"}
+  - {id: out, min: [4, 6, 10], needs: [rooms, waste], together: true, text: "On a post, 4 without: halves, sun and post off, one minute, frame read, cord out of the post first, everybody out, red switch off, one minute, frame measured against the fixed stake"}
+  - {id: hoses, min: [3, 5, 9], needs: [out], text: "Lead, water hose, sewer hose off and hung up at one corner"}
+  - {id: steps, min: [2, 3, 6], needs: [out], text: "Front step folded into the doorway, door shut; rear step and rail folded up, both latches seen"}
+  - {id: gas, min: [2, 4, 7], needs: [out], text: "Both battery gas pipes folded, caught, looked at"}
+  - {id: ladders, min: [3, 5, 9], needs: [out], people: 2, text: "Window ladders unhooked and laid down; they belong to the place"}
+  - {id: straps, min: [3, 5, 8], needs: [ladders], text: "Six straps off, lids on the eyes; they belong to the place. Somebody stays with the house now"}
+  - {id: under, min: [3, 4, 8], needs: [straps], text: "Neck prop out from the side and laid down, it belongs to the place; rear jacks up with a cordless driver"}
+  - {id: hitch, min: [15, 23, 38], needs: [hoses, steps, gas, under], together: true, text: "Hitching with every test, 35 today: legs by cordless driver, camera over the ball, latch and second latch, lift test, chains and cable within reach, pull test, lamps, brake test"}
+  - {id: tyres, min: [3, 5, 9], needs: [hitch], text: "Wheel nuts by torque wrench, tyre pressures read in the cab, one walk round the wheels"}
+  - {id: start, min: [2, 2, 4], run: [4, 10, 12], needs: [tyres], together: true, text: "Chocks back in, everybody else well clear, red switch on, battery started from outside, one half after the other"}
+  - {id: go, min: [3, 5, 9], needs: [tyres, start], together: true, text: "Frame measured, chocks out, own scale and READY read, one walk round, chocks into the truck"}
+arrive:
+  - {id: park, min: [3, 5, 10], needs: [], together: true, text: "On the marked level spot, brake, engine off, red switch off, chocks both sides, frame measured"}
+  - {id: cool, min: [0, 0, 0], run: [60, 60, 60], needs: [park], text: "One hour after the drive"}
+  - {id: unhitch, min: [7, 11, 20], needs: [park], together: true, text: "Legs by cordless driver, locks seen, coupler open and clear of the ball, plug, cable, chains last; legs level the house"}
+  - {id: away, min: [1, 2, 3], run: [10, 10, 10], needs: [unhitch], together: true, text: "One drives, one guides: truck 10 m off, engine off; front door opened, ten minutes of air"}
+  - {id: jacks, min: [4, 7, 13], needs: [away], text: "Rear jacks by driver, neck prop of the place set from the side, 4 to 5 of it (gate4/quick-move-trailer 5a11e111)"}
+  - {id: rod, min: [1, 2, 4], needs: [jacks], together: true, text: "Earth rod in, its wire tested, everything off, frame read before the first strap"}
+  - {id: straps, min: [18, 35, 58], needs: [rod], both: true, text: "Six straps to the fixed eyes, tight, looked at (home-spot.md: 35 for one)"}
+  - {id: gas, min: [4, 8, 14], needs: [jacks], text: "Both battery gas pipes raised, locked, blow test"}
+  - {id: ladders, min: [12, 20, 35], needs: [straps], people: 2, text: "Window ladders of the place hooked on, measured, level, feet set, latches pulled, bounced on by two, climbed once by everybody, new tags"}
+  - {id: steps, min: [2, 4, 8], needs: [straps], text: "Front and rear step down, latched, an adult on each"}
+  - {id: hoses, min: [3, 5, 9], needs: [jacks], text: "Sewer and water hose on, shore lead laid ready"}
+  - {id: inside, min: [1, 2, 4], needs: [away, steps, ladders, gas, hoses], text: "Carbon monoxide under 9 ppm at the door, first person in, ways out opened once"}
+  - {id: power, min: [12, 17, 26], needs: [inside], together: true, text: "OPEN, forbidden today with straps on: red switch reset, one inside, one 3 m clear; post tested, cord into the house, then into the post, read; both halves, sun on, each read, 'clear'"}
+  - {id: water, min: [3, 5, 9], needs: [power], text: "Water on, two-minute leak test, garden and drinking tank start to fill by themselves"}
+  - {id: alarms, min: [5, 8, 15], needs: [power], text: "Panel's own report on every alarm, then one press of each group, heard in every room; breakers tested; cards read"}
+  - {id: hubs, min: [1, 1, 2], needs: [cool], text: "Panel's record of the hubs for the drive and the first hour read, without a gap; a hand near the hub is forbidden once the house is live"}
+rules:              # which line leans on a rule that needs new wording, and what today's rule costs in its place. OPEN, nobody loosened anything
+  pull: {arrive: straps, extra_run: 61, text: "each eye pulled at every arrival, 3:24 against 2:23 in quick.py"}
+  alarms: {devices: 19, each: 12}
+faster:             # what else could go, each still a question
+  both halves filled together: {start: {min: [4, 5, 8], run: [0, 0, 0]}, power: {min: [8, 11, 18]}}      # gate4/quick-to-move-wiring 422603c1, 8 A each; both starts and readings in it
+  own power, no post: {power: {min: [6, 8, 13]}}
+  own power, leaving: {out: {min: [3, 4, 7]}}
+  powered legs: {hitch: {min: [13, 20, 34]}, unhitch: {min: [6, 9, 17]}}      # F1 of fast.yaml saves 2.5 of 6 for one
+weight:             # kg [low, likely, high]; x: middle from the front wall inside, mm. Beside the lines of quick.yaml
+  front step: {kg: [28, 34, 44], x: 1493, usd: [600, 1000, 1800], why: "bought folding step 500 lb, about 58 to 70 lb by the shop's answers (SOURCED), insulating mounts and pads 3, hand rails on both sides 3 (ASSUMED)"}
+  rear step: {kg: [9, 14, 22], x: 4930, usd: [400, 800, 1500], why: "two glass-fibre treads on a folding frame at the guard bar, grab rails; ASSUMED"}
+  powered legs: {kg: [15, 35, 70], x: -100, usd: [2730, 3300, 4500], why: "sim/service/fast.yaml F1, the hand-cranked ones it replaces are not taken off; LEFT OUT of the target design"}
+  trailer: {kg: [6, 8.8, 13], x: -1500, usd: [600, 1100, 2000], why: "rods 1.8, soft links and stronger chains 4.0, camera 0.6, sockets with slip adapters 2.0, second hub sensors 0.4 (gate4/quick-move-trailer 5a11e111); range, place and price ASSUMED; driver rides in the truck; coupler, stronger rear jacks and eyes still to be weighed"}
+  front side plates: {kg: [14, 17.3, 22], x: 1495, usd: [200, 400, 800], why: "hang the front step on the rail's web, same page; range and price ASSUMED"}
+  wiring: {kg: [2, 3.0, 4.5], x: 1500, usd: [700, 1450, 2500], why: "grounding monitor interrupter 1.5, faster filling 0.7, latch switches 0.8 (gate4/quick-to-move-wiring 422603c1); price of the switches at $100 each, ASSUMED"}
+  buttons: {kg: [4, 7, 12], x: 2600, usd: [700, 1200, 2200], why: "three motor valves, latch, hub and tyre sensors, voltmeter; ASSUMED"}
+  table and stools stay: {kg: [6, 10, 13], x: 3000, usd: [0, 0, 0], why: "items.yaml, today in the truck; one stool of 4 is aboard already"}
+out:                # leaves the house, items.yaml at revision 33
+  rear steps and beam: {kg: 54.9, x: 3406}
+  stops, straps and loops of steps and crates: {kg: 9.1, x: 4500}      # 14.7 less the glass door's stay 1.6 and one stool 4.0
+  sleeves and stronger plates for the front steps: {kg: 23.1, x: 1495}
+no_straps_nights: {file: sim/twin/night_gusts.csv, factor: "1.86", error: "3.5"}
+level:              # tanks at travel level all the time: city water feeds taps and garden, waste valves empty the tanks by themselves every night, the morning's water still has to go; what is left to do at leaving. The machine keeps its tub empty between batches
+  acid: {run: [0, 0, 0]}
+  look: {min: [3, 5, 8]}          # strips of all tanks read too, valves shut
+  waste: {min: [1, 2, 4], run: [2, 4, 8]}          # little water, rinse, level strips and tilt read while it drains

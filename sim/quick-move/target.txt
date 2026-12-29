@@ -1,0 +1,33 @@
+LEAVING, two people, minutes: quick / likely / slow, from deciding to rolling, no evening before
+  target design, tanks emptied first                                   58 / 95 / 162   drawn: middle 106, 8 of 10 98 to 115; within 30: 0%, within 60: 0%
+  and both battery halves fill together in 3 minutes                   56 / 88 / 154   drawn: middle 100, 8 of 10 92 to 109; within 30: 0%, within 60: 0%
+  and tanks stay at travel level all the time: THE LOWEST              54 / 87 / 153   drawn: middle 98, 8 of 10 90 to 107; within 30: 0%, within 60: 0%
+  the same with powered legs                                           52 / 84 / 149   drawn: middle 95, 8 of 10 87 to 103; within 30: 0%, within 60: 0%
+  on its own power, no post to unplug                                  53 / 85 / 150   drawn: middle 95, 8 of 10 88 to 104; within 30: 0%, within 60: 0%
+  THE LOWEST from a stop by day, no straps or ladders to undo          48 / 77 / 136   drawn: middle 87, 8 of 10 79 to 95; within 30: 0%, within 60: 0%
+  in THE LOWEST: what each step is worth, likely minutes if it fell away: look 5, acid 5, tanks 0, rooms 6, waste 6, out 6, hoses 3, steps 2, gas 2, ladders 5, straps 5, under 4, hitch 23, tyres 5, start 5, go 5
+  today without the public scale, every step likely: 5:06; first round 3:02
+  hands, likely: 90
+ARRIVING, two people, minutes, until ready for the night
+  target design, rules reworded                                       64 / 100 / 176   drawn: middle 113, 8 of 10 102 to 124; within 30: 0%, within 60: 0%
+  and quick filling of the battery: THE LOWEST                         64 / 94 / 168   drawn: middle 106, 8 of 10 97 to 117; within 30: 0%, within 60: 0%
+  the same with powered legs                                           64 / 92 / 165   drawn: middle 104, 8 of 10 94 to 115; within 30: 0%, within 60: 0%
+  on its own power, no post                                            64 / 92 / 163   drawn: middle 103, 8 of 10 93 to 114; within 30: 0%, within 60: 0%
+  a calm night without straps, SAF-17 reworded                         64 / 77 / 139   drawn: middle 88, 8 of 10 79 to 97; within 30: 0%, within 60: 0%
+  target design, every eye pulled, as today's rule asks              125 / 162 / 237   drawn: middle 173, 8 of 10 163 to 184
+  and today's rule: every alarm tested with its own listening time   345 / 382 / 457   drawn: middle 393, 8 of 10 383 to 405
+  in THE LOWEST: what each step is worth, likely minutes if it fell away: park 5, cool -1, unhitch 11, away 0, jacks 7, rod 2, straps 18, gas 4, ladders 20, steps 1, hoses 1, inside 2, power 11, water 0, alarms 3, hubs 0, drive 2
+WEIGHT, kg
+                                                  likely  middle to 5,670 under it may leave  hitch  share
+  revision 33 as it stands                          5535    5619       51      63%       36%   1144  20.7%
+  with the axle hangers' 19 kg                      5554    5643       27      57%       30%   1144  20.6%
+  today's rear flight out, nothing in its place     5447    5536      134      80%       55%   1149  21.1%
+  TARGET DESIGN, legs by cordless driver            5541    5634       36      59%       32%   1169  21.1%
+  the same with powered legs                        5576    5674       -4      49%       24%   1190  21.3%
+COST, $, likely (low to high): front step 1,000 (600 to 1,800); rear step 800 (400 to 1,500); trailer 1,100 (600 to 2,000); front side plates 400 (200 to 800); wiring 1,450 (700 to 2,500); buttons 1,200 (700 to 2,200); together 5,950 (3,200 to 10,800)
+NIGHTS A YEAR WITHOUT STRAPS: forecast gust up to 3 m/s, or 6 on ground dry until morning; airport wind, gust 1.86 times the mean, forecast error 3.5 (twin study's file, unreviewed); in brackets those on which the wind alarm at a real 8 then sends people out
+  Denver: 37 (12.3); nights with a real gust under 8: 88
+  Minneapolis: 26 (9.9); nights with a real gust under 8: 69
+  Seattle: 33 (9.3); nights with a real gust under 8: 124
+  Phoenix: 110 (17.1); nights with a real gust under 8: 212
+  Atlanta: 47 (14.1); nights with a real gust under 8: 113

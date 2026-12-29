@@ -1,0 +1,46 @@
+LEAVING, from the first look at the forecast, h:mm, quick / likely / slow
+  now, with the stand for the steps, 2 people: 3:04 / 5:36 / 10:14
+  now, with the stand for the steps, 1 person, helper for the steps of two: 3:26 / 6:18 / 11:25
+    hands, likely, one adult's minutes: 378
+  proposed A, night kit stays at the place, 2 people: 2:01 / 3:32 / 6:22
+  proposed A, night kit stays at the place, 1 person, helper for the steps of two: 2:05 / 3:40 / 6:38
+    the same without the public scale, 2 people: 1:46 / 3:02 / 5:22
+    hands, likely, one adult's minutes: 206
+  proposed B, night kit rides along, 2 people: 2:29 / 4:30 / 8:17
+  proposed B, night kit rides along, 1 person, helper for the steps of two: 2:39 / 4:48 / 8:48
+    the same without the public scale, 2 people: 2:14 / 4:00 / 7:17
+    hands, likely, one adult's minutes: 274
+  the evening before, one person's work: now 2:47, proposed 1:43
+ARRIVING, two people, likely, until ready for the night, alarm tests on top
+  now, six new anchors: 5:22; now, anchors waiting: 4:45
+  proposed, anchors waiting, pulled at every arrival (today's rule): 3:24
+  proposed, fixed eyes without a pull each time (needs a rule change): 2:23
+  proposed, nothing to strap (needs an engineer and a rule change): 1:48
+  proposed B, six new anchors, front steps from the truck: 4:35
+  alarm tests: today 19 x 12 = 3:48; with 3 shared listening times 1:08
+STOP BY DAY, hitched: arriving 54, leaving 57 minutes
+WEIGHT, kg
+                                                  likely  middle to 5,670 under it may leave  hitch  share
+  today, ground panels aboard                       5650    5739      -69      33%       14%   1163  20.6%
+  ground panels out                                 5533    5619       51      62%       36%   1146  20.7%
+  the same, with what is on its way                 5556    5648       22      55%       29%   1146  20.6%
+  and crates and chairs in the truck                5525    5618       52      63%       36%   1152  20.8%
+  and the rear steps on the rear wall               5533    5626       44      61%       34%   1133  20.5%
+  and the small built-in parts: PROPOSED            5543    5637       33      58%       32%   1135  20.5%
+  and the front steps in the doorway                5644    5740      -70      33%       14%   1165  20.6%
+  and 50 kg of belongings live in the truck         5594    5690      -20      45%       22%   1157  20.7%
+  and 75 kg of belongings live in the truck         5569    5665        5      51%       26%   1153  20.7%
+  and 100 kg of belongings live in the truck        5544    5640       30      57%       31%   1149  20.7%
+TRUCK's load, kg: now 531, out 131, in 30.5, then 430 before any belongings move over
+WIND, factor 1.5, m/s: dry hard / wet grass, slides on its legs at 1 degree; tips, rolling at 1 degree
+  two asleep, as counted, 5200 kg: 18.0 / 11.2; 20.3
+  117 kg lighter, 5083 kg: 17.8 / 11.1; 20.1
+  empty, as counted, 4500 kg: 16.8 / 10.4; 18.9
+  empty, 117 kg lighter, 4383 kg: 16.6 / 10.3; 18.7
+  ballast in place of anchors on wet grass, kg: at 15 m/s 1200, at 22 m/s 6000
+  push on the two front legs together, kN, 1.5 in it: at 15 m/s 4.0, at 22 8.6, at 45 36
+ROOM for the folded steps, against floor plan 5's blocks, road (steps, crates and stops of the old way left out)
+  rear flight, upright outside: overlaps stay of the glass door, against the wall by 7; nearest drip tray, lower unit 120, drip tray, upper unit 120, outdoor unit, rear 120
+  front flight, upright in the doorway: free; nearest stairs 133, stair rail, room for it 235, breaker panel 236
+  rear flight's swing: overlaps stay of the glass door, against the wall by 7; nearest drip tray, lower unit 120, drip tray, upper unit 120, outdoor unit, rear 120
+TIPPING the rear flight up: 45.0 kg, middle 0.675 m from the hinge, 298 Nm at the start; the strap's pull depends on where its two ends sit, still to be drawn
