@@ -45,7 +45,7 @@ def going(change=None, drop=(), bottles=True, table=True, batch=False, whole=Fal
     r = s["rooms"]; half = dict(r, min=[x / 2 for x in r["min"]]); half.pop("both"); s["rooms two"] = copy.deepcopy(half); s["rooms"] = half
     if whole: s["rooms"] = dict(r, min=[x / 2 for x in r["min"]], people=2); s["rooms two"].update(min=[0, 0, 0])
     s["out"]["needs"] = [n for n in s["out"]["needs"] if n != "rooms"] + ["rooms", "rooms two", "tanks"] + (["table"] if table else [])
-    if bottles: s["acid"]["needs"] = ["stock"]
+    if bottles: s["acid"]["needs"] = ["stock", "line on"]
     if batch: s["batch"] = dict(min=[0, 0, 0], run=[20, 30, 35], needs=["look"]); s["stock" if bottles else "acid"]["needs"] = ["batch"]; s["measure"]["needs"] = ["batch"]
     for i in drop: s[i]["min"] = s[i]["run"] = [0, 0, 0]
     return s
@@ -86,17 +86,19 @@ def go(name, s):
     o.append(f"  {name:88}{' / '.join(f'{v:.0f}' for v in e):>16}   drawn: middle {q[1]:.0f}, 8 of 10 {q[0]:.0f} to {q[2]:.0f}; within 90: {(x <= 90).mean():.0%}"); return od, q[1]
 
 
-before = ("stock", "acid", "bag")
+before = ("stock", "acid", "can", "bag")
+side, side4 = going(), going(drop=before)
+for s in (side, side4): s["waste"]["needs"] = ["acid", "bag"]; s["out"]["needs"].append("line off")
 line("as counted before, garden always at 25 L: OUT", steps("leave", fast | T["level"], level))
 o.append("  With the garden's steps and the table, in the best fixed order found:")
 od, mid = go("1 BY THE GARDEN'S RULES, nothing the evening before", going())
 go("2 as 1, shake trial passed: plant food rides in the machine", going(bottles=False)); go("3 as 2, own power, no post to unplug", going(T["faster"]["own power, leaving"], bottles=False))
 go("4 as 1, plant food, acid, can and rinse bag the evening before", going(drop=before)); go("5 as 4, garden pumped down that evening too, lamps off", going(drop=before + ("measure", "tanks")))
 go("6 as 1, a delivery of plant food just begun", going(batch=True)); go("7 as 1, from a stop by day, no straps or ladders", going(drop=night)); go("8 as 2, own power, powered legs too", going(T["faster"]["own power, leaving"] | pick("leave"), bottles=False))
-go("9 as 1, packing in one piece by both", going(whole=True))
+go("9 as 1, dirty tanks beside the garden's water: only with a second sewer opening, idea", side); go("10 as 4, the same", side4); go("11 as 1, packing in one piece by both", going(whole=True))
 o.append("  order of 1: " + ", ".join(od))
 s = going(); d = draw(s, 4000, np.random.default_rng(11)); o.append("  in 1: minutes of the middle if a step fell away, same order: " + ", ".join(f"{i} {mid - np.median(clock(s, od, d | {i: [np.zeros(4000)] * 2})):.0f}" for i in od))
-o.append(f"  hands the evening before in 4, one person, likely: {sum(going()[i]['min'][1] for i in before)}")
+o.append(f"  hands the evening before in 4, one person, likely: {sum(going()[i]['min'][1] for i in before) + 4}, 4 of it for the hose on and off")
 o.append("  today without the public scale, every step likely: " + K.hm(K.leave(K.plan(None, False), 2, 1)) + "; first round " + K.hm(K.leave(K.plan("A", False), 2, 1)))
 o.append(f"  hands, likely: {sum(v['min'][1] * (2 if v.get('together') or v.get('people') == 2 else 1) for v in going().values())}")
 o.append("ARRIVING, two people, minutes, until ready for the night")
@@ -107,7 +109,7 @@ base = three(steps("arrive", quick))[1]; o.append("  in THE LOWEST: what each st
 w = T["weight"]; K.Q_x.update({n: v["x"] for n, v in w.items()})
 o += ["WEIGHT, kg; base: the shared list, revision 34, which holds every part of this design but the garden's line", f"  {'':46}{'likely':>8}{'middle':>8}{'to 5,670':>9}{'under it':>9}{'may leave':>10}{'hitch':>7}{'share':>7}"]
 part = lambda *k: [(n, w[n]["kg"]) for n in k]; garden = part("garden line")
-for n, extra in {"THIS DESIGN, as booked": [], "with the garden's valves and pipes": garden, "and the crates' things and chairs aboard again": garden + part("crates and chairs"), "or with powered legs": garden + part("powered legs")}.items():
+for n, extra in {"THIS DESIGN, as booked": [], "with the garden's line outdoors": garden, "and the crates' things and chairs aboard again": garden + part("crates and chairs"), "or with powered legs": garden + part("powered legs")}.items():
     j = K.middle(K.panels, extra); l = K.like(K.panels, extra); s, h, _ = K.hitch(K.panels, extra, l); o.append(f"  {n:46}{l:8.0f}{j['middle']:8.0f}{5670 - j['middle']:9.0f}{j['under']:9.0%}{j['passes']:10.0%}{h:7.0f}{s:7.1%}")
 o.append("COST, $, likely (low to high): " + "; ".join(f"{n} {v['usd'][1]:,} ({v['usd'][0]:,} to {v['usd'][2]:,})" for n, v in w.items() if v["usd"][1] and n != "powered legs") + "; together {:,} ({:,} to {:,})".format(*[sum(v["usd"][k] for n, v in w.items() if n != "powered legs") for k in (1, 0, 2)]))
 o.append("NIGHTS A YEAR WITHOUT STRAPS: forecast gust up to 3 m/s, or 6 on ground dry until morning; airport wind, gust 1.86 times the mean, forecast error 3.5 (twin study's file, unreviewed); in brackets those on which the wind alarm at a real 8 then sends people out")
