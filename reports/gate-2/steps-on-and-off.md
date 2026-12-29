@@ -2,6 +2,8 @@
 
 > 2026-12-28, version 3. Status: design stage, for the owner guides, CAD and shell; [DEC-092](../../decisions/DEC-092.md). Sums: `sim/door-steps/handling.py`, results in `handling.txt`, CALCULATED by hand from ASSUMED sections. A trial with a weighted dummy comes first. mm, kg. u is the distance outward from the holders' outer face, v along the wall from the door's middle, z the height over the road, as in [door-steps.md](door-steps.md).
 
+> **Replaced, 2026-12-29:** the outdoor units now begin at y 1,500 and stand in the way of these parts at the rear door (19 into the landing's rail, 35 into the stand). They stay out of use. [Two flights that turn over into the house](quick-steps.md) take their place, once drawn and tried.
+
 **Result: a stand on wheels with a small hand winch takes the whole weight of the flight before any latch opens.** It folds the flight, carries it, raises it to the sill or the tailgate and lets it down again. Two people wind, steer and watch. **No hand carries it: at the sill it slides over on rollers and blocks, pushed with about 13 kg.** **Until the trial has passed, page 23 keeps its stop: nobody takes a flight off.**
 
 ## Ways compared

@@ -2,6 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## The two steps that stay on the house, on paper (2026-12-29)
+
+- **[Page](gate-2/quick-steps.md), files `sim/quick-steps/`, branch `gate2/plan-5-places`.** Answers interior's brief of DEC-094. **Chosen: one stiff flight a door that turns over into the house and lies on the floor for the road.** A step that is up leaves its door free; one person tips it out from inside. Lowest part 162 above the ground.
+- **Dropped:** a flight that stands in the doorway (shuts the door), treads on links under the floor (reader: clash with the frame, ice). Their sums stay in the folder.
+- **Weight: 16 kg more than what they replace,** arms, hidden beams, covers and skirts counted; middle case about 5,659 of 5,670 kg. Plates over the sill are solid glass fibre, as wiring asks.
+- **Today's rear steps stay out of use:** the outdoor units moved to y 1,500, so landing rail and stand of DEC-092 clash there. The stand falls away with the new flights.
+- **Next:** trailer and shell say yes (shell with a hidden beam under each pedestal); read three times, accepted after mends; next doors on second stop and slots; then handrail, catches, drawing, wooden mock-up. No step counts as a way out before its trial.
+
 ## Outdoor climate units inside the road width (2026-12-29)
 
 - **Units, trays and valves move 60 mm toward the sun side:** the valve covers end 7 inside the line of 2,438 (DEC-004); in house draft 13 they stood 53 over it, house 2,491. [The page](gate-3/units-inside-width.md) has the coordinates. Wall plates agreed with the shell.
