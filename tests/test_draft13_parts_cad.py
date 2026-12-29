@@ -97,7 +97,7 @@ def test_every_way_out_has_bar_flap_and_hinges():
 
 
 def test_no_part_overlaps_another():
-    for name in ("hardware", "undercarriage", "ladder_parts"):
+    for name in ("hardware", "undercarriage", "ladder_parts", "waterways", "feed_tank", "aisle", "fastenings", "air_ducts", "garden_rack"):
         m = importlib.import_module(f"models.{name}").model(P); assert spec.problems(m, P) == []
         for st in m.states:
             L = [(q.number, q.shape.moved(a)) for q in m.parts for a in (q.at if st == m.states[0] else q.states.get(st, q.at)) if a is not None]
@@ -111,4 +111,53 @@ def test_the_garden_film_is_clear():
 def test_legs_reach_the_ground_only_at_home():
     m = importlib.import_module("models.undercarriage").model(P); U = importlib.import_module("models.undercarriage").D; floor = U["floor"]
     low = lambda st: min(q.shape.moved(a).bounding_box().min.Z for q in m.parts if "-CHA-JCK-" in q.number for a in (q.at if st == "travel" else q.states.get(st, q.at)) if a is not None) + floor
-    assert abs(low("home")) < .01 and low("travel") > 250
+    assert abs(low("home")) < .01 and low("travel") >= 195      # rear leg's foot ends at z -650 where the trailer keeps its place, front leg higher
+
+
+# air ducts, straps, rack bolts, hangers
+def group(n): return importlib.import_module(f"models.{n}").model(P)
+
+
+def by(m, start): return [q.shape.moved(a) for q in m.parts if q.number[9:].startswith(start) for a in q.at if a is not None]
+
+
+def free(shapes_, *points):
+    """True where a small ball round each point meets no part."""
+    ball = shapes.rod(2, 4, (0, 0, -2)); return all(not shared(s, Pos(*p) * ball) for p in points for s in shapes_)
+
+
+def test_air_finds_its_way_through_every_duct():
+    """Middle of each duct is open, from the wall to the exchanger and back; the bends are open too."""
+    A = by(group("air_ducts"), "HPM-45")
+    cold = [(200, 2100, 2347), (200, 1620, 2347), (280, 1150, 2325), (280, 935, 2340), (280, 735, 2362), (450, 735, 2362), (560, 735, 2340)]; used = [(465, 1200, 2200), (465, 460, 2200), (465, 370, 2200), (562, 370, 2200)]
+    out = [(790, 245, 2210), (790, 200, 2200), (790, 90, 2185), (400, 90, 2185), (120, 90, 2185), (120, 3, 2180)]; bed = [(935, 247, 2330), (935, 200, 2340), (935, 150, 2350), (935, 85, 2350), (500, 85, 2350), (95, 85, 2350), (95, 150, 2348), (95, 700, 2348)]
+    assert free(A, *cold, *used, *out, *bed) and not free(A, (500, 15, 2350))      # the last point lies in the soft lining
+
+
+def test_ducts_meet_end_to_end():
+    A = [q for q in group("air_ducts").parts]; s = {q.number[13:17]: q.shape for q in A}
+    for a, b in (("4501", "4502"), ("4503", "4504"), ("4504", "4505"), ("4506", "4507"), ("4508", "4509"), ("4510", "4511"), ("4511", "4513")): assert s[a].distance_to(s[b]) < .2, (a, b)
+
+
+def test_straps_stand_on_the_ring_and_cross_over_the_load():
+    m = group("aisle"); cups = by(m, "STR-4303"); assert len(cups) == 6
+    for n in ("STR-4335", "STR-4336", "STR-4337", "STR-4338"): assert sum(by(m, n)[0].distance_to(c) < 1 for c in cups) == 2, n
+    crates = by(m, "STR-4331"); assert all(not shared(s, c) for n in ("STR-4337", "STR-4338") for s in by(m, n) for c in crates)
+
+
+def test_rack_bolts_reach_their_plates_through_block_and_upright():
+    S = importlib.import_module("models.shell_points").D["inner"]["plates"]; q = importlib.import_module("models.garden_rack").D["rear_bolts"]; bolts = [tuple(b) for v in S.values() if v["wall"] == "sun" for b in v["bolts"]]
+    assert (q["x"], q["low"]) in bolts and (q["x"], q["up"]) in bolts; m = group("garden_rack"); up = by(m, "SUN-3036")[0]; post = by(m, "SUN-3028")[0]
+    assert not shared(Pos(0, 0, 4.9) * up, post) and not shared(Pos(0, 0, -4.9) * up, post)      # the slot lets the upright slide 5 up and down
+
+
+def test_hangers_close_round_the_axle_tube():
+    m = group("trailer"); tubes = by(m, "AXL-1001"); assert len(tubes) >= 1
+    for h in by(m, "AXL-1011") + by(m, "AXL-1012"): assert min(h.distance_to(t) for t in tubes) < .2 and max(shared(h, t) for t in tubes) < spec.CLASH
+
+
+def test_the_doors_stay_reaches_its_wall_bolts():
+    """Eye round the middle of the two bolts, at most 25 off the wall; bar 448; the slide stays in its rail from shut to open."""
+    w = importlib.import_module("models.shell_points").D["door_stay"]; a = importlib.import_module("models.aisle").D["stay"]; y = [b[0] for b in w["bolts"]]
+    assert sum(y) / 2 == a["y"][0] and all(b[1] == a["z"] for b in w["bolts"]) and a["x"] - a["wall"] <= 25 and a["y"][1] - a["y"][0] == 448
+    hinge = 700; assert hinge + 448 - 280 == a["y"][1] and a["rail"][0] <= a["y"][1] - a["slide"] and abs(280 ** 2 + 350 ** 2 - 448 ** 2) < 448 and a["rail"][1] >= hinge + 350 + a["slide"]

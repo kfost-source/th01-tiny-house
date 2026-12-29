@@ -24,6 +24,13 @@ inner:               # reports/gate-3/shell-open-points.md section 4: behind the
     rail B and rack, upper bolt: {wall: sun, box: [3085, 3235, 2305, 2425], t: 5, bolts: [[3129, 2394], [3209, 2394], [3117.3, 2335]]}      # section 4c
     rack, lower bolt, and vine gutter: {wall: sun, box: [3000, 3235, 590, 790], t: 5, bolts: [[3117.3, 690], [3050, 705]]}
     tray rail, last bolt: {wall: sun, box: [2990, 3110, 485, 585], t: 4, bolts: [[3050, 530.4]]}      # thickness chosen; height is the middle of the rail
+door_stay:           # same page, section 4e (be29d809): two M8 right through the rear wall for the glass door's stay
+  bolts: [[375, 80], [465, 80]]
+  plate: {box: [300, 540, 0, 160], t: 6}
+  foot: {box: [365, 475, 50, 110], t: 5, over_angle: [60.05, 2.1]}      # the floor's outside angle reaches up to z 60 and stands 2 proud: the foot is cut back there, chosen
+  sleeve: [14, 2]
+  head: [16, 4]      # sunk into the plate, size chosen
+  nut: [13, 8]       # lock nut, width over flats and height, chosen
 blocks:              # same page, sections 3 and 4: stronger foam in full depth, glued on all sides
   kg_m3: 80
   corner behind the outdoor units: {foam: "Rear wall, foam", box: [4000, 5000, 1960, 2146, 360, 940]}

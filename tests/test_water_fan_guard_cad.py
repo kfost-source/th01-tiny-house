@@ -124,7 +124,7 @@ def test_flap_moves_freely_between_shut_and_open():
     """Leaves, axles, arms and rod in steps of 4 degrees: nothing moving meets the box, the drive, a switch, the seat or another moving part."""
     from build123d import Location
     F = {q.number[13:17]: q for q in fixtures.model(P).parts if q.number[5:12] == "CLI-HPM"}; k = fixtures.D["garden_fan"]; G = k["leaf"]["open_deg"]; r0, R = math.radians(k["link"]["arm_deg"]), k["link"]["arm"]
-    still = [(n, F[n].shape.moved(a)) for n in ("2017", "4054", "4055", "4056", "4063", "4064") for a in F[n].at]; way = lambda d: (R * (math.sin(r0 + math.radians(d)) - math.sin(r0)), -R * (math.cos(r0 + math.radians(d)) - math.cos(r0)))
+    still = [(n, F[n].shape.moved(a)) for n in ("2117", "4054", "4055", "4056", "4063", "4064") for a in F[n].at]; way = lambda d: (R * (math.sin(r0 + math.radians(d)) - math.sin(r0)), -R * (math.cos(r0 + math.radians(d)) - math.cos(r0)))
     for d in range(0, G + 1, 4):
         go = [(n, F[n].shape.moved(Location(tuple(a.position), (a.orientation.X + d, 0, 0)))) for n in ("4053", "4058", "4059", "4060") for a in F[n].at] + [("4062", F["4062"].shape.moved(Location((F["4062"].at[0].position.X, F["4062"].at[0].position.Y + way(d)[0], F["4062"].at[0].position.Z + way(d)[1]))))]
         for i, (n, s) in enumerate(go):
@@ -166,7 +166,7 @@ def test_garden_front_is_closed_beside_and_over_the_closing_sheets():
         for x in (1561.5, 1564, 1567.5): assert hit((x, y, 1980), (x, y, 2000)), (x, y)
         for x in (3163.5, 3167, 3172.5): assert hit((x, y, 1240), (x, y, 1260)), (x, y)
     e, r = box(s["3183"]), box(s["3181"]); assert e[4] == 1990 and e[0] <= 1550 and r[4] == 1250 and r[1] >= 3180 and e[4] - box(s["3184"])[5] <= .2 and r[4] - box(s["3185"])[5] <= .2      # feet lie on cupboard and side wall 1, no more than 0.2 over the closing sheets
-    F = {q.number[13:17]: q for q in fixtures.model(P).parts}; f = box(F["4073"]); b = box(F["2017"]); assert f[:2] == b[:2] and f[4:] == b[4:] and 0 < b[2] - f[3] <= .1      # foam strip all round the fan's box
+    F = {q.number[13:17]: q for q in fixtures.model(P).parts}; f = box(F["4073"]); b = box(F["2117"]); assert f[:2] == b[:2] and f[4:] == b[4:] and 0 < b[2] - f[3] <= .1      # foam strip all round the fan's box
 
 
 def test_garden_slot_stays_open_past_the_tray():

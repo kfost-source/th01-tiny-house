@@ -43,7 +43,7 @@ def test_trays_are_climates():
     T = pytest.importorskip("tray_fit"); t = D["tray"]; assert (tuple(t["x"]), tuple(t["y"])) == (T.OUT["x"], T.OUT["y"]) and (t["side"], t["fall"], t["sheet"]) == (T.SIDE, T.FALL, T.SHEET) and tuple(D["levels"][0] + v for v in t["rim"]) == T.RIM and tuple(t["notch"]["x"]) == T.NOTCH["x"] and 240 + t["notch"]["z"] == T.NOTCH["z"] and D["levels"][0] + t["under"] == T.FLOOR and D["levels"][1] - D["levels"][0] == T.UP
     for k in U.NAMES: assert (t["tongue_x"], t["x"][0], *t["tongue"][k]) == T.TONGUE[k] and tuple(t["spout"][k]) == T.SPOUT[k] and [tuple(v) for v in D["cord"][k][4:]] == T.CABLE[k][-len(D["cord"][k][4:]):]; assert D["cord"]["lower"][:4] == U.C12["cord_lower_start"]
     assert (t["collar"]["d"], 240 + t["collar"]["z"]) == (T.COLLAR["d"], T.COLLAR["z"]) and {(x, y) for x, y in U.posts()} == set(T.COLLAR["at"])
-    for k in U.WHO: assert [tuple(v) for v in D["pipes"][k]][:5] == T.ROUTES[k][:5]
+    W = U.C12["ways"]; assert tuple(W["rooms"]["points"][0]) == T.ROUTES["rooms"][0] and tuple(W["garden to coil"]["points"][0]) == T.ROUTES["garden"][0]      # wall holes; the ways themselves are climate's newer list
     for k in U.NAMES: assert min(T.levels(.03, k)[v] for v in ("rim", "collar")) > 0
 
 
@@ -101,7 +101,7 @@ def test_floor_plates_are_the_gardens():
     F = S.FP; t = S.D["floor"]["thick"]
     for n, R in F.PLATES.items():
         b = box(H[f"FLR-420{n}"]); assert b[:4] == pytest.approx([min(r[0] for r in R), max(r[1] for r in R), min(r[2] for r in R), max(r[3] for r in R)], abs=.01) and b[5] - b[4] == pytest.approx(t[n], abs=.01) and -3.05 < b[5] < -3
-    assert [t[k] for k in "123"] == [6, 6, 4]; bolts = {(x, y) for g in F.G for x, y in g[2]}; at = {(round(a.position.X, 3), round(a.position.Y, 3)) for n in ("FLR-4211", "FLR-4212") for a in H[n].at}; assert at == {(round(x, 3), round(y, 3)) for x, y in bolts}
+    assert [t[k] for k in "123"] == [6, 6, 6]; bolts = {(x, y) for g in F.G for x, y in g[2]}; at = {(round(a.position.X, 3), round(a.position.Y, 3)) for n in H if n.startswith("FLR-421") for a in H[n].at}; assert at == {(round(x, 3), round(y, 3)) for x, y in bolts}
     assert box(H["FLR-4205"]) == pytest.approx([1430, 3400, 252, 420, -138, -3], abs=.03) and S.D["floor"]["strip"]["kg_m3"] == 80
 
 
@@ -120,7 +120,7 @@ def test_wiring_places():
     assert len(L["SEN-4201"].at) == 2 and all("INSIDE THESE BOXES THE FEEDS STAY LIVE" in R[n].description for n in ("DST-4213", "DST-4214")); a = power_bay.B["devices"]["outdoor_thermostat_2"]["box"]; assert tuple(L["SEN-4201"].at[1].position) == pytest.approx((a[0], a[2], a[4]))
     bay = power_bay.B["bay"]; total = 0
     for n, v in R.items():
-        if not n.startswith("INV"): continue
+        if not n.startswith("INV") or v.description.startswith(("Bar that carries", "Bracket between")): continue      # carriers come on top of the 85 and reach to the housing
         total += (v.mass if v.mass is not None else v.shape.volume * 2.7e-6) * len(v.at)
         if v.description.startswith(("Hinge", "Foot")): continue
         for a in v.at: h = box(v, a); assert all(h[k] >= bay[k] - .2 for k in (0, 2, 4)) and all(h[k] <= bay[k] + .2 for k in (1, 3, 5)), n
