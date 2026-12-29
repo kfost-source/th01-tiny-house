@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Shut-off valves in the refrigerant pipes settled (DEC-088, `reports/gate-3/rear-wall-leak.md`, section 8): none of our own. Cold evenings on a post decided in part (DEC-096).
 - Cold evenings on a post (`reports/gate-3/cold-evenings.md`, `sim/controls/evening_cures.py`): the post's 24 A shared 14 and 10, showers over by 16:00 and charging to 100% bring 151 of 152 cold nights in Minneapolis through the 90% test in place of 4, with the garden whole. Proposal; the test stays as strict as it is.
 - Axle hangers (DEC-074, `reports/gate-2/axle-hangers.md`): sideways shake of 0.04 g now counted in their long life; two knee braces per axle, all plates 10 mm, tube walls 9.5, rail's web plates at the axles 16; 0.92 of the life limit at most as welded, three road lives in it. 17 kg more, likely sum 5,656.
 - Floor plan 5 without the ground panels (DEC-093): 110 kg and 8 of storage out of the aisle, plan's own list 5,434 kg; their place stays empty for now.

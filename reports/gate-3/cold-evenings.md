@@ -6,7 +6,7 @@
 
 1. **Share the post's 24 A as 14 for half A and 10 for half B,** in place of 12 and 12 (wiring's idea; a setting on the inverters' panels).
 2. **On cold nights both showers are over by 16:00** in place of 19:00, **dishes done before 19:00, hob at most 30 minutes and off by 19:30.** The water heater runs as always.
-3. **Charge to 100% on cold afternoons** in place of 95%. Open: the battery maker's word on it is unread.
+3. **Charge to 100% on cold afternoons** in place of 95%. Open: the battery's papers allow the voltage (wiring), and are silent on how long it may stand full. Decided so far: [DEC-096](../../decisions/DEC-096.md).
 
 | Nights a year that pass at 20:00 and still at 22:00 | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
 | --- | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@
 
 **These counts hold for a short hob and early dishes;** section "When people live otherwise" shows what longer and later costs.
 
-**Recommendation:** steps 1 and 2 now, step 3 as soon as the maker's word is read. **A separate reader's own model by the minute gives the same: 204, 126 and 235 with steps 1 and 2; 207, 152 and 259 with all three, the last 5% taking three hours** (Denver, Minneapolis, Seattle). **Step 3 matters for people:** with 1 and 2 alone 33 nights a year in Minneapolis and 48 in Seattle pass at 20:00 and fail at 22:00, so people leave late; with it 1 and 0. **A good 30 A post is enough; keep 50 A out of the design.**
+**Recommendation:** steps 1 and 2 now, step 3 as soon as that is settled. **A separate reader's own model by the minute gives the same: 204, 126 and 235 with steps 1 and 2; 207, 152 and 259 with all three, the last 5% taking three hours** (Denver, Minneapolis, Seattle). **Step 3 matters for people:** with 1 and 2 alone 33 nights a year in Minneapolis and 48 in Seattle pass at 20:00 and fail at 22:00, so people leave late; with it 1 and 0. **A good 30 A post is enough; keep 50 A out of the design.**
 
 ## Is the guides' count right?
 
@@ -82,7 +82,7 @@ Nights that pass at 20:00 and 22:00, all three steps, good post:
 ## What it costs elsewhere
 
 - **Half B gets less from the post in deep cold.** Its lowest level in Minneapolis falls from 73% to about 40% on a good post, from 32 to 28% on a weak one, where 8 kWh a year of lamp light and extra fresh air are lost. Those are nights on which nobody is aboard.
-- **14 A must be set back on a 15 A outlet, where 12 A is the most.** Today's 12 A happens to suit it, 14 would overload it: this is the one protection the change weakens. **So step 1 waits for wiring's answer: a line in the hook-up list at least, better a stop that needs no memory.** One inverter alone and 20 A outlets have their own settings in `system.yaml`. 10 A lies close to the least of 9.5 A that the maker allows (wiring).
+- **14 A must be set back on a 15 A outlet, where 12 A is the most.** Today's 12 A happens to suit it, 14 would overload it: this is the one protection the change weakens. **So step 1 waits for wiring's stop:** 12 and 12 stay stored in the inverters; the program raises them only after a person pressed "30 A post", and every loss of the outlet's voltage takes that back. A dead program leaves 12 (that the inverters follow this over their data line is ASSUMED until a trial). One inverter alone and 20 A outlets have their own settings in `system.yaml`. 10 A lies close to the least of 9.5 A that the maker allows (wiring).
 
 ## Asked of others
 

@@ -2,6 +2,11 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shut-off valves of the outdoor units: settled, none of our own (2026-12-29)
+
+- **No valves of our own in the refrigerant pipes** ([section 8](gate-3/rear-wall-leak.md#8-the-shut-off-valves-settled), DEC-088). Without the maker's own emptying they save little, and new joints shake on the road. Price: a resting unit keeps its whole charge over the service place. SAF-25 stays UNMET, the gas valves stay shut until every condition of step C5 is met.
+- **Stop for buying:** the maker first says what the unit's own fan does at a leak; one R-454B manual starts it, our rule, card 6 and ICD-07 stop it. Still to be copied to Kurt's computer.
+
 ## Cold evenings on a post: a cure for the 90% test (2026-12-29)
 
 - **Few cold nights pass the test at 20:00 as planned (Minneapolis 4 of 152, Seattle none), because half A alone falls:** hot water, sockets and heating meet on it. [The page](gate-3/cold-evenings.md), SIMULATED.
@@ -236,7 +241,7 @@
 
 - **SAF-25 stays unmet.** With every fan off a one-minute leak gives 375% of the burnable limit at a face under the rooms' unit and 141 in the middle at the drinking pump, 16 allowed by the stricter breathing limit (CALCULATED, [the page](gate-3/rear-wall-leak.md), [DEC-088](../decisions/DEC-088.md)).
 - **Rules that count now:** the place under the unit is for short service only, unit off, gas fans seen running; no flame within 3 m at least of the outdoor units, landing included, engines 10 m from the house; at a gas alarm out by the front door or a bed window, because both leak trays reach over the rear doorway.
-- **Next design step: shut-off valves outdoors.** After a regular stop pump and lamp then stay at roughly 6 to 12% with every fan off, the face at 35 to 67; little help after a power cut or alarm, none in a fast leak while the unit runs. SAF-25 stays unmet with them too. About 2 kg, maker and technician first.
+- **Shut-off valves outdoors: settled 2026-12-29, none of our own (first section).** What they would have done: After a regular stop pump and lamp then stay at roughly 6 to 12% with every fan off, the face at 35 to 67; little help after a power cut or alarm, none in a fast leak while the unit runs. SAF-25 stays unmet with them too. About 2 kg, maker and technician first.
 - **Gas fans:** run at refrigerant alone, stop at smoke, battery gas, unknown gas or carbon monoxide, also when both sound; the units' own fans stop with their compressors. New trial before any gas valve is opened: each of those detectors held in the real gas has to stay silent.
 - **Rear tank's vent keeps 4.61 and 4.14 m from the two holes that draw air in, 3.05 asked;** the front tank's vent joins it. The exchanger's outlet becomes a slot at the sun wall's front end, 3.105 m from the intake as a string over the roof (3 asked, the maker 3.048). **Climate and shell agree with the larger slots for drawing; with the ducts interior fitted 45 L/s need 132 of the 181 Pa there are, about 167 with dirty filters, on paper; the bench decides, 40 L/s or more is accepted (Minneapolis then misses its 95% of hours by 0.2 at even light); and SAF-40 stays unmet until a frost trial at the bath and bed window** (`sim/moisture/outlet_slots.py`).
 - **New weak point: if one gas fan of four gets the whole one-minute leak, its stream reaches 86% of the burnable limit on average, 118 in the middle, fans running.** The older 33 to 47% count on an even share. The gas test now lets gas out over each fan in turn. The yes to the garden tank's stand is for drawing only.
