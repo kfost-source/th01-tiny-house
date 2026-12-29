@@ -51,7 +51,7 @@ USES = {}                                                                       
 for _i, _l in enumerate(LINES):
     for _n in [c.lstrip("/") for c in contacts(_l["row"])] + _l["from"]: USES.setdefault(_n, set()).add(_i)
 PLAIN = sorted({c.lstrip("/") for l in LINES for c in contacts(l["row"])} - COILS)
-OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "HBS", "SEEN", "GCC", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD", "KEY.", "FLS.", "OUT10.", "ZSH", "FILLB", "RB1", "RB2", "DVO", "T40", "RINA", "RINB", "TOV", "DFON", "CANR", "PNLW", "HANDW", "KNOPEN", "TESTB")      # not pressed, not chosen, not shut, not cold; ZSH: a tap runs, so the house valve stands open; T40: hot water in the pipes
+OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "HBS", "SEEN", "GCC", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD", "KEY.", "FLS.", "OUT10.", "ZSH", "FILLB", "RB1", "RB2", "DVO", "T40", "RINA", "RINB", "TOV", "DFON", "CANR", "PNLW", "HANDW", "KNOPEN", "TESTB", "HOF", "WOB", "LSL", "LSN", "VLW")      # not pressed, not chosen, not shut, not cold; ZSH: a tap runs, so the house valve stands open; T40: hot water in the pipes
 HEALTHY = {c: not c.startswith(OPEN_AT_REST) for c in PLAIN}
 
 
@@ -115,13 +115,23 @@ class House:
 
     def start(self):
         """As people do: lock cleared, everything well, press start and both hand resets, let go, start window over, the box runs and allows, fill window over."""
-        self.unlock(); self.set(ARST=True); self.set(ARST=False); self.set(START=True, RESET=True, LEAKR=True); self.set(START=False, RESET=False, LEAKR=False); self.set(TW=False); self.set(BOXB=True); self.set(RUNS=True, AD=True, AC=True); return self.set(BOXB=False).set(TF=False, TQ=False, TB=False).set(DFON=True, CANR=True).set(DFON=False, CANR=False)
+        self.unlock(); self.set(ARST=True); self.set(ARST=False); self.set(START=True, RESET=True, LEAKR=True); self.set(START=False, RESET=False, LEAKR=False); self.set(TW=False); self.set(BOXB=True); self.set(RUNS=True, AD=True, AC=True); return self.set(BOXB=False).set(TF=False, TQ=False, TB=False).set(DFON=True, CANR=True).set(DFON=False, CANR=False).set(HOSA=False, HOSB=False, HOFA=True, HOFB=True).set(HOFA=False, HOFB=False).set(HOSA=True, HOSB=True)
 
     def fault(self, cut=(), weld=(), stuck=(), frozen=()):
         """Something breaks while the house runs."""
         self.cut, self.weld, self.stuck, self.frozen = self.cut | set(cut), self.weld | set(weld), self.stuck | set(stuck), self.frozen | set(frozen); return self.settle()
 
     def night(self, post=True): return self.set(NLday=False, NLslp=True, NLp30=post, NLbat=not post, NLnop=not post, NLwat=post)
+
+    def turn(self, stuck=()):
+        """The garden's three valves follow their current, those in stuck stay where they are."""
+        for i, x in enumerate(("LEAF", "WALL", "ROOT"), 1):
+            if i not in stuck: out = f"XV{x}" in self.run; self.set(**{f"VLP{i}": not out, f"VLW{i}": out})
+        return self
+
+    def water_out(self, *places, stuck=()):
+        """Selector on these places, button pressed and let go, valves turn."""
+        self.set(LSN=False); self.set(LSN=bool(places), **{f"LSL{i}": i in places for i in (1, 2, 3, 4)}); self.set(WOB=True).set(WOP=False); return self.set(WOB=False).set(WOP=True).turn(stuck)
 
     def ask_hob(self): return self.set(HBS=True).set(HBS=False)
     def end_hob(self): return self.set(HBE=False).set(HBE=True)
@@ -132,6 +142,7 @@ UNITS = {"ROOMUNIT", "GARDENUNIT"}
 TRAYS = {"TRAYLOW", "TRAYUP"}      # warm trays under the outdoor units: live only with a unit
 MATS = {"REARMATA", "REARMATB", "FRONTMATA", "FRONTMATB"}      # dirty tanks
 GASFANS = {f"GASFAN{x}" for x in ("R1", "R2", "R3", "R4", "G1", "G2", "G3")}
+LOOPS = {"LOOPLEAF", "LOOPWALL", "LOOPROOT"}      # the garden's three loop pumps
 UNDER = {"DOSING", "XVREJECT", "WATERPUMP", "UVLAMP", "GARDENFEED", "XV104"}      # stand under the room unit: off together
 LAMPS = {"STRIPSA", "STRIPSB", "BARSA", "BARSB"}
 HEAT = {"WATERHEATER", "HOB", "COOKER", "PREHEATER"}
@@ -146,7 +157,7 @@ CASES = {
     "Main switch off": (dict(MAIN=False), HALVES | {"node:SH"} | CHARGE | WARM | UNITS | TRAYS | HEAT | LAMPS | AIR, set()),
     "Red switch off": (dict(RED=False), HALVES | {"node:SH"} | CHARGE | WARM | UNITS | TRAYS | HEAT | LAMPS | AIR, set()),
     "Battery gas": (dict(BG=False), AIR | UNITS | TRAYS | LAMPS | HEAT | GASFANS | UNDER | WARM | MATS | HALVES, SIRENS),
-    "Refrigerant": (dict(RGR=False), UNITS | TRAYS | LAMPS | HEAT | AIR - {"EXCHANGER", "SPAREFAN"} | {"GARDENPUMPS"} | UNDER, SIRENS | GASFANS | {"EXCHANGER"}),
+    "Refrigerant": (dict(RGR=False), UNITS | TRAYS | LAMPS | HEAT | AIR - {"EXCHANGER", "SPAREFAN"} | LOOPS | UNDER, SIRENS | GASFANS | {"EXCHANGER"}),
     "One gas fan of the room unit without air": (dict(GFR__1=False), UNITS | TRAYS | LAMPS | HEAT | UNDER, {"EXCHANGER"}),
     "One gas fan of the garden unit without air": (dict(GFG__3=False), UNITS | TRAYS | LAMPS | HEAT | UNDER, {"EXCHANGER"}),
     "Garden at 30 °C": (dict(LT30=False), LAMPS, {"EXCHANGER"} | GASFANS),
@@ -162,11 +173,11 @@ CASES = {
     "Lamp switch at the bed": (dict(BEDL=False), LAMPS, {"EXCHANGER"}),
     "Doorway fan, OFF pressed": (dict(DFOFF=False), {"DOORFAN"}, UNITS | {"EXCHANGER", "BEDFAN"}),
     "Can of the dosing machine at 9 L": (dict(CAN9=False), {"GARDENFEED"}, set()),
-    "The same can at 13 L": (dict(CAN9=False, CAN13=False), {"GARDENFEED", "DOSING", "XVREJECT"}, {"GARDENPUMPS", "CANLAMP"}),
-    "The same can taken out": (dict(CANIN=False), {"DOSING", "XVREJECT"}, {"GARDENPUMPS"}),
-    "Leak tray under the dosing machine wet": (dict(DTAPE=False), {"GARDENFEED", "DOSING", "XVREJECT"}, {"GARDENPUMPS", "CANLAMP"}),
-    "A plug at the can pulled for the daily emptying": (dict(DPLG=False, DTROF=False, CAN13=False, CAN9=False), {"DOSING", "XVREJECT"}, {"GARDENPUMPS"}),
-    "Trough under the drain coupling wet": (dict(DTROF=False), {"GARDENFEED", "DOSING", "XVREJECT"}, {"GARDENPUMPS", "CANLAMP"}),
+    "The same can at 13 L": (dict(CAN9=False, CAN13=False), {"GARDENFEED", "DOSING", "XVREJECT"}, LOOPS | {"CANLAMP"}),
+    "The same can taken out": (dict(CANIN=False), {"DOSING", "XVREJECT"}, LOOPS),
+    "Leak tray under the dosing machine wet": (dict(DTAPE=False), {"GARDENFEED", "DOSING", "XVREJECT"}, LOOPS | {"CANLAMP"}),
+    "A plug at the can pulled for the daily emptying": (dict(DPLG=False, DTROF=False, CAN13=False, CAN9=False), {"DOSING", "XVREJECT"}, LOOPS),
+    "Trough under the drain coupling wet": (dict(DTROF=False), {"GARDENFEED", "DOSING", "XVREJECT"}, LOOPS | {"CANLAMP"}),
     "Floor wet": (dict(FLOOR=False), {"XV101+XV102", "WATERPUMP", "FLUSHPUMP", "XVIN"}, set()),
     "The program finds a leak": (dict(MAINV=False, TAPS=False, XVO=False), {"XV101+XV102", "WATERPUMP"}, {"UVLAMP"}),
     "Fire outside": (dict(WHEEL=False), AIR | UNITS | TRAYS | HEAT | GASFANS | {"DOORMAGNET"}, SIRENS),
@@ -324,7 +335,7 @@ LOST24 = {"supply A gone, B alone": ("V24B", dict(cut=["110A"])), "supply B gone
           "both well, A set higher and feeding the bar": ("V24A", {}), "both well, B's own machines": (None, {}), "both batteries off, the post's supply alone": ("PSD", {})}
 
 
-LATE = {"=GARDENPUMPS": 1, "=GARDENFEED": 1, "=WATERPUMP": 1, "=FLUSHPUMP": 2, "=DOSING": 3}      # after supply comes back: 1 seconds later (KLB; the pump waits for its lamp), 2 a minute (KVB), 3 half an hour (KVA)
+LATE = {"=LOOPLEAF": 1, "=LOOPWALL": 1, "=LOOPROOT": 1, "=GARDENFEED": 1, "=WATERPUMP": 1, "=FLUSHPUMP": 2, "=DOSING": 3}      # after supply comes back: 1 seconds later (KLB; the pump waits for its lamp), 2 a minute (KVB), 3 half an hour (KVA)
 PULL_IN, CONTACTORS = 12, set(C["parts"]["ac"]["coils"] + C["parts"]["pair"]["coils"])      # W more while a large contactor pulls in, A
 
 
@@ -334,7 +345,7 @@ def coil_w(r): return sum(C["parts"][k]["w"] for k in ([k for k, p in C["parts"]
 def one_supply(name):
     """Watts on one 24 V supply: everything running at the same time, and the largest single start on top. Coldest hour, all machines asked for."""
     bar, f = LOST24[name]; h = running().set(OUT10=True, OUT3=False).fault(**f); behind = {"SL1", "SL2"}; own = [b for b in ("V24A", "V24B") if b == bar] or (["V24B"] if bar is None else []); bars = own + (["V24E"] if bar else [])
-    rows = {k: v for b in bars for k, v in C["load24"][b].items() if k[0] != "=" or k[1:] in h.run}; fed = set(bars) | (behind if bar else set()) | ({"DFW", "DMW"} if "V24B" in bars else set()); coils = sum(coil_w(r) for r in h.on & COILS if any(fed & set(LINES[i]["from"]) for i in MADE[r]))
+    rows = {k: v for b in bars for k, v in C["load24"][b].items() if k[0] != "=" or k[1:] in h.run}; fed = set(bars) | (behind if bar else set()) | ({"DFW", "DMW", "HCA", "HCB", "GPM"} if "V24B" in bars else set()); coils = sum(coil_w(r) for r in h.on & COILS if any(fed & set(LINES[i]["from"]) for i in MADE[r]))
     run = coils + sum(v[0] for v in rows.values()); return dict(run=run, start=run + max(v[1] - v[0] for v in rows.values()), back=coils + sum(v[1] for k, v in rows.items() if k not in LATE) + PULL_IN * sum(1 for r in h.on & COILS if r in CONTACTORS and any(set(bars) & set(LINES[i]["from"]) for i in MADE[r])), then=run + sum(v[1] - v[0] for k, v in rows.items() if LATE.get(k) == 1), rows=rows, coils=coils)
 
 

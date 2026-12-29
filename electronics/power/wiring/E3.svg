@@ -242,8 +242,7 @@
 <text x="681" y="1176" font-size="9.3" text-anchor="middle" fill="#444">on the case</text>
 <path d="M740 1140H791.0M807.0 1140H858M791.0 1128V1152M807.0 1128V1152" stroke="#b3261e" stroke-width="2" fill="none"/>
 <text x="799" y="1123" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">WARMT.A</text>
-<text x="799" y="1165" font-size="9.3" text-anchor="middle" fill="#444">Battery warmer&#x27;s</text>
-<text x="799" y="1176" font-size="9.3" text-anchor="middle" fill="#444">thermostat</text>
+<text x="799" y="1165" font-size="9.3" text-anchor="middle" fill="#444">?</text>
 <path d="M858 1140H986" stroke="#b3261e" stroke-width="2"/>
 <circle cx="1010" cy="1140" r="22" fill="#fff" stroke="#b3261e" stroke-width="2"/>
 <text x="1010" y="1144" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KWMA</text>
@@ -270,8 +269,7 @@
 <text x="681" y="1268" font-size="9.3" text-anchor="middle" fill="#444">make</text>
 <path d="M740 1232H791.0M807.0 1232H858M791.0 1220V1244M807.0 1220V1244" stroke="#b3261e" stroke-width="2" fill="none"/>
 <text x="799" y="1215" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">WARMT.A</text>
-<text x="799" y="1257" font-size="9.3" text-anchor="middle" fill="#444">Battery warmer&#x27;s</text>
-<text x="799" y="1268" font-size="9.3" text-anchor="middle" fill="#444">thermostat</text>
+<text x="799" y="1257" font-size="9.3" text-anchor="middle" fill="#444">?</text>
 <path d="M858 1232H986" stroke="#b3261e" stroke-width="2"/>
 <circle cx="1010" cy="1232" r="22" fill="#fff" stroke="#b3261e" stroke-width="2"/>
 <text x="1010" y="1236" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">KWNA</text>
@@ -291,8 +289,7 @@
 <text x="445" y="1349" font-size="9.3" text-anchor="middle" fill="#444">relay, line 311</text>
 <path d="M504 1324H555.0M571.0 1324H622M555.0 1312V1336M571.0 1312V1336" stroke="#b3261e" stroke-width="2" fill="none"/>
 <text x="563" y="1307" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">CUT43.A</text>
-<text x="563" y="1349" font-size="9.3" text-anchor="middle" fill="#444">Hand-reset cut-out</text>
-<text x="563" y="1360" font-size="9.3" text-anchor="middle" fill="#444">and heat fuse</text>
+<text x="563" y="1349" font-size="9.3" text-anchor="middle" fill="#444">?</text>
 <path d="M622 1324H986" stroke="#b3261e" stroke-width="2"/>
 <rect x="986" y="1309" width="86" height="30" rx="0" fill="#fff" stroke="#b3261e" stroke-width="2"/>
 <text x="1029" y="1328" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">WARMA</text>

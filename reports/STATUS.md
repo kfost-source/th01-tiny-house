@@ -48,6 +48,15 @@
 - **Next free numbers:** DEC-099 (081 controls; 085 and 087 are free again), HZ-78, SAF-52, SYS-020, P-83, FM-P40, FM-C40, FM-W58, FM-K28, PT-77.
 - **Next:** mock-ups of both steps, a timed trial of a departure, the control program's eighth round. Still to be copied to Kurt's computer.
 
+## Wires for the garden's water outdoors, on paper (2026-12-29)
+
+- **New sheet E10** ([the page](gate-4/garden-water-wires.md)): one button indoors sends a loop outdoors, and it stops when hose, funnel, pan, pH, parking, power or time say so. Tried with every single fault (SIMULATED).
+- **FORBIDDEN until it is built and tried with clean water:** garden or dosing water out of this house by any way.
+- **Each loop pump** runs for the plants only with its valve at their side; the program hears a pump without power. 1.4 kg (ASSUMED).
+- **Unproven:** all parts are still to be chosen; the last mends were read by their author only.
+- **Next:** garden on flow switch and level contacts, plumbing on the can; leg contacts in the START line for the parked house.
+- Still to be copied to Kurt's computer.
+
 ## Faster battery start and the last contacts, on paper (2026-12-29)
 
 - **Both battery halves fill together in about 3 minutes** ([the page](gate-4/wiring-start-and-contacts.md)). A filling that is late by 4½ minutes ends and locks the half: professional. **Starting a half stays forbidden until the battery box's own proof is there and tried.**

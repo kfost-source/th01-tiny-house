@@ -2,6 +2,8 @@
 
 ## Unreleased, Concept stage
 
+- Garden's water outdoors by wire, on paper (`reports/gate-4/garden-water-wires.md`, new sheet E10): selector and one button indoors, two ways with hose contact, float, tape and clock each, one valve contact in each loop pump's feed, valve for the hand pump. Every single fault tried. 1.4 kg.
+- DEC-101: a filling late by 4½ minutes locks the battery half.
 - Battery start on paper (`reports/gate-4/wiring-start-and-contacts.md`, sheets E1 and E4): both halves fill together in about 3 minutes with 8 A; a filling short of FULL after 4½ minutes ends and locks the half; a stuck cut-off is found at the next start; the row is held at the battery's own voltage. Start lock searched again, no way past it (`electronics/power/wiring/lock-walk.md`). Contacts of the folded steps, step down and locked, alarm boxes' word on heat, tilt alarm. Places for the larger converters. 1.9 kg.
 - Wiring's four answers for leaving in about an hour and a half (`reports/gate-3/quick-to-move-wiring.md`, `electronics/power/quick_live.py`): live house with straps on, front step, filling both halves together, contacts of the folded steps.
 - Controls, version 3, eighth round (simulated, DEC-081, `reports/gate-1/controls.md`): water lock, rinse and garden feed tank watched, dry taps after a blackout or an overfull garden tank named, second short blackout mended; 90% at bedtime on every night with shore power, everybody out at 28 °C without cooling and at 40% on battery in the cold, 25 °C for people who need help, hot water lamp after an hour at 60 °C, taps rest at 75% of the front grey tank, road water 4/3/2 L, four carbon monoxide devices in the alarm test.

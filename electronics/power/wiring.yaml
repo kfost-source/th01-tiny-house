@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
-# House wiring plans, sheets E1 to E9. Read by wiring.py, which draws the SVG files and tries every broken wire and every stuck contact.
+# House wiring plans, sheets E1 to E10. Read by wiring.py, which draws the SVG files and tries every broken wire and every stuck contact.
 # CONCEPT, NOT FOR CONSTRUCTION. Nothing is bought, built or tested. $h stands for half A and half B.
 # A line runs from a supply through its row to coils (names) or machines (=NAME). In a row: NAME = contact that is closed while NAME is held in or healthy;
 # /NAME = contact that is closed while NAME is off; F2 = fuse, amps; "[text]" = a part that only passes power on; a list inside the row = branches side by side.
@@ -193,8 +193,31 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   LS502: "Feed tank under its high mark: a second float of its own, over the first, with two contacts"
   FEEDT: "XV-104 has been open under 5 minutes on end: a timer that counts only while valve and house valve (KHV) both have power"
   CLKD: "Dish clock"
-  WARMT: "Battery warmer's thermostat"
-  CUT43: "Hand-reset cut-out and heat fuse"
+  HOSA: "Garden's hose sits in the coupling, contact 1: the closed throw of a change-over (to buy: two poles, .1 and .2)"
+  HOSB: "The same, contact 2, of another make and with a tongue of its own"
+  HOFA: "Coupling empty: the other throw of the same poles as HOSA, so a welded HOSA keeps it open"
+  HOFB: "Coupling empty: the other throw of the same poles as HOSB"
+  FUN1: "Funnel under its first mark, float 1"
+  FUN2: "Funnel under its second mark, 10 mm higher, float 2"
+  PTAPE: "Pan under the funnel dry and its tape whole: a tape unit of its own, four contacts"
+  WOB: "Button WATER OUT, pressed"
+  WOP: "Two seconds from the press: a pulse timer, ready again only once the button is open"
+  WOTA: "Way 1's own clock: closed for 20 minutes from KOS, then open until KOS has gone out and comes again"
+  WOTB: "Way 2's own clock, the same"
+  LPH: "Garden controller: loop water at pH 5 or more and no acid alarm. Open while it is off or dead"
+  LSN: "Selector on any place but 0. Open between two places"
+  LSL1: "Selector on LEAVES"
+  LSL2: "Selector on SUN WALL, or on SUN WALL AND ROOTS"
+  LSL3: "Selector on ROOTS, or on SUN WALL AND ROOTS"
+  LSL4: "Selector on CAN"
+  LLO: "The loop still holds water over its pump, one contact a loop"
+  VLP1: "Valve of the leaves' loop stands fully at the plants' side"
+  VLP2: "Valve of the sun wall's loop stands fully at the plants' side"
+  VLP3: "Valve of the roots' loop stands fully at the plants' side"
+  VLW1: "Valve of the leaves' loop stands fully outward"
+  VLW2: "Valve of the sun wall's loop stands fully outward"
+  VLW3: "Valve of the roots' loop stands fully outward"
+  XVC: "Valve in the hand pump's line stands shut, its end switch"
 sheets:
   - id: E1
     title: "Inside main switch, stop and start"
@@ -467,8 +490,8 @@ sheets:
       - {n: 490, from: [SIR], row: [KHQ1], to: ["=IN_HOB_ASK1"], does: "To the program: hob request 1 is in. In without request 2: a stuck START contact, and it keeps the rooms unit off. Both in and no hob for a minute: a stuck contactor KG1 or KG2 holds the hob back and both units rest: say 'press END'"}
       - {n: 491, from: [SIU], row: [KHQ2], to: ["=IN_HOB_ASK2"], does: "The same for request 2 and the garden unit"}
       - {n: 437, from: [V24E], row: [F2, KAIR1, KAIR2, KRG1, KRG2, ASK.FL], to: ["=HOODFLAP"], does: "Hood flap, shut by its spring"}
-      - {n: 438, from: [V24B], row: [F5, KRG1, KRG2, KLB, GTAPE.2], to: ["=GARDENPUMPS"], does: "Garden pumps, off in a refrigerant leak and when a leak tape on the garden's floor is wet or cut"}
-      - {n: 444, from: [V24B], row: [F5, KSPK1, KSPK2, KLB, FLOOR.5, GTAPE.3, HV6.2, CAN9, KCAN, ASK.FEED, DELIV], to: ["=GARDENFEED", "=IN_FEED_RUNS"], does: "The input to the program (feed_runs) hangs across the pump's own terminals: it says that the pump has power, and the float says that water comes. Feed pump P-501 and its lamp UV-501 in the rear corner under the room unit: off at the 3% warning, while a leak tape of the garden or of the house is wet (the tank stands over the water bay) and while the feed tank is being drained. Off too with 9 L in the dosing machine's can or a wet leak tray, so that no new batch gets water"}
+      - {n: 438, from: [V24B], row: [F5, KRG1, KRG2, KLB, GTAPE.2, PTAPE.3, KFU1, KFU2], to: [">GPM"], does: "Feed of the three loop pumps on sheet E10, off in a refrigerant leak, when the tape on the garden's floor or in the pan under the garden's funnel is wet or cut, and when the funnel is full"}
+      - {n: 444, from: [V24B], row: [F5, KSPK1, KSPK2, KLB, FLOOR.5, GTAPE.3, HV6.2, CAN9, KCAN, ASK.FEED, DELIV, /KOUTA], to: ["=GARDENFEED", "=IN_FEED_RUNS"], does: "The input to the program (feed_runs) hangs across the pump's own terminals: it says that the pump has power, and the float says that water comes. Feed pump P-501 and its lamp UV-501 in the rear corner under the room unit: off at the 3% warning, while a leak tape of the garden or of the house is wet (the tank stands over the water bay) and while the feed tank is being drained. Off too with 9 L in the dosing machine's can or a wet leak tray, so that no new batch gets water, and while garden water goes out"}
       - {n: 424, from: [INVB], row: ["[15 A, 5 mA breaker]", KPR, KSPK2, KAIR2, AIRX.2], to: ["=PREHEATER"], does: "Frost heater of the exchanger, 1 kW, only while air flows through it"}
       - {n: 454, from: [V24E], row: [F1, KSPK1, KAIR1, KPB1, KNA, AIRX.1, KHX1, /KCK], to: [KPR], does: "Frost heater's contactor: half B on a 30 A post, exchanger's panel A alive, hob and cooker socket off"}
       - {n: 425, from: [DMR], row: [KCAN, KDP, CANIN.2], to: ["=DOSING"], does: "Nutrient dosing machine. Off at the 3% refrigerant warning (335), while supply A is gone or the garden floor is wet (336), with a full can or a wet leak tray until reset (331), and while the can is out or a plug at it is pulled (337)"}
@@ -650,6 +673,46 @@ sheets:
       - {n: 912, from: [V24E], row: [F1, FLOOR.3, GREY.3, FROST.3, [[LEAKR.3, KNOB.3], [KFT1]]], to: [KFT1], does: "City water allowed, latched"}
       - {n: 913, from: [V24E], row: [F1, FLOOR.4, GREY.4, FROST.4, [[LEAKR.4, KNOB.4], [KFT2]]], to: [KFT2], does: "The same, second"}
       - {n: 914, from: [V24E], row: [F2, NLwat.8, ASK.FILL, KFT1, KFT2, KSPK1, KSPK2, TFULL.1], to: ["=XVIN"], does: "Opens only while the program asks for city water (fill), so it draws nothing without a hose. A dead program leaves it shut. Rests asleep on battery. Inlet valve for city water into the tank, outdoors, shut without current and at the 3% warning"}
+  - id: E10
+    title: "Garden's water: loop pumps, and the way outdoors"
+    notes:
+      - "EVERY DAY: each loop pump gets current only through its own valve's contact at the plants' side. A valve that hangs half way or outward: its pump stands, the program calls. Funnel full or pan wet: all three pumps stand, the program calls at once, since plants on a thin film wilt within hours."
+      - "WATER OUT, all from indoors: selector on the loop, press the button. It ends by itself after 20 minutes, with the selector turned to 0, or as soon as one thing is missing: a hose contact, a float in the funnel, the pan's tape, parking, power. Then it stays off until a new press. The pump stops alone when its loop is empty; water poured in for rinsing starts it again while the clock runs. pH under 5 or an acid alarm: the valves turn back at once."
+      - "HOSE PROOF: each contact is ONE change-over with ONE feed. Coupling empty and house parked: KHOSA pulls in and holds. Hose on: the same contact swings over and leads to way 1, through KHOSA. So it has shown since the last move that it can open. After a power loss of half B the hose has to come off and go on again, WITH THE SHORE PLUG OUT. The contacts prove the house end only: somebody looks at the sewer end."
+      - "TWO WAYS: KOUTA and KOUTB have each their own hose contact, float, tape contact and clock, and each holds only while the other is in. Water goes out only with both. One that sticks: no new start. The button gives two seconds, then it is spent until it is let go, so a held or jammed button starts nothing by itself."
+      - "CAN: with the selector on CAN the same button opens the valve in the hand pump's line and lights the lamp at the port. The hand pump has no current to cut, so this valve is its stop. No loop pump runs outward then; the plants' pumps go on. pH: soda and strip, by hand."
+      - "BUY: selector with the places 0, LEAVES, SUN WALL, ROOTS, SUN WALL AND ROOTS, CAN and an open place between any two; clocks that give ONE pulse from the start and stay out while KOS stays in; valves that turn back to the plants by a spring, with one contact at each end. LEAVES go alone until the trial with 12 L a minute. FORBIDDEN until all of this is built and tried with clean water: garden or dosing water out of this house by any way."
+    lines:
+      - {n: 960, from: [V24B], row: [F2, KRD1], to: [">HCA"], does: "Parked: the one feed of hose contact 1"}
+      - {n: 961, from: [V24B], row: [F2, KRD2], to: [">HCB"], does: "Parked: the one feed of hose contact 2"}
+      - {n: 962, from: [HCA], row: [[[HOFA.1], [KHOSA]]], to: [KHOSA], does: "Coupling was seen empty since the last move or power loss"}
+      - {n: 963, from: [HCB], row: [[[HOFB.1], [KHOSB]]], to: [KHOSB], does: "Coupling was seen empty since the last move or power loss"}
+      - {n: 964, from: [V24B], row: [F2, FUN1], to: [KFU1], does: "Funnel free. A broken wire reads 'full'"}
+      - {n: 965, from: [V24B], row: [F2, FUN2], to: [KFU2], does: "Funnel free. A broken wire reads 'full'"}
+      - {n: 989, from: [GPM], row: [], to: [KGP], does: "Feed of the loop pumps is alive. Lost by a refrigerant leak, a wet tape or a full funnel: both ways let go and wait for a new press"}
+      - {n: 966, from: [V24B], row: [F2, WOB, WOP, [[/KOUTA, /KOUTB], [KOS]]], to: [KOS, "=CLOCKA", "=CLOCKB"], does: "START of water out, two seconds at most, only with both way relays out; starts the two clocks"}
+      - {n: 967, from: [HCA], row: [HOSA.1, KHOSA, KGP, KFU1, PTAPE.1, WOTA, LSN.1, [[KOS], [KOUTA, KOUTB]]], to: [KOUTA], does: "WATER OUT, way 1"}
+      - {n: 968, from: [HCB], row: [HOSB.1, KHOSB, KGP, KFU2, PTAPE.2, WOTB, LSN.2, [[KOS], [KOUTA, KOUTB]]], to: [KOUTB], does: "WATER OUT, way 2"}
+      - {n: 969, from: [GPM], row: [KOUTA, KOUTB], to: [">WOUT"], does: "Feed of everything that sends water outdoors"}
+      - {n: 970, from: [WOUT], row: [LPH, LSL1], to: ["=XVLEAF", ">VT1"], does: "Valve of the leaves' loop turns outward, back by its spring"}
+      - {n: 971, from: [VT1], row: [VLW1, LLO.1], to: ["=LOOPLEAF", "=IN_LEAF_RUNS"], does: "Its pump outward: from the valve's own terminal, so only for the chosen loop, only fully over, only with water left"}
+      - {n: 972, from: [GPM], row: [VLP1.1], to: ["=LOOPLEAF", "=IN_LEAF_RUNS"], does: "Pump of the leaves' loop, every day: only with its valve at the plants' side. The input to the program hangs across the pump's own terminals. Dark: plants without water, call within 15 minutes"}
+      - {n: 973, from: [WOUT], row: [LPH, LSL2], to: ["=XVWALL", ">VT2"], does: "Valve of the sun wall's loop turns outward, back by its spring"}
+      - {n: 974, from: [VT2], row: [VLW2, LLO.2], to: ["=LOOPWALL", "=IN_WALL_RUNS"], does: "Its pump outward: from the valve's own terminal, so only for the chosen loop, only fully over, only with water left"}
+      - {n: 975, from: [GPM], row: [VLP2.1], to: ["=LOOPWALL", "=IN_WALL_RUNS"], does: "Pump of the sun wall's loop, every day: only with its valve at the plants' side. The input to the program hangs across the pump's own terminals. Dark: plants without water, call within 15 minutes"}
+      - {n: 976, from: [WOUT], row: [LPH, LSL3], to: ["=XVROOT", ">VT3"], does: "Valve of the roots' loop turns outward, back by its spring"}
+      - {n: 977, from: [VT3], row: [VLW3, LLO.3], to: ["=LOOPROOT", "=IN_ROOT_RUNS"], does: "Its pump outward: from the valve's own terminal, so only for the chosen loop, only fully over, only with water left"}
+      - {n: 978, from: [GPM], row: [VLP3.1], to: ["=LOOPROOT", "=IN_ROOT_RUNS"], does: "Pump of the roots' loop, every day: only with its valve at the plants' side. The input to the program hangs across the pump's own terminals. Dark: plants without water, call within 15 minutes"}
+      - {n: 979, from: [WOUT], row: [LSL4], to: ["=XVCAN", "=PORTLAMP"], does: "Valve in the hand pump's line, shut without power, and the lamp at the port: burns while the hand pump may work"}
+      - {n: 980, from: [SIG], row: [/KOUTA, /KOUTB], to: ["=IN_WAY_SHUT"], does: "To garden and dosing controller: no water goes out. Open, also by a cut wire: the level unit orders no water for the loops, or new plant food runs out with the old. Open for over 21 minutes: call"}
+      - {n: 981, from: [SIG], row: [HOSA.2, HOSB.2], to: ["=IN_GARDEN_HOSE_ON"], does: "To the program: hose seated"}
+      - {n: 982, from: [SIG], row: [HOFA.2, HOFB.2], to: ["=IN_GARDEN_HOSE_OFF"], does: "To the travel controller: hose off, house end free. Both this and 981 open: one contact hangs, call"}
+      - {n: 983, from: [SIG], row: [/KHOSA, /KHOSB], to: ["=IN_HOSE_PROOF_OUT"], does: "To the program: both proof relays out, as they must be on the road. Open there: one sticks, call"}
+      - {n: 984, from: [SIG], row: [VLP1.2, VLP2.2, VLP3.2], to: ["=IN_LOOP_VALVES"], does: "To the program: all three valves at the plants' side. Tells a hung valve from a dead pump wire"}
+      - {n: 985, from: [SIG], row: [PTAPE.4], to: ["=IN_PAN_DRY"], does: "To the program: pan dry. Open: ALL THREE loops stand, call at once"}
+      - {n: 986, from: [SIG], row: [KFU1, KFU2], to: ["=IN_FUNNEL_FREE"], does: "To the program: funnel free. Open: ALL THREE loops stand, call at once"}
+      - {n: 987, from: [SIG], row: [XVC], to: ["=IN_CAN_VALVE_SHUT"], does: "To the program: the hand pump's valve is shut. Open with line 980 closed: it hangs open, nobody uses the hand pump, call"}
+      - {n: 988, from: [SIG], row: [KOS], to: ["=IN_WATER_BUTTON"], does: "To the program: start relay in. For over five seconds: it sticks, call"}
 # Lines whose broken wire stops BOTH climate units, because it counts as the alarm. Each gets a second conductor from terminal to terminal, both ends of each on a clamp of its own, so one loose or broken wire changes nothing. A blown fuse, a dead coil and a dead contact still count as the alarm. Checked by tests/test_power_bay.py
 twin:
   field: [402, 403, 406, 407, 408, 409, 410, 411, 412, 413, 442, 443, 8091, 8092]      # from the bay to detector, plug or air switches and back: four cores in place of two
@@ -700,7 +763,16 @@ load24:
     "=DOORFAN": [35, 60, A]
     "=GARDENFAN": [20, 30, A]
     "=GARDENFLAP": [1.5, 5, "S, drying-duct.md; start A"]
-    "=GARDENPUMPS": [55, 120, A]
+    "=LOOPLEAF": [18.4, 40, "A, a third of 55 W, 120 at the start"]
+    "=LOOPWALL": [18.4, 40, A]
+    "=LOOPROOT": [18.4, 40, A]
+    "=XVLEAF": [8, 8, "A, only while water goes out"]
+    "=XVWALL": [8, 8, A]
+    "=XVROOT": [8, 8, A]
+    "=XVCAN": [8, 8, A]
+    "=PORTLAMP": [1, 1, A]
+    "=CLOCKA": [1, 1, A]
+    "=CLOCKB": [1, 1, A]
     "shower fan": [8, 16, "A, water/loads-water-climate.csv"]
     "=GARDENFEED": [54, 114, A]
     "=XVREJECT": [1, 5, "A: ball valve that shuts by its own stored force; 1 W to stay open"]

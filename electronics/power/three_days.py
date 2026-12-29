@@ -21,7 +21,7 @@ LOADS = {
     "alarms, sensors, escape lights, 25.5 W": (.612, .612, V24, "stay on"),
     "small controllers, 22 W": (.528, .528, V24, "stay on"),
     "exchanger's fast step for the garden, 60 W": (.48, 0, V120, "OFF; normal life about 8 h a day, A"),
-    "relays and contactors, 73 W (sheets E1 to E9)": (1.75, 1.75, .95, "stay on; they are what cuts in danger"),
+    "relays and contactors, 73 W (sheets E1 to E10)": (1.75, 1.75, .95, "stay on; they are what cuts in danger"),
     "standby of batteries and converters, 15 W": (.36, .36, 1, "stays on"),
     "solar controllers at rest, 6 W": (.144, .144, 1, "stay on"),
     "inverters": (.33, .264, 1, "A on; B only while cooking"),
