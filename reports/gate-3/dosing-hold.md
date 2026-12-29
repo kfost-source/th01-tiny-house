@@ -60,11 +60,25 @@ Right at the rims of the holes, without sleeves, the model gives up to 156 (76%)
 | Screw drive of the bars; now two rods | 0.58 |
 | Diagonal between the legs; now a sheet | 0.94 |
 | Screws, nuts and sleeves | 0.52 |
-| Leak tray, not drawn yet | 1.20 |
-| Strips and shims | 0.05 |
-| **Together, 20 in the weight list** | **17.6** |
+| Leak tray with its two rails | 1.33 |
+| Bracket of the drain valve and sleeve on the return pipe | 0.11 |
+| Strips and shims on the tongues, not drawn | 0.05 |
+| **Together, 20 in the weight list** | **17.9** |
 
-CALCULATED from the drawing; leak tray and strips ASSUMED.
+CALCULATED from the drawing; strips and shims ASSUMED.
+
+## Leak tray, drain valve, return pipe
+
+Added after the garden looked at the holder. Hand sums: `sim/dosing-hold/small_parts.py`.
+
+![Under the machine, sheet and can left out: tray, its rails, the valve's bracket](dosing-tray.png)
+
+- **Leak tray:** 830 x 393 x 25 mm, aluminium 1 mm, coated inside against acid, no holes. It holds 7.8 L level and 5.4 with the house 1° off along its length; the largest bottle is 4.5.
+- **It begins at y 257, not at 75 as the garden proposed:** the drawn wheel cover fills that room up to y 252, z 172. A strip on the cover leads drops over its edge into the tray. **A thin bead round the rest of the cover is still to be agreed with the shell.**
+- **Two rails carry it.** Each hooks onto the wheel cover under a glued keeper and hangs in front from the sheet on one M6 screw. With one bottle in it the tray's floor sags up to 8 mm between the rails; 16 are free over the can. To take it out: can out, two screws, tray and rails come forward together.
+- **On the road the tray travels empty.**
+- **Drain valve:** a bracket under the sheet's lower lip with a strap over the valve. The hose hangs between valve and coupling, 19 cm apart.
+- **Return pipe 3532:** the shoe's upper corner is cut 3 x 3 mm and the pipe has a 1 mm sleeve. **1.3 mm are free between sleeve and shoe,** 1.0 before with a bare pipe. If they touch, the sleeve wears, not the pipe. A look at it once a year belongs in the handbook.
 
 ## Welds, screws, fitting
 
@@ -90,11 +104,11 @@ It read the first version and found the way to floor and wall complete, but nine
 - **Long life and shaking.** All sums are for single hard blows.
 - **The wall's 2.4 kN a screw** comes from another plate size; the shell's owner still has to confirm it for this plate.
 - **The tools** for getting the machine to its height: a table that can be lowered, and a strip. Not designed.
-- **The leak tray** is in the weight, not in the drawing.
+- **Leak tray and valve's bracket** came after the separate reader and are checked by their author and the fit check only.
 - **Fit of the tongues in real tubes:** weld seams inside a tube could be in the way. Measure before making them.
 
 ## For the whole-house drawing
 
 - `models/dosing_hold.py` gives the same parts for road and parked, at one height (`raised: 0`).
 - `dosing_hold.work(keep, parts)` takes the room of plates, bushes and screws out of the shell. Call it after `shell_points.work`, with the shell's parts and this group's.
-- Tried in a copy of draft 12: no overlaps of the holder's 109 pieces with anything in the house, on the road or parked (610 close pairs each).
+- Tried in a copy of draft 12: no overlaps of the holder's 132 pieces with anything in the house, on the road or parked (610 close pairs each).

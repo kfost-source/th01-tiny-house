@@ -4,7 +4,7 @@ Weights: python cad/route/compare.py dosing_hold
 
 The machine sits on four arms under its wheels' steel plates; eight tongues in its open base tubes hold it down, sideways and along the road. Two hollow end bars carry both: at the wall in a shoe, in front on a leg. A sheet braces the legs.
 Fitting, in this order: shoes on the wall; bars onto the machine in the open; a table at the wheels' height reaches from the walkway to the wheel cover, a 2.5 mm strip lies on the cover; the machine rolls in, wheels trailing, and the bars slide into the shoes; rods; wheels turned to where they are drawn; legs from the walkway, set against the bars, feet and knees screwed; table lowered and pulled out; sheet. Taking out is the same backwards: the table takes the weight before the legs come off. Table and strip are tools and are not drawn.
-work() takes the room of screws, plates and bushes out of the shell. Not drawn: leak tray, plastic strips, welds (sizes: the report). The floor's plates and bushes are the shell's (models/shell_points.py).
+work() takes the room of screws, plates and bushes out of the shell. Not drawn: strips and shims on the tongues, welds (sizes: the report). The floor's plates and bushes are the shell's (models/shell_points.py).
 """
 import yaml
 from build123d import Align, Box, Cone, Cylinder, Location, Plane, Pos, Rectangle, Rot, loft
@@ -57,12 +57,46 @@ def pieces():
     T, q, c = s["t"], s["play"], s["grip"] + s["back"]; bx, bz, ex, ez = s["plate"]; pl = box((uc + bx[0] - ex, uc + bx[1] + ex), (0, s["back"]), (mid + bz[0] - ez, max(mid + bz[1], hi + q + T) + ez)); ring = box((g - q - T, out + q + T), (0, c), (lo - q - T, hi + q + T)) - box((g - q, out + q), (s["back"], c + 1), (lo - q, hi + q))
     v, n = s["lead"]; m1, m2 = (Plane(origin=(uc, y, mid), x_dir=(1, 0, 0), z_dir=(0, -1, 0)) * Rectangle(W + 2 * q + 2 * o, H + 2 * q + 2 * o) for y, o in ((c + .01, v), (c - n, 0))); ring -= loft([m1, m2])      # the mouth opens, so that a bar that comes a little low slides in
     shoe = pl + ring + rod(R["boss"][0], 1, s["back"] + R["boss"][1], (uc, mid), "y") - rod(R["d"], s["back"] - 2 + .5, 99, (uc, mid), "y"); wb = [(uc + i, mid + j) for i in bx for j in bz]
+    v = D["shoe_cut"]; shoe -= Pos(out + q + T, s["back"], hi + q + T) * Rot(0, 45, 0) * Pos(0, 50.02, 0) * Box(2 ** .5 * v, 100, 2 ** .5 * v)
     for v in wb: shoe -= rod(s["thread"] + .5, -1, 9, v, "y")
     P["shoe"] = one(shoe); P["rod"] = rod(R["d"], s["back"] - 2 + .6, y1 + S8["nut"][1] + 5, (uc, mid), "y"); P["rod nut"] = one(rod(S8["nut"][0], y1, y1 + S8["nut"][1], (uc, mid), "y") - rod(R["d"], y1 - 1, y1 + 20, (uc, mid), "y"))
     n = D["screw"]["wall"]; P["wall screw"] = [one(rod(S8["head"][0], s["back"], s["back"] + S8["head"][1], v, "y") + rod(s["thread"], s["back"] - n + 4, s["back"] + 1, v, "y")) for v in wb]; P["_"] = dict(mid=mid, uc=uc, out=out, ot=ot, wall_bolts=wb, bottom=lo); return P
 
 
 def P_OUT(): return D["gap"] + D["bar"]["wide"]
+
+
+def small(add, al, ss):
+    """Leak tray with its rails, bracket of the drain valve, sleeve on the return pipe. In the plan's own axes."""
+    T, A, V = D["tray"], D["apron"], D["valve"]; pe = ("FIN-QO-LID", "polyethylene"); S = D["screw"]["M6"]; lip, inner = A["z"][0], A["y"] - A["lip"]; (x0, x1), (y0, y1), (z0, z1), t = T["x"], T["y"], T["z"], T["t"]
+    add(2151, "Leak tray under the machine, coated inside", box((x0, x1), (y0, y1), (z0, z1)) - box((x0 + t, x1 - t), (y0 + t, y1 - t), (z0 + t, z1 + 1)), al)
+    w, h, k = T["rail"]; a, b = T["rail_y"]; hy, hk = T["hook"]; top = z0 - FIT; low = top - h; cover = 172 + FIT; sy = T["screw_y"]; at = [Location((x, 0, 0)) for x in T["rail_x"]]; c = (-w / 2, w / 2); flat = (-8, 8)
+    rail = box(c, (a, b), (low, top)) - box((-w / 2 + k, w / 2 - k), (a - 1, b + 1), (low + k, top + 1)) + box(c, (a, y0 - FIT), (low, cover + hk)) + box(c, (hy, y0 - FIT), (cover, cover + hk)) + box(c, (y0 - 1, y0 + 11), (z1 + FIT, cover + hk)) - rod(6.5, low - 1, low + 9, (0, sy), "z")
+    add(2152, "Rail under the leak tray; its hook lies on the wheel cover and holds the tray's back edge down", rail.clean(), al, at)
+    add(2153, "Keeper over a rail's hook, glued to the wheel cover", box((-24, 24), (hy + 8, hy + 32), (cover, cover + hk + 2)) - box((-w / 2 - .3, w / 2 + .3), (0, 999), (cover - 1, cover + hk + FIT)), al, at)
+    clip = z1 + FIT; add(2154, "Holder of the tray's front edge", (box(flat, (y1 - 8, sy + 9), (clip, clip + 2)) + box(flat, (y1 + FIT, y1 + 2), (z1 - 14, clip + 2)) - rod(6.5, clip - 1, clip + 3, (0, sy), "z")).clean(), al, at)
+    tube = lambda u, v: rod(11, u, v, (0, sy), "z") - rod(6.5, u - 1, v + 1, (0, sy), "z")
+    add(2155, "Spacer between rail and tray holder", tube(low + k + S["nut"][1] + FIT, clip - FIT), al, at); add(2156, "Spacer between tray holder and sheet", tube(clip + 2 + FIT, lip - FIT), al, at)
+    add(2157, "Screw M6 that hangs a rail from the sheet, its nut fixed in the rail", rod(S["head"][0], lip + A["t"] + FIT, lip + A["t"] + S["head"][1], (0, sy), "z") + rod(6, low + .3, lip + A["t"] + 1, (0, sy), "z") + rod(S["nut"][0], low + k + FIT, low + k + S["nut"][1], (0, sy), "z"), ss, at)
+    strip = box((x0 + 5, x1 - 5), (240, y0 + 8), (cover, cover + 1))
+    for x in T["rail_x"]: strip -= box((x - w / 2 - .4, x + w / 2 + .4), (0, 999), (0, 999))
+    for i, s in enumerate(sorted(strip.solids(), key=lambda q: q.center().X)): add(2158 + i if i < 2 else 2150, f"Drip strip on the wheel cover's edge, part {i + 1}", s, pe)
+    (a, b), (c0, c1), z, t, e = V["x"], V["y"], V["z"], V["t"], V["lip"]; m = (a + b) / 2; zz = z + t - FIT; hang = lip - FIT; r = c1
+    s = box((a, b), (c0, r), (z, zz)) + box((a, a + t), (c0, r), (z, z + e)) + box((b - t, b), (c0, r), (z, z + e)) + box((a, b), (r - t, r), (z, hang)) + box((a, b), (r - t, A["y"]), (hang - t, hang)); q = [(m + i * 20, 705) for i in (-1, 1)]; u = [(m, v) for v in (545, 619)]
+    for v in q: s -= rod(5.5, hang - 9, hang + 1, v, "z")
+    for v in u: s -= rod(4.5, z - 1, z + 9, v, "z")
+    add(2161, "Bracket under the sheet for the drain's shutoff valve", s.clean(), al); g = V["strap"] / 2; vy, vz = (554 - FIT, 610 + FIT), 250 + FIT
+    s = box((m - g, m + g), (vy[0] - 1.5, vy[1] + 1.5), (zz + FIT, vz + 1.5)) - box((m - g - 1, m + g + 1), vy, (0, vz)) + box((m - g, m + g), (vy[0] - 16, vy[0]), (zz + FIT, zz + 1.5)) + box((m - g, m + g), (vy[1], vy[1] + 16), (zz + FIT, zz + 1.5))
+    for v in u: s -= rod(4.5, z - 1, z + 9, v, "z")
+    add(2162, "Strap over the drain's shutoff valve", s.clean(), al)
+    bolt = lambda d, H, N, lo, hi: rod(H[0], hi + FIT, hi + H[1], (0, 0), "z") + rod(d, lo - N[1] - 1, hi + 1, (0, 0), "z") + rod(N[0], lo - N[1], lo - FIT, (0, 0), "z")
+    add(2163, "Screw M5 with nut, bracket to sheet", bolt(5, (9.5, 2.8), (9, 5), hang - t, lip + A["t"]), ss, [Location((*v, 0)) for v in q])
+    add(2164, "Screw M4 with flat nut, strap to bracket", rod(7.6, zz + 1.5 + FIT, zz + 3.7, (0, 0), "z") + rod(4, z - 2.4, zz + 2, (0, 0), "z") + rod(8, z - 2.2, z - FIT, (0, 0), "z"), ss, [Location((*v, 0)) for v in u])
+    from models import garden_pipes as G
+    n = D["sleeve"]; L = G.lines()[n["n"]]; o = G.D["tubes"][L[2]][0]; pts = L[4][3:7] if len(L[4]) > 6 else L[4]; G.D["tubes"]["_sleeve"] = (o + 2 * n["t"] + 2 * FIT, o + 2 * FIT)
+    try: s = G.tube("_sleeve", L[3], pts)
+    finally: del G.D["tubes"]["_sleeve"]
+    s = s & box(n["x"], (0, 60), (380, 460)); add(2165, "Sleeve round the garden's return pipe over the front shoe", max(s.solids(), key=lambda v: v.volume), pe)
 
 
 def model(p):
@@ -83,8 +117,11 @@ def model(p):
     for x in (a, b - t):
         sheet += box((x, x + t), (y - t - A["side"] - 12, y), (z0, z1))
         for z in A["at"]: sheet -= rod(A["bolt"] + .5, x - 1, x + t + 1, (A["bolt_y"], z), "x")
+    q = D["valve"]["x"]
+    for d, v in [(6.5, (x, D["tray"]["screw_y"])) for x in D["tray"]["rail_x"]] + [(5.5, (sum(q) / 2 + i * 20, 705)) for i in (-1, 1)]: sheet -= rod(d, z0 - 1, z0 + 9, v, "z")      # rails of the leak tray, bracket of the drain valve
     add(2132, "Sheet between the legs: brace and kick plate", sheet.clean(), al)
     many(2141, "Screw M8 with nut, bar to leg", "knee screw", ss, True); many(2142, "Screw M6 with nut, sheet to leg", "sheet screw", ss, True); many(2144, "Sleeve in an end bar round a screw", "sleeve", st); many(2146, "Screw M8 into the wall plate", "wall screw", ss)
+    small(add, al, ss)
     v = p["shell"]["wall_skin_inside"]["value"] + .02; q = D["wall_plate"]; (wx, wz, wt), B = q["size"], q["bush"]; cd, ct = B["collar"]; mid = P["_"]["mid"]; at = []
     for n, w, (x, d) in zip((4232, 4231), ("front", "rear"), E):
         W = [(x + d * u, z) for u, z in P["_"]["wall_bolts"]]; c = sum(i for i, _ in W) / 4; s = box((c - wx / 2, c + wx / 2), (-v - wt, -v), (mid - wz / 2, mid + wz / 2)); at += [Location((i, 0, k)) for i, k in W]

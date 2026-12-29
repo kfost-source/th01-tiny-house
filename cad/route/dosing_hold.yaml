@@ -24,6 +24,10 @@ shoe: {t: 3, back: 4, grip: 40, play: 0.3, lead: [2, 10], plate: [[-33, 21], [-5
 # lead of the shoe: its mouth opens 2 all round over the first 10 mm, so that a bar which comes 1.5 mm low slides in
 rod: {d: 8, boss: [14, 20]}                                         # inside the bar, from its cap to a boss on the shoe; put in and tightened from the walkway
 apron: {t: 2, y: 712, z: [185, 333], lip: 14, side: 32, bolt: 6, at: [203, 259, 315], bolt_y: 676}       # sheet between the legs: brace and kick plate
+shoe_cut: 3          # the ring's upper corner away from the machine is cut at 45 degrees: the garden's return pipe 3532 passes 1 mm over it
+sleeve: {n: return far, t: 1, x: [3227, 3285]}      # polyethylene, slit lengthwise and tied on, round that pipe
+valve: {x: [3507, 3573], y: [536, 692], z: 176, t: 2, lip: 10, strap: 16}      # bracket under the lower lip of the sheet for the drain's shutoff valve 3553; sides turned up by lip
+tray: {x: [3300, 4130], y: [257, 650], z: [146, 171], t: 1, rail_x: [3450, 3850], rail: [20, 12, 1.5], rail_y: [255.1, 712], hook: [200, 3], screw_y: 703}      # leak tray under the machine, over the can (top at z 130). At its back stands the wheel cover, up to y 252, z 172 (drawn house, models/house.py); a strip on the cover leads drops over its edge. Rails: U open upward, width, height, wall; hook lies on the cover under a glued keeper; in front an M6 screw hangs each rail from the sheet's lower lip. No holes in the tray
 wall_plate: {size: [250, 370, 5], bush: {d: 13, long: 14, collar: [20, 2]}}      # size: shell's (reports/gate-2/shell-version-1.md); its middle moved to the shoe's. Bush chosen
 screw: {M8: {head: [14, 4.6], nut: [15, 6.5]}, M6: {head: [10.5, 3.5], nut: [11.5, 5]}, wall: 20, floor: 20}      # button heads and nuts as round blocks; length under the head of the screws into wall and floor
 hand_total: 19.0
@@ -39,6 +43,7 @@ hand:                # the study's list of reports/gate-3/garden-dosing-base.md;
   - [Diagonal between the legs; now a sheet, 1.00, [GRW-DOS-2132]]
   - [Platform under the wheels; left out, 4.99, []]
   - ["Screws, nuts and sleeves", 0, [GRW-DOS-214]]
+  - [Leak tray with its two rails, 1.20, [GRW-DOS-215]]
+  - [Bracket of the drain valve and sleeve on the return pipe, 0, [GRW-DOS-216]]
 undrawn:
-  - [Leak tray, 1.20, ASSUMED, [GRW-DOS-2114]]
   - [Strips and shims on the tongues, 0.05, ASSUMED, [GRW-DOS-2103]]

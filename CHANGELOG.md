@@ -2,9 +2,9 @@
 
 ## Unreleased, Concept stage
 
+- Holder of the dosing machine (DEC-089, `reports/gate-3/dosing-hold.md`, `cad/route/models/dosing_hold.py`, `sim/dosing-hold/frame.py`, `tube_pair.py`): in draft 12 the parked machine hung in the air because its platform was never drawn. New holder that stays on, complete to every screw in floor and wall, with leak tray and the drain valve's bracket, 17.9 kg of 20; new check that finds parts hanging in the air.
 - Room heat alarm by wire (DEC-090, `reports/gate-3/wiring-heat-alarm.md`): "leave now" at 30 °C always and at 28 °C with cooling lost, from both alarm batteries, without the program. 1.5 kg.
 - Food counted on the renewed household list (`garden/new_household_food.py`, `reports/gate-1/food-choices.md`): 343 g a day with the full garden and 202 with part of it if the post carries the whole house; 202 and 160 with 12 or 4 kWh a day set aside for the garden, practically nothing without a hookup.
-- Holder of the dosing machine (DEC-089, `reports/gate-3/dosing-hold.md`, `cad/route/models/dosing_hold.py`, `sim/dosing-hold/frame.py`, `tube_pair.py`): in draft 12 the parked machine hung in the air because its platform was never drawn. New holder that stays on, complete to every screw in floor and wall, 17.6 kg of 20; new check that finds parts hanging in the air.
 - Garden rack's two rear wall bolts go straight through the upright at x 3,117 (z 690 and 2,335) in place of a tab beside it; the lower one carries all weight on a block and a larger wall plate. Folding cans for the eye rinse water, with conditions.
 - Shared numbers, revision 31: ten branches joined, likely sum 5,650 kg of 5,670, middle 5,739, 69 over; hitch 1,167, 11 less; new block `energy_household`. Stops for the folded steps, shell's plates and two wall cuts are most of the 11.8 kg.
 - Failure table 148 rows, 81 can alone hurt or stop something: ice at the exchanger's outlet (FM-C39) and the heater drain's second way into the front tank (FM-W53) are new. New real test PT-75, windows beside that outlet after three nights at -20 °C; 75 tests in all.

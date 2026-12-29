@@ -26,6 +26,7 @@ def test_the_check_sees_a_machine_in_the_air(hold):
     got = lambda B: {B[i][0] for i in F.chain(B, "GRW-DOS-3001")}
     assert "GRW-DOS-2147" in got(A) and "GRW-DOS-2146" in got(A)
     cut = [q for q in A if q[0][:-1] not in ("GRW-DOS-210",)]; assert got(cut) == {"GRW-DOS-3001"}
+    got = {A[i][0] for i in F.chain(A, "GRW-DOS-3001")}; assert {"GRW-DOS-2151", "GRW-DOS-2161"} <= got
 
 
 def test_same_on_the_road_and_parked(hold):
@@ -65,3 +66,8 @@ def test_floor_under_the_feet_with_the_plate_pressing():
 
 def test_every_weld_has_room_between_the_screws(hold):
     q = next(q for q in hold.parts if q.number[13:17] == "2114"); assert H.D["knee"]["at"][0][0] + H.D["screw"]["M8"]["nut"][0] / 2 < H.D["leg"]["web"][0] - 3 and len(q.at) == 2
+
+
+def test_small_parts():
+    s = importlib.util.spec_from_file_location("small", ROOT / "sim/dosing-hold/small_parts.py"); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); r = m.results()
+    assert r["tray holds with the house 1 degree off along its length, l"] > m.ACID and all(v < m.YIELD for n, v in r.items() if n.endswith("N/mm2")); room = H.D["tray"]["z"][0] - 130; assert r["floor sags between the rails with one bottle, mm"] < room and r["a rail sags, tray full, mm"] < 2 and r["bracket's end moves on the road, mm"] < H.D["valve"]["z"] - H.D["tray"]["z"][1]
