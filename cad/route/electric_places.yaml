@@ -17,10 +17,10 @@ tank_mats:           # between tank and foam (30) of both dirty tanks: two mats,
   contact: {size: [24, 16, 12], x: 450}
 low_box:             # box, hatch and lid's rim: electronics/power/low_box.yaml (4fc5989e). Chosen here: how deep the pocket behind the hatch is, its devices as outlines, hinge and catches
   kg: 14             # the box with all in it, as the plan has it; the lid comes on top
-  pocket: 100
+  pocket: 130        # wiring, 2026-12-29: the shore inlet faces down, the cord hangs straight through a slot under it, the lid shuts with the cord in
   lid: {t: 3, gap: 2, rim_from: 34, hinge: 5, catch: [24, 6, 24], inset: 40}      # sits inside the opening, the rim's edge flush with the wall: the house may grow by 18 in width only. The side rims begin 34 below the hinge line, so that they clear the opening's upper edge as the lid swings up. Open it reaches 222 past the wall
-  lip: 12            # rubber lip along the lower edge, where the cable leaves
-  devices: {shore plug: [225, 295, 60, -330, -260], earth-fault switch: [325, 385, 45, -350, -250], display of the guard: [410, 465, 25, -330, -270]}      # x from, x to, how far out of the pocket's back, z from, z to
+  cord: {slot: [400, 424], up: 13, plug: [374, 450, 76, -362, -260], d: 18}      # slot through the lid's foot and the box's front below the hatch; plug: x from, x to, deep, z; d chosen
+  devices: {shore inlet: [355, 469, 83, -260, -165], earth-fault switch: [225, 285, 45, -350, -250], display of the guard: [290, 345, 25, -330, -270]}      # x from, x to, how far out of the pocket's back, z from, z to
 fan_buttons:         # doorway fan's ON and OFF beside the main switch, on the bath wall
   box: [1210.1, 1232, 800, 890, 1355, 1425]
   button: {d: 22, out: 9, y: [823, 867]}
