@@ -70,4 +70,4 @@ def test_every_weld_has_room_between_the_screws(hold):
 
 def test_small_parts():
     s = importlib.util.spec_from_file_location("small", ROOT / "sim/dosing-hold/small_parts.py"); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); r = m.results()
-    assert r["tray holds with the house 1 degree off along its length, l"] > m.ACID and all(v < m.YIELD for n, v in r.items() if n.endswith("N/mm2")); room = H.D["tray"]["z"][0] - 130; assert r["floor sags between the rails with one bottle, mm"] < room and r["a rail sags, tray full, mm"] < 2 and r["bracket's end moves on the road, mm"] < H.D["valve"]["z"] - H.D["tray"]["z"][1]
+    assert r["tray holds with the house 1 degree off along its length, l"] > m.ACID and all(v < m.YIELD for n, v in r.items() if n.endswith("N/mm2")); room = H.D["tray"]["z"][0] - 130; assert r["floor sags between the rails with one bottle, mm"] < room and r["a rail sags, tray full, mm"] < 2 and r["bracket's end moves on the road, mm"] < H.D["valve"]["z"] - H.D["tray"]["z"][1]; assert r["trough, 1 degree off both ways, l"] > 1.3 * r["the same in 15 s, l"]
