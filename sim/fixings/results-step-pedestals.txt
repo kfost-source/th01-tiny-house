@@ -1,0 +1,13 @@
+# front, bolted to the frame's bracket at y 1,733 and on a strut at y 2,090: 3.1 up, 7.8 down; rear, beam's inner end at x 4,180, strut at x 4,640: 2.6 up, 7.5 down, kN with 1.5
+front 160 x 240 x 6, mesh 32: plate 0.15 at 1179, 2091, 133; foam 5.47 at 1148, 2116, 133; top 0.49 at 1307, 1941, 138; bot 0.25 at 1275, 1857, 1
+front 160 x 400 x 8, mesh 32: plate 0.12 at 1179, 1948, 132; foam 4.97 at 1148, 2116, 132; top 0.50 at 1307, 1948, 138; bot 0.23 at 1275, 1862, 1
+front 160 x 240 x 5, tied, mesh 32: plate 0.04 at 1179, 1911, 134; foam 0.12 at 1179, 1881, 127; top 0.11 at 1307, 1857, 138; bot 0.00 at 1243, 1857, 1
+front 120 x 200 x 5, tied, mesh 32: plate 0.04 at 1198, 1949, 134; foam 0.13 at 1198, 1920, 127; top 0.13 at 1288, 1892, 138; bot 0.01 at 1228, 1862, 1
+rear 160 x 300 x 6, mesh 32: plate 0.20 at 1463, 4640, 133; foam 7.48 at 799, 4653, 133; top 0.58 at 957, 4481, 138; bot 0.11 at 893, 4597, 1
+rear 160 x 500 x 8, mesh 32: plate 0.14 at 1463, 4640, 132; foam 6.39 at 799, 4653, 132; top 0.52 at 957, 4473, 138; bot 0.10 at 893, 4597, 1
+rear 160 x 240 x 5, tied, mesh 32: plate 0.04 at 829, 4453, 134; foam 0.15 at 829, 4424, 127; top 0.12 at 957, 4394, 138; bot 0.01 at 925, 4598, 1
+beam at the rear, inner plate 100 x 160, mesh 30: plate 0.06 at 932, 4429, 133; foam 0.56 at 958, 4113, 126; top 0.20 at 932, 4318, 138; bot 0.03 at 932, 3914, 1
+beam at the rear, inner plate 140 x 160, mesh 30: plate 0.06 at 932, 4429, 133; foam 0.47 at 979, 4113, 126; top 0.20 at 932, 4318, 138; bot 0.03 at 932, 3914, 1
+push alone on a bar 50 x 410, front, mesh 30: plate 0.10 at 1258, 1921, 134; foam 0.13 at 1228, 1712, 127; top 0.11 at 1228, 1686, 138; bot 0.00 at 864, 2136, 1
+front 160 x 240 x 5, tied, mesh 30: plate 0.04 at 1176, 1911, 134; foam 0.12 at 1176, 1881, 127; top 0.11 at 1310, 1857, 138; bot 0.00 at 1230, 1857, 1
+front 160 x 240 x 6, mesh 24: plate 0.22 at 1174, 2094, 133; foam 5.77 at 1153, 2116, 133; top 0.52 at 1312, 1950, 138; bot 0.25 at 1266, 1857, 1

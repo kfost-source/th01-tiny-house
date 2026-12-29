@@ -13,7 +13,7 @@
 - **Glass door's stay:** its eye holds with two through-bolts and a plate 240 x 160 x 6 in the wall (0.92 of our limit, eye at y 420). **A third strap over crates and steps** keeps both down when one is lost; without it the floor would be over our limit where they land (page, section 4e).
 - **Water treatment's five wall plates: yes,** rear bolts at x 4,600 (section 4). **Outdoor units 60 toward the sun side: yes,** uprights at y 1,655 and 2,109 (section 4f).
 - **House without ground panels in wind:** on its own legs wet 10 stands, **dry falls from 13.5 to 13 in deep cold;** six straps at 15 stand (section 4g).
-- **New folding steps:** the front one's floor pivots are on hold, interior moves that step to the frame; the rear one's catches hold (section 4h). SAF-08 and both load tests stay unmet.
+- **New folding steps:** the front one's floor pivots are on hold, replaced by steps that turn over into the house: the floor alone fails under their pivots, hidden beams that stand on the frame hold, about 5.2 kg (section 4i, first answer, no reader yet). SAF-08 and both load tests stay unmet.
 - **Weight: 6.1 kg in,** line by line in [the page](gate-3/shell-open-points.md); the garden floor's 26.9 kg are booked already.
 - **Next:** CAD, fixing list, shared numbers. Pull test PT-56 with the foam block. SAF-08 stays unmet. Still to be copied to Kurt's computer.
 
