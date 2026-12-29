@@ -16,7 +16,7 @@ First the meter inside, then power off, as at the top of [Hitching](7-hitching.m
 
 ## Rear flight, first
 
-1. Crates, chairs, tub, cans down to the ground. Front stop bar bolted in the aisle. Everybody out, glass door shut, red-tagged bar across the doorway. <!-- SAF-40, interior -->
+1. Crates, chairs, tub, cans down. Front stop bar bolted in the aisle. Everybody out, glass door shut, red-tagged bar across the doorway. <!-- SAF-40, interior -->
 2. Landing rail, handrail and its two posts off. <!-- SAF-40 -->
 3. Stand over the lower end, uprights beside the second tread. Hook 1 under its pivots, pinned. <!-- interior -->
 4. Brakes open, for the stand follows. Wind until the wheels are free: ground boards out, foot panels off. Wind until the flight is folded; hook 2 in, pinned. <!-- interior -->
@@ -25,9 +25,9 @@ First the meter inside, then power off, as at the top of [Hitching](7-hitching.m
 7. Brakes off, roll straight out 20 in (500 mm), brakes on. Turn it level, pin. Four blocks and both belts on, outer blocks swung up. Rear: bar off, glass door open to its second stop, pinned. <!-- interior -->
 8. Wind up until the blocks clear the sill by ⅜ in (10 mm). Roll in to ¾ in (20 mm) from the guard bar, **brakes on.** Down until the inner blocks stand on the floor, then lower the hooks: it lies on rollers. <!-- interior -->
 9. Push in to the painted mark. **Both outer blocks down? One is up: pull back out.** Push on, about 28 lb (13 kg); over 33 lb (15 kg): stop. <!-- interior -->
-10. One goes in by the front door and stays **in front of the flight, only there.** Slide it to the door side between the marks, then forward to the stop bar. Rear stop bar, two straps crossed, **by hand, at most 130 lb (60 kg) of pull, ratchets forbidden. Nothing rides on these steps.** <!-- interior, SAF-08 -->
+10. One goes in by the front door and stays **in front of the flight, only there.** Slide it to the door side between the marks, then forward to the stop bar. Rear stop bar, two straps crossed, one straight, **by hand, at most 130 lb (60 kg) of pull, ratchets forbidden. Nothing rides on these steps.** <!-- interior, SAF-08 -->
 11. Stand away. Plate holders off, to the truck; beam off: **the guard bar is bare.** <!-- SAF-40 -->
-12. Behind the steps, from the ground: two belts laid first, stop bars, crates on their mat; on them beam, rear handrail, a stool, tub, cans. Belts round all, four loops, two straps crossed; ¾ in (20 mm) free to the rear wall. **Crates at home: the rear handrail has no place yet.*** <!-- interior, SAF-08 -->
+12. Behind the steps, from the ground: two belts laid first, stop bars, crates on their mat; on them beam, rear handrail, a stool, tub, cans. Belts round all, four loops, two straps crossed, one straight; ¾ in (20 mm) free to the rear wall. **Crates at home: the rear handrail has no place yet.*** <!-- interior, SAF-08 -->
 13. Glass door shut from the ground (assumed to latch). **The one inside looks: every latch home? In doubt: stay parked.*** <!-- SAF-40, SAF-05 -->
 
 ## Front flight, last
