@@ -3,7 +3,7 @@
 # "shell": reports/gate-2/shell-rear-units.md section 6. Places of the floor plates and their bolts: garden/floor_points.py. "chosen": ASSUMED, chosen here for the drawing.
 floor:               # shell, item 8
   top: -3            # underside of the floor's top skin
-  thick: {"1": 6, "2": 6, "3": 4}
+  thick: {"1": 6, "2": 6, "3": 6}
   strip: {box: [1430, 3400, 252, 420, -138, -3], kg_m3: 80}      # full depth of the foam
   bush: {d: 13, long: 16, collar: [22, 2], thread: 8}      # bush M8 with a collar under the plate; sizes chosen
 wall:                # shell, item 2: behind the outer skin of the rear wall, foam stays whole behind them
@@ -21,7 +21,9 @@ inner:               # reports/gate-3/shell-open-points.md section 4: behind the
     garden tank tie and first straps: {wall: sun, box: [4397, 4477, 1000, 1370], t: 3, bolts: [[4427, 1225], [4427, 1275], [4445, 1020], [4445, 1160], [4445, 1350]]}
     garden tank second straps: {wall: sun, box: [4590, 4630, 1000, 1370], t: 3, bolts: [[4610, 1020], [4610, 1160], [4610, 1350]]}
     rinse bag's bar: {wall: sun, box: [2860, 3040, 2305, 2395], t: 4, bolts: [[2900, 2345], [3000, 2345]]}
-    rail B and rack: {wall: sun, box: [3105, 3235, 2305, 2425], t: 5, bolts: [[3129, 2394], [3209, 2394], [3145, 2335]]}
+    rail B and rack, upper bolt: {wall: sun, box: [3085, 3235, 2305, 2425], t: 5, bolts: [[3129, 2394], [3209, 2394], [3117.3, 2335]]}      # section 4c
+    rack, lower bolt, and vine gutter: {wall: sun, box: [3000, 3235, 590, 790], t: 5, bolts: [[3117.3, 690], [3050, 705]]}
+    tray rail, last bolt: {wall: sun, box: [2990, 3110, 485, 585], t: 4, bolts: [[3050, 530.4]]}      # thickness chosen; height is the middle of the rail
 blocks:              # same page, sections 3 and 4: stronger foam in full depth, glued on all sides
   kg_m3: 80
   corner behind the outdoor units: {foam: "Rear wall, foam", box: [4000, 5000, 1960, 2146, 360, 940]}
@@ -37,6 +39,11 @@ leads:               # shell section 3 and item 9; reports/gate-3/wiring-plans.m
   gland: {z: 2370, at_y: 2180, rise_deg: 10, tube: [40, 37], to_y: 2126}      # tube chosen
   lead: {d: 8.6, n: 4, pitch: 9, from_y: 2105}      # 1 x 10 mm2, 8.3 to 8.9 thick, SOURCED on wiring's page
   cover: {t: 1, z: [2333, 2512]}      # flush cover, open slot at the box's foot; chosen
+bead:                # 5 high along the sun-side wheel cover's edges, open only toward the dosing machine's tray (reports/gate-3/dosing-hold.md); width chosen, glued. Drawn: the rear edge. The front edge from x 3,205 is the mount's own bead; before it stand side wall 1 and the drinking tank, 3 over the cover
+  x: 4093
+  y: [0, 239.9]
+  z: 172
+  size: [5, 5]
 not_drawn:
   - ["Strengthened corners of the bay hatch", "as before"]
   - ["Load rings of the dosing machine", "their own thread"]

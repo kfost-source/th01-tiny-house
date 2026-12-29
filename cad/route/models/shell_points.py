@@ -107,8 +107,12 @@ def leads(g, p):
     return k.parts
 
 
+def bead(g):
+    q = D["bead"]; x, (y0, y1), z, (w, h) = q["x"], q["y"], q["z"] + .05, q["size"]; g.add("WHL-4001", "Bead glued along the rear edge of the wheel cover, sun side, so that water runs to the dosing machine's tray", cube([x - w, x, y0, y1, z, z + h]), [A0], "FIN-QO-SEAL", "rubber")
+
+
 def parts(p):
-    g = Group("SHL"); floor(g); wall(g); inner(g); more = leads(g, p); return g.parts + more
+    g = Group("SHL"); floor(g); wall(g); inner(g); bead(g); more = leads(g, p); return g.parts + more
 
 
 def work(p, keep, more=()):

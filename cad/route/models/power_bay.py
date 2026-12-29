@@ -28,7 +28,13 @@ def bay(g, total):
     for i, (b, r) in enumerate(zip(leaves, relays)):
         name = ("Leaf 1 with small relays, tips forward on its lower edge", "Leaf 2 with small relays, tips forward on its lower edge", "Fixed sheet with the relays looked after least")[i]; t = L["t"]; g.add(f"INV-433{i + 1}", name, cube([b[0], b[1], b[3] - t, b[3], b[4], b[5]]) + cube([b[0], b[1], b[2], b[3], b[4], b[4] + t]), A0, "FIN-ALU-MILL", "aluminium")
         g.add(f"INV-434{i + 1}", "Row of small relays and timers on their rail, outline", box(r[0][1] - r[0][0], r[0][3] - r[0][2], r[0][5] - r[0][4]), [(a[0], a[2], a[4]) for a in r], "FIN-QO-DARK", kg=share(r[0]), label="ASSUMED", level="L1")
-        h = D["hinge"]; hy, hz = F["hinge"]; g.add(f"INV-435{i + 1}", "Hinge at the lower edge of a relay sheet, outline" if i < 2 else "Foot of the fixed relay sheet, outline", rod(h["d"] / 2, h["long"], axis="x"), [(x, hy + h["d"] / 2, hz - h["d"] / 2 - .05) for x in (b[0] + 30, b[1] - 30 - h["long"])], "FIN-QO-ZINC", kg=.03, label="ASSUMED", level="L1")
+        h = D["hinge"]; hy, hz = F["hinge"]; (carriers(g, v, hz, hy) if i == 0 else None); g.add(f"INV-435{i + 1}", "Hinge at the lower edge of a relay sheet, outline" if i < 2 else "Foot of the fixed relay sheet, outline", rod(h["d"] / 2, h["long"], axis="x"), [(x, hy + h["d"] / 2, hz - h["d"] / 2 - .05) for x in (b[0] + 30, b[1] - 30 - h["long"])], "FIN-QO-ZINC", kg=.03, label="ASSUMED", level="L1")
+
+
+def carriers(g, v, hz, hy):
+    """Bar under the hinges of the relay sheets and brackets of the plate, both from end to end of the bay's housing."""
+    q = D["carriers"]; a, b = q["housing"]; w, h, t = q["bar"]; e = .05; top = hz - D["hinge"]["d"] - .1; bar = cube([a + e, b - e, hy, hy + w, top - h, top]) - cube([a - 1, b + 1, hy + t, hy + w - t, top - h + t, top - t]); g.add("INV-4354", "Bar that carries the relay sheets on their hinges", one(bar), A0, "FIN-ALU-MILL", "aluminium")
+    for i, (x0, x1) in enumerate(((a + e, v[0] - e), (v[1] + e, b - e))): g.add(f"INV-435{5 + i}", f"Bracket between the plate and the {('entrance', 'rear')[i]} end of the bay's housing", cube([0, x1 - x0, 0, v[3] - v[2], 0, q["high"]]), [(x0, v[2], z) for z in q["z"]], "FIN-ALU-MILL", "aluminium")
 
 
 def rear(g):

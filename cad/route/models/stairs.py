@@ -15,7 +15,7 @@ def model(p):
     turn = lambda x, z: Location((x, Y, z)) * Location((0, 0, 0), (0, 0, 90)); h = up - t["t"] - 4; f = front(W, h, T, 1.5, (26, 9)); at = [turn(x1 - nose - go * i, z0 + up * i + 2) for i in range(n)]
     add(4003, "Front of a step, oiled oak, with grip", f, at, "FIN-QO-OAKTYPED", kg=W * h * 1e-6 * (r["kg_m2"] + .58), label="CALCULATED"); f = front(W, h - 1, T, 1.5); add(4004, "Top front, at the edge of the deck", f, [turn(x0 + T + 2.2, z0 + up * n + 2)], "FIN-QO-OAKTYPED", kg=W * h * 1e-6 * (r["kg_m2"] + .58), label="CALCULATED")
     q = B["stair rail, room for it"]; k = D["rail"]; R = k["d"] / 2; y = q[2] + k["from_wall"] - 2; a, b = (q[1] - 90, k["low"]), (q[0] + 90, k["low"] + (q[1] - q[0] - 180) * up / go); rail = pipe([(0, 0, 0), (b[0] - a[0], 0, b[1] - a[1])], k["d"]); s = [rail]
-    for i in range(k["brackets"]): u = .1 + .8 * i / (k["brackets"] - 1); s.append(rod(6, y - q[2], ((b[0] - a[0]) * u, -(y - q[2]), (b[1] - a[1]) * u), "y") + rod(18, 4, ((b[0] - a[0]) * u, -(y - q[2]), (b[1] - a[1]) * u), "y"))
+    for i in range(k["brackets"]): u = .1 + .8 * i / (k["brackets"] - 1); s.append(rod(6, y - q[2] + 1.9, ((b[0] - a[0]) * u, -(y - q[2]) - 1.9, (b[1] - a[1]) * u), "y") + rod(18, 4, ((b[0] - a[0]) * u, -(y - q[2]) - 1.9, (b[1] - a[1]) * u), "y"))
     for z in s[1:]: rail += z
     add(4011, "Handrail on the stair wall", rail, [(a[0], y, a[1])], "FIN-QO-DARK", kg=1.6, label="ASSUMED", points={"lower end": (0, 0, 0)})
     add(4021, "Warm lamp strip under a tread's edge", soft(box(lw, W - 60, lh), 1.5, lambda e: at_z(0)(e) and e.length > 50), [(x1 - nose - go * i + .2, Y + 30, z0 + up * (i + 1) - t["t"] - lh) for i in range(1, n)], "FIN-QO-LAMPWARM", "polycarbonate")

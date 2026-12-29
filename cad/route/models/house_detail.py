@@ -8,9 +8,9 @@ import os
 import yaml
 from spec import HERE, Model
 from build123d import Location
-from models import aisle, bath, bed, ceiling_water, door_steps, dosing_hold, dosing_machine, electric_places, fastenings, feed_tank, fixtures, floor_battery, garden, garden_fittings, garden_pipes, hardware, house, kitchen, ladder_parts, living, openings, outdoor_units, outside, power_bay, shell_points, stairs, trailer, undercarriage, waterways
+from models import air_ducts, aisle, bath, bed, ceiling_water, door_steps, dosing_hold, dosing_machine, electric_places, fastenings, feed_tank, fixtures, floor_battery, garden, garden_fittings, garden_pipes, hardware, house, kitchen, ladder_parts, living, openings, outdoor_units, outside, power_bay, shell_points, stairs, trailer, undercarriage, waterways
 TAKES = ("root trays, vines above", "stacked shelves", "low shelves", "garden glass front", "dosing machine", "machine mount bars", "rear guard bar", "garden tanks", "garden tanks 2", "can for rejected batches")
-LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside, outdoor_units, door_steps, ceiling_water, hardware, undercarriage, waterways, feed_tank, aisle, fastenings)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
+LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside, outdoor_units, door_steps, ceiling_water, hardware, undercarriage, waterways, feed_tank, aisle, fastenings, air_ducts)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
 LESS = ("TH01-GRW-LED-3301-A", "TH01-GRW-SUN-3411-A", "TH01-GRW-SUN-3412-A")      # the rack's outline of the lamps, which garden_fittings draws, and its two plain pipes, which garden_pipes draws
 LESS += ("TH01-WAT-FRS-3661-A",)      # the small dish in the water bay: one tray under all parts takes its place
 LESS += outside.LESS      # outlines of the wheels and of the garden window's frame
@@ -74,6 +74,8 @@ def model(p):
         vent = [q.shape.moved(a) for q in more if q.number.endswith(("WST-4306-A", "WST-4310-A")) for a in q.at]
         for q in keep:                               # the shelf over the bath lets the front tank's vent pass
             if q.description == "shelf over the bath": q.shape = max(house.minus(q.shape, [*vent, waterways.shelf_way()]).solids(), key=lambda s: s.volume)
+        for q in keep:                               # and is a board that carries the ducts
+            if q.description == "shelf over the bath": q.shape = air_ducts.shelf(q.shape)
         strip = [q.shape for q in more if q.number.endswith("WLL-4307-A")]
         for q in keep:                               # two plain blocks give 2 mm to the glass-fibre strip beside the air intake
             if q.description in ("bed door", "flat duct over the stairs"): q.shape = max(house.minus(q.shape, strip).solids(), key=lambda s: s.volume)
