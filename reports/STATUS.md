@@ -12,6 +12,15 @@
 - **Next free numbers:** DEC-099 (081 controls; 085 and 087 are free again), HZ-78, SAF-52, SYS-020, P-82, FM-P39, FM-C40, FM-W54, FM-K28, PT-77.
 - **Next:** mock-ups of both steps, a timed trial of a departure, the control program's eighth round. Still to be copied to Kurt's computer.
 
+## Faster battery start and the last contacts, on paper (2026-12-29)
+
+- **Both battery halves fill together in about 3 minutes** ([the page](gate-4/wiring-start-and-contacts.md)). A filling that is late by 4½ minutes ends and locks the half: professional. **Starting a half stays forbidden until the battery box's own proof is there and tried.**
+- **The start lock was searched again in every order of switching:** no way past it, with all parts well and with every single fault (SIMULATED).
+- **Drawn:** four step latches, "step down and locked" for both steps, the alarm boxes' word on heat, a tilt alarm. 1.9 kg (ASSUMED).
+- **Written rule:** after a filling that somebody stopped halfway, wait 45 minutes; otherwise a fault can hide.
+- **Next:** wires for the garden's water on its way outdoors; four leg contacts in the START line for the parked house; bench trial of the converter; types of tilt alarm and step switch.
+- Still to be copied to Kurt's computer.
+
 ## Wires the control program asked for (2026-12-29)
 
 - **A leak that only the program or the panel sees now shuts the main water valve by wire** ([the page](gate-3/wiring-program-wires.md)). A stopped program leaves the taps dry; a wind-up clock gives water for 15 minutes and stays behind leak tapes, road lock and water lamp. On paper; an electrician still has to judge it.

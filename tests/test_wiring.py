@@ -150,7 +150,7 @@ def test_green_lamps_in_both_sleep_positions(post):
 
 def start_like_a_person(h, button="START", **box):
     """The maker's box closes only at BOX, minutes after the button was let go."""
-    h.set(RUNS=False, AD=False, AC=False, DROP=False, VEQ=False, TW=True, TF=True, TB=True); h.set(**{button: True}).set(**{button: False}).set(TW=False); return h
+    h.set(RUNS=False, AD=False, AC=False, DROP=False, VEQ=False, TW=True, TF=True, TQ=True, TB=True); h.set(**{button: True}).set(**{button: False}).set(TW=False); return h
 
 
 @pytest.mark.parametrize("comes, lives", [(dict(RUNS=True, AD=True, AC=True, DROP=True), True), (dict(RUNS=True, AC=True, DROP=True), True), (dict(AD=True, AC=True, DROP=True), False), ({}, False)])
@@ -825,10 +825,10 @@ def test_what_the_night_sum_leaves_out_has_its_contact():
 
 
 def test_relays_that_can_hang_on_half_a_at_night():
-    """The bedtime sum counts 62 W, cold relays KOC1 and KOC2 included; 62.6 since KSPK1 and KSPK2 carry the garden's feed too and KFE holds, 9 Wh a night of the 77 to spare; the room heat boxes take 0.6 W more, 9 Wh again: everything held in, less what only half B can feed."""
+    """The bedtime sum counts 62 W, cold relays KOC1 and KOC2 included; 62.6 since KSPK1 and KSPK2 carry the garden's feed too and KFE holds, 9 Wh a night of the 77 to spare; the room heat boxes take 0.6 W more, 9 Wh again; the contacts of KR1 and KS that find a stuck cut-off 0.72 W, 11 Wh, 29 of the 77 in all: everything held in, less what only half B can feed."""
     h = W.modes()["night on battery, both units"].set(OUT10=True, RCC=False); P = W.C["parts"]; only_b = {"L48B", "STOPB1", "STOPB2", "BUSB", "V24B", "INVB", "DFW", "DMW"}
     names = [r for r in W.COILS if r in h.on and not {f for i in W.MADE[r] for f in W.LINES[i]["from"]} <= only_b]
-    assert 59 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 62.62
+    assert 59 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 63.35
 
 
 def test_roof_edge_by_hand():
@@ -874,3 +874,31 @@ def test_the_program_sees_the_water_lock_and_the_rinse():
     r = h.copy().set(RINT=True, RB1=True); assert "IN_RINSING" in r.run and "IN_RINSE_HALF" not in r.run; r = r.set(RB1=False, T40=True, DVO=True, RINA=True); assert {"IN_RINSE_HALF", "IN_PROBES_COOL", "IN_BYPASS_SHUT"} <= r.run
     assert {"IN_DRAINED_WTR", "IN_DRAINED_CLM"} <= h.copy().set(KNOPEN=True).run and not {"IN_FEED_RUNS", "GARDENFEED"} & h.copy().set(HV6=False).run and not {"IN_FEED_RUNS", "GARDENFEED"} & h.copy().set(DELIV=False).run and "IN_MAIN_OPEN_1" in h.run and "IN_MAIN_OPEN_1" not in h.copy().set(XVO=False).run
     signals = [l for l in W.LINES if 931 <= int(l["key"][:3]) <= 947]; assert len(signals) == 17 and all(t.startswith("=IN_") for l in signals for t in l["to"]) and {f for l in signals for f in l["from"]} <= {"SIG", "SIR", "SIU"}      # none of them feeds anything
+
+
+# faster filling and the last contacts, reports/gate-4/wiring-start-and-contacts.md
+def test_full_within_four_minutes_or_the_filling_ends():
+    fresh = lambda: start_like_a_person(owner_off_and_on(W.House().start())); live = {"BUSA", "BUSB"}
+    h = fresh(); assert {"FILLA", "FILLB"} <= h.run      # both halves together
+    h.set(TQ=False); assert not live & h.nodes and not {"FILLA", "FILLB"} & h.run and not {"KSA", "KSCA", "KSB", "KSCB"} & h.on and {"LOCKEDA", "LOCKEDB"} <= h.run      # a fault holds the voltage down: dark, and the permit is gone
+    start_like_a_person(h); assert not {"FILLA", "FILLB"} & h.run; assert starts(h.unlock())      # a second press finds nothing, the key does
+    h = fresh().set(VEQ=True).set(TQ=False); assert {"FULLA", "FULLB"} <= h.run      # FULL in time: the clock counts no more
+    assert starts(h)
+
+
+def test_one_stuck_clock_of_four_minutes_ends_the_filling_too():
+    for c in ("TQ.A1", "TQ.A2"): h = start_like_a_person(owner_off_and_on(W.House().start())); h.fault(frozen=[c]).set(TQ=False); assert "FILLA" not in h.run, c
+
+
+def test_a_cut_off_that_sticks_is_found_at_the_next_start():
+    for r in ("KR1A", "K1A"): h = owner_off_and_on(W.House().start().fault(stuck=[r])); assert "FILLA" not in start_like_a_person(h).run, r
+
+
+def test_filling_stops_at_the_batterys_own_voltage():
+    h = start_like_a_person(owner_off_and_on(W.House().start())); assert "FILLA" in h.run and "FILLA" not in h.set(VHI=False).run
+
+
+def test_step_contacts():
+    h = W.running(); assert {"READY_STEPS", "IN_FRONT_STEP_DOWN", "IN_REAR_STEP_DOWN", "IN_TILT_OK_1", "IN_BOX_COOL_1"} <= h.run
+    for i in range(1, 5): assert "READY_STEPS" not in h.copy().set(**{f"STL__{i}": False}).run and f"IN_STEP_LATCH{i}_1" not in h.copy().set(**{f"STL__P{i}": False}).run
+    assert "IN_REAR_STEP_DOWN" in h.copy().set(SDN__1=False).run and "IN_FRONT_STEP_DOWN" not in h.copy().set(SDN__1=False).run

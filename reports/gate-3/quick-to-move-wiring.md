@@ -183,7 +183,7 @@ Each half has 26 cells, 25 F. Today's converter gives 5 A: 4.3 minutes for a hal
 - **Everybody clear while it fills:** 41 kJ in each row, as today. After OFF the row still takes about 35 minutes to empty; a new start in that time is shorter.
 - **The start ban of DEC-063 stays** until the battery box's own proof (RUNS) is there and the two gaps of SAF-45 in [wiring-plans.md](wiring-plans.md) are closed or accepted.
 
-**For sheet E1, with the next change to the lock lines:** line 108 (15 A, 8 A), one timer more for each half, the texts "5 A" and "about 5 min". They change the lock's fingerprint, so its long walk (45 minutes) runs once for both.
+**Since 2026-12-29 this is drawn, with 4½ minutes, a lock behind it and more: [the start and the last contacts](../gate-4/wiring-start-and-contacts.md). That page wins.** Before: **for sheet E1, with the next change to the lock lines:** line 108 (15 A, 8 A), one timer more for each half, the texts "5 A" and "about 5 min". They change the lock's fingerprint, so its long walk (45 minutes) runs once for both.
 
 ## 4. Contacts for the folded steps
 

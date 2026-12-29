@@ -41,7 +41,7 @@ def test_ice_energy(): assert .2 * 9.81 * (Q["ice_z"] - Q["hatch"]["z"][1]) / 10
 
 def test_saving_of_the_small_relays():
     T = W.tally(); m = "off the grid, room unit only"; w = {k: K.ways(v["pull"], v["hold"]) for k, v in K.RELAYS.items()}; save = lambda x: sum(T[k]["w"][m] * (1 - w[k][x] / K.RELAYS[k]["pull"]) for k in w)
-    assert save("circuit") == pytest.approx(21.5, abs=.6) and save("linear") == pytest.approx(15.7, abs=.6) and save("resistor") == pytest.approx(5.6, abs=.5) and all(v["dark_ms"] > 100 for v in w.values())
+    assert save("circuit") == pytest.approx(22.5, abs=.6) and save("linear") == pytest.approx(16.5, abs=.6) and save("resistor") == pytest.approx(5.6, abs=.5) and all(v["dark_ms"] > 100 for v in w.values())
 
 
 def test_highest_hour_on_a_30_A_post():

@@ -99,10 +99,10 @@ The house drawing found it: with its rim on the outer face, the lid of [DEC-091]
 | Room behind the shut lid, mm | x | z | deep |
 | --- | --- | --- | --- |
 | Pocket, from the wall's face to its back | 217 to 473 behind the seat | -428 to -170 | **130** (100 in draft 13), 28 of it the lid's |
-| Inlet, face down, on a carrier plate with a seal that shuts the pocket off from the box | 355 to 469 | -285 to -190 | 83, its back 5 off the pocket's back |
+| Inlet, face down, on a carrier plate with a seal that shuts the pocket off from the box | 355 to 469 | -283 to -188 | 83, its back 5 off the pocket's back |
 | Over it for terminals and wires | | -190 to -153 | |
-| Plug, straight | 374 to 450 | -387 to -285 | 76 |
-| Free under the plug: 40 to unplug it, then the cord | 374 to 450 | -428 to -387 | 76 |
+| Plug, straight | 374 to 450 | -385 to -283 | 76 |
+| Free under the plug: 38 to unplug it (40 until 2026-12-29), then the cord | 374 to 450 | -423 to -385 | 76 |
 | Earth-fault switch; display | 225 to 285; 290 to 345 | as drawn | as drawn |
 
 At least 10 stay free between plug and lid. Sizes of inlet (114 x 83 x 95) and plug (76 x 76 x 102): [SmartPlug 30 A by a shop's answer](https://www.etrailer.com/question-665272.html), SOURCED; the choice stays open, a bigger one needs this table again. **To read in the maker's drawing before anybody draws the carrier: how deep the inlet is behind its flange and how much its wires need.** Beside the plug 23 to 29 stay free: to try with a glove on. The box is 350 deep. The geometry is held by `tests/test_low_box.py`.

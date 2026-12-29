@@ -691,7 +691,7 @@
    },
    "Relays and contactors of sheets E1 to E9": {
     "now": 0,
-    "new": 29.655
+    "new": 29.9
    },
    "Four charge meters with shunts, earth-fault switch": {
     "now": 0,
@@ -732,10 +732,14 @@
    "Signal wires for the control program": {
     "now": 0,
     "new": 1.4
+   },
+   "Larger filling converters, step contacts, tilt alarm": {
+    "now": 0,
+    "new": 1.6
    }
   },
   "now": 116,
-  "new": 154.54303456
+  "new": 156.38803456000002
  },
  "saver": {
   "saver": {

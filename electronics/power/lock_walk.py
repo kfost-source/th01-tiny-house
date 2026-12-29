@@ -14,6 +14,7 @@ import yaml
 import wiring as W
 
 RULES = [
+    "The windows of 4 1/2 and 10 minutes end in both ways at the same moment. One that ends earlier leaves BOX dead, because it needs both stop relays (lines 127 and 128).",
     "One fault at a time. Two faults together are outside the walk.",
     "The maker's box obeys its interlock loop and its button.",
     "The proof RUNS opens in the moment the box opens, for whatever reason; two devices a half. Such a proof is still to be found and to be tried with every kind of trip. A closing shorter than about 10 ms, too short for any relay, stays unseen.",
@@ -27,6 +28,7 @@ RULES = [
 ]
 DANGERS = ("H45.A", "H53.A", "HOT75.A", "H45.B", "H53.B", "HOT75.B", "BG", "WET", "WHEEL", "H60.A", "H60.B")
 ROOTS = ("=BOXKEYA", "KBXA", "K1A", "=FILLA")
+PAIRED = {"TF A 1": "TF A", "TF A 2": "TF A", "TQ A 1": "TQ A", "TQ A 2": "TQ A"}      # windows of both ways that start and end together share one bit; one that says 'open' for ever is walked as its contact welded shut
 GHOST = ("~run", "~says", "~tried", "~owed", "~danger", "~frost")      # what the walk itself remembers
 LATE = {"KSUA": "0.5 s over, the box is told to open", "KSTA": "1.5 s over, our own cut-off opens", "KRXA1": "a third of a second over, way 1", "KRXA2": "a third of a second over, way 2", "KGD1": "10 s of battery gas over, way 1", "KGD2": "10 s of battery gas over, way 2"}      # off-delay timers hold on until their own move lets them go
 HANDS = ("MAIN", "RED", "PLUG", "START", "OUTS", "BOXB", "BOXO", "KEY")
@@ -62,10 +64,10 @@ class Walk:
         while new := [l for l in lines if l not in use and need & {t.lstrip(">") for t in l["to"]}]:      # only lines that can act on the half
             use += new; need |= {c.lstrip("/") for l in new for c in W.contacts(l["row"])} | {f for l in new for f in l["from"]}
         use.sort(key=lines.index); self.lines = use; made = {t.lstrip(">") for l in use for t in l["to"]}
-        plain = {c.lstrip("/") for l in use for c in W.contacts(l["row"])} - made; self.device = {c: poles(c).replace("battery probe", c[:3]) for c in plain}      # one probe, two contacts: 45 °C opens the first alone
+        plain = {c.lstrip("/") for l in use for c in W.contacts(l["row"])} - made; self.device = {c: PAIRED.get(d := poles(c).replace("battery probe", c[:3]), d) for c in plain}; always = [c for c in plain if kind == "frozen" and poles(c) == what in PAIRED]      # one probe, two contacts: 45 °C opens the first alone
         feed = {f for l in use for f in l["from"]} - made
         self.start, self.box = ("OUTS", "BOXO") if outside else ("START", "BOXB"); self.danger = sorted({d for c, d in self.device.items() if c.startswith(danger)})
-        moving = {"MAIN", "PLUG", self.start, self.box, "KEY A", "KEYW", "TW", "TB A 1", "TB A 2", "TF A 1", "TF A 2", "RUNS A 1", "RUNS A 2", "AD", "AC", "DROP", "VEQ", "W6H1", "W6H2", *self.danger} | ({"RED"} if red else set())
+        moving = {"MAIN", "PLUG", self.start, self.box, "KEY A", "KEYW", "TW", "TB A 1", "TB A 2", "TF A", "TQ A", "RUNS A 1", "RUNS A 2", "AD", "AC", "DROP", "VEQ", "W6H1", "W6H2", *self.danger} | ({"RED"} if red else set())
         fixed = {d: W.HEALTHY.get(c, True) and not (outside and d == "PARK") for c, d in self.device.items() if d not in moving}      # stands still in this walk
         self.speaks = "DROP" in self.device.values(); names = sorted({d for d in self.device.values() if d in moving} | made) + ["POWER 1", "POWER 2", *(g for g in GHOST if self.speaks or g != "~says")]; assert len(names) <= 64, len(names)
         self.names = names; self.B = {n: 1 << i for i, n in enumerate(names)}; self.moving = [d for d in names if d in moving]
@@ -74,7 +76,7 @@ class Walk:
         for l in use:
             t0 = [t.lstrip(">") for t in l["to"]]; [make.setdefault(t, []) for t in t0]
             if kind == "cut" and l["key"] == what: continue
-            for way in ways(l["row"], [c for k, c in weld if k == l["key"]]):
+            for way in ways(l["row"], [c for k, c in weld if k == l["key"]] + always):
                 for f in l["from"]:
                     yes = no = 0; dead = False
                     for c in [*way, *([f"POWER {f[-1]}"] if f in ("V12G1", "V12G2") else [] if f in feed else [f])]:
@@ -103,7 +105,7 @@ class Walk:
         for b, w in self.coils:
             if b & self.stuck: continue
             on = self.fed(s, w); s = np.where(on, s | U(b), s if b in late else s & ~U(b))
-        s = np.where(has(["KSA", "KSCA"]), s, s | U(self.bits("TF A 1", "TF A 2")))
+        s = np.where(has(["KSA", "KSCA"]), s, s | U(self.bits("TF A", "TQ A")))
         for i in "12": s = np.where(has([f"KBOA{i}"]), s, s | U(self.bits(f"TB A {i}")))
         s = np.where(has(["~run"]) & ~has(["KBXA"]), s & ~U(self.bits("~run", "~says", "AD", "AC", "RUNS A 1", "RUNS A 2")), s)      # interlock loop open: the box opens
         s = np.where(has(["=BOXKEYA"]) & ~has(["~says" if self.speaks else "~run"]), s | U(B["~tried"]), s)
@@ -134,7 +136,7 @@ class Walk:
         add("START pressed", ~has(self.start) & ~half, bits(self.start, "TW")); add("start window over", has(self.start) & has("TW"), 0, bits("TW")); add("BOX pressed", ~has(self.box), bits(self.box))
         if free(self.start): add("START released", has(self.start), bits("TW"), bits(self.start))
         if free(self.box): add("BOX released", has(self.box), 0, bits(self.box))
-        add("fill window over", has("KSA", "KSCA"), 0, bits("TF A 1", "TF A 2")); add("row filled", has("=FILLA") & ~has("VEQ"), bits("VEQ")); add("row drained", has("VEQ") & ~has("BUSA") & ~half, 0, bits("VEQ"))
+        add("fill window over", has("KSA", "KSCA"), 0, bits("TF A")); add("FULL is late", has("KSA", "KSCA"), 0, bits("TQ A")); add("row filled", has("=FILLA") & ~has("VEQ"), bits("VEQ")); add("row drained", has("VEQ") & ~has("BUSA") & ~half, 0, bits("VEQ"))
         # the key: a turn from rest with no danger there is the professional's yes to all that lies behind
         add("KEY turned", ~has("KEY A") & ~half & ~(run & self.strict), bits("KEY A", "KEYW"), when(~has("~danger"), bits("~owed", "~tried"))); add("key timer over", has("KEYW"), 0, bits("KEYW"))
         if free("KEY A"): add("KEY released", has("KEY A"), 0, bits("KEY A"))
