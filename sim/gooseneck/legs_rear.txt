@@ -1,0 +1,45 @@
+SIMULATED, sections and places ASSUMED. Jacks of frame version 1, rear at x 6730. Largest load on one front and one rear leg, kN, worst of both sides, of the shell helping or not, and of four people of 100 kg at the pin or at the rear end; 210 kg of water. Jacks are wound to touch at the height the house has on the road; on sloping ground they also lift the low side until the house is level
+
+ground falls 0.0% to one side
+  ground level, all legs firm: front 14.0, rear 0.0; tires carry at least 55%
+  one front leg sinks 20: front 20.4, rear 2.1; tires carry at least 55%
+  one front leg gone: front 27.3, rear 3.0; tires carry at least 56%
+  one tire flat: front 21.6, rear 7.2; tires carry at least 47%
+
+ground falls 0.0% to one side, 1.9 kPa of snow on the whole roof
+  ground level, all legs firm: front 25.1, rear 4.5; tires carry at least 44%
+  one front leg sinks 20: front 34.3, rear 10.9; tires carry at least 41%
+  one front leg gone: front 51.6, rear 14.4; tires carry at least 34%
+  one tire flat: front 29.5, rear 12.7; tires carry at least 33%
+
+ground falls 1.8% to one side
+  ground level, all legs firm: front 22.0, rear 2.7; tires carry at least 55%
+  one front leg sinks 20: front 27.4, rear 1.1; tires carry at least 55%
+  one front leg gone: front 27.4, rear 0.1; tires carry at least 55%
+  one tire flat: front 16.7, rear 4.8; tires carry at least 46%
+  front leg on the low side sinks 20: front 15.4, rear 2.5; tires carry at least 55%
+  front leg on the low side gone: front 27.8, rear 5.9; tires carry at least 51%
+
+ground falls 1.8% to one side, 1.9 kPa of snow on the whole roof
+  ground level, all legs firm: front 31.6, rear 9.5; tires carry at least 42%
+  one front leg sinks 20: front 42.2, rear 10.6; tires carry at least 42%
+  one front leg gone: front 50.9, rear 11.5; tires carry at least 38%
+  one tire flat: front 28.7, rear 9.3; tires carry at least 30%
+  front leg on the low side sinks 20: front 26.4, rear 11.2; tires carry at least 41%
+  front leg on the low side gone: front 52.3, rear 17.3; tires carry at least 31%
+
+ground falls 3.0% to one side
+  ground level, all legs firm: front 27.6, rear 4.7; tires carry at least 55%
+  one front leg sinks 20: front 27.6, rear 3.1; tires carry at least 55%
+  one front leg gone: front 27.6, rear 2.2; tires carry at least 55%
+  one tire flat: front 18.7, rear 8.5; tires carry at least 42%
+  front leg on the low side sinks 20: front 21.1, rear 4.5; tires carry at least 55%
+  front leg on the low side gone: front 28.3, rear 8.0; tires carry at least 47%
+
+ground falls 3.0% to one side, 1.9 kPa of snow on the whole roof
+  ground level, all legs firm: front 37.3, rear 11.6; tires carry at least 39%
+  one front leg sinks 20: front 47.8, rear 10.0; tires carry at least 41%
+  one front leg gone: front 50.4, rear 9.4; tires carry at least 41%
+  one tire flat: front 28.2, rear 13.5; tires carry at least 28%
+  front leg on the low side sinks 20: front 29.9, rear 11.4; tires carry at least 39%
+  front leg on the low side gone: front 52.9, rear 19.4; tires carry at least 28%

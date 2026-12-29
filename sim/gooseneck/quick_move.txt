@@ -1,26 +1,25 @@
 HAND SUMS by quick_move.py, CALCULATED from ASSUMED sections. Design stage: tests with real parts come next.
 
-NEW STEPS, two people of 2 kN on the lowest edge, worse side
-  front: side plate at its weld: 30 of 105 N/mm2, 3.49 times, 1.5 asked
-  front: foot plate between plate and bolt: 59 of 105 N/mm2, 1.79 times, 1.5 asked
-  front: rail's web with a doubler: 60 of 240 N/mm2, 4.03 times, 1.5 asked
-  front: rail's flanges, bent sideways by the twist: 87 of 240 N/mm2, 2.77 times, 1.5 asked
-  rear: guard bar, twist: 58 of 700 N/mm2, 12.04 times, 1.5 asked
-  rear: one crush tube takes all of the twist and the load down: 139 of 355 N/mm2, 2.55 times, 1.5 asked
-  rear: arm plate 12 x 100 at the rail's end, all on one arm: 182 of 355 N/mm2, 1.95 times, 1.5 asked
-  rear: hook's front leg, held by its toe: 213 of 355 N/mm2, 1.66 times, 1.5 asked
-  rear: hook's toe at its root: 173 of 355 N/mm2, 2.06 times, 1.5 asked
-  rear: hook over the bar's top: 100 of 355 N/mm2, 3.54 times, 1.5 asked
-  front: 3.65 kNm into the rail on the worse side, 7.8 kN on a bolt; web without a doubler 1.43 times; with all 4 kN on one side the weakest is 1.29, with a push on the handrail as well as the split 1.57
-  rear: hook and pad 18.3 kN, toe under the bar 16.6; worst of four M16 at one arm 10.0 of 22 kN before it slips, 2.21 times
-  kg: two side plates with foot, cross tube and one doubler 17.3, in place of 17.4 for the sleeves, 5.7 for stronger plates and 6.3 for interior's arms; two hooks on the bar 5.2, in place of interior's 3.1
+NEW STEPS, form E, two people of 2 kN on the lowest edge, worse side
+  front: arm at its weld: 49 of 105 N/mm2, 2.14 times, 1.5 asked
+  front: plate on the rail's web: 53 of 105 N/mm2, 1.98 times, 1.5 asked
+  front: rail's web beside the bolts, no doubler: 69 of 240 N/mm2, 3.47 times, 1.5 asked
+  front: rail's flanges, bent sideways by the twist: 78 of 240 N/mm2, 3.08 times, 1.5 asked
+  front: arm at its weld, with a push on the handrail as well: 57 of 105 N/mm2, 1.84 times, 1.5 asked
+  front: plate on the rail's web, with a push on the handrail as well: 63 of 105 N/mm2, 1.68 times, 1.5 asked
+  rear: guard bar, bent toward the house and twisted: 91 of 700 N/mm2, 7.69 times, 1.5 asked
+  rear: last cross-member under the struts: 31 of 240 N/mm2, 7.68 times, 1.5 asked
+  rear: the same with a storm strap at its limit: 65 of 240 N/mm2, 3.69 times, 1.5 asked
+  front: each arm turns the rail by 3.29 kNm, 3.21 with the steps of version 2; three lives of road shake allow 3.0 kN on the strut at 1 g, the shell finds 0.25
+  rear: 3.8 kNm in the guard bar, at most 8.1 kN on a crush tube that is asked to fold at 215
+  kg: two arms with interior's pads 13.1, in place of 17.4 for the sleeves and 5.7 for stronger plates
 
 GUARD BAR IN THE RULE'S SLOW PUSH, all of the section yielding against the moment, 1.0 asked: at the rule's 350 kN, and at the first peak ASKED of both crush tubes, 430 kN. That peak still has to be shown on a press: a plain tube reaches 380 and bends the bar
-  nothing on the rear face: hooks from the front (proposed): 1.36; 1.11
+  nothing on the rear face, as with form E on the road: 1.36; 1.11
+  a cover of 3 on the rear face, counted as hard: 1.24; 1.02
   a clip of 6 round the rear face: 1.14; 0.95   MISSES AT THE PEAK
-  brackets 23 out behind the bar, as first drawn: 0.78; 0.69   MISSES AT THE PEAK   FAILS THE RULE
+  brackets 23 out behind the bar, first drawing: 0.78; 0.69   MISSES AT THE PEAK   FAILS THE RULE
   a weld across the bar at a bracket: 1.21; 0.98   MISSES AT THE PEAK
-  fixed tread behind the bar: whatever pushes on it may bring 15 kN at most to the bar while the tubes are at their peak
 
 CHAINS, truck turns 90 and tilts 6 degrees; mm of chain, and how far the house runs before it is tight. House brakes counted as dead
   at the pin beam (chosen): 764; forward 383, back 383; jerk on both chains without a soft link 135 to 385 kN, both break at 220
@@ -36,7 +35,7 @@ CHAINS, truck turns 90 and tilts 6 degrees; mm of chain, and how far the house r
   soft links that give at 80 kN, one chain does it all, nose 100 lower, truck 4700: house runs 780 of 827 to the cab; link stretches 197 and takes 15.8 kJ
   soft links that give at 80 kN, one chain does it all, nose 238 lower, truck 3700: house runs 852 of 827 to the cab   REACHES IT; link stretches 188 and takes 15.0 kJ
   soft links that give at 80 kN, one chain does it all, nose 238 lower, truck 4700: house runs 895 of 827 to the cab   REACHES IT; link stretches 226 and takes 18.1 kJ
-  breakaway cable 415 long: 74 loose in the tightest turn, 102 of lift with it on, 90 wanted, pulls after 271
+  breakaway cable 410 long: 22 loose in the tightest turn, 100 of lift with it on, 90 wanted, pulls after 268; its line passes the coupler's middle at 106 or more, 90 is the tube's corner
 
 REACH: person outside the house's edge, shoulder at y 1250, hand at y 950, z 1520: rod of 1143 with its grip
 
