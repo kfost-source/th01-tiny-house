@@ -38,7 +38,7 @@ Since 2026-12-25 card 8 has two tables, and the page reads both (handbook 682912
 **With the handbook's batch `gate4/driver-cards-2` (21d1b37), not yet read by a second person:**
 
 - Colder limits, read there as always: on a 30 A post a forecast low of at least 32 °F (0 °C) with both climate units, 41 °F (5 °C) with the room unit alone. Under 23 °F (-5 °C) nobody stays, by day either, and the page now says so.
-- Both battery halves need more than 90% at bedtime, on battery and on a cold night at a post. Card 4 and guide 5 must say the same number, or the build stops.
+- Both battery halves need more than 90% at bedtime, on battery and on a cold night at a post. **Since 2026-12-29 the page counts them only from 22:00 on, after the last hot water;** before that it says "Not yet". The climate thread found that a pass at 19:00 failed later on 67 of 152 frost nights (SIMULATED there). The hour comes from the server's own clock. Card 4 and guide 5 must say the same number, or the build stops.
 - Two more points keep the answer at No: no wind meter with an alarm that wakes people exists yet, and neither do the two alarm boxes.
 - New box to tick every evening: both alarm boxes green, no unrepaired gas leak, refrigerator on battery half B. Other boxes ask for more: climate units on high all night, bed and mixing fans running, bed door standing open by itself, the dosing machine's legs and diagonal on before a drive.
 - "Nobody stays" now counts as a rule to compare, like "nobody sleeps". Before, such a line could have been added without the page noticing.
@@ -71,7 +71,7 @@ Limit set before the run: no answer but "No" in any bad case, and not one step i
 
 For the test the server's ten minutes of watching the wind were cut to none; they are tried in the test file.
 
-`tests/test_may_we.py`, 102 tests: each value taken away, each answer grown old or dated in the future, every limit from both sides, clock set back and standing still, spoiled files, and 30,000 random evenings against a second plain reading of the rules. Whenever the page found no reason, every rule held.
+`tests/test_may_we.py`, 103 tests: each value taken away, each answer grown old or dated in the future, every limit from both sides, clock set back and standing still, spoiled files, and 30,000 random evenings against a second plain reading of the rules. Whenever the page found no reason, every rule held.
 
 ## Separate review
 
