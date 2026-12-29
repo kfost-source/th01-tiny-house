@@ -62,12 +62,12 @@ Right at the rims of the holes, without sleeves, the model gives up to 156 (76%)
 | Screw drive of the bars; now two rods | 0.58 |
 | Diagonal between the legs; now a sheet | 0.94 |
 | Screws, nuts and sleeves | 0.52 |
-| Leak tray with its two rails | 1.42 |
+| Leak tray with its two rails | 1.45 |
 | Liner and leak tape of the tray | 0.28 |
 | Second hose round the drain with plug and star | 0.08 |
 | Bracket of the drain valve and sleeve on the return pipe | 0.11 |
 | Strips and shims on the tongues, not drawn | 0.05 |
-| **Together, 20 in the weight list** | **18.1** |
+| **Together, 20 in the weight list** | **18.2** |
 
 CALCULATED from the drawing; strips and shims ASSUMED.
 
@@ -83,7 +83,7 @@ Added after the garden looked at the holder. Hand sums: `sim/dosing-hold/small_p
 - **So a leak has to stop itself:** there is room for a leak tape round the tray and along its middle, 12 mm wide. Wet at 0.5 L and shut 15 seconds later (both ASSUMED), 2.4 L reach the tray. Wiring designs the circuit; it cuts the machine's 24 V and the drain valve.
 - **Second hose** round the upper part of the drain, closed above, open over the tray, because that part hangs outside it.
 - **Polyethylene sheet in the tray,** so that a scratch does not let acid reach the aluminium. Its soft flap reaches out under the machine's outlets, x 3,205 to 3,250. The tray itself cannot: it has to come out between the legs.
-- **It begins at y 257, not at 75 as the garden proposed:** the drawn wheel cover fills that room up to y 252, z 172. An aluminium strip glued on the cover leads drops over its edge; its joints beside the two hooks are sealed. **Glue on the wheel cover and a thin bead round its other edges are still to be agreed with the shell.** If the cover leans toward the wall, water there runs away from the tray.
+- **It begins at y 257, not at 75 as the garden proposed:** the drawn wheel cover fills that room up to y 252, z 172. An aluminium strip glued on the cover leads drops over its edge; its joints beside the two hooks are sealed. **The shell says yes, glued only: no screw or hole in the cover,** skin sanded, epoxy, each keeper on 40 x 40 mm of glue or more. **They carry the tray only; nobody stands or sets the machine down on them.** A bead 5 mm high along the cover's other edges, open only toward the tray, keeps water from running off elsewhere. The bead is not drawn.
 - **Two rails carry it.** Each hooks onto the wheel cover under a glued keeper and hangs in front from the sheet on one M6 screw. Two blocks under the tray grip one rail, so it cannot slide along the house.
 - **Room over the can: 16 mm, at the rails only 4.** With one bottle in it the tray's floor sags 7. The rails stand beside the can's screw lid; that lid may stand up at most 4 mm.
 - **Taking it out:** uncouple the drain hose and tie it aside; take off drip cup and funnel; can out; two screws; tray and rails come forward together.

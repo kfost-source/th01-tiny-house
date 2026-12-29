@@ -73,7 +73,7 @@ def small(add, al, ss):
     w, h, k = T["rail"]; a, b = T["rail_y"]; hy, hk = T["hook"]; top = z0 - FIT; low = top - h; cover = 172 + FIT; sy = T["screw_y"]; at = [Location((x, 0, 0)) for x in T["rail_x"]]; c = (-w / 2, w / 2); flat = (-8, 8)
     rail = box(c, (a, b), (low, top)) - box((-w / 2 + k, w / 2 - k), (a - 1, b + 1), (low + k, top + 1)) + box(c, (a, y0 - FIT), (low, cover + hk)) + box(c, (hy, y0 - FIT), (cover, cover + hk)) + box(c, (y0 - 1, y0 + 11), (z1 + FIT, cover + hk)) - rod(6.5, low - 1, low + 9, (0, sy), "z")
     add(2152, "Rail under the leak tray; its hook lies on the wheel cover and holds the tray's back edge down", rail.clean(), al, at)
-    add(2153, "Keeper over a rail's hook, glued to the wheel cover", box((-24, 24), (hy + 8, hy + 32), (cover, cover + hk + 2)) - box((-w / 2 - .3, w / 2 + .3), (0, 999), (cover - 1, cover + hk + FIT)), al, at)
+    add(2153, "Keeper over a rail's hook, glued to the wheel cover", box((-31, 31), (hy - .5, hy + 39.5), (cover, cover + hk + 2)) - box((-w / 2 - .3, w / 2 + .3), (0, 999), (cover - 1, cover + hk + FIT)), al, at)
     clip = z1 + FIT; add(2154, "Holder of the tray's front edge", (box(flat, (y1 - 8, sy + 9), (clip, clip + 2)) + box(flat, (y1 + FIT, y1 + 2), (z1 - 14, clip + 2)) - rod(6.5, clip - 1, clip + 3, (0, sy), "z")).clean(), al, at)
     tube = lambda u, v: rod(11, u, v, (0, sy), "z") - rod(6.5, u - 1, v + 1, (0, sy), "z")
     add(2155, "Spacer between rail and tray holder", tube(low + k + S["nut"][1] + FIT, clip - FIT), al, at); add(2156, "Spacer between tray holder and sheet", tube(clip + 2 + FIT, lip - FIT), al, at)
