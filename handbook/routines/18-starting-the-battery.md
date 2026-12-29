@@ -10,8 +10,8 @@
 
 ## Every start: both STARTs, then half A, then B
 
-1. **One person at the buttons (at home: bath wall, planned); everybody else 7 ft (2 m) from the power bay, inside and out.*** <!-- electrical -->
-2. **Press both STARTs for 1 second. Wait for both FULL lamps, about 3 minutes.*** <!-- electrical -->
+1. **One person at the buttons (at home: bath wall, planned); all others 7 ft (2 m) from the power bay, inside and out.*** <!-- electrical -->
+2. **Press both STARTs for 1 second, then step back too. Both FULL lamps: about 3 minutes.*** <!-- electrical -->
 3. **A FULL lamp still dark after 4½ minutes: that half is locked. Hands off both halves, everybody away from the bay, professional.*** <!-- electrical -->
 4. **Both lit: half A. BOX flashes 8 times after you switched off yourselves: tap once.** Other number: hands off. **Then hold BOX for 2 seconds:** lamp stays lit, this half runs. From the first press you have 60 seconds, then it locks.* <!-- electrical -->
 5. **Meter, frame to stake ([Anchors](16-anchors.md)). Then half B the same way,** within ten minutes of FULL.* <!-- electrical -->
