@@ -107,13 +107,60 @@ Leaving: about 4, one of them the waiting minute, 6 with a post. The electrician
 
 - **Front and rear alike: glass-fibre side pieces, treads and rails, folding.** Metal only in single pins and latches, each with 24,000 ohm to the next metal and to the ground.
 - **At least 500 mm of glass fibre between the house's metal and the first place a person on the ground can reach, with two rubber skirts 40 wide on each side piece and rail,** so that a dry ring stays under each. **Every way side by side counts:** side pieces, rails, any cord or latch part. Without rings four ways would have to be 1.5 m long each. So the skirts carry the whole result.
-- **The step hangs from the house and ends 100 to 150 over the ground.** Then a sinking house stays off it, and the person on it has no way to the soil. If a foot is needed for strength, it is glass fibre with a skirt too.
+- **The step hangs from the house and ends 100 or more over the ground.** Then a sinking house stays off it, and the person on it has no way to the soil. If a foot is needed for strength, it is glass fibre with a skirt too.
 - Hinges bolt to the glass-fibre floor panel; door edge, handle and threshold covered as in [night-and-touch.md](night-and-touch.md), section 6.
 - **Wet test decides,** as for the ladders: 6 g of salt a litre and road dirt, all metal at the door joined, wet cloths on rail and lowest tread, **24,000 ohm or more for the whole,** new, after one winter, **and with any one skirt torn off.**
 
 **Weight:** the rear step aims at 14 kg for two treads. Three or four treads with rails, about 19 (ASSUMED) in place of 34: **15 kg less.** Cost about 1,000 dollars, as the bought one (ASSUMED). It is our own part then, so its strength has to be shown: 2 kN on a tread.
 
 **For a prepared place** there are [one-piece fiberglass steps for manufactured homes](https://www.mobilehomerepair.com/?p=7594) (SOURCED that they exist, sizes and metal inside unread). They may stand there as a convenience. The house still needs its own step for every other stop.
+
+### The tip-in flight (form E of [quick-steps.md](../gate-2/quick-steps.md), gate2/plan-5-places 7e4846ff)
+
+Interior chose one stiff flight a door: glass-fibre beams and treads, hanging 162 clear of the ground, on metal pivots with two metal plates and a cross bar. **Hanging clear is right. The plates lie 0.5 to 0.6 m over the ground, within a hand's reach.**
+
+**The 500 count to the first place a hand reaches from the ground,** here the plates themselves, so there is no length left to count. To the lowest tread length would fail as well:
+
+| Bare, wet and salted | Ohm in both beams | mA at 122 V |
+| --- | --- | --- |
+| Front, 357 | 7,400 | 14 |
+| Rear, 257 | 5,400 | 19 |
+| Needed for 24,000 | 1,152 mm on each beam | 5 |
+
+**Answer: take the metal out of the moving part. Neither A, B nor C is the best.**
+
+| Way | Judgement |
+| --- | --- |
+| A. Covers over metal plates | holds until grit, ice or a shovel cuts one; then house metal lies in the hand. Covers rub at every turn, and the rear has 5 mm of clearance and no side play |
+| B. Insulating layers at pivots and pads | bridged by the first wet film; the landing pads are open to rain and grit |
+| C. Both | right in principle; takes up to 16 mm of clearance, sealed skins on parts that turn 220 degrees, 7 to 8 kN on each bush |
+| **D. Plates and cross bar of solid glass-fibre laminate** (G10 or FR4), about 22 thick in place of 8 of steel | **recommended.** Nothing on the flight can be live but sealed bolts. Fits the slot of 30; a cut or a scratch changes nothing |
+
+**A first look at D's strength,** for interior to calculate: 22 of laminate carry 2.75 times the thickness of 8, so the stress falls to 0.36 of the steel's. With steel at 1.5 to 2.5 under yield, about 60 MPa stay, against 250 or so to breaking (laminate's figure from memory, ASSUMED): a factor near 4, 2.5 asked. **Its weight is about two thirds of the steel's.** To watch: holes, long loading, heat, bearing at the pivot, 14 more in width for each plate against the side play of 0. **If D fails its sums or the clearance, C is the fallback,** redrawn with the thickness of covers and pads.
+
+**To draw with D:**
+
+1. **On the flight:** metal only as single bolts, heads capped and sealed, none joined to another by metal. Pivot pins sit in the pedestals; whatever metal can be reached there gets a fixed cap.
+2. **Skirts, two on every way:** on each plate one inside of the place where it lands on arm or bar and one outside of it, or both on the beam just past the plate, wherever they pass slot and door. Rubber, 40 wide, drip edge down. They may fold.
+3. **House metal beside the step stays metal, so it gets fixed covers:** both front arms from wall to tip, guard bar over the step's width and 300 to each side, frame rail over the same width, door edge, handle, threshold and slot lips, the side of the outdoor unit that faces the rear steps, as far as its air allows (climate judges). Bonded plastic or glass fibre, 3 thick at least, **two drip collars at each end,** or the wet film creeps in from the bare part. These covers are a single protection: **looked at before every stay, a cut one counts as bare.** What stays bare within reach is written down as a remaining danger.
+4. **Handrail: glass fibre from end to end, feet, sockets and end piece too.** At the front door frame its pin sits in a plastic sleeve under a cap, with two skirts on the first 150 behind it. At the rear it touches the flight alone. No metal core, no metal in glowing or grip strips. Beams, tubes and rail closed at every end.
+5. **The hand lever for tipping the front flight from outside: glass fibre, no metal core,** its socket in the flight's laminate, away from pivot and pedestal, with a cap. **Tipped from outside only while the house is dead and unplugged.** Whoever tips it has both feet on the ground.
+6. **Gas springs, catches, contacts:** indoors. Each joins the flight through a glass-fibre part of its own that carries its load.
+
+**Where the hand counts:** everything that can be reached with one foot on the ground or on the lowest tread, **so the 500 stand for the way from house metal to any such place,** and two dry rings replace them where the length is missing.
+
+**Test, house dead, unplugged, everything fitted:** springs, catches, contacts, rail, lever. All house metal at the door joined by one wire. Water with 6 g of salt a litre and road dirt over everything, then once more with 30 g, as road brine. Wet cloths, 100 x 200, on every place that the hand reaches: both plates and beams, rail at both ends and in the middle, lowest tread, lever's grip, arms, bar, frame rail, unit's side, door edge and handle.
+
+- **Measured as current,** from a separated supply of 122 V direct, then 120 V alternating, limited to 10 mA, through 1,000 ohm that stand for the body: **5 mA or less with all cloths joined, read while wet.** An insulation tester falls short here: it gives about 1 mA and its voltage breaks down at 24,000 ohm. Done by an electrician.
+- **New: 2.5 mA or less,** so that wear has room. Then after 1,000 turns with grit, and every autumn.
+- **Once more with any one skirt or collar torn off:** still 5 mA or less.
+- **Any metal on the flight against house metal, dry, at 500 V: 1,000,000 ohm or more.** Yearly.
+- **Ice or slush over a skirt bridges it.** With frost: steps swept and skirts free before the house goes on a post.
+- A step that fails counts as house metal: no plug and no main switch with straps on.
+
+**Weight, ASSUMED:** laminate plates save about a third of the steel plates; fixed covers, collars and skirts add 2 to 2.5 kg for both doors. **OPEN until an electrician has read it.**
+
+One separate reader refused the first version (C with thin covers): the lever was missing, covers without collars, a test that could only fail. The change to D is the answer; **it is read by its author only.**
 
 ## 3. Filling the capacitors
 

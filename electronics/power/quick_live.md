@@ -33,6 +33,8 @@ A wet person on the grass touches a bared live wire: roof plus 236 mA with strap
 | glass-fibre block, 100 x 60, 100 long | 3,125 | 4 | 781 | 68.5 | 3,072 |
 | glass-fibre side piece, 60 x 40, 500 long | 25,000 | 2 | 12,500 | 9.0 | 960 |
 | two side pieces and two rails, about 160 round each, 500 long | 31,250 | 4 | 7,812 | 13.8 | 1,536 |
+| tip-in flight, front: two beams 80 x 40, 357 from metal to lowest tread | 14,875 | 2 | 7,438 | 14.5 | 1,152 |
+| the same, rear, 257 | 10,708 | 2 | 5,354 | 19.2 | 1,152 |
 | glass-fibre plate as wide as the step, 720, 300 to the next metal | 4,167 | 1 | 4,167 | 23.6 | 1,728 |
 
 ## Filling one row of 25 F
