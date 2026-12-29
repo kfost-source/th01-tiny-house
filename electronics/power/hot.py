@@ -9,7 +9,7 @@ import size as Z
 CASES = ("screens", "no_shades")      # hourly cooling from cooling_hours.py: the climate study's frozen model on every hour of April to October in three years
 ALARM = dict(watch_w=1.0, siren_w=6.0, siren_h=4, hours=72, wh=256, usable=.64, kg=2.6)      # ASSUMED: heat and carbon dioxide sensors, radio, siren and a 12.8 V 20 Ah lithium iron phosphate pack
 ALARM_CO2_W, ALARM_AIR_W = .5, .2                           # ASSUMED: infrared carbon dioxide sensor; air-flow switch for the no-air alarm
-ROOF = {"A": 2, "B": 3}; GROUND = {"A": 4, "B": 4}         # panels, system.yaml. A sixth roof panel on B is only proposed
+ROOF = {h: sum(s["s"] * s["p"] for s in Z.C["strings"].values() if s["half"] == h) for h in "AB"}         # panels, system.yaml: all on the roof (DEC-093)
 DUCT_W = 15                                                # W more fan for a ducted room unit while it runs, climate study, ASSUMED
 HEAT_W = 15 / .89                                          # W for each half in hot weather only, ASSUMED: a power bay fan 10, a fan for the controllers' box 5
 USE = {"new": .8, "aged": .64}                             # share of nominal down to 20% charge; aged = 80% of the capacity left
@@ -29,9 +29,9 @@ def summer(city):
 CTRL_LOSS, COP = .04, 3.0                                  # the solar controllers' box is cooled by the rooms: their loss adds to the cooling. Both ASSUMED
 
 
-def both_pv(d, R, eff, roof, ground, half):
+def both_pv(d, R, eff, roof, half):
     """Solar of both halves, kWh at 51.2 V an hour: one room unit cools the controllers of both."""
-    n = sum(ROOF.values()) + (roof - ROOF[half] if roof else 0); return R(eff * Z.PV["w"] / 1000 * (n * d.sun_flat + ground * sum(GROUND.values()) * d.sun_ground) / 1000 * .98)
+    n = sum(ROOF.values()) + (roof - ROOF[half] if roof else 0); return R(eff * Z.PV["w"] / 1000 * n * d.sun_flat / 1000 * .98)
 
 
 def in_summer(city, n):
@@ -61,15 +61,11 @@ def no_sun(city, case, use):
     return dict(on_a_h=a.min(), on_a_typical_h=np.median(a[in_summer(city, a.shape[1])]), on_b_h=b.min(), moved_h=min(moved), half_full_h=half.min(), warning_h=warn.min())
 
 
-def dry(city, d):
-    m = Z.dry_days(city); m = {k.strftime("%Y-%m-%d"): v for k, v in m.items()}; return d.day.map(m).fillna(False).values.astype(float)
-
-
-def sunny(city, case, use, half="A", ground=True, roof=None, eff=None):
+def sunny(city, case, use, half="A", roof=None, eff=None):
     """One half hour by hour for 72 hours, from full, from every hour of April to October in three years. Hours until 20% charge; the share counts starts in June to August only."""
     import numpy as np
-    d = summer(city); g = dry(city, d) if ground == "dry days" else ground; eff = eff or Z.P["power"]["solar_efficiency"]["value"]; full = Z.B["packs"] / 2 * Z.B["pack_kwh"] * use; R = lambda x: np.asarray(x, float).reshape(3, -1)
-    pv = R(eff * Z.PV["w"] / 1000 * ((roof or ROOF[half]) * d.sun_flat + g * GROUND[half] * d.sun_ground) / 1000 * .98); ld = R((d[case] / .93 + load_w(0)[half] + (half == "B") * Z.EXCHANGER_W) / 980) + both_pv(d, R, eff, roof, g, half) * CTRL_LOSS / COP / .93; n = pv.shape[1] - 72; x = np.full((3, n), full); dead = np.full((3, n), 999.)
+    d = summer(city); eff = eff or Z.P["power"]["solar_efficiency"]["value"]; full = Z.B["packs"] / 2 * Z.B["pack_kwh"] * use; R = lambda x: np.asarray(x, float).reshape(3, -1)
+    pv = R(eff * Z.PV["w"] / 1000 * (roof or ROOF[half]) * d.sun_flat / 1000 * .98); ld = R((d[case] / .93 + load_w(0)[half] + (half == "B") * Z.EXCHANGER_W) / 980) + both_pv(d, R, eff, roof, half) * CTRL_LOSS / COP / .93; n = pv.shape[1] - 72; x = np.full((3, n), full); dead = np.full((3, n), 999.)
     for h in range(72): x = np.minimum(full, x + pv[:, h:h + n] - ld[:, h:h + n]); dead = np.where((x <= 0) & (dead > 900), h + 1, dead)
     return dict(worst_h=min(dead.min(), 72), hold_pct=100 * (dead > 900)[in_summer(city, n)].mean(), worst_start=summer(city).day.values.reshape(3, -1)[np.unravel_index(dead.argmin(), dead.shape)])
 
@@ -78,7 +74,7 @@ def whole_summer(city, case, use, half="B", back=.125):
     """June to August without a break, not from full each time: hours without cooling, mean of three years. The unit stops at 20% and comes back when `back` of the usable charge is there again (ASSUMED). While it is off its load is gone."""
     import numpy as np
     d = summer(city); s = in_summer(city, 5136); full = Z.B["packs"] / 2 * Z.B["pack_kwh"] * use; R = lambda x: np.asarray(x, float).reshape(3, -1)
-    pv = R(Z.P["power"]["solar_efficiency"]["value"] * Z.PV["w"] / 1000 * (ROOF[half] * d.sun_flat + GROUND[half] * d.sun_ground) / 1000 * .98); base = (load_w(0)[half] + (half == "B") * Z.EXCHANGER_W) / 980; cool = R(d[case] / .93 / 980); heat = both_pv(d, R, Z.P["power"]["solar_efficiency"]["value"], None, 1, half) * CTRL_LOSS / COP / .93; off_h = days = 0
+    pv = R(Z.P["power"]["solar_efficiency"]["value"] * Z.PV["w"] / 1000 * ROOF[half] * d.sun_flat / 1000 * .98); base = (load_w(0)[half] + (half == "B") * Z.EXCHANGER_W) / 980; cool = R(d[case] / .93 / 980); heat = both_pv(d, R, Z.P["power"]["solar_efficiency"]["value"], None, half) * CTRL_LOSS / COP / .93; off_h = days = 0
     for y in range(3):
         x, on, hit = full, True, set()
         for h in range(pv.shape[1]):
@@ -127,6 +123,9 @@ if __name__ == "__main__":
         for case in CASES:
             x = R[f"{c}, {case}"] = dict(cooling_kwh_worst_3_days=float(summer(c)[case].rolling(72).sum().max() / 3000), no_sun={u: no_sun(c, case, k) for u, k in USE.items()})
             x["whole_summer"] = {h: {u: whole_summer(c, case, k, h) for u, k in USE.items()} for h in "AB"}
-            for lab, half, kw in (("on_a", "A", {}), ("on_b", "B", {}), ("on_b_ground_away", "B", dict(ground=False)), ("on_b_ground_on_dry_days", "B", dict(ground="dry days")), ("on_b_sixth_panel", "B", dict(roof=4)), ("on_b_eff_070", "B", dict(eff=.70))): x[lab] = {u: sunny(c, case, k, half, **kw) for u, k in USE.items()}
-    R = f(R); (Path(__file__).resolve().parent / "hot.json").write_text(json.dumps(R, indent=1) + "\n", encoding="utf-8", newline="\n")
+            for lab, half, kw in (("on_a", "A", {}), ("on_b", "B", {}), ("on_b_all_six_panels", "B", dict(roof=6)), ("on_a_eff_070", "A", dict(eff=.70))): x[lab] = {u: sunny(c, case, k, half, **kw) for u, k in USE.items()}
+    packs, Z.B["packs"] = Z.B["packs"], Z.FLOOR      # the floor battery of DEC-055, 23.6 kWh; all above is the older one of 30.7
+    for c in ("Phoenix", "Atlanta"):
+        for case in CASES: R[f"{c}, {case}"]["floor battery"] = {f"on_{h.lower()}": {u: sunny(c, case, k, h) for u, k in USE.items()} for h in "AB"}
+    Z.B["packs"] = packs; R = f(R); (Path(__file__).resolve().parent / "hot.json").write_text(json.dumps(R, indent=1) + "\n", encoding="utf-8", newline="\n")
     for k, v in R.items(): print(k); [print("   ", a, b) for a, b in v.items()]

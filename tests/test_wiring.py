@@ -6,7 +6,7 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(ROOT / "electronics/power"))
 import lock_walk as K, roof_edge as E, size as S, three_days as D, wiring as W  # noqa: E402
 
-ONE_ROW = ["Can of the dosing machine at 9 L", "The same can at 13 L", "Leak tray under the dosing machine wet", "The same can taken out"]      # one relay each, on purpose: a spill, tried once a month (wiring-post-and-relays.md, section 5)
+ONE_ROW = ["Can of the dosing machine at 9 L", "The same can at 13 L", "Leak tray under the dosing machine wet", "Trough under the drain coupling wet", "A plug at the can pulled for the daily emptying", "The same can taken out"]      # one relay each, on purpose: a spill, tried once a month (wiring-post-and-relays.md, section 5)
 DANGER = [n for n in W.CASES if n not in ["Lamp switch at the bed", "Doorway fan, OFF pressed"] + ONE_ROW]
 OUT = ROOT / "electronics/power/wiring"
 
@@ -17,7 +17,7 @@ def faults(): return W.try_all()
 
 def test_every_event_works_with_all_parts_well(faults): assert not [n for n, r in faults.items() if r["plain"]]
 def test_spill_at_the_dosing_machine_waits_only_for_named_faults(faults):
-    for n in ONE_ROW: r = faults[n]; assert not r["cut"] and set(r["stuck"]) <= {"KCAN"} and {k[1].split(".")[0] for k in r["weld"]} <= {"KCAN", "CAN9", "CAN13", "DTAPE", "CANIN"}, n
+    for n in ONE_ROW: r = faults[n]; assert {str(c[0] if isinstance(c, tuple) else c) for c in r["cut"]} <= {"337"} and set(r["stuck"]) <= {"KCAN", "KDP"} and {k[1].strip("/").split(".")[0] for k in r["weld"]} <= {"KCAN", "CAN9", "CAN13", "DTAPE", "DTROF", "CANIN", "DPLG", "KDP"}, n
 def test_no_single_fault_keeps_a_danger_running(faults): assert not {n: r for n, r in faults.items() if n in DANGER and (r["cut"] or r["weld"] or r["stuck"])}
 
 
@@ -801,9 +801,9 @@ def test_files_are_up_to_date():
 
 
 def test_weight_without_the_batterys_own_parts():
-    """By hand: W04 to W06 and W15, 1.4 x 2 x metres x mm2 x 0.00896 kg."""
+    """By hand: W04, W06 and W15, 1.4 x 2 x metres x mm2 x 0.00896 kg."""
     m = S.weight(S.circuits(6)); k = 1.4 * 2 * 8.96e-3; line = m["lines"]["Bus and truck cables, from the schedule"]["new"]
-    assert line == pytest.approx(k * (2 * .8 * S.AWG[-1][0] + .8 * 21.2 + 3 * .8 * 13.3 + 9 * 21.2), abs=.05); t = (ROOT / "electronics/power/tables.md").read_text(encoding="utf-8"); assert f"wiring: {m['new']:.1f} kg" in t
+    assert line == pytest.approx(k * (2 * .8 * S.AWG[-1][0] + 2 * .8 * 13.3 + 9 * 21.2), abs=.05); t = (ROOT / "electronics/power/tables.md").read_text(encoding="utf-8"); assert f"wiring: {m['new']:.1f} kg" in t
 
 
 def test_three_days_by_hand():

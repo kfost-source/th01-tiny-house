@@ -2,6 +2,8 @@
 
 2026-12-28. Floor plan 5, two MG batteries of 23.6 kWh together (DEC-055), six roof panels. Everything here is on paper: SIMULATED from a list that is mostly ASSUMED; the first measured house comes later. Data: `electronics/household/` (`loads.yaml` is the list, `household.py` counts, about 4 minutes). **This table replaces the off-grid table of 25 December (`sim/twin/final_table.csv`) for quoting.**
 
+**2026-12-29: these counts move the third pair of roof panels to the emptier half twice a day, and no drawing holds such a switch. With that pair fixed on half A, as wired now, the days are 182 / 266 / 241 / 256 / 278 without a garden and 258 / 310 / 268 / 300 / 329 with its machines ([solar-on-roof-wiring.md](../gate-3/solar-on-roof-wiring.md)). Panels on the ground are out for good (DEC-093).**
+
 ## In short
 
 All days below are for the house **without a garden**, unless a line says otherwise.

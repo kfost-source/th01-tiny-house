@@ -20,10 +20,8 @@ boxes:                                         # [x0, x1, y0, y1, z0, z1], free:
     24 V supply of the post: {box: [2560, 2660, 1801, 1930, 1790, 1916], free: 40}
     truck charger:         {box: [2680, 2866, 1860, 1930, 1788, 1918], free: 40}
     filling converters:    {box: [2886, 3000, 1830, 1930, 1790, 1916], free: 40}
-    solar controller 1:    {box: [2240, 2426, 1860, 1930, 2020, 2150], free: 100}
-    solar controller 2:    {box: [2446, 2632, 1860, 1930, 2020, 2150], free: 100}
-    solar controller 3:    {box: [2652, 2838, 1860, 1930, 2020, 2150], free: 100}
-    solar controller, large: {box: [2860, 3110, 1835, 1930, 2020, 2205], free: 100}
+    solar controller A:    {box: [2240, 2426, 1860, 1930, 2020, 2150], free: 100}
+    solar controller B:    {box: [2446, 2632, 1860, 1930, 2020, 2150], free: 100}
 relay_leaves:              # two leaves behind the room's panels: small relays and timers, the hob's too. Relays face the room; each leaf tips forward on hinges at its LOWER edge, held by two straps, to reach the plate behind. A side hinge is out: the leaf would strike the water channel over the aisle after about 23 degrees
   boxes: [[2235, 2632, 1590, 1715, 1390, 2240], [2640, 3037, 1590, 1715, 1390, 2240]]
   hinge: [1590, 1390]      # y, z

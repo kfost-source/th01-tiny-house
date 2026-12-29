@@ -132,7 +132,9 @@ inputs:      # plain contact: closed = well or allowed. What opens it
   CAN9: "Can under the dosing machine: less than 9 L, float 1"
   CAN13: "The same can: less than 13 L, float 2 of another make"
   CANIN: "The can stands in its place, switch under it with two contacts. Out for the daily emptying: machine dark, no lamp, on by itself when the can clicks back"
-  DTAPE: "Leak tray and trough under the dosing machine dry, tape whole, its plug in"
+  DTAPE: "Leak tray under the dosing machine dry, tape whole"
+  DTROF: "Trough under the drain coupling dry, tape whole, its plug in: a tape and contact of its own"
+  DPLG: "Both plugs at the can are in, the floats' and the trough's: a loop over two short pins in each, which part first and meet last"
   CANR: "Reset at the dosing machine pressed, after can and tray were emptied and the acid bottle taken out"
   CLK1: "Lamp clock 1"
   CLK2: "Lamp clock 2, on by itself"
@@ -357,10 +359,11 @@ sheets:
       - {n: 334, from: [DFW], row: [KDF], to: ["=DOORFAN"], does: "Doorway fan. Rests until somebody presses ON"}
       - {n: 330, from: [DFW], row: [DFOFF, [[DFON], [KDF]]], to: [KDF], does: "Doorway fan wanted. Every gas alarm and every blackout ends it; then it needs a new press"}
       - {n: 335, from: [V24B], row: [F15, KSPK1, KSPK2], to: [">DMW"], does: "Feed of the dosing machine, its drain valve, floats, tape, reset and lamp: all dark from the 3% refrigerant warning on, by relays outside the gas area"}
-      - {n: 331, from: [DMW], row: [F1, CAN13, DTAPE, [[CANR], [KCAN]]], to: [KCAN], does: "Dosing machine may drain: can under 13 L, leak tray dry. A full can, a wet or cut tape, gas or a loss of supply B lets go, and it stays out until a person presses reset"}
+      - {n: 331, from: [DMW], row: [F1, DTAPE, [[CAN13, DTROF], [/KDP]], [[CANR, KDP], [KCAN]]], to: [KCAN], does: "Dosing machine may drain: can under 13 L, leak tray and trough dry. With a plug at the can pulled for the daily emptying floats and trough are left out, because machine and valve are dark then (337); the tray is watched all the time. Lets go 0.2 s late, so that KDP is first. Reset works only with both plugs in. A full can, a wet or cut tape, gas or a loss of supply B lets go, and it stays out until a person presses reset"}
+      - {n: 337, from: [DMW], row: [F1, CANIN.1, DPLG], to: [KDP], does: "Can in its place and both plugs in. Out: machine and drain valve dark, no lamp, on by itself when all is back"}
       - {n: 332, from: [DMW], row: [F1, /KCAN], to: ["=CANLAMP"], does: "Lamp at the machine: 'Stopped. Look at can and tray, may be acid. Then reset.' Shines after a blackout too"}
       - {n: 336, from: [DMW], row: [KVA, GTAPE.4], to: [">DMR"], does: "The machine may run: supply A well, or B alone would carry too much, and garden floor dry, because the machine opens the feed valves"}
-      - {n: 333, from: [DMR], row: [F1, KCAN, CANIN.1], to: ["=XVREJECT"], does: "Valve in the machine's drain hose: open while it has power, shut by its own stored force. Shut whenever the machine is dark or the can is out"}
+      - {n: 333, from: [DMR], row: [F1, KCAN, KDP], to: ["=XVREJECT"], does: "Valve in the machine's drain hose: open while it has power, shut by its own stored force. Shut whenever the machine is dark, the can is out or a plug at the can is pulled"}
       - {n: 422, from: [INVB], row: ["[15 A, 5 mA breaker]", KAIR1, KAIR2, KRG1, KRG2, FLAP.1], to: ["=HOOD"], does: "Hood and shower fan, only with the flap proven open, off in a leak"}
       - {n: 423, from: [V24E], row: [F3, KAIR1, KAIR2, KRG1, KRG2, ASK.MX], to: ["=MIXFANS"], does: "Four fans under the ceiling, for warmth. Off in a refrigerant leak"}
       - {n: 442, from: [V24E], row: [F1, GFR.11, GFR.21, GFR.31, GFR.41, GFG.11, GFG.21, GFG.31], to: [KGA1], does: "Air at every single gas fan, way 1"}
@@ -427,7 +430,7 @@ sheets:
       - {n: 444, from: [V24B], row: [F5, KSPK1, KSPK2, KLB, FLOOR.5, GTAPE.3, HV6.2, CAN9, KCAN, ASK.FEED], to: ["=GARDENFEED"], does: "Feed pump P-501 and its lamp UV-501 in the rear corner under the room unit: off at the 3% warning, while a leak tape of the garden or of the house is wet (the tank stands over the water bay) and while the feed tank is being drained. Off too with 9 L in the dosing machine's can or a wet leak tray, so that no new batch gets water"}
       - {n: 424, from: [INVB], row: ["[15 A, 5 mA breaker]", KPR, KSPK2, KAIR2, AIRX.2], to: ["=PREHEATER"], does: "Frost heater of the exchanger, 1 kW, only while air flows through it"}
       - {n: 454, from: [V24E], row: [F1, KSPK1, KAIR1, KPB1, KNA, AIRX.1, KHX1, /KCK], to: [KPR], does: "Frost heater's contactor: half B on a 30 A post, exchanger's panel A alive, hob and cooker socket off"}
-      - {n: 425, from: [DMR], row: [KCAN, CANIN.2], to: ["=DOSING"], does: "Nutrient dosing machine. Off at the 3% refrigerant warning (335), while supply A is gone or the garden floor is wet (336), with a full can or a wet leak tray until reset (331), and while the can is out"}
+      - {n: 425, from: [DMR], row: [KCAN, KDP, CANIN.2], to: ["=DOSING"], does: "Nutrient dosing machine. Off at the 3% refrigerant warning (335), while supply A is gone or the garden floor is wet (336), with a full can or a wet leak tray until reset (331), and while the can is out or a plug at it is pulled (337)"}
   - id: E5
     title: "Night lock, machines on 120 V and the room unit's changeover"
     notes:
