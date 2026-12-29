@@ -68,7 +68,7 @@ def test_leaking_tank_raises_an_alarm_and_normal_use_does_not():
 
 
 def test_bad_light_or_salt_stops_the_drinking_water():
-    for k, bad in (("uv_ok", False), ("uv_ok", None), ("salt_us_cm", 5000.0), ("salt_us_cm", None)): h = H.House().run(30); assert h.act["water"]; h.tap["kitchen"] = True; h.faults = {k: bad}; h.run(12 + C["leak"]["valve_close_s"]); assert not h.act["water"], k      # the lamp burns only while water is wanted
+    for k, bad in (("uv_ok", False), ("uv_ok", None), ("salt_us_cm", 5000.0), ("salt_us_cm", None)): h = H.House().run(30); assert h.act["water"]; h.tap["kitchen"] = True; h.faults = {k: bad}; h.run(12 + L.CFG["leak"]["valve_close_s"]); assert not h.act["water"], k      # the lamp burns only while water is wanted
 
 
 def test_arrival_tests_the_pipes_before_the_zones_open():

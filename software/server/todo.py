@@ -168,7 +168,7 @@ RULES = (      # words in the alarm, level, what to do, card. The first that fit
     ("GARDEN WATER RUNS INTO A DIRTY TANK", DANGER, "Everyone out now by the front door, leave it open. Stay out of the bath, touch no pump and no valve. The gas can stun without a smell.", None),
     ("WAIT WITH SLEEPING", SOON, "Stay up and turn off what you can. Both battery halves must fill first. From 23 h on the siren sounds if one goes on falling.", None),
     ("SHORE POWER IS GONE", DANGER, "Get up. Look at plug and post from the door. If it stays away, pack and leave while the battery still heats.", COLD),
-    ("the garden's water is low", HINT, "Leave it: no garden loop is filled until its water has a way of its own outdoors. Water the plants by hand.", "9-garden"),
+    ("the garden's water is low", HINT, "Leave it: no garden loop is filled until its water has a way of its own outdoors. Water the plants by hand.", "9-garden-on-the-road"),
     ("the main valve stands open", SOON, "Shut the lever at the drinking tank by hand. Have the valve and its relay looked at.", None),
     ("the clock for water by hand", SOON, "Turn the clock in the water bay to zero. If it stays jammed, shut the lever at the drinking tank.", None),
     ("the water lock has let go", SOON, "Look for water on all floors. All dry: press the water reset.", None),

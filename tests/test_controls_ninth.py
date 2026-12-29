@@ -121,3 +121,79 @@ def test_ready_asks_for_a_look_when_the_wind_meter_stands_still():
 @pytest.mark.parametrize("k", ("under_batt_ok", "tilt_ok"))
 def test_ready_stays_dark_on_a_contact_that_never_moved(k):
     h = trip(**{k: True}); h.run(60); assert not h.act["ready"] and any("has not moved" in m for m in h.bus.d["missing"][0]), h.bus.d["missing"][0]
+
+
+# 3. main valve by wire (DEC-098), lines 905, 931, 932, 943, 947
+def test_a_leak_that_only_the_program_finds_shuts_valve_pump_and_house_valve():
+    h = day(); h.faults = {"hidden_leak": True}; h.leak = {"tanks": .6}; h.run(400, 2); o = h.out["WTR"]; assert o["taps"] is False and o["main_valve"] is False and h.valve == 0 and not h.act["water"] and h.bus.d["leak"][0], words(h)
+    h.hand = {"main_valve": True}; h.tap["kitchen"] = True; h.run(60, 2); assert h.flow["kitchen"] == 0, "the clock never goes past the tap lock"
+
+
+@pytest.mark.parametrize("k", ("salt_us_cm", "flow_bath"))
+def test_a_stuck_main_valve_is_told_and_the_tap_lock_holds(k):
+    h = day(); h.faults = {k: None, "valve": "stuck open"}; h.run(120, 2); assert says(h, "main valve stands open", "lever at the tank") and h.out["WTR"]["taps"] is False, words(h)
+    h.faults = {}; h.run(60, 2); assert not says(h, "main valve stands open") and h.out["WTR"]["taps"], words(h)
+
+
+def test_a_jammed_clock_for_water_by_hand_is_told():
+    h = day(); h.faults = {"water_by_hand": True}; h.run(1000, 5); assert not says(h, "clock for water by hand"); h.run(400, 5); assert says(h, "clock for water by hand"), words(h)
+
+
+def test_the_water_lock_says_when_it_waits():
+    h = day(); h.leak_relay = True; h.run(90, 2); assert says(h, "water lock has let go"), words(h); push(h, "water"); h.run(60, 2); assert not says(h, "water lock has let go"), words(h)
+    h.faults = {"chain_1": False}; h.run(60, 2); assert says(h, "one relay of the water lock") and not says(h, "waits for a person"), words(h)
+
+
+# 4. the post's 14 and 10 A (DEC-096)
+def amps(h): return h.out["PWR"]["amps_a"], h.out["PWR"]["amps_b"]
+
+
+def test_fourteen_amperes_only_behind_a_persons_word_and_half_b_on_the_post():
+    h = day(); h.run(20, 2); assert amps(h) == (12, 12); push(h, "post_30"); h.run(20, 2); assert amps(h) == (12, 12), "no post at all"
+    h.shore = True; h.run(20, 2); assert amps(h) == (12, 12); push(h, "post_30"); h.run(20, 2); assert amps(h) == (14, 10)
+    h.faults = {"post_b": False}; h.run(10, 2); assert amps(h) == (12, 12); h.faults = {}; h.run(10, 2); assert amps(h) == (14, 10)
+    h.shore = False; h.run(2, 1); h.shore = True; h.run(30, 1); assert amps(h) == (12, 12), "another outlet, perhaps: somebody tells it again"
+    push(h, "post_30"); h.run(20, 2); assert amps(h) == (14, 10); h.faults = {"PNL": "unplugged"}; h.run(30, 2); assert amps(h) == (12, 12)
+
+
+def test_the_post_charges_to_95_until_the_word_on_a_full_battery_is_settled(monkeypatch):
+    h = day(); h.shore = True; h.forecast_low = -5.0; h.now += 7200; h.run(20, 2); assert h.out["PWR"]["charge_to"] == .95
+    monkeypatch.setitem(L.CFG["power"], "full_on_cold", True); h.run(20, 2); assert h.out["PWR"]["charge_to"] == 1.0; h.forecast_low = 14.0; h.run(20, 2); assert h.out["PWR"]["charge_to"] == .95
+
+
+# 5. garden water in a dirty tank (SAF-46)
+def test_garden_water_in_a_dirty_tank_sends_everybody_out_and_a_shower_does_not():
+    T = H.TANK; h = day(); h.level.update(garden=.9, grey=.2, waste=.2); h.run(10, 2)
+    for i in range(8): h.level["garden"] -= 1 / T["garden"]; h.level["grey"] += 1 / T["grey"]; h.run(30, 5)
+    assert says(h, "GARDEN WATER RUNS INTO A DIRTY TANK") and h.act["danger"], words(h)
+    h = day(); h.level.update(garden=.9, grey=.2, waste=.2); h.tap["bath"] = True; h.run(240, 2); assert h.level["grey"] > .25 and not says(h, "GARDEN WATER"), words(h)
+
+
+def test_no_output_of_the_program_moves_garden_water_to_a_drain():
+    h = day(); names = {k for o in h.out.values() for k in o}; assert not [k for k in names if ("loop" in k or "garden" in k) and ("drain" in k or "out" in k or "empty" in k or "dump" in k)], names
+
+
+# 6. READY: folded steps (DEC-097), brake test
+@pytest.mark.parametrize("k", [f"step_latch_{i}" for i in range(1, 5)])
+def test_ready_wants_every_latch_of_the_folded_steps(k):
+    h = trip(); h.run(60); assert h.act["ready"]; h.is_so[k] = False; h.run(12); assert not h.act["ready"] and any("latch" in m for m in h.bus.d["missing"][0])
+    h = trip(); h.run(60); h.faults = {f"{k}_yes": None, f"{k}_no": None}; h.run(12); assert not h.act["ready"]
+
+
+def test_a_short_brake_test_halts_the_count_only_once_the_rule_allows_it(monkeypatch):
+    for allowed in (False, True):
+        monkeypatch.setitem(L.CFG["ready"], "brake_test", allowed); h = trip(); h.run(60); h.km_h = 8; h.run(60); h.km_h = 0; h.run(20); assert h.act["ready"] is allowed, h.bus.d["missing"][0]
+    h.km_h = 8; h.run(150); h.km_h = 0; h.run(20); assert not h.act["ready"], "a longer drive starts it anew"
+
+
+# 7. words of the newest handbook
+def test_the_panel_sends_nobody_to_a_can_a_rear_step_or_a_drain():
+    text = (L.ROOT / "software/control/logic.py").read_text(encoding="utf-8")
+    for old in ("then test, empty, fresh soda", "grit them", "drain the water and leave", "top up the garden water"): assert old not in text, old
+    for key in ("waste tank 80% full: empty it", "DIRTY TANK IS ABOUT TO FREEZE"): assert "PLUG_OUT" in next(x for x in text.splitlines() if key in x), key
+
+
+def test_an_emptied_dirty_tank_hides_no_garden_water_right_after():
+    T = H.TANK; h = day(); h.level.update(garden=.9, grey=.9, waste=.5); h.run(60, 5); h.level.update(grey=.02, waste=.02); h.run(30, 5)
+    for i in range(8): h.level["garden"] -= 1 / T["garden"]; h.level["grey"] += 1 / T["grey"]; h.run(30, 5)
+    assert says(h, "GARDEN WATER RUNS INTO A DIRTY TANK"), words(h)

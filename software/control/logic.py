@@ -545,6 +545,7 @@ class Water(Controller):
         if g is None or None in d or main is None or mode == "TRAVEL": n.pop("mix", None)
         else:
             g, d = g * TANKS["garden"], d[0] * TANKS["grey"] + d[1] * TANKS["waste"]; t0, g0, d0, ran = n.get("mix", (0.0, g, d, 0.0)); t0 += n["gap"]; ran += main * n["gap"] / 60
+            if g > g0 + 1 or d < d0 - 1: t0, g0, d0, ran = 0.0, g, d, 0.0      # garden filled or dirty tank emptied meanwhile: count from here
             if g0 - g >= c["mix_l"] and d - d0 - ran >= c["mix_l"]: n["mixed"] = True
             n["mix"] = (t0, g0, d0, ran) if t0 < c["mix_s"] else (0.0, g, d, 0.0)
         if again and n.get("mixed"): n["mixed"] = False; n.pop("mix", None)
