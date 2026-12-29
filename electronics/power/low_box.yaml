@@ -1,0 +1,14 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Hatch on the low power box, where the shore cable plugs in. mm, plan axes as in bay.yaml; the wall's outside is y -137. For CAD to draw. Checked by tests/test_low_box.py
+box: [100, 1100, -137, 213, -453, -153]        # cad/route/plans/gooseneck-7400.yaml; under the floor, front flush with the wall
+ice: [50, 190]                                 # x of the exchanger's outlet in the sun wall, reports/gate-3/rear-wall-leak.md
+ice_z: 1980                                    # its lower edge at the lowest
+window: [500, 1160]                            # bath window; its short ladder hangs in here
+hatch: {x: [205, 485], z: [-440, -170]}        # the only opening for people; the rest of the front is screwed on
+lid:                                           # glass fibre 3 mm, hinged along its top edge
+  props: 20                                    # degrees below level while it is held open, outer edge low
+  rim: 25                                      # high, on the outer edge and both sides; ice stays on it
+  drains: 10                                   # gaps in the rim at both outer corners
+  open: "one folding stay, lifted out by hand; a cord stops the lid at this angle; it falls shut by its own weight"
+  shut: "two quarter-turn catches; the cable leaves through a rubber lip in the bottom edge"
+extra_kg: 0.5                                  # A: over the plain cover that the box's 14 kg already hold

@@ -26,7 +26,7 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 
 ## The day
 
-7. Truck, provisional: single rear wheels, rating at most 13,500 lb, sticker's payload at least 4,500 lb, rear axle rating less its weighed empty load at least 4,100 lb. **Weigh it.*** Do all of [Before driving off](../routines/2-before-driving-off.md), with [Hitching](../routines/7-hitching.md). How long: [clock](../routines/10-moving-day-sheet.md).* <!-- guides -->
+7. Truck, provisional: single rear wheels, rating at most 13,500 lb, sticker's payload at least 4,500 lb, rear axle rating less its weighed empty load, tank full, at least 4,160 lb. **Weigh it.*** Do [Before driving off](../routines/2-before-driving-off.md), with [Hitching](../routines/7-hitching.md). How long: [clock](../routines/10-moving-day-sheet.md).* <!-- guides -->
 8. At most 55 mph (88 km/h), **wet road 35 (56), its bends 30 (48).*** Nobody rides in the house. **Something in the road: brake, hold your lane. Wind, corners, swaying, burst tyre: card 10.***† <!-- SAF-03, SAF-30, guides, M-45 -->
 9. **Arrive at least 6 hours before sunset,** one with a helper 7. <!-- guides -->
 10. Do [Unhitching](../routines/6-unhitching.md) and [Arriving](../routines/1-arriving.md), two people. [Anchors](../routines/16-anchors.md) **before** anyone goes in.*† <!-- guides, SAF-17, M-45 -->
@@ -41,7 +41,6 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 ## The next morning
 
 15. Morning and garden parts of [Every day](../routines/3-every-day.md). <!-- guides -->
-16. Ground panels stay packed.*† <!-- SAF-09, guides, M-43 -->
 
 ## May we sleep here tonight? Sleep elsewhere when
 
@@ -62,4 +61,4 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 | 77 °F (25 °C) or more | No child, helpless person or pet alone here. Card 3 |
 
 ---
-\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-39, M-43, M-45 and M-53 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-39, M-45 and M-53 in the [list](../../interfaces/mismatches.md).

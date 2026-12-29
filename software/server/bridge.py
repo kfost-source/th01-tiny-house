@@ -145,7 +145,7 @@ class Bridge:
         if self.hour is not None and W.MORNING <= hour and (self.hour < W.MORNING or hour < self.hour and not back): self.said.drop(*W.OVER)      # last night's forecast is over
         self.hour = hour; u = self.up()
         seen = [g for k, g in self.gusts.items() if k > u // 60 - 60]
-        for page, x in W.both(self.v, self.said, u, self.limits, seen and (max(seen), len(seen)), blind).items(): out[f"th01/house/{page}"] = json.dumps(x, ensure_ascii=False)
+        for page, x in W.both(self.v, self.said, u, self.limits, seen and (max(seen), len(seen)), blind, hour).items(): out[f"th01/house/{page}"] = json.dumps(x, ensure_ascii=False)
         for k in (*W.TICKS, *W.NUMBERS): out[f"th01/house/said/{k}"] = self.said.show(u, k)
         every = now - self.last_all >= AGAIN_S
         for t, x in out.items():

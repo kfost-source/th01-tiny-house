@@ -3,7 +3,7 @@
   "litres": {
    "drinking": 200,
    "toilet": 33,
-   "grey": 89,
+   "grey": 74,
    "kitchen": 64
   },
   "kg": {
@@ -20,7 +20,7 @@
    "drinking": 2.8,
    "drinking_without_garden": 3.9,
    "toilet": 2.8,
-   "grey": 2.8,
+   "grey": 2.3,
    "kitchen": 3.0
   },
   "saves_kg": 0.0
@@ -29,7 +29,7 @@
   "litres": {
    "drinking": 203,
    "toilet": 33,
-   "grey": 89,
+   "grey": 74,
    "kitchen": 64
   },
   "kg": {
@@ -46,7 +46,7 @@
    "drinking": 2.9,
    "drinking_without_garden": 4.0,
    "toilet": 2.8,
-   "grey": 2.8,
+   "grey": 2.3,
    "kitchen": 3.0
   },
   "saves_kg": 1.9
@@ -55,7 +55,7 @@
   "litres": {
    "drinking": 154,
    "toilet": 33,
-   "grey": 89,
+   "grey": 74,
    "kitchen": 64
   },
   "kg": {
@@ -72,7 +72,7 @@
    "drinking": 2.2,
    "drinking_without_garden": 3.0,
    "toilet": 2.8,
-   "grey": 2.8,
+   "grey": 2.3,
    "kitchen": 3.0
   },
   "saves_kg": 5.1
@@ -81,7 +81,7 @@
   "litres": {
    "drinking": 147,
    "toilet": 25,
-   "grey": 67,
+   "grey": 56,
    "kitchen": 46
   },
   "kg": {
@@ -98,7 +98,7 @@
    "drinking": 2.1,
    "drinking_without_garden": 2.9,
    "toilet": 2.1,
-   "grey": 2.1,
+   "grey": 1.8,
    "kitchen": 2.2
   },
   "saves_kg": 13.8
@@ -107,7 +107,7 @@
   "litres": {
    "drinking": 111,
    "toilet": 19,
-   "grey": 51,
+   "grey": 43,
    "kitchen": 35
   },
   "kg": {
@@ -124,7 +124,7 @@
    "drinking": 1.6,
    "drinking_without_garden": 2.2,
    "toilet": 1.6,
-   "grey": 1.6,
+   "grey": 1.3,
    "kitchen": 1.7
   },
   "saves_kg": 22.4
@@ -133,7 +133,7 @@
   "litres": {
    "drinking": 78,
    "toilet": 14,
-   "grey": 37,
+   "grey": 31,
    "kitchen": 26
   },
   "kg": {
@@ -150,7 +150,7 @@
    "drinking": 1.1,
    "drinking_without_garden": 1.5,
    "toilet": 1.2,
-   "grey": 1.2,
+   "grey": 1.0,
    "kitchen": 1.2
   },
   "saves_kg": 30.2

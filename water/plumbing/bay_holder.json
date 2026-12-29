@@ -1,0 +1,168 @@
+{
+ "pull_on_the_hardest_bolt_kn": {
+  "pressure tank": 0.64,
+  "pump, lamp, house valve, switches": 0.22,
+  "filter with PS-101": 0.46
+ },
+ "plates": {
+  "upper top": {
+   "pull_kn": 0.64,
+   "allowed_kn": 0.84,
+   "hardest_neighbour": "upper low",
+   "free_mm": 60,
+   "share_of_shells_limit": 0.97
+  },
+  "upper low": {
+   "pull_kn": 0.64,
+   "allowed_kn": 0.84,
+   "hardest_neighbour": "upper top",
+   "free_mm": 60,
+   "share_of_shells_limit": 0.97
+  },
+  "lower top": {
+   "pull_kn": 0.22,
+   "allowed_kn": 0.87,
+   "hardest_neighbour": "upper low",
+   "free_mm": 70,
+   "share_of_shells_limit": 0.5
+  },
+  "lower low": {
+   "pull_kn": 0.22,
+   "allowed_kn": 1.04,
+   "hardest_neighbour": "dosing machine's rear shoe",
+   "free_mm": 118,
+   "share_of_shells_limit": 0.4
+  },
+  "filter": {
+   "pull_kn": 0.46,
+   "allowed_kn": 1.2,
+   "hardest_neighbour": "garden tank's front rail",
+   "free_mm": 292,
+   "share_of_shells_limit": 0.7
+  }
+ },
+ "bending_n_mm2": {
+  "sheet of the pressure tank, one bolt open": [
+   191,
+   240
+  ],
+  "the same beside a rib's weld": [
+   73,
+   115
+  ],
+  "a foot of the pressure tank at its root": [
+   33,
+   115
+  ],
+  "rib with 50 of the sheet over it": [
+   83,
+   115
+  ],
+  "sheet of the lower group, one bolt open": [
+   108,
+   240
+  ],
+  "pump's arm at its weld": [
+   41,
+   115
+  ],
+  "pump's back plate": [
+   33,
+   115
+  ],
+  "filter's two fingers": [
+   74,
+   115
+  ],
+  "tongue of the switches": [
+   43,
+   115
+  ]
+ },
+ "bands": {
+  "upward_n": 368,
+  "one_strap_n_mm2": 23,
+  "outward_n": 147,
+  "one_band_n_mm2": 9
+ },
+ "room": {
+  "piece_to_nearest_neighbour": {
+   "sheet of the pressure tank": [
+    74,
+    "garden's dry flap"
+   ],
+   "rib and foot of the pressure tank 1": [
+    10,
+    "garden's dry flap"
+   ],
+   "rib and foot of the pressure tank 2": [
+    70,
+    "garden's down pipe, slant 2"
+   ],
+   "upright of rib 1": [
+    63.2,
+    "garden's dry flap"
+   ],
+   "upright of rib 2": [
+    77,
+    "garden tank's ledge"
+   ],
+   "sheet of lamp, valve and pump": [
+    75,
+    "garden's dry flap"
+   ],
+   "pump's arm": [
+    15,
+    "garden's dry flap"
+   ],
+   "pump's back plate": [
+    1,
+    "garden's down pipe, slant 2"
+   ],
+   "tongue over the two cold switches": [
+    2,
+    "garden's down pipe, foot"
+   ],
+   "tongue's root": [
+    86,
+    "garden's down pipe, upright 2"
+   ],
+   "filter's angle, wall side": [
+    145,
+    "garden's down pipe, slant 2"
+   ],
+   "filter's angle, finger 1": [
+    34,
+    "garden's down pipe, slant 2"
+   ],
+   "filter's angle, finger 2": [
+    62,
+    "garden's down pipe, slant 2"
+   ]
+  },
+  "machine_ends_before_the_first_plate_mm": 118,
+  "plates": {
+   "upper top / upper low": 60,
+   "upper low / lower top": 70,
+   "upper top / garden tank's ledge": 50,
+   "upper low / dosing machine's rear shoe": 118,
+   "lower top / dosing machine's rear shoe": 118,
+   "lower low / dosing machine's rear shoe": 118
+  },
+  "bolt_to_plate_edge_mm": 30,
+  "plates_end_before_the_corner_angle_mm": 6
+ },
+ "weight": {
+  "holder_kg": 2.3,
+  "bands_straps_rubber_kg": 0.4,
+  "bolts_and_bushes_kg": 0.24,
+  "wall_plates_kg": 0.78
+ },
+ "lines_for_the_fixing_list": [
+  "  bay strip: {size: [220, 80], thick: 3, kg: .14, kn: .66, holds: 2, edge: true}      # shell e58747bc: 0.64 uses 0.97 of the limit, SIMULATED",
+  "  bay rear: {size: [150, 130], thick: 4, kg: .21, kn: 1.2, holds: 4, edge: true}",
+  "  - {n: \"Water treatment, pressure tank\", by: \"Plumbing, Shell\", wall: sun, plate: bay strip, x: [4520], z: [640, 780], kn: 0.64, place: drawn, why: \"water_bay_holder in water/plumbing/plumbing.yaml: M6 at x 4,440 and 4,600, z 640 and 780; 12.5 kg with all water, though it rides drained\"}",
+  "  - {n: \"Water treatment, pump, lamp, house valve, switches\", by: \"Plumbing, Shell\", wall: sun, plate: bay strip, x: [4520], z: [230, 490], kn: 0.22, place: drawn, why: \"water_bay_holder in water/plumbing/plumbing.yaml: M6 at x 4,440 and 4,600, z 230 and 490; 7.5 kg with all water, though it rides drained\"}",
+  "  - {n: \"Water treatment, filter with PS-101\", by: \"Plumbing, Shell\", wall: rear, plate: bay rear, y: [155], z: [505], kn: 0.46, place: drawn, why: \"water_bay_holder in water/plumbing/plumbing.yaml: M6 at y 120 and 190, z 480 and 530; 4.5 kg with all water, though it rides drained\"}"
+ ]
+}

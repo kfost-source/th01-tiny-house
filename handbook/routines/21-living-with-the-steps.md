@@ -4,16 +4,17 @@
 >
 > **NOBODY RELIES ON THESE STEPS YET.** Design on paper; load test, wet test and trials with people come first. <!-- SAF-40 -->
 
-**In danger: out at once, the nearest way without smoke or fire.** Hanging and taking off: [page 19](19-steps-at-the-doors.md). <!-- SAF-40 -->
+**In danger: out at once, the nearest way without smoke or fire.** Hanging: [page 19](19-steps-at-the-doors.md); taking off: [page 23](23-taking-the-steps-off.md). <!-- SAF-40 -->
 
 **One person at a time on a flight. Whoever needs help on steps sleeps elsewhere.*** <!-- SAF-40 -->
 
 ## Every time you use a door
 
-- [ ] **Open the door all the way, until its stay (still to be drawn) holds it.** The open door is the landing's other railing: loose or half shut, that side is a drop of 2½ ft (0.8 m).* <!-- SAF-40 -->
+- [ ] **Push the door until its stay clicks, then step out. Rear: it stands straight out from the wall; a lever on it, both sides, frees it. The front door's stay is still to be drawn.** The open door is the landing's other railing: loose or half shut, that side is a drop of 2½ ft (0.8 m).* <!-- SAF-40 -->
 - [ ] Rear door: fingers out of the gap beside the landing rail.* <!-- SAF-40 -->
 - [ ] **A small child fits through between the treads, 6¾ in (171 mm) open, below the landing rail and beside the treads.** Boards and nets are still to be drawn. **Until they are on: a small child only in an adult's hand; otherwise both doors stay shut.*** <!-- SAF-40 -->
 - [ ] **The metal of landing rail and handrail feet counts as house metal. A tingle: [card 13](../cards/13-voltage-or-moved.md).** Wet with salty water the steps fail today's electric sum.* <!-- electrical -->
+- [ ] Step off straight ahead: beside the last tread lie two boards with an edge of ⅝ in (15 mm).* <!-- interior, SAF-40 -->
 - [ ] Ice on treads, latches, wheels: clear it before you step on. <!-- SAF-40, NO RULE -->
 
 ## The rear landing and the climate units outside
@@ -30,7 +31,7 @@
 ## Something has changed
 
 - [ ] **The house has slid, or a tingle: [card 13](../cards/13-voltage-or-moved.md) first, before anybody goes to the steps.** <!-- electrical, SAF-40 -->
-- [ ] Only sunk a little: look at board and wheels before the next use. <!-- SAF-40 -->
+- [ ] Only sunk a little: look at boards and wheels before the next use. <!-- SAF-40 -->
 - [ ] Steps grown steep: only for getting out, backwards.* <!-- SAF-40 -->
 - [ ] The house fell off its front legs: the front steps are lost. When card 13 sends you out: the rear door.* <!-- SAF-40 -->
 

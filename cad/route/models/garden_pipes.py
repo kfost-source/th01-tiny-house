@@ -116,7 +116,10 @@ def shapes():
     out.append((3553, "Shutoff valve of the drain on the platform, shut without power", box((x - 30, y - 28, zp + 3), (x + 30, y + 28, z + 35)) - solid["drain"], "FIN-QO-BLACK", dict(mass=D["valve"]["kg"], mass_label="ASSUMED")))
     (x, y, _), (y0, y1, rc), fz = d["edge"], d["coupling"], d["face_z"]
     out.append((3554, "Coupling that closes both ends by itself", Pos(x, y0, fz) * Rot(-90, 0, 0) * Cylinder(rc, y1 - y0, align=UP) - solid["drain"], "FIN-QO-BLACK", dict(mass=.15, mass_label="ASSUMED")))
-    out.append((3555, "Drip cup under the coupling, hung on the can", box((x - 32, y0 - 1, 62), (x + 32, y1 + 8, 90)) - box((x - 30, y0 + 1, 64), (x + 30, y1 + 6, 91)), "FIN-QO-LID", pe))
+    q = D["trough"]; a, b, w, l, sy = q["box"][:3], q["box"][3:], q["wall"], q["ledge"], q["screw_y"]; low = box(a, b) - box([v + w for v in a], [b[0] - w, b[1] - w, b[2] + 1]); ledge = box((l[0], D["can"]["box"][4] + .02, l[3]), (l[1], l[2], l[4])); g = q["guard"]; low += box((g[0], b[1] - w, a[2]), (g[1], b[1], g[2]))
+    for sx in q["screw_x"]: low += box((sx - 8, a[1] + w - .5, b[2] - 14), (sx + 8, l[2], b[2])); low -= hole(sx, sy, 2.52, b[2] - 12, b[2] + 1); ledge -= hole(sx, sy, 2.8, l[3] - 1, l[4] + 1)
+    out += [(3555, "Trough under the coupling, slides out to the walkway", low.clean(), "FIN-QO-LID", pe), (3568, "Ledge welded to the can over the trough's edge", ledge, "FIN-QO-LID", pe)]
+    out += [(3569 + k, "Thumb screw M5 that holds the trough to the can's ledge", Pos(sx, sy, b[2] - 10) * Cylinder(2.5, l[4] - b[2] + 11, align=UP) + Pos(sx, sy, l[4] + .02) * Cylinder(6, 8, align=UP), "FIN-QO-LID", pe) for k, sx in enumerate(q["screw_x"])]
     q = D["tray_drain"]; out.append((3557, "Funnel for the machine's own leak tray, capped when not in use", Pos(q["x"], q["funnel_y"], 140) * (Cone(12, 28, 34, align=UP) - Pos(0, 0, 2) * Cone(10.2, 26.5, 33, align=UP) - Pos(0, 0, -1) * Cylinder(8, 5, align=UP)), "FIN-QO-LID", pe))
     e = D["elbow"] / 2; X, Z = D["channel"]["x"], D["outlet"]["z"]
     out += [(3581 + k, f"Push-on elbow on the stub of outlet {q['outlet']}", Pos(X - e, q["y"], Z) * Rot(0, 90, 0) * Cylinder(e, 2 * e, align=UP) - solid[f"stub {n}"] - solid[f"feed {n}"], "FIN-QO-LINER", dict(mass=.02, mass_label="ASSUMED")) for k, (n, q) in enumerate(D["feeds"].items())]

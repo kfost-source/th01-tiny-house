@@ -45,7 +45,7 @@ One sheet for each, not to be sent yet: [order sheets](order-sheets/README.md). 
 | **Lamps and racks in full number** | the small grow trial (PT-01) | they may not grow what we count on |
 | **Shower that uses its water again** | its rig passed (PT-10) | germs |
 
-**Do not buy at all for now:** eight loose ground panels (they may not be connected on any ground), a diesel heater, a lead battery.
+**Do not buy at all for now:** a diesel heater, a lead battery.
 
 ## Small things that may disappear
 

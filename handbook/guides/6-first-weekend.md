@@ -44,7 +44,7 @@ The electrician has made sure: unplugged, battery, inverters, solar off. <!-- el
 
 **Tap water: forbidden for drinking, washing and cooking, boiled too.** <!-- water, SAF-12 -->
 
-**Leave out:** hot water, acid, ground panels, power bay. <!-- SAF-15, SAF-09, SAF-34 -->
+**Leave out:** hot water, acid, power bay. <!-- SAF-15, SAF-34 -->
 
 **All ticked? Sleeping in it stays forbidden until the** [quick start](1-quick-start.md) **allows it.** <!-- NO RULE -->
 

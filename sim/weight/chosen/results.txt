@@ -1,18 +1,16 @@
-Sum of the likely weights 5938 kg, 5638 after the owner's plan. The middle lies higher because most ranges reach further up than down.
+Sum of the likely weights 5834 kg, 5544 after the owner's plan. The middle lies higher because most ranges reach further up than down.
 
                                                       middle  margin  under 12,500 lb  passes 12,250 lb  kg missing for 95%  by certified ticket  kg missing for 95%
-as designed, nothing taken out                          6024   -6.2%               1%                0%                 751                   1%                 658
-the owner's plan                                        5727   -1.0%              36%               16%                 454                  28%                 362
-the same, frame 50 kg heavier                           5777   -1.9%              25%               10%                 504                  19%                 412
-the same, frame 100 kg heavier                          5827   -2.8%              16%                5%                 554                  11%                 462
-the same, spare wheel on the house                      5771   -1.8%              26%               10%                 498                  20%                 406
-wheels, corners, ducts, controls lighter                5672   -0.0%              49%               25%                 398                  41%                 308
-the same, body half a metre shorter                     5574    1.7%              72%               46%                 301                  64%                 209
-only the body half a metre shorter                      5629    0.7%              60%               34%                 356                  51%                 264
-only the eight ground panels at home                    5607    1.1%              65%               38%                 333                  57%                 242
-panels at home and the four lighter parts               5552    2.1%              77%               51%                 278                  69%                 187
+as designed, nothing taken out                          5914   -4.3%               6%                2%                 637                   4%                 544
+the owner's plan                                        5628    0.7%              60%               33%                 350                  51%                 259
+the same, frame 50 kg heavier                           5678   -0.1%              48%               23%                 400                  39%                 309
+the same, frame 100 kg heavier                          5728   -1.0%              36%               15%                 451                  28%                 359
+the same, spare wheel on the house                      5672   -0.0%              49%               24%                 394                  40%                 303
+wheels, corners, ducts, controls lighter                5573    1.7%              73%               46%                 295                  65%                 204
+the same, body half a metre shorter                     5475    3.4%              89%               69%                 197                  84%                 106
+only the body half a metre shorter                      5530    2.5%              81%               56%                 252                  74%                 160
 
-what kilograms are worth on the check, points: 10 kg 1, 20 kg 3, 30 kg 5, 50 kg 8, 100 kg 18, 150 kg 30, 200 kg 41, 250 kg 52
+what kilograms are worth on the check, points: 10 kg 2, 20 kg 4, 30 kg 7, 50 kg 12, 100 kg 23, 150 kg 35, 200 kg 44, 250 kg 52
 passes but really too heavy: 0.12%
 
-truck: people, hitch kit, load and the hitch at its limit: 1944 kg = 4287 lb; a sticker of 4500 lb leaves 97 kg
+truck: people, hitch kit, load and the hitch at its limit: 1973 kg = 4350 lb; a sticker of 4500 lb leaves 68 kg

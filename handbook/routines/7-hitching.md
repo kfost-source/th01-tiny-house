@@ -4,7 +4,7 @@
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains and legs are still to be settled.
 
-**Before this page, everything still on: read the meter inside. Over 12 V direct or 5 V alternating: stay in, [card 13](../cards/13-voltage-or-moved.md); less is no proof. Then post's breaker off, shore plug out, everything in the house unplugged, everybody out over the insulated steps but the one who takes the rear steps in, red switch outside off, one minute, measure frame to stake, [steps up](19-steps-at-the-doors.md), that one out last by the front, straps off. The red switch goes on again last of all, on [Before driving off](2-before-driving-off.md)** (order still to be tried).* <!-- electrical, M-46 -->
+**Before this page, everything still on: read the meter inside. Over 12 V direct or 5 V alternating: stay in, [card 13](../cards/13-voltage-or-moved.md); less is no proof. Then post's breaker off, shore plug out, everything in the house unplugged, everybody out over the insulated steps, red switch outside off, one minute, measure frame to stake, [steps up](23-taking-the-steps-off.md) (stopped until tried), the last one out by the front, straps off. The red switch goes on again last of all, on [Before driving off](2-before-driving-off.md)** (order still to be tried).* <!-- electrical, M-46 -->
 
 **(open) = nobody has chosen this part yet. The maker's manual wins over this page. A step fails: stay parked.** Alone or two: rules at the foot of [Unhitching](6-unhitching.md).
 

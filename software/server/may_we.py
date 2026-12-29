@@ -40,7 +40,7 @@ TICKS = {
     "s_lamps": ("sleep", "Cold night: alarm tested this evening, I see both green lamps NIGHT OK lit", 14),
     "t_storm": ("tow", "No storm watch or warning on the whole way", 3),
     "t_ice": ("tow", "No ice and no snow on the whole way", 3),
-    "t_packed": ("tow", "Packed by the loading plan, no cans with the water of an eye rinse in the truck; garden and dosing machine done by the list, the machine's two legs and diagonal on", 24),
+    "t_packed": ("tow", "Packed by the loading plan, no cans with the water of an eye rinse in the truck; garden and dosing machine done by the list, the machine's holder looked at", 24),
     "t_tanks": ("tow", "Tanks rinsed and drained: house level to 1°, valves open 3 minutes and a minute after the last run, as fast as ever, then shut", 24),
     "t_pipes": ("tow", "Both battery gas pipes folded down and caught, each one looked at", 4),
     "t_truck": ("tow", "Truck and its rear axle weighed: at most the numbers on its door label", 24),
@@ -57,6 +57,7 @@ NUMBERS = {
     "t_gust": ("tow", "Strongest gust on the whole way today, in mph", 3, 0, 200, "mph"),
     "t_total": ("tow", "Whole house on the scale, wheels and hitch together, in lb", 24, 1000, 30000, "lb"), "t_hitch": ("tow", "Hitch weight on the scale, house level, in lb", 24, 50, 10000, "lb")}
 NET = {"n_low": ("", "", 6, -60, 50, "°C"), "n_gust": ("", "", 6, 0, 200, "mph")}      # from a weather service, only when the owner has added one. It can only make an answer worse: a person must still type the forecast
+LAST_LOOK, BEDTIME = 20, 22      # o'clock, card 4: a half short at LAST_LOOK, leave then. The charge counts for the night from BEDTIME on: a battery read earlier proves nothing about the night, because evening and hot water still take from it (climate: a pass at 19:00 failed later on 67 of 152 frost nights, SIMULATED)
 COLD_TICKS, WIND_TICKS, SPEED_TICKS = ("s_post", "s_room", "s_garden", "s_lamps"), ("s_dry", "s_straps"), ("t_dry",)
 CARD = {"s_gas": "1-arriving", "s_hubs": "1-arriving", "s_placed": "16-anchors", "s_straps": "16-anchors", "s_dry": "16-anchors", "s_ground": "16-anchors", "s_steps": "1-arriving", "s_around": "3-every-day", "s_volts": "13-voltage-or-moved", "s_aisle": "3-every-day", "s_people": "12-first-evening", "s_fans": "3-every-day", "s_past": "0-which-card", "s_ways": "1-arriving", "s_exits": "1-arriving", "s_alarms": "1-arriving", "s_boxes": T.GAS, "s_heater": T.COLD, "s_storm": T.STORM, "t_packed": "8-packing-the-truck", "t_hitched": "7-hitching", "t_storm": T.STORM}
 LEAVE, WIND = "2-before-driving-off", "10-sway-or-burst-tyre"
@@ -153,6 +154,12 @@ def house(p, v, calm=()):
     if v.get("burner_on"): p.no(FIRM, "A heater with a flame runs", "Nobody sleeps while it runs, and nobody tows with it.", T.COLD)
 
 
+def early(p, hour, soc, need, card):
+    """True, with a reason, while it is too early in the day to say yes to the battery. From LAST_LOOK on a half that is short is a plain no, for the caller to say."""
+    if hour is not None and (hour >= BEDTIME or hour < MORNING or hour >= LAST_LOOK and min(soc) - .5 < need): return False
+    p.no(FIRM if hour is not None else UNKNOWN, f"Not yet: the battery counts from {BEDTIME}:00 on, after the last hot water. Now {min(soc)}%, it takes more than {need:g}%", f"Look at {LAST_LOOK}:00: short then, leave. Read it again at {BEDTIME}:00, and nobody in bed before.", card); return True
+
+
 def gusts(p, v, sources, measured):
     """The strongest gust of all that is known, in mph, or None. `sources`: [(key, words)]. `measured`: (strongest of the last hour, minutes it was watched). What is missing is a reason of its own and hides nothing."""
     told = [(p.said.get(p.now, k), f"{how}, {ago(p.said.age(p.now, k))}") for k, how in sources if p.said.get(p.now, k) is not None]; most, minutes = measured or (None, 0)
@@ -166,7 +173,7 @@ def gusts(p, v, sources, measured):
     return max([x for x, _ in told] + [x for x in (most, *(p.said.worst(p.now, k) for k, _ in sources if k in NUMBERS)) if x is not None], default=None)      # with what the roof has measured against a wrong forecast, also after the wind has dropped
 
 
-def sleep(v, said, now, L, measured=None):
+def sleep(v, said, now, L, measured=None, hour=None):
     """v: the last believed readings, not older than the bridge allows. L: limits.load()."""
     p = Page("sleep", said, now); house(p, v, CALM); shore = v.get("shore_ok")
     if v.get("mode") == "TRAVEL": p.no(FIRM, "The knob is on Travel", "Nobody sleeps in a hitched house, or before the legs, ladders and anchors are back.", "1-arriving")
@@ -204,7 +211,8 @@ def sleep(v, said, now, L, measured=None):
         if low < line: p.no(FIRM, f"Too cold: {deg(low)}, the line is {deg(line)} with {'both climate units' if have('s_garden') else 'the room unit only'}{' in strong wind' * windy}", "Nobody stays here at all, by day either: leave now." if low < L["low_c"] else "Leave before the night.", T.COLD)
         soc = [num(v.get(k)) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b")]; bed = num(v.get("t_room2"))
         if None in soc: p.no(UNKNOWN, "Cold night, and a battery half keeps silent about its charge", "It has to carry you if the outside power fails.", T.COLD)
-        elif min(soc) - .5 < L["shore_pct"]: p.no(FIRM, f"Cold night, and a battery half has room left: {min(soc)}%", f"More than {L['shore_pct']:g}% in both. It has to carry you if the outside power fails.", T.COLD)
+        elif early(p, hour, soc, L["shore_pct"], T.COLD): pass
+        elif min(soc) - .5 < L["shore_pct"]: p.no(FIRM, f"Cold night, and a battery half is too low: {min(soc)}%", f"Into the vehicle, leave now: it takes more than {L['shore_pct']:g}% in both. It has to carry you if the outside power fails.", T.COLD)
         if bed is None: p.no(UNKNOWN, "Cold night, and the thermometer at the bed is silent", "", T.COLD)
         elif bed <= L["bed_c"]: p.no(FIRST, f"Only {deg(bed)} at the bed on a cold night", "Asleep already? Dress, go to the vehicle, then pack.", T.COLD)
         if not have("s_lamps"): p.no(UNTOLD, "Cold night, and nobody has told that both green lamps NIGHT OK are lit", "Do the evening test at the bed. Only you can see them: this page is blind to them.", T.COLD)
@@ -213,12 +221,12 @@ def sleep(v, said, now, L, measured=None):
         need = L["battery_pct"]; soc = [num(v.get(k)) for k in ("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b")]
         if None in soc: p.no(UNKNOWN, "A battery half keeps silent about its charge", "It has to carry you through the night.", "5-without-a-hookup")
         elif not NIGHT_SWITCH: p.no(FIRM, "On battery nobody sleeps here yet", "The switch that puts water valves and water lamp off for the night is still to be built. With both on, a full battery is too small for a cool night.", "5-without-a-hookup")
-        if None not in soc and min(soc) - .5 < need: p.no(FIRM, f"Too little in a battery half for the night: {min(soc)}%, it takes more than {need:g}%", "Plug in or sleep elsewhere.", "5-without-a-hookup")
+        if None not in soc and not early(p, hour, soc, need, "5-without-a-hookup") and min(soc) - .5 < need: p.no(FIRM, f"Too little in a battery half for the night: {min(soc)}%, it takes more than {need:g}%", "Plug in or sleep elsewhere.", "5-without-a-hookup")
     p.open(L, "sleep"); p.ticks(COLD_TICKS + WIND_TICKS)
     return p.end(["Read card 12, First evening, aloud together. One \"no\" there counts more than this page.", "Look at the ways out and at the lamps by the bed once more. An alarm in the night counts more than this page.", "People who need help to leave, and pets, always have somebody with them. Alone or too tired to climb out: nobody sleeps here."])
 
 
-def tow(v, said, now, L, measured=None):
+def tow(v, said, now, L, measured=None, hour=None):
     p = Page("tow", said, now); house(p, v)
     top = gusts(p, v, (("t_gust", "typed in"), ("n_gust", "from the weather service, for this place only")), measured); p.number("t_gust", "Strongest gust on the whole way", WIND); road = None
     if top is not None and top > L["gust_go"]: p.no(FIRM, f"Gusts of {wind(top)}, over {wind(L['gust_go'])}: nobody sets off", "Wait for a calmer day.", WIND)
@@ -244,12 +252,12 @@ def tow(v, said, now, L, measured=None):
     return p.end(more)
 
 
-def both(v, said, now, L, measured, blind):
+def both(v, said, now, L, measured, blind, hour=None):
     """The two pages. Whatever goes wrong in here ends as a no."""
     if L is None: x = refuse("The limits from the handbook are missing on this server", "Use the printed cards."); return {"sleep": x, "tow": x}
     if blind: x = refuse("This server hears nothing from the house"); return {"sleep": x, "tow": x}
     out = {}
     for name, f in (("sleep", sleep), ("tow", tow)):
-        try: out[name] = f(v, said, now, L, measured)
+        try: out[name] = f(v, said, now, L, measured, hour)
         except Exception as e: out[name] = refuse(f"This page has a fault ({type(e).__name__})", "Use the printed cards.")
     return out

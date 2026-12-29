@@ -7,7 +7,7 @@ TH-01 is an open design for one towable house for two people. It is meant to gro
 
 ## What fails today, and what is still to be shown
 
-We keep a list of [59 things that must be true before anyone sleeps in the house or tows it](reports/gate-4/before-people.md). By our own sums **29 fail, 24 are still to be shown and 6 hold in part. All of them still need proof.** The worst among them:
+We keep a list of [60 things that must be true before anyone sleeps in the house or tows it](reports/gate-4/before-people.md). By our own sums **29 fail, 25 are still to be shown and 6 hold in part. All of them still need proof.** The worst among them:
 
 **Sleeping in it**
 
@@ -43,7 +43,7 @@ Any one of these is enough:
 
 1. **Our own sums say people could die in it,** by fire, gas, heat, shock or on the road.
 2. **The parts still clash with each other.** Some reports still describe older trailers and floor plans. Where two files differ, treat both as wrong.
-3. **All testing lies ahead.** Each of the [25 computer tests](reports/gate-4/virtual-tests.md) still has to pass in full, and all [74 real tests](reports/gate-4/physical-tests.md) are waiting to start.
+3. **All testing lies ahead.** Each of the [25 computer tests](reports/gate-4/virtual-tests.md) still has to pass in full, and all [76 real tests](reports/gate-4/physical-tests.md) are waiting to start.
 4. **Every professional signature is still missing.** What needs a professional is in [SAFETY.md](SAFETY.md).
 
 ## How far each thing is

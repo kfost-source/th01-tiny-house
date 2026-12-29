@@ -26,7 +26,7 @@ Walking surfaces more than 762 (30 in) over the ground need a guard in US house 
 - **Beam:** steel tube 40 x 40 x 3, lies across under the plate in a square sleeve 50 x 50 x 4 through the inner end of each holder's arm, 116 inside the holder's outer face, middle at z 674. A 10 pin with a clip locks it.
 - **Post:** aluminium 40 x 40 x 4, 1.0 m, stands in a socket on the beam's end, pinned, in a sleeve of plastic. It stands 420 off the flight's middle at the rear door, 530 at the front one. Plastic shims in socket and sleeves: without them the rail's top would swing about 50.
 - **Rail:** glass-fibre tube 38 x 5, 365 long, in a saddle with two clamp rings, 160 inside and 41 inside the holder's outer face. **One of its two pins out, and it folds down along the post.**
-- **Other side:** the open door leaf, held at 90 degrees by a stay, closes it. The stay is still to be drawn. **Below the rail it stays open: a small child can pass. A net, about 0.3 kg, is the next thing to draw.**
+- **Other side:** the open door leaf, held at 90 degrees by a stay, closes it ([its sizes](steps-on-and-off.md#the-glass-doors-stay)). **Below the rail it stays open: a small child can pass. A net, about 0.3 kg, is the next thing to draw.**
 
 | Part | Times to yield, rear; front | Asked |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ C was looked at closely: [MORryde StepAbove](https://www.rvupgradestore.com/MORr
 - **Two links a side,** glass-fibre tube 50 x 25 x 6, one on the rear crossbars, one on the front ones. Pivots 18, smooth stainless shafts with 600 yield and flat heads, in aluminium plugs, with a sleeve of 26 in the link. Rubber pads keep the links 5 apart when folded.
 - **Tie bars,** aluminium 40 x 5, join the two pivots of every level. The links pull the two crossbars apart with up to 2 kN a side, in everyday use too; the bars take it instead of the grating's clips.
 - **Slings:** two on each side, each strong enough alone, round the plate's front crossbar and the first tread's rear one, inside the holders. Slack on level ground, tight at 65 degrees. Each at most 10 thick with its sleeve (ASSUMED). Framed notches, 94 deep and 85 wide clear, in the first tread let them rise free: 15 of air at the stop, 12 with the slings stretched. **They are a hole at the step's back edge: the trial looks at feet there.**
-- **Foot:** two panels of 13 at the lowest tread, outside the links, pinned to the heads of its pivots, each on **two nylon wheels of 80 x 24 that roll outward.** The wheels sit on the panel's inner face, right under the links and pivots, so the weight goes straight up. Two captive screws hold a panel. The four lowest pivots are of a harder stainless steel (860 yield, ASSUMED). Board: 1.2 m along the flight, 0.8 across, 60 past the wheels on each side. If a wheel sticks, the panel's smooth lower edge slides.
+- **Foot:** two panels of 13 at the lowest tread, outside the links, pinned to the heads of its pivots, each on **two nylon wheels of 80 x 24 that roll outward.** The wheels sit on the panel's inner face, right under the links and pivots, so the weight goes straight up. Two captive screws hold a panel. The four lowest pivots are of a harder stainless steel (860 yield, ASSUMED). Board: 1.2 m along the flight, 0.8 across, 60 past the wheels on each side; made as two lanes of 200 x 15 birch plywood with two flat bars between them, 5.6 kg ([why](steps-on-and-off.md#ground-boards)). If a wheel sticks, the panel's smooth lower edge slides.
 - **Handrail** on treads 1 and 3. A steel knee, tube 38 x 38 x 3 in a plastic sleeve, stands upright in the socket and past the links, steps outward 221 to 259 above the tread and goes on 220 deep into the hollow glass-fibre post of 50, glued in. Two steel bands, 60 high and 4 thick, sit tight round the post, at its foot and round the knee's upper end, so the tube is kept from splitting. The rail's tube turns in clamp rings on the posts, so it swings with the links. It stands 410 off the flight's middle at the rear door, 530 at the front one. **That leaves a gap of 80 or 200 between tread and post foot,** a point for the trial with small children in mind. Flights are the same at both doors, knees differ.
 - **Socket** of 50 outside, in an aluminium cage between the two crossbars: front cheek 12, rear cheek 22 thick, a plate of 10 round the socket's mouth, a collar at its lower end. The grating has a framed opening of 50 x 50 for the knee. Two sockets a flight, on the side away from the door's hinge; so each flight is made left-handed or right-handed.
 - **Cage's bolts:** four of 16, stainless of class 109, level through the crossbars at half height, 20 and 249 from the flight's middle. Hexagon heads on washer plates 24 x 38, whose tab bends up against a flat of the head as the lock; thread in steel inserts in the cage, greased, thread glue forbidden. **28 Nm gives 10.9 to 15.9 kN of pull (friction ASSUMED). That keeps the joint shut, and each bolt is thick enough to hold when it has come loose.** Tightened again after a day and a week, looked at at every hanging. The front cheek lies flat on its crossbar, so nothing stands in the socket's way; the rear cheek reaches its crossbar over welded blocks of 28 x 38 x 24. The outer bolts pass through the pivots' plugs, the inner ones through a glued aluminium filler. The two slings lie between the bolts, at 177 and 215.
@@ -136,6 +136,8 @@ This table and the room for sinking hold **on the board only.** If the house sli
 - Its rail tube, posts with their glued knees, foot panels with wheels (80 thick) and both arms, each 0.7 m long, need a tied place there as well.
 
 ## Who takes them in, and in what order
+
+> **Overtaken on 2026-12-28 by [steps-on-and-off.md](steps-on-and-off.md):** a stand on wheels carries the flight while latches are opened. Folded in the truck the front flight is 188 high, 235 to 423 over the bed.
 
 **Leaving, two people, truck still in front of the house**
 
@@ -217,7 +219,7 @@ Two programs with the same beams, twenty-eight cases, the flight's own weight in
 
 ## Open
 
-- **Landing's rail:** the leaf's stay, a net below the rail, and a second program's look at beam and post.
+- **Landing's rail:** the door maker's word on the leaf's stay, a net below the rail, and a second program's look at beam and post.
 - **Real parts for the cage's bolts are still to be named:** head, lock and thread insert. The insert drawn here leaves only 1 mm of wall for its two threads. A bolt that turned out by itself would let the rail fall.
 - **Posts with their glued knees** still have to be drawn into the folded packet; 2 to spare in height.
 

@@ -15,8 +15,8 @@
 
 - [ ] Climate units, hob off, every plug out. <!-- controls -->
 - [ ] **[Garden](9-garden-on-the-road.md) first:** tanks at 25 L (7 gal), **roots wet.*** <!-- controls, guides -->
-- [ ] Knob to Travel. **Water heater's breaker off the evening before; its water still scalds. House water: mild all the way, [page 15](15-water-after-a-move.md), else [page 11](11-water.md).** **Drinking tank and both waste tanks: waste tanks rinsed, house level to 1° (17 mm in a metre), valve open at least 3 minutes and until one minute after the last run, then shut. Waste tanks after the red switch.** Note the minutes. **Slower than before? A blocked hole: clear it, or stay parked,** whatever the gauge says.* <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
-- [ ] Dosing machine, can empty, two legs, diagonal on, no acid aboard, tray dry. Refrigerator stays on. <!-- dosing, SAF-15, controls -->
+- [ ] Knob to Travel. **Water heater's breaker off the evening before; its water still scalds. House water: mild all the way, [page 15](15-water-after-a-move.md), else [page 11](11-water.md).** **Drinking tank and both waste tanks: waste tanks rinsed, house level to 1° (17 mm in a metre), valve open at least 3 minutes and until one minute after the last run, then shut. Waste tanks after the red switch.** **Slower than before? A blocked hole: clear it, or stay parked.*** <!-- SAF-34, SAF-05, SAF-22, controls, guides -->
+- [ ] Dosing machine: can empty, holder on, both legs tight, no acid aboard, tray dry. Refrigerator stays on. <!-- dosing, SAF-15, controls -->
 - [ ] Every latch, vent, skylight, **window and door shut:** an open one nearly doubles the pull on the garden glass.* <!-- SAF-05, windows -->
 - [ ] Garden window fogged **between** its panes? No drive in strong wind or frost.* <!-- windows -->
 
@@ -24,18 +24,17 @@
 
 - [ ] **First the [meter inside](7-hitching.md): over its limit stay in.*** <!-- electrical, M-46 -->
 - [ ] Drinking water: 12 L (3 gal) sealed, soft pouches, on the heated cab's floor.*† <!-- M-42, guides -->
-- [ ] Ground panels out? **Dry only: switch off, unplug.** Wet: hands off.† <!-- SAF-09, M-43 -->
 - [ ] Shore lead, hoses, screens off or in. <!-- SAF-05 -->
-- [ ] **Red switch off, then [both steps](19-steps-at-the-doors.md): rear first; last person out by the front. Then [packing part 1](8-packing-the-truck.md), before the truck backs under.*** <!-- SAF-05, SAF-40 -->
+- [ ] **Red switch off, then [both steps](23-taking-the-steps-off.md): rear first; last person out by the front. Then [packing part 1](8-packing-the-truck.md), before the truck backs under.*** <!-- SAF-05, SAF-40 -->
 - [ ] All of [Hitching](7-hitching.md).* Anchors stay, caps on. <!-- SAF-05, SAF-17, SAF-27 -->
 - [ ] **Both battery gas pipes (planned) folded, caught, each looked at:** raised, 16 ft (5 m) high.* <!-- SAF-01, SAF-05 -->
-- [ ] Tyre pressure. Wheel nuts: torque wrench. Outdoor units' frame: welds whole, all cross bolts in.* <!-- SAF-31, SAF-08, shell -->
+- [ ] Tyre pressure. Wheel nuts: torque wrench. Outdoor units' frame: welds whole, all cross bolts in.* **Units mounted: stay parked until their shaking trials pass.*** <!-- SAF-31, SAF-08, shell -->
 - [ ] **Last: chocks back in, start the battery: [page 18](18-starting-the-battery.md).*** <!-- electrical, SAF-27 -->
 
-**Weigh, write it down**
+**Weigh**
 
 - [ ] Total shown: 12,250 lb (5,557 kg) or less. <!-- SAF-05 -->
-- [ ] **House level.** Hitch weight: **at least 18.8% of the house's weight, at most 2,700 lb (1,225 kg), always at least 2,360 lb (1,070 kg).***† Else stay parked, move things, weigh again. <!-- SAF-38, M-47, guides -->
+- [ ] **House level.** Hitch weight: **at least 18.8% of the house's weight, at most 2,700 lb (1,225 kg), always at least 2,360 lb (1,070 kg).***† Too light: things out of kitchen row and rear first, into stairs, entrance cupboard, within [their limits](8-packing-the-truck.md). Weigh again, else stay parked. <!-- SAF-38, M-47, guides -->
 - [ ] **Truck's rear axle, whole truck: at most its door label.** Else stay parked. <!-- SAF-38, guides -->
 - [ ] **Front wall and bed deck empty.** Hitch too heavy: empty the stairs first.* <!-- SAF-38, sway -->
 
@@ -49,4 +48,4 @@
 - [ ] After 50 miles: wheel nuts again. <!-- SAF-31 -->
 
 ---
-\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-42, M-43, M-45 and M-47 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-42, M-45 and M-47 in the [list](../../interfaces/mismatches.md).

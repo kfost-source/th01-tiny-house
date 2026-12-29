@@ -101,7 +101,7 @@ def test_peroxide_dose():
     import disinfect as X; r = X.main(); assert r["peroxide_3_percent_l"] * 30 / D["water_tanks"]["drinking"]["litres"] == pytest.approx(.3, abs=.002) and r["left_mg_l"]["with_one_rinse_of_20_l"] < .5 and X.STRENGTH <= 30      # never more than 3%
     t = (C.HERE.parent.parent / "reports/gate-2/water-after-a-move.md").read_text(encoding="utf-8"); assert f"About {r['hands_min']['day_1']} minutes of work on the first day and {r['hands_min']['day_2']} on the second" in t
 def test_quick_drain():
-    import drain_time as X; r = X.main(); w = r["linked handles, heater drain 8 mm"]; assert w == [6.9, 10.4, 13.9] and r["linked handles, heater drain 6 mm"][1] > 10      # the report's numbers
+    import drain_time as X; r = X.main(); w = r["linked handles, heater drain 8 mm"]; assert w == [6.6, 8.5, 11.2] and r["linked handles, heater drain 6 mm"][1] > 10      # the report's numbers
     assert X.job(2, 6, False, 1) > sum(s[2] for s in X.STEPS) + X.LOOK      # the look waits for the slowest outlet
 def test_tanks_run_dry():
     import run_dry as X; r = X.main(); assert max(v["1 deg"] for v in r["stays_l"].values()) < 2 and max(v["2 deg"] for v in r["stays_l"].values()) < 5      # the departure check trusts "empty" under 5 L
@@ -111,7 +111,7 @@ def test_tanks_run_dry():
     assert X.hz(.69, .075) == pytest.approx((9.81 * .075) ** .5 / 2 / .69, rel=.03)      # shallow water: a wave there and back
     assert D["water_tanks"]["drinking"]["fall"] == .03 and not {"D5", "D8"} & {q["id"] for q in D["used"]}      # gone with DEC-076
 def test_water_off_grid():
-    import offgrid_water as X; r = X.main(); w = r["ways"]; assert w["today"]["lasts"] == 2.3 and w["today"]["ends_first"] == "drinking" and r["today_with_two_canisters_days"] == 2.7      # floor plan 5: 165 L; two carried canisters of 15 L
+    import offgrid_water as X; r = X.main(); w = r["ways"]; assert w["today"]["lasts"] == 2.3 and w["today"]["ends_first"] == "drinking" and r["today_with_two_canisters_days"] == 2.3      # floor plan 5: 165 L; two carried canisters of 15 L bring nothing more since the grey side rests at 75% (2026-12-28), 2.7 before
     assert r["week"]["today"]["dirty_l"] == pytest.approx(7 * r["carried_away_for_one_more_day_l"], abs=1) and r["week"]["today"]["one_bag_is_enough"]; assert w["shorter showers, less at the taps"]["lasts"] == 2.8 and w["the same, shorter flushes, 6 L"]["lasts"] == 2.9 and all(sum(X.USE[k] for k in X.INTO if X.INTO[k] == c) == pytest.approx(D["used_l_day"][n], abs=.15) for c, n in (("grey", "front, grey"), ("kitchen", "rear, kitchen")))
 def test_frost_water_ends_away_from_the_ways_out():
     def away(p):
@@ -120,7 +120,7 @@ def test_frost_water_ends_away_from_the_ways_out():
         return min(o)
     under = max(away((x, y)) for x in range(0, 4800, 50) for y in range(-137, 2284, 50)); assert 1850 < under < 2000 and away(D["collected_outlet"]["under_the_house"]) == pytest.approx(1508, abs=5)      # no place under the house is 2 m from every way out; the battery takes the best one
     assert away(D["collected_outlet"]["hose_end"]) >= 2000
-    R = D["rear_corner_outlet"]; assert away(R["hose_end"]) == pytest.approx(2108, abs=2) and away(R["pipe"][-1]) == pytest.approx(1045, abs=2) and R["pipe"][0] == [q["at"] for n, q in D["floor_drains"].items() if n.startswith("pump")][0]      # with the hose 2.1 m, without it 1.0
+    R = D["rear_corner_outlet"]; assert away(R["hose_end"]) == pytest.approx(2108, abs=2) and away(R["pipe"][-1]) == pytest.approx(940, abs=2) and R["pipe"][0] == [q["at"] for n, q in D["floor_drains"].items() if n.startswith("pump")][0]      # with the hose 2.1 m, without it 0.9
     assert not any("DV-108" in n for n in D["floor_drains"])      # the kitchen's frost water stays in the house
 def test_frost_water_of_kitchen_and_front_corner_drops_through_air():
     F = D["indoor_funnels"]; N = D["nodes"]; K = D["corner_drain"]; assert list(F) == ["kitchen"] and set(F["kitchen"]["valves"] + K["valves"]) == {"DV-108", "DV-109", "DV-110", "DV-111"} and F["kitchen"]["joins"] in {q["id"] for q in D["used"]}
@@ -169,8 +169,14 @@ def test_roof_vent_keeps_its_distance_and_misses_one_hatch():
     sys.path.insert(0, str(ROOT / "garden")); import feed_tank as T; r = D["rear_tank_vent"]["outside_mm"] / 2; near = lambda b: min(math.hypot(max(b[0] - x, 0, x - b[1]), max(b[2] - y, 0, y - b[3])) - r for x, y, z in way[2:] if True)
     assert all(near(b) > 0 for n, b in T.FEED.items()) and near(T.PAN) > 0 and near(T.TANK["box"]) > 0
 def test_heater_drains_over_the_frames_hole():
-    h, f = D["heater_outlet"], yaml.safe_load((ROOT / "chassis/frame-v1.yaml").read_text(encoding="utf-8"))["floor_holes"]["heater_drain"]; x, y, z = h["pipe"][-1]; assert [x, y] == f["house_at"] == D["floor_drains"]["heater: DV-103, 107"]["at"] and h["outside_mm"] < f["hole"] and z + 845 <= 440
-    a = h["funnel"]; assert all(a[0] < v[0] < a[1] and a[2] < v[1] < a[3] and v[2] > a[5] and v[2] == D["nodes"][n]["z"] * 1000 for n, v in h["valves"].items()) and h["hose_end"] == D["collected_outlet"]["hose_end"]
+    h, f = D["heater_outlet"], yaml.safe_load((ROOT / "chassis/frame-v1.yaml").read_text(encoding="utf-8"))["floor_holes"]["heater_drain"]; x, y, z = h["pipe"][-1]; assert [x, y] == D["floor_drains"]["heater: DV-103, 107"]["at"] and math.dist([x, y], f["house_at"]) <= 2 and h["outside_mm"] < f["hole"] and z + 845 <= 440
+    a, w = h["sump"]["box"], h["sump"]["weir"]; assert all(a[0] < v[0] < a[1] and w["y"] < v[1] < a[3] and v[2] > w["z"] and v[2] == D["nodes"][n]["z"] * 1000 for n, v in h["valves"].items()) and h["hose_end"] == D["collected_outlet"]["hose_end"]
+def test_a_stuck_flap_floods_nothing():
+    import plumbing_points as X; r = X.stuck_flap(); h = D["heater_outlet"]; a, b, c = h["second_way"]["pipe"]; x, y, _ = h["relief_pipe"]["way"][-1]; s = h["sump"]; d7 = next(q for q in D["used"] if q["id"] == "D7"); assert r["highest_water_z_leaning_1_degree"] < r["first_burst_highest_z"] < r["lid_z"] and r["room_l"]["at 90%"] < r["comes_l"] < r["room_l"]["at its own stop"] and r["grey_days_at_its_stop"] >= 2.0
+    assert a[2] + 16 < s["box"][5] and a[2] - h["second_way"]["bore_mm"] / 2 < s["weir"]["z"] and b[2] - 16 >= 0 and a[2] > b[2] > c[2] and a[2] + 16 < 50 and d7["at"] == b[:2] and s["box"][0] < x < s["box"][1] and s["box"][2] < y < s["weir"]["y"] and h["relief_pipe"]["way"][-1][2] > s["weir"]["z"]
+def test_front_tank_breathes_through_the_rear_vent():
+    v = D["front_tank_vent"]; g, t, r = v["grey"], v["toilet"], D["rear_tank_vent"]["way"]; f = D["used_tanks"]["front"]["box"]; assert g[-1][:2] == r[-1][:2] and r[-2][2] < g[-1][2] < r[-1][2] and all(a[2] < b[2] for a, b in zip(g, g[1:])) and all((b[2] - a[2]) / math.dist(a[:2], b[:2]) >= .0195 for a, b in zip(g[1:], g[2:])) and t[-1][:2] == g[0][:2] and t[-1][2] > 1000
+    assert all(f[0] + 30 < p[0] < f[1] - 30 and f[2] + 30 < p[1] < f[3] - 30 for p in (g[0], t[0]))
 def test_vessels_and_flap_can_be_reached():
     g, c = D["gauge_valves"], D["rear_tank_overflow"]["cap"]; assert set(g) == {n for n in D["nodes"] if n.startswith("AC-")} and c["at"] == D["rear_tank_overflow"]["way"][3][:2] and c["draw_out_to_z"] - c["z"][1] >= D["rear_tank_overflow"]["flap"]["z"][1] - D["rear_tank_overflow"]["flap"]["z"][0]
     near = min(math.dist((p[0] + t / 50 * (q[0] - p[0]), p[1] + t / 50 * (q[1] - p[1])), c["at"]) for p, q in zip(D["rear_tank_vent"]["way"], D["rear_tank_vent"]["way"][1:]) for t in range(51)); assert near - 16 - c["across"] / 2 >= 15      # the vent passes beside the flap's way out
@@ -227,9 +233,15 @@ def test_no_drain_over_the_battery():
     assert all(not 2540 < q["at"][0] < 3760 for q in D["used"]); b = D["used_tanks"]["rear"]["box"]; x, y = D["floor_drains"]["pump, suction, cold: DV-104, 106, 102"]["at"]; assert b[0] >= 3775 and y + 30 < b[2] and x - 30 > 3712
     import run_dry as X; assert min(X.hz(c / 1000, .023) for c in X.cells((b[2] + 34, b[3] - 34), D["used_tanks"]["rear"]["walls_y"], 4)) > .75      # a quarter full it swings well above the house's 0.5
 def test_leaks_above_the_battery_stay_in():
-    import leak_ways as X; r = X.main(); assert r["hole_l_s"] == pytest.approx(.74, abs=.01) and r["no_second_tank"]["front_days_all_water"] == 1.7 and r["garden_floor"]["water_mm"]["3 deg"] < X.FLOOR["rim"]
+    import leak_ways as X; r = X.main(); assert r["hole_l_s"] == pytest.approx(.74, abs=.01) and r["no_second_tank"]["front_days_all_water"] == 1.4 and r["garden_floor"]["water_mm"]["3 deg"] < X.FLOOR["rim"]
     t = X.tub(1000, 500, 300, 345); assert t["highest_water_mm"] == pytest.approx(300 * .5 / .53 + .0524 * 770, abs=1)      # by hand: the water spreads into the gap, then leans
 def test_smaller_tanks(): import tank_sizes as X; r = X.main(); assert r["today"]["litres"]["drinking"] == 200 and 12 < r["all about two days"]["saves_kg"] < 15 and r["one day"]["saves_kg"] > 25
 def test_the_tanks_drain_pipe_clears_the_ties():
     import leak_path as X; d = X.TANK_DRAIN; z = lambda x: 55 - d["fall"] * (d["start"] - x)      # mm, bottom of the pipe over the floor
     assert z(2590 - 30) > 25 + 5 and z(2590 - 30) < 40 and all(q["id"] != "D6" for q in D["used"])      # solid ties 25 high; one 40 high would be hit at x 2,590; the dosing machine has no pipe to the tank (DEC-057)
+def test_water_treatment_has_its_own_fixings():
+    import bay_holder as X; r = X.main(); H = X.H
+    assert all(q["pull_kn"] < .8 * q["allowed_kn"] for q in r["plates"].values()) and all(a < b for a, b in r["bending_n_mm2"].values()) and max(r["bands"]["one_strap_n_mm2"], r["bands"]["one_band_n_mm2"]) < 50
+    assert all(g["kg"] >= sum(g["parts"].values()) for g in H["groups"].values()) and sum(g["kg"] for g in H["groups"].values()) == 24.5
+    assert min(v[0] for v in r["room"]["piece_to_nearest_neighbour"].values()) >= 1 and min(r["room"]["plates"].values()) >= 50 and r["room"]["machine_ends_before_the_first_plate_mm"] == 118 and r["room"]["bolt_to_plate_edge_mm"] >= 30 and all(q["share_of_shells_limit"] < 1 and q["pull_kn"] <= .64 for q in r["plates"].values()) and max(H["groups"]["pressure tank"]["a"]) <= 4600 and r["room"]["plates_end_before_the_corner_angle_mm"] == 6
+    m = 12.5 * 9.81 * 4 * 1.5 * .113 / .14 / 1000; assert .5 * m < r["pull_on_the_hardest_bolt_kn"]["pressure tank"] < m + .37      # by hand: 0.59 kN pair on two upper bolts, all of it on one if the other is open, with half the weight

@@ -12,7 +12,7 @@
 
 ## The off-grid table
 
-**This table replaces every earlier one.** The battery of DEC-055: two MG RS230, 23.6 kWh in two halves that are never joined. Six roof panels, no garden, two people at home every day (`final_table.py`). Days a year normal / saving / hookup; then **nights with enough power without a hookup under the rule in force** (low of +10 °C or warmer, battery full enough), and in brackets the nights a draft rule would allow. The draft is not in force.
+**Its hookup days are replaced since 2026-12-28 by [the renewed household list](../gate-2/household-power.md): 187 to 272 days a year, because the relays draw 74 W where this count held 12.** This table replaced every earlier one. The battery of DEC-055: two MG RS230, 23.6 kWh in two halves that are never joined. Six roof panels, no garden, two people at home every day (`final_table.py`). Days a year normal / saving / hookup; then **nights with enough power without a hookup under the rule in force** (low of +10 °C or warmer, battery full enough), and in brackets the nights a draft rule would allow. The draft is not in force.
 
 **Nobody sleeps aboard with this battery until a fire engineer has judged its gas (DEC-055).** The nights say only what the power would allow.
 

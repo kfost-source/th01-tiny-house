@@ -2,6 +2,8 @@
 
 2026-12-27, third version, design stage, loads by hand and by simulation; pull tests are planned. House draft 11, climate's [tray page](../gate-3/tray-fit.md) (792268ac). An engineer checks all of it before a build. Kurt's computer still needs a copy.
 
+> **Newer: [shell-open-points.md](../gate-3/shell-open-points.md) (DEC-083, 2026-12-28).** It wins on the posts (20 x 3), the studs at the feet, the foam behind the two upper bolts at the corner, and the mount's weight (9.5 kg).
+
 **In short**
 
 - **The wall arms as drawn in draft 11 fail with the units 35 cm higher:** 6.7 kN on one bolt at 3 g with another bolt open, 2.6 allowed. **Two aluminium uprights with three bolts each cure it:** 0.91 kN a bolt on the road, 1.16 in the 45 m/s storm. **There the wall's foam stands at to slightly over our own limit, about 62% of its strength.**

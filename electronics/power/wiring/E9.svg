@@ -2,9 +2,9 @@
 <text x="20" y="58" font-size="12.5" text-anchor="start" fill="#b3261e">Concept, NOT FOR CONSTRUCTION. No part bought, built or tested. All contacts drawn without power.</text>
 <text x="20" y="84" font-size="12" text-anchor="start" fill="#222">• The router hangs on both halves, so the phone message gets out with one half dead. The alarm boards also have a phone unit of their own; nobody counts on either.</text>
 <text x="20" y="100" font-size="12" text-anchor="start" fill="#222">• Every water valve is shut by its spring without power. Pump, tank valve and house valve share one chain: leak tape, 15 minutes of pumping, low pressure, full or empty tank. Only a person lets the water back. A leak behind a wall without a tape is not found in 60 s.</text>
-<text x="20" y="116" font-size="12" text-anchor="start" fill="#222">• THE CHAIN HOLDS: leak tapes in a row, each with a resistor at its end: dish at the foot of the bath cover, dish behind the sink cupboard, floor of the sink cupboard, tray under the whole water bay, floor behind the shower&#x27;s sheets in both gaps, both ends of the drinking tank&#x27;s tray, rim of the funnel</text>
-<text x="20" y="132" font-size="12" text-anchor="start" fill="#222">under the heater&#x27;s drains; four frost sensors at 5 °C (water bay, heater bay, sink cupboard at the outer wall, box in the shower&#x27;s front corner, that one screwed to the metal between both valves). The person&#x27;s reset counts only with all nine drain knobs shut. It takes pump, both main valves and the water</text>
-<text x="20" y="148" font-size="12" text-anchor="start" fill="#222">heater.</text>
+<text x="20" y="116" font-size="12" text-anchor="start" fill="#222">• THE CHAIN HOLDS: leak tapes in a row, each with a resistor at its end: dish at the foot of the bath cover, dish behind the sink cupboard, floor of the sink cupboard, tray under the whole water bay, floor behind the shower&#x27;s sheets in both gaps, both ends of the drinking tank&#x27;s tray, the closed sump</text>
+<text x="20" y="132" font-size="12" text-anchor="start" fill="#222">round the heater&#x27;s drains and relief valves; four frost sensors at 5 °C (water bay, heater bay, sink cupboard at the outer wall, box in the shower&#x27;s front corner, that one screwed to the metal between both valves). The person&#x27;s reset counts only with all nine drain knobs shut. It takes pump, both main</text>
+<text x="20" y="148" font-size="12" text-anchor="start" fill="#222">valves and the water heater.</text>
 <text x="20" y="164" font-size="12" text-anchor="start" fill="#222">• SMOKE OR A HOB ALARM stops the pump and shuts the house valve until a person resets the alarm; the hob alarm also cuts the hob, over both its contactors: the drinking pipes pass near the hob, and water on burning oil is a danger.</text>
 <text x="20" y="180" font-size="12" text-anchor="start" fill="#222">• HOT WAITS FOR COLD: lamp, house valve, cold side over 1.3 bar, pump side under pressure, then both hot valves (KHW, PS-101). At the end the hot valves shut 5 s before the house valve. KHW only keeps them shut longer: the trips stand behind it as before.</text>
 <text x="20" y="196" font-size="12" text-anchor="start" fill="#222">• Trip A and trip B against scalding share no part, no fuse and no valve.</text>
@@ -13,7 +13,7 @@
 <text x="20" y="244" font-size="12" text-anchor="start" fill="#222">• TWO COLD SWITCHES, PS-102 and PS-104: stuck on &#x27;cold is there&#x27;, either one leaves the cold taps to the other and hot water shut without cold. Stuck on &#x27;low&#x27;: cold runs, hot rests, the lamp burns on and line 480 calls; asleep on battery cold runs two minutes, then rests till morning: use the canister.</text>
 <text x="20" y="260" font-size="12" text-anchor="start" fill="#222">TWICE A YEAR: pull one plug, open a cold tap, it has to run while hot rests; then the other plug. Three lights beside the relays, taps shut: HOUSE VALVE SHUT and HOT SHUT burn, NO PUMP PRESSURE is dark; it burns after a drain. With a tap OPEN, HOUSE VALVE SHUT goes dark: burning on, KZS is stuck and would</text>
 <text x="20" y="276" font-size="12" text-anchor="start" fill="#222">hide a house valve that stands open beside a dark lamp. The program calls when IN_HOUSE_SHUT stays while water flows. To buy: KHW and KZS with forcibly guided contacts by their maker&#x27;s sheet.</text>
-<text x="20" y="292" font-size="12" text-anchor="start" fill="#222">• Waste tank at 90% shuts the house valve by wire. The acid rinse may not hang on this switch (SAF-46): still open.</text>
+<text x="20" y="292" font-size="12" text-anchor="start" fill="#222">• Front dirty tank: 75% on its grey side or 90% on its toilet side shuts the house valve by wire, all year, so that heater, coil and front pipes always find room there if the flap of the heater&#x27;s drain sticks. The acid rinse may not hang on this switch (SAF-46): still open.</text>
 <rect x="8" y="340" width="1945" height="88" fill="#fff"/>
 <text x="14" y="380" font-size="13" text-anchor="start" fill="#777" font-weight="bold">901</text>
 <text x="142" y="368" font-size="11.5" text-anchor="end" fill="#00695c" font-weight="bold">V24E</text>
@@ -260,8 +260,15 @@
 <path d="M1212 1112V1204M1330 1112V1204" stroke="#00695c" stroke-width="2" fill="none"/>
 <path d="M1330 1112H1381.0M1397.0 1112H1448M1381.0 1100V1124M1397.0 1100V1124" stroke="#00695c" stroke-width="2" fill="none"/>
 <text x="1389" y="1095" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LW90</text>
-<text x="1389" y="1137" font-size="9.3" text-anchor="middle" fill="#444">Waste tank under 90%</text>
-<path d="M1448 1112H1576" stroke="#00695c" stroke-width="2"/>
+<text x="1389" y="1137" font-size="9.3" text-anchor="middle" fill="#444">Front dirty tank,</text>
+<text x="1389" y="1148" font-size="9.3" text-anchor="middle" fill="#444">toilet side under 90%</text>
+<path d="M1448 1112H1499.0M1515.0 1112H1566M1499.0 1100V1124M1515.0 1100V1124" stroke="#00695c" stroke-width="2" fill="none"/>
+<text x="1507" y="1095" font-size="12" text-anchor="middle" fill="#222" font-weight="bold">LG75</text>
+<text x="1507" y="1137" font-size="9.3" text-anchor="middle" fill="#444">Front dirty tank,</text>
+<text x="1507" y="1148" font-size="9.3" text-anchor="middle" fill="#444">grey side under 75%,</text>
+<text x="1507" y="1159" font-size="9.3" text-anchor="middle" fill="#444">contact in the</text>
+<text x="1507" y="1170" font-size="9.3" text-anchor="middle" fill="#444">chamber toward the</text>
+<path d="M1566 1112H1576" stroke="#00695c" stroke-width="2"/>
 <rect x="1576" y="1097" width="86" height="30" rx="0" fill="#fff" stroke="#00695c" stroke-width="2"/>
 <text x="1619" y="1116" font-size="11.5" text-anchor="middle" fill="#222" font-weight="bold">XV102</text>
 <path d="M1570 1112V1133H1668V1112" stroke="#00695c" stroke-width="1.5" fill="none"/>

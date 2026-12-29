@@ -11,7 +11,7 @@
 | Rear landing | **No flame, smoking or grill within 3 m at least of the outdoor units, landing included; engines 10 m from the house, as SAF-23 says. At a gas alarm the rear door is no way out:** the trays reach over both its sides |
 | Order of the gas fans | **Stays as written, provisional,** with a condition: every other alarm is shown to be blind to this gas before a valve is opened. **New: the unit's own fan stops with its compressor** |
 | Garden's rear post | Strength and the shared wall plate belong to shell and garden. For the gas only two things count, section 4 |
-| Dirty tank's vent against our air intakes | **4.59 and 4.14 m level, 3.05 asked: fits.** The front tank's vent has no place yet; section 5 says where it may stand |
+| Dirty tank's vent against our air intakes | **4.61 and 4.14 m level, 3.05 asked: fits.** The front tank's vent joins it (plumbing) |
 | Damp air in Minneapolis | Garden lamps at 80% there: 95.3% of the hours, 95 asked, about 18 g of food a day less |
 
 ## 1. A person under the rooms' unit
@@ -63,7 +63,7 @@ The landing's holders end 65 beside the outdoor units, the plate itself perhaps 
 | --- | --- | --- |
 | Refrigerant alone, warning or alarm | **run on; the unit's own fan stops with its compressor** | they thin the gas: 33% in place of 141 at pump height, if the tray catches it. The unit's own fan would blow it past the tray: 58 to 96% |
 | Smoke, battery gas, unknown gas or carbon monoxide, alone | **stop** | together they push 266 L/s from the ceiling to the floor. In 30 s that is 29% of the rooms' air, in 60 s 57%: people would lose the clear air near the floor |
-| **Two at once, refrigerant among them** | **stop** | a fire is the likelier and faster killer. **The price is high:** in a fast leak then 141% at the pump, 525 at the face, 601 on the lid, and pump, lamp and machine may still have power, because the warning takes up to a minute and the alarm up to 30 s. So people leave at the first sound, whichever it is |
+| **Two at once, refrigerant among them** | **stop** | a fire is the likelier and faster killer. **The price is high:** in a fast leak then 141% at the pump, 525 at the face, 601 on the lid, and pump, lamp and machine have power until the fans' air switches open (wiring's lines 442 and 443, delay still to be tried). So people leave at the first sound, whichever it is |
 | Dead sensor, dead gas fan | the others run on; compressors, hob and machines stop | as wired |
 
 Looked at: refrigerant always wins (fans would stir a real fire's smoke), and stopping a minute late (costs the clear air just while people leave). Both out. **This is the order wiring and interface sheet already hold; it stays provisional until a fire engineer agrees.**
@@ -76,16 +76,53 @@ It holds on paper, 1.71 times to yield. What is left is a wall plate for rail B 
 
 ## 5. Tank vents and our air
 
-The hole called "bed air intake" (far wall, x 120 to 340) is meant to feed the fresh-air exchanger: the flat duct over the stairs starts there ([quiet-air.md](../gate-2/quiet-air.md)). **The piece from its end (y 1,612) to the exchanger (y 853) is undrawn,** and "fresh air intake" would be the better name. The second hole that draws air in is the hood's flap (x 360 to 860).
+The hole called "bed air intake" (far wall, now x 90 to 310) is meant to feed the fresh-air exchanger: the flat duct over the stairs starts there ([quiet-air.md](../gate-2/quiet-air.md)). The piece from its end to the exchanger is drawn by interior, with the exchanger's ports ASSUMED; "fresh air intake" would be the better name. The second hole that draws air in is the hood's flap (x 360 to 860).
 
 | Level distance, m | Fresh air intake | Hood's flap | Asked |
 | --- | --- | --- | --- |
-| Rear tank's vent, 4,376 / 104 (plumbing's newest way) | 4.59 | 4.14 | 3.05: **fits** |
-| Our own used air, exchanger's outlet on the other long side | 2.49 | 2.42 | 3 (SAF-14, [order sheet](../../manufacturing/order-sheets/06-air.md)): **misses.** Over the roof the way is about 2.95. The outlet has to go rearward, x 2,113 or more for 3 m level from the intake, or the maker's sheet allows less: layout |
-| Hood's outlet | 3.59 | 3.07 | 3: fits |
+| Rear tank's vent, 4,376 / 104 (plumbing's newest way) | 4.61 | 4.14 | 3.05: **fits** |
+| Our own used air: outlet slot in the sun wall, x 50 to 190 ([interior's newest place](../gate-2/plan-5-places.md), DEC-084) | 2.42 level, **3.105 as a string over the roof** | 3.14 as a string | 3, the exchanger's maker 3.048: **by the string it fits on paper, 57 mm over the maker's** |
+| Hood's outlet | 3.62 | 3.07 | 3: fits |
 
-- **Front dirty tank's vent: no place found in plan or plumbing file.** The tank lies right under the intake. To keep 3.05 m level from both holes the vent has to leave the roof **at x 2,946 or more at the sun side's edge (y 60), 3,658 in the middle, 3,902 at the door side.** For plumbing.
+- **Front dirty tank's vent: settled by plumbing** ([plumbing-open-points.md](plumbing-open-points.md)). It joins the rear tank's vent and leaves the roof there. A roof vent of its own would have to stand at x 2,946 or more at the sun side's edge.
+- **The string counts, for our own used air.** The 3 m come from the [order sheet](../../manufacturing/order-sheets/06-air.md); SAF-14 now holds a line of its own for them, measured as a string. [ASHRAE 62.1, appendix B](https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_1_2022_ag_20240430.pdf) measures from outlet to intake along the shortest "stretched string", nearest point to nearest point. The standard for homes, [62.2, addendum f](https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_2_2022_f_20240221.pdf), asks 3 m and names no way of measuring there; its exceptions use the string, one of them 1.5 m between an inlet and an outlet of the same home (SOURCED, both read through a page reader).
+- **Tank vents and battery vent stay measured level,** stricter on purpose.
+- **Bath window open: the exchanger runs on.** Some used air comes back through the window. Most of it should leave again, because the exchanger draws from the bath (ASSUMED; wind can push it into the rooms). The sleepers' fresh air enters on the other wall. **A pause would take that air away, and a stuck window contact would do it unseen.** Only the higher step for damp (45 L/s) may rest while a window is open. In humid summer weather the window stays shut while the house dries.
+- **The alarms' order stays:** smoke, battery gas, unknown gas or carbon monoxide stop the exchanger; at refrigerant alone it runs on. If its fan dies, the spare fan takes over.
+- **Where outlet and intake go:** the next part.
 - **Battery gas mouth, 1.33 m from the tank vent:** with the fire review. Climate's fans stop at battery gas; both intakes then draw nothing.
+
+### Outlet and intake as slots flush with the walls
+
+The old outlet ended 170 over the bath window, a way out. A duct outdoors, as climate proposed, makes the house too wide for the road. Interior's answer: two slots in the side walls. Climate asked for larger ones, 25 lower, and [shell says yes](shell-open-points.md) (section 4b, branch gate3/shell-open-points, 50e61300): **outlet x 50 to 190, z 1,980 to 2,110 in the sun wall; intake x 90 to 310, z 2,215 to 2,325 in the far wall;** flat duct at the wall z 2,299 to 2,395. `sim/moisture/outlet_slots.py`, all CALCULATED by hand formulas from mostly ASSUMED inputs.
+
+**Climate agrees with the places, provisional, for drawing. String, pressure at 45 L/s and the shorter silencer pass on paper with the ducts interior fitted. SAF-40 stays unmet until the frost trial.**
+
+| Point | Result | |
+| --- | --- | --- |
+| String | 450 up, 2,420 across, 235 down: **3.105 m** | Ours asks 3.000. The [maker's manual](https://renewaire.com/wp-content/uploads/2025/11/EV_PremiumMAN_300733_001_JUN26.pdf) asks 10 ft, 3.048, from an exhaust outlet and leaves the way of measuring open (read through a page reader). **Passes by 57 mm;** a tape on the finished house decides |
+| Pressure, 15 L/s | about 15 Pa in each stream | fits easily |
+| **Pressure, 45 L/s, real sizes** ([interior](../gate-2/plan-5-places.md), branch gate2/plan-5-places, 018b0330; `sim/air-exchanger/real_ducts.py`) | **132 Pa used air, 123 fresh,** with 25 of insulation on every side. Largest pieces: 43 the two turns in the sun wall, 28 the 160 x 160 behind the exchanger, 28 the outlet slot, 24 the cold ducts | The maker's table gives 181 Pa outside the box at that flow, clean filters counted in. **Passes, 49 Pa to spare** |
+| **Dirty filters** | 35 Pa more if the filters' own loss doubles (ASSUMED; a quarter of the 129 Pa over core and filters is the filter): 167 of 181 Pa | **Passes on paper, 14 Pa left. The bench decides:** with 70 Pa more 43.7 L/s come, with every loss a third higher and 35 more 43.3. The maker asks for new filters every three months; a [finer MERV 13 one](https://renewaire.com/wp-content/uploads/2025/11/EV_PremiumMAN_300733_001_JUN26.pdf) costs flow and stays out |
+| Snow at the intake | the slot now reaches 26 over the flat duct's floor, so snow can blow straight in | The rise inside the wall that kept snow down ([under 1 m/s](https://www.csemag.com/articles/using-louvers-to-prevent-snow-intake/), SOURCED for a tall chamber) is nearly gone. **In snowfall the 45 L/s step rests;** the slot's floor slopes outward, screen and slot are looked at daily in snow, and the grille's blades close that upper strip on the straight way (interior draws them; their loss comes out of the 49 Pa) |
+| **Noise at the bed, 15 L/s, used-air silencer 840 long** | 23.4 dBA from the exchanger, 23.1 with 1,000 | The used air is a quiet way: 14 dBA at the pillow; the box through the bed wall makes 22. 28.3 are allowed for everything but the garden. **Passes in the good case.** So the shorter one costs 0.3 dB on paper. **Careful case, a silencer that takes off only 15 or 10 dB: 29 to 33, over the 28.3.** The mock-up with the real fan decides |
+
+**Frost beside the outlet, one night at -20 °C, 15 L/s, wind of 1 m/s along the wall all night.** The used air leaves at about 0 °C with 4 g/m³ of water, some 5 kg a day.
+
+| Part, as cold as the outdoors | Distance | Frost in 8 hours |
+| --- | --- | --- |
+| Bath window's hinges and front edge | 0.31 m | about 0.4 kg/m², a few millimetres of loose frost; 0.7 in weaker wind |
+| Bed window on the sun wall, its near edge | 1.15 m | about 0.03; 0.1 in weaker wind |
+
+- **Better than before, still a risk.** Frost gathers for as long as the wind stays: about 1.1 kg/m² at the bath window in 24 hours. The wind blows toward one of the two windows at a time, bath or bed. The bed window on the far wall should stay clear of this air (ASSUMED; wind over the roof is left out of the sum). SAF-40 asks for two ways from each bed.
+- **Today the [winter routine](../../handbook/routines/5-winter.md) keeps everybody away at 3 °C or colder, so nobody sleeps beside this frost.** For the time after the cold tests, provisional: at 0 °C or colder both windows on the sun wall are opened fully before bed **and again in the morning.** Damp room air can freeze on a cold seal, so the seals are wiped dry, and an hour later each window is opened a crack once more. Ice comes off hinges, seals and ladders. One that sticks: nobody sleeps there that night.
+- **Trial, -20 °C, three days and nights in a row, evening opening included, 15 L/s, then 45 if that step may run in frost:** a fan blows 0.5 to 1 m/s along the wall, first toward the bath window, then toward the bed window, then over the roof. Each morning all three windows open within 10 seconds with 89 N or less (SYS-011), and both ladders work; the power box's lid opens, and the red switch can be reached and pulled. Smoke in wind, windows open, shows how much comes back in.
+- **Falling ice.** A piece of 0.2 kg (ASSUMED) has about 4 J at a head bent over the low power box, x 100 to 1,100, where the shore cable plugs in: it hurts and can cut. **The red switch sits round the corner, on the lower front wall at y 30** ([wiring-plans.md](wiring-plans.md)); whoever pulls it stands beside the slot's front end. The box has one hatch, x 205 to 485, with a lid that stands open as a sloping roof with a rim ([wiring-post-and-relays.md](wiring-post-and-relays.md), DEC-091). So **the sill falls from both ends to one drip nose at x 90 to 95,** at most 8 mm proud of the wall: 110 mm ahead of the hatch and about 230 mm behind the red switch's box, whose rear edge is at x -139 (CALCULATED from the drawings; wind can still blow drops further). The box itself begins at x 100, so its end seam has to be tight against drips. Ice on the sill is knocked off from the side with a broom before anybody bends there. If the trial shows icicles, a warm cable of 2 to 4 W goes into the sill (wiring).
+- **Condition for the noise:** the 1.2 m of 160 duct between exchanger and the bed-side silencer gets a soft, sound-absorbing lining that air may touch, inside the 25 already counted. A flexible duct of 110 inside would cost about 18 Pa more. **Bare, the pillow gets 32 dBA.** Sound figures: the maker's [sheet of February 2026](https://renewaire.com/wp-content/uploads/2025/09/Res-Sound-Data-0226.pdf), behind hard duct on the used-air side (SOURCED); rooms, walls and the silencer's loss by length ASSUMED. SYS-010, 30 dBA with everything running, stays unmet as before. By day at 45 L/s about 33 dBA at the bed, 37 to 40 in the careful case.
+- **What gives way first is the step: 45 L/s stays the aim, 40 or more is accepted on the bench.** 40 L/s needs 104 of 219 Pa, and 170 with every loss a third higher and dirty filters. Hours between 40 and 60% humidity then (SIMULATED, `sim/moisture/damp_step.py`): the same within 0.1 in four cities; **Minneapolis at even garden light 94.8 in place of 95.4, so it misses the 95 asked.** At its plants' real light it stays at 93.1, which misses too, and at 95.4 with lamps at 80% (`garden/drying_no_duct.py` with that step), which passes. 35 L/s would cost Minneapolis 1.6 points at even light: below 40 another exchanger is looked for.
+- **Ports: ASSUMED still.** The maker's drawing decides; used and fresh pair may be swapped, says its sheet, and any mounting position is allowed.
+- **Interior and CAD:** shell's cuts; grille blades at the intake; soft lining in the duct ahead of the bed-side silencer. The maker's collars take round ducts of 6 or 8 in (152 or 203) and ask for at least 1 m of duct on each. **The way from the bath to the exchanger is short, 0.35 m and the silencer:** the manual's metre is met only with the silencer counted.
+- **A separate reader found six points** (red switch looked for in the wrong box, an evening rule that could freeze a window shut, wider ducts without room, and smaller ones); all worked in, read by their author only, and so are the figures for shell's final cuts. **A further reader checked ducts, filters and noise:** bends in the walls left out, a poor filter result kept back, two words too strong; all worked in, read by their author only.
 
 ## 6. Damp air in Minneapolis
 
@@ -103,15 +140,29 @@ Trials PT-47 (plywood copy) and PT-20 (finished house), before any gas valve is 
 
 **If the valves outdoors become real:** the same test with 10 g let out in a minute, for the unit at rest.
 
-**The garden's new tank stand** (branch gate3/garden-tank-stand, 0f1714e8): **yes, provisional, on the conditions of [climate-draft12.md](climate-draft12.md), section 6.** The lid at 287 under the fan is better than 257: with every fan off about 215% of the burnable limit on it in place of 246, counted for a leak through four holes; from one place the table above gives 429 at the older height. Still far over. The top-up valve (x to 4,511, z to 1,725) stands 5 ahead of the fan's box, 36 to its sun side and 145 under it, the suction line 3 ahead and about 221 under it: both at the stream's edge, so they take little of its air (judged by eye, the air contact of that fan shows it). Kept free: everything under the box between lid and fans, x 4,516 to 4,676, y 80 to 660. The gas test reads at the valve too.
+**The garden's new tank stand** (branch gate3/garden-tank-stand, 0f1714e8): **yes, provisional, on the conditions of [climate-draft12.md](climate-draft12.md), section 6.** The lid at 287 under the fan is a little better than 257. The top-up valve (x to 4,511, z to 1,725) stands 5 ahead of the fan's box, 36 to its sun side and 145 under it, the suction line 3 ahead and about 221 under it: both at the stream's edge, so they take little of its air (judged by eye, the air contact of that fan shows it). Kept free: everything under the box between lid and fans, x 4,516 to 4,676, y 80 to 660. The gas test reads at the valve too.
+
+**Which figure counts for that yes: the leak through one place.** A tray that leans, or a crack right over one fan, sends most of the gas to one hole. The four-hole figure holds only for an even share, which nobody has shown.
+
+| One-minute leak, lid of the garden's tank, average / middle | 257 under the fan | 287, the new stand |
+| --- | --- | --- |
+| **Every fan off, through one place: this one counts** | 429 / 601% | **391 / 547%** |
+| Every fan off, shared evenly by four holes: the mild end | 246 / 344 | 215 / 301 |
+
+- **The yes holds at 391 too, for drawing only,** and it rests on the power cut, since either figure is far over what burns: pump P-501, its lamp and top-up valve XV-104 lose power as soon as one gas fan's air is missing (wiring's lines 442, 443, 440, 910), and people leave. On paper only, to be tried. Without the tank the same stream would fall on past the screen and thin to 101 / 141% at the drinking pump, so the tank keeps richer gas at face height.
+- **New weak point, with the fans running.** Our 33% under the rooms' unit (41 with one fan dead), and the 47 and 67 with the tank, which build on the garden unit's higher 41 and 56, count on an even share too. If one fan of four gets half the gas its stream has 46% on average, 62 in the middle; **if it gets all of it, 86 and 118: it can burn,** and pump and lamp keep power until the sensor warns, up to a minute, perhaps the whole leak. **The power cut on missing air gives no help here, because every fan turns. The only protection today is that the gas valves stay shut.** The same holds for the garden's unit. From about 60% of the gas at one fan the middle passes 75%, the mark where the tank moves under the stairs; earlier still with the lid's turning back (CALCULATED).
+- **So the gas test changes:** the gas is let out over each fan in turn, at the unit's two ends and with the tray leaning 3°, tank in place, besides the even leak. The worst reading counts for the 75%. If the share is uneven, a sheet with holes over the fans that spreads the gas is tried first. Until that test is passed the gas valves stay shut (step C5).
 
 ## 8. For the others
 
+- **Shared numbers, PT-47:** leak over each fan in turn and with the tray leaning (section 7); lid 391% on average at the new stand's height.
 - **Shared numbers:** the blind-detector trial of section 3 as a new test; the doorway and landing as places of PT-47; SAF-25's text stays. Lamps' setting for damp places.
 - **Guides:** the daily routine asks for the unit off and a quiet sensor; both units off and "gas fans seen running" are missing there. Card 6 lets the rooms unit's own fan run on in a leak: it has to stop, the gas fans run on. "Keep off the rear steps" at the tray alarm. Sign on the glass door.
-- **Plumbing:** the front tank's vent.
 - **Wiring and control program:** the units' own fans stop with their compressors at refrigerant; ICD-07 left that to climate.
-- **Layout:** exchanger's outlet and the undrawn piece of its duct.
+- **Layout, interior and CAD:** shell's final cuts, grille at the intake, soft lining ahead of the bed-side silencer (section 5).
+- **Order sheet 06:** bench run at 45 L/s with 135 Pa outside the box, clean filters first, then half-loaded ones; 40 L/s or more is accepted.
+- **Wiring:** the hatch's lid as a roof (DEC-091); the sill drips at x 90 to 95, clear of hatch and red switch. **Yes to the frost heater's order on a weak post:** its fast step may rest, the everyday step goes on. At which battery level a frost night on a post wakes people: [post-night-alarm.md](post-night-alarm.md), it stays at 80%.
+- **Guides:** after the cold tests: both sun-side windows opened evening and morning at 0 °C or colder, seals wiped dry; ice off the sill before anybody bends over the power box.
 - **Fire:** order of the fans, places of the smoke alarms.
 - **Buying:** ask first for a unit whose maker allows shut-off valves outdoors.
 - **Weight:** 0 now; about 2 kg if the valves come.
@@ -119,3 +170,7 @@ Trials PT-47 (plywood copy) and PT-20 (finished house), before any gas valve is 
 ## 9. Reader
 
 One fresh separate reader (Claude): "not yet", twelve findings, worked in above. The worst: the reason for stopping the fans claimed that all sparks are off by then; pumping down lacked a stop for a leaking unit; the joint at head height was left out of the landing's sum; "no engine within 3 m" would have allowed one at 4. **These mends are read by their author only.**
+
+A second fresh reader read the points on the exchanger's outlet in section 5: verdict "not yet", seven findings, the worst of them ice at the escape window. All are worked in or named open; these mends are read by their author only.
+
+A third fresh reader checked the lid figures and the uneven share in section 7: figures confirmed by their own sums, six findings on wording and on the power cut, worked in and read by their author only.

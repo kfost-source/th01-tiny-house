@@ -1,0 +1,82 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What the house of floor plan 5 really draws, line by line, 2026-12-28. Read by household.py. It renews the older house's list (energy_full and energy_winter in params/th01.yaml) and holds the relays and the climate standby as lines of its own.
+# warm is 0 for all that stands in the power bay: it is sealed from the rooms and open to outdoor air.
+# kWh a day AT THE MACHINE. normal: living normally off the grid. saving: the saving mode of the twin. hookup: on a post.
+# bus: how it gets there from the battery (table below). a: share on battery half A. warm: share of it that ends as heat in the rooms (A). garden: true = only with a garden. food: true = the food model works it out or already books it itself, so leave it out there.
+# src: S maker's sheet, C calculated from the drawings, M simulated, A assumed. where: the page or file that owns the number.
+bus:
+  "48 V":     {eff: 1.0,  src: C, why: "straight from the battery's bus"}
+  "24 V":     {eff: 0.98, src: C, why: "only the part that grows with the load, 2.5 W at 158 W (wiring-last-points.md); the 15 W fixed stand as a line of their own"}
+  "24 V bar": {eff: 0.95, src: A, why: "the same and two diodes in a row, about 0.9 V of 25 (wiring-night-water.md)"}
+  "coils":    {eff: 0.94, src: A, why: "61 W of small coils behind converters and diodes at 0.93, 13 W of large ones straight on 48 V"}
+  "120 V":    {eff: 0.95, src: S, why: "inverter with its load, best point; its 11 W at rest stand as a line of their own"}
+wire_loss: 0.02           # A, as in the twin
+
+lines:
+  # --- what keeps people out of danger, on day and night
+  relays and contactors:                {normal: 1.77, saving: 1.77, hookup: 2.4, bus: coils, a: 0.8, warm: 0.0, src: C, where: "electronics/power/wiring.yaml at 3beac442, coil by coil: 111 coils, 79 W by day, 78 by night, solar cut-offs open at dusk, mean 73.8 W; on a post 103 W by day. Coil figures S (Elesta 0.36 and 0.5 W, Gigavac 2 W), timers A"}
+  alarms, gas, water and salt sensors, escape lights, radio: {normal: 0.612, saving: 0.612, hookup: 0.612, bus: 24 V bar, a: 0.7, warm: 0.9, src: A, where: "system.yaml: 8 + 8 + 6 + 3.5 W"}
+  gas fans in the two trays:            {normal: 0.432, saving: 0.432, hookup: 0.432, bus: 24 V, a: 0.5, warm: 0.5, src: S, where: "drying-duct.md: 16 W at the fans, 18 with their converters, always on"}
+  leak sensors at the climate units:    {normal: 0.072, saving: 0.072, hookup: 0.072, bus: 24 V, a: 0.5, warm: 1.0, src: A, where: "gas-leak-fix.md, 3 W"}
+  bed door's magnet and its charger:    {normal: 0.072, saving: 0.072, hookup: 0.072, bus: 24 V, a: 0.5, warm: 1.0, src: A, where: "bed-smoke-door.md, 3 W at most"}
+  earth-leak sensors on the roof leads: {normal: 0.072, saving: 0.072, hookup: 0.072, bus: 24 V, a: 0.5, warm: 0.5, src: A, where: "ground-panels, three at 1 W"}
+  # --- air
+  fresh-air exchanger, everyday step:   {normal: 0.384, saving: 0.384, hookup: 0.384, bus: 120 V, a: 1.0, warm: 0.5, src: A, where: "15 L/s, 16 W, SAF-14. Its fast step stands with the climate"}
+  second fresh-air fan:                 {normal: 0.12, saving: 0.12, hookup: 0.12, bus: 24 V, a: 0.0, warm: 0.5, src: A, where: "wiring-night-water.md, 5 W day and night"}
+  bed fan, mixing fans, transfer fan:   {normal: 0.19, saving: 0.19, hookup: 0.19, bus: 24 V, a: 0.0, warm: 1.0, src: A, where: "SYS-006: 5 + 8 + 6 W, about 10 h"}
+  hood and shower fan:                  {normal: 0.046, saving: 0.03, hookup: 0.09, bus: 120 V, a: 0.0, warm: 0.3, src: A, where: "60 W for 0.7 h, 8 W for 0.5 h"}
+  climate units waiting:                {normal: 0.15, saving: 0.12, hookup: 0.24, bus: 120 V, a: 0.8, warm: 0.3, src: A, where: "5 W each; the garden's unit only while inverter B is on"}
+  # --- control
+  six controllers with sensors and screen: {normal: 0.432, saving: 0.432, hookup: 0.432, bus: 24 V bar, a: 0.7, warm: 1.0, src: A, where: "controls.md: 22 W, less the 4 W of coils now counted one by one"}
+  home server:                          {normal: 0.132, saving: 0.115, hookup: 0.132, bus: 24 V, a: 1.0, warm: 1.0, src: A, where: "network study, DEC-086: 5.5 W (4.5 to 7), computer still to be tried; rests on dark battery nights"}
+  phone-network router:                 {normal: 0.072, saving: 0.072, hookup: 0.072, bus: 24 V, a: 0.5, warm: 1.0, src: S, where: "3 W, maker's sheet"}
+  satellite dish:                       {normal: 0.4, saving: 0.125, hookup: 0.6, bus: 24 V, a: 1.0, warm: 0.0, src: S, where: "25 W; 16, 5 and 24 h (A)"}
+  # --- what the power system uses itself
+  two battery boxes with their cell boards: {normal: 0.514, saving: 0.514, hookup: 0.514, bus: 48 V, a: 0.5, warm: 0.0, src: S, where: "wiring-last-points.md: 8.7 W each (S) and 2 W each (A); they hang outdoors"}
+  two 24 V converters, fixed part:      {normal: 0.72, saving: 0.72, hookup: 0.72, bus: 48 V, a: 0.5, warm: 0.0, src: A, where: "wiring-last-points.md: 15 W each, careful, still to be measured. Another maker's: 4 W (S)"}
+  inverters switched on:                {normal: 0.33, saving: 0.264, hookup: 0.53, bus: 48 V, a: 0.8, warm: 0.0, src: S, where: "11 W each; A all day, B about 3 h while cooking, 24 h on a post. Hours in which B runs for a climate unit or a warm tray are added hour by hour"}
+  solar controllers at rest:            {normal: 0.036, saving: 0.036, hookup: 0.036, bus: 48 V, a: 0.5, warm: 0.0, src: S, where: "maker's tables: 10 and 20 mA"}
+  # --- water
+  tap valves held open:                 {normal: 0.18, saving: 0.06, hookup: 0.4, bus: 24 V, a: 1.0, warm: 0.9, src: C, where: "main valve 10 W by day, 16 h, the others only while water is wanted (lines 905 to 908); on a hose the city valve too"}
+  drinking pump, water lamp, flush pump: {normal: 0.02, saving: 0.015, hookup: 0.02, bus: 24 V, a: 0.5, warm: 0.5, src: C, where: "57 W and 28 W for 0.2 h, 120 W for 0.02 h"}
+  hot water:                            {normal: 1.6, saving: 1.6, hookup: 2.1, bus: 120 V, a: 1.0, warm: 0.5, src: C, where: "power-savings page: short showers, jacket on the tank, kept hot all day by the germ rule. Hot water itself is forbidden until its trial"}
+  # --- living
+  cooking:                              {normal: 0.9, saving: 0.5, hookup: 1.2, bus: 120 V, a: 0.0, warm: 0.7, src: A, where: "params 1.2; 0.9 with less oven, 0.7 with a pressure cooker, 0.5 is one hot meal"}
+  lights and room devices:              {normal: 0.8, saving: 0.5, hookup: 1.0, bus: 24 V, a: 0.8, warm: 1.0, src: A, where: "params 1.0; daily-power page"}
+  refrigerator:                         {normal: 0.45, saving: 0.45, hookup: 0.45, bus: 24 V, a: 0.0, warm: 1.0, src: S, where: "small compressor model, daily-power page; one of 35 dBA still to be found"}
+  # --- only with a garden (household part; lamps, drying and the climate units belong to the food model)
+  garden pumps:                         {normal: 1.32, saving: 0.33, hookup: 1.32, bus: 24 V, a: 0.0, warm: 1.0, garden: true, src: A, where: "system.yaml: 55 W day and night, a quarter of it in the saving mode"}
+  dosing machine:                       {normal: 0.864, saving: 0.216, hookup: 0.864, bus: 24 V, a: 0.0, warm: 1.0, garden: true, src: S, where: "ICD-01: 36 W; a quarter of the time in the saving mode is A"}
+  garden fan with its flap:             {normal: 0.096, saving: 0.072, hookup: 0.096, bus: 24 V, a: 0.0, warm: 1.0, garden: true, src: S, where: "garden-flap.md: 2.4 W at 60 L/s and 1.5 W for the flap"}
+
+# Worked out hour by hour from the weather, so they stand outside the sums above
+climate:
+  heating:                  {column: heat_w, bus: 120 V, a: 1.0, food: true}
+  cooling:                  {column: cool_w, bus: 120 V, a: 0.5, food: true}
+  drying:                   {column: dry_w, bus: 120 V, a: 0.0, food: true}
+  fans of units and exchanger's fast step: {column: fan_w, bus: 120 V, a: 0.5, food: true}
+frost:                      # living in it; for an empty house the pipes are drained instead
+  trays: {w_per_k: 9.4, holds_c: 4.5, only_under_c: 3.0, most_w: 184, bus: 120 V, a: 0.0, src: C, where: "meltwater.md, tray-fit.md"}
+  tanks: {w_per_k: 4.2, holds_c: 6.5, only_under_c: 99, most_w: 120, bus: 48 V, a: 0.5, src: C, where: "water/plumbing/freeze.py"}
+
+# What could win days back. w: W less at the machine, all day, on one line; kwh: new kWh a day on lines, normal / saving; house: other settings of the house model
+levers:
+  "every coil held by an electronic circuit at less current":  {cut: {relays and contactors: 15}, state: "idea, ASSUMED: about 15 W; the relay must still fall open when power goes, also from a failed circuit, and pull in again hot (70 °C) after a blink", who: wiring}
+  "relays at half their draw (goal, way still open)":          {cut: {relays and contactors: 37}, state: "goal; same conditions", who: wiring}
+  "24 V converters that rest at 5 W, not 15":                  {cut: {"two 24 V converters, fixed part": 20}, state: "measure ours first; another maker states 4 W", who: wiring}
+  "travel and garden controllers asleep":                      {cut: {six controllers with sensors and screen: 4}, state: "decided for now, still to be built", who: controls}
+  "inverters in the economy setting":                          {cut: {inverters switched on: 2.75}, state: "decided for now, after a trial with climate units and exchanger; the maker's search mode is forbidden on A, it would stop the fresh air", who: electrical}
+  "gas fans at 85 and 95% speed":                              {cut: {gas fans in the two trays: 4}, state: "only once a real tray is measured at 110 L/s or more (drying-duct.md); full speed until then", who: climate}
+  "dish on for 5 hours a day":                                 {kwh: {satellite dish: [0.125, 0.125]}, state: "habit", who: household}
+  "one hot meal a day":                                        {kwh: {cooking: [0.5, 0.5]}, state: "habit", who: household}
+  "fewer or shorter showers (hot water 1.2, 0.95)":           {kwh: {hot water: [1.2, 0.95]}, state: "habit", who: household}
+  "damp rooms warmed to 20.5 C only, without a garden":        {house: {warm: 0.0}, state: "control setting; damper rooms", who: climate}
+  "rooms at 18 C in winter":                                   {house: {warm: 0.0, heat_set: 18.0}, state: "habit; with the setting above", who: household}
+  "both battery halves loaded alike (upper bound)":           {even: true, state: "nothing saved, only shared: which supply carries the 24 V bar, which half heats the water", who: wiring}
+  "eight ground boards of 2.3 kW in all":                     {boards: 2.3, state: "forbidden for now: loose panels may be connected on no ground yet (ground-panels, PR 87)", who: electrical}
+sets:
+  "wiring's three: coil circuits, frugal converters, controllers asleep": ["every coil held by an electronic circuit at less current", "24 V converters that rest at 5 W, not 15", "travel and garden controllers asleep"]
+  "the three habits": ["dish on for 5 hours a day", "one hot meal a day", "fewer or shorter showers (hot water 1.2, 0.95)"]
+  "wiring's three and the three habits": ["every coil held by an electronic circuit at less current", "24 V converters that rest at 5 W, not 15", "travel and garden controllers asleep", "dish on for 5 hours a day", "one hot meal a day", "fewer or shorter showers (hot water 1.2, 0.95)"]
+  "the same, halves alike": ["every coil held by an electronic circuit at less current", "24 V converters that rest at 5 W, not 15", "travel and garden controllers asleep", "dish on for 5 hours a day", "one hot meal a day", "fewer or shorter showers (hot water 1.2, 0.95)", "both battery halves loaded alike (upper bound)"]
+  "the same, halves alike, and the eight ground boards": ["every coil held by an electronic circuit at less current", "24 V converters that rest at 5 W, not 15", "travel and garden controllers asleep", "dish on for 5 hours a day", "one hot meal a day", "fewer or shorter showers (hot water 1.2, 0.95)", "both battery halves loaded alike (upper bound)", "eight ground boards of 2.3 kW in all"]

@@ -70,7 +70,7 @@ Likely minutes for one adult, quickest and slowest in brackets.
 
 Likely hands-on minutes before people may go in: 32.3 today, 27.3 recommended, 20.8 with all changes, plus what is left of the 10 minutes of airing.
 
-S15 (eight ground panels) and S17 (outside screens) are not in Home mode here: next day, or when wanted.
+S17 (outside screens) is a job for the next day, or when wanted, and stays out of Home mode here.
 
 ## Who does what, recommended changes, likely minutes
 

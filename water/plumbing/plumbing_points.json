@@ -118,15 +118,15 @@
   "one_mat_holds_5_c_down_to_c": -27
  },
  "overflow": {
-  "metres": 1.33,
-  "kg": 0.21,
+  "metres": 1.26,
+  "kg": 0.2,
   "litres_a_second_before_the_notch": 0.39,
   "the_same_one_degree_out": 0.32,
   "falls": true,
-  "pipe_ends_from_the_door_m": 1.01
+  "pipe_ends_from_the_door_m": 0.9
  },
  "overflow_end": {
-  "open_down_to_c": -31
+  "open_down_to_c": -39
  },
  "vent": {
   "bath window": {
@@ -166,9 +166,9 @@
    "ok": false
   },
   "bed air intake": {
-   "m": 4.61,
-   "level_m": 4.59,
-   "over_its_top_m": 0.5,
+   "m": 4.65,
+   "level_m": 4.61,
+   "over_its_top_m": 0.57,
    "ok": true
   },
   "hood air flap": {
@@ -182,6 +182,20 @@
    "on the road": 0.53,
    "ok": false
   }
+ },
+ "stuck_flap": {
+  "litres_a_second": 0.152,
+  "stands_over_the_weir_mm": 9.7,
+  "pipe_falls": 0.013,
+  "highest_water_z_leaning_1_degree": 44,
+  "first_burst_highest_z": 142,
+  "lid_z": 170,
+  "comes_l": 22.5,
+  "room_l": {
+   "at 90%": 9.9,
+   "at its own stop": 24.8
+  },
+  "grey_days_at_its_stop": 2.3
  },
  "pressure_to_spare_bar": {
   "at_rest_over_opening": 0.5,
@@ -197,7 +211,7 @@
  },
  "clash": [],
  "weight": {
-  "draft_13_kg": 1.44,
+  "draft_13_kg": 2.29,
   "added_kg": 1.81,
   "likely_sum_before_kg": 5668,
   "limit_kg": 5670,

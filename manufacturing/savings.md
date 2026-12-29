@@ -4,8 +4,8 @@
 
 ## Answers
 
-- **Only about $19,300 of the $165,800 for parts rests on a published price of the very part.** The 20 dearest lines make up $154,000: $10,500 with such a price, $55,000 with the price of something like it, $88,600 pure guess. Looking the prices up did not move the total. (The cost page shows more for parts, $182,400: that is the average near the middle of the draws, and guesses run over more often than under. This page adds up the likely values.) "Published" is not the same as right: it includes solar panels at an exchange rate from memory, and a hood, a pressure tank and lamps that do not fully do what the design needs.
-- **Ways that lose little save about $34,500,** from about $457,500 to $423,000. Those you will notice save up to $23,300 more. The rest cost warmth, weight, an unsolved safety question or the machine the owner chose; they are not recommended as things stand.
+- **Only about $15,800 of the $162,300 for parts rests on a published price of the very part.** The 20 dearest lines make up $150,500: $7,000 with such a price, $55,000 with the price of something like it, $88,600 pure guess. Looking the prices up did not move the total. (The cost page shows more for parts, $178,500: that is the average near the middle of the draws, and guesses run over more often than under. This page adds up the likely values.) "Published" is not the same as right: it includes solar panels at an exchange rate from memory, and a hood, a pressure tank and lamps that do not fully do what the design needs.
+- **Ways that lose little save about $34,500,** from about $452,600 to $418,100. Those you will notice save up to $23,300 more. The rest cost warmth, weight, an unsolved safety question or the machine the owner chose; they are not recommended as things stand.
 - None is meant to weaken a safety rule, but all except those on hall and tools need a new check or a new signature first. Several add weight, and the house has none to spare.
 
 ## The 20 dearest parts lines
@@ -20,14 +20,14 @@
 | 6 | Battery ring, cross tubes, fire floor, guard, gas pipes, control boxes | $8,000 | guess | No quote and no price in any study. Rough sum by weight; the two control boxes have a shop price, $849 each ([Bluemarine](https://bluemarine.com/products/mg-master-lv-24-48v)) | 2026-12-25 |
 | 7 | Cables, breakers, switches, ducts | $7,000 | guess | Plain 120 V wiring of a tiny house is about $625 ([The Tiny Life](https://thetinylife.com/tiny-house-electrical/)); a finished 3 ft battery cable $55 ([Current Connected](https://www.currentconnected.com/product/pm-bc)). Ours has four voltages and two halves | 2026-12-25 |
 | 8 | Racks, trays, pumps, garden front, mushroom boxes | $6,500 | guess | No price looked for that fits: nothing is drawn | 2026-12-25 |
-| 9 | 14 solar panels | $6,200 | **published price** | 669 Australian dollars each ([Solar 4 RVs](https://www.solar4rvs.com.au/sunman-earc-430w-flexible-solar-panel)), at 0.66 from memory. No US price could be read | 2026-12-25 |
-| 10 | Parts in the list without a price | $5,800 | guess | Three have prices, not in dollars: contactors 2 x £150.81, frost valves 3 x £149.97 (bom/parts.csv); refrigerant sensors 2 x 89.68, currency still to be shown. The hob is $389 ([KaTom](https://www.katom.com/162-SINC2B115.html)) | 2026-12-25 |
-| 11 | Angles, patches, glue, inserts, wheel covers, curb | $5,500 | guess | Glue and inserts not chosen | 2026-12-25 |
-| 12 | Sensors, load cells, relays, boxes, test board | $5,000 | guess | Load cells not chosen | 2026-12-25 |
-| 13 | Skylight, 2 m² | $4,700 | near: price of something like it | A house skylight of 2.1 m², laminated double glass: $802, out of stock ([The Skylight Guys](https://theskylightguys.com/store/fixed-skylights/fcm-series/fcm-4672/)). Not made for the road; ours has vacuum glass | 2026-12-25 |
-| 14 | Tanks made to size, pipes, fittings, sensors | $4,500 | near: price of something like it | A 50 gallon tank from an existing mould, made to order in 3 to 5 weeks: $311 ([Tank Supply Direct](https://www.tanksupplydirect.com/products/50-gallon-custom-roto-mold-rv-water-tank-mpn-w-208)). Many moulds exist; one may fit | 2026-12-25 |
-| 15 | Outside screens and gutters | $3,000 | guess | Not designed | 2026-12-25 |
-| 16 | Extinguishers, more alarms, anchors, straps, panel store | $2,500 | guess | Anchors not designed | 2026-12-25 |
+| 9 | Parts in the list without a price | $5,800 | guess | Three have prices, not in dollars: contactors 2 x £150.81, frost valves 3 x £149.97 (bom/parts.csv); refrigerant sensors 2 x 89.68, currency still to be shown. The hob is $389 ([KaTom](https://www.katom.com/162-SINC2B115.html)) | 2026-12-25 |
+| 10 | Angles, patches, glue, inserts, wheel covers, curb | $5,500 | guess | Glue and inserts not chosen | 2026-12-25 |
+| 11 | Sensors, load cells, relays, boxes, test board | $5,000 | guess | Load cells not chosen | 2026-12-25 |
+| 12 | Skylight, 2 m² | $4,700 | near: price of something like it | A house skylight of 2.1 m², laminated double glass: $802, out of stock ([The Skylight Guys](https://theskylightguys.com/store/fixed-skylights/fcm-series/fcm-4672/)). Not made for the road; ours has vacuum glass | 2026-12-25 |
+| 13 | Tanks made to size, pipes, fittings, sensors | $4,500 | near: price of something like it | A 50 gallon tank from an existing mould, made to order in 3 to 5 weeks: $311 ([Tank Supply Direct](https://www.tanksupplydirect.com/products/50-gallon-custom-roto-mold-rv-water-tank-mpn-w-208)). Many moulds exist; one may fit | 2026-12-25 |
+| 14 | Outside screens and gutters | $3,000 | guess | Not designed | 2026-12-25 |
+| 15 | 6 solar panels | $2,700 | **published price** | 669 Australian dollars each ([Solar 4 RVs](https://www.solar4rvs.com.au/sunman-earc-430w-flexible-solar-panel)), at 0.66 from memory. No US price could be read | 2026-12-25 |
+| 16 | Extinguishers, more alarms, anchors, straps | $2,500 | guess | Anchors not designed | 2026-12-25 |
 | 17 | Front door | $2,500 | near: price of something like it | Camper doors cost $1,489 to 1,982 ([Tern Overland](https://ternoverland.com/arctic-tern-entry-doors/)), but are at most 660 mm wide. Ours is 760 | 2026-12-25 |
 | 18 | Two climate units | $2,400 | **published price** | $1,182.59 each, ACiQ EZ-09Z twice (bom/parts.csv, C-02) | 2026-12-24 |
 | 19 | Air ducts, fans, dampers, line sets | $2,000 | guess | Still to be drawn | 2026-12-25 |

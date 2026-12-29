@@ -1,0 +1,8 @@
+upward pull of the straps alone, front, shared, new ring: [1.17 1.64 0.98]
+strap pull on the hardest ring: steps 2.33, crates 1.96, both in one case 3.28, with the stop 4.04 kN
+push along the floor: {'bolt': 2.06, 'glue': 0.19, 'skin_alone': 85.84}
+check: one ring, 5.3 kN, table says 1.00: plate 0.08 at x 2453 y 1077; foam 0.78 at x 2373 y 1023; top 0.20 at x 2453 y 1103; bot 0.06 at x 2427 y 1103
+front ring: straps of the steps and the stop: plate 0.04 at x 2427 y 1077; foam 0.47 at x 2507 y 1023; top 0.11 at x 2453 y 1103; bot 0.03 at x 2480 y 1130
+rear ring: straps of steps and crates in one case, and the stop: plate 0.05 at x 3897 y 1077; foam 0.62 at x 3817 y 1023; top 0.15 at x 3871 y 1103; bot 0.05 at x 3871 y 1130
+new rings, 1.96 kN each, 25 off the plate's middle: plate 0.03 at x 4590 y 1077; foam 0.50 at x 4642 y 1103; top 0.07 at x 4563 y 1407; bot 0.01 at x 4483 y 1184
+new ring, 4.0 kN: plate 0.06 at x 4590 y 1077; foam 0.97 at x 4642 y 1103; top 0.15 at x 4563 y 1077; bot 0.02 at x 4510 y 1103

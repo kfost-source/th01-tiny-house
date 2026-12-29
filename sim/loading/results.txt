@@ -13,7 +13,6 @@ NO PLACE YET: push pole of the pull test and the long bar of the battery driver:
   shore cord and surge guard: 7.5 kg, top 200 of 528 mm allowed, 328 spare
   closed box E, on prop and cord: 17 kg, top 400 of 512 mm allowed, 112 spare
   closed box F, by the tailgate: 12.5 kg, top 300 of 446 mm allowed, 146 spare
-  ground panel anchors, on the wheel box: 11 kg, top 380 of 491 mm allowed, 111 spare
   strap gear, battery driver: 43 kg, top 380 of 439 mm allowed, 59 spare
   pads and small parts of the test tripod, on box E: 8.9 kg, top 490 of 507 mm allowed, 17 spare
   closed box G, hoist, scale and tools of the pull test: 17 kg, top 400 of 496 mm allowed, 96 spare
@@ -23,21 +22,21 @@ NO PLACE YET: push pole of the pull test and the long bar of the battery driver:
   two levelling ramps: 6 kg, top 100 of 429 mm allowed, 329 spare
   two blankets, head plate and chain of the pull test, in a bag: 7.5 kg, top 350 of 462 mm allowed, 112 spare
 lowest limit anywhere in the bed: 426 mm above its floor
-in the bed 327.4 kg, in the cab 54.0 kg, covers, straps, roof 58.0 kg, together 439 kg = 969 lb
-with people and hitch kit 649 kg; a door sticker of 1950 kg then leaves 1301 kg = 2867 lb for the hitch load
-to hold the bed's load at 0.8 g forward: 2.6 kN in all, 0.5 g sideways 1.6, 3 g upward 9.6 kN
-to hold it by SAF-08, 1.5 on yield at 3 g with one fixing open: 14.5 kN upward
+in the bed 316.4 kg, in the cab 54.0 kg, covers, straps, roof 58.0 kg, together 428 kg = 944 lb
+with people and hitch kit 638 kg; a door sticker of 1950 kg then leaves 1312 kg = 2892 lb for the hitch load
+to hold the bed's load at 0.8 g forward: 2.5 kN in all, 0.5 g sideways 1.6, 3 g upward 9.3 kN
+to hold it by SAF-08, 1.5 on yield at 3 g with one fixing open: 14.0 kN upward
 behind people: soft things only, 54 kg; in a crash of 20 g one bag of 7 kg pulls 1.4 kN
 on the rack over the cab: 50.0 kg with the rack
 spare wheel standing upright at the bed's front: nose within 75 mm from 48 degrees of turn, touches from 52; full-lock circles of 55 and 60 ft hold 65 and 53 degrees
 
 TRUCK'S REAR AXLE
-added to the empty axle: 3696 lb with each thing in its place, 3899 with the whole load counted on it; a full tank presses 195 lb (gas) or 226 (diesel) on it
-Ford F-350 gas: left 654 lb; 460 if the published empty weight leaves the fuel out; 451 with the whole load on the axle
-Ford F-350 diesel (guess): left 484 lb; 258 if the published empty weight leaves the fuel out; 281 with the whole load on the axle
-Chevrolet 3500 HD gas: left 636 lb; 442 if the published empty weight leaves the fuel out; 433 with the whole load on the axle
-Ram 3500 gas: left 398 lb; 204 if the published empty weight leaves the fuel out; 195 with the whole load on the axle
-Ram 3500 diesel: left 311 lb; 85 if the published empty weight leaves the fuel out; 108 with the whole load on the axle
+added to the empty axle: 3673 lb with each thing in its place, 3874 with the whole load counted on it; a full tank presses 195 lb (gas) or 226 (diesel) on it
+Ford F-350 gas: left 677 lb; 483 if the published empty weight leaves the fuel out; 476 with the whole load on the axle
+Ford F-350 diesel (guess): left 507 lb; 281 if the published empty weight leaves the fuel out; 306 with the whole load on the axle
+Chevrolet 3500 HD gas: left 659 lb; 465 if the published empty weight leaves the fuel out; 458 with the whole load on the axle
+Ram 3500 gas: left 421 lb; 227 if the published empty weight leaves the fuel out; 220 with the whole load on the axle
+Ram 3500 diesel: left 334 lb; 108 if the published empty weight leaves the fuel out; 133 with the whole load on the axle
 
 HOUSE
 stays: 150 kg, of it within a metre of the rear wall 55 (was 130, limit 134), above 0.9 m 5, over the truck 0

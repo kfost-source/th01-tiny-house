@@ -50,8 +50,8 @@ Minutes: middle, and the range of 8 out of 10 draws.
 | --- | --- | --- | --- | --- |
 | Set-up until people may enter | 35 (31 to 39) | 23 (21 to 26) | 36 (32 to 40) | 22 (19 to 25) |
 | Set-up then, before sleeping | 146 (113 to 179) | 66 (53 to 83) | 144 (111 to 177) | 64 (51 to 81) |
-| Set-up next day, or when wanted | 38 (31 to 46) | 29 (24 to 35) | 38 (31 to 46) | 29 (24 to 35) |
-| Set-up **all of it** | 219 (185 to 253) | 119 (104 to 136) | 218 (184 to 252) | 115 (101 to 133) |
+| Set-up next day, or when wanted | 12 (9 to 15) | 12 (9 to 15) | 12 (9 to 15) | 12 (9 to 15) |
+| Set-up **all of it** | 193 (160 to 227) | 102 (88 to 119) | 192 (159 to 226) | 98 (85 to 115) |
 | Draws in which people may enter within 20 minutes | 0% | 6% | 0% | 16% |
 | Until people may enter in rain, dark or wind: anchors first, everything half as long again (ASSUMED) | 232 (182 to 282) | 95 (76 to 120) | 234 (184 to 284) | 93 (74 to 118) |
 
@@ -72,7 +72,6 @@ Minutes: middle, and the range of 8 out of 10 draws.
 | S12. Shore power: test the post, plug in, if there is one | then, before sleeping | 3 (1 to 5) | 3 (1 to 5) | SAF-09 |
 | S13. Unlatch, put up table, curtain gap, 12 L of sealed water in | then, before sleeping | 7 (4 to 12) | 5 (3 to 9) | M-42 |
 | S14. Phone check, plan for heat or cold, read the cards aloud | then, before sleeping | 5 (3 to 8) | 5 (3 to 8) | SAF-43 |
-| S15. Eight ground panels: unstrap, carry, set, hold down, plug, switch on | next day, or when wanted | 24 (14 to 40) | 24 (14 to 40) | SAF-09; the hold-down is not designed |
 | S16. Garden water, dosing machine out of parking | next day, or when wanted | 6 (3 to 12) | 6 (3 to 12) | ICD-01 |
 | S17. Outside screens, if hot and sunny | next day, or when wanted | 5 (2 to 9) | 5 (2 to 9) | SAF-21 |
 
@@ -83,7 +82,6 @@ Minutes: middle, and the range of 8 out of 10 draws.
 | Ladders that stay fixed in a box under each window, screens that open with the window | S06 | 2 (1 to 4) | 2 kg |
 | Linked alarms with one test button; ground-fault breakers once a month, not at every stop | S08 | 2 (1 to 4) | 0 kg |
 | Anchors screwed in with a strong cordless driver. One person, about 6 minutes each. Must be tried in real ground | S11 | 35 (18 to 70) | 6 kg |
-| Panels in four hinged pairs with one lead a pair and weights or pins that are designed | S15 | 15 (9 to 26) | 4 kg |
 
 ## VT-20: pack-down by one person
 
@@ -91,16 +89,15 @@ Minutes: middle, and the range of 8 out of 10 draws.
 
 | | shorter gooseneck, today | shorter gooseneck, with the fixes | 8.0 m bumper-pull, today | 8.0 m bumper-pull, with the fixes |
 | --- | --- | --- | --- | --- |
-| Pack-down the day before | 86 (74 to 99) | 86 (74 to 99) | 86 (74 to 99) | 86 (74 to 99) |
+| Pack-down the day before | 67 (56 to 79) | 67 (56 to 79) | 67 (56 to 79) | 67 (56 to 79) |
 | Pack-down on the day | 115 (100 to 131) | 84 (75 to 94) | 118 (103 to 135) | 90 (80 to 100) |
-| Pack-down **all of it** | 202 (183 to 222) | 171 (156 to 187) | 205 (186 to 225) | 176 (161 to 192) |
+| Pack-down **all of it** | 182 (164 to 202) | 152 (137 to 166) | 186 (167 to 205) | 157 (142 to 172) |
 
 | Step | When | Shorter gooseneck | 8.0 m bumper-pull | Rule |
 | --- | --- | --- | --- | --- |
 | K01. Empty the waste and grey tanks | the day before | 13 (8 to 20) | 13 (8 to 20) | SAF-05 |
 | K02. Store loose things by the loading plan | the day before | 20 (10 to 40) | 20 (10 to 40) | SAF-38 |
 | K03. Dosing machine emptied, parked, bottles locked, tray dry | the day before | 15 (8 to 30) | 15 (8 to 30) | SAF-15 |
-| K04. Ground panels: switch off, unplug, stow, strap | the day before | 18 (10 to 30) | 18 (10 to 30) | SAF-09 |
 | K05. Garden glass sealed, storage tanks pumped down to 25 L, roots stay wet | the day before | 12 (6 to 20) | 12 (6 to 20) | garden study |
 | K06. Heater off, knob to Travel, water heater and pipes drained, 30 L left | on the day | 9 (5 to 15) | 9 (5 to 15) | handbook 2 |
 | K07. Every latch, window, vent and skylight shut, table and seats strapped | on the day | 9 (5 to 16) | 7 (4 to 13) | SAF-05 |

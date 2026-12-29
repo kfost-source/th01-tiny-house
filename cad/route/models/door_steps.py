@@ -102,12 +102,12 @@ def model(p):
     mid0 = dict(points={"middle": (0, 0, 0)}); turn = lambda k: Location((0, 0, 0), (0, 0, 180 if k else 0))
 
     # ---- holders at the rear, over the guard bar
-    inner = -(b[1] - b[0]) - 2 * o - 2 * t; s = holder_top() + bx([-t, 0], [-w / 2, w / 2], z) + bx([inner, inner + t], [-w / 2, w / 2], z); q = D["pin"]; inner += t; s -= rod(h["hole"] / 2, 200, (inner - t - 20, 0, q["z"]), "x"); top = B["top plate at the glass door"]
-    lay = [Location((top[0] + 8 - H["arm_u"][0], top[2] + 5 + i * 280 + 758, top[4] + w / 2), (90, 0, 0)) for i in (0, 1)]      # on the road they lie flat on the folded table
+    inner = -(b[1] - b[0]) - 2 * o - 2 * t; s = holder_top() + bx([-t, 0], [-w / 2, w / 2], z) + bx([inner, inner + t], [-w / 2, w / 2], z); q = D["pin"]; inner += t; s -= rod(h["hole"] / 2, 200, (inner - t - 20, 0, q["z"]), "x")
+    lay = [None, None]      # on the road they ride in the truck (DEC-092)
     home(4301, "Holder over the rear guard bar with two jaws", s, [doors["rear"] * Location((0, v, 0)) for v in (-half, half)], zinc, lay)
-    home(4302, "Pin under the guard bar, 25", rod(q["d"] / 2, -inner + t + 2 * q["past"], axis="x"), [doors["rear"] * Location((inner - t - q["past"], v, q["z"])) for v in (-half, half)], zinc, [a * Location((inner - t - q["past"], 0, q["z"])) for a in lay], **mid0)
+    home(4302, "Pin under the guard bar, 25", rod(q["d"] / 2, -inner + t + 2 * q["past"], axis="x"), [doors["rear"] * Location((inner - t - q["past"], v, q["z"])) for v in (-half, half)], zinc, lay, **mid0)
     q = C["latch"]; e = X["side"] / 2; lw, lt = H["latch_bar"]; z1 = H["arm_z"][1]; s = bx([0, lt], [-lw / 2, lw / 2], q["high"]) - bx([-1, lt + 1], [-q["slot"] / 2, q["slot"] / 2], [q["high"][0] - 1, z1 + .2]); u = A0 + e + .2
-    home(4303, "Latch behind the plate's rear crossbar, hinge, spring and flag still to be drawn", s, [d * Location((u, v, 0)) for d in doors.values() for v in (-half, half)], zinc, [a * Location((u, 0, 0)) for a in lay] + [None, None])
+    home(4303, "Latch behind the plate's rear crossbar, hinge, spring and flag still to be drawn", s, [d * Location((u, v, 0)) for d in doors.values() for v in (-half, half)], zinc, lay * 2)
 
     # ---- arms at the front door, in the sleeves that stay on the frame
     a = D["arm"]; e, r = a["side"] / 2, a["y"][1] - a["y"][0]; pw, pt = a["plates"]; tz = a["z"]; zt = C["arm_plates_top"]; s = bx([-r, 0], [-e, e], [tz - e, tz + e]) - bx([-r - 1, 1], [-e + a["wall"], e - a["wall"]], [tz - e + a["wall"], tz + e - a["wall"]])

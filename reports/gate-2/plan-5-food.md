@@ -2,6 +2,8 @@
 
 **2026-12-25.** Six roof panels, first build without mushrooms, 15% loss of leaves, herbs and shoots, average of five cities over the year. CALCULATED from ASSUMED yields; sunlight, heat and damp SIMULATED. Design stage: every yield waits for the first harvest.
 
+**NEWEST, 28 December, with the renewed household list: 343 / 202 g a day if the post carries everything, for about 8,200 / 4,350 kWh a year. With only 12 or 4 kWh a day set aside: 202 / 160. No extra power for the garden: practically nothing (0.2 g).** Table and reasons: [last section](#food-on-the-renewed-household-list-28-december). The tables between here and there are the count of 25 December, with its older household.
+
 **Result: with the climate units and the fresh-air exchanger drying together ([garden-dryer.md](../gate-3/garden-dryer.md)) and the garden lamps on full, a hookup gives about 343 g a day. That wins back 66 of the 80 g that were lost without a dryer.** The climate thread's 66 to 80 holds at its lower end.
 
 | g a day | A. Hookup, 12 kWh a day extra | B. 4 kWh a day extra | C. No extra power for the garden |
@@ -105,3 +107,63 @@ This was the count before the shared drying. "Lamps by season", 50 or 44% by mon
 **A separate reader** went through the count and ran parts of it again. 343 and 205 held. Worked in and run again: a first price for silent nights that was far too high (about 95 to 160 g), the bent power curve, the units' catch per kWh, the light the plants really get, and the seed sum. A second reading of this page found a wrong seed figure and some lines that were too sure; they are mended. For the figures inside the limit the reader then asked whether every garden really fits its power; a stricter run left 316 and 198 as they were. That sum follows the reader's own method, so an independent check is still to come.
 
 Files: `garden/plan5_food.py` and `.csv`, `garden/new_drying_climate.py` and `.csv` (power and humidity of the shared drying), `garden/plan5_light.py` and `.csv`, `garden/no_dryer_climate.py` and `.csv`. The light script ran as a copy beside the plan; a run from `garden/` is still to come.
+
+## Closing check of 28 December
+
+Everything merged since 25 December that touches light, beds, drying or power was tried in one run (`garden/still_true.py`, `.csv`). CALCULATED from ASSUMED yields and loads, climate SIMULATED; mean of five cities, g a day.
+
+| Changed since the count | A on top | B on top | A inside | B inside | C |
+| --- | --- | --- | --- | --- | --- |
+| As counted on 25 December | 343 | 205 | 316 | 198 | 32 |
+| Drying as now chosen: no duct, quiet nights ([drying-duct.md](../gate-3/drying-duct.md)), 110 W for the exchanger's fast step (that page's careful figure) | 343 | 205 | 312 | 196 | 32 |
+| **House draws 94 W more:** climate machines on standby 33 W, safety relays 73 W where 12 were assumed | 343 | 205 | **289** | **174** | **13** |
+| Fan box under the skylight, 3% less sun (upper bound) | 341 | 204 | 316 | 197 | 32 |
+| Garden lamps at 28 V, 2.7 µmol of light per joule for 2.8 | 341 | 203 | 315 | 196 | 32 |
+| **All four** | **340** | **203** | **282** | **173** | **12** |
+| Power from outside, all four, kWh a year (before) | 6,190 (5,040) | 3,360 (2,400) | 4,720 (4,330) | 2,840 (2,290) | 1,630 (980) |
+
+- **On top** the hookup carries the house's extra power as well, so food holds and the bill rises by about 1,150 kWh a year in A, about 210 USD at 0.18 USD per kWh (ASSUMED), and 960 in B. Seattle's worst month then takes 23 kWh a day.
+- **Inside the limit and in C the garden pays for it.** C by city: Denver 30, Phoenix 26, Seattle 5, Minneapolis 1, Atlanta under 1.
+- **The inside and C figures are upper values.** The separate reader compared the household in this model (8.6 kWh a day, from the older house) with the electrical thread's lists (10.5 to 13.0). Scaled by hand, that costs A inside about 20 to 45 g more. The whole list has to be renewed once, with the energy study.
+- **Smaller doubts, by the reader's estimate:** relays take 102 W by day on a post (up to 7 g less); the 94 W also warm the house (4 to 7 g more); the 12 W are assumed to sit in the model's lump for automation (3 to 4 g).
+- **Trays and tanks** moved by millimetres; the root tray lost 0.006 m², under 1 g.
+- **Humidity in Minneapolis** at these plants' light: 92.1% in this run with the drying as chosen, 93.1 by the climate study's reading. Under the 95 asked either way; lamps at 80% mend it for 18 g there. Atlanta stands at 95.1% in A on top. The 94 W are left out of the humidity; the reader's run puts Phoenix at 94.6% with them, just under the goal.
+
+**What would bring C back:** each 10 W less of standing power is worth about 2 g a day in C and 3 in A inside.
+
+## Food on the renewed household list, 28 December
+
+**This section counts; it replaces every total above.** The house's own power now comes from the [renewed list](household-power.md): 15.2 kWh a day on a post, 12.8 living normally with 4 kWh or without a hookup, garden pumps, dosing machine and fan included. A month in which the garden rests takes 1.7 less. The older house's 7.3, its 0.8 for hot water, its 0.2 less for mushrooms and the 94 W of the closing check are all out, so each load counts once. Drying, sun and lamps are those of "all four" above. `garden/new_household_food.py`, `.csv`; CALCULATED from ASSUMED yields and loads, climate SIMULATED; mean of five cities.
+
+| | A. Full garden on a hookup | B. Part of it | C. No extra power for the garden |
+| --- | --- | --- | --- |
+| **Food if the post carries the whole house, g a day** | **343** (312 to 364) | **202** (169 to 248) | – |
+| Electricity from the post for house and garden, kWh a year | 8,200 (6,820 to 9,500) | 4,350 (3,450 to 5,200) | – |
+| Worst month, kWh a day, mean / hardest city | 26 / 29 | 16 / 22 | – |
+| **Food if only 12 / 4 / 0 kWh a day are set aside, g a day** | **202** (171 to 254) | **160** | **0** (0.1 to 0.5) |
+| Electricity from the post, kWh a year | 5,300 (4,790 to 5,840) | 3,560 (2,630 to 4,450) | 2,490 (1,850 to 3,270) |
+| Worst month, kWh a day, mean / hardest city | 18 / 25 | 16 / 22 | 12 / 19 |
+
+- **A by city if the post carries all:** Denver 359, Minneapolis 312, Seattle 328, Phoenix 364, Atlanta 351. **With 12 kWh set aside:** 254, 174, 184, 228, 171.
+- **12 and 4 are limits for the garden's plan only.** The house takes what it lacks besides, so the post always gives more than that. Even with the garden at 4 kWh or at none the house needs a post.
+- **B with 4 kWh set aside is the small winter garden all year, in every city:** leaves and shoots under lamps, 160 g.
+- **C: the beds die.** The house uses the sun up, the lamps go dark for more than four days in a row, and the garden starts from seed again and again. Six roof panels carry no garden.
+- **A 30 A post has the energy:** up to 69 kWh a day at 80%. The highest draw in a single hour is still to be checked.
+
+**If the relays drew 37 W less** (half of their 74 W off the grid; a goal, its circuit is still open):
+
+| | A | B | C |
+| --- | --- | --- | --- |
+| Post carries all: food / kWh a year | even / 350 less | even / 350 less | – |
+| 12 / 4 / 0 kWh set aside: food, g a day | +13 (215) | +2 (161) | +2 (2) |
+| The same, kWh a year | 120 less | 270 less | 320 less |
+
+**So better relays save money and off-grid days; they bring food back only where power is held short.** On a post the relays take 2.4 kWh a day; half of that would be 50 W, a little more than counted here.
+
+**How sure:**
+
+- **The sums are on the careful side for A.** The model takes 9% for losses though the list already holds what converters and inverters draw at rest (about 5% is left), and its drying table belongs to a house with cooler rooms. By hand, from the reader's figures: together about 10 to 15 g more with 12 kWh set aside, and roughly 500 kWh a year less if the post carries all.
+- **Today's warm trays and tank mats** in place of the older house's heaters: 337 / 200 if the post carries all, 201 / 160 / 0 set aside.
+- **Humidity, post carries all:** Minneapolis 92.7%, under the 95 asked; lamps at 80% mend it for about 18 g there (counted on 25 December). Atlanta 95.9. B misses it in Denver (93.5) and Phoenix (91.0), on the dry side.
+- B counts the off-grid list although a post stands by; if the house stays plugged in, relays and inverters take about 0.8 kWh a day more.
+- **A separate reader** traced the household through the crop program and the hourly books: it arrives once, and nothing large counts twice. Read without a run of its own: C with a running garden, relay and frost rows.

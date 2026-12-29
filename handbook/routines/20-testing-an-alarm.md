@@ -16,8 +16,8 @@
 
 ## The test
 
-1. **Turn the test switch to this one device.** You now have 10 minutes for steps 2 to 5. <!-- SAF-45, controls -->
-2. **Hold the confirm button, then press the device's button: 20 seconds at most.** The siren sounds in full, fans and climate units stop: that belongs to it.* <!-- SAF-45, controls -->
+1. **Turn the test switch to this one device.** 10 minutes for steps 2 to 5. <!-- SAF-45, controls -->
+2. **Hold the confirm button, then press the device's button: 20 seconds at most.** Siren in full, fans and climate units stop: that belongs to it.* <!-- SAF-45, controls -->
 3. Let go of both. **Silent within a minute? Go on.** Still sounding: it is real, out. <!-- SAF-45 -->
 4. **Silent now? Press the alarm reset.** The fans run again; hear them. <!-- SAF-45, controls, SAF-14 -->
 5. **Then turn the test switch back.** <!-- SAF-45, controls -->
@@ -26,13 +26,31 @@
 
 **Next device: from the top. No tap until the last one has passed; then each cold tap for a minute.** Nineteen devices, about 12 minutes each.* **Three of the four carbon monoxide devices are still missing in the test switch.***
 
+## Heat alarm
+
+**Once a month in the hot season and after every move, in a cool room.*** A warm hand on each of its four small boxes, one at a time: first the warning tone, at 86 °F (30 °C) "leave now". <!-- SAF-21, SAF-44, electrical -->
+
+**For an hour after a drive, or after the house was switched off, the siren rests for heat: read the thermometer.*** <!-- SAF-21, electrical -->
+
+## The dosing machine's own stops, once a month (planned)
+
+Machine idle, acid bottle out, [can emptied](17-rejected-food-can.md) by its rules: goggles, gloves, both climate units off, gas fans running. The lamp says: "Stopped. Look at can and tray, may be acid. Then reset." <!-- electrical, dosing, SAF-15, SAF-25 -->
+
+1. Lift the can's lower float (9 L): the feed pump has to stop. <!-- electrical, dosing -->
+2. Lift the upper one (13 L): pump, machine, drain valve off, lamp on. <!-- electrical, dosing -->
+3. Damp cloth on the leak tape in the tray; then on the one in the trough; then its plug pulled. Each time, within 15 seconds, the same.* <!-- electrical, dosing -->
+4. After each, dry again, plug in: the machine stays dark until reset. <!-- electrical, dosing -->
+5. Can out: machine dark, lamp off. Can in: it comes back. <!-- electrical, dosing -->
+
+**One of the five fails: machine off, acid stays out until it is repaired.** <!-- electrical, dosing, SAF-15 -->
+
 ## Then it is a real alarm
 
 Everybody out, and the card for that alarm. Only the fire service or a qualified technician lets people back in. <!-- SAF-45 -->
 
 - It sounded before you pressed, or again in the 10 minutes. <!-- SAF-45 -->
 - Another kind of alarm sounded, or the panel cannot name the first. Smoke alarms and hob heat may sound together.* <!-- SAF-45 -->
-- It sounded for more than a minute after you let go, or you pressed longer than 20 seconds. <!-- SAF-45, controls -->
+- It sounded over a minute after you let go, or you pressed over 20 seconds. <!-- SAF-45, controls -->
 - The panel shows any warning, a meter leaves its normal range, or somebody pressed a button while the house listened. <!-- SAF-45, controls -->
 - The test ran out of time, or the power failed during it. <!-- SAF-45, controls -->
 - Smoke from cooking, at any time. <!-- SAF-45 -->
@@ -42,4 +60,4 @@ Everybody out, and the card for that alarm. Only the fire service or a qualified
 **A device stays silent when you press it: nobody sleeps here until it is replaced. Battery gas: nobody stays aboard at all.** <!-- SAF-41 -->
 
 ---
-\* provisional, may still change. † rests on rules that disagree: see M-49 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † rules disagree: M-49: [list](../../interfaces/mismatches.md).

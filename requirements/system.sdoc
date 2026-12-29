@@ -50,7 +50,7 @@ STATEMENT: Ready-to-tow mass shall not exceed 5,670 kg (12,500 lb) with everythi
 PASS_LIMIT: Certified scale, axles plus hitch, with the travel water, the full cargo list and all loose parts aboard: 12,500 lb or less after adding the scale's own error. On paper before that: 10% margin until preliminary design closes, 7% until critical design closes, 3% until weighed.
 PROOF: VT-01 mass roll-up from CAD, then a certified scale.
 BASIS: SOURCED, owner's decision of 2026-12-24 (DEC-019), was 10,000 lb. Margins from the owner's brief.
-STANDING: Unmet, margins included. The owner chose the shorter gooseneck (DEC-036) and the mild weight plan: 120 kg of belongings in the truck on every move, garden tanks pumped down to 25 L, roots kept wet (DEC-040). With floor plan 5, the battery of DEC-055, frame version 1.1, no separate dryer (DEC-061), the new door steps (DEC-062), 20 kg fewer belongings (DEC-065) and the plumbing of DEC-066 the middle of the estimates is about 5,727 kg, **57 over the limit,** against 10% under it asked now and 7% at the next gate; 9 of 10 draws lie between 5,465 and 5,993 kg (CALCULATED from mostly ASSUMED parts, sim/weight/chosen). What comes out first if the scale says so is listed in reports/gate-1/gooseneck-weight.md. The shared numbers add up to 5,638 kg, the likely weight, 32 under the limit; the middle lies higher because most ranges reach further up than down. The owner accepts a thin margin; the limit stays.
+STANDING: Unmet, margins included. The owner chose the shorter gooseneck (DEC-036) and the mild weight plan: 120 kg of belongings in the truck on every move, garden tanks pumped down to 25 L, roots kept wet (DEC-040). With floor plan 5, the battery of DEC-055, frame version 1.1, no separate dryer (DEC-061), the new door steps (DEC-062), 20 kg fewer belongings (DEC-065) and the plumbing of DEC-066, and without the ground panels (DEC-093), the middle of the estimates is about 5,628 kg, **42 under the limit, 0.7%,** against 10% under it asked now and 7% at the next gate; 9 of 10 draws lie between 5,371 and 5,890 kg (CALCULATED from mostly ASSUMED parts, sim/weight/chosen). What comes out first if the scale says so is listed in reports/gate-1/gooseneck-weight.md. The shared numbers add up to 5,544 kg, the likely weight, 126 under the limit; the middle lies higher because most ranges reach further up than down. The owner accepts a thin margin; the limit stays.
 COMMENT: Only the old bumper-pull frame was checked in detail, at 4,536 kg, so nothing may be towed at the new weight before the gooseneck's frame is checked (SAF-06).
 
 [REQUIREMENT]
@@ -59,10 +59,10 @@ STATUS: Draft
 OWNER_ROLE: Industrial design
 TITLE: Set-up time
 STATEMENT: One person shall go from parked to Home mode in 20 minutes or less.
-PASS_LIMIT: One adult, alone, three runs on three days, each 20 minutes or less. The clock starts with the truck stopped and ends when people may go in: parked, supported and level, power on, fresh air running, alarms tested, wind and forecast looked at, wheels chocked, every way out opened once, ground panels out of every way out and fixed outdoors, and anchors set if SAF-17 asks for them. If the truck's engine ran within 10 m, the house has been aired for 10 minutes and the meter reads below 9 ppm (SAF-23). A second list is finished before anyone sleeps there: tanks filled, leak check, hot water safe, everyday anchors set and pull-tested, ground panels opened and held down, ladders, and every check left. No safety check is dropped to meet the 20 minutes; if it does not fit, this requirement is missed and we say so. Dry daylight, firm ground, slope 3% or less.
+PASS_LIMIT: One adult, alone, three runs on three days, each 20 minutes or less. The clock starts with the truck stopped and ends when people may go in: parked, supported and level, power on, fresh air running, alarms tested, wind and forecast looked at, wheels chocked, every way out opened once, and anchors set if SAF-17 asks for them. If the truck's engine ran within 10 m, the house has been aired for 10 minutes and the meter reads below 9 ppm (SAF-23). A second list is finished before anyone sleeps there: tanks filled, leak check, hot water safe, everyday anchors set and pull-tested, ladders, and every check left. No safety check is dropped to meet the 20 minutes; if it does not fit, this requirement is missed and we say so. Dry daylight, firm ground, slope 3% or less.
 PROOF: VT-20 walkthrough, then a timed trial.
 BASIS: SOURCED, owner's brief for the time. Site, runs and end point ASSUMED.
-STANDING: Not met whenever anchors must go on, which is every night: six anchors take two people about an hour (ASSUMED, shell study), and this rule gives one person 20 minutes. Without them people may go in only by day, below 12 m/s, on dry, level, firm ground. Even on a calm, dry day it takes one person about 42 minutes until people may go in and about 76 to the end of Home mode, being reworked (ASSUMED step times, set-up study, on its own branch). With anchors first it takes hours. The owner's 20 minutes stay until the owner changes them. Alarm tests are not timed. The ground panels moved to the second list.
+STANDING: Not met whenever anchors must go on, which is every night: six anchors take two people about an hour (ASSUMED, shell study), and this rule gives one person 20 minutes. Without them people may go in only by day, below 12 m/s, on dry, level, firm ground. Even on a calm, dry day it takes one person about 42 minutes until people may go in and about 76 to the end of Home mode, being reworked (ASSUMED step times, set-up study, on its own branch). With anchors first it takes hours. The owner's 20 minutes stay until the owner changes them. Alarm tests are not timed. The ground panels left the design (DEC-093).
 
 [REQUIREMENT]
 UID: SYS-003
@@ -242,3 +242,14 @@ PASS_LIMIT: A person outside the team, on a clean computer, with only the releas
 PROOF: VT-25, rebuild from GitHub on a clean computer.
 BASIS: SOURCED, owner's brief. The working day ASSUMED.
 STANDING: Not started. The quick checks already run on GitHub's own computers.
+
+[REQUIREMENT]
+UID: SYS-019
+STATUS: Draft
+OWNER_ROLE: Industrial design
+TITLE: Quick to move
+STATEMENT: No part of the design shall need a set-up step after a move or a pack-away step before one, unless that step protects people.
+PASS_LIMIT: Every step on the owners' pages for arriving, unhitching, hitching and driving off names the safety rule it serves, or the road law, which protects people too; 0 steps are left that serve comfort, power or food alone. Every new part shows its steps for a move in its decision before it is accepted.
+PROOF: Inspection of the owners' pages against the rules, then the timed trial VT-20.
+BASIS: SOURCED, owner's words of 2026-12-28 (DEC-093).
+STANDING: Not met. The ground panels are out (DEC-093). Steps at both doors, anchors, ladders, gas pipes, drains and the truck's packing are still set up at every stop; a review of the moving day sorts them and looks for designs that need fewer.

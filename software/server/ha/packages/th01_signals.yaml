@@ -795,8 +795,8 @@ mqtt:
     payload_off: SAY t_ice OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Packed by the loading plan, no cans with the water of an eye rinse in the truck; garden and dosing machine done by the list, the machine's two legs and
-      diagonal on
+  - name: Packed by the loading plan, no cans with the water of an eye rinse in the truck; garden and dosing machine done by the list, the machine's holder looked
+      at
     unique_id: th01_t_packed
     state_topic: th01/house/said/t_packed
     command_topic: ask/mode
