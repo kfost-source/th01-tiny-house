@@ -142,7 +142,7 @@ def test_leak_fans_blow_down_freely_and_boxes_stand_off_the_bowl():
     fans = [box(q, a) for q in fixtures.model(P).parts if q.number[9:17] == "HPM-4031" for a in q.at]; assert len(fans) == 7; bowl = next(box(q) for q in kitchen.model(P).parts if q.number[9:17] == "KIT-4011")
     for n, q in L.items():
         if not n.startswith("DST"): continue
-        for a in q.at: v = box(q, a); assert not any(v[0] < f[1] and v[1] > f[0] and v[2] < f[3] and v[3] > f[2] for f in fans), n; assert v[0] >= bowl[1] or v[1] <= bowl[0] or v[2] >= bowl[3] or v[3] <= bowl[2], n
+        for a in filter(None, q.at): v = box(q, a); assert not any(v[0] < f[1] and v[1] > f[0] and v[2] < f[3] and v[3] > f[2] for f in fans), n; assert v[0] >= bowl[1] or v[1] <= bowl[0] or v[2] >= bowl[3] or v[3] <= bowl[2], n
 
 
 def test_units_lift_off_their_studs():
@@ -184,7 +184,7 @@ def test_gutter_coil_and_boot_are_held():
 
 @pytest.mark.parametrize("m", [S, E], ids=["hard points", "wiring"])
 def test_parts_are_described_and_apart(m):
-    q = m.model(P); assert spec.problems(q, P) == []; s = [(f"{v.number}#{i}", v.shape.moved(a)) for v in q.parts for i, a in enumerate(v.at)]; b = [v.bounding_box() for _, v in s]
+    q = m.model(P); assert spec.problems(q, P) == []; s = [(f"{v.number}#{i}", v.shape.moved(a)) for v in q.parts for i, a in enumerate(v.at) if a]; b = [v.bounding_box() for _, v in s]
     for i, (n, v) in enumerate(s):
         for j in range(i + 1, len(s)):
             if all(getattr(b[i].min, k) < getattr(b[j].max, k) - .01 and getattr(b[j].min, k) < getattr(b[i].max, k) - .01 for k in "XYZ"): assert shared(v, s[j][1]) < spec.CLASH, (n, s[j][0])

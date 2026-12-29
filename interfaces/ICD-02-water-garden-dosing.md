@@ -4,6 +4,8 @@
 
 Sources: `reports/gate-3/plumbing-open-points.md`, `garden-draft12.md`, `dosing-rejects.md`, `water/system.yaml`, `reports/gate-1/water-system.md` (DEC-023), `sim/water/`, `interfaces/ICD-01-dosing-machine.md`, dosing machine 3.11.0, `sim/interfaces/dosing_cases.csv`.
 
+**IN FORCE since 2026-12-29 (SAF-46), wins over every line below: loop water and dosing water are forbidden in every drain of the house.** They leave only by the garden's own way through the sun wall at x 1,586, z 392 ([page](../reports/gate-3/garden-water-out.md)), once that is built and tried. Until then no loop is filled and no acid comes aboard. The lines that still name the rear tank or the kitchen sink for this water describe the older way.
+
 **Path:** drinking tank, open drop, feed tank T-501 (25 L, rear sun-side corner over the water pumps), garden feed pump P-501 with filter F-501 and lamp UV-501, open drop AG-10, dosing machine, nutrient loops. Kitchen, toilet and the garden climate unit drain through open drops into the rear dirty tank (63 L); **the dosing machine's own drain ends in a can that a person empties** (DEC-057). **Water caught by the climate units is thrown away** until a laboratory has tested it (SAF-13), then it may go to the garden only.
 
 ## 1. Drinking water to the feed tank
@@ -81,7 +83,7 @@ From the garden thread, `garden/moving-day.md`, 2026-12-25. CALCULATED by hand f
 | When | Garden | Water and waste | Dosing machine |
 | --- | --- | --- | --- |
 | Evening before the last day | Last feeding | | Feeds, then stops |
-| Morning | Tanks down to 12 L (leaf shelves), 8 (sun wall), 5 (root trays); lids on, plugs in the overflow pipes | The loops' pumps lift 24 to 84 L together through their own line outdoors, **only with the outside hose in the place's sewer** | Loops "out of use" only after that; empty and locked |
+| Morning | Tanks down to 12 L (leaf shelves), 8 (sun wall), 5 (root trays); lids on, plugs in the overflow pipes | The loops' pumps lift 24 to 84 L together, by the garden's own way outdoors into the place's sewer, **never into a drain of the house**; hose on before the shore plug goes in, off after it is out | Loops "out of use" only after that; empty and locked |
 | On the road | Every 5 minutes shelves 20 s and sun wall 30 s, root trays 30 s only at stops. **Always pulses, never a steady run, at stops too.** The next pulse waits until the tank is back within 1 L, read in its middle and averaged over 30 s. Alarm in the cab after two bad pulses; then pulses only at stops, for 10 minutes every 2 hours. The three low shelves across the walkway are on no loop: watered by hand | Main valve shut | Off |
 | Arrival | Plugs out, lamps off. 5 L of clean water by hand into each tank once there is a tap or the house tank is filled, the next morning at the latest | 130 to 160 L needed by the next day, waste tank almost empty | Off |
 | Next morning | Lamps on only after all loops are fed | Eye rinse water first, then the acid | Told that the water is new; 20 L for each loop |

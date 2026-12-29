@@ -16,14 +16,12 @@ def rounded(b, r=None): r = r or D["round"]; return soft(cube(b), r, lambda e: T
 def bay(g, total):
     """total: kg of the bay's equipment in the plan."""
     v = B["plate"]; own = D["kg"]["plate"] + D["kg"]["leaves"]; g.add("INV-4300", "Plate across the power bay, carries both faces, outline of its depth", cube(v), A0, "FIN-ALU-MILL", kg=D["kg"]["plate"], label="ASSUMED", level="L1")
-    rows = [(n, q["box"], side) for side, P in B["boxes"].items() for n, q in P.items()]; F = B["relay_leaves"]; L = D["leaf"]; leaves = [*F["boxes"], F["fixed"]["box"]]; relays = []
+    rows = [(n, [*q["box"][:2], v[3] + .1, *q["box"][3:]] if side == "hatch side" else [*q["box"][:3], v[2] - .1, *q["box"][4:]], side) for side, P in B["boxes"].items() for n, q in P.items()]; F = B["relay_leaves"]; L = D["leaf"]; leaves = [*F["boxes"], F["fixed"]["box"]]; relays = []
     for i, b in enumerate(leaves):
         n = (F["fixed"] if i == 2 else F["rails"])["rows"]; h, d = L["relay"]; y = b[3] - L["t"] - .1; z = [b[4] + (k + .5) * (b[5] - b[4]) / n - h / 2 for k in range(n)]; m = 12; relays.append([[b[0] + m, b[1] - m, y - d, y, a, a + h] for a in z])
     vol = lambda b: (b[1] - b[0]) * (b[3] - b[2]) * (b[5] - b[4]); every = sum(vol(b) for _, b, _ in rows) + sum(vol(b) for r in relays for b in r); share = lambda b: round((total - own) * vol(b) / every, 2)
     for i, (n, b, side) in enumerate(rows):      # the plate stands behind them: contact there, 0.1 of air
-        b = list(b); looks = "FIN-QO-LID" if n.startswith("inverter") else "FIN-QO-FIREPALE" if "controller" in n or "charger" in n else "FIN-QO-DARK"
-        if side == "hatch side": b[2] = v[3] + .1
-        else: b[3] = v[2] - .1
+        looks = "FIN-QO-LID" if n.startswith("inverter") else "FIN-QO-FIREPALE" if "controller" in n or "charger" in n else "FIN-QO-DARK"
         g.add(f"INV-43{i + 1:02}", f"{n[0].upper() + n[1:]}, {side}, outline", rounded(b), A0, looks, kg=share(b), label="ASSUMED", level="L1")
     for i, (b, r) in enumerate(zip(leaves, relays)):
         name = ("Leaf 1 with small relays, tips forward on its lower edge", "Leaf 2 with small relays, tips forward on its lower edge", "Fixed sheet with the relays looked after least")[i]; t = L["t"]; g.add(f"INV-433{i + 1}", name, cube([b[0], b[1], b[3] - t, b[3], b[4], b[5]]) + cube([b[0], b[1], b[2], b[3], b[4], b[4] + t]), A0, "FIN-ALU-MILL", "aluminium")

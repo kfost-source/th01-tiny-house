@@ -19,25 +19,26 @@ def test_foot():
 
 
 def test_boot_lasts_longer_than_the_trays():
-    for h, tray in ((12., -8.4), (25., -3.0)): assert C.boot_limit("new", h, "lower") < tray - 2.5 and C.boot_limit("new", h, "upper") < tray - 1 and C.boot_limit("drawn", h, "lower") > -.5
+    for h, tray in ((12., -8.4), (25., -3.0)): assert C.boot_limit("new", h, "lower") < tray - 2.5 and C.boot_limit("new", h, "upper") < tray - 1 and C.boot_limit("draft 12", h, "lower") > -.5
     assert C.boot_limit("first", 12., "upper") > -4      # the cold top a second reader found
     assert C.chimney(15) < 1
     b, d = C.CHANGE["boot"], C.OUTDOOR["boot"]; y = d["side"] / 2; T = C.OUTDOOR["tray"]; low = C.OUTDOOR["levels"][0]; rim = lambda q: low + T["rim"][0] + (T["rim"][1] - T["rim"][0]) * (T["y"][1] - q) / (T["y"][1] - T["y"][0])
-    assert b["z"][0] - rim(T["spout"]["upper"][1] - y) >= 4 and b["z"][1] + d["sleeve"]["slide"] < C.OUTDOOR["levels"][1] and b["sleeve"]["from"] + d["sleeve"]["slide"] >= low + T["rim"][1]
+    assert b["z"][0] - rim(T["spout"]["upper"][1] - y) >= 4 and b["z"][1] + d["slide"] < C.OUTDOOR["levels"][1] and b["sleeve"]["from"] + d["slide"] >= low + T["rim"][1]
 
 
 def test_cord_round_the_sump():
-    way = [tuple(p) for p in C.OUTDOOR["cord"]["lower"]]; new = [tuple(p) for p in C.CHANGE["cord_lower_start"]] + way[2:]; x0, x1, y0, y1 = C.OUTDOOR["tray"]["sump"]["box"]; r = C.OUTDOOR["cord"]["d"] / 2
-    assert 1 <= new[0][0] - r - x1 <= 2 and 1 <= new[2][1] - r - y1 <= 2      # beside the metal, taped to it
-    for out, air in ((-5., 12.), (-3., 25.)): assert C.sump(new, out, air)["floor"] > 0 and C.sump(new, out, air)["edge"] > 1
-    assert C.sump(way, -3., 25.)["floor"] < 0      # why the drawn start had to go
+    way = [tuple(p) for p in C.OUTDOOR["cord"]["lower"]]; old = [C.DRAFT12["cord_start"]] + way[3:]; x0, x1, y0, y1 = C.OUTDOOR["tray"]["sump"]["box"]; r = C.OUTDOOR["cord"]["d"] / 2
+    assert way[:4] == [tuple(p) for p in C.CHANGE["cord_lower_start"]]      # house draft 13 draws climate's start
+    assert 1 <= way[0][0] - r - x1 <= 2 and 1 <= way[2][1] - r - y1 <= 2      # beside the metal, taped to it
+    for out, air in ((-5., 12.), (-3., 25.)): assert C.sump(way, out, air)["floor"] > 0 and C.sump(way, out, air)["edge"] > 1
+    assert C.sump(old, -3., 25.)["floor"] < 0      # why draft 12's start had to go
 
 
 def test_bends():
     q = C.pipes()
     for w in ("rooms", "garden to coil", "garden from coil"): assert max(q[w]["bends"]) <= 90 and min(q[w]["gas"] + q[w]["liquid"]) >= 45
     assert sum(q[w]["length"] for w in q if "garden" in w or w == "coil") + .4 > 3 and q["coil"]["to_door"] > 50
-    assert all(abs(C.CHANGE["bend"][k] - v) < 1 for k, v in C.BENDER.items()) and q["with bends of 100, rooms as drawn"] < 0
+    assert all(abs(C.CHANGE["bend"][k] - v) < 1 for k, v in C.BENDER.items()) and q["with bends of 100, rooms as in draft 12"] < 0
 
 
 def test_no_heavier(): assert C.weight()[1] <= -.6

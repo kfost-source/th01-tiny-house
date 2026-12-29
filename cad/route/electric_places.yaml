@@ -15,12 +15,13 @@ tank_mats:           # between tank and foam (30) of both dirty tanks: two mats,
   mat: {edge: 45, t: 2, gap: 40}
   thermostat: {size: [70, 20, 14], x: [100, 300]}      # from the tank's outline
   contact: {size: [24, 16, 12], x: 450}
-low_box:             # box, hatch and lid's rim: electronics/power/low_box.yaml (4fc5989e). Chosen here: how deep the pocket behind the hatch is, its devices as outlines, hinge and catches
-  kg: 14             # the box with all in it, as the plan has it; the lid comes on top
-  pocket: 130        # wiring, 2026-12-29: the shore inlet faces down, the cord hangs straight through a slot under it, the lid shuts with the cord in
+low_box:             # box, hatch and lid's rim: electronics/power/low_box.yaml (7aa739a9). Chosen here: how deep the pocket behind the hatch is, its devices as outlines, hinge and catches
+  kg: 13.5           # 14 is the box with all in it, as the plan has it; devices, plate, seal, catches and hinge are drawn on their own, the lid comes on top
+  seal: {wide: 8, t: 2, from_edge: 2}      # rubber in a groove of the 12 seat, at both sides and the bottom, open at the cord's slot; chosen
+  carrier: {t: 3, past: 4, out: 91}      # plate with its seal that holds the shore inlet, face down; thickness, edge round the inlet and reach out of the pocket's back chosen. Pocket, inlet, plug, slot and the other devices' x: low_box.yaml, plugged_in (7aa739a9)
   lid: {t: 3, gap: 2, rim_from: 34, hinge: 5, catch: [24, 6, 24], inset: 40}      # sits inside the opening, the rim's edge flush with the wall: the house may grow by 18 in width only. The side rims begin 34 below the hinge line, so that they clear the opening's upper edge as the lid swings up. Open it reaches 222 past the wall
-  cord: {slot: [400, 424], up: 13, plug: [374, 450, 76, -362, -260], d: 18}      # slot through the lid's foot and the box's front below the hatch; plug: x from, x to, deep, z; d chosen
-  devices: {shore inlet: [355, 469, 83, -260, -165], earth-fault switch: [225, 285, 45, -350, -250], display of the guard: [290, 345, 25, -330, -270]}      # x from, x to, how far out of the pocket's back, z from, z to
+  lips: 13         # wall under the lid that the slot opens; the lid itself stays whole
+  devices: {earth-fault switch: [225, 285, 45, -350, -250], display of the guard: [290, 345, 25, -330, -270]}      # x from, x to, how far out of the pocket's back, z from, z to
 fan_buttons:         # doorway fan's ON and OFF beside the main switch, on the bath wall
   box: [1210.1, 1232, 800, 890, 1355, 1425]
   button: {d: 22, out: 9, y: [823, 867]}
@@ -31,4 +32,5 @@ can_reset:           # reset button and lamp "Stopped" at the dosing machine, on
   lamp: {d: 16, out: 6, z: 1273}
   kg: 0.15
 not_drawn:
+  - ["Clamp that takes the shore cord's pull, silicone at the carrier plate", "wiring; room to pull the plug is 36 at the sloped floor, the page asks 40: open"]
   - ["Stay, cord and hinge pin of the low box's lid, drains in its rim", "wiring; the lid is drawn shut"]

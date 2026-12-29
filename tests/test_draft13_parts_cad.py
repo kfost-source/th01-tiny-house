@@ -103,13 +103,17 @@ def test_the_bar_can_be_pushed_and_the_flap_lifts(name):
     from build123d import Axis
 
     D = HW.D; m = D["bar"]["arm"]; pick = lambda w: [(q, a * q.shape) for q in PARTS if q.description.startswith(w) and q.description.endswith(", " + name) for a in q.at]; own = {id(q) for w in ("Push bar", "Arm that", "Red flap") for q, _ in pick(w)}
-    rest = [(q.description, a * q.shape) for q in PARTS if q.description.endswith(", " + name) and id(q) not in own for a in q.at]; bar, flap = pick("Push bar")[0][1], pick("Red flap")[0][1]
+    rest = [(q.description, a * q.shape) for q in PARTS if q.description.endswith(", " + name) and id(q) not in own for a in q.at] + [(q.description, a * q.shape) for q in OPEN if q.number[9:].startswith(OWN[name]) for a in q.at]; arms = [s for _, s in pick("Arm that")]; assert len(arms) == 2; bar, flap = pick("Push bar")[0][1], pick("Red flap")[0][1]
     side = H[name]["side"]; out = {"sun": (0, -1), "far": (0, 1), "rear": (1, 0)}[side]
     long = math.hypot(m["across"], 100 + D["bar"]["deep"] - D["bar"]["t"] / 2 - m["pivot"]); dy = 100 + D["bar"]["deep"] - D["bar"]["t"] / 2 - m["pivot"]
     along = (1, 0) if side != "rear" else (0, 1); sign = -1; bad = []      # toward the hinge, which stands at the lower end of every hole
     for push in range(2, D["bar"]["stroke"] + 1, 4):
         slip = math.sqrt(long ** 2 - (dy - push) ** 2) - m["across"]; assert 0 <= slip < 9.5; moved = Location((out[0] * push + sign * along[0] * slip, out[1] * push + sign * along[1] * slip, 0)) * bar
-        bad += [(push, d, round(v)) for d, s in rest if (v := shared(moved, s)) > 1]
+        turned = []      # each arm turns about its own pivot, which stands at the end away from the hinge and nearest the leaf
+        for s in arms:
+            b, r = s.bounding_box(), m["wide"] / 2; along_, out_ = ("X", "Y") if side != "rear" else ("Y", "X"); pv = {along_: getattr(b.max, along_) - r, out_: getattr(b.max, out_) - r if out[0] + out[1] > 0 else getattr(b.min, out_) + r}
+            less = math.degrees(math.asin(dy / long) - math.asin((dy - push) / long)); way = {"sun": 1, "far": -1, "rear": 1}[side]; q = Pos(pv["X"], pv["Y"], 0) * Rot(0, 0, way * less) * Pos(-pv["X"], -pv["Y"], 0) * s; turned.append(q); assert shared(q, moved) < 2, ("the pin leaves its hole", push, shared(q, moved))
+        bad += [(push, d, round(v)) for d, s in rest for w in (moved, *turned) if (v := shared(w, s)) > 1]
     assert not bad, bad
     F = flap.bounding_box(); r = D["flap"]["knuckle"] / 2; lay = (F.max.Z - r); deep = {"sun": F.max.Y, "far": F.min.Y, "rear": F.min.X}[side]; inn = {"sun": -1, "far": 1, "rear": 1}[side]; axis = deep + inn * r
     ax = Axis((0, axis, lay), (1, 0, 0)) if side != "rear" else Axis((axis, 0, lay), (0, 1, 0)); up = {"sun": 1, "far": -1, "rear": 1}[side]
@@ -202,11 +206,15 @@ def test_rear_end_as_the_legal_page_asks():
 
 
 def test_low_box_lid_lies_flush_and_swings_up_free():
-    """Shut it ends at the wall; on its way up by 70 degrees it meets nothing of the box; open it reaches at least 200 past the wall and clears ice and bath window."""
+    """Shut it lies on its seal all round and hides every way straight in, with the cord in too. Shut it ends at the wall; on its way up by 70 degrees it meets nothing of the box; open it reaches at least 200 past the wall and clears ice and bath window."""
     from build123d import Axis
     E = importlib.import_module("models.electric_places"); m = group("electric_places"); s = by(m, "DST-4405")[0]; b = s.bounding_box(); body = by(m, "DST-4401")[0]; pin = by(m, "DST-4406")[0].bounding_box(); wall = E.LOW["box"][2]; assert b.min.Y >= wall - .01
     ax = Axis((0, (pin.min.Y + pin.max.Y) / 2, (pin.min.Z + pin.max.Z) / 2), (1, 0, 0)); turn = 90 - E.LOW["lid"]["props"]
-    for d in range(0, turn + 1, 5): assert shared(s.rotate(ax, -d), body) < 1, d
+    whole = m.parts; catches = by(m, "DST-4407"); home = [(q.number, q.shape.moved(a)) for q in whole for a in q.states.get("home", q.at) if a is not None and "-DST-44" in q.number and q.number[9:17] not in ("DST-4405", "DST-4406", "DST-4407")]
+    for d in range(0, turn + 1, 5): assert all(shared(v.rotate(ax, -d), t) < 1 for v in (s, *catches) for _, t in home), d
+    seals = by(m, "DST-4418") + by(m, "DST-4419"); assert len(seals) == 2 and all(s.distance_to(v) < .1 and body.distance_to(v) < .1 for v in seals); h = E.LOW["hatch"]; back = wall + E.LOW["plugged_in"]["pocket"]; ray = lambda x, z: Pos(x, (wall + back) / 2, z) * shapes.rod(.4, back - wall - 1, (0, -(back - wall - 1) / 2, 0), "y")
+    for x, z in [(h["x"][0] + 1, -300), (h["x"][1] - 1, -300), (300, h["z"][0] + 1), (450, h["z"][0] + 1)]: assert any(shared(ray(x, z), t) > .1 for t in (body, *seals)), (x, z)
+    floor = [(ray(300, z) & body).bounding_box().min.Y if (ray(300, z) & body) else back for z in (h["z"][0] + 13, h["z"][0] + 16, h["z"][0] + 19)]; assert floor == sorted(floor) and floor[0] < floor[-1]      # it falls toward the weather side
     o = s.rotate(ax, -turn).bounding_box(); assert wall - o.min.Y > 200 and o.min.X > E.LOW["ice"][1] and o.max.X < E.LOW["window"][0] and o.max.Z < E.LOW["box"][5] + 30
 
 
@@ -244,3 +252,10 @@ def test_every_part_keeps_inside_the_road_width(monkeypatch):
             b = q.shape.moved(a).bounding_box(); over = max(b.max.Y - mid, mid - b.min.Y) - top
             if over > .1: bad[q.number[5:17]] = round(over, 1)
     assert bad == {}
+
+
+def test_the_weight_table_is_this_drawing():
+    import csv
+    import weight_table as T
+    old = list(csv.reader(open(spec.ROOT / "reports/gate-2/house-draft-v13-weights.csv", encoding="utf-8"))); assert old[0] == T.HEAD
+    for g in ("floor_battery", "electric_places", "hardware", "waterways", "trailer"): assert [r for r in old if r[0] == g] == T.rows([g]), g
