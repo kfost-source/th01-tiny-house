@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Garden and dosing water get a way of their own through the sun wall, past both dirty tanks (`reports/gate-3/garden-water-out.md`, `water/plumbing/garden_gas.py`): hydrogen sulfide sums, funnel with four open mouths, pan, port for a hand pump; the floor funnel for the machine's can is withdrawn.
 - Water treatment's own fixings in the rear corner (`water/plumbing/bay_holder.py`, `reports/gate-3/plumbing-open-points.md`, section 6): five wall plates, cradle for the pressure tank, holders for pump and filter; the vessels' old plates go.
 - Plumbing after draft 12 (DEC-080, `reports/gate-3/plumbing-open-points.md`): roof vent of the rear dirty tank clear of the garden's filter, 0.97 m over the rear door; heater's drain pipe to its floor hole; garden's top-up branch and frost steps taken over, D5 and D8 out; places for PS-101, switches and three buttons; cleaning cap at the overflow, gauge valves within reach; heater sump with two ways out, front tank's vent joined to the rear one, draining 8.5 minutes in gloves. 2.3 kg.
 - Shared numbers, revision 29: DEC-073 to DEC-077 in, likely sum 5,639 kg of 5,670, middle 5,726, 56 over; hitch 1,178. A fresh reader's findings: axle hangers miss their long life (1.02 of the limit at the bolts), garden feed tank's stand overlaps plumbing's pipes, old way of the rear tank's vent withdrawn; all three wait for a redesign, build step R2 has a STOP. Roof vents near doors and windows by height (DEC-078).
