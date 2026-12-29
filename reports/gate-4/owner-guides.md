@@ -250,3 +250,19 @@ The mark at 20:00 is PROVISIONAL and SIMULATED (`../../sim/controls/evening_mark
 **Open:** when the front legs fail, the rear doorway may stand higher than 0.85 m (no calculation yet). The red bar has to lift off with one hand from inside, in the dark; it has no drawing yet (interior). Where the rear flight is kept meanwhile: page 19 keeps it out of the house. A jump of 0.85 m past two leak trays 528 mm apart is untried.
 
 **Wind without straps:** shell's limit for the house on its own legs on dry ground is 13 m/s in place of 13.5 (4d959df2, CALCULATED). Less 7 for a wrong forecast it gives 6 as before, and card 8 is stricter: without straps nobody sleeps, and everybody leaves at 8. So only the table in [anchors-or-not.md](anchors-or-not.md) changes.
+
+## Wiring's last answers (2026-12-29)
+
+From `../gate-3/solar-on-roof-wiring.md` and `wiring-post-and-relays.md` (7aa739a9, `gate3/wiring-roof-only`); an electrician still has to judge both.
+
+| Page | Now |
+| --- | --- |
+| 12 | House end first, hatch shut, hands off; the cord goes into the post only when one sits at the meter and the other stands clear; read before and after the breaker. Hatch found open at night: shore off, breaker off, cord out of the post, then shut it |
+| 3 | The hatch is looked at from 3 ft (1 m), hands off |
+| 17 | Both plugs at the can out first, 15 seconds, then the coupling; both plugs back last. No lamp, no reset on an ordinary day; a real stop still needs the reset |
+| 20 | Six tries: tray and trough one after the other |
+| Guide 5 | Table anew |
+
+**Guide 5's table was far too kind and is replaced.** It still held the older count with 27 kWh and more sun: 115 days with outside power in Denver, 150 in Atlanta. Wiring's count with six roof panels and 23.6 kWh gives 182 and 278 without a garden, 258 and 329 with the garden's machines (SIMULATED, `electronics/power/roof_split.csv`, read here line by line, run by wiring). Seattle and Phoenix are 241 and 256, Minneapolis 266. The page now says that half the year or more needs a post, and that a heat wave without one means leaving: in Phoenix three days without a post hold in 44 of 100 starts, 35 with a worn battery.
+
+Read by their author only.
