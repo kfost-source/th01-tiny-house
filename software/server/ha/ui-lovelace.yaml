@@ -120,6 +120,8 @@ views:
               - {entity: switch.th01_s_ways, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Both bed windows opened once and fully shut again. Ways out and air vents clear, free of snow. No deep snow on the roof"}
               - {entity: switch.th01_s_exits, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Aisle empty from the bed to both doors, floor rings lying flat"}
+              - {entity: switch.th01_s_aisle, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Everybody here can climb out alone. No child sleeps or plays in the bed over the truck, guests included"}
               - {entity: switch.th01_s_people, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "An hour has passed since the drive, and no wheel hub is hotter than the rest"}
@@ -202,7 +204,7 @@ views:
               - {entity: switch.th01_t_storm, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "No ice and no snow on the whole way"}
               - {entity: switch.th01_t_ice, name: I have looked, icon: mdi:eye-check-outline}
-              - {type: section, label: "Packed by the loading plan; garden and dosing machine done by the list, the machine's holder looked at"}
+              - {type: section, label: "Packed by the loading plan, no cans with the water of an eye rinse in the truck; garden and dosing machine done by the list, the machine's holder looked at"}
               - {entity: switch.th01_t_packed, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Tanks rinsed and drained: house level to 1°, valves open 3 minutes and a minute after the last run, as fast as ever, then shut"}
               - {entity: switch.th01_t_tanks, name: I have looked, icon: mdi:eye-check-outline}
@@ -216,6 +218,10 @@ views:
               - {entity: switch.th01_t_glass, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Hitched by day and dry, gusts forecast under 13 mph, by the list to its end: lift test, pull test, brakes, lamps"}
               - {entity: switch.th01_t_hitched, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "After the first drive, then once a year: sleeve on the thick pipe behind the dosing machine whole and in place, paint marks on the steel shoe's screws in line"}
+              - {entity: switch.th01_t_shoe, name: I have looked, icon: mdi:eye-check-outline}
+              - {type: section, label: "Aisle empty: no steps, crates or other loose things in it on the road"}
+              - {entity: switch.th01_t_aisle, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Walked round: nobody and no animal inside; windows, doors, vents, skylight shut and latched; I see the READY lamp lit"}
               - {entity: switch.th01_t_walk, name: I have looked, icon: mdi:eye-check-outline}
               - {type: section, label: "Road dry, and no rain on the way"}

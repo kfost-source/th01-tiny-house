@@ -20,9 +20,9 @@ def trays_tested(monkeypatch): monkeypatch.setitem(A.T, "cold_tested", True)
 
 # name: outside, shore, charge, knob, what happens after some hours, both lamps green at bedtime, sounds within so many hours (None: never)
 NIGHTS = {"shore, both units, -2 C, nothing happens": (-2, True, 1.0, "shore, both", None, True, None),
-          "battery, both units, +6 C, nothing happens": (6, False, .95, "battery, both", None, True, None),
+          "battery, both units, +6 C, nothing happens": (6, False, .97, "battery, both", None, True, None),
           "shore, one unit, +1 C, nothing happens": (1, True, 1.0, "shore, one", None, True, None),
-          "battery, one unit, +6 C, nothing happens": (6, False, .95, "battery, one", None, True, None),
+          "battery, one unit, +6 C, nothing happens": (6, False, .97, "battery, one", None, True, None),
           "shore power goes at one o'clock, -3 C": (-3, True, 1.0, "shore, both", cut(3, shore=False, sun_w=lambda now: 0.0), True, 3.2),
           "the rooms unit stops at one o'clock, -3 C": (-3, True, 1.0, "shore, both", fails(3, {"heatpump": "dead"}), True, 3.2),
           "the room unit blows cold air from one o'clock, -3 C": (-3, True, 1.0, "shore, both", fails(3, {"heatpump": "runs, does nothing"}), True, 6),

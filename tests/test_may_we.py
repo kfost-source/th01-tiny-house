@@ -16,7 +16,7 @@ def said(a, at=TIME, ago=0):
     s = W.Said()
     for k, x in a.items(): assert s.hear(at - ago * H, f"SAY {k} {fahr(x) if k in ('s_low', 's_high', 's_last') else x}"), k
     return s
-def sleep(v=None, a=None, L=SETTLED, wind=(8, 60), ago=0, **k): return W.sleep({**HOUSE, **(v or {}), **k}, said({**NIGHT, **(a or {})}, ago=ago), TIME, L, wind)
+def sleep(v=None, a=None, L=SETTLED, wind=(8, 60), ago=0, hour=22, **k): return W.sleep({**HOUSE, **(v or {}), **k}, said({**NIGHT, **(a or {})}, ago=ago), TIME, L, wind, hour)
 def tow(v=None, a=None, L=SETTLED, wind=(8, 60), ago=0, **k): return W.tow({**HOUSE, "mode": "TRAVEL", **(v or {}), **k}, said({**TRIP, **(a or {})}, ago=ago), TIME, L, wind)
 text = lambda x: json.dumps(x["why"], ensure_ascii=False)
 without = lambda d, k: {x: y for x, y in d.items() if x != k}
@@ -67,7 +67,7 @@ def test_with_everything_settled_good_and_told(monkeypatch):
 
 # --- a missing or old value counts as no
 @pytest.mark.parametrize("k", ["mode", "alarms", "emergency", "wind", "t_out", "shore_ok", "strict", "burner_on", "knob"])
-def test_house_value_missing_sleep(k): assert sleep(**{k: None})["answer"] == W.NO and W.sleep(without(HOUSE, k), said(NIGHT), TIME, SETTLED, (8, 60))["answer"] == W.NO
+def test_house_value_missing_sleep(k): assert sleep(**{k: None})["answer"] == W.NO and W.sleep(without(HOUSE, k), said(NIGHT), TIME, SETTLED, (8, 60), 22)["answer"] == W.NO
 
 
 @pytest.mark.parametrize("k", ["soc_shunt_a", "soc_bms_b", "t_room2"])
@@ -90,9 +90,9 @@ def test_each_answer_is_needed_and_grows_old(k):
 
 def test_a_cold_night_asks_more(monkeypatch):
     monkeypatch.setattr(W, "TRAY_TESTED", True)      # the older cold lines by themselves, as they count once the warm trays have passed their cold test
-    cold = {**HOUSE, "t_out": 6}; at = lambda low, base=NIGHT, **k: W.sleep({**cold, **k}, said({**base, "s_gust": 8, "s_low": low}), TIME, SETTLED, (8, 60))["answer"]
-    for k in ("s_room", "s_lamps", "s_post"): assert at(5, without(NIGHT, k)) == W.NO and W.sleep(HOUSE, said(without(NIGHT, k)), TIME, SETTLED, (8, 60))["answer"] == W.NONE      # 11 °C is no cold night
-    windy = lambda low: W.sleep(cold, said({**NIGHT, "s_gust": 13, "s_low": low}), TIME, SETTLED, (8, 60)); assert windy(W.TRAY_WIND_C)["answer"] == W.NONE and windy(W.TRAY_WIND_C - .2)["answer"] == W.NO and "in strong wind" in text(windy(W.TRAY_WIND_C - .2))      # the warm trays hold less frost than the units
+    cold = {**HOUSE, "t_out": 6}; at = lambda low, base=NIGHT, **k: W.sleep({**cold, **k}, said({**base, "s_gust": 8, "s_low": low}), TIME, SETTLED, (8, 60), 22)["answer"]
+    for k in ("s_room", "s_lamps", "s_post"): assert at(5, without(NIGHT, k)) == W.NO and W.sleep(HOUSE, said(without(NIGHT, k)), TIME, SETTLED, (8, 60), 22)["answer"] == W.NONE      # 11 °C is no cold night
+    windy = lambda low: W.sleep(cold, said({**NIGHT, "s_gust": 13, "s_low": low}), TIME, SETTLED, (8, 60), 22); assert windy(W.TRAY_WIND_C)["answer"] == W.NONE and windy(W.TRAY_WIND_C - .2)["answer"] == W.NO and "in strong wind" in text(windy(W.TRAY_WIND_C - .2))      # the warm trays hold less frost than the units
     one = without(NIGHT, "s_garden"); assert at(L["room_c"], one) == W.NONE and at(L["room_c"] - .2, one) == W.NO and at(L["both_c"]) == W.NONE and at(L["both_c"] - .2) == W.NO
     assert at(5) == W.NONE and at(5, soc_bms_b=90) == W.NO and at(5, soc_bms_b=91) == W.NONE and at(5, t_room2=15) == W.NO; assert at(5, **dict.fromkeys(("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b"), 36)) == W.NO
 
@@ -120,7 +120,7 @@ def test_forecast_that_the_thermometer_and_the_wind_prove_wrong():
 
 def test_weather_service_only_makes_it_worse():
     assert sleep(a={"n_low": -20, "n_gust": 10})["answer"] == W.NO and sleep(a={"n_gust": 36})["answer"] == W.NO and sleep(a={"n_low": 11, "n_gust": 12})["answer"] == W.NONE
-    for k in ("s_low", "s_gust"): assert W.sleep(HOUSE, said({**without(NIGHT, k), "n_low": 11, "n_gust": 12}), TIME, SETTLED, (8, 60))["answer"] == W.NO
+    for k in ("s_low", "s_gust"): assert W.sleep(HOUSE, said({**without(NIGHT, k), "n_low": 11, "n_gust": 12}), TIME, SETTLED, (8, 60), 22)["answer"] == W.NO
     assert W.tow({**HOUSE, "mode": "TRAVEL"}, said({**without(TRIP, "t_gust"), "n_gust": 5}), TIME, SETTLED, (8, 60))["answer"] == W.NO
 
 
@@ -191,7 +191,7 @@ def test_weights():
 
 
 def test_steps_at_both_doors_are_asked_for():
-    x = W.sleep(HOUSE, said(without(NIGHT, "s_steps")), TIME, SETTLED, (8, 60)); assert x["answer"] == W.NO and [w["title"] for w in x["why"]] == ["Still to be told: " + W.TICKS["s_steps"][1]] and x["why"][0]["card"] == "1-arriving"
+    x = W.sleep(HOUSE, said(without(NIGHT, "s_steps")), TIME, SETTLED, (8, 60), 22); assert x["answer"] == W.NO and [w["title"] for w in x["why"]] == ["Still to be told: " + W.TICKS["s_steps"][1]] and x["why"][0]["card"] == "1-arriving"
     assert max(len(t[1]) for t in W.TICKS.values()) <= 200 - len("Too old, look again: ")      # a question that is cut off loses its last demand
 
 
@@ -239,10 +239,10 @@ def test_many_random_evenings_against_a_second_plain_reading_of_the_rules():
     for _ in range(30000):
         low = r.choice((-20, -16, -14, -6, -4, 1, 4, 9, 11, 15)); out = low + r.choice((3, 8, 3, 8, -4)); gust = far(r.uniform(0, 17), 31, 45, 60); wind = far(min(gust, r.uniform(0, 17)), 38, None); shore = r.choice((True, True, False, None)); soc = far(97, 60, None); ticks = {k: "ON" for k in W.TICKS if r.random() < .985}
         v = {**HOUSE, "t_out": far(out, None), "wind": None if wind is None else wind * .447, "shore_ok": shore, "soc_bms_a": soc, "burner_on": far(False, True), "mode": far("HOME", "TRAVEL", None), "alarms": far([], ["NO HEAT: come"], None)}; age = far(1, 9)
-        s = said({**ticks}); s.d.update({"s_low": (float(low), TIME - age * H), "s_high": (float(far(25, 36)), TIME), "s_last": (10.0, TIME), "s_gust": (gust, TIME - H)}); roof = None if wind is None else (wind, 60); x = W.sleep(v, s, TIME, SETTLED, roof)
+        s = said({**ticks}); s.d.update({"s_low": (float(low), TIME - age * H), "s_high": (float(far(25, 36)), TIME), "s_last": (10.0, TIME), "s_gust": (gust, TIME - H)}); roof = None if wind is None else (wind, 60); hour = far(r.choice((22, 23, 2)), 19, 12, None); x = W.sleep(v, s, TIME, SETTLED, roof, hour)
         if x["answer"] == W.NONE:
             found[0] += 1; t = v["t_out"]; assert t is not None and t >= low - 1 and age <= 8 and wind is not None and max(gust, wind) <= (DRY if "s_dry" in ticks else WET) and shore is not None and v["burner_on"] is False and v["mode"] == "HOME" and v["alarms"] == [] and s.d["s_high"][0] <= 35 and {k for k in W.TICKS if k[0] == "s" and k not in (*W.COLD_TICKS, "s_dry")} <= set(ticks)      # by today's card nobody sleeps without straps
-            assert min(low, t) >= 10 and soc is not None if not shore else (min(low, t) >= 10 or soc == 97 and {"s_lamps", "s_room", "s_post"} <= set(ticks) and min(low, t) >= (L["both_c"] if "s_garden" in ticks else L["room_c"]))
+            assert min(low, t) >= 10 and soc is not None if not shore else (min(low, t) >= 10 or hour in (22, 23, 2) and soc == 97 and {"s_lamps", "s_room", "s_post"} <= set(ticks) and min(low, t) >= (L["both_c"] if "s_garden" in ticks else L["room_c"]))
         total, hitch, g = r.uniform(11000, 12300), r.uniform(2000, 2750), r.uniform(0, 26); s = said(ticks); s.d.update({"t_gust": (g, TIME - far(1, 4) * H), "t_total": (total, TIME), "t_hitch": (hitch, TIME)}); y = W.tow({**v, "mode": "TRAVEL"}, s, TIME, SETTLED, roof)
         if y["answer"] == W.NONE: found[1] += 1; assert max(g, wind) <= 22 and total <= 12250 and max(2360, .188 * total) <= hitch <= 2700 and s.age(TIME, "t_gust") <= 3 and v["alarms"] == [] and "t_ice" in ticks
     assert min(found) > 300, found
@@ -323,7 +323,7 @@ def test_no_night_on_battery_before_its_switch():
 
 def test_hot_days_and_the_charge_for_a_mild_night(monkeypatch):
     monkeypatch.setattr(W, "NIGHT_SWITCH", True)      # the charge by itself, as it counts once the switch is in
-    hot = L["high_c"]; assert sleep(a={"s_high": hot})["answer"] == W.NONE and "Too hot" in text(sleep(a={"s_high": hot + .2})) and W.sleep(HOUSE, said(without(NIGHT, "s_high")), TIME, SETTLED, (8, 60))["answer"] == W.NO
+    hot = L["high_c"]; assert sleep(a={"s_high": hot})["answer"] == W.NONE and "Too hot" in text(sleep(a={"s_high": hot + .2})) and W.sleep(HOUSE, said(without(NIGHT, "s_high")), TIME, SETTLED, (8, 60), 22)["answer"] == W.NO
     for low, say in ((L["low_c"] - .5, True), (L["low_c"] + .5, False)): x = sleep(a={"s_low": low}, t_out=low + 5); assert x["answer"] == W.NO and ("by day either" in text(x)) == say, low      # colder than the quick start's line nobody stays, awake or not
     full = lambda x: dict.fromkeys(("soc_shunt_a", "soc_bms_a", "soc_shunt_b", "soc_bms_b"), x)
     need = L["battery_pct"]; night = lambda x, low=20, **k: sleep(a={"s_low": low, "s_high": 34}, t_out=32, **{**full(x), "shore_ok": False, **k})
@@ -342,9 +342,9 @@ def test_a_forecast_proved_wrong_stays_out_until_a_new_one_is_typed():
 
 
 def test_what_the_house_has_measured_since_yesterday_counts():
-    s = said(NIGHT); s.out = {TIME // H - 30: (20, 40)}; x = W.sleep(HOUSE, s, TIME, SETTLED, (8, 60)); assert x["answer"] == W.NO and "Too hot: 40" in text(x)
-    s.out = {TIME // H - 40: (-9, 40)}; assert W.sleep(HOUSE, s, TIME, SETTLED, (8, 60))["answer"] == W.NONE
-    s.out = {TIME // H - 14: (-1, 5)}; assert "Last night was too cold: -1" in text(W.sleep(HOUSE, s, TIME, SETTLED, (8, 60)))
+    s = said(NIGHT); s.out = {TIME // H - 30: (20, 40)}; x = W.sleep(HOUSE, s, TIME, SETTLED, (8, 60), 22); assert x["answer"] == W.NO and "Too hot: 40" in text(x)
+    s.out = {TIME // H - 40: (-9, 40)}; assert W.sleep(HOUSE, s, TIME, SETTLED, (8, 60), 22)["answer"] == W.NONE
+    s.out = {TIME // H - 14: (-1, 5)}; assert "Last night was too cold: -1" in text(W.sleep(HOUSE, s, TIME, SETTLED, (8, 60), 22))
 
 
 def test_nine_oclock_counts_when_the_clock_jumps_over_it():
@@ -368,3 +368,12 @@ def test_page_two_says_the_same_in_both_units(tmp_path):
     for a, z in (("3 L (3 qt)", "3 L (5 qt)"), ("2 L (2 qt)", "4 L (2 qt)"), ("4 L (1 gal)", "14 L (1 gal)"), *((x, f"{int(x.split()[0]) + 5}{x[x.index(' '):]}") for x in dict.fromkeys(re.findall(r"\d+ mph \(\d+ km/h\)", t)))):
         assert a in t; f.write_text(t.replace(a, z, 1), encoding="utf-8"); n += 1; pytest.raises(ValueError, R.read, tmp_path / "h")
     assert n >= 7
+
+
+def test_the_battery_counts_from_ten_in_the_evening():
+    """Card 4: 90% at 19:00 proves nothing about the night. Mild nights on outside power are free of it."""
+    cold = lambda hour, **k: sleep(t_out=6, a={"s_low": 5, "s_gust": 8}, hour=hour, **k)
+    for h in (22, 23, 0, 3, 8): assert cold(h)["answer"] == W.NONE, (h, text(cold(h)))
+    for h in (None, 9, 12, 19, 21): x = cold(h); assert x["answer"] == W.NO and x["count"] == 1 and "Not yet" in text(x) and "Read it again at 22:00" in text(x), h
+    assert "Not yet" in text(cold(19, soc_shunt_a=60)); x = text(cold(20, soc_shunt_a=60)); assert "leave now" in x and "Not yet" not in x and all("leave now" in text(cold(h, soc_bms_b=88)) for h in (20, 21, 22, 2)); assert sleep(hour=19)["answer"] == W.NONE
+    b, put, _, _ = bridge(); b.data(0, report(t_out=6)); tell(b, {**NIGHT, "s_low": 5, "s_gust": 8}); b.tick(1, 19); assert "Not yet" in text(page(put)); b.data(2, report(t_out=6)); b.tick(2, 22); assert "Not yet" not in text(page(put))

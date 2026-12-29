@@ -2,6 +2,7 @@
 
 ## Unreleased, Concept stage
 
+- Controls, version 3, eighth round (simulated, DEC-081, `reports/gate-1/controls.md`): water lock, rinse and garden feed tank watched, dry taps after a blackout or an overfull garden tank named, second short blackout mended; 90% at bedtime on every night with shore power, everybody out at 28 °C without cooling and at 40% on battery in the cold, 25 °C for people who need help, hot water lamp after an hour at 60 °C, taps rest at 75% of the front grey tank, road water 4/3/2 L, four carbon monoxide devices in the alarm test.
 - Garden's part of leaving in about 1½ hours (DEC-094, `reports/gate-4/quick-move-garden.md`, `garden/quick_move.py`, `garden/level_unit/small_batches.cpp`): 25 L all year is out, tanks keep 49 to 109 L and one button pumps them to 25 L in about 17 minutes, by a way of their own outdoors; the dosing machine's can and tub go the same way (DEC-057 changed), every house drain is forbidden for both; leaving 2:08 with the garden's missing steps, 2:16 with plant food in bottles. Rules unchanged.
 - Garden and dosing water get a way of their own through the sun wall, past both dirty tanks (`reports/gate-3/garden-water-out.md`, `water/plumbing/garden_gas.py`): hydrogen sulfide sums, funnel with four open mouths, pan, port for a hand pump; the floor funnel for the machine's can is withdrawn.
 - Shell, floor after a fire over the hangers (`reports/gate-3/floor-after-fire.md`, `sim/deck-shell/floor_burned.py`): it stays up empty on four legs; it needs the middle strip's foam.

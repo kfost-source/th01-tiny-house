@@ -10,6 +10,22 @@ stale_s: 10              # a bus value older than this is treated as missing
 leak:
   uv_wait_s: 10          # water wanted and no light for this long: the lamp has failed (line 483). ASSUMED
   uv_after_s: 10         # light this long after water was wanted: the sensor or the lamp's relay lies. ASSUMED
+  level_top: 0.98        # the hose stops at fill_to, so a tank over this that rose without the hose is a wrong sensor. ASSUMED
+  level_jump_l: 6        # above twice what its meter let through. ASSUMED
+  level_look_s: 900      # the level is compared with the lowest of about this long. ASSUMED
+  wish_after_s: 75       # lamp and house valve stay on for 65 s after water has run (lines 917 to 920). ASSUMED
+  wish_within_s: 40      # "wanted" holds for 55 s after water has run, so a "no" sooner than this is a lie. ASSUMED
+  rinse_out_s: 30        # a rinse relay that has let go for this long begins anew. ASSUMED
+  wish_s: 15             # "wanted" says no although water has just run, for this long. ASSUMED
+  house_s: 20            # house valve open, or hot water let through, this long while it belongs shut (lines 494, 495). ASSUMED
+  inputs_s: 15           # four contacts silent together: their feed is gone. ASSUMED
+  drained_s: 120         # "pressure at the pump" in a drained house (line 498). ASSUMED
+  cold_s: 120            # "cold water is there" behind a shut house valve while water flows (line 496). ASSUMED
+  filling_s: 300         # filling lasts four minutes by its own timer (lines 497, 927)
+  rinse_s: 660           # filling and rinse hold ten minutes by their timer (line 924); after this the relay is stuck
+  rinse_a_l: 2.0         # first half of the rinse, lines 925 and 926
+  rinse_wait_s: 10
+  rinse_b_l: 1.5
   wanted_s: 900          # water wanted this long while next to nothing flows (line 480, wiring's page)
   supply_s: 60           # a 24 V supply gone for this long (lines 478, 479). ASSUMED
   fill_from: 0.78        # city water fills the drinking tank from here
@@ -52,7 +68,7 @@ leak:
   level_judge_l: 20      # litres drawn without the hose, after which the level of the drinking tank must have fallen. ASSUMED
   level_share: 0.3       # by at least this share of them. ASSUMED
   waste_warn: 0.80       # nothing can stop a gravity toilet being used, so warn early
-  tank_full: 0.95        # grey water tank, DEC-023
+  tank_full: 0.75        # front grey tank: here the taps rest, so that the relief water of the water heater always finds room (DEC-080)
   waste_full: 0.90       # N-41: here the water to toilet, shower and sink stops
   valve_close_s: 8       # slow end of 3 to 8 s found for small motor valves; a spring or solenoid valve must be no slower
 power:                   # state of charge at which each stage of shedding starts; released 5 points higher. Agreed with the electrical design, DEC-024
@@ -67,7 +83,9 @@ power:                   # state of charge at which each stage of shedding start
   shed: [0.45, 0.35, 0.25, 0.12]      # for each battery half by itself: they run apart
   volts_fine: 51.4       # above this, lightly loaded, a half is not nearly empty, whatever one level sensor says
   night_wake: 0.40       # on a cold night on battery this level in either half wakes people, loud at once: the heat will not last until morning. Climate, CALCULATED, under review
-  night_wake_shore: 0.80 # on shore power in frost: the post gives less than the house uses
+  night_wake_shore: 0.80 # on shore power, whatever the forecast (SYS-006, card 4): the post gives less than the house uses
+  post_look_s: 900       # so often the level tells whether the battery fills at the post. ASSUMED
+  awake_room_c: 16       # outdoor thermometer silent: rooms under this count as cold outside. ASSUMED
   night_out: 0.20        # and here everybody goes. In the worst case 1.3 to 1.4 h lie between the two
   night_cold_c: 10       # a night counts as cold below this outdoors, or when nobody knows. ASSUMED
   last: 0.05             # the voltage relay opens a half's contactor here (DEC-024)
@@ -95,9 +113,10 @@ power:                   # state of charge at which each stage of shedding start
   hot_hours: [9, 22]     # hours of the day in which that load must be expected
   hot_warn_now_h: 4      # and warn when the charge lasts less than this at the load of the moment
   strict_net_hours: [18, 20]          # internet in the strict saver
-  hot_tank_cool_c: 50    # below this germs can grow; after hot_tank_idle_s of it: no shower until heated through
-  hot_tank_logs: 5       # heated through = this many tenfold cuts of Legionella; one takes 2 min at 60 degC and 100 min at 50. From memory, the water design must check it
-  hot_tank_idle_s: 86400
+  hot_tank_cool_c: 55    # SAF-12: below this for hot_tank_idle_s, and nobody showers until the tank has had hot_tank_c for hot_tank_heat_s without a break
+  hot_tank_idle_s: 7200
+  hot_tank_c: 60
+  hot_tank_heat_s: 3600
   heat_pump_hard_c: 30   # outdoors above this the water heater waits while the room unit runs
   warn_hours: 36         # call for outside power this long before the normal floor is reached
   relay_opens_s: 180
@@ -120,7 +139,7 @@ climate:
   co2_alarm: 2000
   smoke_out_s: 3600      # the button SMOKE OUTSIDE shuts the house for this long at most: it is no stay
   smoke_out_co2: 5000    # nobody stays above this
-  alone_max_c: 30        # no pet, and no person who needs help, stays alone when more than this is forecast, or frost
+  alone_max_c: 25        # no pet, and no person who needs help, stays alone when this or more is forecast (SAF-21, card 3), or frost
   arrival_remind_s: 1200 # Arrival reminds after this time; it never ends by itself
   fresh_min_l_s: 5       # below this airflow the other fan starts
   water_short: 0.35      # drinking tank under this: garden vent shut to save water, unless the air or the heat needs it. ASSUMED
@@ -136,7 +155,7 @@ climate:
   selfcheck_at: 17
   hob_cool_s: 1200       # both climate units blow at the hob: they stay off while it has power and this long after, by a relay (climate 73e3597). ASSUMED
   cook_max_s: 10800      # hob on, or still hot, for longer than this counts as a stuck contact: the cooling is lost. ASSUMED
-  bedtime_full: 0.90     # on shore power in frost both halves must hold this much at bedtime (N-27)
+  bedtime_full: 0.90     # on shore power both halves must hold this much at bedtime, whatever the forecast (SYS-006, N-48)
   bedtime_full_battery: 0.95 # and without shore power this much, whatever the forecast (SYS-006, DEC-068). It holds only with water valves, water lamp, server and dish off for the night (DEC-069); their rules are in, tried in simulation only
   night_switch: false    # true only once the night switch (DEC-069) is built and tried and its rules are in; until then every night without shore power is refused (SYS-006)
   bedtime_from_h: 20     # from this hour the battery is held against bedtime_kwh
@@ -197,6 +216,8 @@ climate:
   garden_trial_s: 14400  # unless it has run within this time. ASSUMED
   coil_s: 1200           # the garden unit runs to dry or cool for this long and its coil is still warm. ASSUMED
   seen_jam_s: 300        # the "seen" button held or its wire silent for this long. ASSUMED
+  no_gust_s: 300         # the server tells the temperature and no gust for this long. ASSUMED
+  gust_pulse_s: 900      # the server's gust counts only with a fresh pulse, as the wind meter does. ASSUMED
   no_word_s: 1200        # home and no word about wind or cold for this long: said also by day. The server starts within 4 minutes in the simulated house. ASSUMED
   garden_warms_k: 0.5    # it grew this much warmer while the rooms unit rests: the garden unit heats, whatever its contact says. ASSUMED
   garden_soon_s: 3600    # and this soon when the room grew warmer meanwhile. ASSUMED
@@ -230,6 +251,7 @@ climate:
     night_s: 1440        # at most this much drying in an hour outside air_hours (reports/gate-3/drying-duct.md)
     lamps_low_s: 600     # one climate unit out for this long: garden lamps at their winter step until it is repaired. ASSUMED
 drains:                  # DEC-067: a full drain takes a climate unit's power over 10 C outdoors, by wire. Under that the program lets it heat only
+  funnel_inside: false   # true only once an electrician has agreed that a person may clear the rooms unit's funnel from inside beside a live frame (climate-draft12.md, section 5). Until then this errand waits, as every other
   cold_c: 10             # both outdoor thermostats close under this
   open_c: 13             # and are open again by this at the latest. ASSUMED
   off_k: 3               # a thermostat this far beside the program's own outdoor sensor is wrong. ASSUMED
@@ -259,6 +281,15 @@ garden:
   loop_low: 0.5          # loops under this share and no water delivered for unfed_s of open permit: alarm, whatever the machine says. ASSUMED
   unfed_s: 21600
   doser_hours: [8, 20]   # the dosing machine is loud (55 dBA target), so it takes no water at night. Interface study, M-24
+  feed_ran_s: 60         # the feed pump ran this long: a delivery, and no top-up counts any more. ASSUMED
+  top_end_s: 60          # no flow for this long ends a top-up. ASSUMED
+  top_least_l: 0.5       # less is a meter's noise. ASSUMED
+  feed_refill_l: 25      # an empty tank takes this much before the count begins
+  top_apart_s: 86400     # two top-ups further apart than this are ordinary losses. ASSUMED
+  feed_most_s: 600       # and longer than this it is a contact that lies. ASSUMED
+  top_most_l: 12         # litres topped up after the tank has been full once, without a delivery: call. ASSUMED
+  top_ups: 2             # so many without a delivery: call. Garden, garden-draft12.md
+  feed_low_s: 3600       # under 24 L this long although water is there. ASSUMED; a full top-up takes 5 minutes
   can_l: 16              # the dosing machine drains into a can of its own, DEC-057, never into the dirty tank. Floats at can_stop_l (feed pump off) and can_cut_l (hose valve shut, the machine's 24 V off until a person resets it)
   can_stop_l: 9
   can_cut_l: 13
@@ -275,7 +306,7 @@ travel:
   payload_most_kg: 3700  # no truck of this class carries more by its door sticker: a higher number is a typing error or a broken word. ASSUMED
   people_least_kg: 40    # somebody drives: fewer kilograms of people than this is no answer. ASSUMED
   truck_cargo_kg: 455    # rides in the truck by the newest loading plan with ladders and without seats (weight study ec00d00e), provisional, was 350; comes off the door sticker on top of people and extras
-  tank_l: {fresh: 8, grey: 3, waste: 3, garden: 25}   # most each probe may show on the road. Provisional: 8 L of drinking water, 5 and 3 L in the front and rear part of a waste tank; one probe a tank, so the stricter 3 counts here (SAF-48). Garden 25 L (DEC-040): pump down to 24 for the probe's error
+  tank_l: {fresh: 4, grey: 3, waste: 2, garden: 25}   # most each probe may show on the road: 4 L of drinking water, 3 in the front and 2 in the rear dirty tank (SAF-05, SAF-48). Garden 25 L (DEC-040): pump down to 24 for the probe's error
   confirm_s: 7200        # what a person confirmed by hand counts for this long while parked
   weigh_disagree: 0.015  # share of the cap, load cells against the last scale ticket plus the tanks
   top_km_h: 88           # sway study: a true 18% on the hitch at least, 18.8% shown; 105 km/h is not supported at all

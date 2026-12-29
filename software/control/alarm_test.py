@@ -7,7 +7,7 @@ import yaml
 CFG = yaml.safe_load((Path(__file__).parent / "settings.yaml").read_text(encoding="utf-8")); C = CFG["alarm_test"]
 ALARMS = ("smoke", "fire_out", "co", "batt_gas", "refr_rooms", "refr_garden")
 # device that the switch can name: the alarm that its button sets off, together with everything linked to it
-DEVICES = {**{f"smoke_{i}": "smoke" for i in range(1, 6)}, "heat_hob": "smoke", "smoke_garden": "smoke", "smoke_garden_2": "smoke", "co_alarm": "co", "gas_detector_1": "batt_gas", "gas_detector_2": "batt_gas",
+DEVICES = {**{f"smoke_{i}": "smoke" for i in range(1, 6)}, "heat_hob": "smoke", "smoke_garden": "smoke", "smoke_garden_2": "smoke", **{k: "co" for k in ("co_alarm", "co_alarm_2", "co_low_1", "co_low_2")}, "gas_detector_1": "batt_gas", "gas_detector_2": "batt_gas",
            **{f"refr_{r}_{i}": f"refr_{r}" for r in ("rooms", "garden") for i in (1, 2)}, "siren_board": "fire_out"}
 IDLE, OPEN, SOUNDS, SILENT, LISTEN, PASSED = "", "open", "sounds", "silent", "listen", "passed"
 WORDS = {OPEN: "test mode is open: press the button at the device and confirm it at the switch", SOUNDS: "the test sounds: let go of both buttons", SILENT: "the test has fallen silent: press the alarm reset so that the fans run again, then turn the test switch back", LISTEN: "the house listens for ten minutes after the test", PASSED: "the test has passed: press the alarm reset to clear it"}

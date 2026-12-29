@@ -613,6 +613,18 @@ mqtt:
     payload_off: SAY s_exits OFF
     state_on: 'ON'
     state_off: 'OFF'
+  - name: Aisle empty from the bed to both doors, floor rings lying flat
+    unique_id: th01_s_aisle
+    state_topic: th01/house/said/s_aisle
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_s_aisle
+    payload_on: SAY s_aisle ON
+    payload_off: SAY s_aisle OFF
+    state_on: 'ON'
+    state_off: 'OFF'
   - name: Everybody here can climb out alone. No child sleeps or plays in the bed over the truck, guests included
     unique_id: th01_s_people
     state_topic: th01/house/said/s_people
@@ -783,7 +795,8 @@ mqtt:
     payload_off: SAY t_ice OFF
     state_on: 'ON'
     state_off: 'OFF'
-  - name: Packed by the loading plan; garden and dosing machine done by the list, the machine's holder looked at
+  - name: Packed by the loading plan, no cans with the water of an eye rinse in the truck; garden and dosing machine done by the list, the machine's holder looked
+      at
     unique_id: th01_t_packed
     state_topic: th01/house/said/t_packed
     command_topic: ask/mode
@@ -865,6 +878,31 @@ mqtt:
     default_entity_id: switch.th01_t_hitched
     payload_on: SAY t_hitched ON
     payload_off: SAY t_hitched OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'After the first drive, then once a year: sleeve on the thick pipe behind the dosing machine whole and in place, paint marks on the steel shoe''s screws
+      in line'
+    unique_id: th01_t_shoe
+    state_topic: th01/house/said/t_shoe
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_shoe
+    payload_on: SAY t_shoe ON
+    payload_off: SAY t_shoe OFF
+    state_on: 'ON'
+    state_off: 'OFF'
+  - name: 'Aisle empty: no steps, crates or other loose things in it on the road'
+    unique_id: th01_t_aisle
+    state_topic: th01/house/said/t_aisle
+    command_topic: ask/mode
+    retain: false
+    availability_topic: th01/house/bridge
+    device: *id001
+    default_entity_id: switch.th01_t_aisle
+    payload_on: SAY t_aisle ON
+    payload_off: SAY t_aisle OFF
     state_on: 'ON'
     state_off: 'OFF'
   - name: 'Walked round: nobody and no animal inside; windows, doors, vents, skylight shut and latched; I see the READY lamp lit'
