@@ -1,0 +1,8 @@
+TH-01 tiny house: CONCEPT TRUCK for a future vehicle rated for this load, with our own gooseneck mount. TODAY'S RIVIAN R1T MAY NOT TOW THIS HOUSE: it is rated 4,990 kg and 499 kg on the hitch, the house has up to 5,670 kg and about 1,160 kg. The truck in every rule of this project stays the Ford F-350. Our own drawing from published sizes and photos, not the maker's model, not checked or approved by the maker; names belong to their owners. Do not build, no warranty. License CERN-OHL-S 2.0. Source: https://github.com/kfost-source/th01-tiny-house
+model th01-truck-concept, job f5713b154d36c914, 223 part numbers, 244 placed parts; FreeCAD 26.3.0; Blender 5.3.1
+FreeCAD to STEP     PASS   2931 of 2931 checks
+FreeCAD to Blender  PASS   3663 of 3663 checks
+clash check road place: 0 overlaps of 0 kinds; yard place: 0 overlaps of 0 kinds; tailgate down: 0 overlaps of 0 kinds; each counted once: 0 of 0 kinds
+size over all: 5515 long, 2245 wide, 1923 high, mm; published 5514, 2245, 1923 to 1986
+truck 3072 kg (published empty weight, shares ASSUMED), mount 148 kg (CALCULATED from the drawn steel)
+RESULT: PASS, without Onshape

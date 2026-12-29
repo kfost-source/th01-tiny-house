@@ -51,6 +51,12 @@ def build(job):
     d.recompute(); FC.parent.mkdir(parents=True, exist_ok=True); d.saveAs(str(FC)); App.closeDocument(d.Name)
 
 
+def line(e):
+    """Points along an edge for the overlay picture only. A few very short curved edges cannot be divided; their two ends will do."""
+    try: return [vec(x) for x in (e.discretize(2) if isinstance(e.Curve, Part.Line) else e.discretize(40))]
+    except (Part.OCCError, TypeError): return [vec(v.Point) for v in (e.Vertexes[0], e.Vertexes[-1])]
+
+
 def leaves(d):
     return [o for o in d.Objects if o.TypeId in ("Part::Feature", "App::Link") and not hasattr(o, "Interface")]
 
@@ -98,7 +104,7 @@ def main():
     for q in job["parts"]:
         m = MeshPart.meshFromShape(Shape=local[q["number"]], LinearDeflection=DETAIL[0], AngularDeflection=DETAIL[1], Relative=False); v, f = m.Topology
         np.savez(W / "mesh" / f"{q['number']}.npz", v=np.array([vec(x) for x in v], float), f=np.array(f, int)); points[q["number"]] = [vec(x) for x in v]
-    for n, s in shapes.items(): edges[n] = [[vec(x) for x in (e.discretize(2) if isinstance(e.Curve, Part.Line) else e.discretize(40))] for e in s.Edges]
+    for n, s in shapes.items(): edges[n] = [line(e) for e in s.Edges]
     (W / "edges_fc.json").write_text(json.dumps(edges))
     (W / "fc.json").write_text(json.dumps(dict(tool="FreeCAD " + ".".join(App.Version()[:3]), job=d.JobID, detail=DETAIL, parts=inst, points=pts, mesh=points, clashes=bad, pairs=tried, boxes=boxes), indent=1))
 

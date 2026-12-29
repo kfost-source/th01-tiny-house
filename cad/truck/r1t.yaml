@@ -1,0 +1,39 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Concept truck for the pictures and the fit check: a 2026 Rivian R1T, our own drawing. Dual-motor Premium trim on 20 in wheels with 275/65R20 tyres, crossbars off.
+# CONCEPT for a future truck rated for this load. TODAY'S R1T MAY NOT TOW THIS HOUSE. The truck in every rule and guide of TH-01 stays the Ford F-350.
+# mm. f: forward of the rear axle's middle. y: from the middle line. z: over the road at the standard ride height.
+published:                          # SOURCED, opened 2026-12-28
+  length: {in: 217.1, mm: 5514, from: rivian.com/r1t/premium}
+  width_mirrors_folded: {in: 82.0, mm: 2083, from: rivian.com/r1t/premium}
+  width: {in: 88.4, mm: 2245, from: rivian.com/r1t/premium}
+  height_highest: {in: 78.2, mm: 1986, from: "rivian.com/r1t/premium, with antenna, highest ride height"}
+  height_range: {in: [72.1, 73.1, 78.3], from: "rivian.com/stories/sizing-up-the-r1t, 2021, with antenna: kneeling, lowest driving, highest"}
+  clearance_range: {in: [8.7, 9.7, 14.9], from: "same page; 14.6 on the present page"}
+  wheelbase: {in: 135.8, mm: 3449, from: rivian.com/r1t/premium}
+  tyre_diameter: {in: 34, mm: 864, from: rivian.com/r1t/premium}
+  track: {in: 67.3, mm: 1709, from: iseecars.com 2026 R1T dimensions}
+  bed_length: {in: 54.1, mm: 1373, from: "rivianforums.com owner's list; 54 on Rivian's page"}
+  bed_width: {in: 51.1, mm: 1298, from: rivian.com/stories/sizing-up-the-r1t}
+  bed_between_arches: {in: 50.2, mm: 1275, from: rivian.com/stories/sizing-up-the-r1t}
+  bed_depth: {in: 18.3, mm: 465, from: rivian.com/stories/sizing-up-the-r1t}
+  gear_tunnel: {in: [65, 18.1, 20.3], mm: [1651, 460, 516], from: rivian.com/stories/sizing-up-the-r1t}
+  angles_deg: {approach: 35.7, departure: 29.9, breakover: 26.3, from: "rivian.com/r1t/premium, highest ride height"}
+ratings:                            # SOURCED: what today's truck may do
+  tow_kg: {lb: 11000, kg: 4990, from: rivian.com and cars.com}
+  tongue_kg: {lb: 1100, kg: 499, from: "cars.com 2026 with a weight-distributing hitch; Rivian's 2021 page 1,155 lb"}
+  gross_kg: {lb: 8532, kg: 3870, from: cars.com 2026 Dual Motor Max Pack}
+  empty_kg: {lb: 6772, kg: 3072, from: cars.com 2026 Dual Motor Max Pack}
+  fifth_wheel: none published
+judged:                             # ASSUMED: read by eye from the maker's small dimension drawing and from photos; plus or minus 25 unless a line says otherwise
+  standard_height_with_antenna: 1923      # Wikipedia 75.7 in; so 64 lower than the published highest
+  rear_overhang: 1137
+  front_overhang: 928
+  rail_top: 1356
+  bed_floor: 891                    # rail less the published depth; an owner's post has about 34.5 in
+  roof: 1846
+  not_known: [frame rails under the bed, spare wheel well, sheet thickness, inside of doors, exact curves]
+ball:                               # CALCULATED from the house's coupler (cad/house, draft 12) and the 3D check in fit.py
+  road: 50                          # f of the ball while driving: 50 ahead of the axle, the project's own rule
+  yard: -380                        # f of the ball for tight turns at walking speed
+  z: 1085                           # CALCULATED: middle of a 2 5/16 in ball inside the house's coupler tube, whose open end is at 1050
+  d: 58.74                          # SOURCED: 2 5/16 in
