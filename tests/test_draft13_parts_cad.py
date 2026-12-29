@@ -178,3 +178,13 @@ def test_low_box_lid_lies_flush_and_swings_up_free():
     ax = Axis((0, (pin.min.Y + pin.max.Y) / 2, (pin.min.Z + pin.max.Z) / 2), (1, 0, 0)); turn = 90 - E.LOW["lid"]["props"]
     for d in range(0, turn + 1, 5): assert shared(s.rotate(ax, -d), body) < 1, d
     o = s.rotate(ax, -turn).bounding_box(); assert wall - o.min.Y > 200 and o.min.X > E.LOW["ice"][1] and o.max.X < E.LOW["window"][0] and o.max.Z < E.LOW["box"][5] + 30
+
+
+def test_pressure_tank_sits_on_its_feet_and_is_held_from_all_sides():
+    """Feet under the tank with rubber between, bands and straps close to it, its sheet inside the band of heights that plumbing gives."""
+    m = group("waterways"); C = group("ceiling_water"); q = by(C, "FRS-3657")[0]
+    for n in ("FRS-4344", "FRS-4345", "FRS-4346", "FRS-4347", "FRS-4335", "FRS-4336", "FRS-4348"):
+        for s in by(m, n): assert q.distance_to(s) < .1 and shared(q, s) < 1, n
+    sheet = by(m, "FRS-4332")[0]
+    for n in ("FRS-4344", "FRS-4345"): b = by(m, n)[0].bounding_box(); assert by(m, n)[0].distance_to(sheet) < .1 and b.min.Y < 113 - 40 and b.max.Y > 113
+    assert len(by(m, "FRS-3658")) == 2 and all(s.distance_to(sheet) < .1 for s in by(m, "FRS-3658")) and len(by(m, "FRS-4341")) == len(by(m, "FRS-4342")) == len(by(m, "FRS-4343")) == 4

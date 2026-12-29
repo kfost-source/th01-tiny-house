@@ -37,7 +37,7 @@ corner_box:          # plumbing.yaml corner_drain gives the outer box, outlets, 
   shield: [70, 124, 72, 110, 100, 129.9]
   sensor: [60, 60, 240]
 rooms_funnel: {side: 50, high: 35, stub: 24.8, hole: 25}      # rim, place and stub's end from plumbing.yaml caught_water own_hole
-pressure_tank: {at: [4547, 113], d: 206, z: [560, 895], strap_z: [650, 800]}      # AC-101, 206 x 335 SOURCED (water/plumbing/parts.csv, an example); its place in the water bay chosen here
+pressure_tank: {at: [4547, 113], d: 206, z: [560, 895]}      # AC-101, 206 x 335 SOURCED (water/plumbing/parts.csv, an example); its place in the water bay chosen here
 tapes:               # a small dish under each foot, with the leak tape in it, so that the first water meets it: x, y, z of the dish; chosen here inside plumbing.yaml's three places
   water bay floor: [4380, 4424, 3, 84, 2.2, 20]
   sink cupboard, floor behind it: [4340, 4418, 2102, 2142, 2.2, 20]

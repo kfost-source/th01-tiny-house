@@ -43,7 +43,6 @@ buffers:             # rubber stops of 2 behind fronts and doors: [x, y, z, axis
 drawers: {t: 1.5, high: 20, x: [3897, 4233], rows: [[1605, 1876, 140], [1605, 2080, 401], [1605, 2080, 663]]}      # inner rails on the drawer boxes: y from, to, z
 fans: {x: [1610, 2040], y: [837, 855], z: [[2191, 2200], [2340, 2349]]}      # rails that hold the three garden fans in their box
 sheet: {x: [0, 38.8], y: [[480, 510], [760, 790]], z: [1200, 1980]}      # strips behind the shower's wall sheet on the step's side
-pressure_tank: {x: [4540, 4554], y: [0, 10], z: [[685, 725], [750, 790]]}
 hatch: {inner: 24, t: 2, deep: 34, room: 12.2}      # frame inside the bay hatch's opening for its rubber to press on
 undrawn:
   - ["Screws, inserts and glue of all these", "each part's owner"]
