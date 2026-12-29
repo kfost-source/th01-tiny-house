@@ -12,7 +12,7 @@
 | --- | --- | --- | --- |
 | **Fire and ways out** | | | |
 | After the smoke alarm everybody has 3 minutes or more to get out | SAF-10 | **Fails:** 30 to 55 seconds are left by the first sum. By a newer one about 114 (36 to 199) for a fire in the bed with today's bedding, and about 36 for two people at the table in a kitchen fire. A first coarse fire simulation of the bed is worse than the sums, 31 to 58 seconds, and decides nothing | Fire |
-| Two ways out of the bed, also when the bed itself burns; steps hung, locked and tried at both doors | SAF-40 | **Fails** for a fire in the bed; no window chosen. Steps on paper only (DEC-062); load test, wet test and trials come next, and two people squeezed to one side fall short | Fire, layout |
+| Two ways out of the bed, also when the bed itself burns; steps hung, locked and tried at both doors | SAF-40 | **Fails** for a fire in the bed; no window chosen. The old steps are out of use, the outdoor units now stand in their way; new ones that turn over into the house are on paper (DEC-097). Wooden mock-up, load test, wet test and trials come next | Fire, layout |
 | A wheel fire under the house wakes sleepers in time | SAF-49 | **Still to be shown:** sensors, siren and lit window still to be drawn; the garden window over the wheels may break first | Fire, controls |
 | Both people are on the ground within 60 seconds | SYS-011 | **Fails:** 53 seconds with a window each, 71 with one jammed, 83 to 99 with a person who needs help; times guessed | Fire, layout |
 | Every alarm sounds different, wakes people and says what to do | SAF-44 | **Still to be shown:** no list of sounds, no sounder chosen; the alarm that wakes people when the house gets cold is designed on paper only | Controls |

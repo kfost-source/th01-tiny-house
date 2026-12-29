@@ -26,7 +26,7 @@ Every line needs a written answer first.
 | Battery frame, cross tubes, guard, fire floor and gas pipes have a sheet and positions, no released drawing. Still to be shown: the guard under a jack, a side crash on the rail's web, heat round the fire floor through the rails | reports/gate-3/floor-pack.md | battery, road and trailer studies | P6 |
 | The axles may stand at most 20 mm from their drawn place. The weight estimate must be surer than that before the build starts | sim/floor-pack/dec-055.yaml | trailer engineer and weight | P6 |
 | The real power plug may stand out at most 140 mm ahead of the battery. To be measured with a plug, a loose socket and the maker's drawing before the frame is welded | sim/floor-pack/dec-055.yaml | battery | P6 |
-| A finished panel has no way to take plates for bolts. 11 things ask more than their plate carries, 22 plates meet something, 7 have no place | interfaces/fixing-points.md | all owners | P5 |
+| A finished panel has no way to take plates for bolts. 11 things ask more than their plate carries, 24 plates meet something, 7 have no place | interfaces/fixing-points.md | all owners | P5 |
 | To be checked in CAD: the battery frame, 1,420 mm wide, goes down between rails with 1,426 clear, and the fire floor with its loose edge strips after it | manufacturing/plan.yaml, F1 and T3 | CAD | P6 |
 | To roll a battery in, the house must stand about 125 mm higher than on the road, with a lift only 60 mm high; legs and jacks of that stroke are still to be chosen | manufacturing/plan.yaml, E6 | trailer and battery | P6 |
 | The bed's smoke door leaves 453 mm of stair width; nobody has climbed past it | reports/gate-3/bed-smoke-door.md | layout | P6 |
