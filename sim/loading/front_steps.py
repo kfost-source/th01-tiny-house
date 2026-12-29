@@ -27,7 +27,7 @@ RACK = {"handrail posts and tube, front flight": 9.7, "landing rail with post, r
 RACK_LIMIT = 75      # kg, 165 lb, sim/loading/plan.yaml
 PADS = "four pads, on edge"      # stays in its old place beside the curb, open to the sky: needed first on arrival
 
-FIRST = ("spare wheel of the house and its carrier", "closed box B, lower, with 8 L of water", "strap gear, lower", "rest of the strap gear, where box C stood", "closed box D, on box C", "ground panel anchors, on the wheel box", "four foot panels of both flights, on the wheel box")      # in before the flight; everything else after it, the four pads at the curb too
+FIRST = ("spare wheel of the house and its carrier", "closed box B, lower, with 8 L of water", "strap gear, lower", "rest of the strap gear, where box C stood", "closed box D, on box C", "four foot panels of both flights, on the wheel box")      # in before the flight; everything else after it, the four pads at the curb too
 
 
 def boxes():
