@@ -11,7 +11,7 @@
 | | **Open (15)** | | |
 | N-05 | Noise at the pillow | 30.4 to 33.1 dBA on damp nights, 36 to 37 in the careful case, against 30 (SYS-010). The garden pump is out of that sum | Climate, garden |
 | N-06 | Bolts without glue | SAF-37 is unmet: strength and life with all glue gone, and a mark that shows movement | Shell |
-| N-07 | Frame and shell lean on each other | One joint run, frame alone first. The hangers wait for a redesign (life 1.02 of the limit at the rail bolts, 1.37 with the code's extra) | Trailer, shell |
+| N-07 | Frame and shell lean on each other | One joint run, frame alone first. The hangers are redesigned with knees (0.92 of the life limit, 1.30 with the code's extra at the rear) | Trailer, shell |
 | N-08 | House on its frame in a storm | Holds about 15 m/s empty with six straps at the worst; SAF-17 asks 45 for the empty house. The storm set is still to be shown | Shell, trailer |
 | N-09 | The battery's gas path | No outlet is shown to leave a clear way out. **Nobody sleeps aboard until it is.** The drinking tank stands above the battery | Battery, plumbing |
 | N-12 | Roof panels in the wind | Strips and wires on paper (DEC-044): 1.39 at the upper wind factor, 0.70 with one inner glue line open as well; 2.0 is asked. Pull tests come first | Shell |

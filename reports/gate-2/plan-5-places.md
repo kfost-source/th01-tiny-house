@@ -215,7 +215,7 @@ Weights ASSUMED unless marked.
 
 ## Checks
 
-- **Plan check:** nothing overlaps, nothing missing. Trial drawing of the plan's blocks: FreeCAD to STEP PASS, 4638 of 4638, to Blender PASS, 5565 of 5565; clash check PASS, 597 close pairs, 0 unplanned. The drawing tool passes its weight check too: 5,652 kg of 5,670, the largest of several lists for each line. The shared numbers have the likely sum, 5,535.
+- **Plan check:** nothing overlaps, nothing missing. Trial drawing of the plan's blocks: FreeCAD to STEP PASS, 4638 of 4638, to Blender PASS, 5565 of 5565; clash check PASS, 597 close pairs, 0 unplanned. The drawing tool passes its weight check too: 5,652 kg of 5,670, the largest of several lists for each line. The shared numbers have the likely sum, 5,544.
 - **The clash check knows blocks.** Bar, yoke and curtain meet the real garden front, strings, film and coats first in the next house drawing.
 - The plan's own list: 5,434.2 kg. 118 of the drop are the eight ground panels, 110, and their storage, 8, out by DEC-093 (panels on the roof only). Their place in the aisle stays empty for now.
 - **Read by one separate reader:** 11 findings, among them an aluminium with too low a yield for the thin bar, the landing beam counted at twice its weight, and a tub that closed the aisle. All worked in or named here.

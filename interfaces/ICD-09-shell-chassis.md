@@ -1,6 +1,6 @@
 # ICD-09: shell and chassis
 
-**Brought up to main c2ab1f71 on 2026-12-28** (DEC-031, 055, 062, 072 to 074). Sources: `reports/gate-2/shell-version-1.md` (its section "Rechecked" wins), `shell-rear-units.md`, `frame-v1-1.md`, `axle-hangers.md`, `door-steps.md`, `chassis/frame-v1.yaml`, older hand sums in `sim/interfaces/more_sheets.py`. **Open and dangerous: the axle hangers FAIL their long life: 1.02 of the limit is used at the bolts to the rail, 1.37 with the code's factor. Drawing or building from that page is forbidden until the redesign; build step R2 is stopped (SAF-06 unmet).**
+**Brought up to main c2ab1f71 on 2026-12-28** (DEC-031, 055, 062, 072 to 074). Sources: `reports/gate-2/shell-version-1.md` (its section "Rechecked" wins), `shell-rear-units.md`, `frame-v1-1.md`, `axle-hangers.md`, `door-steps.md`, `chassis/frame-v1.yaml`, older hand sums in `sim/interfaces/more_sheets.py`. **Since 2026-12-29 the axle hangers have knees: 0.92 of the life limit on paper, 1.30 with the code's extra factor at the rear. They may be drawn; building waits for shaker test PT-58, build step R2 is stopped (SAF-06 unmet).**
 
 Shorter gooseneck: body 7.4 m, about 2.3 m of it over the truck. The shell is one glued box of foam and glass fibre. The frame is steel at the neck and aluminium behind it.
 

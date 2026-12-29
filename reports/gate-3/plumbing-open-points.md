@@ -222,13 +222,13 @@ Tried against the 1,896 parts of [house draft 12](../gate-2/house-draft-v12.md) 
 
 A reader of the collection found the vessels' old wall plates (x 3,310 and 3,550) where the dosing machine now stands. The parts themselves moved to the rear corner on 2026-12-28; here are their fixings. `water/plumbing/bay_holder.py`, sizes in `water_bay_holder` of `plumbing.yaml`. **Drawn and calculated on paper, pull test planned.**
 
-| Group, with all its water | kg | Wall | M6 bolts | Hardest pull on one | Allowed |
+| Group, with all its water | kg | Wall | M6 bolts | Hardest pull on one | Of shell's limit |
 | --- | --- | --- | --- | --- | --- |
-| Pressure tank AC-101 | 12.5 | sun | x 4,440 and 4,610, z 640 and 780 | **0.64 kN** | 0.84 |
-| Pump, lamp, house valve, small vessel, switches | 7.5 | sun | x 4,440 and 4,610, z 230 and 490 | 0.22 | 0.87 |
-| Filter with PS-101 | 4.5 | rear | y 120 and 190, z 480 and 530 | 0.46 | 1.2 |
+| Pressure tank AC-101 | 12.5 | sun | x 4,440 and 4,600, z 640 and 780 | **0.64 kN** | **0.97** |
+| Pump, lamp, house valve, small vessel, switches | 7.5 | sun | x 4,440 and 4,600, z 230 and 490 | 0.22 | 0.5 |
+| Filter with PS-101 | 4.5 | rear | y 120 and 190, z 480 and 530 | 0.46 | 0.7 |
 
-Pulls: SAF-08 with 1.5 and any one bolt open, everything full although it rides drained. Weights are partly ASSUMED and rounded up. Allowed: shell's 1.2 kN for one M6, less beside another plate as in the fixing list. **Shell's yes is asked for and still to come; until then nobody orders these plates.**
+Pulls: SAF-08 with 1.5 and any one bolt open, everything full although it rides drained. Weights are partly ASSUMED and rounded up. **Shell says yes to all five plates** (gate3/shell-open-points e58747bc, section 4): SIMULATED with every neighbour pulling, 1.12 for the model in it; its own separate reader is still to come. **Two conditions stay: the rear bolts stand at x 4,600 at most (at 4,610 the upper strips reach 1.1 to 1.2, over the limit), and 0.64 kN is all the upper strips take, so the tank stays at 8 L.** The fixing list's rougher rule gave 0.84 kN there.
 
 **Plates behind the inner skin, to be ordered with the panels** (aluminium, closed bushes flush with the skin):
 
@@ -239,10 +239,10 @@ Pulls: SAF-08 with 1.5 and any one bolt open, everything full although it rides 
 
 **What sits on them, aluminium 6082:**
 
-- **Pressure tank:** a sheet of 5 mm, x 4,425 to 4,630, z 527 to 820, with two L-shaped ribs. **It stands on the ribs' feet in shaped rubber saddles and leans into their uprights as in a cradle.** Two stainless bands of 16 x 0.5 at z 664 and 804 hold it back. Two straps of the same go over its top against the upward jump, 368 N, and one alone holds it (23 N/mm²). Grip is left out of every sum.
+- **Pressure tank:** a sheet of 5 mm, x 4,425 to 4,630, z 527 to 820, with two L-shaped ribs of 8 mm. **It stands on the ribs' feet in shaped rubber saddles and leans into their uprights as in a cradle.** Two stainless bands of 16 x 0.5 at z 664 and 804 hold it back. Two straps of the same go over its top against the upward jump, 368 N, and one alone holds it (23 N/mm²). Grip is left out of every sum.
 - **Lamp, house valve, small vessel:** clipped to a sheet of 4 mm, x 4,420 to 4,630, z 205 to 515. **The pump** stands off on an arm of 5 x 70 that passes ahead of the garden's down pipe. Both cold switches hang from a tongue at z 197.
 - **Filter:** an angle of 5 mm on the rear wall, two fingers over its head, PS-101 between them. The head is screwed up to the fingers, hole places by the chosen filter.
-- **Hardest bending,** 4 g with 1.5: the tank's sheet at a bolt with its neighbour open, 191 of 240 N/mm². At a weld: 91 of 115, the ribs of the tank. Hand formulas, book values.
+- **Hardest bending,** 4 g with 1.5: the tank's sheet at a bolt with its neighbour open, 191 of 240 N/mm². At a weld: 83 of 115, the ribs of the tank. Hand formulas, book values.
 
 **Neighbours:**
 
@@ -253,11 +253,11 @@ Pulls: SAF-08 with 1.5 and any one bolt open, everything full although it rides 
 | Garden tank's ledge plate, begins at z 870 | 50; its 0.28 kN is counted |
 | Inside angle at the corner, begins at x 4,636 | 6 |
 | Garden's down pipe | **1 to the pump's back plate, 1.5 to the bare bands, 2 to the switches' tongue: clip the pipe beside each** |
-| Garden's dry flap | 7 to a foot of the pressure tank |
+| Garden's dry flap | 10 to a foot of the pressure tank |
 
 - **3D check with the garden tank's, the dosing machine's and shell's newest branches joined:** 0 overlaps, `ceiling_fit.py` with 161 pieces against 2,007 parts and `feed_tank_fit.py` with its eight free ways, both PASS. The wall plates themselves are compared by their edges only (table above).
 - **Order of fitting:** wall plates with the panel; the filter's angle, then both sheets, with their bolts; then pipes, pump, filter; the tank last: set on its feet, then bands, then straps. Pump, filter and tank still come out forward, each alone.
-- **Weight:** holders 2.2, bands and straps 0.4, bolts and bushes 0.25, wall plates 0.8, together 3.6 kg. The weight list has held 15 kg for straps and mounts of all water parts and 42 for hard points and plates since before this page, so the likely sum stays (ASSUMED; shared numbers decide).
+- **Weight:** holders 2.3, bands and straps 0.4, bolts and bushes 0.25, wall plates 0.8, together 3.7 kg. The weight list has held 15 kg for straps and mounts of all water parts and 42 for hard points and plates since before this page, so the likely sum stays (ASSUMED; shared numbers decide).
 - **Open:** pull test of a strip; shaking trial with the tank full; the real shape of the tank's round bottom; how loud the pump is through its arm (rubber feet, SYS-010).
 - **Fresh separate reader:** bolt pulls, plates and distances repeated and confirmed. Its worst finding: the first drawing hung the tank on the bands' grip, which bare bands of this size are too weak for, over feet that stood clear of it. Now feet, cradle and straps carry it; these mends are read by the author only.
 

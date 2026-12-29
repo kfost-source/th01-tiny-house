@@ -271,7 +271,7 @@ No drawing of the whole house is released, so no step may be built. In these ste
 | G5 | Put the garden into the house | The rear post of the garden front stands under the skylight's hole: what holds it there is still to be calculated. Film frames are a study's idea |
 | D2 | Bay, tray, lock and road mounts | The machine's mounting points for the road |
 | D5 | Eye and skin rinse, before any acid | Its fixing. No product chosen |
-| R2 | Drill the webs and hang the axles | The axle hangers: plates welded round the tube by the axle's maker miss their long life on paper (DEC-074), a redesign and a shaker test come first; the order of this step with axles that arrive with their plates. The axle maker's chart is missing |
+| R2 | Drill the webs and hang the axles | The axle hangers with their knees (DEC-074): workshop drawing, shaker test and the axle maker's word come first; the order of this step with axles that arrive with their plates. The axle maker's chart is missing |
 | R3 | Fire boards on the rails, and the batteries' way up | Fixing of the boards |
 | F2 | Gas pipes of the battery, with their leak test | Route and heights are in a study. How much air a tight pipe may take is still to be set. Still to be drawn: folding joint, wall fixing, membranes, blow fan, cover at the rear steps, and a free place for the tail lamp |
 | R4 | Hitch, legs, jacks and chains | Ratings and drawings of legs, rear jacks and neck prop |
