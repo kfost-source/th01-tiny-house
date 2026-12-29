@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Concept truck: a Rivian R1T on the house's gooseneck (2026-12-28)
+
+- **Kurt asked for it, for a future truck rated for this load** ([the page](gate-2/concept-truck.md), [DEC-100](../decisions/DEC-100.md)). **Today's R1T may not tow this house:** 4,990 kg against up to 5,670, 499 kg on the hitch against about 1,160. The F-350 stays the truck in every rule and guide.
+- **Drawn:** truck, cab inside, bed and our own mount in FreeCAD, STEP and Blender with the same match and clash checks as the house, plus a light file for the page. Own files, `cad/truck/` and `th01-truck-concept.*`; no house file, shared number or weight changes.
+- **The ball has to slide:** 50 mm ahead of the axle on the road (touches at 31 degrees of turn, plan with 25), 380 mm behind it in the yard (free to 80, past 90 with a flat antenna, level ground only). That is a step before a tight turn, which SYS-019 does not want: a real mount needs a motor, pins that lock by themselves and a speed lock.
+- **Unproven:** the truck's frame, floor and battery under the mount are guesses; curves are judged from photos; checked against house draft 12, not 13; no fatigue or weld sums.
+- **Next:** `python cad/truck/with_house.py th01-house-draft-v13` once draft 13 is released, for one file with both; the light file into the web demo; Kurt's word on the maker's name in public files.
+- Decision number: 094 to 098 are in use on other branches and `tests/test_trace.py` uses 099 as a number that must not exist, so this one is DEC-100.
+
 ## Solar on the roof only, shared numbers revision 33 (2026-12-29)
 
 - **The owner decided: solar panels on the roof only, and a house that moves without a set-up routine ([DEC-093](../decisions/DEC-093.md)).** The eight ground panels, their straps, anchors, two controllers and leads leave the design. New rule SYS-019: no part may need a set-up or pack-away step for a move, unless that step protects people.
