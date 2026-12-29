@@ -4,10 +4,10 @@ TH01_PLAN=<plan file> python cad/route/build.py house_detail      on the road; w
 
 Weight and road limits are not judged here, because the groups leave out small parts; that stays with build.py house and compare.py.
 """
-import os
+import math, os
 import yaml
-from spec import HERE, Model
-from build123d import Location
+from spec import HERE, Model, corner
+from build123d import GeomType, Location
 from models import air_ducts, aisle, bath, bed, ceiling_water, door_steps, dosing_hold, dosing_machine, electric_places, fastenings, feed_tank, fixtures, floor_battery, garden, garden_fittings, garden_pipes, hardware, house, kitchen, ladder_parts, living, openings, outdoor_units, outside, power_bay, shell_points, stairs, trailer, undercarriage, waterways
 TAKES = ("root trays, vines above", "stacked shelves", "low shelves", "garden glass front", "dosing machine", "machine mount bars", "rear guard bar", "garden tanks", "garden tanks 2", "can for rejected batches")
 LIBRARY = (kitchen, garden_fittings, living, bed, bath, stairs, fixtures, outside, outdoor_units, door_steps, ceiling_water, hardware, undercarriage, waterways, feed_tank, aisle, fastenings, air_ducts)      # realistic groups; TH01_PLAIN=1 leaves their blocks as they are
@@ -88,7 +88,7 @@ def model(p):
             if q.number[5:12] == "SHL-FLR" and any(w in q.description for w in ("firm top foam", "top skin", "Floor foam", "Strip of PVC foam")) and q.shape.bounding_box().max.X > 2400: q.shape = max(house.minus(q.shape, aisle.floor_room()).solids(), key=lambda v: v.volume)
         for q in list(more):
             if q.number.endswith("SOL-4005-A"): more += shell_points.split_strip(q, p)
-        b.rules = [r for r in getattr(b, "rules", []) if not (r[0].endswith("HPM-2004-A") and r[1].endswith("STR-2002-A"))]      # the shelf now has an opening round the air exchanger
+        b.rules = [r for r in getattr(b, "rules", []) if not (r[0].endswith(("HPM-2004-A", "HPM-2005-A")) and r[1].endswith("STR-2002-A"))]      # the shelf now has an opening round the air exchanger and the preheater
     under = floor_battery.model(p).parts; frame = trailer.model(p).parts; cuts = [house.bounds(q.shape.moved(a)) for q in more if "Wall plate" in q.description for a in q.at]
     for q in keep:                                   # recess for the ladder plates in the wall
         if q.description.startswith(("Sun-side", "Far-side")): q.shape = house.minus(q.shape, cuts)
@@ -104,4 +104,8 @@ def model(p):
     if os.environ.get("TH01_HOME"):                  # what stands only at home is in the files only when home is the drawn state
         for q in keep + more + under + frame: q.at, q.states = q.states.get("home", q.at), {"travel": q.at}
         states = states[::-1]
+    for q in keep + more + under + frame:            # a corner that a later cut took away: its marker goes to the part's first real corner
+        for k in {"corner", "point"} & set(q.points):
+            v = q.points[k]; spots = [tuple(c) for c in q.shape.vertices()] + [tuple(e.arc_center) for e in q.shape.edges().filter_by(GeomType.CIRCLE)]
+            if min(math.dist(tuple(v), c) for c in spots) > .0005: q.points = {**q.points, k: corner(q.shape)}; print(f"note: marker of {q.number} moved to a real corner")
     print("\n".join(f"note: {n}" for n in b.notes)); return Model(os.environ.get("TH01_NAME") or "house_detail", keep + more + under + frame, states, getattr(b, "rules", []))
