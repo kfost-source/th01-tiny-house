@@ -24,7 +24,7 @@
 | Wind alarm, or strap alarm with more than 11 mph (5 m/s) forecast | Out by a door with steps; keep away from the windows | 8 |
 | A tingle, or the house has moved, also with a strap alarm | Fire, gas, strong wind: out. Else stay in, touch no outside metal | 13 |
 | Hot battery alarm | Garden, hot water, hob off. Louder alarm: out | 3 |
-| Acid in a drain or the dirty tank | Out, doors left open. Nobody goes back in | 14 |
+| Acid or garden water in a drain, dirty tank | Out, doors left open. Nobody goes back in | 14 |
 | Water on the floor | Keep away from anything electric | [Water page](../routines/11-water.md) |
 | Water smells, tastes or looks wrong | No tap | 7 |
 | On the road: the house sways, a tyre bursts | Grip the wheel firmly, small slow movements, foot slowly off the pedal | 10, read it before |

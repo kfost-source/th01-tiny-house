@@ -21,12 +21,12 @@
 - [ ] **Before you go to the dosing machine: both climate units OFF, gas fans seen running, gas sensor quiet.** Taller than 6 ft 4 in (1.95 m): stoop. Afterwards units on again.* <!-- climate, SAF-25 -->
 - [ ] **[Empty the can under the dosing machine](17-rejected-food-can.md), fresh soda in.*** <!-- dosing -->
 - [ ] Dosing machine: light on top, page Overview, no puddle. <!-- dosing -->
-- [ ] Water moving in every loop? Leaves can wilt within 1 to 4 hours without it.* <!-- controls -->
+- [ ] Water moving in every loop? Without: leaves wilt in 1 to 4 hours.* <!-- controls -->
 - [ ] **The climate units and the fresh-air exchanger dry the garden's air (planned).** **Until a gas test allows it, nobody stays aboard while a unit dries.** A unit stops for no reason: card 6. One unit dead: garden lamps down the same day.* <!-- climate -->
 - [ ] Pick, tie, clear dead leaves. Hands washed first. <!-- NO RULE -->
 - [ ] **Sprouts are forbidden for now:** five clean laboratory tests in a row come first, again for each new lot of seed. **Sprouts and shoots: always cooked, also then. Everything else from a loop: cooked until that loop has three clean monthly water tests in a row;** raw lettuce also needs a clean test of a head.* Potato and tomato **plants** are poisonous. <!-- SAF-19 -->
 
-- [ ] Tap or shower unused for 3 days: run 1 L (1 qt) cold, shower head low. Hot: [forbidden for now](11-water.md).*† <!-- SAF-12, water, M-49 -->
+- [ ] Tap or shower unused for 3 days: run 1 L (1 qt) cold, shower head low. Hot: [forbidden](11-water.md).*† <!-- SAF-12, water, M-49 -->
 
 **Evening**
 
@@ -34,9 +34,9 @@
 - [ ] Six anchors on, every night, on firm ground. Soaked, soft, steep, ice, packed snow, slick mud, or a thunderstorm coming: nobody sleeps here.*† <!-- SAF-17, M-45 -->
 - [ ] **Cooking: both climate units off,** then on again. Under 23 °F (-5 °C) outside 15 minutes at most, lid on.* <!-- climate, SAF-25 -->
 - [ ] **Both alarm boxes (planned), at the pillow and by the front door, show green. Else nobody sleeps here.*** <!-- climate, SAF-41 -->
-- [ ] Nobody sits under a climate unit or within 5 ft (1.5 m) of its air.* <!-- SAF-25, climate -->
+- [ ] Nobody sits under a climate unit or within 5 ft (1.5 m).* <!-- SAF-25, climate -->
 - [ ] The bed door stays open all night; shutting it by hand is forbidden. **Bed fan dead: nobody sleeps in that bed.*** <!-- SAF-14, windows -->
-- [ ] Wet floor: wipe, find out why. <!-- NO RULE -->
+- [ ] Wet floor: wipe, find out why. **Garden water: closed bucket, no drain.*** <!-- NO RULE -->
 
 ---
 \* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-45, M-48, M-49 and M-53 in the [list](../../interfaces/mismatches.md).
