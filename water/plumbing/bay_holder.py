@@ -20,7 +20,7 @@ def allowed():
     own = pulls(); plates = {n: (q["wall"], (*q["a"], *q["z"]), next(own[m] for m, g in H["groups"].items() if g["wall"] == q["wall"] and any(q["z"][0] < z < q["z"][1] for z in g["z"]))) for n, q in H["wall_plates"].items()}
     others = {n: (q[0], tuple(q[1:]), H["neighbour_bolts"].get(n, (1e9, 1))[0]) for n, q in H["neighbour_plates"].items()}; steps = FP.yaml.safe_load(FP.SRC.read_text(encoding="utf-8"))["near"]["plate"]; o = {}
     for n, (w, q, f) in plates.items():
-        near = {m: (round(FP.gap(q, r)), 1 - (1 - FP.left(steps, FP.gap(q, r))) * min(1, k / f)) for m, (v, r, k) in (plates | others).items() if m != n and v == w}; m = min(near, key=lambda k: near[k][1]); o[n] = dict(pull_kn=f, allowed_kn=round(H["limit_kn"] * near[m][1], 2), hardest_neighbour=m, free_mm=near[m][0])
+        near = {m: (round(FP.gap(q, r)), 1 - (1 - FP.left(steps, FP.gap(q, r))) * min(1, k / f)) for m, (v, r, k) in (plates | others).items() if m != n and v == w}; m = min(near, key=lambda k: near[k][1]); o[n] = dict(pull_kn=f, allowed_kn=round(H["limit_kn"] * near[m][1], 2), hardest_neighbour=m, free_mm=near[m][0], share_of_shells_limit=H["shell_share"][n])
     return o
 
 
@@ -30,8 +30,8 @@ def bending():
     pump = 2.4; y = 167; arm = P["pump's arm"]; ht, wd = arm[5] - arm[4], arm[1] - arm[0]; aside = 4475 - (arm[0] + arm[1]) / 2
     one = f(pump) * y / w(wd, ht) + pump * G * .8 * SF * y / w(ht, wd) + math.sqrt(3) * f(pump) * aside / (ht * wd * wd / 3); s = {}
     s["sheet of the pressure tank, one bolt open"] = [f(t["kg"]) * t["at"][1] / tall(t) * max(abs(t["at"][0] - a) for a in t["a"]) / w(80, thick("sheet of the pressure tank")), 240]      # 80 wide at work: careful, the ribs help
-    s["the same beside a rib's weld"] = [f(t["kg"]) * t["at"][1] / tall(t) / 2 * 90 / w(80, 5), 115]      # half the pull comes from the far rib, 90 off
-    s["a foot of the pressure tank at its root"] = [f(t["kg"]) / 2 * 108 / w(5, 30), 115]; s["rib with 50 of the sheet over it"] = [f(t["kg"]) / 2 * 108 / rib(50), 115]      # both feet carry all weight, bands and straps none
+    s["the same beside a rib's weld"] = [f(t["kg"]) * t["at"][1] / tall(t) / 2 * 82 / w(80, 5), 115]      # half the pull comes from the far rib, 82 off
+    s["a foot of the pressure tank at its root"] = [f(t["kg"]) / 2 * 108 / w(8, 30), 115]; s["rib with 50 of the sheet over it"] = [f(t["kg"]) / 2 * 108 / rib(50), 115]      # both feet carry all weight, bands and straps none
     s["sheet of the lower group, one bolt open"] = [f(low["kg"]) * low["at"][1] / tall(low) * (low["a"][1] - aside_x(arm)) / w(100, 4), 240]; s["pump's arm at its weld"] = [one, 115]; s["pump's back plate"] = [f(pump) * 50 / w(80, 4), 115]
     s["filter's two fingers"] = [f(r["kg"]) * (4671 - r["at"][0]) / w(70, 5), 115]; s["tongue of the switches"] = [f(.4) * 95 / w(35, 3), 115]; return {n: [round(a), b] for n, (a, b) in s.items()}
 
@@ -40,8 +40,8 @@ def aside_x(arm): return (arm[0] + arm[1]) / 2
 
 
 def rib(wide):
-    """Weaker section modulus of a rib 5 x 13.5 on a strip of the 5 mm sheet, mm3."""
-    d = 13.5; a, b = wide * 5, 5 * d; m = (a * 2.5 + b * (5 + d / 2)) / (a + b); i = wide * 125 / 12 + a * (m - 2.5) ** 2 + 5 * d ** 3 / 12 + b * (5 + d / 2 - m) ** 2; return i / (5 + d - m)
+    """Weaker section modulus of a rib 8 x 10.8 on a strip of the 5 mm sheet, mm3."""
+    d = 10.8; a, b = wide * 5, 8 * d; m = (a * 2.5 + b * (5 + d / 2)) / (a + b); i = wide * 125 / 12 + a * (m - 2.5) ** 2 + 8 * d ** 3 / 12 + b * (5 + d / 2 - m) ** 2; return i / (5 + d - m)
 
 
 def bands():
@@ -65,7 +65,7 @@ def weight():
 
 def lines():
     """For interfaces/fixing-points.yaml, which the shared numbers' thread keeps: two old lines go, three come at the end of items, with two plates."""
-    p = pulls(); g = H["groups"]; o = ["  bay strip: {size: [220, 80], thick: 3, kg: .14, kn: .84, holds: 2, edge: true}      # shell's 1.2 less its neighbours", "  bay rear: {size: [150, 130], thick: 4, kg: .21, kn: 1.2, holds: 4, edge: true}"]
+    p = pulls(); g = H["groups"]; o = ["  bay strip: {size: [220, 80], thick: 3, kg: .14, kn: .66, holds: 2, edge: true}      # shell e58747bc: 0.64 uses 0.97 of the limit, SIMULATED", "  bay rear: {size: [150, 130], thick: 4, kg: .21, kn: 1.2, holds: 4, edge: true}"]
     for n, q in g.items(): sun = q["wall"] == "sun"; o.append(f'  - {{n: "Water treatment, {n}", by: "Plumbing, Shell", wall: {q["wall"]}, plate: {"bay strip" if sun else "bay rear"}, {"x: [4520]" if sun else "y: [155]"}, z: {q["z"] if sun else [505]}, kn: {p[n]}, place: drawn, why: "water_bay_holder in water/plumbing/plumbing.yaml: M6 at {"x" if sun else "y"} {q["a"][0]:,} and {q["a"][1]:,}, z {q["z"][0]} and {q["z"][1]}; {q["kg"]} kg with all water, though it rides drained"}}')
     return o
 

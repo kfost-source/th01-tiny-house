@@ -466,8 +466,8 @@ loop_shower:                 # left out of the first version (coordinator, 2026-
   drinking_l_day: 71         # 200 L last 2.8 days, water study
 water_bay_holder:            # 2026-12-29: what holds the water treatment in the rear corner, on paper. Read by bay_holder.py (loads, bending, neighbours) and ceiling_fit.py (3D check). Boxes: x, x, y, y, z, z. Aluminium 6082, all edges broken, a rubber strip wherever steel or pipe would touch it
   groups:                    # kg with water and holder, rounded up; at: its middle. bolts: M6 into closed bushes behind the inner skin, every one of a with every one of z
-    pressure tank: {wall: sun, a: [4440, 4610], z: [640, 780], kg: 12.5, at: [4547, 113, 720], parts: {AC-101 with its T-piece: 2.7, water when full: 8.0, sheet with two ribs: 1.0, bands and straps with rubber: 0.4}}
-    "pump, lamp, house valve, switches": {wall: sun, a: [4440, 4610], z: [230, 490], kg: 7.5, at: [4500, 100, 340], parts: {"P-101 with strainer and water": 2.4, "XV-102 with its end switch": 0.83, "UV-101 with its driver": 0.3, "AC-103 full": 0.36, "PS-102, PS-104": 0.3, "FS-102, FT-101": 0.3, "pipes with water": 0.6, sheet with arm: 1.0}}
+    pressure tank: {wall: sun, a: [4440, 4600], z: [640, 780], kg: 12.5, at: [4547, 113, 720], parts: {AC-101 with its T-piece: 2.7, water when full: 8.0, sheet with two ribs: 1.0, bands and straps with rubber: 0.4}}
+    "pump, lamp, house valve, switches": {wall: sun, a: [4440, 4600], z: [230, 490], kg: 7.5, at: [4500, 100, 340], parts: {"P-101 with strainer and water": 2.4, "XV-102 with its end switch": 0.83, "UV-101 with its driver": 0.3, "AC-103 full": 0.36, "PS-102, PS-104": 0.3, "FS-102, FT-101": 0.3, "pipes with water": 0.6, sheet with arm: 1.0}}
     "filter with PS-101": {wall: rear, a: [120, 190], z: [480, 530], kg: 4.5, at: [4590, 154, 320], parts: {F-101: 2.0, water in it: 1.2, PS-101: 0.15, angle: 0.4, pipe: 0.3}}
   wall_plates:               # aluminium between inner skin and foam, glued in when the panel is made: they have to be ordered with the panels. Four strips on the sun wall, one on the rear wall
     upper top: {wall: sun, a: [4410, 4630], z: [740, 820], t: 3}
@@ -475,13 +475,14 @@ water_bay_holder:            # 2026-12-29: what holds the water treatment in the
     lower top: {wall: sun, a: [4410, 4630], z: [450, 530], t: 3}
     lower low: {wall: sun, a: [4410, 4630], z: [190, 270], t: 3}
     filter: {wall: rear, a: [80, 230], z: [440, 570], t: 4}
-  limit_kn: 1.2              # one M6 in shell's plate of 80 x 80 x 4, taken as equal for these (ASSUMED until shell says yes)
+  limit_kn: 1.2              # one M6 in shell's plate of 80 x 80 x 4, less beside other plates
+  shell_share: {upper top: 0.97, upper low: 0.97, lower top: 0.5, lower low: 0.4, filter: 0.7}      # share of shell's limit used, every neighbour pulling, 1.12 for the model in it, SIMULATED: gate3/shell-open-points e58747bc, section 4. Yes to all five, rear bolts at x 4,600 AT MOST: at 4,610 the upper strips reach 1.1 to 1.2
   pieces:
     sheet of the pressure tank: [4425, 4630, 0.1, 5, 527, 820]
-    rib and foot of the pressure tank 1: [4499.5, 4504.5, 5, 125, 527, 557]      # L-shaped plate on edge, welded to the sheet: the foot below, its upright (next line) goes up behind the tank and is the cradle. Shaped rubber saddle on the foot, up to the round bottom; the tank SITS on it before any band is pulled
-    rib and foot of the pressure tank 2: [4589.5, 4594.5, 5, 125, 527, 557]
-    upright of rib 1: [4499.5, 4504.5, 5, 18.5, 557, 820]      # tank's skin at y 20.3 here, 1.8 of rubber between
-    upright of rib 2: [4589.5, 4594.5, 5, 18.5, 557, 820]
+    rib and foot of the pressure tank 1: [4502, 4510, 5, 125, 527, 557]      # L-shaped plate of 8 on edge, welded to the sheet: the foot below, its upright (next line) goes up behind the tank and is the cradle. Shaped rubber saddle on the foot, up to the round bottom; the tank SITS on it before any band is pulled
+    rib and foot of the pressure tank 2: [4584, 4592, 5, 125, 527, 557]
+    upright of rib 1: [4502, 4510, 5, 15.8, 557, 820]      # tank's skin at y 16.8 or more here, 1 of rubber between
+    upright of rib 2: [4584, 4592, 5, 15.8, 557, 820]
     sheet of lamp, valve and pump: [4420, 4630, 0.1, 4, 205, 515]
     pump's arm: [4428, 4433, 4, 117, 370, 440]      # upright on its edge, past the garden's down pipe on its front side
     pump's back plate: [4428, 4508, 113, 117, 262, 440]      # the pump sits on its own rubber feet
@@ -491,7 +492,7 @@ water_bay_holder:            # 2026-12-29: what holds the water treatment in the
     filter's angle, finger 1: [4560, 4671, 100, 134, 457.5, 462.5]      # PS-101 stands between the fingers
     filter's angle, finger 2: [4560, 4671, 174, 210, 457.5, 462.5]
   band: {wide: 16, thick: 0.5, at_z: [664, 804], why: "stainless, holds the tank back into the two ribs; carries no weight. Ends on lugs of the sheet at x 4,469 and 4,622, 16 clear of the bolt heads; clasp at the front corner x 4,474, y 186. Rubber at the front only: beside the garden's down pipe (x 4,442) the bare band leaves 1.5 mm"}
-  over_the_top: {count: 2, wide: 16, thick: 0.5, x: [4502, 4592], why: "against the upward jump: from the tip of each foot up the front, over the shoulder beside the gas valve and down to the sheet's upper edge. One alone holds it. Top at z 896 under the garden's tubes at 907; its ledge at 897 reaches out to y 14 only"}
+  over_the_top: {count: 2, wide: 16, thick: 0.5, x: [4506, 4588], why: "against the upward jump: from the tip of each foot up the front, over the shoulder beside the gas valve and down to the sheet's upper edge. One alone holds it. Top at z 896 under the garden's tubes at 907; its ledge at 897 reaches out to y 14 only"}
   neighbours:                # x, x, y, y, z, z of what others own: dosing machine by gate3/machine-hold 5a21689c, garden tank by gate3/garden-tank-stand 883a126a, plates by gate3/shell-open-points be29d809
     dosing machine: [3206, 4203, 50, 660, 175, 1255]
     machine's rear foot: [4117, 4217, 650, 730, 0, 8]
