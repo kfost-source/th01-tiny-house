@@ -203,6 +203,8 @@ Plate 3 needs its drain hole no longer; a plate already drawn with it holds as w
 
 **Shell has said yes to both plates** (gate3/shell-open-points 69d45555): 0.61 and at most 0.80 of the allowed with the dosing machine's shoe beside it. **The back rail's six bolts move for it** to x 1,640, 1,922, 2,204, 2,486, 2,768 and 3,050, z 530. Beyond the last one the rail reaches 80 mm: 3 Nm, 2 of 110 N/mm² (CALCULATED); the last bolt carries 0.33 kN up or down, 0.73 counted.
 
+**Side wall 1's two bolts move with the wall** (plan 4 had x 3,621): M6 through its fold toward the garden, **x 3,188, z 750** into the rack's lower plate, 93 from the rack's bolt, **and x 3,188, z 1,180** in a plate of its own, x 3,138 to 3,238, z 1,130 to 1,230, 38 from the window's hole. 0.17 kN each (3 g, 1.5, on 4 kg, CALCULATED), sealed, because gas must stay out. Both go in from the garden's side with the root tray out; the fold and its bolts are still to be drawn. On the floor: heads at x 3,184, y 355 and 450.
+
 **To be shown:** pull test of the insert, shaking, reach. **A separate fresh reader** found the up and down load missing in the first state, the lower plate over the gutter's, and rail B's hidden bolt; the mends, block, slots and larger plate, are read by their author only.
 
 ## 7. Does the dosing machine's finished mount suit the garden?
