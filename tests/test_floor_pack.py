@@ -169,16 +169,25 @@ def test_covers_slow_the_heat_from_the_hangers():
     """Cures 3 and E match the CAD file; every cure stays under the 30 asked; covers without the battery's tube ends bring next to nothing; small gaps spoil the cure; the text file is the program's own."""
     import rail_heat as R
     c = R.D["rail_heat_covers"]; full = R.FULL; assert (c["hanger_jacket"]["wool"], c["inner_board"]["t"], c["knee_bar_wrap"]["from_the_upper_bolt"], (c["tube_jacket"]["outboard"], c["tube_jacket"]["inboard_of_the_hanger"])) == (full["low"], full["board"], full["knee_bar"], full["tube"]) and c["cross_tube_ends"]["length"] == full["ends"]
-    skin = {f: [R.when("floor skin 75 C", R.run(f, **k)) for k in R.CURES.values()] for f in (800, 1000)}; three = list(R.CURES).index(R.THREE); assert all(v[three] > 2 * v[0] and max(v) < 30 for v in skin.values())
-    assert all(v[i] < v[0] + 1.1 for v in skin.values() for i, n in enumerate(R.CURES) if n[:2] in ("1.", "2c")) and R.when("floor skin 75 C", R.run(800, **full, bare_part=.03)) < 12
+    skin = {f: [R.when("floor skin 75 C", R.run(f, **k)) for k in R.CURES.values()] for f in (800, 1000)}; three = list(R.CURES).index(R.THREE); assert all(v[three] > 2 * v[2] and max(v) < 30 for v in skin.values())
+    assert all(v[i] < v[2] + 1.1 for v in skin.values() for i, n in enumerate(R.CURES) if n[:2] in ("1.", "2c")) and R.when("floor skin 75 C", R.run(800, **full, bare_part=.03)) < 12
     assert (ROOT / "sim/floor-pack/rail_heat.txt").read_text(encoding="utf-8") == R.report()
 
 
 def test_smallest_covers():
-    """Against a battery fire the 11 kg pass 7.5 minutes at 800 and 1,000 C whole, and at 800 C with 3 of 100 open, and miss it at 1,000; wheel box covers miss it at 1,000 C even whole; a bare upper flange spoils the tube ends' covers."""
+    """Against a battery fire the 11 kg pass 7.5 minutes at 800 and 1,000 C whole, and at 800 C with 3 of 100 open, and miss it at 1,000; wheel box covers miss it at 1,000 C even whole; bare flanges or a rail without its boards spoil the tube ends' covers."""
     import floor_spots as F, rail_heat as R
     c = R.D["fire_covers_smallest"]; w = c["sheet"]["wool"]; k = F.kilos(); skin = lambda fire, **a: R.when("floor skin 75 C", R.run(fire, **{**R.ENDS, **a})); through = lambda fire, foam, mm=w, bare=0.: F.run(fire, mm, F.WOOL if mm else None, foam, bare=bare)[1]
     assert c["tube_ends"]["tube_length"] == R.ENDS["ends"] and [c[n]["kg"] for n in ("tube_ends", "floor_ahead", "floor_behind")] == [round(R.kilos()["E"]), round(k["floor ahead of the fire floor"]), round(k["floor behind it to x 3,990"])]
-    assert all(through(f, 135) > 7.5 and skin(f) > 8 and through(f, 135, 0) < 2.5 and through(f, 40, 0) < 1.2 and skin(f, upper_bare=True) < 4 for f in (800, 1000))
+    assert all(through(f, 135) > 7.5 and skin(f) > 8 and through(f, 135, 0) < 2.5 and through(f, 40, 0) < 1.2 and skin(f, outer="web") < 4 and skin(f, board=0, outer="none") <= 2 for f in (800, 1000))
     assert min(through(800, 135, bare=.03), skin(800, bare_part=.03)) > 7.5 > max(through(1000, 135, bare=.03), skin(1000, bare_part=.03)) and through(1000, 40) < 7.5
     assert (ROOT / "sim/floor-pack/floor_spots.txt").read_text(encoding="utf-8") == F.report()
+
+
+def test_rail_boards_and_wheel_box():
+    """The rail's outer board stands inside the channel, from flange to flange, clear of legs; a steel liner alone buys at most about a minute at a wheel box in a full fire, 13 mm of wool on it over five; the weights are the programs'."""
+    import floor_spots as F, rail_heat as R
+    import yaml
+    F1 = yaml.safe_load((ROOT / "chassis/frame-v1.yaml").read_text(encoding="utf-8")); b = R.D["rail_fire_boards"]; f = F1["rails"]; o = b["outer"]; assert o["y"][0] == 1073 - f["b"] - f["web"][0] and f["z"][0] + f["tf"] + 2 < o["z"][0] and o["z"][1] < f["z"][1] - f["tf"] - 2 and b["lip"]["z"][1] <= 700
+    assert all(not o["x"][0] < F1["legs"][n]["x"] - 2437 < o["x"][1] for n in ("front", "rear")) and b["kg"]["outer_and_lip"] == round(R.kilos()["outer board"]) and R.D["wheel_box_liner"]["kg_each"] == round(F.kilos()["the same with wool 13"])
+    flame = lambda n, **k: F.run(800, *F.BOX[n], 40, limit=300, **k)[1]; assert flame("as drawn") < 1 < flame("steel 0.4 with 15 mm of air") < 2.5 and flame("steel 0.4 with wool 13") > 6 and flame("as drawn", grow=5) > 3

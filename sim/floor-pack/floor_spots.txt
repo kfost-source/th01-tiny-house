@@ -33,6 +33,14 @@ place | underside 75 C, min | inner skin 75 C, min | mm of foam under 75 C after
   wheel box, wool 13 in steel | 0.5 | 2.4 | 0, 0, 0, 0 of 40
   wheel box, wool 25 in steel | 0.5 | 3.3 | 15, 0, 0, 0 of 40
 
+Wheel box, minutes until its inner skin passes 75 C (foam gone) / 300 C (may light, smoke before that); foam's hollow 200 or 10 times foam
+cover | 800 C at once | 1,000 C at once | 800 C reached evenly within 5 minutes
+  as drawn | 0.6 / 0.8 to 4.3 | 0.5 / 0.6 to 3.0 | 2.8 / 3.7 to 7.4
+  steel 0.4 with 15 mm of air | 1.3 / 1.8 to 5.7 | 0.9 / 1.1 to 3.8 | 4.3 / 5.3 to 9.1
+  steel 0.4 with wool 13 | 4.4 / 11.2 to 27.0 | 3.4 / 6.3 to 12.1 | 7.5 / 14.4 to over 30
+  steel 0.4 with wool 25 | 8.9 / over 30 to over 30 | 6.7 / 15.2 to 27.2 | 12.0 / over 30 to over 30
+Hub and drum after the stop, 30 C outside, one lump, time constant 40 min: from 200 C, after 15 / 30 / 60 min 147 / 110 / 68; from 300 C, after 15 / 30 / 60 min 216 / 158 / 90; from 500 C, after 15 / 30 / 60 min 353 / 252 / 135
+
 Hot day, start at 50 C, whole covers, inner skin 75 C, 800 / 1,000 C: the same, wool 25 in steel 12.5 / 9.8, wheel box, wool 25 in steel 7.9 / 6.1
 
-Weight, kg, ESTIMATED, wool 25 in stainless 0.4 below and 0.1 above, 20 of 100 for laps and fasteners: two wheel boxes 20, floor ahead of the fire floor 5, floor behind it to x 3,990 3
+Weight, kg, ESTIMATED, liners with 30 of 100 for spacers and laps, the others wool 25 in stainless 0.4 below and 0.1 above, 20 of 100 for laps and fasteners: steel liner for one wheel box 5, the same with wool 13 8, two wheel boxes 20, floor ahead of the fire floor 5, floor behind it to x 3,990 3

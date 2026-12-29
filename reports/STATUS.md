@@ -2,14 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
-## Fire under the floor: weak places and the smallest covers (2026-12-29)
+## Fire under the floor: the rail's fire boards are missing in the drawing; wheel boxes (2026-12-29)
 
-- **SAF-10 stays unmet: no set of covers within the weight left gives the whole house 7.5 minutes with small gaps.** Everybody leaves at the first alarm; no minute here is time to stay.
-- **Weak places, minutes at 800 / 1,000 °C:** wheel boxes 0.6 / 0.5; bare floor between the rails ahead of and behind the battery's fire floor 2.1 / 1.6; floor over the axle hangers 7 / 5.5 (the 9 in the section below is outdated).
-- **Proposed against a battery fire, about 11 kg:** covers on the battery's tube ends, and wool in steel under the floor ahead of and behind the fire floor. Whole 12.5 / 10, with gaps of 3 in 100 9 / 6.7. The rail's outer board has to close the channel from flange to flange, or nothing is gained.
-- **Out:** covers on hangers, axle tubes and wheel boxes, paint, a layer in the bolted joint. In a wheel fire the garden window breaks first.
-- **All minutes stand on ASSUMED steady fire temperatures.** CALCULATED, coarse; nothing burned.
-- **Files:** [page](gate-3/rail-heat-at-the-hangers.md), `sim/floor-pack/rail_heat.py`, `floor_spots.py`, `fire_covers_smallest` in `dec-055.yaml`. Two separate readers, 22 findings worked in; the last corrections are read by the author only. **Next:** shell on the floor sheets, plumbing on the rear tank's height, the fire study's reading, the weight; proposed rules: nobody tows or sleeps in the house after a fire or a rail over 150 °C until an engineer has looked, and a battery half is live only with four loaded legs.
+- **As drawn, a full fire heats the floor over the rails past 75 °C in about 2 minutes and the bare rail past 250 °C in 0.5 to 1.5.** SAF-10 and the 30 minutes stay unmet. Everybody leaves at the first alarm; no minute here is time to stay.
+- **Why:** the boards on the rails stand in DEC-055's weight (19 kg), ICD-14 and the build plan; the battery's CAD file left them out. Now in it, `rail_fire_boards`, PROPOSED: 10 inside, 25 outside closing the channel from flange to flange and at both ends, about 24 kg. Then 7 / 5.5 minutes at 800 / 1,000 °C.
+- **The 11 kg of covers at tube ends and floor rest:** they need these boards first, and the rear end stays open beside the dirty tank.
+- **Tire fire at a wheel box:** flame may enter after 0.6 to 4 minutes of full fire, 4 to 7 if it grows. People awake need 1 by a door, 2 to 3 by a bed window. **Proposed:** a wheel check after every drive before anybody goes in; later a steel liner with 13 mm of wool on the door side, 8 kg.
+- **All minutes stand on ASSUMED fire temperatures.** CALCULATED, coarse; nothing burned.
+- **Files:** [page](gate-3/rail-heat-at-the-hangers.md), `sim/floor-pack/rail_heat.py`, `floor_spots.py`, `dec-055.yaml`. Three separate readers, 32 findings worked in; the last corrections are read by the author only. **Next:** CAD draws the boards; trailer looks at the room beside tire and arm; requirements take the four rules; the fire study reads the page.
 
 ## Battery's fire floor makes room for the hangers' knees (2026-12-29)
 
