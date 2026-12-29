@@ -34,7 +34,7 @@ def chain(A, start, floor=0.0, wall=0.0):
 
 
 def run(p):
-    hold, machine, pipes = put(H.model(p).parts), put(M.model(p).parts), put(G.model(p).parts); bad = 0; frame = [q for q in machine if q[0].startswith(("GRW-DOS-3001", "GRW-DOS-3003"))]; pipe = [q for q in pipes if q[0] == "GRW-DOS-3532"]; valve = [q for q in pipes if q[0] == "GRW-DOS-3553"]
+    hold, machine, pipes = put(H.model(p).parts), put(M.model(p).parts), put(G.model(p).parts); bad = 0; frame = [q for q in machine if q[0].startswith(("GRW-DOS-3001", "GRW-DOS-3003"))]; pipe = [q for q in pipes if q[0] == "GRW-DOS-3532"]; valve = [q for q in pipes if q[0] in ("GRW-DOS-3551", "GRW-DOS-3553")]
     sleeve = [q for q in hold if q[0] == "GRW-DOS-2165"]; A = frame + valve + [q for q in hold if q[0] != "GRW-DOS-2165"]; shoes = [q for q in hold if q[0] == "GRW-DOS-2122"]; on = sleeve[0][1].distance_to(pipe[0][1]); gap = sleeve[0][1].distance_to(shoes[0][1]); print(f"sleeve on its pipe, {on:.2f} mm; {gap:.2f} mm over the shoe"); bad += on > .1 or gap < 1; seen = chain(A, "GRW-DOS-3001"); loose = sorted({q[0] for i, q in enumerate(A) if i not in seen and q[0] != "GRW-DOS-3003"}); print("chain from the machine's frame:", f"{len(seen)} of {len(A)} pieces hang together; loose: {loose or 'none'}"); bad += len(loose)
     got = [A[i][0] for i in seen]; w, f = got.count("GRW-DOS-2146"), got.count("GRW-DOS-2147"); print(f"screws reached: {w} of 8 into the wall, {f} of 8 into the floor"); bad += (w, f) != (8, 8)
     arms = [q for q in hold if q[0] == "GRW-DOS-2104"]; fr = [q for q in machine if q[0] == "GRW-DOS-3001"]; sits = sum(min(a[1].distance_to(b[1]) for b in fr) < .05 for a in arms); print(f"arms the machine sits on: {sits} of 4"); bad += sits != 4
