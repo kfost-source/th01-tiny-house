@@ -90,3 +90,34 @@ def test_a_stuck_wish_contact_is_named_soon_after_a_blackout():
 
 def test_a_dripping_tap_is_named_with_a_full_rear_tank_too():
     h = day(); h.level["waste"] = .95; h.run(60, 2); h.faults = {"water_wanted": True}; h.run(3 * 3600, 10); assert says(h, "water is wanted without end"), words(h)
+
+
+# 2. failures that nobody noticed
+@pytest.mark.parametrize("fault", ({"flow_garden": 0.0}, {"flow_garden": "stuck"}, {"wet_kitchen": None}, {"uv_lamp": "dead"}, {"flow_bath": None}, {"tap_garden": True}, {"salt_us_cm": None}))
+def test_a_leaking_feed_tank_is_told_beside_every_other_fault(fault):
+    h = day(hour=9.0); h.run(600, 5); h.faults = dict(fault); h.run(240, 5); h.feed_leak = 1.0; told = []
+    h.run(3000, 5, lambda x: told.append(getattr(x, "feed_lost", 0)) if not told and says(x, "feed tank", "leak") else None); assert told and told[0] < 20, (told, words(h))
+
+
+def test_a_healthy_feed_tank_is_accused_of_nothing():
+    h = day(hour=9.0); seen = []
+    def look(x):
+        if (x.now - x.start) % 14400 < 5: x.deliver = True
+        seen.extend(a for a in words(x) if "feed tank" in a)
+    h.run(12 * 3600, 5, look); assert not seen, seen[:2]
+
+
+def trip(**faults):
+    from test_controls_ready import R
+    h = R.trip(); h.faults = dict(faults); return h
+
+
+def test_ready_asks_for_a_look_when_the_wind_meter_stands_still():
+    h = trip(); h.forecast_wind = 0.0; h.run(60); assert h.act["ready"], h.bus.d["missing"][0]
+    h.faults = {"wind": 0.0}; h.run(1900); assert not h.act["ready"] and any("trees and flags" in m for m in h.bus.d["missing"][0]), h.bus.d["missing"][0]
+    h.confirm = (*L.BY_HAND, L.STILL_AIR); h.run(20); assert h.act["ready"], h.bus.d["missing"][0]
+
+
+@pytest.mark.parametrize("k", ("under_batt_ok", "tilt_ok"))
+def test_ready_stays_dark_on_a_contact_that_never_moved(k):
+    h = trip(**{k: True}); h.run(60); assert not h.act["ready"] and any("has not moved" in m for m in h.bus.d["missing"][0]), h.bus.d["missing"][0]

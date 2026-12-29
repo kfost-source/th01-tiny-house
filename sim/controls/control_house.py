@@ -23,7 +23,7 @@ FUEL_KWH = 40.0                                               # heat in the 5 L 
 VOLTS = [(0, 44.8), (.05, 48.5), (.1, 50.2), (.2, 51.2), (.5, 52.4), (.9, 53.2), (1, 53.6)]      # 16 cells in series, lightly loaded; shape ASSUMED
 TANK, CAP = L.TANKS, P["limits"]["loaded_mass"]["value"]
 EMPTY_KG = .90 * CAP                                          # house with cargo and no water, a share of the cap so that it follows the shared number
-LOOP = ("jacks_up", "panels_in", "shore_off")
+LOOP = ("jacks_up", "panels_in", "shore_off", "step_latch_1", "step_latch_2", "step_latch_3", "step_latch_4")      # lines 951
 TRAY = tuple(k for ks in L.TRAY.values() for k in ks)         # the gas fans under the climate units, one air switch each
 # the lines of SAF-50 as wires: a fault "cut" takes the whole line away, "frozen" holds all of it at its last value and its pulse with it
 LINES = {**{k: (f"{k}_yes", f"{k}_no") for k in L.STOWED}, "wind": ("wind",), "forecast_gust": ("forecast_gust",), "forecast_wind": ("forecast_wind",), "trip_gust": ("trip_gust",), "straps_on": ("straps_on",), "under": ("under_faults", "under_batt_ok", "under_test_h", "fire_out", "fire_text"), **{f"cell_max_{x}": (f"cell_max_{x}", f"cell_ok_{x}") for x in "ab"},
@@ -157,6 +157,9 @@ class House:
         for k in self.level: s[f"lvl_{k}"] = self.level[k]; s[f"low_{k}"] = self.level[k] <= road[k]
         for k in ("waste", "grey"): s[f"high_{k}"] = self.level[k] > (.92 if k == "waste" else .77)
         for k, v in self.win.items(): s.update({f"win_{k}": v} if k != "bath" else {})
+        s.update(main_open=self.valve > 0, water_by_hand=bool(self.hand.get("main_valve")) and self.hand_t0 is not None and self.now - self.hand_t0 < C["leak"]["hand_water_s"], chain_1=not self.leak_relay, chain_2=not self.leak_relay, post_b=self.shore, btn_post_30=self.btn.get("post_30", False), front_cool=self.t_room - 4 > 8)
+        turn = int((self.now - self.start) // (C["ready"]["fire_test_every_h"] * 3600)); blip = turn != getattr(self, "tested_turn", -1); self.tested_turn = turn
+        if blip: s["under_batt_ok"] = s["tilt_ok"] = False      # the daily self-test opens both contacts for a moment, asked of the wiring in round 9
         for k in (*L.LATCHES, *L.STATES, *L.STOWED): s[f"{k}_yes"] = self.truth(k); s[f"{k}_no"] = not s[f"{k}_yes"]
         for k, f in self.faults.items():
             if k in s: s[k] = self.frozen.setdefault(k, s[k]) if f == "stuck" else (s[k] * f[1] if s[k] is not None else None) if isinstance(f, tuple) and f[0] == "times" else (0.0 if (s[k] or 0) < f[1] else s[k]) if isinstance(f, tuple) and f[0] == "blind" else (s[k] or 0) + f[1] if isinstance(f, tuple) and f[0] == "offset" else f
@@ -303,7 +306,7 @@ class House:
         lets = o("WTR", "taps", True)      # TAPS sits in a row with every other contact (lines 905, 906, 911), so no hand switch goes past the water lock
         want = o("WTR", "main_valve", False) and lets and soft and A
         if f.get("valve") != "stuck open": self.valve = min(1, self.valve + dt / C["leak"]["valve_close_s"]) if want else max(0, self.valve - dt / C["leak"]["valve_close_s"])
-        pump = not self.spark and spark_ok and (f.get("relay_pump") == "stuck on" or (o("WTR", "pump", False) and lets and soft and B))
+        pump = not self.spark and spark_ok and (f.get("relay_pump") == "stuck on" or (self.valve > 0 and lets and soft and B))
         fan1 = o("CLM", "fan1", 1.0) if A and not stop("f1") and not road("fan1") and not dead("fan1") and not self.ex_off else 0
         if self.t_out(now) < -30 and now % 3060 < 2820: fan1 = 0                                  # the heat exchanger of fan 1 defrosts for 47 of 51 minutes, climate study
         # the air exchanger has a sensor in each of its two air streams. If only one of them moves, both of its fans stop and fan 2 takes over, until a person resets it. A stop for smoke or gas beats the 60 s: stopped air must not look like missing air
