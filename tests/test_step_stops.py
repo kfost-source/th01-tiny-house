@@ -23,7 +23,7 @@ def test_page():
 
 def test_crates_and_straps():
     bars = [S.bar(b) for b in (S.CRATE_FRONT, S.CRATE_REAR)]; assert min(b["factor"] for b in bars) > 1.4      # 1.5 is in the load already
-    assert S.straps(S.CRATES) == pytest.approx(59 * 9.81 * 4.5 / 2) and S.straps(S.CRATES) + S.TIGHT < S.STRAP and S.ring() < 4050
+    assert S.straps(S.CRATES) == pytest.approx(50 * 9.81 * 4.5 / 2) and S.straps(S.CRATES) + S.TIGHT < S.STRAP and S.ring() < 4050
 
 
 def test_landing_blow_stays_in_the_mat_and_the_floor():

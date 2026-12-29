@@ -102,7 +102,7 @@ def model(p):
     mid0 = dict(points={"middle": (0, 0, 0)}); turn = lambda k: Location((0, 0, 0), (0, 0, 180 if k else 0))
 
     # ---- holders at the rear, over the guard bar
-    inner = -(b[1] - b[0]) - 2 * o - 2 * t; s = holder_top() + bx([-t, 0], [-w / 2, w / 2], z) + bx([inner, inner + t], [-w / 2, w / 2], z); q = D["pin"]; inner += t; s -= rod(h["hole"] / 2, 200, (inner - t - 20, 0, q["z"]), "x"); top = B["top plate at the glass door"]
+    inner = -(b[1] - b[0]) - 2 * o - 2 * t; s = holder_top() + bx([-t, 0], [-w / 2, w / 2], z) + bx([inner, inner + t], [-w / 2, w / 2], z); q = D["pin"]; inner += t; s -= rod(h["hole"] / 2, 200, (inner - t - 20, 0, q["z"]), "x")
     lay = [None, None]      # on the road they ride in the truck (DEC-092)
     home(4301, "Holder over the rear guard bar with two jaws", s, [doors["rear"] * Location((0, v, 0)) for v in (-half, half)], zinc, lay)
     home(4302, "Pin under the guard bar, 25", rod(q["d"] / 2, -inner + t + 2 * q["past"], axis="x"), [doors["rear"] * Location((inner - t - q["past"], v, q["z"])) for v in (-half, half)], zinc, lay, **mid0)

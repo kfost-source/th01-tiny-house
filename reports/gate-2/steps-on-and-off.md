@@ -67,18 +67,18 @@ House straps, meter and red switch as on page 23. The front stop bar is already 
 | Front handrail's two posts with knees, and its tube | 9.7 | **cab's rack** |
 | All four foot panels with wheels | 8.8 | **truck, driver's wheel box,** x 290 to 590, z 230 to 470; 13 to spare under the neck |
 | Front landing rail with post; its beam | 2.5; 3.8 | truck: on the two arms, z 436 to 481, 6 to spare; on edge beside box E, z 235 to 395 |
-| Rear handrail's posts and tube | 9.7 | **aisle, on the door's plate,** x 3,650 to 4,655, y 870 to 1,065, z 495 to 595. No longer under the packet, which is now 42 kg and 188 high |
+| Rear handrail's posts and tube | 9.7 | **aisle, straight on the crates,** x 3,650 to 4,655, y 870 to 1,065, z 400 to 500. No longer under the packet, which is now 42 kg and 188 high |
 | Rear landing rail with post | 2.5 | cab's rack |
-| The two plate holders of the rear door | 2.5 + 2.5 | truck: one on edge by the curb side bag, x 490 to 540, y 311 to 583; one flat on box E, z 400 to 450, 55 to spare |
-| Stools | 4 + 4 | one flat on box D in the truck, 2 to spare under the neck; one in the aisle on the door's plate, z 495 to 546: the truck has no place for a second |
+| The two plate holders of the rear door | 5.4 + 5.4, with pins and latches | truck: one on edge by the curb side bag, x 490 to 540, y 311 to 583; one flat on box E, z 400 to 450, 55 to spare |
+| Stools | 4 + 4 | one flat on box D in the truck, 2 to spare under the neck; one in the aisle on the crates, z 400 to 451, tub and cans on it: the truck has no place for a second |
 | The stand: frame; winch and wheels | 12; 6 | cab's rack; bag at the curb side of the bed, x -442 to -322, y 351 to 522 |
 | Ground boards of both flights: four lanes 1,200 x 200 x 15, four flat bars | 9.8; 1.4 | truck: lying across the folded front steps, x -1,025 to -625, y -599 to 601, z 423 to 453, 13 to spare under the neck; bars beside them |
 
 **Rack: 74.2 of 75 kg,** its own 10 counted in. That is full.
 
-**Truck's rear axle:** 3,828 lb by the places of the load, 4,070 with everything named here counted on it in full (`front_steps.py`), 4,100 is the buying rule; with belongings at the booked 120 kg about 56 more. **So the rule has to go up by about 30 lb, or that much stays out of the truck.** The loading plan decides.
+**Truck's rear axle:** 3,841 lb by the places of the load, 4,083 with everything named here counted on it in full (`front_steps.py`), 4,100 is the buying rule; with belongings at the booked 120 kg about 56 more. **So the rule has to go up by about 40 lb, or that much stays out of the truck.** The loading plan decides.
 
-**The drive needs both crates aboard, empty or full.** They carry the plate, the beam, the stool and the rear handrail. Without them the handrail has no place: its posts are 1,005 long, from the folded steps' end to the rear wall there are 820, and nothing may ride on the steps. An earlier version of this page laid it on the floor; that was wrong. If the things from the crates stay at home, the empty crates still go in, with the same bars, straps, loops and belts.
+**The drive needs both crates aboard, empty or full.** They carry the beam, the stool and the rear handrail. Without them the handrail has no place: its posts are 1,005 long, from the folded steps' end to the rear wall there are 820, and nothing may ride on the steps. An earlier version of this page laid it on the floor; that was wrong. If the things from the crates stay at home, the empty crates still go in, with the same bars, straps, loops and belts.
 
 ## Ground boards
 
@@ -104,12 +104,12 @@ Hinge side is the sun side. **One eye on the wall, 280 from the hinge line, 917 
 
 `sim/loading/step_stops.py`, CALCULATED by hand; SAF-08's loads one at a time, 1.5 on each.
 
-- **Six straps of 25 mm webbing with a cam buckle pulled by hand,** working load on the label at least 2.2 kN (500 lb). **No ratchet: tightened to 0.6 kN at most,** 60 kg of pull; shell allows 0.7, and the loops need the rest. Three lie lengthwise over the steps, x 2,440 to 3,884, three over the crates, x 3,884 to 4,575: **two as a cross, the third straight along y 1,090.** One of three lost, and nothing lifts in a 3 g bump (shell, section 4e). Even a single one left would hold 3 g upward: 0.9 kN in each leg over the steps, 1.3 over the crates.
-- **Stops for the crates,** counted with 59 kg, all that stands there: a second bar on the packet's rear feet, x 3,925 to 3,945, and one behind the new rings, x 4,607 to 4,627, with two noses of 66 that reach past the rings to the crates. Tube 60 x 20 x 3, corner angles at each end hold them sideways. **1.66 times to yield beside a weld at the weaker one; 1.5 is already in the load.**
-- **What lies on the crates, 26.5 kg, ends 21 before the glass door's wall (shell asks 20), and the bars do not reach it.** So four loops of the same webbing hold it lengthwise: two from the front rings round its rear end, two from the rear rings round its front end. One of a pair lost: 0.24 kN rearward, 0.36 forward in the other.
+- **Six straps of 25 mm webbing with a cam buckle pulled by hand,** working load on the label at least 2.2 kN (500 lb). **No ratchet: tightened to 0.6 kN at most,** 60 kg of pull; shell allows 0.7, and the loops need the rest. Three lie lengthwise over the steps, x 2,440 to 3,884, three over the crates, x 3,884 to 4,575: **two as a cross, the third straight along y 1,090.** One of three lost, and nothing lifts in a 3 g bump (shell, section 4e). Even a single one left would hold 3 g upward: 0.9 kN in each leg over the steps, 1.1 over the crates.
+- **Stops for the crates,** counted with 50 kg, all that stands there: a second bar on the packet's rear feet, x 3,925 to 3,945, and one behind the new rings, x 4,607 to 4,627, with two noses of 66 that reach past the rings to the crates. Tube 60 x 20 x 3, corner angles at each end hold them sideways. **1.96 times to yield beside a weld at the weaker one; 1.5 is already in the load.**
+- **What lies on the crates, 19 kg, ends 21 before the glass door's wall (shell asks 20), and the bars do not reach it.** So four loops of the same webbing hold it lengthwise: two from the front rings round its rear end, two from the rear rings round its front end. One of a pair lost: 0.18 kN rearward, 0.26 forward in the other.
 - **Two belts go round crates and load together,** one at each end, x about 3,990 and 4,490, laid under the crates first: the rail's posts lie beside the straps and hang on the belts. Every long part goes through both belts and two loops.
-- **Most pull on a ring plate at x 3,884: 2.8 to 3.0 kN of 4.05** with the third strap (shell's model, section 4e, counted with 66.5 kg on the crates' side, 59 now).
-- **Why the third strap:** with two, one lost let the crates rise 26, up to 49, and the steps 28. The landing blow by hand is 15 to 20 kN for a moment on a foam mat of 10 (0.2 kg, its softness ASSUMED); shell finds the floor's foam behind that edge at 1.25 to 1.67 of our limit in shear. The mat stays.
+- **Most pull on a ring plate at x 3,884: 2.8 to 3.0 kN of 4.05** with the third strap (shell's model, section 4e, counted with 66.5 kg on the crates' side, 50 now).
+- **Why the third strap:** with two, one lost let the crates rise 26, up to 49, and the steps 28. The landing blow by hand is 14 to 19 kN for a moment on a foam mat of 10 (0.2 kg, its softness ASSUMED); shell finds the floor's foam behind that edge at 1.25 to 1.67 of our limit in shear, counted with 15 to 20. The mat stays.
 - **Still unmet: a whole ring plate torn out.** Then every strap on it goes at once and a load still lifts 13 to 55. The stops' corners, 95 high, should catch it, by height only. The rings carry 1.36 times their load or more; their pull test decides.
 - **SAF-08 stays unmet in the aisle until a pull test has passed.**
 
@@ -152,7 +152,7 @@ The handbook's own thread puts it in. Read against both pages as they stand on m
 | Step 3 | **The stop stays.** After it: "The way is designed: a stand on wheels carries the steps while pins are opened. It waits for its trial." |
 | Step 4 | Both stop bars bolted down. **Three straps lengthwise: two crosswise, one straight on the garden's side.** Tight by hand, **at most 135 lb (60 kg) of pull each,** ratchets forbidden. Nothing rides on it |
 | Step 5 | Holders and the rail's beam off. **The two holders go to the truck** |
-| Step 6 | **Both crates come along, empty or full: they carry the rear handrail.** Foam mat down, two belts across it, crates on them behind the steps, with the chairs at most 67 lb (30.5 kg). On the crates: door plate, beam, tub, cans, rear handrail's posts and tube, one stool. **Its own two stop bars; three straps as in step 4; four loops, two from the front rings round the rear end, two from the rear rings round the front end; both belts round everything.** Nothing within ¾ in (20 mm) of the rear wall |
+| Step 6 | **Both crates come along, empty or full: they carry the rear handrail.** Foam mat down, two belts across it, crates on them behind the steps, with the chairs at most 67 lb (30.5 kg). On the crates: beam, tub, cans, rear handrail's posts and tube, one stool. **Its own two stop bars; three straps as in step 4; four loops, two from the front rings round the rear end, two from the rear rings round the front end; both belts round everything.** Nothing within ¾ in (20 mm) of the rear wall |
 | Step 7 | Rear landing rail with its post: onto the cab's rack |
 | Step 9 | Places: front handrail's posts and tube on the cab's rack; all four foot panels on the driver's wheel box; front landing rail on the two arms, its beam on edge beside box E |
 | Step 10 | Ground boards across the folded front steps, last, with two straps of their own down to the bed |
@@ -181,14 +181,18 @@ The handbook's own thread puts it in. Read against both pages as they stand on m
 | The stand | | +18.0 |
 | Rear foot panels to the truck | -4.4 | +4.4 |
 | One stool to the aisle | +4.0 | -4.0 |
-| The rear door's plate holders to the truck | -5.0 | +5.0 |
+| The rear door's plate holders to the truck | -10.7 | +10.7 |
 | Stops for the crates 3.0, four straps 2.4, two third straps 1.2, four loops 1.6, more bolts and blocks 0.4, second belt 0.3, mat 0.2 | +9.1 | |
 | Ground boards, four lanes and bars | | +11.2 |
 | The glass door's stay | +1.6 | |
 | Sheet under the rinse cans while they fill, garden | +0.2 | |
-| **Together, on top of the 3.1 and -0.5 of [plan-5-places.md](plan-5-places.md)** | **+5.5** | **+34.6** |
+| **Together, on top of the 3.1 and -0.5 of [plan-5-places.md](plan-5-places.md)** | **-0.2** | **+40.3** |
 
-**4.2 kg less in the house than at 018b0330, where it was 9.7.** The shared numbers thread books it. **No place in the truck was found for:** the second stool, 4; the rear rail's beam, 3.5; the handrail's posts, 9.7. Hitch: about 3 kg less again (by hand). The last metre at the rear wall holds about 83 kg of loose load, 134 allowed.
+**9.9 kg less in the house than at 018b0330, where it was 9.7.** The shared numbers thread books it.
+
+**One landing plate, not two:** it is part of the folded flight and counted there. The loose plate that earlier versions laid on the crates at 9 kg was a leftover of the first steps, and the 14 kg for "plate and holders" were 10.7 for the holders and 3 for that old plate. So the holders weigh 10.7, not 5.
+
+ **No place in the truck was found for:** the second stool, 4; the rear rail's beam, 3.5; the handrail's posts, 9.7. Hitch: about 3 kg less again (by hand). The last metre at the rear wall holds about 74 kg of loose load, 134 allowed.
 
 ## Separate reader
 

@@ -19,8 +19,8 @@ NEW = {      # [x0, y0, z0], [dx, dy, dz], kg
     "winch and wheels of the stand, in a bag": ([-442, 351, 0], [120, 171, 300], 6),
     "ground boards of both flights, four lanes, on the front steps": ([-1025, -599, 423], [400, 1200, 30], 9.8),
     "four spacer bars of the ground boards, on the front steps": ([-1200, -600, 423], [160, 800, 4], 1.4),
-    "plate holder of the rear door, on edge": ([490, 311, 0], [50, 272, 365], 2.5),
-    "plate holder of the rear door, on box E": ([-472, -669, 400], [272, 365, 50], 2.5),
+    "plate holder of the rear door, on edge": ([490, 311, 0], [50, 272, 365], 5.35),
+    "plate holder of the rear door, on box E": ([-472, -669, 400], [272, 365, 50], 5.35),
     "stool, flat, on box D": ([330, -629, 410], [711, 318, 51], 4),
 }
 RACK = {"handrail posts and tube, front flight": 9.7, "landing rail with post, rear door": 2.5, "stand for the flights, in pieces, without winch and wheels": 12.0}      # kg, on the cab's rack beside ladders and tripod tubes: nothing lies on the steps
