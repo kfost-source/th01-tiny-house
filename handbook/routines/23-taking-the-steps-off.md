@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
-> **NOBODY TAKES A FLIGHT OFF OR HANGS ONE until the stand, a gate on wheels with a hand winch, has passed its trials with a dummy weight: 1 to 7, the front flight 8 too, and shell has said yes.** Below is the order they will test.* <!-- SAF-40, interior -->
+> **NOBODY TAKES A FLIGHT OFF OR HANGS ONE until the stand, a gate on wheels with a hand winch, has passed its trials with a dummy weight: 1 to 7, the front flight 8 too, and shell has said yes.** **Rear flight: a new design first, page 19.*** <!-- SAF-40, interior -->
 
 **In danger: out at once, the nearest way without smoke or fire.** <!-- SAF-40 -->
 
@@ -12,9 +12,9 @@
 
 **The stand** takes all the weight, 93 lb (42 kg), before a latch opens. Firm ground, slope at most 5%. **Nobody stands under a flight; hands reach in from the side, winch at rest.** Down: one winds, one holds the catches' cord; let go, and it stops.* <!-- SAF-40, interior -->
 
-First the meter inside, then power off, as at the top of [Hitching](7-hitching.md). Red switch off for one minute, then **measure frame to stake: over the limit, hands off.*** <!-- electrical -->
+First meter, then power off, as on [Hitching](7-hitching.md). Red switch off for one minute, then **measure frame to stake: over the limit, hands off.*** <!-- electrical -->
 
-## Rear flight, first
+## Rear flight, first (stopped today, page 19)
 
 1. Crates, chairs, tub, cans down. Front stop bar bolted in the aisle. Everybody out, glass door shut, red-tagged bar across the doorway. <!-- SAF-40, interior -->
 2. Landing rail, handrail and its two posts off. <!-- SAF-40 -->

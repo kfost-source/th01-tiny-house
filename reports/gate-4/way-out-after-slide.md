@@ -164,7 +164,7 @@ On the way, at a stop without anchors, people sleep aboard only within the limit
 
 ## For others to answer
 
-- **Shell:** answered on strap and sliding, reviewed. Open: were ribbed pads counted in the 10 and 13.5; is 0.98 a factor on the wind's force; the pull when a slack strap catches the house with a jerk; two more straps at x 4,560.
+- **Shell:** answered on strap and sliding, reviewed. Open: were ribbed pads counted in the 10 and 13 (13.5 before deep cold was counted); is 0.98 a factor on the wind's force; the pull when a slack strap catches the house with a jerk; two more straps at x 4,560.
 - **Electrical and controls:** people who cannot jump when the steps are gone; the wind alarm without straps at 8 instead of 12; strap switches; a voice for this alarm.
 - **Layout and windows:** steps that hang, how the doors open, latch in wind.
 - **Trailer:** what happens to the front legs in a slide of 40 cm.

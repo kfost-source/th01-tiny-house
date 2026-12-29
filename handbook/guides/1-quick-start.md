@@ -11,7 +11,7 @@ These are still to come: **stop, nobody can tow or sleep by this page.**
 | Missing | So |
 | --- | --- |
 | Coupler, chains, breakaway switch, legs, jacks | **Stay parked** |
-| Anchor places on the frame, chosen anchors; steps at both doors (load test ahead), ladders at the windows; battery gas judged by a fire engineer | **Nobody sleeps here** |
+| Anchor places on the frame, chosen anchors; steps at both doors (load test ahead), rear ones designed anew, ladders at the windows; battery gas judged by a fire engineer | **Nobody sleeps here** |
 | A way to clean drained pipes; hot water's trial | Bottled water only, no shower, no hot water |
 | Wake-up alarm for lost heat | **Nobody sleeps here in frost** |
 

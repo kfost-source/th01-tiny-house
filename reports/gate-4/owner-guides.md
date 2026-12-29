@@ -229,3 +229,24 @@ Page 17 read with the new trough: its water goes into a cup with a sponge **befo
 **A separate reader's findings, passed on by the shared numbers thread, mended the same night on 349bf375:** the leak tape's plug on page 17 (out before the trough, in before the reset) and on page 20 (tape in the tray, tape in the trough, plug, each on its own); the ban on panels on the ground back in guide 5 (SAF-09); what to do when the hitch is too light on page 2; 87 kg of solar panels in guide 4. **Bedtime on a post, second state of the same night:** the evening decides early. A half under 90% at 20:00: leave then. The reading at 22:00, after the last hot water, only confirms; short even then: into the vehicle and leave.
 
 The mark at 20:00 is PROVISIONAL and SIMULATED (`../../sim/controls/evening_mark.py`, nights with a coldest hour from -5 to +10 °C). On a weak or a good post, of the nights that showed 90% at 22:00 none had less than 89% at 20:00. **The price: with the full garden few nights pass.** Denver 57 of 207 on a good post, Phoenix 77 of 110, Minneapolis 4 of 152, Atlanta 3 of 136, Seattle none of 259. **And 90% at 20:00 is no promise:** at 22:00 it still holds on 48 to 95% of such nights on a good post in four cities; Seattle has almost none. Waiting until midnight would pass 146 of 152 in Minneapolis, at the price of leaving at midnight when it fails. The cure is climate's next try, the water heated before dinner. Read by their author only.
+
+## Rear steps out of use (2026-12-29)
+
+**The rear steps stay out of use until a new design has passed its trials.** The outdoor climate units moved 60 mm toward the sun side (climate, `../gate-3/units-inside-width.md` at 01da80ca on `gate3/units-inside-width`, section 3). On paper the landing's handrail now runs 19 mm into them and the stand 35 mm (CALCULATED by climate, read here).
+
+**What follows today: nobody sleeps, cooks or plugs in,** because the pages ask for steps at both doors before each of these. That rule stays as strict as before.
+
+| Page | Now |
+| --- | --- |
+| 19, 23, 21 | Box at the top: rear flight stays off; the front one's order stays, itself stopped until the stand's trials |
+| Signs, page 21 | Inside one sign in place of the gas sign, which returns with the new steps: no steps, a drop of 3 ft (0.85 m), use the front door; blocked: bar off, jump clear, feet together, walk on upright. Outside: keep off |
+| Cards 1, 6 | The rear glass door stays the last way when the front is blocked, now with the drop named. Card 13 says how to jump and names the bar |
+| 1, 4, guides 1 and 6, first page | "Stopped" or "new design" beside each line that asks for the rear steps; the red bar stays across the open glass door during work under the units |
+
+**The rear door is outside the count of ways out** (`../gate-3/rear-wall-leak.md`): bed windows, front door and bath window carry that count.
+
+**A separate reader (Claude, a second program run, no person) had ten findings, the worst: the fire card sent people to the rear door without a word on the red bar across it.** Nine are worked in, read by their author only. The tenth, "by the front door" in place of "by a door with steps", is left: the words stay right when the rear steps return.
+
+**Open:** when the front legs fail, the rear doorway may stand higher than 0.85 m (no calculation yet). The red bar has to lift off with one hand from inside, in the dark; it has no drawing yet (interior). Where the rear flight is kept meanwhile: page 19 keeps it out of the house. A jump of 0.85 m past two leak trays 528 mm apart is untried.
+
+**Wind without straps:** shell's limit for the house on its own legs on dry ground is 13 m/s in place of 13.5 (4d959df2, CALCULATED). Less 7 for a wrong forecast it gives 6 as before, and card 8 is stricter: without straps nobody sleeps, and everybody leaves at 8. So only the table in [anchors-or-not.md](anchors-or-not.md) changes.

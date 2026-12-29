@@ -19,7 +19,7 @@
 | Going back in after an alarm: who decides, with which meter | SAF-45 | **Still to be shown:** no meters or values chosen | Fire |
 | Every protection can be tested, and is | SAF-41 | **Still to be shown:** half of them have no part chosen | Controls |
 | **Battery and electricity** | | | |
-| A burning battery pack stays in its box, its gas stays out of the house | SAF-01 | **Fails:** two finished batteries low in the floor are chosen (DEC-055), but no way out is shown when their gas pipe is blocked | Battery, fire |
+| A burning battery pack stays in its box, its gas stays out of the house | SAF-01 | **Fails:** two finished batteries low in the floor are chosen (DEC-055), but no way out is shown when their gas pipe is blocked; and bare axle hangers lead the heat past the fire floor, 9 minutes instead of 30 | Battery, fire |
 | The battery protects itself against frost, heat and overcharging | SAF-02 | **Fails** in the older drafts with one dead part; newer one on paper only | Electrical |
 | No single fault gives anybody a shock, solar panels included | SAF-09 | **Fails** on published data: no fitting earth-fault device found | Electrical |
 | Chemicals and fuel are kept away from the power bay | SAF-39 | **Fails** in the last merged plan: the acid machine is under the power bay. The newest plan parts them | Layout |
