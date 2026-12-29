@@ -168,6 +168,8 @@ solar,roof panel far 1,14,-1489,1689,3435,2054
 solar,roof panel far 2,14,575,1689,3435,2054
 solar,roof panel sun 1,14,-1489,482,3435,2054
 solar,roof panel sun 2,14,575,482,3435,2054
+solar,roof panel far 3,14,2639,1689,3435,2054
+solar,"roof panel rear, crosswise",14,4221,1073,3435,2054
 trailer_extras,escape ladder at the bath window,4,1125,685,1795,100
 battery,"rest of the weight list, battery",83,3070,829,498,653
 shell,"rest of the weight list, shell",8,2038,1073,2745,4676
