@@ -185,7 +185,8 @@
 - **UNMET: the units' own feet, on the road and in a storm while parked.** Travelling with mounted units stays forbidden until one unit has passed a trial, and nobody stays within 3 m of them once 15 m/s are forecast. Straps over the lid were tried on paper and left.
 - **Fixings:** plates for the garden's tank (CAD waits for garden's 3D check), the bar of the rinse bag, rail B with the rack, both with a block of stronger foam over the garden window. Cupboard FP-14 with 40 kg: bolts to x 1,335 and 1,535. Load rings FP-59 to x 2,440 and 3,884, y 1,090 and 1,420; two more for the crates at x 4,575. The steps' stop bars hold there (2.40 of 4.05 kN, straps tightened to 0.7 kN at most), a stop for the crates is still to be drawn. Air exchanger's cuts: sun x 50 to 190, z 1,980 to 2,250; far x 90 to 310, z 2,215 to 2,395.
 - **UNMET: steps and crates in the aisle on the road.** The steps' stops are drawn (interior) and hold on paper. A stop for the crates (0.59 kN forward, 0.37 rearward and sideways) and points for their cross strap are still to be drawn; pull test planned.
-- **Weight: 4.0 kg in,** line by line in [the page](gate-3/shell-open-points.md); the garden floor's 26.9 kg are booked already.
+- **Garden rack's rear bolts and the dosing machine's mount hold in wall and floor** (DEC-089, page section 4c): wall plates cut to 340 high, rear floor plate 6 mm. At most 0.8 of our limit, SIMULATED; pull test planned.
+- **Weight: 5.2 kg in,** line by line in [the page](gate-3/shell-open-points.md); the garden floor's 26.9 kg are booked already.
 - **Next:** CAD, fixing list, shared numbers. Pull test PT-56 with the foam block. SAF-08 stays unmet. Still to be copied to Kurt's computer.
 
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)

@@ -1,0 +1,18 @@
+# python sim/fixings/garden_wall.py, by mesh and words
+rack's upper bolt 1.4 kN, plate from x 3,085, mesh 25: plate 0.02 at x 3134, 2339; foam 0.10 at x 3111, 2288; top 0.10 at x 3111, 2432; bot 0.03 at x 3051, 2432; firm 0.52 at x 3111, 2316
+rack's lower bolt, load down, with the tray rail and the front shoe, mesh 25: plate 0.07 at x 3105, 678; foam 0.78 at x 3271, 374; top 0.24 at x 3120, 702; bot 0.10 at x 2612, 795
+rack's lower bolt, load up, with the tray rail and the front shoe, mesh 25: plate 0.07 at x 3105, 702; foam 0.76 at x 3247, 374; top 0.25 at x 3120, 678; bot 0.12 at x 2612, 795
+rear shoe alone, mesh 25: plate 0.03 at x 4213, 396; foam 0.77 at x 4189, 372; top 0.19 at x 4189, 372; bot 0.05 at x 4142, 181
+rear foot, 3.1 kN by three screws, hardest 2.02, mesh 30: plate 0.08 at x 4198, 707; foam 0.75 at x 4198, 707; top 0.20 at x 4198, 707; bot 0.06 at x 4168, 707
+rear foot, hardest screw 2.6 and 0.25 on two, mesh 30: plate 0.09 at x 4198, 707; foam 0.81 at x 4198, 707; top 0.23 at x 4198, 707; bot 0.06 at x 4198, 707
+fine rear shoe in a small piece of wall, mesh 13: plate 0.05 at x 4207, 373; foam 0.79 at x 4195, 385; top 0.24 at x 4195, 385; bot 0.03 at x 3956, 176
+fine rack's lower bolt with the front shoe in a small piece of wall, mesh 17: plate 0.11 at x 3115, 682; foam 0.80 at x 3275, 378; top 0.32 at x 3115, 698; bot 0.05 at x 2858, 795
+front foot, 3.1 kN by three screws, hardest 2.02, mesh 30: plate 0.04 at x 3229, 821; foam 0.59 at x 3288, 702; top 0.18 at x 3229, 821; bot 0.14 at x 2965, 732; firm 0.75 at x 2877, 408
+front foot, hardest screw 2.6 and 0.25 on two, mesh 30: plate 0.04 at x 3229, 821; foam 0.61 at x 3288, 702; top 0.18 at x 3229, 821; bot 0.14 at x 3171, 762; firm 0.74 at x 2877, 408
+rear foot, hardest screw 2.6 and 0.25 on two, mesh 20: plate 0.12 at x 4200, 703; foam 0.91 at x 4200, 703; top 0.29 at x 4200, 703; bot 0.06 at x 4181, 703
+fine rear foot, hardest 2.02 of 3.1, mesh 20: plate 0.11 at x 4196, 703; foam 0.83 at x 4196, 703; top 0.25 at x 4196, 703; bot 0.02 at x 4196, 703
+fine rear foot, hardest 2.6 of 3.1, mesh 20: plate 0.12 at x 4196, 703; foam 0.90 at x 4196, 703; top 0.28 at x 4196, 703; bot 0.03 at x 4196, 703
+fine rear foot, plate of 6, hardest 2.6 of 3.1, mesh 20: plate 0.07 at x 4196, 722; foam 0.53 at x 4196, 703; top 0.20 at x 4196, 703; bot 0.02 at x 4215, 410
+fine rear foot, hardest 2.02 of 3.1, mesh 13: plate 0.13 at x 4193, 706; foam 0.87 at x 4193, 706; top 0.29 at x 4193, 706; bot 0.02 at x 4193, 706
+fine rear foot, hardest 2.6 of 3.1, mesh 13: plate 0.16 at x 4193, 706; foam 0.96 at x 4193, 706; top 0.35 at x 4193, 706; bot 0.03 at x 4193, 706
+fine rear foot, plate of 6, hardest 2.6 of 3.1, mesh 13: plate 0.09 at x 4206, 718; foam 0.56 at x 4193, 706; top 0.23 at x 4193, 706; bot 0.02 at x 4218, 406
