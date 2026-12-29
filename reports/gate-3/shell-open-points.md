@@ -283,34 +283,48 @@ Interior's steps, `reports/gate-2/quick-steps.md` on gate2/plan-5-places (486db8
 
 ## 4i. Steps that turn over into the house (interior's form E)
 
-Interior's final flights (`quick-steps.md` at 70aa11f8): pivots 125 above the floor, front y 2,076, rear x 4,616. Loads: two people of 2 kN on one edge **and** 890 N at the handrail at once: front 7.9 along the floor and 3.1 down, rear 8.6 and 3.4, 0.9 across on both; 1.5 on top of all. `sim/fixings/step_solid.py`, SIMULATED; shares with 1.12 in them.
+Interior's flights (`quick-steps.md` and `quick-steps-parts.md` at 5fde5a52): pivots 125 above the floor, front y 2,076, rear x 4,616. Loads, two people of 2 kN on one edge **and** 890 N at the handrail at once: front 8.1 along the floor and 3.2 down, rear 9.0 and 3.6, 0.9 across on both; 1.5 on top of all. `sim/fixings/step_solid.py`, SIMULATED on a 30 mm mesh; shares with 1.12 in them.
 
-**The floor alone: no, at both doors (5.6 to 8 times over). With a hidden beam under each pedestal, glued through the floor to a strut on the frame: yes, about 7.5 kg in all.**
+**The floor alone fails at both doors, 5.6 to 8 times over the limit. With a hidden beam under each pedestal, a strut glued through the floor down to the frame and a block of stronger foam round each strut it holds on paper: 0.97 of our limit at the front, 0.94 at the rear, about 10 kg in all.**
 
-This is the second drawing. The first was refused by the separate reader: beams stood 31 beside the plates that load them, the pedestal's bolts missed the beam, and the frame's give was reckoned too kindly.
+**This is the third drawing.** A separate reader refused the first (beams 31 beside the plates) and the second (bolts too wide for a beam of 50, inner ends in the way of frame bolts). **The third works these findings in; its author alone has read it.**
 
 | Part, each side | Front | Rear |
 | --- | --- | --- |
-| **Beam:** aluminium tube 50 x 50 x 4 right under the inner skin, glued in when the panel is made, no weld on it; at most 76 and 96 N/mm², 160 allowed | y 1,720 to 2,115, **middle x 1,274 and 1,822** | x 4,150 to 4,662, **middle y 929 and 1,350** |
-| **Strut through the floor:** glass-fibre tube, walls 6, **glued to both skins and the foam;** cold stays out | 50 x 50, y 2,065 to 2,115, down to the frame's arm | 50 across x 40, x 4,622 to 4,662, down to the last cross-member (x 4,612 to 4,714) |
+| **Beam:** aluminium tube **80 wide, 50 high, walls 4,** right under the inner skin, glued in when the panel is made, free of welds; at most 65 and 84 N/mm² with its bolt holes, 160 allowed | **middle x 1,274,** y 1,720 to 2,115; **middle x 1,822,** y 1,735 to 2,115 (a frame bolt stands at 1,824/1,718) | **middle y 929 and 1,350,** x 4,150 to 4,662 |
+| **Strut through the floor:** glass-fibre tube, 50 across, walls 6, glued to both skins and the foam | y 2,065 to 2,115, down to the frame's arm | x 4,622 to 4,662, down to the last cross-member (x 4,612 to 4,714) |
+| **Stronger foam** (80 kg/m³), whole depth | 220 wide, y 1,900 to 2,170 | 200 wide, x 4,530 to 4,730 |
 | **Foot** between beam and inner skin | aluminium 140 x 180 x 5, y 1,935 to 2,115 | none |
-| **Inner end** | bolts M10 into bracket a or b, with a sleeve, 4.2 kN. At x 1,822: one, in the hole 1,824/1,753. At x 1,274: a cross piece 110 x 60 x 10 over the beam's end, in the holes 1,247 and 1,297/1,746 | plate 140 x 160 x 6 under the skin, x 4,100 to 4,260, y 868 to 1,008 and 1,280 to 1,420; 3.2 kN lift |
-| **Pedestal's bolts,** two M10 a row into an aluminium bar 40 x 12 inside the beam | **y 1,940 and 2,090:** 9.4 kN pull, 14.1 press | **x 4,492 and 4,642:** 9.9 and 15.0 |
-| **Slot for the plate over the sill** | from y 2,128 outward, x 1,259 to 1,289 and 1,807 to 1,837 | **from x 4,671** (interior: 4,668), y 914 to 944 and 1,335 to 1,365 |
-| Used of our limit, foam | **0.82 to 0.97** round the beam | **0.38** |
-| Lower skin | 0.67 | 0.07 |
+| **Inner end** | M10 with a sleeve through the beam into the frame's bracket, 4.3 kN: x 1,274 two, in the holes 1,247 and 1,297/1,746; x 1,822 one, in 1,824/1,753 | plate 140 x 160 x 6 under the skin, x 4,100 to 4,260, y 868 to 1,008 and 1,280 to 1,420; 3.3 kN lift |
+| **Pedestal's bolts,** M10, two in a row and **50 apart across,** into an aluminium bar 60 x 12 inside the beam | **y 1,940 and 2,090** | **x 4,492 and 4,642** |
+| Pull of the inner row; push of the outer; hardest bolt | 9.7; 14.5; 6.5 kN | 10.3; 15.7; 6.8 kN |
+| **Slot for the plate over the sill** | from y 2,128 outward, x 1,259 to 1,289 and 1,807 to 1,837 | **from x 4,671,** y 914 to 944 and 1,335 to 1,365 |
 
+| Share of our limit (half of the foam's strength) | Front | Rear |
+| --- | --- | --- |
+| **As drawn** | **0.97** | **0.94** |
+| Nobody on the sill | 0.85 | 0.91 |
+| Plain foam instead of the blocks: **over** | 1.02 | 1.09 |
+| Frame half as stiff: **over at the front** | **1.12** | 0.98 |
+| Struts without any hold on the frame: **over, about 0.6 of the foam's strength** | 1.31 | 1.23 |
+| Person on 300 x 80 of the sill in place of 300 x 140: **over at the front** | 1.07 | 0.98 |
+
+- **Door's sill plate has to spread a foot over 300 x 140,** 140 of it outward to inward.
 - **What does not lie under the 5 or 6 mm plate** is packed with glass-fibre strip, so the beam lies level.
-- **Why it now holds in plain foam:** the glued strut brings its load into the floor over the whole depth and both skins. The frame gives as well, so at the front the floor carries more than half.
-- **Struts, for the frame: reckon with the whole 8.8 kN at the front and 8.5 at the rear.** The model reads 3.5 at the front.
-- **A strut that has lost its hold:** 1.2 of our limit, that is about 0.6 of the foam's strength. The step stays up; the yearly look has to find it.
-- **On the road at 1 g** a tight strut carries only 0.15 to 0.25 kN at the front and 0.5 at the rear.
-- **A person on the sill** (2 kN with 1.5) alone uses 1.0 of the limit at the free edge of the floor, step or no step. So the door's sill plate has to spread a foot over 300 x 80 or more.
-- **The slots** are reckoned as cut through the whole floor; they are 60 deep. Corners round, lined with glass fibre, liner glued to the inner skin. 13 stay to the front beam, 9 to the rear one with the liner in it.
-- **Glue under the beam's push,** 11.9 kN front, 12.9 rear: 0.33 to 0.5 N/mm² (by hand).
-- **Lying flights on the road,** 0.7 kN up a flight, 0.35 on one catch: yes, a glued plate 80 x 80 x 4 each. **Spring anchors** 0.6 kN at z 1,000: yes, the same plate.
+- **Loads for the frame: 9.1 kN down at each front strut, 8.7 at each rear one, 1.5 in them,** as if the floor carried nothing. The model reads less, 2.7 and 3.3, because the floor shares.
+- **On the road at 1 g** a tight strut carries 0.15 to 0.25 kN at the front and 0.5 at the rear.
+- **The slots** are reckoned as cut through the whole floor; they are 60 deep. Corners round, lined with glass fibre, liner glued to the inner skin.
+- **Lying flights on the road,** 0.7 kN up a flight, 0.35 on one catch: yes, a glued plate 80 x 80 x 4 each; interior's 120 x 120 is larger.
+- **Weight, by hand:** beams 4.8, bars 1.6, blocks 1.2, struts 1.1, inner plates 0.7, feet 0.7: about 10.
 
-**Asked of the others:** interior: pedestal with its bolts at y 1,940 and 2,090, x 4,492 and 4,642, in line with the plates. **Trailer: arms in line with the plates too, x 1,274 and 1,822 (drawn 1,243 and 1,853); an arm 76 wide at the old place leaves the strut 18 over its edge.** Loads on each arm: 8.8 down at y 2,090 beside 6.3 inward, 9.5 with the 1.5 in it; its sum for the 8.8 is still open. On the last cross-member 8.5 down at y 929 and 1,350, 21 off its middle.
+**Interior's four questions (5fde5a52)**
+
+1. **Pivots 31 further in: yes,** with the beams above. **Condition: the pedestal's base moves 50 inward over the pivot,** so that it reaches from 50 outside to 190 inside: front y 1,886 to 2,126, rear x 4,426 to 4,666, bolts as in the table. As drawn, its outer row stands past the beam's end and the base covers the slot.
+2. **Spring posts: yes by hand, for the floor.** A jammed spring (4.3 kN, 0.67 kNm) gives about 4.5 kN on a pedestal bolt, 6.8 with 1.5: as much as two people. The fifth bolt goes on the beam's middle, y 1,900 and x 4,440. **The widened base itself is still open:** its sum belongs to the pedestal.
+3. **Rings for the canisters: stop at x 4,230 to 4,630, y 240 to 540.** The drinking tank's overflow pipe comes up through the floor at 4,330/500 and runs across at z 185 to 195 to 4,330/180, right through that place. Free of it is x 4,360 to 4,630. Two canisters pull at most about 1 kN on a ring (by hand, one strap alone); a plate as for the other rings allows 2.5. **Next: interior gives a new place, then the plate is run.**
+4. **Front stay: yes,** as below.
+
+**Asked of the trailer: arms in line with the plates, x 1,274 and 1,822** (drawn at 1,243 and 1,853), and its sum for 9.1 down at y 2,090 together with the push at the arm's end.
 
 **Front leaf's stay: yes at x 782, z 80.** Bar 4.9 kN: 3.9 out of or into the wall, 3.0 along it. The same parts as at the glass door (4e): plate aluminium **240 x 160 x 6, x 662 to 902, z 0 to 160,** two M8 through the wall at **x 737 and 827, z 80,** foot 110 x 60 x 5 outside, sleeves 14 x 2. Used 0.92. **+0.9 kg.**
 
@@ -318,7 +332,7 @@ This is the second drawing. The first was refused by the separate reader: beams 
 
 Plumbing's `garden-water-out.md` (3223b6e9). **Yes, at the asked place:** round cut 40 at x 1,586, z 392, and a pocket in the outer skin 110 x 110 (x 1,531 to 1,641, z 337 to 447), 60 deep. `sim/fixings/garden_outlet.py`.
 
-- The wall carries at most 6 N/mm² there in every road and storm case, glue whole or gone; (`garden_outlet.py house`); four times that at the pocket's corners, 75 allowed. **Corners round with 20.**
+- The wall carries at most 6 N/mm² there in every road and storm case, glue whole or gone (`garden_outlet.py house`); four times that at the pocket's corners, 75 allowed. **Corners round with 20.**
 - The garden rail's bolt at 1,640/530 uses 0.33 with the pocket, 0.32 without. Between its plate and the pocket stay 23: keep them.
 - **Pocket lined with a glass-fibre pan 2 thick, flange 20 all round glued to the outer skin,** its back glued to the foam, the sleeve 36 glued into the pan and the inner skin. A person at the hose, 300 N with 1.5: 0.07 of 0.15 N/mm² (by hand). Behind the pan 75 of foam stay, so the place is a colder spot; the pan's lower edge drains outward.
 - About +0.3 kg with pan and sleeve, less the foam.
@@ -354,12 +368,12 @@ CALCULATED from sizes unless marked.
 | Rack's lower plate 0.63, upper plate 0.03, floor plate 3 of 6 mm 0.5 | +1.2 | hard points; garden floor |
 | Glass door's stay: plate, foot, bolts, sleeves | +0.9 | rear door |
 | Stops for the folded steps; two rings and plates for the crates | in interior's list | interior |
-| Folding steps' hidden beams, 4i (DEC-097; 5.2 of it booked) | +7.5 | steps |
+| Folding steps' hidden beams, 4i, 10.0 (DEC-097 has booked 5.2) | +4.8 | steps |
 | Front leaf's stay, 4i | +0.9 | front door |
 | Garden's outlet, pan and sleeve, 4j | +0.3 | hard points |
 | Strips for the indoor units, 1.8 in place of 1.3, 4k | +0.5 | hard points |
 | **All without the last four, DEC-083** | **+6.1** | |
-| **The last four** | **+9.2** | |
+| **The last four** | **+6.5** | |
 
 **Garden floor plates before plate 3 went back to 6 mm: 26.9 kg as drawn with bushes and strip** against 25.4 in shell's older sum. Revision 28 booked the 26.9, so nothing is left to book. **The garden's and the bar's plates may already hide in the 42 kg for hard points (ASSUMED there):** shared numbers decides.
 
@@ -393,4 +407,16 @@ Section 4e: a fresh reader accepted with five mends (a bolt behind the gas pipes
 
 Water plates and sections 4f to 4h: a fresh reader sent 4g back (deep cold was missing) and accepted the rest with mends (door frame plates against the fixing list, loads without a script, the old pipe hole). Worked in; 4h is new since, with interior's own sizes. **The mends and 4h are read by their author only.**
 
-Sections 4i to 4k: see the last lines of this page once a separate reader has been through them.
+Sections 4i to 4k: a fresh reader accepted the front stay, 4j and 4k with small mends and refused 4i's first drawing; another refused its second. **All mends and the third drawing of 4i are read by their author only.**
+
+## 9. Next tasks, for whoever picks this up (project paused 2026-12-29)
+
+In this order:
+
+1. **A fresh separate reader for section 4i,** third drawing: `step_solid.py`, results in `results-step-solid.txt`. One finer run each (`python sim/fixings/step_solid.py 22 "as drawn"`, about 5 GB of memory, one at a time).
+2. **Trailer:** front arms to x 1,274 and 1,822, sum for 9.1 kN down; the give of arm and last cross-member from a model of the frame. A frame half as stiff as ASSUMED puts the front at 1.12.
+3. **Interior:** pedestal's base 50 inward, sum of the widened base, new place for the canisters; then shell sizes their two ring plates.
+4. **Climate:** wall strips for the indoor units (4k) are provisional until the maker's plate or its drawing is in hand, before the rear panel is closed.
+5. **Shared numbers:** weights of section 5, last four lines, and the places of sections 4i to 4k into the fixing list; panels stay unordered until that list is empty.
+6. **CAD:** lists of section 6, beams, struts, slots and foam blocks of 4i, pocket of 4j.
+7. **Real tests:** PT-55 (outdoor units' mount), PT-56 (foam block), pull tests for SAF-08. All stay unmet until then.
