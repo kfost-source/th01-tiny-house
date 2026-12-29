@@ -21,10 +21,11 @@ slide: 12            # the latches of the bed windows stand this much deeper on 
 outside: {grip: {d: 18, out: 39.5, z: [900, 1100]}, x: 53, lever: [14, 5, 160], stem: 10, key: {d: 22, z: 850}}
 # Outside handle of both doors: PROVISIONAL, chosen here. It sits on the leaf's upright at the latch side, the one strip of the leaf that no sun screen covers, 0.9 to 1.1 m over the floor. A lever behind the grip draws the same cables as the push bar; a key locks that lever alone. The push bar inside always opens. Its axis stands 39.5 before the leaf's face, 30 for the fingers: at the front door it ends 8.5 past the wall, half a millimetre inside the road width
 sets:                # latches: lower edge of each; bar: middle of push bar. The hinge stands at the front end of a side wall's hole, so that road wind presses it shut, and at the sun side of the rear door, away from the outdoor units
-  bath window: {asm: WIN, first: 2400, latches: [100, 560, 1010], hinges: [100, 560, 1000], bar: [330, 560, 650], pull: 800, spring: true, kg: 3.9}
-  bed window sun side: {asm: WIN, first: 2420, latches: [100, 380, 650], hinges: [100, 380, 640], bed: true, spring: true, kg: 5.3}
-  bed window door side: {asm: WIN, first: 2440, latches: [100, 380, 650], hinges: [100, 380, 640], bed: true, spring: true, kg: 5.3}
-  rear glass door: {asm: DOR, first: 2200, latches: [110, 945, 1780], hinges: [110, 935, 1760], bar: [100, 660, 1040], pull: 1160, out: 30, kg: 6.6}
-  front door: {asm: DOR, first: 2220, latches: [130, 1005, 1900], hinges: [130, 995, 1880], bar: [100, 806, 1100], pull: 1220, out: 40, kg: 8.1}
+  bath window: {asm: WIN, first: 2400, latches: [100, 560, 1010], hinges: [100, 560, 1000], bar: [330, 560, 650], pull: 800, spring: true}
+  bed window sun side: {asm: WIN, first: 2420, latches: [100, 380, 650], hinges: [100, 380, 640], bed: true, spring: true}
+  bed window door side: {asm: WIN, first: 2440, latches: [100, 380, 650], hinges: [100, 380, 640], bed: true, spring: true}
+  rear glass door: {asm: DOR, first: 2200, latches: [110, 945, 1780], hinges: [110, 935, 1760], bar: [100, 660, 1040], pull: 1160, out: 30}
+  front door: {asm: DOR, first: 2220, latches: [130, 1005, 1900], hinges: [130, 995, 1880], bar: [100, 806, 1100], pull: 1220, out: 40}
 undrawn:
   - ["Cables from bar and pulls to the latches, contacts, screws, hollow seals, caps of plastic over hinges and spring, cover of the red loop, stay that holds a door open", "still to be drawn"]
+  - ["Release pin between push bar and its arms' carrier, slides and studs of the bed windows' bars, springs of the arms", "still to be drawn"]

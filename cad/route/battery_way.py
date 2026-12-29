@@ -13,7 +13,7 @@ STEP, DOWN = 6, 420                        # mm, looks every 6 mm on the way dow
 NEAR = 60                                  # mm, what is further away is not measured
 CLAMP = 25                                 # clamps stand this far over the axle tube , taken all round it, ASSUMED
 OUTLET = 35                                # longest thing fitted to the gas outlet on the bench, DEC-055
-MOVES = (-20, 0, 20)                       # mm the axles may still move by DEC-055, + is to the rear
+MOVES = (-20, 0, 15)                       # mm the axles may still move by DEC-055, + is to the rear
 NUT, HEAD, WASHER, THREADS = 10.8, 7.5, 2.5, 5      # M12: ISO 4032, 4017, 7089; free threads ASSUMED
 
 
@@ -31,6 +31,11 @@ def tubes(move=0, grow=0):
     return [(f"{d} {i + 1}", F.box(*[(a + (move if k == 0 else 0) - (0 if k == 1 else grow), b + (move if k == 0 else 0) + (0 if k == 1 else grow)) for k, (a, b) in enumerate(box(t))])) for i, (d, t) in enumerate(frame("1001")) if "Axle" in d]
 
 
+def knees(move=0):
+    """Knees of the hangers with brackets, bolts and jackets, moved with the axles."""
+    return [(d, Pos(move, 0, 0) * t) for d, t in frame(*(str(n) for i in (0, 20) for n in range(1021 + i, 1033 + i)), "1061", "1062", "1071", "1072") if "nee" in d]
+
+
 def ring(high=360):
     """The welded frame of the battery from above into its shoes: smallest distance to rails, hangers, angles and shoes, and where. Everything else of the house is not there yet."""
     m = F.model(); go = placed(m, "1002", "1003", "1004", "1005", "1006", "1014", "1016", "1031", "1032"); stay = placed(m, "1009", "1010", "1018") + [x for x in frame("1001", "1003", "1004", "1011", "1012", "1013", "1014") if x[0].startswith(("Frame rail", "Plate on", "Axle hanger", "Cross-member"))]; out = {}; size = [box(t) for _, t in stay]
@@ -46,7 +51,7 @@ def ring(high=360):
 
 def drop(move=0, fitted=0, grow=0):
     """Smallest distance to each part that stays, on the way straight down; 0 is a touch."""
-    m = F.model(); stay = [x for x in placed(m, "1002", "1003", "1004", "1005", "1006", "1009", "1010", "1014", "1016", "1031", "1032")] + tubes(move, grow) + [x for x in frame("1011", "1012", "1013") if x[0].startswith(("Axle hanger", "Cross-member"))]; out = {}; size = {id(t): box(t) for _, t in stay}
+    m = F.model(); stay = [x for x in placed(m, "1002", "1003", "1004", "1005", "1006", "1009", "1010", "1014", "1016", "1031", "1032")] + knees(move) + tubes(move, grow) + [x for x in frame("1011", "1012", "1013") if x[0].startswith(("Axle hanger", "Cross-member"))]; out = {}; size = {id(t): box(t) for _, t in stay}
     for i in (0, 1):
         go = [placed(m, n)[i][1] for n in ("1001", "1013")]
         if fitted: g = F.S["gas_outlets"]; r = g["pipe_outside"] / 2; go.append(F.box((g["x"], g["x"] + fitted), (g["y"][i] - r, g["y"][i] + r), (g["z"] - r, g["z"] + r)))
