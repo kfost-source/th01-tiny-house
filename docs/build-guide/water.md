@@ -31,7 +31,7 @@ Four kinds of water that must stay apart. Every pipe is tested before anything c
 
 >! **STILL TO BE DRAWN:** Tanks made to size, their brackets, and the heat shield under the rear tank.
 
->i **SAF-35 (a broken tank) is unmet until there is room for the tray and the trial has passed.** Places by the plumbing study (under-the-floor.md). 165 L last about 2.0 ordinary days, 2.4 with two canisters of 15 L.
+>i **SAF-35 (a broken tank) is unmet until there is room for the tray and the trial has passed.** Places by the plumbing study (under-the-floor.md). 165 L last about 2.0 ordinary days, 2.3 with two canisters of 15 L, because the taps rest once the front dirty tank is 75% full.
 
 **Hold point:** Fixings, fill height, and a broken tank tried with a hose before any tank is filled. **Limit:** Holds with any one fixing open. 200 L poured into the pan as through a 25 mm hole all runs outdoors. Dry below the garden floor after a day. (Source: SAF-08, SAF-35)
 

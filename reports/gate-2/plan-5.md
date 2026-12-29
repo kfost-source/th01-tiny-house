@@ -10,8 +10,8 @@
 
 | | Value | Evidence |
 | --- | --- | --- |
-| Weight on the road | about 5,547 kg of 5,670, with 120 kg of belongings in the truck | CALCULATED; the weight study's list (`sim/weight/chosen/`, 5,638 likely, 5,727 in the middle, with frame version 1.1, no separate dryer and the new door steps) counts for the sum, this one for the balance |
-| Hitch share | 19.3% by this list; the weight study counts 20.8% and that one goes; at least 18.8 asked | CALCULATED, axles 5.63 m behind the pin; the whole play of the axles is left for the weighing |
+| Weight on the road | about 5,547 kg of 5,670, with 120 kg of belongings in the truck | CALCULATED; the weight study's list (`sim/weight/chosen/`, 5,650 likely, 5,739 in the middle, with frame version 1.1, no separate dryer and the new door steps) counts for the sum, this one for the balance |
+| Hitch share | 19.3% by this list; the weight study counts 20.6% and that one goes; at least 18.8 asked | CALCULATED, axles 5.63 m behind the pin; the whole play of the axles is left for the weighing |
 | Load over the truck | 141 kg of 145 | CALCULATED |
 | Growing area | trays 1.10 m², vine wall 1.61, high shelf 0.56, low shelves 1.20 | CALCULATED; the garden study's own count differs, it leaves out what cannot be reached |
 | Storage | 1.0 m³ by share of box, not measured in real litres | CALCULATED, shares ASSUMED |
@@ -22,7 +22,7 @@
 
 - **Dosing machine 450 mm forward and 45 toward the walkway,** x 3,206 to 4,203, y 50 to 660, unchanged itself. Its screen, stop button and main switch are on its rear end; there 473 mm are now free, and nothing may stand in them. The garden loses 450 mm of trays and vines, about 20 g of food a day of 400 (garden study). The high shelf goes up to z 1,600 to 1,950, so the machine can be filled from the top. Side wall 1 and the last trays lift out for its front service door.
 - **Water treatment** in the rear corner, sun side, x 4,390 to 4,653, y 5 to 220, up to z 1,000. Standing at the machine's screen beside it works on paper, 473 mm deep and 440 wide; the stop button is 0.42 m from the walkway's edge (plumbing thread). To be tried with a cardboard cabinet. Nothing may hang on its side toward the machine.
-- **Drinking tank** 165 L instead of 200 (block to y 755, clear of the garden front's feet), so everyday use lasts about 2.4 days instead of 2.8 (plumbing thread, counted with 170 L).
+- **Drinking tank** 165 L instead of 200 (block to y 755, clear of the garden front's feet), so everyday use lasts about 2.3 days with two canisters instead of 2.8 (reports/gate-3/plumbing-open-points.md, 2026-12-28).
 - **Floor holes:** garden tray 4,192/546, funnel 4,352/590, pump and frost drains 4,560/110, feed tank 440/1,667, relief valves 600/1,667. Frost pipe under the floor from there to y -100 and forward to x 4,150. Rear dirty tank 35 mm wider to the sun side, 63 L.
 - **Alarm box 1** over the front door, x 1,370 to 1,670. **Fire blanket** flat on the power bay's front at z 1,345, 0.44 m from the hob, on a glued bracket: no screw through the bay's front.
 - **Finished floor 845 mm above the road,** 8 more than before. What hangs under it keeps its height over the road; the rear guard bar stands 535 to 635 over the road, x 4,935 to 5,007, as in frame version 1. The gas pipes rise between bar and wall, and fall to 430 under the dirty tank.
@@ -100,7 +100,7 @@ Share of daytime hours when three quarters of the lower room has 300 lux or more
 
 ## Checks
 
-- Plan check: nothing missing. FreeCAD to STEP 4428 of 4428, to Blender 5313 of 5313, PASS. Clash check PASS, 589 close pairs, 0 unplanned.
-- The drawing tool ends with FAIL on weight, 5,752 kg: for each budget line it takes the largest of drawn, planned and old budget.
+- Plan check: nothing missing. FreeCAD to STEP 4653 of 4653, to Blender 5583 of 5583, PASS. Clash check PASS, 597 close pairs, 0 unplanned.
+- The drawing tool ends with FAIL on weight, 5,764 kg: for each budget line it takes the largest of drawn, planned and old budget.
 - Plan 3 and plan 4 were read by the interior thread. Plan 5 was read by the compliance thread (`reports/gate-3/plan-5-against-rules.md`, commit 7aada45), before the dosing machine moved. It read the state fffbbb7e again and called it good enough to draw (024dbb9d). **The changes after that are still to be read.**
 - Run it: `PANELS=6 python interior/short/plan.py`, then `interior/short/cad_plan.py`, `interior/short/finalists.py short daylight`, `pytest tests/test_interior_short.py`.

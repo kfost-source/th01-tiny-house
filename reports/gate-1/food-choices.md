@@ -2,6 +2,17 @@
 
 **Status, 2026-12-25:** a draft for the owner's decision, for floor plan 5 with the shared drying. A separate reader checked the count; the corrections are in. Figures from other studies were taken over, second check still due.
 
+**NEWEST, 2026-12-28, with the renewed household list. These figures count; the longer table below is the count of 25 December with the older household.**
+
+| Mean of five cities | A. Full garden on a hookup | B. Part of it | C. No extra power for the garden |
+| --- | --- | --- | --- |
+| **Food if the post carries the whole house, g a day** | **343** | **202** | – |
+| Electricity from the post, house and garden, kWh a year | 8,200 | 4,350 | – |
+| **Food if only 12 / 4 / 0 kWh a day are set aside for the garden** | **202** | **160** | **0** |
+| Electricity from the post, kWh a year | 5,300 | 3,560 | 2,490 |
+
+**Without a hookup there is practically no garden with six panels.** The recommendation, A, gets stronger: let the post carry everything. House and garden then cost about 1,480 USD a year at 0.18 USD per kWh (ASSUMED); the garden's part is about 4,850 kWh or 870 USD, against [the same house without a garden](../gate-2/household-power.md) (two different models, so a rough difference). Details: [plan-5-food.md](../gate-2/plan-5-food.md#food-on-the-renewed-household-list-28-december).
+
 **The question for the owner:** should the garden run on a hookup, on a little of it, or only on the house's own sun? The brief asks for 800 g of fresh food a day. No choice reaches that.
 
 **Plain answer first: with six solar panels the garden needs a hookup.** Off the grid it gives next to nothing.

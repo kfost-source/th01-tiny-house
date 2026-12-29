@@ -33,7 +33,7 @@
 - [ ] Nothing joins house and truck? <!-- NO RULE -->
 - [ ] Leave the bed loaded for now: test gear and half the strap gear lie under the raised part. <!-- SAF-16, guides -->
 - [ ] Drive forward slowly, straight. Stop after 3 ft (1 m), look. Park 10 m (33 ft) away, engine off. <!-- makers, SAF-23 -->
-- [ ] Truck parked: front arms and stools off first, then strap gear, drive machine, box D and the rest under it, test gear.* <!-- SAF-17, guides -->
+- [ ] Truck parked: landing rails, beam, ladders down from the cab rack, front arms off, **then the front steps, two people: strap gear lies under them.** Strap gear, drive machine, box D and the rest under it, test gear.* <!-- SAF-17, guides -->
 - [ ] Level the house with the front legs. Then rear jacks (open, 4,500 lb or 2 t each or more*) firm on pads. <!-- SAF-16, guides -->
 - [ ] Look at both leg locks and all chocks again. **Until then nobody goes in.** <!-- SAF-16, SAF-27 -->
 

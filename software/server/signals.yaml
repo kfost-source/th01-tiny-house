@@ -42,6 +42,7 @@ yesno:
   burner_on:    {area: air, title: "Diesel heater runs", sensor: true}
   heat_risk:    {area: air, title: "Too warm, or cooling lost"}
   no_power_for_cooling: {area: energy, title: "Not enough power to cool"}
+  server_rests: {area: energy, title: "Home server rests this night"}
   screens_down: {area: air, title: "Outside screens down", sensor: true}
 word:
   mode:         {area: house, title: "Mode", words: [HOME, AWAY, SAVER, WINTER, ARRIVAL, MAINT, EMERGENCY, START, TRAVEL]}

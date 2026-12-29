@@ -22,7 +22,7 @@
 | **Off the grid, shoots only,** cooked, no laboratory | 10 (2 to 21) | 4 | 4 / – | 60 | **7.3** | **17** |
 | **Off the grid, shoots only,** until the battery is nearly empty | 24 (18 to 32) | 9 | 6 / – | 110 | **4.3** | **13** |
 
-- **Off the grid** means the smallest garden, six roof panels, average of five cities, and a hookup on the 121 to 197 days a year when the house itself cannot do without (SIMULATED by the house twin). Plant work and seed are counted only for food that really grows. The eight ground panels would give more, but may not be used yet.
+- **Off the grid** means the smallest garden, six roof panels, average of five cities, and a hookup on the 121 to 197 days a year when the house itself cannot do without (SIMULATED by the house twin; the renewed household list says 187 to 272 without a garden, [household-power.md](../reports/gate-2/household-power.md), to be taken in with the next food run). Plant work and seed are counted only for food that really grows. The eight ground panels would give more, but may not be used yet.
 - **There the garden is hardly worth its work:** machine, tests and laboratory cost nearly the same for 3 kg as for 46. **So for long stays off the grid there is a mode: shoots only,** loops and dosing machine at rest. By the house twin (SIMULATED, review still due) it gives about as much food as the garden above, for a quarter of the work and a twentieth of the money. The garden stays the one with eleven crops, at a post.
 - **The acid of the full garden:** one bottle lasts 28 days in hard water instead of 16 as this page said before. Plan with that. Water from the dryers could make it about 80, only after a laboratory test for copper ([garden chemicals](../reports/gate-3/garden-chemicals.md)).
 - **Every day, 5 minutes, not yet in the 59 minutes of the full garden: empty the dosing machine's can,** only when a strip shows pH 7 or more, then put in 120 g of dissolved baking soda ([how](../reports/gate-3/dosing-rejects.md)).
@@ -37,15 +37,16 @@
 | **All together** | **$2,370** | **$3,760** |
 | **For a kilogram** | **$51** | **$30** |
 
-**The full garden's 343 g** are the newest count for [floor plan 5](../reports/gate-2/plan-5-food.md) (2026-12-25, CALCULATED from ASSUMED yields): 4.11 m² of growing area, of it leaves 1.29, shoots 0.50, vines 1.55 and root trays 0.77; six roof panels, no mushrooms, 15% of leaves, herbs and shoots lost, the garden's air dried by climate units and fresh-air exchanger together. With yields a third lower or 40% higher it is roughly 230 to 480 (scaled by hand from the older count).
+**The full garden's 343 g** are the count for [floor plan 5](../reports/gate-2/plan-5-food.md) (confirmed 2026-12-28 on the renewed household list, CALCULATED from ASSUMED yields): 4.11 m² of growing area, of it leaves 1.29, shoots 0.50, vines 1.55 and root trays 0.77; six roof panels, no mushrooms, 15% of leaves, herbs and shoots lost, the garden's air dried by climate units and fresh-air exchanger together. With yields a third lower or 40% higher it is roughly 230 to 480 (scaled by hand from the older count).
 
 | Power beyond the sun | Food, g a day |
 | --- | --- |
-| Hookup, up to 12 kWh a day extra, the drying on top | **343** |
-| Hookup, up to 4 kWh a day extra | **205** |
-| Hookup, no extra power for the garden | **32** |
+| Hookup carries the whole house, full garden | **343** |
+| The same, part of the garden | **202** |
+| Hookup, only 12 / 4 kWh a day set aside for the garden | **202 / 160** |
+| Hookup, none set aside for the garden | **0** |
 
-**With the drying inside the limit** it is 316, 198 and 32. The full garden buys about 4,060 kWh a year: house and garden together 5,040, less the 980 of the last row. **In that last row beds die after more than four dark days in a row.** For a house that is always off the grid, the twin's figures above count.
+House and full garden together take about 8,200 kWh a year from the post, about 4,850 of it for the garden (two models, a rough difference). The money above was counted with 4,060. **In the last row beds die after more than four dark days in a row.** For a house that is always off the grid, the twin's figures above count.
 
 - Minutes and supplies of the full garden were counted for 5.28 m². They stay as they are, so they are on the careful side.
 

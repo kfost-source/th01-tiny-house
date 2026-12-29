@@ -16,7 +16,8 @@ WET = dict(leaf_tray=26.0, root_tray=58.0, high=10.0, low=8.0, vine_gutter=10.0,
 
 PANS = dict(leaf=(780, 450, 60, 3, 1), root=(780, 975, 60, 3, 1), high=(942, 600, 35, 3, 1), low=(660, 560, 35, 2, 3))      # mm: length it spans, width, rim; ribs, number. The ribs of the root pan run the way it spans, from rail to rail; all others lie across
 RAIL, FEET, TOP, FRONT = 1530, (565, 1301), 2425, 800                         # mm: length of the tray rack; feet from its front end; top; from the wall to its front. As drawn, cad/route/garden_rack.yaml
-FLOOR_AT, BOLTS, BOLTS_FRONT = 543.1, (700, 2370), (1000, 1950)                # height of the rails; heights of the wall bolts of the rear end frame, below and above the window's hole, and of the front one beside it
+FLOOR_AT, BOLTS, BOLTS_FRONT = 543.1, (690, 2335), (1000, 1950)                # height of the rails; heights of the wall bolts of the rear end frame, below and above the window's hole, and of the front one beside it
+REAR_X, STAND_OFF = 3117.3, 40                                                # rear bolts go through the middle of the wall upright, off the wall by 40 mm, so nothing pries sideways (garden-draft12.md, section 6)
 HIGH_POST, HIGH_BOLTS = 350, 290                                               # mm: uprights of the high shelf, and between their two wall bolts
 LOOSE = (400, 275, 30, 4)                                                      # mm and number to a high shelf: loose trays in two rows, bent from the liner's sheet, open at the gutter's end
 
@@ -74,7 +75,8 @@ def checks(shelves=PANS["high"][4], loose=True):
     add(f"Front rail between its feet, {FEET[1] - FEET[0]} mm", bend(line, b - a) * 1000 / q["Z"], YIELD["tube"]); add("Front rail with a whole foot gone, 1,301 mm between the other foot and the end frame", bend(line, far) * 1000 / q["Z"], YIELD["tube"])
     foot = line * b / 2 * 1.15; add("Foot, buckling", foot, pi ** 2 * E * q["I"] / 505 ** 2)                                          # 1.15: the rail runs through over the feet
     end = line * far / 2 + 7.5 * three; mid = end * .72 / 2 * .43; add("End frame, middle tie with a whole foot gone", mid * 1000 / th["Z"], YIELD["tube"])      # 7.5 kg of lamps, rails and posts on each; the middle tie takes 43% (reviewer's frame sum)
-    span = (BOLTS[1] - BOLTS[0]) / 1000; out = (7.5 + WET["vines"] / 2 + 4.5) * LOAD["sideways"] * G; add("Rear end frame, wall upright between bolts 1,670 mm apart: half the tie's moment and 0.5 g outward in its middle", (mid / 2 + out * span / 4) * 1000 / th["Z"], YIELD["tube"])
+    span = (BOLTS[1] - BOLTS[0]) / 1000; out = (7.5 + WET["vines"] / 2 + 4.5) * LOAD["sideways"] * G; add("Rear end frame, wall upright between bolts 1,645 mm apart: half the tie's moment and 0.5 g outward in its middle", (mid / 2 + out * span / 4) * 1000 / th["Z"], YIELD["tube"])
+    over = end * 760 / (BOLTS[1] - BOLTS[0]); add("Rear end frame, upright over its top bolt, 48 mm to the middle of the top tie", over * .048 * 1000 / th["Z"], YIELD["tube"])
     add("End frame, its joint: bolt pairs 60 mm apart on metal spacers, tube wall", mid / .06 / (6.35 * 3.175), 2 * YIELD["tube"])
     add("Top rail of the vines, hung between the end frames, 1,530 mm, with 5 kg of lamps on its rods", bend(((WET["vines"] + 5) / L + th["kg"]) * three, L) * 1000 / th["Z"], YIELD["tube"])
     for g, kg in (("leaf", WET["leaf_tray"] + 4), ("root", WET["root_tray"] + 8), ("high", WET["high"] + 5), ("low", WET["low"] + 4)): x, b = pan_check(*PANS[g][:3], kg); add(f"Pan, {g}, over its long way", x, min(b, YIELD["sheet"]))

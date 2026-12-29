@@ -15,7 +15,7 @@
 
 ## What we already know is wrong or thin
 
-- **A full leak in one minute reaches 141% of the burnable limit in the middle at the pump, 375% on average at the face of a person under the rooms' unit and 429% on the garden tank's lid with every fan off (246 through four holes), 47% with the tray's fans on and 67 with one of them dead; our rule allows 25% with every fan off, so it is unmet.** The troughs of the first draft are given up; a sloping tray with four fans hangs under each unit.
+- **A full leak in one minute reaches 141% of the burnable limit in the middle at the pump, 375% on average at the face of a person under the rooms' unit and 391% on the garden tank's lid with every fan off (215 if it leaves evenly through four holes), 47% with the tray's fans on and 67 with one of them dead, both with an even share among the fans; 86 on average and 118 in the middle if one fan gets it all; our rule allows 25% with every fan off, so it is unmet.** The troughs of the first draft are given up; a sloping tray with four fans hangs under each unit.
 - **The units dry the house too (DEC-061, no separate dryer),** so their fans run many more hours, and a leak into a running fan is the everyday case.
 - Two electric boxes with switches hang over the rear door beside those trays.
 - The leak sensor found is made for R-32; the garden unit read uses R-454B.

@@ -1,5 +1,5 @@
 {
- "litres": 1068,
+ "litres": 1074,
  "kg": 213.0,
  "groups": {
   "clothes": [
@@ -19,7 +19,7 @@
    45
   ],
   "bath and cleaning": [
-   93,
+   99,
    15
   ],
   "work and papers": [
@@ -129,7 +129,7 @@
    5
   ],
   "entrance cupboard": [
-   223,
+   229,
    38.5
   ],
   "pots pull-out": [
@@ -198,17 +198,13 @@
    37,
    6
   ],
-  "on the steps": [
-   13,
-   0
+  "on the aisle crates": [
+   49,
+   6
   ],
   "aisle crates": [
    105,
    24.5
-  ],
-  "on the aisle crates": [
-   30,
-   6
   ],
   "truck cab": [
    30,
@@ -231,16 +227,17 @@
   "entrance cupboard, L on the road": 0.94,
   "clothes cupboard, L": 0.94,
   "kitchen, L": 0.92,
+  "entrance cupboard, L": 0.92,
   "house, kg": 0.91,
   "linen cabinet, L on the road": 0.9,
   "linen cabinet, L": 0.9,
   "entrance cupboard, kg on the road": 0.9,
-  "entrance cupboard, L": 0.89,
   "stairs, L on the road": 0.88,
   "stairs, L": 0.88,
   "aisle crates, L on the road": 0.88,
   "kitchen, L on the road": 0.86,
   "all, kg": 0.85,
+  "aisle crates, kg on the road": 0.82,
   "truck boxes, kg on the road": 0.8,
   "truck, kg": 0.79,
   "truck boxes, L on the road": 0.78,
@@ -248,7 +245,6 @@
   "pots pull-out, L": 0.7,
   "stairs, kg on the road": 0.62,
   "food drawers, L on the road": 0.53,
-  "aisle crates, kg on the road": 0.49,
   "stairs, kg": 0.43,
   "linen cabinet, kg on the road": 0.4,
   "linen cabinet, kg": 0.4,
@@ -266,6 +262,7 @@
   "truck boxes, L on the road",
   "truck boxes, kg on the road",
   "aisle crates, L on the road",
+  "aisle crates, kg on the road",
   "stairs, L on the road",
   "linen cabinet, L on the road",
   "entrance cupboard, L on the road",

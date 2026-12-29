@@ -24,6 +24,55 @@ def test_the_fault_search_can_find_something():
     assert "node:BUSA" in W.case("Main switch off", stuck=["KSA", "KSCA"]) and "node:BUSA" not in W.case("Main switch off", stuck=["KSA"])      # the filling converter feeds the bus
 
 
+HOT = {"28 with cooling lost": dict(RCC=False, RH28=False), "28 at the bed alone": dict(RCC=False, RH28=False), "30 with cooling": dict(RH28=False, RH30=False), "30 without": dict(RCC=False, RH28=False, RH30=False)}
+
+
+def test_a_hot_room_says_leave_now():
+    """SAF-21 and SAF-44, DEC-090: 28 °C without cooling and 30 °C always; 28 °C with cooling is the board's warning tone."""
+    warm = W.House().start().set(RH28=False); assert not W.SIRENS & warm.run and "ROOMSCOOL1" in warm.run and "ROOMSUNDER281" not in warm.run
+    assert not W.SIRENS & W.House().start().set(RCC=False).run, "cooling lost in cool rooms"
+    for e in HOT.values(): h = W.House().start().set(**e); assert W.SIRENS <= h.run and not {"ROOMSCOOL1", "ROOMSCOOL2"} & h.run
+    dark = W.House().start(); dark.live -= {"L48A", "L48B", "POST"}; dark.settle(); assert "ROOMUNIT" not in dark.run and "ROOMSCOOL1" in dark.run; dark.set(RH28=False, RCC=False); assert "ROOMSCOOL1" not in dark.run and W.SIRENS <= dark.run      # house without any power, alarm batteries alone
+    cold = dict(OUT10=True); assert not W.SIRENS & W.House().start().set(**cold).set(**HOT["28 with cooling lost"]).run and W.SIRENS <= W.House().start().set(**cold).set(**HOT["30 with cooling"]).run      # nobody is sent into the frost at 28
+
+
+def test_cooking_on_a_warm_day_waits_for_thirty():
+    h = W.running().ask_hob(); assert "HOB" in h.run; h.set(RCC=False, RH28=False); assert not W.SIRENS & h.run and W.SIRENS <= h.copy().set(RH30=False).run
+    h.hold = {"KCL1", "KCL2"}; h.end_hob(); assert not W.SIRENS & h.run; h.hold = set(); assert W.SIRENS <= h.settle(range(len(W.LINES))).run      # pause over, 8 minutes over, coil still warm
+
+
+def test_every_input_has_one_name_once():
+    """R30 once named a solar sensor and a room thermostat; the second silently replaced the first."""
+    names = re.findall(r"^  (\w+): \"", (ROOT / "electronics/power/wiring.yaml").read_text(encoding="utf-8").split("\nsheets:")[0], re.M); assert len(names) > 100 and len(names) == len(set(names)), {n for n in names if names.count(n) > 1}
+
+
+@pytest.mark.parametrize("b", ["1", "2"])
+def test_one_board_alone_calls_and_nobody_hears_stay_inside_too(b):
+    for e in ({f"RH30__{b}": False}, {f"RH28__{b}": False, f"RCC__{b}": False}): assert W.SIRENS <= W.House().start().set(**e).run
+    h = W.House().start().set(FV=False); assert W.STAY <= h.run and not W.SIRENS & h.run and "FRAMEWELL1" not in h.run
+    assert W.STAY <= h.copy().set(RH28=False, RCC=False).run; h.set(**{f"RH30__{b}": False}); assert W.SIRENS <= h.run and not W.STAY & h.run
+
+
+def test_an_hour_to_cool_a_house_after_the_road():
+    h = W.House().start().set(PARK=False).set(**HOT["30 without"]); h.hold = {"KRH1", "KRH2"}; h.set(PARK=True); assert not W.SIRENS & h.run and W.SIRENS <= h.copy().set(NLslp=True).run
+    h.hold = set(); assert W.SIRENS <= h.settle(range(len(W.LINES))).run
+
+
+def test_rooms_heat_rests_on_the_road():
+    h = W.House().start().set(PARK=False, NLday=True).set(**HOT["30 without"]); assert not W.SIRENS & h.run
+
+
+@pytest.mark.parametrize("what", [k for k in HOT if "bed" not in k])
+def test_one_fault_leaves_the_call_to_leave_a_hot_house(what):
+    """Left: a whole kind of thermostat wrong in all its boxes; the frame watch at 28 °C, where 30 °C speaks through it."""
+    silent = {f"{k} {n}" for k, n, f in W.single_faults() if not W.SIRENS & W.House().start().night().fault(**f).set(**HOT[what]).run}
+    assert silent == {"28 with cooling lost": {"cut 8051", "cut 8052", "frozen RH28", "frozen RCC"}, "30 with cooling": {"frozen RH30"}, "30 without": set()}[what] , silent
+
+
+def test_a_live_frame_keeps_nobody_in_at_thirty():
+    h = W.House().start().set(FV=False); assert W.STAY <= h.run; h.set(**HOT["30 without"]); assert W.SIRENS <= h.run and not W.STAY & h.run
+
+
 def test_fire_outside_stops_all_room_air_and_wakes():
     h = W.House().start().night().set(WHEEL=False); assert not h.run & (W.AIR | W.UNITS | {"DOORMAGNET"}); assert W.SIRENS <= h.run
     assert "EXCHANGER" in W.House().start().run
@@ -631,7 +680,7 @@ def test_every_part_of_the_wait_shuts_both_hot_valves():
     for e in (dict(PSC=False), dict(PRS=False), dict(UVOK=False), dict(ZSH=True), dict(FLOOR=False), dict(PSW=False, PSH=False, FSW=False)): assert "XV106" not in W.running().set(**e).run, e
     for c in ("917", "922", "923"): assert not hot & W.running().fault(cut=[c]).run, c
     h = W.running(); h.hold = {"KDT"}; h.set(PSW=False, PSH=False, FSW=False); assert "XV102" in h.run and not hot & h.run      # the end of a draw: hot shuts first
-    for held in (dict(LW90=False), dict(TAPS=False), dict(SM=False), dict(HOBA=False), dict(PARK=False)):      # something holds the house valve shut while the cold side keeps its pressure: found by a second reader
+    for held in (dict(LW90=False), dict(LG75=False), dict(TAPS=False), dict(SM=False), dict(HOBA=False), dict(PARK=False)):      # something holds the house valve shut while the cold side keeps its pressure: found by a second reader
         for f in (dict(cut=["921"]), dict(weld=[("908", "/KZS")])): h = at_rest(W.running().fault(**f)).set(**held).set(PSH=True, PSW=True); assert "XV102" not in h.run and not hot & h.run, (held, f)
     for r in ("KHW", "KDH", "KDT", "KZS"):      # and no stuck helper takes away a scald trip
         assert "XV105" not in W.running().fault(stuck=[r]).set(TRIPA=False).run and "XV106" not in W.running().fault(stuck=[r]).set(TRIPB=False).run, r
@@ -697,6 +746,11 @@ def test_the_drain_relays_leave_the_alarm_batteries_alone():
     for l in W.LINES:
         if l["key"] in ("524", "525", "526", "527", "528", "529"): assert l["from"] == ["V24E"]
     h = W.House(primary=set(W.C["primary"]) - {"L48A", "L48B"}).start().set(COVA=False).set(COVD=True, OUT10=True, LVR=False); assert "ROOMUNIT" in h.run      # both batteries dead, post direct, funnel full, cold: it heats
+
+
+def test_front_tank_rests_the_taps_at_each_mark():
+    """Plumbing, 2026-12-28: grey side 75%, toilet side 90%, by wire."""
+    for mark in ("LG75", "LW90"): h = W.running().set(**{mark: False}); assert not {"XV102", "XV105", "XV106"} & h.run and W.UNITS <= h.run and "XV102" in h.set(**{mark: True}).run, mark
 
 
 def test_no_supply_of_one_half_stops_both_units():
@@ -767,8 +821,8 @@ def test_what_the_night_sum_leaves_out_has_its_contact():
 
 
 def test_relays_that_can_hang_on_half_a_at_night():
-    """The bedtime sum counts 62 W, cold relays KOC1 and KOC2 included; 62.6 since KSPK1 and KSPK2 carry the garden's feed too and KFE holds, 9 Wh a night of the 77 to spare: everything held in, less what only half B can feed."""
-    h = W.modes()["night on battery, both units"].set(OUT10=True); P = W.C["parts"]; only_b = {"L48B", "STOPB1", "STOPB2", "BUSB", "V24B", "INVB"}
+    """The bedtime sum counts 62 W, cold relays KOC1 and KOC2 included; 62.6 since KSPK1 and KSPK2 carry the garden's feed too and KFE holds, 9 Wh a night of the 77 to spare; the room heat boxes take 0.6 W more, 9 Wh again: everything held in, less what only half B can feed."""
+    h = W.modes()["night on battery, both units"].set(OUT10=True, RCC=False); P = W.C["parts"]; only_b = {"L48B", "STOPB1", "STOPB2", "BUSB", "V24B", "INVB"}
     names = [r for r in W.COILS if r in h.on and not {f for i in W.MADE[r] for f in W.LINES[i]["from"]} <= only_b]
     assert 59 < sum(P[k]["w"] for r in names for k in ([k for k, p in P.items() if r in p.get("coils", [])] or W.relays_for(r))) <= 62.62
 

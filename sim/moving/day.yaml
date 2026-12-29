@@ -17,7 +17,7 @@ leave:
   - {id: lids, min: [3, 6, 12], needs: [garden], text: "Garden lids, plugs, pump pulses; sink washed"}
   - {id: water, min: [20, 38, 60], needs: [lids], src: "service study: whole drain about 38 minutes", text: "Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md)"}
   - {id: inside, min: [6, 10, 20], needs: [water, bring], text: "Climate units, hob off; latches, windows; 12 L to cab. **All out but one**"}
-  - {id: power, min: [15, 26, 47], needs: [inside, outside], people: 2, text: "Red switch, roof solar off, one minute, measure; [steps up](19-steps-at-the-doors.md)"}      # 3, 6, 12 before the steps were drawn (DEC-073): two flights of 55 kg folded by two people, landing rails, foot panels, one flight strapped in the aisle, one in the truck: 12, 20, 35 more, ASSUMED
+  - {id: power, min: [15, 26, 47], needs: [inside, outside], people: 2, text: "Red switch, roof solar off, one minute, measure; [steps up](23-taking-the-steps-off.md)"}      # 3, 6, 12 before the steps were drawn (DEC-073): two flights of 55 kg folded by two people, landing rails, foot panels, one flight strapped in the aisle, one in the truck: 12, 20, 35 more, ASSUMED
   - {id: waste, min: [8, 13, 20], needs: [power], src: "sim/service J05", text: "Both waste tanks empty"}
   - {id: ladders, min: [8, 15, 25], needs: [power, waste], people: 2, text: "Window ladders onto the rack, tied"}
   - {id: straps, min: [2, 4, 8], needs: [ladders], text: "House straps off. Somebody stays here now"}

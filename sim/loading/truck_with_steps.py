@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Picture and weights of the truck bed with the front steps in it, for the owners' packing page: plan.yaml with the changes of front_steps.py (DEC-084). Provisional until the shared numbers have counted the truck's rear axle again.
+"""Picture and weights of the truck bed with the front steps in it, for the owners' packing page: plan.yaml with the changes of front_steps.py (DEC-084). Rear axle counted on 2026-12-28, 4,101 of 4,160 lb (reports/gate-4/loading-plan.md); heights stay provisional until measured on a real truck.
   python sim/loading/truck_with_steps.py
 Writes truck-with-steps.svg."""
 import sys
@@ -10,12 +10,10 @@ L = F.L; OUT = L.HERE / "truck-with-steps.svg"
 
 
 def items():
-    """The load as plan.yaml writes it, with what front_steps.py takes out, puts in and moves."""
+    """The load as plan.yaml writes it, with what front_steps.py takes out and puts in."""
     old = {k: v for k, v in L.P["truck_items"].items() if k not in F.GONE}
-    b = F.boxes()["four pads, flat on the blankets"]
-    old[F.PADS] = old[F.PADS] | {"at": [a for a, _ in b], "size": [z - a for a, z in b]}
-    old = {{"closed box D, on box C": "closed box D, on the rest of the strap gear", F.PADS: "four pads, flat on the bag of blankets"}.get(k, k): v for k, v in old.items()}
-    return {k: {"kg": kg, "at": at, "size": size} for k, (at, size, kg) in F.NEW.items()} | old
+    old = {{"closed box D, on box C": "closed box D, on the rest of the strap gear"}.get(k, k): v for k, v in old.items()}
+    return {k: {"kg": kg, "at": at, "size": size} for k, (at, size, kg) in F.NEW.items()} | {k: {"kg": kg, "place": "roof"} for k, kg in F.RACK.items()} | old
 
 
 def total(): return sum(v["kg"] for v in items().values())

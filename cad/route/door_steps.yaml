@@ -5,13 +5,7 @@
 plan: gooseneck-7400
 blocks:              # last read from the plan file of DEC-084; the plan file wins when it is there
   rear steps: [2490, 3834, 860, 1545, 0, 198]
-  top plate at the glass door: [2490, 2737, 860, 1520, 200, 225]
-  "plate holder, sun side": [2750, 2963, 885, 935, 310, 435]
-  "plate holder, sun side, front leg": [2857, 2865, 885, 935, 200, 310]
-  "plate holder, sun side, rear leg": [2937, 2945, 885, 935, 200, 310]
-  "plate holder, door side": [2750, 2963, 1445, 1495, 310, 435]
-  "plate holder, door side, front leg": [2857, 2865, 1445, 1495, 200, 310]
-  "plate holder, door side, rear leg": [2937, 2945, 1445, 1495, 200, 310]
+  top plate at the glass door: [3960, 4207, 860, 1520, 470, 495]
 holder: {bar: [50, 8], leg_z: [486, 708], play: 1, hole: 26}      # legs end 2 under the jaws' floor
 pin: {d: 25, z: 521, past: 10}
 arm: {side: 60, wall: 5, y: [760, 1407], z: 547, pin: [16, 930], plates: [90, 6]}      # y was from 745: thicker base plate and doubler push the sleeve's floor out to 758.4
@@ -31,9 +25,9 @@ chosen:
   band_up: 190             # lower edge of the upper band over the post's foot, so that it lies round the knee's end
   screw: {d: 10, into: 25, head: [16, 10]}
 not_drawn:
-  - ["Board under the wheels, 1.2 x 0.8 m", "its thickness is unnamed; it has to lie flush with the ground drawn, or the house stands higher by it"]
+  - ["Boards under the wheels, two lanes of 1,200 x 200 x 15 with two flat bars", "sim/door-steps/steps.yaml; they have to lie flush with the ground drawn, or the house stands higher by them"]
   - ["Slings", "drawn at the doors as tight loops; on level ground they hang slack, about 85 longer a strand. On the road they stay on the flight, their place there is still to be drawn"]
   - ["Foot panels with wheels on the road", "they ride in the crate of the way out, whose place waits for layout"]
   - ["Rubber in the jaws and between the links, the latch's hinge, spring and flag, the hand pin, clips of the grating, cross pins of the plugs, thread inserts, tabs, plastic sleeve and glue of the knee, dry rings, straps", "still to be drawn"]
   - ["Handrail for the landing plate", "OPEN in reports/gate-2/door-steps.md"]
-  - ["Arms and flight of the front door on the road", "they ride in the truck"]
+  - ["Arms and flight of the front door, holders of the rear door on the road", "they ride in the truck"]

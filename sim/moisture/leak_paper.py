@@ -32,10 +32,19 @@ def bears(fall, limit=.25, middle=True, spread=1):
     return lo
 
 
+def _gap():
+    return LT.UNIT["length"] / 1000 * math.hypot(LT.LIP, LT.UNIT["z"] - LT.PAN_Z) / 1000 + .26 * math.hypot(LT.END, LT.UNIT["z"] - LT.PAN_Z) / 1000 + .26 * .03
+
+
 def blowing(g_min, fans=4):
     """Middle of the stream under the rooms' unit with its gas fans running (first type of fan, as in leak_tray.py), room gas of the whole charge on top."""
-    gap = LT.UNIT["length"] / 1000 * math.hypot(LT.LIP, LT.UNIT["z"] - LT.PAN_Z) / 1000 + .26 * math.hypot(LT.END, LT.UNIT["z"] - LT.PAN_Z) / 1000 + .26 * .03
-    return (MIDDLE * g_min / 60000 / LT.flow(fans, gap) + KG / (LT.ROOM + LT.GARDEN)) / LFL
+    return (MIDDLE * g_min / 60000 / LT.flow(fans, _gap()) + KG / (LT.ROOM + LT.GARDEN)) / LFL
+
+
+def uneven(g_min=KG * 1000, share=1., fans=4):
+    """The same stream, average and middle, when one fan gets this share of the gas instead of its even part."""
+    gas = share * g_min / 60000 / (LT.flow(fans, _gap()) / fans); room = KG / (LT.ROOM + LT.GARDEN)
+    return (gas + room) / LFL, (MIDDLE * gas + room) / LFL
 
 
 def landing():
@@ -69,7 +78,8 @@ if __name__ == "__main__":
     p = lambda v: f"{100 * v:.0f}%"
     print("breathing limit against the burnable one:", {k: p(v) for k, v in RCL.items()})
     for n, f in FALL.items(): print(f"every fan off, {n}: bears {bears(f, middle=False):.0f} g/min on average, {bears(f):.0f} in the middle;", "; ".join(f"{s}: {p(dead(f, g))}, middle {p(MIDDLE * dead(f, g))}" for s, g in SPEED.items()))
-    print("lid under one of four holes, one minute:", p(dead(.257, KG * 1000, 4)))
+    for h in (.257, .287): print(f"garden tank's lid {1000 * h:.0f} under the fan, every fan off, one minute, average / middle:", {f"{n} hole(s)": (p(dead(h, KG * 1000, n)), p(MIDDLE * dead(h, KG * 1000, n))) for n in (1, 4)})
+    for s in (.25, .5, 1.): print(f"fans running, one of four fans gets {s:.0%} of a one-minute leak, average / middle:", [p(v) for v in uneven(share=s)])
     print("fans running, middle, 4 / 3 fans:", {s: (p(blowing(g)), p(blowing(g, 3))) for s, g in SPEED.items()})
     for s, kg in LEFT.items(): print(f"all that is left indoors in one minute, {s}: {1000 * kg:.0f} g;", "; ".join(f"{n} {p(dead(f, 1000 * kg))}, middle {p(MIDDLE * dead(f, 1000 * kg))}" for n, f in FALL.items()))
     print("rear landing", landing()); print("smoke", smoke()); [print("air drawn in at", n, v) for n, v in intakes().items()]

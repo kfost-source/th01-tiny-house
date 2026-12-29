@@ -19,12 +19,12 @@
 | Bedding and towels; what lies on the bed counts in kilograms only | 75 | 14 |
 | Pots, dishes, three small machines | 140 | 23 |
 | Bought food for about 30 days of the garden study's menu, a full fridge | 60 | 45 |
-| Bath, medicine, paper, cleaning, folded rinse tub (its weight is furniture) | 93 | 15 |
+| Bath, medicine, paper, cleaning, folded rinse tub and two folding cans (their weight is furniture) | 99 | 15 |
 | Laptops, papers, books | 55 | 21.5 |
 | Tools, garden tools, mushroom straw, filters | 100 | 26 |
 | Sport and hobby, two outside chairs, bags | 135 | 24 |
 | Packaging and bin, emptied before a move | 50 | 0 |
-| **Sum** | **1,068** | **213.0** |
+| **Sum** | **1,074** | **213.0** |
 
 Not in it, because others count them: mattress, table and stools, water, garden salts and acids (outside box), anchors, spare wheel, ladders. The drying rack is out: the pull-up rack over the shower takes its place.
 
@@ -34,13 +34,13 @@ Not in it, because others count them: mattress, table and stools, water, garden 
 | --- | --- | --- | --- |
 | Stairs | 102 L, 60 kg | 90 L, 26 kg: shoes in use, tools, papers | 90 L, 12.5 kg: all shoes, papers |
 | Linen cabinet | 41 L, 15 kg | 37 L, 6 kg: wash things, medicine, toilet paper | the same |
-| **Entrance cupboard** | **250 L** (ASSUMED, of 440 clear), 50 kg, 40 on the road | 223 L, 38.5 kg: vacuum cleaner, straw, garden things, towels, books, packaging, **laptops and filters**, rinse tub | 235 L, 36 kg: vacuum cleaner, straw, books, **pots,** duvet, pillows, spare sheets |
+| **Entrance cupboard** | **250 L** (ASSUMED, of 440 clear), 50 kg, 40 on the road | 229 L, 38.5 kg: vacuum cleaner, straw, garden things, towels, books, packaging, **laptops and filters**, rinse tub | 235 L, 36 kg: vacuum cleaner, straw, books, **pots,** duvet, pillows, spare sheets |
 | Kitchen row | 131 L, 65 kg | 121 L, 26 kg: plates, cups, knives, storage boxes, half of the food, bin | 113 L, 15 kg: knives, storage boxes, small machines, garden scissors, filters |
 | Pots pull-out | 100 L, 12 kg | 70 L, 12 kg: pots, small machines | empty |
 | Food drawers | 34 L, 17 kg (ASSUMED) | 32 L, 16 kg: tins, jars | 18 L, 3.6 kg: plates |
 | **Clothes cupboard at the bed** | 192 L, **10 kg** | 180 L, **22 kg:** clothes, spare sheets, laundry | **empty** |
 | Hooks in the bath | four | four coats; wet ones drip | empty |
-| Aisle, two crates on the folded steps | 120 L (ASSUMED), 50 kg | nothing | 105 L, 24.5 kg: sport, laptops and screen, padded. The two outside chairs strapped on top |
+| Aisle, two crates on the floor behind the folded steps | 120 L (ASSUMED), 30 kg | nothing | 105 L, 24.5 kg: sport, laptops and screen, padded. The two outside chairs strapped on top |
 | Truck: six soft bags in the cab | 282 L, 42 kg | 80 L, 12 kg: clothes of the other season | 275 L, 41 kg: clothes, coats, towels |
 | Truck: four closed boxes | 144 L, 63 kg | 115 L, 19.5 kg: sport, boots | 112 L, 50.4 kg: see below |
 
@@ -61,7 +61,7 @@ The rule: **heavy and small goes into the truck, light and bulky stays in the ho
 About a fifth of the room stays empty, because cups and tins never pack tight. Whether each thing fits comes out in a trial.
 
 - **What it costs the owners:** before every move food, cups and tools go out to the truck, and back in on arrival, 50 kg of hard things by hand and 41 in bags. Pots, plates and books stay in the house and only change their place.
-- **In frost** tins and jars may freeze and burst in the open bed: swap them with the sport things in the crates, and leave the water can empty.
+- **In frost** tins and jars may freeze and burst in the open bed: swap them with the sport things in the crates, 30 kg at most there, and leave the water can empty.
 
 ## The gap: clothes by weight
 

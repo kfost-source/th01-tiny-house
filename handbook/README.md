@@ -23,7 +23,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 
 | | Pages |
 | --- | --- |
-| **Living in it** | [Every day](routines/3-every-day.md), [weekly, monthly, yearly](routines/4-weekly.md), [living with the steps](routines/21-living-with-the-steps.md), [testing an alarm](routines/20-testing-an-alarm.md), [plant food and probes](routines/14-plant-food.md), [the can for rejected plant food](routines/17-rejected-food-can.md), [glass and shades](guides/3-glass-and-shades.md), [winter](routines/5-winter.md), [without a hookup](guides/5-without-a-hookup.md) |
+| **Living in it** | [Every day](routines/3-every-day.md), [weekly, monthly, yearly](routines/4-weekly.md), [living with the steps](routines/21-living-with-the-steps.md), [testing an alarm](routines/20-testing-an-alarm.md), [plant food and probes](routines/14-plant-food.md), [the can for rejected plant food](routines/17-rejected-food-can.md), [the water of an eye rinse](routines/22-water-of-an-eye-rinse.md), [glass and shades](guides/3-glass-and-shades.md), [winter](routines/5-winter.md), [without a hookup](guides/5-without-a-hookup.md) |
 | **Choosing a place** | [Where to park](guides/2-where-to-park.md) |
 | **Moving out, in this order** | [Moving day on a clock](routines/10-moving-day-sheet.md), [before driving off](routines/2-before-driving-off.md), [the garden on the road](routines/9-garden-on-the-road.md), [packing the truck](routines/8-packing-the-truck.md), [hitching](routines/7-hitching.md) |
 | **Coming to a new place, in this order** | [Unhitching](routines/6-unhitching.md), [arriving](routines/1-arriving.md), [ground anchors](routines/16-anchors.md), [hanging the steps at both doors](routines/19-steps-at-the-doors.md), [window ladders](routines/13-window-ladders.md), [shore power](routines/12-shore-power.md), [starting the battery](routines/18-starting-the-battery.md), [tap water after a move](routines/15-water-after-a-move.md) |
@@ -51,7 +51,7 @@ Short pages for a tired person. Print the cards, hang them by the front door and
 | Trailer brake lever | In the truck's cab: brakes only the house |
 | Anti-lock lamp | In the cab. Comes on when the house brakes have a fault |
 | READY lamp | In the cab. Dark: stay parked. It must stay dark in gusts over 22 mph (10 m/s) measured or forecast, with a strap or step still on, a dead fire-alarm board, a battery cell at 108 °F (42 °C) or any alarm. Lit proves nothing yet: the program still has to learn all this. The lamp in a START button is another one and only means "now press BOX" |
-| Both doors' steps | Insulated steps that hang on the house at the front door and at the rear glass door, each with a landing rail. Drawn on paper, load test still ahead: [steps](routines/19-steps-at-the-doors.md) |
+| Both doors' steps | Insulated steps that hang on the house at the front door and at the rear glass door, each with a landing rail. Drawn on paper, load test still ahead: [steps](routines/19-steps-at-the-doors.md), [taking them off](routines/23-taking-the-steps-off.md) |
 | Fire-alarm board | The part that listens for a fire under or beside the house (planned) |
 | Fire floor, two guards | The fire barrier between battery and rooms. One guard is the steel plate under the battery, between the wheels, with one painted spot for a jack. The other, behind the rear wheels, shields the gas pipes: no jack there |
 | Chocks | Wedges in front of and behind the wheels |
