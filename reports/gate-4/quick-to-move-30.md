@@ -71,7 +71,7 @@ Today: 19 alarms, each pressed and then listened to for 10 minutes, after every 
 ## Nights without anchors
 
 - **Today: none.** SAF-17 asks for six anchors every night.
-- **What the sums could support:** a strongest gust forecast until morning of **3 m/s (7 mph)**, or **6 m/s (13 mph) on firm ground that stays dry until morning.** They come from what the house holds, a real 10 wet and 13.5 dry, less 7 for a wrong forecast ([anchors-or-not.md](anchors-or-not.md)). This lighter house holds about 0.1 to 0.2 m/s less, so shell has to run it first.
+- **What the sums could support:** a strongest gust forecast until morning of **3 m/s (7 mph)**, or **6 m/s (13 mph) on firm ground that stays dry until morning.** They come from what the house holds, a real 10 wet and 13 dry, less 7 for a wrong forecast ([anchors-or-not.md](anchors-or-not.md)). Shell has run the lighter house (gate3/shell-open-points 4d959df2, section 4g, CALCULATED): 10 wet stands, dry falls from 13.5 to 13, because the empty house at -20 °C holds 13.1; 15 with six straps, one gone, stands. The forecast limits of 3 and 6 stay.
 - **Nights a year that qualify, airport wind (twin study, unreviewed):**
 
 | | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
@@ -89,7 +89,7 @@ Only living differently: no night in the house at the stop, tanks and night gear
 
 1. **The owner chose this design on 2026-12-29** ("Yes, design for about 1½ hours", picked from three). Who works out what: [quick-to-move-briefs.md](quick-to-move-briefs.md).
 2. First the two entries, because they save most and have the most open rules: electrical on the metal step, fire engineer on the second way out, then interior and CAD.
-3. Garden on 25 L all year, water on the nightly valves, electrical on filling, shell on the lighter house, controls on straps and the 30 minutes of wind.
+3. Garden on 25 L all year, water on the nightly valves, electrical on filling, controls on straps and the 30 minutes of wind.
 4. A timed trial with a mock-up of doorway, ladders and straps: it replaces our guesses for the longest steps.
 
 ## Separate reader
