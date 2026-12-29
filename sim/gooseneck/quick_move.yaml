@@ -1,0 +1,61 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# Trailer's part of the design that leaves in about 1 1/2 hours (DEC-094). mm, kN, kg. Frame axes as chassis/frame-v1.yaml: x behind the pin, y from the middle line, z over the road; house x = x - 2437, y = y + 1073, z = z - 845.
+# Chosen: DEC-095. DESIGN STAGE. Sizes ASSUMED unless a line says otherwise; sums in quick_move.py.
+steps:                               # loads from interior, reports/gate-2/quick-steps.md, branch gate2/plan-5-places 4518b1de: two people of 2 kN on the lowest edge
+  asked: 1.5                         # to yield
+  front:                             # form D: treads fold away under the floor on links, held by a plate on each side that stands out from the rail's web. First sums; loads at the link pins come with interior's drawing
+    people: 4.0
+    worse_side: 0.72                  # .5 + 165 / 750 by statics, the cross tube counted as no help
+    rail_kNm: 0.52                   # 890 N on the handrail, all on one side
+    edge_y: 1997                     # house y 3,070
+    web_y: 728.4
+    x: [3557, 4307]                  # house 1,120 and 1,870
+    plate: {t: 10, out: 1210, high: [270, 305], material: 6061-T6, beside_weld: 105}     # upright, from the web between the flanges to house y 2,283, z 395 to 700
+    foot: {wide: 160, high: 270, t: 20, bolt_from_rib: 40, works: 80, rows: 234}         # M12 class 8.8, two above and two below
+    web: {t: 7.4, yield: 240, doubler: 10, wide: 240, lever: 29.5}                       # doubler 300 x 280 inside at x 4,307; at x 3,557 the 12.7 web plate is there already
+    flange: {t: 11.9, b: 102, apart: 293, from: [252, 333]}      # rail's flanges bent sideways by the twist; from: distance to the next cross-members, the closer pair
+    small_kg: 1.1                    # bolts, ribs, tape between metals, each
+    cross_tube_kg: 1.0
+  rear:
+    couple_kNm: 2.01                 # 18.3 kN x 110, worse side
+    down: 3.2
+    twist_kNm: 2.5                   # both sides together
+    y: [-183, 357]
+    lever_to_arm: 300                # bar's middle to the four bolts' middle, for the load downward
+    hook: {plates: 2, t: 8, front: 48, top: 60, toe: 35, toe_high: 30, bar_radius: 15, pivot: [7402, 665], pad_z: 555, contact_z: 615}     # a C of two plates that slides over the bar from the front: over its top, down its front face, a toe under its lower front edge. The step's root leans on the bar's own rear face
+tread_push: {y: 87, wide: 480}       # part of the fixed tread behind the bar, where a pushing block meets it first
+chains:                              # SAF-32: coupler open or broken, truck braking
+  masses: [5670, 3700]               # house at the limit, truck; the truck is pulled along (sim/road-and-parking/checks.yaml)
+  truck_g: 0.8
+  spare: 55                          # mm of chain over the bare need: play of hooks, half a link, and 90 of lift off the ball with the chains on
+  turn: 90
+  tilt: 6
+  nose_drops: [100, 238]             # ASSUMED with the coupler open; with the coupler gone the neck beams come down on the bed's sides
+  loaded_truck: 4700                 # pushes harder than the unladen one
+  eyes:                              # [x, y] on the house, z over the ball's middle; anchors on the truck
+    "at the pin beam (chosen)": {eye: [0, 180, 600], anchor: [0, 130, -60]}
+    "at the coupler's collar": {eye: [0, 110, 250], anchor: [0, 130, -60]}
+    "at the pin beam, anchors in the truck's rear pucks": {eye: [0, 180, 600], anchor: [280, 280, -60]}      # pucks' place ASSUMED, measure it on the truck
+    "at the neck beams, within reach of a hand": {eye: [0, 733, 600], anchor: [0, 130, -60]}
+  cable: {eye: [0, 110, 250], anchor: [0, 60, -60], long: 415}       # breakaway: switch on a stiff bracket that hangs from the pin beam beside the coupler, own eye on the truck, apart from the chains'
+  breaks: 110                        # one chain, 3/8 in grade 70 or better, ASSUMED until bought; SAF-32 asks 55.6 at least
+  soft: 80                           # kN at which a soft link in each chain begins to give
+  room: {cab: 827, tailgate: 1276}   # sim/road-and-parking
+reach:
+  house_half: 1210                   # half width of the raised part: whoever stands outside it is out from under the house
+  shoulder: 1250
+  hand: 950                          # over the bed's side, whose outer face is at 1,015
+  grip: 150
+  over_side: 1520                    # hand's height above the road; bed side 1474 loaded
+  anchor: [130, 960]                 # y, z
+  underside: 1712                    # neck beams
+legs:
+  hitch_kg: 1162                     # shared numbers with the hangers, before the last correction by 2 kg
+  clear_ball: 90                     # lift to clear the ball, mm
+  lift_test: {mm: 25, rate: 0.16}    # truck's rear springs, kN/mm for both, ASSUMED
+  efficiency: 0.2                    # screw and gears, ASSUMED
+  driver_W: 250                      # what a strong cordless driver gives over a minute, ASSUMED
+  screw: {lead: 6, gear: 3}          # ASSUMED; the maker's chart replaces it
+hubs:
+  heat_kJ_K: 12                      # drum, hub and rim of one wheel, 25 kg of steel, ASSUMED
+  loses_W_K: [3, 6]                  # standing in still air and in light wind, ASSUMED

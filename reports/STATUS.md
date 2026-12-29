@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Quick to move, the trailer's part (2026-12-29)
+
+- **Chains hang from the frame's pin beam,** with reach rods of 1.15 m and a soft link in each; hung on the coupler they would leave with it. Chain, eyes and links for 110 kN are still to be found or designed.
+- **New steps fit the frame on paper:** front treads under the floor on two side plates, 17.3 kg for 23.1; rear step on hooks over the guard bar. Brackets behind the bar would fail the crash rule's push.
+- **Open:** the neck prop stays under SAF-16; rear jacks may need 49 kN instead of 28; the fixed tread should end at the guard bar; one chain alone lets the house reach the cab if the coupler breaks off; the crush tube's press test carries every guard figure. A separate reader looked twice; the last sizes of hook and cable came after that.
+- **Storm strap on the door side: frame x 3,305,** clear of the front step.
+- **Weight: about 3 kg more,** CALCULATED and ASSUMED, before coupler, rear jacks and eyes.
+- **Files:** [page](gate-4/quick-move-trailer.md), `sim/gooseneck/quick_move.*`, DEC-095. **Next:** interior's loads, then frame file and CAD; the crush tube's crash run. Still to be copied to Kurt's main folder.
+
 ## Making the house quick to move, a proposal (2026-12-29)
 
 - **Owner's wish:** solar on the roof only, no set-up and reverse set-up. **"At once" is out of reach while people sleep aboard.** Two people, likely, ASSUMED minutes: leaving 5:36 today, 3:32 proposed (3:02 once the house's own scale is proven); arriving for a night 4:45 and 3:24, alarm tests of 3:48 on top.
