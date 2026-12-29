@@ -1,7 +1,6 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # Parts that touch nothing in the drawing of the whole house, each with its reason. Read by afloat.py. parts: start of the number; an island counts as known when every part of it is named in one entry. An entry that fits nothing any more fails the check.
 known:
-  - {parts: [PWR-BAT-1], why: "battery pack: 3 mm of air stay between its cradles and the frame until the rear cross tube moves to x 1,404 (trailer's next commit)"}
   - {parts: [CLI-HPM-4003], why: "air flap of a bought climate unit, its pins are inside the maker's body"}
   - {parts: [CLI-HPM-4032, CLI-HPM-4052, CLI-HPM-4103], why: "fan wheel of a bought fan: turns on the maker's motor, whose hub is left out of the outline"}
   - {parts: [INT-BED-4032], why: "lamp glass 2 mm under the hood of a bought lamp, held inside it"}

@@ -11,8 +11,8 @@ from build123d import Pos  # noqa: E402
 from models import floor_battery as F, trailer  # noqa: E402
 STEP, DOWN = 6, 420                        # mm, looks every 6 mm on the way down until the battery is under the guard's and the axles' height
 NEAR = 60                                  # mm, what is further away is not measured
-CLAMP = 25                                 # clamps stand this far over the axle tube , taken all round it, ASSUMED
-OUTLET = 35                                # longest thing fitted to the gas outlet on the bench, DEC-055
+CLAMP = 5                                  # tolerance of the axle tube all round it, frame-v1.yaml; no clamps since the hangers are welded
+OUTLET = 15                                # longest thing fitted to the gas outlet on the bench with the axles 20 forward; 35 only with the axles where they are or behind (reports/gate-3/fire-floor-at-the-knees.md)
 MOVES = (-20, 0, 15)                       # mm the axles may still move by DEC-055, + is to the rear
 NUT, HEAD, WASHER, THREADS = 10.8, 7.5, 2.5, 5      # M12: ISO 4032, 4017, 7089; free threads ASSUMED
 
@@ -66,7 +66,7 @@ def drop(move=0, fitted=0, grow=0):
 
 def main():
     rows = []
-    for name, k in [("nothing on the gas outlet", {}), (f"{OUTLET} mm fitted to the gas outlet", dict(fitted=OUTLET)), (f"{OUTLET} mm fitted, axle clamps in the way", dict(fitted=OUTLET, grow=CLAMP))]:
+    for name, k in [("nothing on the gas outlet", {}), (f"{OUTLET} mm fitted to the gas outlet", dict(fitted=OUTLET)), (f"{OUTLET} mm fitted, axle tube 5 out of place", dict(fitted=OUTLET, grow=CLAMP))]:
         for move in MOVES:
             d = drop(move, **k); a = sorted(d.items(), key=lambda x: x[1])[:4]; rows.append((name, move, a)); print(f"1 {name}, axles moved {move:+d}: " + ("PASSES" if a[0][1] > .01 else "TOUCHES") + "; " + ", ".join(f"{n} {v:.1f}" for n, v in a), flush=True)
     y, h = F.B["fire_floor"]["y"], F.S["axle_hangers"]["inner_faces_y"]; print(f"2 fire floor's main board {y[1] - y[0]} wide between hangers {h[1] - h[0]} apart: {y[0] - h[0]} and {h[1] - y[1]} free")
