@@ -66,7 +66,7 @@ def heater_bay(g):
 
 def holders(g):
     """What holds the water treatment in the rear corner: cradle of the pressure tank with bands and straps, sheet of pump, lamp and house valve, angle of the filter. Boxes: water_bay_holder in plumbing.yaml."""
-    W, H = P["water_bay_holder"], D["holder"]; Q = {k: cube(v) for k, v in W["pieces"].items()}; pc = W["pieces"]; e = .05; G = W["groups"]; tank, low, filt = G.values(); tank, low = ({**v, "a": H["sun_bolts"]} for v in (tank, low)); m6 = H["bolt"]; deep = m6["into_wall"]
+    W, H = P["water_bay_holder"], D["holder"]; Q = {k: cube(v) for k, v in W["pieces"].items()}; pc = W["pieces"]; e = .05; G = W["groups"]; tank, low, filt = G.values(); m6 = H["bolt"]; deep = m6["into_wall"]
     def holes(q, y0, y1): return [rod(m6["d"] / 2 + .25, y1 - y0 + 2, (a, y0 - 1, z), "y") for a in q["a"] for z in q["z"]]
     s = sum((Q[k] for k in pc if "pressure tank" in k or "upright" in k), start=Q["sheet of the pressure tank"]); b = P["places"]["water_bay"]["AC-101"]["body"]; cx, cy, r = (b[0] + b[1]) / 2, (b[2] + b[3]) / 2, (b[1] - b[0]) / 2; face = pc["sheet of the pressure tank"][3]; ends = H["lugs"]
     for x, side in zip(ends, (1, -1)):
@@ -78,14 +78,14 @@ def holders(g):
     near = fat(e); y1 = pc["upright of rib 1"][3]
     for i, q in enumerate(ribs): g.add(f"FRS-{4344 + i}", f"Rubber saddle on foot {i + 1}, up to the tank's round bottom", biggest(cube([*q, 26, foot[3], foot[5] + e, z0 + 20]) - near), A0, "FIN-QO-SEAL", "rubber"); g.add(f"FRS-{4346 + i}", f"Rubber strip between upright {i + 1} and the tank", biggest(cube([*q, y1 + e, y1 + 2, z0 + R, top - 1]) - near), A0, "FIN-QO-SEAL", "rubber")
     # band round the tank, from lug to lug, over both straps, with rubber between them at the front
-    t = W["band"]["thick"]; w = W["band"]["wide"]; rub = H["rubber"]; ang = range(-35, 36, 5); soft_ = range(-20, 21, 5); wrap = lambda d: hull([(cx + (r + d) * math.cos(u), cy + (r + d) * math.sin(u)) for u in (math.radians(k) for k in range(0, 360, 3))] + [(cx + (r + rub + d) * math.sin(math.radians(k)), cy + (r + rub + d) * math.cos(math.radians(k))) for k in ang] + [(ends[0] - (d - e), face + e), (ends[1] + (d - e), face + e)])
+    t = W["band"]["thick"]; w = W["band"]["wide"]; rub = H["rubber"]; ang = range(-35, 36, 5); soft_ = range(-15, 16, 5); wrap = lambda d: hull([(cx + (r + d) * math.cos(u), cy + (r + d) * math.sin(u)) for u in (math.radians(k) for k in range(0, 360, 3))] + [(cx + (r + rub + d) * math.sin(math.radians(k)), cy + (r + rub + d) * math.cos(math.radians(k))) for k in ang] + [(ends[0] - (d - e), face + e), (ends[1] + (d - e), face + e)])
     outer, inner = wrap(e + t), wrap(e); ring = extrude(make_face(Polyline(*[(*p, 0) for p in outer], close=True)), w) - Location((0, 0, -1)) * extrude(make_face(Polyline(*[(*p, 0) for p in inner], close=True)), w + 2) - cube([cx - 200, cx + 200, face - 5, face + .5, -5, w + 5])
     ring = ring - cube([ends[0] + 1, ends[1] - 1, face - 5, face + 6, -5, w + 5]); zs = [z - w / 2 for z in W["band"]["at_z"]]; g.add("FRS-3658", "Band that holds the pressure tank back into its two ribs, clasp still to be drawn", one(ring), [(0, 0, z) for z in zs], "FIN-QO-STEEL", "stainless")
     arc = [(cx + (r + rub) * math.sin(math.radians(k)), cy + (r + rub) * math.cos(math.radians(k)), 0) for k in soft_] + [(cx + (r + e) * math.sin(math.radians(k)), cy + (r + e) * math.cos(math.radians(k)), 0) for k in reversed(soft_)]; g.add("FRS-4335", "Rubber under that band at the tank's front", one(extrude(make_face(Polyline(*arc, close=True)), w) - Location((cx, cy, -5)) * rod(r + e, w + 10)), [(0, 0, z) for z in zs], "FIN-QO-SEAL", "rubber")
     q = W["over_the_top"]; t = q["thick"]; shell = fat(e + t) - near
     for i, x in enumerate(q["x"]):
         a = [x - q["wide"] / 2, x + q["wide"] / 2]; s = shell & (cube([*a, foot[3] + e, cy + 2 * r, z0 - 9, z1 + 9]) + cube([*a, -9, foot[3] + 1, top + e, z1 + 9])); s = s - cube([*a, foot[3] - 90, foot[3] + e, z0 - 9, z0 + 9])
-        s = s + cube([*a, foot[3] + e, foot[3] + e + t, foot[4] + 4, z0 - e]) + (cube([*a, .3, 30, top + e, top + e + t]) - fat(e)); g.add(f"FRS-{4336 if i == 0 else 4348}", f"Strap {i + 1} over the pressure tank from a rib's foot to the sheet's upper edge, against the upward jump", biggest(s), A0, "FIN-QO-STEEL", "stainless")
+        s = s + cube([*a, foot[3] + e, foot[3] + e + t, foot[4] + 17, z0 - e]) + (cube([*a, .3, 30, top + e, top + e + t]) - fat(e)); g.add(f"FRS-{4336 if i == 0 else 4348}", f"Strap {i + 1} over the pressure tank from a rib's foot to the sheet's upper edge, against the upward jump", biggest(s), A0, "FIN-QO-STEEL", "stainless")
     # pump, lamp, house valve, small vessel, cold switches
     s = Q["sheet of lamp, valve and pump"] + Q["pump's arm"] + Q["pump's back plate"] + Q["tongue's root"] + Q["tongue over the two cold switches"]; back = pc["sheet of lamp, valve and pump"][3]
     for h in holes(low, .1, back): s = s - h
