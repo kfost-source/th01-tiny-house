@@ -25,6 +25,6 @@ Made by `python interfaces/coverage.py --write` from [safety-coverage.yaml](safe
 
 ## Hazards that had no full rule
 
-HZ-24 (stack of ground panels), HZ-30 (rear end not seen), HZ-56 (no water at the taps) and HZ-58 (sewage or sewer gas) were covered only in part. The rules now name them in full: SAF-08, SAF-07, SYS-006 and the new SAF-46. That closes the gap in the rules, not in the design or the tests.
+HZ-30 (rear end not seen), HZ-56 (no water at the taps) and HZ-58 (sewage or sewer gas) were covered only in part. The rules now name them in full: SAF-08, SAF-07, SYS-006 and the new SAF-46. That closes the gap in the rules, not in the design or the tests.
 
 **Checked** by one separate reviewer, 18 findings, acted on; corrections not reviewed again.

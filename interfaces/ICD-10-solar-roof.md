@@ -2,7 +2,7 @@
 
 **Brought up to main c2ab1f71 on 2026-12-28.** Sources: DEC-040 (six panels), DEC-044, DEC-048, `reports/gate-2/roof-panel-mounts.md`, `reports/gate-3/wiring-plans.md`, older hand sums in `sim/interfaces/more_sheets.py`.
 
-**Six panels of 430 W, 2.58 kW** (N-11 is settled). The eight ground panels ride along as cargo; nobody connects them on any ground (DEC-039).
+**Six panels of 430 W, 2.58 kW** (N-11 is settled). There are no other panels: the eight loose ones left the design (DEC-093).
 
 ## 1. Mechanical
 

@@ -143,8 +143,8 @@ def test_why_page_has_today_s_total():
     assert f"${round(mid / 1000)},000**" in t and "protects people" in t
 
 def test_ground_panels_are_never_wired():
-    """DEC-039: they may ride along as cargo, no step connects them."""
-    assert "E7" not in plan.STEPS and "groundpanels" not in plan.PARTS and "nothing in this plan connects them" in " ".join(plan.STEPS["R7"]["do"])
+    """DEC-093: solar panels on the roof only, no step carries or connects others."""
+    assert "E7" not in plan.STEPS and "groundpanels" not in plan.PARTS and not any("ground panel" in x.lower() for s in plan.STEPS.values() for x in s["do"])
 
 def test_order_sheets_say_do_not_send():
     d = ROOT / "manufacturing/order-sheets"; F = sorted(d.glob("[01][0-9]-*.md")); assert len(F) == 10

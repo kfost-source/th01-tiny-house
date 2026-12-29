@@ -2,7 +2,7 @@
 
 2026-12-28, main c2ab1f71 (decisions up to DEC-078). Only what is in main counts; work on other branches is left out. It covers N-01 to N-55 of [disagreements-2.md](disagreements-2.md) and the older M-points of [status.md](status.md).
 
-**Result: of 55 N-points, 26 are closed on paper, 14 are decided and wait for a drawing, a part or a trial, 15 are open. Of the 61 older points 12 are open.** Who answers what: [owed.md](owed.md). "Closed" means that the texts agree. Everything is on paper: nothing is built, and no alarm has been tried on hardware.
+**Result: of 55 N-points, 26 are closed on paper, 14 are decided and wait for a drawing, a part or a trial, 15 are open. Of the 61 older points 11 are open.** Who answers what: [owed.md](owed.md). "Closed" means that the texts agree. Everything is on paper: nothing is built, and no alarm has been tried on hardware.
 
 **Most dangerous first among the open ones:** N-09 (battery's gas path, nobody sleeps aboard), N-07 (frame and hangers), N-12 (roof panels), N-48 (battery on a cold night), N-32 and N-46 (heat), N-55 (water on the road), N-40 (fire on the road).
 
@@ -85,12 +85,11 @@ CALCULATED from `data/weather/` by `sim/interfaces/cooking_days.py`. Days of wil
 
 ## The older list
 
-61 points: 12 open, 30 answered, 15 decided, 4 closed (no diesel heater, no mushroom box).
+61 points: 11 open, 30 answered, 15 decided, 4 closed (no diesel heater, no mushroom box).
 
 | No. | Point | What is missing | Next step by |
 | --- | --- | --- | --- |
 | M-13 | Load list | 30 of 59 loads still have a gap; 8 without watts ([loads.yaml](loads.yaml)) | Electrical |
-| M-43 | Loose panels in a storm | The place under the raised nose misses SAF-08 and SAF-17 (DEC-048) | Layout, shell |
 | M-48 | Green lamp for hot water | SAF-12: 60 minutes at 60 °C. The program counts fivefold germ cuts, about 10 minutes at 60 | Controls, plumbing |
 | M-49 | How often to test and flush | SAF-12 asks a flush by itself after 3 days; hand taps cannot | Plumbing, controls |
 | M-51 | Snow on the roof | How deep 1.9 kPa is, and what people do before that | Shell, guides |

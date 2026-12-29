@@ -24,19 +24,19 @@ Each amount is the average over the draws near the middle total, so the columns 
 
 | | Two owners do all work that needs no licence | Everybody is paid |
 | --- | --- | --- |
-| parts and materials | $182,400 | $182,700 |
+| parts and materials | $178,500 | $178,900 |
 | chassis | $31,500 | $31,500 |
 | tools and jigs | $14,400 | $14,400 |
 | tests, inspections and engineers' reviews | $39,200 | $39,500 |
 | licensed trades | $72,800 | $73,200 |
 | hall rent | $52,400 | $52,200 |
-| shipping and tax | $26,100 | $26,000 |
-| reserve for forgotten things | $38,900 | $39,300 |
-| building work without a licence | $0 | $172,200 |
-| **total, middle and range** | $457,500 ($342,100 to $604,000) | $630,700 ($455,800 to $861,400) |
-| two owners with a hall of their own | $405,100 ($301,800 to $537,300) |  |
+| shipping and tax | $25,700 | $25,600 |
+| reserve for forgotten things | $38,300 | $38,700 |
+| building work without a licence | $0 | $172,100 |
+| **total, middle and range** | $452,600 ($338,100 to $598,100) | $625,800 ($451,800 to $855,600) |
+| two owners with a hall of their own | $400,300 ($297,800 to $531,200) |  |
 
-Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $45,200; Paid: electrician $37,200; Hall rent $32,200; Paid: trailer engineer $30,500; Shipping and tax $24,100.
+Largest guesses, by how far each alone moves the bills between its low and high end (8 of 10 draws): Things forgotten so far $44,600; Paid: electrician $37,200; Hall rent $32,200; Paid: trailer engineer $30,500; Shipping and tax $23,700.
 
 ## Cost, US dollars
 
@@ -44,11 +44,11 @@ Middle value, and the range that holds 8 of 10 draws.
 
 | | |
 | --- | --- |
-| parts | $237,000 ($192,700 to $288,100) |
-| shipping, tax, forgotten things | $64,700 ($37,700 to $102,900) |
+| parts | $233,200 ($189,300 to $283,800) |
+| shipping, tax, forgotten things | $63,700 ($37,000 to $101,300) |
 | paid professionals | $102,800 ($67,300 to $151,400) |
 | workshop rent | $51,800 ($37,800 to $70,000) |
-| **All bills** | $457,500 ($342,100 to $604,000) |
+| **All bills** | $452,600 ($338,100 to $598,100) |
 | builders' own hours, if they were paid | $171,600 ($104,400 to $269,800) |
 
 | One module alone, parts with shipping and forgotten things | |
@@ -67,7 +67,7 @@ Likely (low to high), before shipping and tax.
 | Lamps already priced | garden | $1,600 ($1,500 to $2,300) | SOURCED | bom/parts.csv |
 | Controllers, server, dish, already priced | controls | $1,400 ($1,200 to $1,800) | SOURCED | bom/parts.csv |
 | Two floor batteries, 23.6 kWh | house | $11,600 ($6,400 to $22,000) | ASSUMED | working design is two MG RS230, no public price; this is the price of others. Prices read by the battery studies for others: eight Expion360 $6,400 to 22,000; four Epoch 48 V 150 Ah $11,596 at $2,899 each. reports/gate-3/floor-pack.md |
-| 14 solar panels | house | $6,200 ($4,500 to $9,500) | ASSUMED | 9,366 Australian dollars in bom/parts.csv at 0.66, the exchange rate from memory; no US seller found |
+| 6 solar panels | house | $2,700 ($1,900 to $4,100) | ASSUMED | 6 of the 14 of before (DEC-093); 9,366 Australian dollars for 14 in bom/parts.csv at 0.66, the exchange rate from memory; no US seller found |
 | Parts in the list without a price | house | $5,800 ($3,500 to $9,000) | ASSUMED | fuses, contactors, frost valves, spring valves, water lamps, refrigerator, hob; the old rope ladders, not the glass-fibre ones |
 | Frame metal, plates and bolts | house | $18,000 ($11,000 to $33,000) | ASSUMED | about 1,040 kg without axles, before the neck joint is redesigned. One 25 ft length of 10 in channel costs $2,333 for 136 lb in a web shop, $17 a pound, https://www.onlinemetals.com/en/buy/aluminum/10-x-2-6-x-0-24-aluminum-channel-6061-t6-extruded-american-standard/pid/14708; trade price ASSUMED at about half |
 | Axles, brakes, wheels, lamps | house | $6,000 ($3,200 to $10,000) | ASSUMED | a stock pair of 7,000 lb axles with brakes, wheels and lamps is $3,187, https://farmwheel.com/p-2284-14000-lb-brake-torsion-axle-trailer-kit-both-axles-with-brakes.aspx; ours need a thicker tube and a side bracket |
@@ -85,7 +85,7 @@ Likely (low to high), before shipping and tax.
 | Climate units over fixed furniture: brackets, gas fans, contacts, sensors | house | $800 ($300 to $2,000) | ASSUMED | judgment, kept from the closed boxes that were turned down on 2026-12-25; everything is still to be drawn. Two trays with seven quiet fans of 140 mm take the place of the covers |
 | Air ducts, fans, dampers, line sets | house | $2,000 ($1,000 to $4,000) | ASSUMED | judgment |
 | Kitchen, bath, furniture, linings, bed | house | $15,000 ($8,000 to $30,000) | ASSUMED | judgment; light boards cost more than plywood |
-| Extinguishers, more alarms, anchors, straps, panel store | house | $2,500 ($1,200 to $5,000) | ASSUMED | judgment; anchors are still to be designed. Holds one set of six anchors; every further place where the house stays needs its own, about $300, ASSUMED |
+| Extinguishers, more alarms, anchors, straps | house | $2,500 ($1,200 to $5,000) | ASSUMED | judgment; anchors are still to be designed. Holds one set of six anchors; every further place where the house stays needs its own, about $300, ASSUMED |
 | Racks, trays, pumps, garden front, mushroom boxes | garden | $6,500 ($3,500 to $13,000) | ASSUMED | judgment |
 | Nutrient Dosing Machine | dosing | $18,400 ($13,000 to $26,000) | SOURCED | its own project estimates about $18,450 for one prototype, work included, https://github.com/kfost-source/nutrient-dosing-machine |
 | Dosing bay, tray, mounts, level unit, first chemicals | dosing | $1,100 ($500 to $2,500) | ASSUMED | judgment |

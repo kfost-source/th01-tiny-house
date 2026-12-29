@@ -2,6 +2,17 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Solar on the roof only, shared numbers revision 33 (2026-12-29)
+
+- **The owner decided: solar panels on the roof only, and a house that moves without a set-up routine ([DEC-093](../decisions/DEC-093.md)).** The eight ground panels, their straps, anchors, two controllers and leads leave the design. New rule SYS-019: no part may need a set-up or pack-away step for a move, unless that step protects people.
+- **Weight: 5,624 kg in the middle, 46 under 5,670; the likely weights add up to 5,541, 129 under.** 9 of 10 draws lie between 5,367 and 5,886; 61% under the limit, 34% through the departure check. The margins of 10 and 7% stay unmet. CALCULATED from mostly ASSUMED weights ([line by line](gate-1/gooseneck-weight.md)).
+- **Hitch 1,144 kg at the likely weight, 74 over the least of 1,070;** 100 mm further to the rear for everything and it only just reaches that. Truck 1,967 kg, 74 to spare at a sticker of 4,500 lb.
+- **Failure table 147 rows, 80 can alone hurt somebody or stop something needed;** the ground panels' leads (FM-P16) are out, hazards HZ-24, 50 and 71 fall away. **Cost about $453,000, 5,000 less** (ASSUMED prices).
+- **Joined too:** wiring on a 30 A post (DEC-091), third straps in the aisle (DEC-092), fixing of the glass door's stay (DEC-083), the comparison of ways to food without a hookup.
+- **Next:** power system files, house model, owners' pages and set-up times without the ground panels; the review of the moving day; control program's round 8; axle hangers.
+- **Next free numbers:** DEC-094 (085 and 087 are free again; 081 controls is given out), HZ-77, SAF-52, SYS-020, P-79, FM-P36, FM-C40, FM-W54, FM-K28, PT-77.
+- Still to be copied to Kurt's computer.
+
 ## Shared numbers revision 32 (2026-12-29)
 
 - **In:** stand on wheels for the steps, crates' stops, glass door's stay (DEC-092), heat alarm at 28 °C (DEC-090), dosing machine's holder (DEC-089), shell's last plates (DEC-083), food on the renewed household list, climate's ducts, garden, owners' pages. **All of it is on paper, nobody sleeps aboard or tows yet.**
@@ -11,9 +22,7 @@
 - **Acid:** a leak tape with its own circuit, second hoses, a drip cup and a boot come before any acid is aboard (SAF-15); the trial with water is new, PT-76. 76 real tests, 30 without a price.
 - **Fixing points:** 86 things, 248 points, 77 kg in one list (`interfaces/fixing-points.yaml`); 9 without a place, 12 ask too much. **Newly open: the water treatment vessels' plates,** whose old place is the dosing machine's now.
 - **Unmet and open:** driving with steps or crates in the aisle stays forbidden until the straps are pulled in a trial (SAF-08); no flight is taken off until a trial with a dummy has passed; axle hangers; the heat alarm in the program (SAF-44).
-- **Next:** control program's round 8, axle hangers, wiring on a 30 A post (DEC-091).
-- **Next free numbers:** DEC-093 (085 and 087 are free again; 081 controls and 091 wiring are given out), HZ-77, SAF-52, P-79, FM-P36, FM-C40, FM-W54, FM-K28, PT-77.
-- Still to be copied to Kurt's computer.
+- **Next:** the section above.
 
 ## Wiring: the busiest hour on a 30 A post, hatch, relays (2026-12-29)
 

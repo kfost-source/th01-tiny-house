@@ -16,7 +16,7 @@ A plus means heavier than the design counts. Weights are for all pieces of that 
 | Drinking water pump (W-02) | +1.7 kg | Only for this larger pump |
 | Dehumidifier (C-05) | **-6.4 kg** | Only after a model is chosen |
 | Fresh-air exchanger (C-04) | **-3.2 kg** | Only after its behaviour in frost is known |
-| Toilet (W-12), 14 solar panels (E-07) | -1.4 kg each line | No, too small |
+| Toilet (W-12); six solar panels (E-07) | -1.4 kg; -0.6 | No, too small |
 | Both climate units (C-01, C-02) | +14.5 kg in the shops | **No.** The garden unit's shop figure is the packed weight; the room unit's probably is too. The makers' sheets stay |
 
 - **The tanks have to be made to size, stock ones fail to fit.** The 120 L tank read is 305 mm high; the interior plan has 190 mm for the waste tank and 150 mm for the grey tank. Both drinking tanks read are longer than the 1,110 mm drawn. Tanks made to order are the likely way; 4 to 5 weeks was read for one.
@@ -44,7 +44,7 @@ What could replace them: [replacements.md](replacements.md).
 
 ## Cost so far
 
-**About $26,800 for the 33 lines with a price in US dollars** (CALCULATED from `parts.csv`, E-04 left out because it replaces E-03). About $3,900 of it is for parts that fall short of what the design needs, so it will change. The price of the house is a different figure. Ten more lines have no price or one in another currency; the 14 solar panels alone are 9,366 Australian dollars. Nothing here covers trailer, body, windows, furniture, wiring, pipes, dosing machine, tools, tax or shipping. Several quantities are ASSUMED and say so. The largest lines are the six batteries ($8,826), the diesel heater ($3,524), the two inverters ($1,885) and the garden lamps ($1,640).
+**About $26,800 for the 33 lines with a price in US dollars** (CALCULATED from `parts.csv`, E-04 left out because it replaces E-03). About $3,900 of it is for parts that fall short of what the design needs, so it will change. The price of the house is a different figure. Ten more lines have no price or one in another currency; the six solar panels alone are 4,014 Australian dollars. Nothing here covers trailer, body, windows, furniture, wiring, pipes, dosing machine, tools, tax or shipping. Several quantities are ASSUMED and say so. The largest lines are the six batteries ($8,826), the diesel heater ($3,524), the two inverters ($1,885) and the garden lamps ($1,640).
 
 - **Out since 2026-12-25:** the diesel heater and the six packs, so the two largest lines here fall away ([whole-house list](whole-house.md)).
 - **A record only:** another diesel heater of the same power at $1,358, in stock. Its page shows no listing for vehicles, which is why DEC-017 chose the dearer one. No substitute until that is shown.
