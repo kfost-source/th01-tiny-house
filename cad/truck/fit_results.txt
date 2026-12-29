@@ -1,0 +1,50 @@
+{'body': 912199, 'fixed': 19236, 'moves': 3041} 885407 house points; front parts: 112
+road yaw +                   start  159 mm; touches at 31 deg: TH01-CHA-GNK-1001-A Neck beam, front part at truck point [-468, 560, 1791]; gaps {20: 131, 25: 69, 30: 15}
+road yaw -                   start  159 mm; touches at -31 deg: TH01-CHA-GNK-1001-A Neck beam, front part at truck point [-472, -560, 1783]
+road pitch +                 start  159 mm; touches at 22 deg: TH01-SHL-NFL-1006-A Outside angle 60 x 60 x 2, deck floor, end at truck point [-461, -315, 1799]
+road pitch -                 start  159 mm; touches at -19.5 deg: TH01-CHA-GNK-1002-A Neck beam, rear part at truck point [1084, -690, 1359]
+road roll +                  start  159 mm; free to 12 deg, least 150 mm at 12 deg (TH01-CHA-CPL-1001-A Coupler tube, outline of the lower end missing, truck point [-9, -40, 891])
+road roll -                  start  159 mm; free to -12 deg, least 149 mm at -12 deg (TH01-CHA-CPL-1001-A Coupler tube, outline of the lower end missing, truck point [5, 37, 891])
+road yaw + nose4             start  156 mm; touches at 29 deg: TH01-CHA-GNK-1003-A Hitch beam, cut to fit between the neck beams at truck point [-459, 559, 1797]; gaps {20: 99, 25: 52}
+road yaw + nose-4            start  156 mm; touches at 33 deg: TH01-CHA-GNK-1001-A Neck beam, front part at truck point [-458, 556, 1796]; gaps {25: 104, 30: 40}
+road yaw + lean4             start  156 mm; touches at 29 deg: TH01-CHA-GNK-1001-A Neck beam, front part at truck point [-458, 537, 1796]; gaps {20: 104, 25: 42}
+road yaw + lean-4            start  156 mm; touches at 35 deg: TH01-CHA-GNK-1003-A Hitch beam, cut to fit between the neck beams at truck point [-459, 559, 1797]; gaps {25: 103, 30: 65}
+road nose + yaw20            start  131 mm; free to 12.5 deg, least 14 mm at 12.5 deg (TH01-CHA-GNK-1003-A Hitch beam, cut to fit between the neck beams, truck point [-459, 559, 1797])
+road nose - yaw20            start  131 mm; free to -15 deg, least 77 mm at -15 deg (TH01-CHA-GNK-1002-A Neck beam, rear part, truck point [1119, -354, 1353])
+road, tailgate down yaw +    start  159 mm; touches at 31 deg: TH01-CHA-GNK-1001-A Neck beam, front part at truck point [-474, 560, 1788]; gaps {20: 133, 25: 71, 30: 15}
+road, tailgate down pitch -  start  159 mm; touches at -19.5 deg: TH01-CHA-GNK-1002-A Neck beam, rear part at truck point [1079, -688, 1359]
+coupling: house raised 130 mm (coupler's lower end at 1180), truck backing under it, tailgate down: least 177 mm, 0 mm before the place (TH01-CHA-GNK-1013-A Lower corner piece with the overlap, door side)
+road: house without its coupler to the fixed part of the mount: turned 0, 30, 60, 90 deg [300, 300, 300, 300]; pitched -15, 15 deg [300, 300]
+road: coupler to the fixed part of the mount: turned 0, 30, 60, 90 deg [82, 82, 83, 82]; pitched -15, 15 deg [83, 82]
+road: house without its coupler to the trolley: turned 0, 30, 60, 90 deg [300, 300, 300, 300]; pitched -15, 15 deg [300, 300]
+road: coupler to the trolley: turned 0, 30, 60, 90 deg [37, 37, 37, 37]; pitched -15, 15 deg [26, 27]
+{'body': 910341, 'fixed': 19275, 'moves': 3041} 885407 house points; front parts: 112
+yard yaw +                   start  159 mm; touches at 81 deg: TH01-SHL-NFL-1001-A Deck outside skin at truck point [-1138, 22, 1922]; gaps {30: 159, 60: 109, 80: 27}
+yard yaw -                   start  159 mm; touches at -81 deg: TH01-SHL-NFL-1004-A Outside angle 60 x 60 x 2, deck floor, long side at truck point [-1163, -22, 1922]
+yard pitch +                 start  159 mm; free to 24 deg, least 142 mm at 24 deg (TH01-CHA-CPL-1001-A Coupler tube, outline of the lower end missing, truck point [-35, 2, 891])
+yard pitch -                 start  159 mm; free to -24 deg, least 112 mm at -24 deg (TH01-CHA-GNK-1001-A Neck beam, front part, truck point [654, 739, 1358])
+yard roll +                  start  159 mm; free to 12 deg, least 150 mm at 12 deg (TH01-CHA-CPL-1001-A Coupler tube, outline of the lower end missing, truck point [-10, -44, 891])
+yard roll -                  start  159 mm; free to -12 deg, least 150 mm at -12 deg (TH01-CHA-CPL-1001-A Coupler tube, outline of the lower end missing, truck point [10, 39, 891])
+yard yaw + nose4             start  156 mm; touches at 70 deg: TH01-SHL-NFL-1006-A Outside angle 60 x 60 x 2, deck floor, end at truck point [-1242, 271, 1828]; gaps {30: 156, 60: 32}
+yard yaw + nose-4            start  156 mm; free to 95 deg, least 84 mm at 83 deg (TH01-SHL-NFL-1005-A Outside angle 60 x 60 x 2, deck floor, long side, truck point [-1145, -7, 1923]); gaps {30: 156, 60: 156, 80: 92, 90: 84}
+yard yaw + lean4             start  156 mm; touches at 78 deg: TH01-SHL-NFL-1001-A Deck outside skin at truck point [-1138, 22, 1922]; gaps {30: 156, 60: 135}
+yard yaw + lean-4            start  156 mm; touches at 84 deg: TH01-SHL-NFL-1001-A Deck outside skin at truck point [-1138, 22, 1922]; gaps {30: 156, 60: 74, 80: 74}
+yard: house without its coupler to the fixed part of the mount: turned 0, 30, 60, 90 deg [300, 300, 300, 300]; pitched -15, 15 deg [300, 300]
+yard: coupler to the fixed part of the mount: turned 0, 30, 60, 90 deg [82, 82, 82, 82]; pitched -15, 15 deg [81, 83]
+yard: house without its coupler to the trolley: turned 0, 30, 60, 90 deg [300, 300, 300, 300]; pitched -15, 15 deg [300, 300]
+yard: coupler to the trolley: turned 0, 30, 60, 90 deg [37, 37, 37, 37]; pitched -15, 15 deg [26, 27]
+{'body': 910201, 'fixed': 19296, 'moves': 3051} 885913 house points; front parts: 112
+yard yaw + nose0             start  159 mm; free to 95 deg, least 60 mm at 95 deg (TH01-CHA-GNK-1032-A Deck bracket b on the neck's web, one half, truck point [-888, 554, 1794]); gaps {30: 159, 60: 109, 80: 84, 90: 78}
+yard yaw + nose2             start  157 mm; free to 95 deg, least 22 mm at 95 deg (TH01-CHA-GNK-1032-A Deck bracket b on the neck's web, one half, truck point [-888, 525, 1794]); gaps {30: 158, 60: 75, 80: 44, 90: 36}
+yard yaw + nose3             start  156 mm; free to 83 deg, least 14 mm at 83 deg (TH01-SHL-NFL-1006-A Outside angle 60 x 60 x 2, deck floor, end, truck point [-1260, -4, 1846]); gaps {30: 157, 60: 54, 80: 25}
+yard yaw + nose-3            start  157 mm; free to 90 deg, least 137 mm at 78 deg (TH01-CHA-GNK-1001-A Neck beam, front part, truck point [-889, 45, 1793]); gaps {30: 156, 60: 157, 90: 139}
+yard yaw + lean2             start  157 mm; free to 95 deg, least 72 mm at 95 deg (TH01-CHA-GNK-1032-A Deck bracket b on the neck's web, one half, truck point [-890, 501, 1799]); gaps {30: 157, 60: 123, 80: 80, 90: 78}
+yard yaw + lean-2            start  157 mm; free to 95 deg, least 49 mm at 95 deg (TH01-CHA-GNK-1032-A Deck bracket b on the neck's web, one half, truck point [-888, 554, 1794]); gaps {30: 157, 60: 92, 80: 90, 90: 79}
+yard nose + yaw60            start  109 mm; touches at 5 deg: TH01-SHL-NFL-1006-A Outside angle 60 x 60 x 2, deck floor, end at truck point [-1191, 474, 1813]
+yard nose - yaw60            start  109 mm; free to -12 deg, least 109 mm at -0 deg (TH01-SHL-NFL-1006-A Outside angle 60 x 60 x 2, deck floor, end, truck point [-988, 445, 1815])
+yard lean + yaw60            start  109 mm; free to 12 deg, least 109 mm at 0 deg (TH01-SHL-NFL-1006-A Outside angle 60 x 60 x 2, deck floor, end, truck point [-988, 445, 1815])
+yard lean - yaw60            start  109 mm; touches at -12 deg: TH01-SHL-NFL-1006-A Outside angle 60 x 60 x 2, deck floor, end at truck point [-992, 560, 1815]
+yard nose + yaw90            start   78 mm; touches at 3.5 deg: TH01-SHL-NFL-1005-A Outside angle 60 x 60 x 2, deck floor, long side at truck point [-1257, 13, 1846]
+yard nose - yaw90            start   78 mm; free to -12 deg, least 78 mm at -0 deg (TH01-SHL-NFL-1005-A Outside angle 60 x 60 x 2, deck floor, long side, truck point [-1207, -14, 1846])
+yard lean + yaw90            start   78 mm; free to 12 deg, least 51 mm at 12 deg (TH01-SHL-NFL-1005-A Outside angle 60 x 60 x 2, deck floor, long side, truck point [-1221, -315, 1825])
+yard lean - yaw90            start   78 mm; touches at -11.5 deg: TH01-SHL-NFL-1005-A Outside angle 60 x 60 x 2, deck floor, long side at truck point [-1210, 660, 1797]
