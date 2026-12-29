@@ -12,7 +12,7 @@ def wire(pts, c, lw=1.8, ls="-"): ax.plot(*zip(*pts), color=COL[c], lw=lw, ls=ls
 def tag(x, y, t, c="#222", ha="left", fs=8.3): ax.text(x, y, t, fontsize=fs, color=c, ha=ha, va="center", zorder=5, bbox=dict(fc="white", ec="none", pad=.8))
 def fuse(x, y, c): ax.add_patch(plt.Rectangle((x - .8, y - 1.6), 1.6, 3.2, fc="white", ec=COL[c], lw=1.4, zorder=3)); ax.plot([x, x], [y - 1.6, y + 1.6], color=COL[c], lw=1.2, zorder=4)
 ax.text(2, 147, "TH-01 one-line diagram, concept (DEC-024)", fontsize=17, weight="bold", va="center")
-ax.text(2, 143.4, "Not for construction. An electrician must review it. Each line stands for all wires of a circuit. Numbers W.. are the wire schedule.\nProposed 2026-12-25, not drawn: lamps on 120 V, two fixed heaters, two shore contactors per half (electrical-safety.md). The solar side is the two-controller version; the wire schedule still lists four.", fontsize=10.5, va="center")
+ax.text(2, 143.4, "Not for construction. An electrician must review it. Each line stands for all wires of a circuit. Numbers W.. are the wire schedule.\nProposed 2026-12-25, not drawn: lamps on 120 V, two fixed heaters, two shore contactors per half (electrical-safety.md). Solar panels are on the roof only (DEC-093). Controllers: the type that detects arcs is preferred, the weight list counts the small type, and W06 is sized for it.", fontsize=10.5, va="center")
 for i, (k, t) in enumerate([("dc48", "48 V battery"), ("dc24", "24 V"), ("ac", "120 V"), ("pv", "solar, up to 122 V"), ("pe", "earth / frame")]):
     ax.plot([108 + 23 * i, 112 + 23 * i], [147, 147], color=COL[k], lw=3); ax.text(113 + 23 * i, 147, t, fontsize=9.5, va="center")
 # battery box
@@ -27,15 +27,15 @@ for h, x0, mx in (("A", 50, 66), ("B", 172, 156)):
     lo, hi = (8, 101) if h == "A" else (119, 214); wire([(lo, 96), (hi, 96)], "dc48", 6); ax.text(lo, 98.4, f"48 V bus {h}", fontsize=12, weight="bold", ha="left", color=COL["dc48"])
 wire([(101, 96), (119, 96)], "dc48", 2.4); fuse(104, 96, "dc48"); fuse(116, 96, "dc48"); box(110, 96, 8, 4, "tie", COL["dc48"], fs=9); tag(110, 102.6, w("W03") + "\nnormally OPEN, hand switch: its key comes free only when one half is locked off", ha="center")
 # emergency button
-box(110, 118, 32, 11, "RED SWITCH, OUTSIDE WALL\none separate loop per half. Opens both\ncontactors, shore and ground solar; stops all\nchargers and inverters. Start button beside it", "#b3261e", "#fff", 7.6); [ax.plot(p, (111.5, 111.5), color="#b3261e", lw=1, ls=":", zorder=1) for p in ((62, 160),)]; [ax.plot((110, 110), (111.5, 112.5), color="#b3261e", lw=1, ls=":")]
+box(110, 118, 32, 11, "RED SWITCH, OUTSIDE WALL\none separate loop per half. Opens both\ncontactors, shore and solar; stops all\nchargers and inverters. Start button beside it", "#b3261e", "#fff", 7.6); [ax.plot(p, (111.5, 111.5), color="#b3261e", lw=1, ls=":", zorder=1) for p in ((62, 160),)]; [ax.plot((110, 110), (111.5, 112.5), color="#b3261e", lw=1, ls=":")]
 # solar: one controller per half; panels, two-pole switch, earth-fault breaker, contactors, controller, bus (reports/gate-1/solar-safety.md)
-def solar(x, h, dx, roof, ground, fault):
-    wire([(x, 96), (x, 85)], "dc48"); fuse(x, 91.5, "dc48"); tag(x, 88, "80 A  4 AWG", ha="center", fs=7.8); box(x, 82, 30, 6, f"CONTROLLER {h}, 150 V, detects arcs\nheat rating and listing still open", COL["dc48"], fs=7.8)
-    wire([(x, 79), (x, 64.6)], "pv"); box(x, 75.6, 30, 4.4, "two contactors, + and -: stop loop, thermostat,\nvoltage relay. \"Solar on\" by hand", COL["pv"], fs=6.7); box(x, 69.9, 30, 4, f"earth-fault device {h}: cuts + and - at 0.3 A", COL["pv"], fs=7.2); wire([(x - 9, 64.6), (x + 9, 64.6)], "pv")
-    for s, lab in ((-9, roof), (9, ground)): wire([(x + s, 64.6), (x + s, 56)], "pv"); box(x + s, 62, 15.6, 3.2, "row fuses, 2-pole off", COL["pv"], fs=6.6); box(x + s, 54.5, 16.5, 9, lab, COL["pv"], "#fff8ec", 7.8)
-    tag(x + dx, 48.6, "roof: a shutdown unit at each panel\nground: one for each two panels", ha="center", fs=6.4)
-solar(23, "A", 1, "ROOF A\n2 panels in a row\n116 V cold", "GROUND A\n2 x 2 panels\n116 V cold", 0)
-solar(199, "B", -1, "ROOF B\n2 x 2 panels, needs\na sixth roof panel", "GROUND B\n2 x 2 panels\n116 V cold", 0)
+def solar(x, h, dx, rows):
+    wire([(x, 96), (x, 85)], "dc48"); fuse(x, 91.5, "dc48"); tag(x, 88, w("W06"), ha="center", fs=7.8); box(x, 82, 30, 6, f"CONTROLLER {h}, 150 V, detects arcs\nheat rating and listing still open", COL["dc48"], fs=7.8)
+    wire([(x, 79), (x, 60.4)], "pv"); box(x, 63.6, 30, 3.6, w("W07" + h) + ", 2-pole switch", COL["pv"], fs=7); box(x, 75.6, 30, 4.4, "two contactors, + and -: stop loop, thermostat,\nvoltage relay. \"Solar on\" by hand", COL["pv"], fs=6.7); box(x, 69.9, 30, 4, f"earth-fault device {h}: cuts + and - at 0.3 A", COL["pv"], fs=7.2); wire([(x + min(s for s, _ in rows), 60.4), (x + max(s for s, _ in rows), 60.4)], "pv")
+    for s, lab in rows: wire([(x + s, 60.4), (x + s, 56)], "pv"); box(x + s, 54.5, 16.5, 9, lab, COL["pv"], "#fff8ec", 7.8)
+    tag(x + dx, 48.6, "a shutdown unit at each panel" + ("; rows joined on the roof" if len(rows) > 1 else ""), ha="center", fs=6.4)
+solar(23, "A", 1, ((-9, "ROOF A, row 1\n2 panels in a row\n116 V cold"), (9, "ROOF A, row 2\n2 panels in a row\n116 V cold")))
+solar(199, "B", -1, ((0, "ROOF B\n2 panels in a row\n116 V cold"),))
 # 24 V and lamps
 for h, x, xl, ess, oth in (("A", 52, 70, "essentials A: sensors,\ncontrollers, water valves,\nescape lights, gas and\nbattery monitors", "drinking-water pump, server,\nStarlink, room lights"), ("B", 170, 152, "essentials B: bed fan,\ncontrollers, escape\nlights, gas and\nbattery monitors", "refrigerator W13, garden pumps,\nroom lights; own supply: dosing W12")):
     wire([(x, 96), (x, 85)], "dc48"); fuse(x, 91.5, "dc48"); tag(x, 88, w("W10"), ha="center", fs=7.8); box(x, 82, 15, 6, "48 to 24 V\n16 A", COL["dc24"], fs=8.8); wire([(x, 79), (x, 62.5)], "dc24", 2.4)

@@ -69,7 +69,7 @@ The lock lets a half start again only if it knows that the maker's contactor has
 | Bus bars, large fuses, shunts | beside the hatch's edge, reached 60 to 270 sideways |
 | 23 contactors for 120 V, 10 for direct current | room side of the same plate, lowest two rows |
 | **Two 24 V converters of 20 A,** post's supply, 24/12 V, truck charger | room side, in one row, 40 free above and below (ASSUMED) |
-| Four solar controllers | row above, 100 free |
+| Solar controllers, two since 2026-12-29 (DEC-093) | row above, 100 free |
 | **All small relays, the hob's timers, the timers for filling and rinse** | two leaves behind the room's panels, relays toward the room, and a fixed part beside them behind the fixed strip: 5.9 m of relays on 7.4 m of rail. **Each leaf tips forward on its lower edge,** one at a time, to 50 degrees; at 62 it would strike the garden's sliding doors, hinged at the side the water channel. The plate is then reached from beside the leaf: ASSUMED, mock-up |
 | Hob START and END | as drawn: 179 mm beside the hob, over the sink's end. Agreed |
 | Kitchen frost sensor | as drawn, lowest cold corner of the sink cupboard. Agreed |

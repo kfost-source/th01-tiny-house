@@ -88,6 +88,7 @@ The exchanger draws 45 L/s through the bath and asks for 300 cm² with the door 
 
 - 45 L/s then pass at 0.9 m/s with 1.3 Pa (CALCULATED). With only the gap below it would be 142 cm², too little: **the gap of 50 at the top is needed.**
 - Cloth that puts itself out, washable, 0.45 kg/m² with folds, rail 0.6 kg (ASSUMED). The fire owner has to name the cloth's class.
+- **Shower curtain, a second one:** drawn aside it hangs at the shower's end away from the bath window, as house draft 13 draws it. At the other end it hung 54 in front of the push bar of a way out (found by CAD's reader).
 - **Price:** sounds and smells pass more easily than through a door, **and a curtain holds back no smoke.** The escape study gives the bath 40 to 95 s, less than the 3 minutes wanted; its second way out is the window with the ladder. **The fire owner has to say whether a curtain will do.** Drawn open it hangs about 20 from the coats.
 - The noise study already counted an open doorway. If you want a real door later, the rolling slats fit in the same opening for about 4.5 kg more.
 
@@ -215,7 +216,7 @@ Weights ASSUMED unless marked.
 
 ## Checks
 
-- **Plan check:** nothing overlaps, nothing missing. Trial drawing of the plan's blocks: FreeCAD to STEP PASS, 4638 of 4638, to Blender PASS, 5565 of 5565; clash check PASS, 597 close pairs, 0 unplanned. The drawing tool passes its weight check too: 5,652 kg of 5,670, the largest of several lists for each line. The shared numbers have the likely sum, 5,544.
+- **Plan check:** nothing overlaps, nothing missing. Trial drawing of the plan's blocks: FreeCAD to STEP PASS, 4638 of 4638, to Blender PASS, 5565 of 5565; clash check PASS, 597 close pairs, 0 unplanned. The drawing tool passes its weight check too: 5,652 kg of 5,670, the largest of several lists for each line. The shared numbers have the likely sum, 5,554.
 - **The clash check knows blocks.** Bar, yoke and curtain meet the real garden front, strings, film and coats first in the next house drawing.
 - The plan's own list: 5,434.2 kg. 118 of the drop are the eight ground panels, 110, and their storage, 8, out by DEC-093 (panels on the roof only). Their place in the aisle stays empty for now.
 - **Read by one separate reader:** 11 findings, among them an aluminium with too low a yield for the thin bar, the landing beam counted at twice its weight, and a tub that closed the aisle. All worked in or named here.

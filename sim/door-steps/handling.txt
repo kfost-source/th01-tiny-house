@@ -20,7 +20,7 @@ CALCULATED by handling.py from ASSUMED sections. Design stage, trial with a dumm
   push: 12.6
   tips_along: 25.9
   tips_across: 24.9
-  room_units: 25.0
+  room_units: -35.0
   room_board: 15.0
   room_heads: 72.5
   stay_long_bar: 448.2

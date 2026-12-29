@@ -2,21 +2,23 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
+> **GARDEN WATER IS FORBIDDEN IN EVERY DRAIN: shower, basin, toilet, kitchen sink, floor funnel; on the ground too. So a house whose loops are filled STAYS WHERE IT IS.** The water is sour, and in an old dirty tank it frees hydrogen sulfide, a deadly gas. It stays in the loops, also when a change is due. Rinsing water, spills, floor tray: closed bucket. The dosing machine's water: the same. **Until their own way straight outdoors is built and tried no loop is filled.*** <!-- SAF-46, SAF-22, water -->
+>
 > **NOBODY CAN TOW BY THIS PAGE YET.** Tanks, lids and shelves are still to be drawn. That the pumps can feed plants from tanks this low is still to be shown.
 
-**The roots stay wet, always. Only the storage tanks are pumped low, to about 25 L (7 gal) in all.***
+**Roots stay wet; only the storage tanks go low, to about 25 L (7 gal) in all.***
+
+**All below: later, once the loops have their way outdoors.***
 
 **Before**
 
 - [ ] Two days before, evening: feed the garden for the last time. <!-- food, guides -->
 - [ ] The day before: no feeding. Pick what is ripe, tie vines, cut tall shoots. Throw mushroom bags away, closed. <!-- food -->
 
-**The morning, parked at a sewer, its valve open**
+**The morning**
 
 - [ ] Lamps off. <!-- food -->
-- [ ] **All food and dishes away from the sink.*** <!-- food -->
-- [ ] Pump the three tanks into the kitchen sink through the hose, one after the other; rinse the hose between. The pumps stop by themselves at 12, 8 and 5 L.* <!-- food, controls -->
-- [ ] **Then wash sink, tap, drain rim, counter and hose with soap, rinse, keep wet with 3% peroxide for 10 minutes, rinse with bottled water.** No food near the sink before that. With peroxide, vinegar and every other cleaner are forbidden.* <!-- food -->
+- [ ] **Pumping the three tanks low: only by their own way straight outdoors, once built and tried.** The pumps stop by themselves at 12, 8 and 5 L.* <!-- food, water, SAF-46 -->
 - [ ] **Keep the water in the plant beds.** <!-- food -->
 - [ ] Three loops to "out of use", lids on, plugs in the overflow pipes. Look for drips. <!-- food, controls -->
 - [ ] Dosing machine and [its can](17-rejected-food-can.md) emptied, the machine's holder looked at: both legs, sheet, paint marks. It stays on, always.* **No acid travels.** <!-- dosing, SAF-15 -->
@@ -29,13 +31,13 @@
 **On arrival, after [Arriving](1-arriving.md) part 1**
 
 - [ ] Plugs out of the overflow pipes first. <!-- food -->
-- [ ] 5 L (1.3 gal) of clean, unsalted water into each tank. Filtered and through the ultraviolet lamp, or boiled and cooled. **Other water: the three clean monthly tests start again, until then cook everything from the garden. Dirty water got in: all plants of that loop out with their roots, scrub, refill.** Leave the sealed drinking water alone: wait for the house tank, until the next morning at the latest.* <!-- food, SAF-43 -->
+- [ ] 5 L (1.3 gal) of clean, unsalted water into each tank. Filtered and through the ultraviolet lamp, or boiled and cooled. **Other water: the three clean monthly tests start again, until then cook everything from the garden. Dirty water got in: all plants of that loop out with their roots; its water stays in, pump off, until it has its own way out.** Leave the sealed drinking water alone: wait for the house tank, until the next morning at the latest.* <!-- food, SAF-43 -->
 - [ ] Lamps stay off, pumps stay on. <!-- food -->
 
 **The next morning**
 
 - [ ] **No acid aboard yet, so no feeding and no "new water":** [Plant food](14-plant-food.md).† <!-- SAF-15, M-55 -->
-- [ ] Once acid may come aboard: waste tank nearly empty, 160 L (42 gal) of water at hand. Tell the dosing machine the water is new: [tub, soda first](14-plant-food.md). Feed all three loops, then lamps on. <!-- food, dosing -->
+- [ ] Once acid may come aboard and the loops have their way out: 160 L (42 gal) of water at hand. Tell the dosing machine the water is new: [tub, soda first](14-plant-food.md). Feed all three loops, then lamps on. <!-- food, dosing -->
 
 **After the first drive, then once a year: the pipe behind the dosing machine**
 

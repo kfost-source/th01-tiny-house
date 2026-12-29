@@ -71,7 +71,7 @@ Limit set before the run: no answer but "No" in any bad case, and not one step i
 
 For the test the server's ten minutes of watching the wind were cut to none; they are tried in the test file.
 
-`tests/test_may_we.py`, 103 tests: each value taken away, each answer grown old or dated in the future, every limit from both sides, clock set back and standing still, spoiled files, and 30,000 random evenings against a second plain reading of the rules. Whenever the page found no reason, every rule held.
+`tests/test_may_we.py`, 104 tests: each value taken away, each answer grown old or dated in the future, every limit from both sides, clock set back and standing still, spoiled files, and 30,000 random evenings against a second plain reading of the rules. Whenever the page found no reason, every rule held.
 
 ## Separate review
 
@@ -106,7 +106,7 @@ The mends were read by another reader, who found three more (last night's low, a
 2. Yesterday's heat was asked for nowhere. Now the question names yesterday, and the house's own thermometer counts for 36 hours.
 3. Three texts said that typed numbers stay on the page, though the forecast goes to the house's alarms.
 4. The ladder question asked for one ladder. Now everybody has climbed down both.
-5. Tow page: four more places of the handbook keep the answer at No until each is settled; steps at the doors one more on the sleep page. **23 open points then, 26 on 2026-12-29:** the outdoor units' shaking trials, the stand that hangs the steps, and straps for steps in the aisle came with newer handbook pages.
+5. Tow page: four more places of the handbook keep the answer at No until each is settled; steps at the doors one more on the sleep page. **23 open points then, 27 on 2026-12-29:** the rear steps out of use, the outdoor units' shaking trials, the stand that hangs the steps, and straps for steps in the aisle came with newer handbook pages.
 6. Asked now: things stored under the house, ground that can flood, dead trees, deep snow on the roof.
 7. Misprints in one of two units on page 2 stop the build.
 

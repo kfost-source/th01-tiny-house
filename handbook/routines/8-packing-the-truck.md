@@ -3,6 +3,8 @@
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Coupler, chains, legs and the tie points in the bed are still to be settled.
+>
+> **THE NEWEST LIST COUNTS, on top of the [loading plan](../../reports/gate-4/loading-plan.md): 928 lb (421 kg).** It needs the new steps that stay on the house ([DEC-097](../../decisions/DEC-097.md)), built and tried. **The crates' things and both chairs, 67 lb (30.5 kg), then ride in the truck, else the house is too heavy.** Below: the older list with the front steps.* <!-- SAF-05, guides -->
 
 ## The truck, about 1,129 lb (512 kg)*
 
@@ -18,10 +20,10 @@
 **Part 1: everybody out for good, BEFORE the truck backs under**
 
 - [ ] Spare wheel bolted at the front, driver's side. Box B beside it, 8 L water in it when frost-free. **House straps off:** half the strap gear beside B, the rest under box D by the tailgate. Four foot panels on the wheel box. **Lids locked.** <!-- SAF-43, SAF-17, guides, interior -->
-- [ ] **Only then the front steps ([stopped until tried](23-taking-the-steps-off.md)), across all three.** Table on edge behind, both arms across box B and the strap gear, front landing rail on them. **On the steps only the ground boards, bars, with two straps of their own.*** <!-- SAF-40, guides, interior -->
-- [ ] Neck prop, shore cord, box E on them; on E the tripod's pads and a rear plate holder, flat. Front beam on edge beside E. Box G in front of box D, stool flat on D. Curb side: box F, the stand's winch and wheels in a bag, second plate holder on edge, blanket bag, head plate, chain. **Push pole, driver's bar: no place.**† <!-- SAF-16, guides, interior, M-45 -->
+- [ ] **Only then the front steps ([stopped until tried](23-taking-the-steps-off.md)), across all three.** **On the steps only the ground boards, bars, with two straps of their own.*** <!-- SAF-40, guides, interior -->
+- [ ] Neck prop, shore cord, box E on them. Box G in front of box D, stool flat on D. Curb side: box F, the stand's winch and wheels in a bag, blanket bag, head plate, chain. **Push pole, driver's bar: no place.**† <!-- SAF-16, guides, interior, M-45 -->
 - [ ] **Window ladders** onto the cab rack (open) with the tripod's tubes, folding step, rear landing rail, front handrail, the stand's frame: **full, 164 of 165 lb (74.2 of 75 kg).*** Two people. Two ties each, nothing behind the cab's back wall. <!-- SAF-40, SAF-28, SAF-08, guides -->
-- [ ] **Highest above the bed: 16 in (41 cm). More only for steps 16¾ (42.5); boards, stool 18¼ (46.3); foot panels, rail 19 (48); arms, things on E 19½ (49). Measure: 1/16 in (2 mm) to spare. Red areas empty.*** <!-- SAF-28, guides -->
+- [ ] **Highest above the bed: 16 in (41 cm). Measure: 1/16 in (2 mm) to spare. Red areas empty.*** <!-- SAF-28, guides -->
 - [ ] **Two straps on every piece in the bed,** now. Rain covers low. <!-- SAF-08 -->
 - [ ] Cab, only two people: three bags belted on the rear bench, three on the floor before it, with 12 L sealed water in soft pouches. Nothing above the front seats' backs. <!-- SAF-08, guides -->
 

@@ -1,0 +1,70 @@
+Heat from the axle hangers into the rail and the floor's glue. CALCULATED, inputs partly ASSUMED, no test. Steady fire below, from the first second; minutes until each limit, 'over 60' means it stays under for the hour
+(swelling paint: 0.065 m2K/W, a 10 mm plate with fire on both faces then has 560 C after 30 minutes)
+
+600 C | rail's top 75 C | glue 150 C | floor skin 75 C | rail's web 250 C
+  0. jackets and caps alone | 6.5 | 18.5 | 10.0 | 31.5 | after 30: top 209, skin 191, web 245
+  E. the battery's tube ends alone, 100 long | 13.0 | 30.5 | 16.5 | 41.0 | after 30: top 150, skin 134, web 215
+  E2. the same, hangers and knee bars | 17.0 | 39.5 | 20.5 | 59.5 | after 30: top 120, skin 107, web 169
+  1. wool 25 on the hangers below the rail | 7.0 | 21.5 | 10.0 | 42.0 | after 30: top 187, skin 172, web 204
+  2. the same and the axle tube, 69 outside, 150 inside | 7.0 | 23.5 | 10.5 | 49.0 | after 30: top 175, skin 162, web 185
+  2b. as 2 and the battery's tube ends, 200 long | 17.5 | 45.0 | 21.0 | over 60 | after 30: top 109, skin 99, web 136
+  2c. as 3 without the tube ends | 7.5 | 27.5 | 11.0 | 57.0 | after 30: top 159, skin 147, web 168
+  3. wool on hangers, axle tube, knee bars and the battery's tube ends, inner board 25 | 23.5 | 56.0 | 27.0 | over 60 | after 30: top 90, skin 82, web 120
+  3b. as 3, and swelling paint on the axle tube between the covers | 23.5 | 58.0 | 27.0 | over 60 | after 30: top 89, skin 81, web 114
+  3c. as 3, wool 50 and board 40 | 28.5 | over 60 | 32.0 | over 60 | after 30: top 78, skin 72, web 110
+  4. insulating layer 3 mm between hanger and rail, alone | 12.0 | 28.5 | 15.5 | 51.0 | after 30: top 157, skin 142, web 177
+  5. swelling paint on hangers and axle tube, alone | 7.0 | 23.0 | 10.0 | 50.0 | after 30: top 176, skin 163, web 186
+  6. carrying fire board 10 under the glue, alone | 6.5 | 18.5 | 18.0 | 31.5 | after 30: top 208, skin 130, web 245
+  7. 3 and 6 together | 23.5 | 56.0 | 38.0 | over 60 | after 30: top 90, skin 62, web 120
+
+800 C | rail's top 75 C | glue 150 C | floor skin 75 C | rail's web 250 C
+  0. jackets and caps alone | 4.0 | 10.5 | 7.0 | 16.0 | after 30: top 309, skin 282, web 353
+  E. the battery's tube ends alone, 100 long | 9.5 | 20.5 | 12.5 | 20.5 | after 30: top 210, skin 187, web 303
+  E2. the same, hangers and knee bars | 12.0 | 27.0 | 15.5 | 34.0 | after 30: top 165, skin 147, web 234
+  1. wool 25 on the hangers below the rail | 4.0 | 12.0 | 7.0 | 23.0 | after 30: top 276, skin 253, web 293
+  2. the same and the axle tube, 69 outside, 150 inside | 4.0 | 12.0 | 7.5 | 26.0 | after 30: top 258, skin 237, web 274
+  2b. as 2 and the battery's tube ends, 200 long | 12.0 | 31.0 | 15.5 | 43.0 | after 30: top 147, skin 132, web 193
+  2c. as 3 without the tube ends | 4.5 | 14.0 | 7.5 | 30.0 | after 30: top 237, skin 218, web 252
+  3. wool on hangers, axle tube, knee bars and the battery's tube ends, inner board 25 | 16.0 | 38.5 | 19.5 | 52.0 | after 30: top 121, skin 109, web 170
+  3b. as 3, and swelling paint on the axle tube between the covers | 16.0 | 39.5 | 19.5 | 56.5 | after 30: top 119, skin 108, web 160
+  3c. as 3, wool 50 and board 40 | 20.5 | 45.5 | 24.0 | 60.0 | after 30: top 103, skin 93, web 154
+  4. insulating layer 3 mm between hanger and rail, alone | 8.5 | 18.5 | 11.5 | 30.5 | after 30: top 223, skin 201, web 249
+  5. swelling paint on hangers and axle tube, alone | 4.0 | 12.0 | 7.5 | 26.5 | after 30: top 255, skin 235, web 270
+  6. carrying fire board 10 under the glue, alone | 4.0 | 10.5 | 14.0 | 16.0 | after 30: top 307, skin 189, web 353
+  7. 3 and 6 together | 16.0 | 38.5 | 29.5 | 52.0 | after 30: top 121, skin 77, web 170
+
+1000 C | rail's top 75 C | glue 150 C | floor skin 75 C | rail's web 250 C
+  0. jackets and caps alone | 3.0 | 7.0 | 5.5 | 9.5 | after 30: top 428, skin 393, web 477
+  E. the battery's tube ends alone, 100 long | 7.0 | 15.5 | 10.0 | 11.0 | after 30: top 278, skin 248, web 400
+  E2. the same, hangers and knee bars | 9.0 | 20.5 | 12.5 | 21.5 | after 30: top 217, skin 193, web 305
+  1. wool 25 on the hangers below the rail | 3.0 | 7.0 | 5.5 | 13.0 | after 30: top 383, skin 352, web 408
+  2. the same and the axle tube, 69 outside, 150 inside | 3.0 | 7.0 | 5.5 | 14.0 | after 30: top 361, skin 332, web 385
+  2b. as 2 and the battery's tube ends, 200 long | 8.5 | 23.0 | 12.0 | 29.0 | after 30: top 192, skin 171, web 258
+  2c. as 3 without the tube ends | 3.0 | 8.0 | 6.0 | 15.5 | after 30: top 336, skin 309, web 358
+  3. wool on hangers, axle tube, knee bars and the battery's tube ends, inner board 25 | 11.5 | 28.5 | 15.0 | 34.5 | after 30: top 160, skin 142, web 228
+  3b. as 3, and swelling paint on the axle tube between the covers | 11.5 | 29.0 | 15.0 | 37.5 | after 30: top 157, skin 140, web 214
+  3c. as 3, wool 50 and board 40 | 15.5 | 34.5 | 18.5 | 40.0 | after 30: top 133, skin 118, web 205
+  4. insulating layer 3 mm between hanger and rail, alone | 6.5 | 13.5 | 9.5 | 20.5 | after 30: top 299, skin 269, web 330
+  5. swelling paint on hangers and axle tube, alone | 3.0 | 7.0 | 5.5 | 14.0 | after 30: top 353, skin 326, web 374
+  6. carrying fire board 10 under the glue, alone | 3.0 | 7.0 | 11.5 | 9.5 | after 30: top 427, skin 262, web 476
+  7. 3 and 6 together | 11.5 | 28.5 | 24.5 | 34.5 | after 30: top 159, skin 96, web 228
+
+How firm at 800 C? now | E | cure 3, each as: rail's top 75 C | glue 150 C | floor skin 75 C | rail's web 250 C
+  3 of 100 of every cover open | 3.5 | 8.5 | 6.5 | 12.5 || 6.0 | 14.5 | 9.0 | 14.5 || 7.0 | 19.5 | 10.5 | 28.5
+  10 of 100 open | 2.5 | 6.0 | 5.0 | 9.0 || 3.0 | 8.0 | 6.0 | 9.5 || 3.0 | 9.0 | 6.0 | 14.5
+  rail's outer face cool | 4.5 | 11.0 | 7.5 | 16.5 || 10.0 | 22.0 | 13.0 | 21.5 || 18.5 | 42.5 | 22.0 | 57.5
+  steel pressed on aluminium without any resistance (20,000 W/m2K) | 3.5 | 10.0 | 6.5 | 13.5 || 9.0 | 20.0 | 12.0 | 17.0 || 15.5 | 37.0 | 19.0 | 48.5
+  started at 50 C, a hot day | 3.0 | 9.5 | 5.5 | 14.5 || 6.5 | 18.5 | 9.5 | 18.5 || 10.5 | 34.5 | 14.0 | 48.5
+  outer board on the web only, upper flange bare below | 1.0 | 2.5 | 3.0 | 5.0 || 1.0 | 2.5 | 3.0 | 5.5 || 1.0 | 2.5 | 3.0 | 6.0
+  hot day and 3 of 100 open | 2.5 | 7.5 | 5.0 | 11.5 || 4.0 | 13.0 | 7.0 | 13.0 || 4.5 | 17.5 | 7.5 | 26.5
+
+How firm at 1000 C? now | E | cure 3, each as: rail's top 75 C | glue 150 C | floor skin 75 C | rail's web 250 C
+  3 of 100 of every cover open | 2.5 | 5.5 | 5.0 | 7.5 || 4.0 | 10.0 | 7.0 | 8.0 || 4.5 | 12.0 | 7.5 | 17.5
+  10 of 100 open | 1.5 | 3.5 | 4.0 | 5.5 || 2.0 | 5.0 | 4.5 | 5.5 || 2.0 | 5.0 | 4.5 | 8.5
+  rail's outer face cool | 3.0 | 7.0 | 5.5 | 9.5 || 7.5 | 16.5 | 10.5 | 11.5 || 13.5 | 31.5 | 16.5 | 38.0
+  steel pressed on aluminium without any resistance (20,000 W/m2K) | 2.5 | 6.0 | 5.0 | 8.0 || 6.5 | 15.0 | 10.0 | 9.0 || 11.0 | 27.5 | 14.5 | 31.5
+  started at 50 C, a hot day | 2.0 | 6.0 | 4.5 | 8.5 || 5.0 | 14.0 | 8.0 | 10.0 || 7.0 | 25.5 | 10.5 | 32.0
+  outer board on the web only, upper flange bare below | 0.5 | 1.0 | 2.0 | 2.5 || 0.5 | 1.0 | 2.0 | 2.5 || 0.5 | 1.0 | 2.0 | 2.5
+  hot day and 3 of 100 open | 2.0 | 5.0 | 4.0 | 7.0 || 2.5 | 8.5 | 5.5 | 7.5 || 3.0 | 10.5 | 5.5 | 16.5
+
+Weight more, kg, all four hangers, ESTIMATED: cure E 3, cure E2 10, cure 1 4, cure 2 8, cure 2b 13, cure 2c 20, cure 3 24, cure 3b 28, cure 3c 37, cure 4 3, cure 5 6, cure 6 4, cure 7 28

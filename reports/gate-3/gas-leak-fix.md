@@ -1,6 +1,6 @@
 # A refrigerant leak above the dosing machine: three fixes compared
 
-**Newer, 2026-12-28: [rear-wall-leak.md](rear-wall-leak.md)** has the breathing limit, the landing, the order of the fans and valves outdoors as the next way.
+**Newer, 2026-12-28: [rear-wall-leak.md](rear-wall-leak.md)** has the breathing limit, the landing, the order of the fans and why no shut-off valves of our own are fitted.
 
 **Newer, 2026-12-27: [climate-draft12.md](climate-draft12.md) adds** the garden's tank under one leak fan (47% in the middle with it, 67 with one fan dead), the joints' places and more points for the gas test.
 

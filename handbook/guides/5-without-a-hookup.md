@@ -8,17 +8,20 @@
 
 ## Days a year, garden off
 
-Six roof panels, 27 kWh of battery, every planned saving built. **Simulated, rounded; nobody has lived in it.***
+Six roof panels, four on half A, two on half B; 23.6 kWh of battery. **Simulated; nobody has lived in it.***
 
-| Place | Normal | Saving | Plugged in |
-| --- | --- | --- | --- |
-| Denver | 185 | 65 | 115 |
-| Seattle | 115 | 65 | 185 |
-| Phoenix | 115 | 135 | 115 |
-| Minneapolis | 80 | 110 | 175 |
-| Atlanta | 65 | 150 | 150 |
+| Place | Normal | Saving | Outside power needed | The last, with the garden's machines |
+| --- | --- | --- | --- | --- |
+| Denver | 46 | 137 | **182** | 258 |
+| Seattle | 33 | 91 | **241** | 268 |
+| Phoenix | 29 | 81 | **256** | 300 |
+| Minneapolis | 11 | 88 | **266** | 310 |
+| Atlanta | 7 | 80 | **278** | 329 |
 
-- **With the garden running it takes more,** and snow on the panels is left out of the count. In an older house 20 to 65 more days at a post.* <!-- climate -->
+<!-- electrical -->
+
+- **So about half the year or more needs a post.** A worn battery: 25 to 54 days more. The last column counts pumps, dosing machine and fan; garden lamps always need a post. Snow on the panels is left out.* <!-- electrical, climate -->
+- **A heat wave without a post means leaving.** In Phoenix three summer days without one, from a full battery, work out in 44 of 100 starts, in 35 with a worn battery; the first gave up after 29 and 25 hours.* <!-- electrical, SAF-43 -->
 - **Solar panels on the roof only. Connecting any panel that stands on the ground is forbidden.** <!-- SAF-09, electrical -->
 
 ## Saving

@@ -1,0 +1,48 @@
+# SPDX-License-Identifier: CERN-OHL-S-2.0
+# What hung in the air under the house and in the garden window: legs, hubs with axle arms, cradle of the treated greywater tank, eye rinse on its bar. mm, plan axes. Read by models/undercarriage.py. DESIGN STAGE, outlines; no part here is chosen or tried.
+plan: gooseneck-7400
+blocks: {}
+needs: {treated greywater: [3775, 4435, 465, 1723, -298, -148]}      # block of the plan that the cradle is built round
+parts_of: {}
+legs:                # chassis/frame-v1.yaml: middle x 2,350 and 6,730 behind the pin, y 750; 52 and 28 kN each. Everything else chosen: a leg on a pin under the rail that folds up along the rail for the road
+  x: {front: 2350, rear: 6730}
+  fold: -90          # front legs fold toward the rear, along the rail
+  y: 750
+  flange_z: 394.5    # underside of the rail
+  plate: [100, 90, 10]
+  cheek: {wide: 90, t: 5, low: 294}
+  pin: {d: 24, z: 340}
+  outer: {side: 70, wall: 5, up: 25, down: 245}
+  inner: {side: 58, wall: 6, top: -100, stroke: 45}      # stroke: how far it slides in for the road
+  foot: [100, 10]
+  pad: {front: [400, 35], rear: [200, 35]}      # board under a foot, rides in the truck
+  rear:              # stand-in in the room the trailer keeps for it: x 4,243 to 4,343, y 250 to 350 and its mirror image, z -451 to -650 drawn in; pad 200 square on the ground. Upright, three square tubes one in another; tubes chosen
+    {y: 773, side: 100, top: 394, plate: 10, low: 195, tubes: [[90, 5], [79, 5], [68, 8]], ends: [214, 209.5, 205], foot: 10}
+  kg: {front: {bracket: 6, pin: 1, outer: 15, inner: 13}, rear: {outer: 10, middle: 6, inner: 5}, pad: 3}      # front leg 35 as in the frame's list; rear split chosen
+hub:                 # chassis/frame-v1.yaml: tube middle, hub 124 behind and 84 above it, arm 150 long; wheel and nuts: outside.yaml
+  arm: {t: 28, y0: 824, pivot: 792, r: [45, 38]}
+  bar: 50            # square bar of the arm in the tube, held by rubber
+  rubber_long: 90
+  spindle: 44
+  drum: {od: 320, wall: 12, deep: 62, disc: 8, hub: 150, recess: 122.6, floor: 8.2}
+  back: {od: 316, t: 5, at: -64}
+  stud: 12
+  kg: {arm: 9, drum: 11, back: 4, rubber: 0.8}      # of the axles' weight in the frame's list, split chosen
+cradle:              # two tubes across under the tank, bolted to the rails' webs, and a strap over the tank at each. Hand sum in reports/gate-2/house-draft-v13.md
+  x: [3900, 4270]    # middles: free of the bracket on the webs and of both mats
+  tube: [40, 3]
+  web: 721           # inner face of a rail's web, from the middle line
+  angle: {long: 60, t: 6, up: 46, along: 50}
+  strap: {wide: 25, t: 1.5, gap: 0.2}
+rinse:               # reports/gate-2/plan-5-places.md (gate2/plan-5-places): bar, yoke, plate and shoes; bag, tray, slings and cords chosen
+  bar: {d: 38.1, t: 3.2, x: 2950, y: [8, 800], z: 2374}
+  plate: {x: [2880, 3020], z: [2320, 2370], t: 4}
+  shoe: {deep: 26, wall: 4}
+  rail_y: 805.9      # inner face of the front's upper rail
+  yoke: {side: 25.4, t: 3.2, x: [2780, 3120], y: [387.8, 413.2], z: 2329.6}
+  bag: {x: [2790, 3110], y: [300, 500], z: [1880, 2245]}
+  tray: {x: [2790, 3110], y: [262, 538], z: [1810, 1850], t: 1}
+  sling: 25
+  cord: 4
+  rolled: [300, 70, 60]      # empty bag on the road, strapped up under the yoke
+  kg: {bag: 0.5, sling: 0.05, cord: 0.02}

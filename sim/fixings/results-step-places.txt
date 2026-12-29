@@ -1,0 +1,7 @@
+a person on the outer tread, legs in the air, pull on the inner row: 8.7 kN
+890 N at the rail towards the house, nobody on the step: 3.8 kN
+front floor, inner row pulls, mesh 28: plate 0.02 at 1818, 1938; foam 0.25 at 1168, 1887; top 0.06 at 1818, 1938; bot 0.01 at 1026, 2136
+front floor, outer row pulls, mesh 28: plate 0.04 at 1818, 2113; foam 0.63 at 1168, 2113; top 0.11 at 1818, 2113; bot 0.05 at 1026, 2136
+front floor, outer row pressed, mesh 28: plate 0.04 at 1818, 2113; foam 0.63 at 1168, 2113; top 0.11 at 1818, 2113; bot 0.05 at 1026, 2136
+rear wall far side, bolts y 1,482, mesh 22: plate 0.02 at 1475, 1040; foam 0.88 at 1462, 1160; top 0.07 at 1475, 1060; bot 0.02 at 2124, 1100
+rear wall sun side, bolts y 640, mesh 22: plate 0.01 at 643, 1040; foam 0.37 at 698, 999; top 0.05 at 643, 1120; bot 0.02 at 11, 1100

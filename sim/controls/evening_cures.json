@@ -1,0 +1,3780 @@
+{
+ "as planned": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 70,
+    "at_22": 57,
+    "both": 55,
+    "sent_away_at_22": 15
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 8,
+    "at_22": 4,
+    "both": 4,
+    "sent_away_at_22": 4
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 0,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 79,
+    "at_22": 77,
+    "both": 75,
+    "sent_away_at_22": 4
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 3,
+    "at_22": 3,
+    "both": 2,
+    "sent_away_at_22": 0
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 21,
+    "at_22": 7,
+    "both": 7,
+    "sent_away_at_22": 14
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 0,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 0,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 29,
+    "at_22": 18,
+    "both": 18,
+    "sent_away_at_22": 12
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 0,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 0
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "1 showers over by 16:00": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 187,
+    "at_22": 149,
+    "both": 149,
+    "sent_away_at_22": 38
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 89,
+    "at_22": 45,
+    "both": 45,
+    "sent_away_at_22": 44
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 75,
+    "at_22": 8,
+    "both": 8,
+    "sent_away_at_22": 67
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 106,
+    "at_22": 100,
+    "both": 100,
+    "sent_away_at_22": 6
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 96,
+    "at_22": 32,
+    "both": 32,
+    "sent_away_at_22": 64
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 145,
+    "at_22": 65,
+    "both": 65,
+    "sent_away_at_22": 80
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 45,
+    "at_22": 6,
+    "both": 6,
+    "sent_away_at_22": 39
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 13,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 13
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 99,
+    "at_22": 79,
+    "both": 79,
+    "sent_away_at_22": 20
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 27,
+    "at_22": 3,
+    "both": 3,
+    "sent_away_at_22": 24
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "1r the same, and the element rests 17:00 to 22:00": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 204,
+    "at_22": 191,
+    "both": 191,
+    "sent_away_at_22": 12
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 118,
+    "at_22": 94,
+    "both": 94,
+    "sent_away_at_22": 24
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 180,
+    "at_22": 90,
+    "both": 90,
+    "sent_away_at_22": 90
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 108,
+    "both": 108,
+    "sent_away_at_22": 2
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 125,
+    "at_22": 102,
+    "both": 102,
+    "sent_away_at_22": 23
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 189,
+    "at_22": 161,
+    "both": 161,
+    "sent_away_at_22": 28
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 89,
+    "at_22": 56,
+    "both": 56,
+    "sent_away_at_22": 33
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 81,
+    "at_22": 16,
+    "both": 16,
+    "sent_away_at_22": 65
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 107,
+    "at_22": 101,
+    "both": 101,
+    "sent_away_at_22": 6
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 97,
+    "at_22": 44,
+    "both": 44,
+    "sent_away_at_22": 53
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "2 garden unit helps from 2 points": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 70,
+    "at_22": 93,
+    "both": 59,
+    "sent_away_at_22": 10
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 8,
+    "at_22": 12,
+    "both": 4,
+    "sent_away_at_22": 3
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 0,
+    "at_22": 1,
+    "both": 0,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 79,
+    "at_22": 82,
+    "both": 76,
+    "sent_away_at_22": 3
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 3,
+    "at_22": 8,
+    "both": 2,
+    "sent_away_at_22": 0
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 21,
+    "at_22": 8,
+    "both": 8,
+    "sent_away_at_22": 13
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 0,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 0,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 29,
+    "at_22": 25,
+    "both": 22,
+    "sent_away_at_22": 7
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 0,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 0
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "3 lamps burn 2:00 to 18:00": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 86,
+    "at_22": 79,
+    "both": 76,
+    "sent_away_at_22": 10
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 14,
+    "at_22": 10,
+    "both": 9,
+    "sent_away_at_22": 6
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 1,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 87,
+    "at_22": 83,
+    "both": 83,
+    "sent_away_at_22": 4
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 4,
+    "at_22": 6,
+    "both": 4,
+    "sent_away_at_22": 0
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 31,
+    "at_22": 15,
+    "both": 15,
+    "sent_away_at_22": 16
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 1,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 1
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 0,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 43,
+    "at_22": 33,
+    "both": 32,
+    "sent_away_at_22": 11
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 0,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 0
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "4 lamps rest 17:00 to 22:00, light lost": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 86,
+    "at_22": 79,
+    "both": 76,
+    "sent_away_at_22": 10
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 14,
+    "at_22": 10,
+    "both": 9,
+    "sent_away_at_22": 6
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 1,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 87,
+    "at_22": 83,
+    "both": 83,
+    "sent_away_at_22": 4
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 4,
+    "at_22": 6,
+    "both": 4,
+    "sent_away_at_22": 0
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 31,
+    "at_22": 15,
+    "both": 15,
+    "sent_away_at_22": 16
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 1,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 1
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 0,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 43,
+    "at_22": 33,
+    "both": 32,
+    "sent_away_at_22": 11
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 0,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 0
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "5 sockets on half B": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 180,
+    "at_22": 189,
+    "both": 180,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 79,
+    "at_22": 89,
+    "both": 79,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 56,
+    "at_22": 72,
+    "both": 54,
+    "sent_away_at_22": 2
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 106,
+    "at_22": 106,
+    "both": 106,
+    "sent_away_at_22": 1
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 84,
+    "at_22": 96,
+    "both": 84,
+    "sent_away_at_22": 0
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 145,
+    "at_22": 150,
+    "both": 142,
+    "sent_away_at_22": 3
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 44,
+    "at_22": 46,
+    "both": 40,
+    "sent_away_at_22": 4
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 13,
+    "at_22": 8,
+    "both": 8,
+    "sent_away_at_22": 5
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 99,
+    "at_22": 100,
+    "both": 99,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 27,
+    "at_22": 33,
+    "both": 26,
+    "sent_away_at_22": 1
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "6 water heater on half B": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 205,
+    "at_22": 191,
+    "both": 191,
+    "sent_away_at_22": 13
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 128,
+    "at_22": 94,
+    "both": 93,
+    "sent_away_at_22": 35
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 245,
+    "at_22": 90,
+    "both": 90,
+    "sent_away_at_22": 155
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 108,
+    "both": 108,
+    "sent_away_at_22": 2
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 134,
+    "at_22": 102,
+    "both": 102,
+    "sent_away_at_22": 33
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 191,
+    "at_22": 161,
+    "both": 161,
+    "sent_away_at_22": 30
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 83,
+    "at_22": 56,
+    "both": 50,
+    "sent_away_at_22": 33
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 74,
+    "at_22": 16,
+    "both": 14,
+    "sent_away_at_22": 60
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 107,
+    "at_22": 101,
+    "both": 101,
+    "sent_away_at_22": 6
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 91,
+    "at_22": 44,
+    "both": 43,
+    "sent_away_at_22": 48
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "7 charged to 100%": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 169,
+    "at_22": 126,
+    "both": 126,
+    "sent_away_at_22": 43
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 65,
+    "at_22": 31,
+    "both": 31,
+    "sent_away_at_22": 35
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 31,
+    "at_22": 4,
+    "both": 4,
+    "sent_away_at_22": 27
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 103,
+    "at_22": 95,
+    "both": 95,
+    "sent_away_at_22": 8
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 59,
+    "at_22": 20,
+    "both": 20,
+    "sent_away_at_22": 39
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 104,
+    "at_22": 44,
+    "both": 44,
+    "sent_away_at_22": 60
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 24,
+    "at_22": 2,
+    "both": 2,
+    "sent_away_at_22": 22
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 2,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 2
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 89,
+    "at_22": 68,
+    "both": 68,
+    "sent_away_at_22": 21
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 11,
+    "at_22": 1,
+    "both": 1,
+    "sent_away_at_22": 10
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8 post shared 14 and 10 A": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 169,
+    "at_22": 178,
+    "both": 169,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 68,
+    "at_22": 74,
+    "both": 67,
+    "sent_away_at_22": 1
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 37,
+    "at_22": 39,
+    "both": 32,
+    "sent_away_at_22": 5
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 104,
+    "at_22": 104,
+    "both": 104,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 63,
+    "at_22": 74,
+    "both": 60,
+    "sent_away_at_22": 3
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 102,
+    "at_22": 99,
+    "both": 95,
+    "sent_away_at_22": 7
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 22,
+    "at_22": 16,
+    "both": 14,
+    "sent_away_at_22": 8
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 1,
+    "at_22": 0,
+    "both": 0,
+    "sent_away_at_22": 1
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 89,
+    "at_22": 89,
+    "both": 88,
+    "sent_away_at_22": 1
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 11,
+    "at_22": 11,
+    "both": 9,
+    "sent_away_at_22": 1
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8+1": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 200,
+    "both": 200,
+    "sent_away_at_22": 7
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 151,
+    "at_22": 118,
+    "both": 118,
+    "sent_away_at_22": 33
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 211,
+    "both": 211,
+    "sent_away_at_22": 48
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 128,
+    "both": 128,
+    "sent_away_at_22": 9
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 196,
+    "at_22": 175,
+    "both": 175,
+    "sent_away_at_22": 21
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 105,
+    "at_22": 71,
+    "both": 71,
+    "sent_away_at_22": 34
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 131,
+    "at_22": 32,
+    "both": 32,
+    "sent_away_at_22": 99
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 104,
+    "both": 104,
+    "sent_away_at_22": 6
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 116,
+    "at_22": 70,
+    "both": 70,
+    "sent_away_at_22": 47
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8+2": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 169,
+    "at_22": 191,
+    "both": 169,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 68,
+    "at_22": 90,
+    "both": 67,
+    "sent_away_at_22": 1
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 37,
+    "at_22": 51,
+    "both": 32,
+    "sent_away_at_22": 5
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 104,
+    "at_22": 104,
+    "both": 104,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 63,
+    "at_22": 83,
+    "both": 60,
+    "sent_away_at_22": 3
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 102,
+    "at_22": 135,
+    "both": 97,
+    "sent_away_at_22": 5
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 22,
+    "at_22": 29,
+    "both": 15,
+    "sent_away_at_22": 8
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 1,
+    "at_22": 1,
+    "both": 0,
+    "sent_away_at_22": 1
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 89,
+    "at_22": 92,
+    "both": 88,
+    "sent_away_at_22": 1
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 11,
+    "at_22": 23,
+    "both": 10,
+    "sent_away_at_22": 1
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8+3": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 176,
+    "at_22": 185,
+    "both": 176,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 76,
+    "at_22": 84,
+    "both": 75,
+    "sent_away_at_22": 1
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 50,
+    "at_22": 59,
+    "both": 48,
+    "sent_away_at_22": 2
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 105,
+    "at_22": 105,
+    "both": 105,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 76,
+    "at_22": 90,
+    "both": 75,
+    "sent_away_at_22": 1
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 118,
+    "at_22": 119,
+    "both": 113,
+    "sent_away_at_22": 5
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 32,
+    "at_22": 27,
+    "both": 25,
+    "sent_away_at_22": 7
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 7,
+    "at_22": 2,
+    "both": 2,
+    "sent_away_at_22": 5
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 95,
+    "at_22": 94,
+    "both": 94,
+    "sent_away_at_22": 1
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 16,
+    "at_22": 18,
+    "both": 15,
+    "sent_away_at_22": 0
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8+4": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 176,
+    "at_22": 185,
+    "both": 176,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 76,
+    "at_22": 84,
+    "both": 75,
+    "sent_away_at_22": 1
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 50,
+    "at_22": 59,
+    "both": 48,
+    "sent_away_at_22": 2
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 105,
+    "at_22": 105,
+    "both": 105,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 76,
+    "at_22": 90,
+    "both": 75,
+    "sent_away_at_22": 1
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 118,
+    "at_22": 119,
+    "both": 113,
+    "sent_away_at_22": 5
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 32,
+    "at_22": 27,
+    "both": 25,
+    "sent_away_at_22": 7
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 7,
+    "at_22": 2,
+    "both": 2,
+    "sent_away_at_22": 5
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 95,
+    "at_22": 94,
+    "both": 94,
+    "sent_away_at_22": 1
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 16,
+    "at_22": 18,
+    "both": 15,
+    "sent_away_at_22": 0
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8+5": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 201,
+    "at_22": 207,
+    "both": 201,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 112,
+    "at_22": 149,
+    "both": 112,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 207,
+    "at_22": 259,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 122,
+    "at_22": 136,
+    "both": 122,
+    "sent_away_at_22": 0
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 182,
+    "at_22": 195,
+    "both": 182,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 68,
+    "at_22": 97,
+    "both": 68,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 46,
+    "at_22": 118,
+    "both": 46,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 105,
+    "at_22": 109,
+    "both": 105,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 78,
+    "at_22": 106,
+    "both": 78,
+    "sent_away_at_22": 0
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8+7": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 206,
+    "at_22": 196,
+    "both": 196,
+    "sent_away_at_22": 10
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 133,
+    "at_22": 104,
+    "both": 104,
+    "sent_away_at_22": 29
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 247,
+    "at_22": 134,
+    "both": 134,
+    "sent_away_at_22": 113
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 135,
+    "at_22": 116,
+    "both": 116,
+    "sent_away_at_22": 19
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 186,
+    "at_22": 161,
+    "both": 161,
+    "sent_away_at_22": 25
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 88,
+    "at_22": 56,
+    "both": 56,
+    "sent_away_at_22": 31
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 69,
+    "at_22": 17,
+    "both": 17,
+    "sent_away_at_22": 52
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 106,
+    "at_22": 101,
+    "both": 101,
+    "sent_away_at_22": 5
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 94,
+    "at_22": 44,
+    "both": 44,
+    "sent_away_at_22": 50
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8+1+2": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 206,
+    "both": 206,
+    "sent_away_at_22": 1
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 151,
+    "at_22": 134,
+    "both": 133,
+    "sent_away_at_22": 18
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 214,
+    "both": 214,
+    "sent_away_at_22": 45
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 129,
+    "both": 129,
+    "sent_away_at_22": 7
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 196,
+    "at_22": 184,
+    "both": 184,
+    "sent_away_at_22": 12
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 105,
+    "at_22": 80,
+    "both": 79,
+    "sent_away_at_22": 25
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 131,
+    "at_22": 39,
+    "both": 38,
+    "sent_away_at_22": 94
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 104,
+    "both": 104,
+    "sent_away_at_22": 6
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 116,
+    "at_22": 76,
+    "both": 76,
+    "sent_away_at_22": 41
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8+1+3": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 206,
+    "both": 206,
+    "sent_away_at_22": 1
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 134,
+    "both": 134,
+    "sent_away_at_22": 18
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 254,
+    "both": 254,
+    "sent_away_at_22": 5
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 135,
+    "both": 135,
+    "sent_away_at_22": 1
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 201,
+    "at_22": 184,
+    "both": 184,
+    "sent_away_at_22": 17
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 116,
+    "at_22": 83,
+    "both": 83,
+    "sent_away_at_22": 32
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 190,
+    "at_22": 55,
+    "both": 55,
+    "sent_away_at_22": 136
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 105,
+    "both": 105,
+    "sent_away_at_22": 4
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 127,
+    "at_22": 86,
+    "both": 86,
+    "sent_away_at_22": 41
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8+1+5": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 147,
+    "at_22": 152,
+    "both": 147,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 252,
+    "at_22": 259,
+    "both": 252,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 128,
+    "at_22": 136,
+    "both": 128,
+    "sent_away_at_22": 0
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 198,
+    "at_22": 206,
+    "both": 198,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 107,
+    "at_22": 145,
+    "both": 107,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 149,
+    "at_22": 251,
+    "both": 149,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 105,
+    "at_22": 109,
+    "both": 105,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 98,
+    "at_22": 128,
+    "both": 98,
+    "sent_away_at_22": 0
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8+1+7": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 151,
+    "both": 151,
+    "sent_away_at_22": 1
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 194,
+    "both": 194,
+    "sent_away_at_22": 12
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 146,
+    "at_22": 100,
+    "both": 100,
+    "sent_away_at_22": 45
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 258,
+    "at_22": 116,
+    "both": 116,
+    "sent_away_at_22": 142
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 109,
+    "both": 109,
+    "sent_away_at_22": 1
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 111,
+    "both": 111,
+    "sent_away_at_22": 25
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8+1+2+7": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 205,
+    "both": 205,
+    "sent_away_at_22": 2
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 150,
+    "at_22": 120,
+    "both": 120,
+    "sent_away_at_22": 30
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 258,
+    "at_22": 130,
+    "both": 130,
+    "sent_away_at_22": 128
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 109,
+    "both": 109,
+    "sent_away_at_22": 1
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 114,
+    "both": 114,
+    "sent_away_at_22": 23
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8+5+2": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 201,
+    "at_22": 207,
+    "both": 201,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 112,
+    "at_22": 152,
+    "both": 112,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 207,
+    "at_22": 259,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 122,
+    "at_22": 136,
+    "both": 122,
+    "sent_away_at_22": 0
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 182,
+    "at_22": 200,
+    "both": 182,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 68,
+    "at_22": 104,
+    "both": 68,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 46,
+    "at_22": 132,
+    "both": 46,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 105,
+    "at_22": 109,
+    "both": 105,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 78,
+    "at_22": 109,
+    "both": 78,
+    "sent_away_at_22": 0
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "8r": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 151,
+    "both": 151,
+    "sent_away_at_22": 1
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 197,
+    "both": 197,
+    "sent_away_at_22": 9
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 136,
+    "at_22": 107,
+    "both": 107,
+    "sent_away_at_22": 29
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 254,
+    "at_22": 172,
+    "both": 172,
+    "sent_away_at_22": 82
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 135,
+    "at_22": 123,
+    "both": 123,
+    "sent_away_at_22": 12
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "1+7": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 205,
+    "at_22": 184,
+    "both": 184,
+    "sent_away_at_22": 20
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 125,
+    "at_22": 85,
+    "both": 85,
+    "sent_away_at_22": 40
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 217,
+    "at_22": 57,
+    "both": 57,
+    "sent_away_at_22": 160
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 105,
+    "both": 105,
+    "sent_away_at_22": 4
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 129,
+    "at_22": 86,
+    "both": 86,
+    "sent_away_at_22": 43
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 191,
+    "at_22": 129,
+    "both": 129,
+    "sent_away_at_22": 62
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 93,
+    "at_22": 34,
+    "both": 34,
+    "sent_away_at_22": 60
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 90,
+    "at_22": 5,
+    "both": 5,
+    "sent_away_at_22": 85
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 107,
+    "at_22": 96,
+    "both": 96,
+    "sent_away_at_22": 11
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 103,
+    "at_22": 23,
+    "both": 23,
+    "sent_away_at_22": 80
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "1+5": {
+  "120 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 151,
+    "at_22": 137,
+    "both": 137,
+    "sent_away_at_22": 14
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 254,
+    "both": 254,
+    "sent_away_at_22": 5
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 1
+   }
+  },
+  "108 V": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 203,
+    "at_22": 192,
+    "both": 192,
+    "sent_away_at_22": 11
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 113,
+    "at_22": 95,
+    "both": 94,
+    "sent_away_at_22": 19
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 169,
+    "at_22": 91,
+    "both": 91,
+    "sent_away_at_22": 78
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 107,
+    "both": 107,
+    "sent_away_at_22": 3
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 124,
+    "at_22": 103,
+    "both": 102,
+    "sent_away_at_22": 22
+   }
+  },
+  "50 A post, 20 A to each half": {
+   "Denver": {
+    "nights": 207,
+    "at_20": 207,
+    "at_22": 207,
+    "both": 207,
+    "sent_away_at_22": 0
+   },
+   "Minneapolis": {
+    "nights": 152,
+    "at_20": 152,
+    "at_22": 152,
+    "both": 152,
+    "sent_away_at_22": 0
+   },
+   "Seattle": {
+    "nights": 259,
+    "at_20": 259,
+    "at_22": 259,
+    "both": 259,
+    "sent_away_at_22": 0
+   },
+   "Phoenix": {
+    "nights": 110,
+    "at_20": 110,
+    "at_22": 110,
+    "both": 110,
+    "sent_away_at_22": 0
+   },
+   "Atlanta": {
+    "nights": 136,
+    "at_20": 136,
+    "at_22": 136,
+    "both": 136,
+    "sent_away_at_22": 0
+   }
+  }
+ },
+ "trials": {
+  "8+1, 120 V, as counted": {
+   "Denver": {
+    "at_20": 207,
+    "both": 200,
+    "night": {
+     "lowest": 0.903,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 151,
+    "both": 118,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 259,
+    "both": 211,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 110,
+    "both": 110,
+    "night": {
+     "lowest": 0.919,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 136,
+    "both": 128,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1+7, 120 V, as counted": {
+   "Denver": {
+    "at_20": 207,
+    "both": 207,
+    "night": {
+     "lowest": 0.916,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 152,
+    "both": 151,
+    "night": {
+     "lowest": 0.902,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 259,
+    "both": 259,
+    "night": {
+     "lowest": 0.915,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 110,
+    "both": 110,
+    "night": {
+     "lowest": 0.969,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 136,
+    "both": 136,
+    "night": {
+     "lowest": 0.913,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1, 120 V, half as much heat lost again": {
+   "Denver": {
+    "at_20": 191,
+    "both": 168,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 93,
+    "both": 62,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 90,
+    "both": 25,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 108,
+    "both": 103,
+    "night": {
+     "lowest": 0.904,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 102,
+    "both": 56,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1+7, 120 V, half as much heat lost again": {
+   "Denver": {
+    "at_20": 205,
+    "both": 189,
+    "night": {
+     "lowest": 0.902,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 124,
+    "both": 89,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 216,
+    "both": 76,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 110,
+    "both": 106,
+    "night": {
+     "lowest": 0.904,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 130,
+    "both": 97,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1, 120 V, one shower at 19:00 after all": {
+   "Denver": {
+    "at_20": 198,
+    "both": 192,
+    "night": {
+     "lowest": 0.904,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 108,
+    "both": 96,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 168,
+    "both": 97,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 110,
+    "both": 107,
+    "night": {
+     "lowest": 0.903,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 123,
+    "both": 104,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1+7, 120 V, one shower at 19:00 after all": {
+   "Denver": {
+    "at_20": 207,
+    "both": 205,
+    "night": {
+     "lowest": 0.902,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 152,
+    "both": 130,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 259,
+    "both": 248,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 110,
+    "both": 110,
+    "night": {
+     "lowest": 0.936,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 136,
+    "both": 134,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1, 120 V, dinner at 19:00": {
+   "Denver": {
+    "at_20": 207,
+    "both": 200,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 150,
+    "both": 112,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 259,
+    "both": 198,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 110,
+    "both": 110,
+    "night": {
+     "lowest": 0.917,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 136,
+    "both": 126,
+    "night": {
+     "lowest": 0.902,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1+7, 120 V, dinner at 19:00": {
+   "Denver": {
+    "at_20": 207,
+    "both": 207,
+    "night": {
+     "lowest": 0.912,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 152,
+    "both": 151,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 259,
+    "both": 259,
+    "night": {
+     "lowest": 0.912,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 110,
+    "both": 110,
+    "night": {
+     "lowest": 0.967,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 136,
+    "both": 136,
+    "night": {
+     "lowest": 0.91,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1, 120 V, a tool of 0.6 kW every evening": {
+   "Denver": {
+    "at_20": 174,
+    "both": 111,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 71,
+    "both": 26,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 39,
+    "both": 1,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 104,
+    "both": 92,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 72,
+    "both": 15,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1+7, 120 V, a tool of 0.6 kW every evening": {
+   "Denver": {
+    "at_20": 205,
+    "both": 170,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 128,
+    "both": 63,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 237,
+    "both": 26,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 110,
+    "both": 103,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 133,
+    "both": 59,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1, 108 V, as counted": {
+   "Denver": {
+    "at_20": 196,
+    "both": 175,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 105,
+    "both": 71,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 131,
+    "both": 32,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 110,
+    "both": 104,
+    "night": {
+     "lowest": 0.903,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 116,
+    "both": 70,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1+7, 108 V, as counted": {
+   "Denver": {
+    "at_20": 207,
+    "both": 194,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 146,
+    "both": 100,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 258,
+    "both": 116,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 110,
+    "both": 109,
+    "night": {
+     "lowest": 0.903,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 136,
+    "both": 111,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1, 108 V, half as much heat lost again": {
+   "Denver": {
+    "at_20": 160,
+    "both": 107,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 56,
+    "both": 23,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 27,
+    "both": 1,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 102,
+    "both": 93,
+    "night": {
+     "lowest": 0.902,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 46,
+    "both": 13,
+    "night": {
+     "lowest": 0.904,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1+7, 108 V, half as much heat lost again": {
+   "Denver": {
+    "at_20": 192,
+    "both": 153,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 94,
+    "both": 51,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 96,
+    "both": 14,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 108,
+    "both": 101,
+    "night": {
+     "lowest": 0.905,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 106,
+    "both": 35,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1, 108 V, one shower at 19:00 after all": {
+   "Denver": {
+    "at_20": 170,
+    "both": 146,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 66,
+    "both": 45,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 33,
+    "both": 8,
+    "night": {
+     "lowest": 0.902,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 103,
+    "both": 100,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 61,
+    "both": 31,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1+7, 108 V, one shower at 19:00 after all": {
+   "Denver": {
+    "at_20": 204,
+    "both": 184,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 126,
+    "both": 83,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 237,
+    "both": 55,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 110,
+    "both": 105,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 133,
+    "both": 86,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1, 108 V, dinner at 19:00": {
+   "Denver": {
+    "at_20": 195,
+    "both": 174,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 99,
+    "both": 68,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 119,
+    "both": 30,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 109,
+    "both": 104,
+    "night": {
+     "lowest": 0.902,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 109,
+    "both": 68,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1+7, 108 V, dinner at 19:00": {
+   "Denver": {
+    "at_20": 207,
+    "both": 194,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 149,
+    "both": 99,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 258,
+    "both": 114,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 110,
+    "both": 109,
+    "night": {
+     "lowest": 0.902,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 136,
+    "both": 110,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1, 108 V, a tool of 0.6 kW every evening": {
+   "Denver": {
+    "at_20": 102,
+    "both": 23,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 23,
+    "both": 0,
+    "night": {
+     "lowest": 0.91,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 1,
+    "both": 0,
+    "night": null
+   },
+   "Phoenix": {
+    "at_20": 89,
+    "both": 45,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 11,
+    "both": 1,
+    "night": {
+     "lowest": 0.902,
+     "at_80": 0.0
+    }
+   }
+  },
+  "8+1+7, 108 V, a tool of 0.6 kW every evening": {
+   "Denver": {
+    "at_20": 186,
+    "both": 84,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Minneapolis": {
+    "at_20": 86,
+    "both": 12,
+    "night": {
+     "lowest": 0.9,
+     "at_80": 0.0
+    }
+   },
+   "Seattle": {
+    "at_20": 68,
+    "both": 0,
+    "night": {
+     "lowest": 0.91,
+     "at_80": 0.0
+    }
+   },
+   "Phoenix": {
+    "at_20": 106,
+    "both": 84,
+    "night": {
+     "lowest": 0.903,
+     "at_80": 0.0
+    }
+   },
+   "Atlanta": {
+    "at_20": 93,
+    "both": 7,
+    "night": {
+     "lowest": 0.901,
+     "at_80": 0.0
+    }
+   }
+  }
+ },
+ "hob_late": {
+  "120 V, hob from 19:00, charged to 95%": {
+   "Denver": 207,
+   "Minneapolis": 151,
+   "Seattle": 259,
+   "Phoenix": 110,
+   "Atlanta": 135
+  },
+  "120 V, hob from 19:15, charged to 95%": {
+   "Denver": 207,
+   "Minneapolis": 149,
+   "Seattle": 256,
+   "Phoenix": 110,
+   "Atlanta": 131
+  },
+  "120 V, hob from 19:30, charged to 95%": {
+   "Denver": 199,
+   "Minneapolis": 119,
+   "Seattle": 192,
+   "Phoenix": 106,
+   "Atlanta": 109
+  },
+  "120 V, hob from 19:36, charged to 95%": {
+   "Denver": 123,
+   "Minneapolis": 54,
+   "Seattle": 53,
+   "Phoenix": 81,
+   "Atlanta": 61
+  },
+  "120 V, hob from 19:00, charged to 100%": {
+   "Denver": 207,
+   "Minneapolis": 152,
+   "Seattle": 259,
+   "Phoenix": 110,
+   "Atlanta": 136
+  },
+  "120 V, hob from 19:15, charged to 100%": {
+   "Denver": 207,
+   "Minneapolis": 152,
+   "Seattle": 259,
+   "Phoenix": 110,
+   "Atlanta": 136
+  },
+  "120 V, hob from 19:30, charged to 100%": {
+   "Denver": 207,
+   "Minneapolis": 152,
+   "Seattle": 259,
+   "Phoenix": 110,
+   "Atlanta": 136
+  },
+  "120 V, hob from 19:36, charged to 100%": {
+   "Denver": 207,
+   "Minneapolis": 152,
+   "Seattle": 259,
+   "Phoenix": 110,
+   "Atlanta": 136
+  },
+  "108 V, hob from 19:00, charged to 95%": {
+   "Denver": 207,
+   "Minneapolis": 148,
+   "Seattle": 253,
+   "Phoenix": 110,
+   "Atlanta": 129
+  },
+  "108 V, hob from 19:15, charged to 95%": {
+   "Denver": 205,
+   "Minneapolis": 136,
+   "Seattle": 230,
+   "Phoenix": 108,
+   "Atlanta": 119
+  },
+  "108 V, hob from 19:30, charged to 95%": {
+   "Denver": 108,
+   "Minneapolis": 50,
+   "Seattle": 45,
+   "Phoenix": 73,
+   "Atlanta": 57
+  },
+  "108 V, hob from 19:36, charged to 95%": {
+   "Denver": 0,
+   "Minneapolis": 0,
+   "Seattle": 0,
+   "Phoenix": 0,
+   "Atlanta": 0
+  },
+  "108 V, hob from 19:00, charged to 100%": {
+   "Denver": 207,
+   "Minneapolis": 152,
+   "Seattle": 259,
+   "Phoenix": 110,
+   "Atlanta": 136
+  },
+  "108 V, hob from 19:15, charged to 100%": {
+   "Denver": 207,
+   "Minneapolis": 152,
+   "Seattle": 259,
+   "Phoenix": 110,
+   "Atlanta": 136
+  },
+  "108 V, hob from 19:30, charged to 100%": {
+   "Denver": 207,
+   "Minneapolis": 152,
+   "Seattle": 259,
+   "Phoenix": 110,
+   "Atlanta": 136
+  },
+  "108 V, hob from 19:36, charged to 100%": {
+   "Denver": 207,
+   "Minneapolis": 152,
+   "Seattle": 259,
+   "Phoenix": 110,
+   "Atlanta": 136
+  }
+ }
+}

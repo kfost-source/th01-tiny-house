@@ -4,7 +4,7 @@ Run: python sim/fixings/water_plates.py [mesh] [words]          about a minute e
 import sys
 import garden_floor as G
 import garden_wall as W
-STRIPS = {780: .64, 640: .64, 490: .22, 230: .22}; X = (4440, 4610)
+STRIPS = {780: .64, 640: .64, 490: .22, 230: .22}; X = (4440, 4600)
 LEDGE = [((x, 908), .28) for x in (4440, 4490, 4550, 4600)]; TANK = [(4410, 4630, 870, 945), (4397, 4477, 1000, 1370)]          # garden tank, small_parts.py; four bolts, places along x ASSUMED
 STRAP = [((4427, 1225), .3), ((4427, 1275), .3), ((4445, 1020), .1), ((4445, 1160), .1)]
 
@@ -30,7 +30,9 @@ def upper(h, tp):
     return near(G.run([((x, z), k) for z, k in STRIPS.items() if z > 600 for x in X] + LEDGE, box=(4230, 4676, 450, 1090), plates=[*own.values(), TANK[0]], h=h, tp=tp, cover=None, rail=None, clamp=True, top=.8), own | {"garden's ledge": TANK[0]})
 
 
-JOBS = {"bolts at 4,600, strips": lambda h: sun(False, h, X=(4440, 4600)), "upper strips 100 high": lambda h: sun(False, h, half=50), "upper strips 110 high": lambda h: sun(False, h, half=55), "bolts at 4,600, upper strips 100": lambda h: sun(False, h, half=50, X=(4440, 4600)), "fine, strips of 3": lambda h: upper(h, 3.), "fine, strips of 4": lambda h: upper(h, 4.), "all plates of 5, for the shoe": lambda h: sun(False, h, 5.), "four strips of 3": lambda h: sun(False, h), "one plate of 3 for strips 1 and 2": lambda h: sun(True, h), "rear wall": rear}
+LATE = (4440, 4610)          # plumbing's place of fa05604c, 20 from the plate's end
+JOBS = {"four strips of 3": lambda h: sun(False, h), "one plate of 3 for strips 1 and 2": lambda h: sun(True, h), "all plates of 5, for the shoe": lambda h: sun(False, h, 5.), "fine, strips of 3": lambda h: upper(h, 3.), "fine, strips of 4": lambda h: upper(h, 4.), "rear wall": rear,
+        "bolts at 4,610, strips 100 high": lambda h: sun(False, h, half=50, X=LATE), "bolts at 4,610, strips 110 high": lambda h: sun(False, h, half=55, X=LATE), "bolts at 4,610, one plate": lambda h: sun(True, h, X=LATE), "bolts at 4,610, strips of 3": lambda h: sun(False, h, X=LATE)}
 
 if __name__ == "__main__":
     h = float(next((a for a in sys.argv[1:] if a.isdigit()), 22)); words = [a for a in sys.argv[1:] if not a.isdigit()]

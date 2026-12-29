@@ -46,12 +46,14 @@ Three loops of 25 L, emptied every four weeks, use 19 L a week and hold 54 kg le
 3. **Always cook what stands in the water:** radish, beet, carrot, the white end of green onions.
 4. **Keep leaves dry.** Water only at the roots. A splashed leaf goes out.
 5. **Every two weeks one loop in turn,** so each every six weeks:
-   - **Do it just before that loop's refill, when only about 21 L is left in it** (food study, 25 December). The waste tank then takes 33 L: 21 of loop and 12 of rinsing. **Have 66 L free before you start,** because 33 L must stay free before the dosing machine may feed (ICD-07). The 120 L tank stops filling at 90%, so it has about 94 L at most when empty: 28 L to spare, less if it was not quite empty. The other two loops keep running.
-   - Outlet of the dosing machine off. **Pull the plugs of that loop's pump and of the lamps above it** before draining or spraying.
+   - **Do it just before that loop's refill, when only about 21 L is left in it** (food study, 25 December). That is 33 L to get rid of: 21 of loop and 12 of rinsing. **Loop water is forbidden in every drain of the house:** shower, basin, toilet, kitchen sink and floor funnel (SAF-46, HZ-77). It goes by its [own way outdoors](../reports/gate-3/garden-water-out.md). **Until that way is built and tried, a loop has no allowed change, so no loop is filled.**
+   - **First strip and hand meter: pH 5 or more, and no acid alarm since the last test.** Under 5: stop, [acid in a loop](../reports/gate-3/dosing-rejects.md#acid-in-a-loop-or-on-the-gardens-floor).
+   - **Then the loop's own pump empties it by the button, for this loop alone, down to about 2 L** (a run still to be written by controls; the button before a move stops higher). What stays, and the 12 L of rinsing water, go by the hand pump through the port in the garden's front; the loop pumps rest meanwhile. **Afterwards the other two loops' pumps on again, flow seen.** No sewer: into cans indoors, 13 L in each.
+   - Outlet of the dosing machine off. **Pull the plugs of that loop's pump and of the lamps above it** once it is empty, before spraying or scrubbing.
    - Leaf loop: plants with their lids into a clean tub with 10 L of new solution and an air pump. Do it when a batch of lettuce is cut.
    - Vines and potatoes cannot be moved. Between crops scrub their beds; with plants in them only drain, wipe the tub and refill, pump off for under 30 minutes.
    - Scrub tub, channels and hose. Wet all of it with 3% peroxide from a spray bottle, about half a litre, and keep it wet for 10 minutes (ASSUMED), goggles and gloves on, window open. **First wipe the slime off with a wet cloth and soap, with no spray and no hard brushing, and wear a fitted N95 mask if the water stood warm.** Rinse twice with drinking water.
-   - Pour the 10 L from the waiting tub back into the loop with the plants, not down the drain. **Refill over two days, one delivery of up to 20 L each day,** because the feed tank holds 25 L and the level unit allows 20 at a time. With the 10 L that is about 30 L on the first day; do not start the loop pump before its intake is covered.
+   - Pour the 10 L from the waiting tub back into the loop with the plants; every drain is forbidden for it. **Refill over two days, one delivery of up to 20 L each day,** because the feed tank holds 25 L and the level unit allows 20 at a time. With the 10 L that is about 30 L on the first day; do not start the loop pump before its intake is covered.
    - Check strength and pH, plants back, plugs in last. Peroxide never goes into the dosing machine this way; its own cleaning has its own program.
 6. **Test** the leaf loop, and the sun wall's loop if its fruit is eaten raw, for E. coli every month for the first half year, then every three months and after any illness, repair or standstill. A pump that stood still for a day, or two weeks without a normal refill even with the pump running, counts as a standstill: slimy or wetted leaves go out, the loop is scrubbed, and the count of three clean monthly tests starts again. Limit: none in 100 mL (ASSUMED, stricter than the 126 in 100 mL the review quotes for field crops).
 7. **If E. coli is found, someone was ill, or dirty water got in:** throw away all plants of that loop with their roots, scrub, refill, test again, cook until clean. Changing the water alone falls short, the germs sit on the roots. **After vomiting or diarrhoea do this whatever the test says:** the test does not show viruses.
@@ -64,7 +66,7 @@ Three loops of 25 L, emptied every four weeks, use 19 L a week and hold 54 kg le
 | Who | What |
 | --- | --- |
 | Food study | One loop out of use every two weeks while the other two run: agreed 25 December; root crops of loop 1 to loop 3, or cooked; loop size stays 43 L |
-| Water | 66 L free in the waste tank (120 L) before the change. Can the same LED unit take nutrient water? |
+| Water | The loops' own way outdoors for 33 L a change; every drain of the house is forbidden (SAF-46). Can the same LED unit take nutrient water? |
 | Dosing, controls | The outlet off during the change, then one delivery of up to 20 L on each of two days (M-11) |
 | Electrical | A plug or switch for each loop pump and the lamps above it, in reach; later 19 W for the UV lamp |
 | Requirements | SAF-19 has no word on loops: the test in step 6 is a proposal |

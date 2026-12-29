@@ -3,7 +3,7 @@
 Sizes: chassis/frame-v1.yaml. What that file says only in words, what is chosen here and what is missing: cad/route/trailer.yaml. PROVISIONAL, not a released frame."""
 import math
 import yaml
-from build123d import Align, Box, Circle, Cylinder, Edge, Face, Location, Plane, Polygon, Pos, Rot, Vector, Wire, extrude, make_face
+from build123d import Align, Box, Circle, Cylinder, Edge, Face, Location, Plane, Polygon, Pos, RectangleRounded, Rot, Vector, Wire, extrude, make_face
 from spec import HERE, ROOT, Model, Part, corner
 MIN = (Align.MIN,) * 3; MID = (Align.MIN, Align.CENTER, Align.CENTER)
 F = yaml.safe_load((ROOT / "chassis/frame-v1.yaml").read_text(encoding="utf-8")); D = yaml.safe_load((HERE / "trailer.yaml").read_text(encoding="utf-8")); N, C = D["numbers"], D["chosen"]
@@ -76,7 +76,7 @@ def model(p=None):
     pair("GNK-1022", "End plate of the foot tube", side(line((x[0] + c, z[0]), (x[1], z[0]), (x[1], z[1]), (x[0], z[1]), (x[0], z[0] + c), (x[0] + c, z[0])), q["y"]), steel, True)
     q, c = N["ear"], C["ear"]; pair("GNK-1023", "Ear under the foot tube, for the front end", box([q["x"] - q["t"] / 2, q["x"] + q["t"] / 2], q["y"], [c["low"], b[4]]) - Pos(q["x"], *q["hole"]) * Rot(0, 90, 0) * Cylinder(c["hole"] / 2, 40), steel, True)
     r = F["rails"]; long = r["x"][1] - r["x"][0]; z = sum(r["z"]) / 2; inner, back = r["web"]; add("FRM-1001", "Frame rail", channel(long, r), [Location((r["x"][0], inner, z)), Location((r["x"][1], -inner, z), (0, 0, 180))], **alu)
-    q = N["web_plate"]; pair("FRM-1003", "Plate on the rail's web, inside, front", box(q["inner_x"], [inner - q["t"], inner], q["z"]), alu, True); pair("FRM-1004", "Plate on the rail's web, outside, at the axles", box(q["outer_x"], [back, back + q["t"]], q["z"]), alu, True)
+    q = N["web_plate"]; pair("FRM-1003", "Plate on the rail's web, inside, front", box(q["inner_x"], [inner - q["t"], inner], q["z"]), alu, True); pair("FRM-1004", "Plate on the rail's web, outside, at the axles", box(q["outer_x"], [back, back + q["outer_t"]], q["z"]), alu, True)
     m = F["cross_members"]
     ga = N["guard_arm"]; lap = lambda x: q["t"] if q["inner_x"][0] < x < q["inner_x"][1] else ga["y"][1] - ga["y"][0] if ga["lap_x"][0] < x < ga["lap_x"][1] else 0
     for i, x in enumerate(m["x"]): h = inner - lap(x); add(f"FRM-{1011 + i}", f"Cross-member {i + 1} between the rails, joints not drawn", hollow([x - m["b"] / 2, x + m["b"] / 2], [-h, h], m["z"], T, 1), **alu)
@@ -109,9 +109,30 @@ def model(p=None):
     bw, bh, bt = k["bar"]; s = box([-bw / 2, bw / 2], [0, bt], [z0 - bh / 2, z0 + bh / 2])
     for x in (-dx, dx): s -= Pos(x, 0, z0) * Rot(90, 0, 0) * Cylinder(d / 2, 60)
     add("FRM-1032", "Steel bar behind a front sleeve's lower bolts", s, [Location((x, inner - lap(x) - bt, 0)) for x in xs], **steel)
-    a = F["axles"]; t = a["tubes"]; w = t["box_x"]; s = hollow([0, w], t["y"], t["z"], C["axle_wall"], 1); add("AXL-1001", "Axle tube, arms and hubs not drawn", s, [Location((x - w / 2, 0, 0)) for x in t["x_middle"]], point=(0, t["y"][0], t["z"][0]), **steel)
-    h = a["hangers"]; thick = float(str(h["plate"]).split()[-1])
-    for i, (x, mid) in enumerate(zip(h["x"], t["x_middle"])): pair(f"AXL-{1011 + i}", f"Axle hanger {i + 1}, bolts and clamps not drawn", box(x, [inner - thick, inner], h["z"]) - box([mid - 56, mid + 56], [inner - 20, inner + 9], [h["z"][0] - 1, 400]), steel, True)
+    a = F["axles"]; t = a["tubes"]; w = t["box_x"]; q, v = D["hanger"]["tube"], C["axle_wall"]; long = t["y"][1] - t["y"][0]; high = t["z"][1] - t["z"][0]; s = Pos(w / 2, 0, sum(t["z"]) / 2) * Rot(90, 0, 0) * (extrude(RectangleRounded(w, high, q["corner"]), long / 2, both=True) - extrude(RectangleRounded(w - 2 * v, high - 2 * v, q["corner"] - v), long / 2 + 1, both=True)); add("AXL-1001", "Axle tube, wall 9.53", s, [Location((x - w / 2, 0, 0)) for x in t["x_middle"]], point=(0, t["y"][0], t["z"][0]), **steel)
+    h, k = a["hangers"], D["hanger"]; u = k["tube"]; r, c = u["half"] + u["room"], u["corner"]; mz = sum(u["z"]) / 2; hz = (u["z"][1] - u["z"][0]) / 2 + u["room"]; o = k["outline"]; ring = o + [[-p, q] for p, q in reversed(o)]
+    for i, (x, mid) in enumerate(zip(h["x"], t["x_middle"])):      # the plate closes round the tube, whose corners are round
+        way = [inner - k["t"][("front", "rear")[i]], inner]; gap = Pos(mid, sum(way) / 2, mz) * Rot(90, 0, 0) * extrude(RectangleRounded(2 * r, 2 * hz, c), 60, both=True)
+        pair(f"AXL-{1011 + i}", f"Axle hanger {i + 1}, welded round the tube by the axle's maker; its bolts not drawn", side(line(*[(mid + p, q) for p, q in ring], (mid + ring[0][0], ring[0][1])), way) - gap, steel, True)
+    A = yaml.safe_load((ROOT / "sim/gooseneck/axle_hanger.yaml").read_text(encoding="utf-8")); K = A["knee"]; J = a["knees"]["bar"]; kb = k["knee"]
+    if A["plate"]["t"] != k["t"] or A["plate"]["outline"] != k["outline"] or A["tube"]["wall"]["front"] != C["axle_wall"]: raise SystemExit("axle hangers: trailer.yaml and axle_hanger.yaml differ")
+    Z = yaml.safe_load((ROOT / "sim/floor-pack/dec-055.yaml").read_text(encoding="utf-8"))["fire_floor_at_the_rear_knees"]; jk, cp, fi = Z["jacket"], Z["cap"], k["fire"]; mirror_y = lambda q: [1073 - q[1], 1073 - q[0]]      # house y of the sun side to the frame's door side
+    for i, v in enumerate(("front", "rear")):      # one knee a side: slotted block on the tube, bar on edge, bracket under the hanger's bolts
+        lx, hx = J["low_bolt"]["x"][i], J["high_bolt"]["x"][i]; (ly, lz), (hy, hz) = K["low"], K["high"]; L = math.hypot(hx - lx, hy - ly); frame = Location((lx, ly, 0), (0, 0, math.degrees(math.atan2(hy - ly, hx - lx)))); wide, thick = K["bar"]; f = K["fork"]; gap = f["gap"] + .2
+        def across(r, y0, y1, u, z): return Pos(u, (y0 + y1) / 2, z) * Rot(90, 0, 0) * Cylinder(r, y1 - y0)
+        rise = math.degrees(math.atan2(hz - lz, L)); long = math.hypot(L, hz - lz); hole = [across(kb["bolt"] / 2 + .5, -40, 40, u, z) for u, z in ((0, lz), (L, hz))]
+        bar = Pos(0, 0, lz) * Rot(0, -rise, 0) * Pos(long / 2, 0, 0) * Box(long, thick, wide) + across(wide / 2, -thick / 2, thick / 2, 0, lz) + across(wide / 2, -thick / 2, thick / 2, L, hz) - hole[0] - hole[1]
+        half = f["plate"] + gap / 2; block = box([-f["long"] / 2, f["long"] / 2], [-half, half], [t["z"][1] + .05, f["up"]]) - box([-99, 99], [-gap / 2, gap / 2], [f["slot"], 999]) - hole[0]
+        q = K["foot"]; face = inner - k["t"][v]; shim = A["hold"]["shim"]; x0, x1 = (lx + e for e in q["x"][v]); front = face - shim - q["t"]; e0, e1 = gap / 2, gap / 2 + q["ear"]
+        ears = box([L - kb["ear_back"], L + 200], [-e1, -e0], q["ears_z"]) + box([L - kb["ear_back"], L + 200], [e0, e1], q["ears_z"]) - hole[1]
+        ears = (frame * ears) & box([x0 - 200, x1 + 200], [0, front + .5], [0, 999]); foot = box([x0, x1], [front, face - shim - .05], q["z"]) + ears
+        bolt = lambda y, u, z: across(kb["bolt"] / 2, -y - kb["grip_nut"], y + kb["head"], u, z) + across(kb["across"] / 2, y + .05, y + kb["head"], u, z) + across(kb["across"] / 2, -y - kb["grip_nut"], -y - .05, u, z); shimp = box([x0, x1], [face - shim, face - .05], [q["z"][0] + 6, q["z"][1]])
+        w = jk["wool"]; side_x = [w, fi["ends"][0]][1] if v == "front" else w; ew = e1 + fi["over_ears"][i]; full = frame * bar + foot + shimp + frame * bolt(e1, L, hz); room = box([0, 9999], mirror_y(jk["y"]), jk["z"])
+        wrap = box([x0 - w, x1 + side_x], [front - w, 900], [q["ears_z"][0] - w, 900]) + ((frame * box([L - kb["ear_back"] - w, L + 200], [-ew, ew], [q["ears_z"][0] - w, 900])) & box([0, x1 + side_x], [0, 900], [0, 999])) + frame * (Pos(0, 0, lz) * Rot(0, -rise, 0) * Pos(long - fi["sleeve"] / 2, 0, 0) * Box(fi["sleeve"] + 40, thick + 2 * w, wide + 2 * w)); coat = (wrap & room) - box([0, 9999], [face - .05, 900], [0, 999]) - full
+        coat = max(coat.solids(), key=lambda c: c.volume); hx0, hx1 = h["x"][i]; a0, a1 = mirror_y(cp["y"]); f0, f1 = mirror_y(cp["y_at_the_feet"]); lid = box([hx0, hx1], [a0, a1], cp["z"]) + box([x0, x1], [f0, f1], cp["z"])
+        for n, words, s, m in ((1061, "Jacket of wool in steel foil round a knee's upper end", coat, fi["kg"]["jacket"]), (1063, "Cap of insulating board on a hanger's top", lid, fi["kg"]["cap"])): add(f"AXL-{n + 10 * i}", f"{words}, {v}, door side", s, mass=m, finish="FIN-STEEL-ZINC"); add(f"AXL-{n + 1 + 10 * i}", f"{words}, {v}, sun side", s.mirror(Plane.XZ), mass=m, finish="FIN-STEEL-ZINC")
+        for n, words, s in ((1021, "Knee of the axle hanger, flat bar with round ends", frame * bar), (1023, "Slotted block of a knee, welded on the axle tube", frame * block), (1025, "Bracket of a knee under the hanger's bolts, two ears", foot), (1027, "Shim behind a knee's bracket", shimp), (1029, "Bolt M16 at a knee's low end", frame * bolt(half, 0, lz)), (1031, "Bolt M16 at a knee's high end", frame * bolt(e1, L, hz))):
+            add(f"AXL-{n + 20 * i}", f"{words}, {v}, door side", s, **steel); add(f"AXL-{n + 1 + 20 * i}", f"{words}, {v}, sun side", s.mirror(Plane.XZ), **steel)
     w = D["wheel"]; tyre = Rot(90, 0, 0) * (Cylinder(w["od"] / 2, w["wide"]) - Cylinder(w["rim"] / 2, w["wide"] + 2)); rim = Rot(90, 0, 0) * Cylinder(w["rim"] / 2, 60); at = [Location((x, s * a["wheel_middle_y"], a["hub_z"])) for x in a["hubs"] for s in (-1, 1)]
     add("AXL-1002", "Tyre ST235/80R16, outline", tyre, at, point=(0, w["wide"] / 2, 0), mass=25.4, finish="FIN-RUBBER-BLACK"); add("AXL-1003", "Steel wheel, outline", rim, at, point=(0, 30, 0), mass=w["kg"] - 25.4, finish="FIN-STEEL-ZINC")
     b = F["rear_guard"]["bar"]["box"]; add("GRD-1001", "Rear guard bar", hollow(b[:2], b[2:4], b[4:], C["guard_wall"], 1), **steel); q = ga; lx = q["lap_x"]; s = box(lx, q["y"], q["lap_z"]) + box([lx[1] - 1, b[0]], q["y"], q["z"])
