@@ -8,9 +8,9 @@
 
 **Leaving takes longer than the 1:39 of the time table** (drawn middles, two people):
 
-- **1:53** with the button, the measuring before it and the dirty tanks last.
-- **2:04** with four things the table left out: can, plants, feed tank, eye rinse bag.
-- **2:11 by today's rules,** because the plant food also goes into bottles first. A trial could take that out.
+- **1:51** with the button, the measuring before it and the dirty tanks last.
+- **2:08** with four things the table left out: can, plants, feed tank, eye rinse bag.
+- **2:16 by today's rules,** because the plant food also goes into bottles first. A trial could take that out.
 
 **And with acid aboard, an hour's notice works only where the closed bottle may stay behind.** Until such a place is agreed, the move waits for a trip to a collection point.
 
@@ -44,7 +44,7 @@ All minutes ASSUMED. The work after arriving can wait until the next day, so arr
 | A: 25 L, plain water by float | after one to two days the loops starve | 11 h | 0 | 1:39 | No |
 | B: 25 L, by the machine | | | | | Impossible with the unchanged machine |
 | C: 25 to 61 L, 12 L a delivery | none by sum | 11 h, July 8 | 36 L, 4 min | a few minutes under D | Too thin a reserve; about 2 deliveries a day and 5 L for the can |
-| **D: today's 49 to 109 L, one button** | **none** | **34 h, July 26** | **up to 84 L, 17 min; 13 after a trial** | **1:53** | **Chosen** |
+| **D: today's 49 to 109 L, one button** | **none** | **34 h, July 26** | **up to 84 L, 17 min; 13 after a trial** | **1:51** | **Chosen** |
 
 Each move sends up to 84 L down the drain, with about 170 g of plant food salts, some four days' use. The food table stays: about 0.7 kg lost in a move.
 
@@ -87,7 +87,7 @@ In frost the box needs heat, or the bottle a room that the owner of the place na
 - **On the road 25 L last as before:** 60 hours or more on a normal day, 27 on a hot one, lamps off, pumps in pulses. One day of driving at most.
 - **Before the button, measure strength and pH as today.** Over 2.5: 5 L of plain water into that tank first, then pump. The sun wall with a delivery due goes from 2.6 to 2.2 so, and arrives at about 2.6 after a hot day.
 - **After arriving:** measure again, 5 L of plain clean water into each tank by the next morning (above 2.5 at once), lamps off. That carries them 73 hours on normal days, 32 on hot ones; then 5 L again. **Lamps and feeding come back only with a new bottle of acid, a filled and tried eye rinse and the new water measured.** Each day without lamps costs about a day's harvest.
-- **A delivery that has just begun needs up to 30 minutes** and is let finish, because stopping it fills two cans. Leaving then takes about 2:43. So "leave soon" is a switch of its own: it blocks new deliveries at once. One delivery a day at a fixed hour, best in the evening, keeps the rest of the day free.
+- **A delivery that has just begun needs up to 30 minutes** and is let finish, because stopping it fills two cans. Leaving then takes about 2:47. So "leave soon" is a switch of its own: it blocks new deliveries at once. One delivery a day at a fixed hour, best in the evening, keeps the rest of the day free.
 - **Fruit left on the vine rides along.** Ripe and loose pieces come off, 3 minutes; the rest may drop. The big harvest of the day before is a gain when there is time, and no condition.
 
 **Missing in the time table until now:**
@@ -95,19 +95,19 @@ In frost the box needs heat, or the bottle a room that the owner of the place na
 1. **The 25 L feed tank in the rear corner** hangs a metre up and has to be empty: two valves and a plug, 1 minute, runs out in 3. It holds drinking water. The road weight counts 27 kg of water, all of it elsewhere.
 2. **The eye rinse bag, 22.5 L,** goes empty after the acid has left the house and the can is done, 1 minute, then 3 to 8 alone. It is drinking water that nobody has used, so the shower takes it. It needs an outlet cock wide enough for 5 L a minute, into the shower. Only unused water: after a rinse of eyes its own page counts.
 3. **The can:** inside the acid line above.
-4. **The plant food tanks A, B, C.** Today's rule: before a move into closed, labelled bottles, with goggles, one tank at a time, 10 to 25 minutes, and before the acid, while the eye rinse is still full. That is the step from 2:04 to 2:11. **The cure to try: 2 L at most in each, shut-off closed and cap on, riding in the machine.** A shake and tilt trial with coloured water decides. Until it has passed, the bottles stay.
+4. **The plant food tanks A, B, C.** Today's rule: before a move into closed, labelled bottles, with goggles, one tank at a time, 10 to 25 minutes, and before the acid, while the eye rinse is still full. That is the step from 2:08 to 2:16. **The cure to try: 2 L at most in each, shut-off closed and cap on, riding in the machine.** A shake and tilt trial with coloured water decides. Until it has passed, the bottles stay.
 
 | Leaving, two people | Quick / likely / slow, min | Drawn middle | 8 of 10 |
 | --- | --- | --- | --- |
 | Their table, garden at 25 L | 55 / 88 / 155 | 1:39 | 1:31 to 1:48 |
-| Way D, the button | 65 / 99 / 175 | 1:53 | 1:44 to 2:02 |
-| **With can, plants, feed tank and rinse bag** | 71 / 108 / 191 | **2:04** | 1:55 to 2:13 |
-| **And plant food into bottles, today's rule** | 74 / 114 / 200 | **2:11** | 2:02 to 2:21 |
-| The same, a delivery just begun | 96 / 149 / 245 | 2:43 | 2:33 to 2:54 |
+| Way D, the button | 65 / 98 / 170 | 1:51 | 1:43 to 2:00 |
+| **With can, plants, feed tank and rinse bag** | 75 / 113 / 195 | **2:08** | 2:00 to 2:18 |
+| **And plant food into bottles, today's rule** | 78 / 119 / 206 | **2:16** | 2:07 to 2:25 |
+| The same, a delivery just begun | 98 / 152 / 248 | 2:47 | 2:37 to 2:57 |
 
 The can waits for the loops, because its valve opens only with their pumps off. **Which times count:** the [30-minutes page](quick-to-move-30.md) of the quick-to-move thread sets the steps in a better order and comes out lower; these rows show what the garden adds.
 
-**The order in these sums, by the rules:** outside line in place, measure, button; plant food, then the acid; the can once the loops have run out; the rinse bag only when the can is done too, because its water may hold acid; both dirty tanks last, and their strips are read when nothing more comes. **With an evening's notice** bottles, acid and can go the evening before, and the morning drops back toward 1:53.
+**The order in these sums, by the rules:** outside line in place, measure, button; plant food, then the acid; the can once the loops have run out; the rinse bag only when the can is done too, because its water may hold acid; both dirty tanks last, and their strips are read when nothing more comes. **With an evening's notice** bottles, acid and can go the evening before, and the morning drops back toward 1:51.
 
 ## 4. Lids on for good, vines tied every week
 
@@ -140,4 +140,6 @@ The can waits for the loops, because its valve opens only with their pumps off. 
 
 ## Separate reader
 
-One reader: **accept after mends,** nine findings, all worked in. The worst: the dirty tanks were read as empty before the rinse water had run out; the plant food was bottled with the eye rinse already draining; gas from the dirty tank was missing; the acid's keeping place had lost its words "until it is fetched"; the measuring before leaving had dropped out. The mends took the middle from 1:45 to 1:57, with bottles from 1:55 to 2:10. The reader found the claims on the machine's program and the water sums right. **The mends, and the change to the way outdoors of 2026-12-29, are read by their author only.** The sums moved once more with plumbing's way outdoors: 2:04, with bottles 2:11.
+Second reader, on the way outdoors: **accept after mends,** eight findings worked in. The worst: the rinse bag could be let out while the can still held acid; nothing said what to do with acid in a loop or in the floor tray; one pump for can and eye rinse would have put unknown chemicals near the port. These mends and wiring's shock rule are read by the author only.
+
+One reader: **accept after mends,** nine findings, all worked in. The worst: the dirty tanks were read as empty before the rinse water had run out; the plant food was bottled with the eye rinse already draining; gas from the dirty tank was missing; the acid's keeping place had lost its words "until it is fetched"; the measuring before leaving had dropped out. The mends took the middle from 1:45 to 1:57, with bottles from 1:55 to 2:10. The reader found the claims on the machine's program and the water sums right. **The mends, and the change to the way outdoors of 2026-12-29, are read by their author only.** The sums moved once more with plumbing's way outdoors: 2:08, with bottles 2:16.

@@ -281,6 +281,34 @@ Interior's steps, `reports/gate-2/quick-steps.md` on gate2/plan-5-places (486db8
 
 **Trailer** counts the lower seat's arms and the twist of 2.4 kNm in the guard bar. Until the load tests nobody relies on either step; today's flights count.
 
+## 4i. Steps that turn over into the house (interior's form E), first answer
+
+Interior's `quick-steps.md` at 7e4846ff: pivots on pedestals 125 above the floor. `sim/fixings/step_pedestals.py`, SIMULATED, two people, 1.5 on top, 1.12 in the shares; bolts and beams by hand. **No separate reader yet.**
+
+**The floor alone: no, at both doors. With a hidden beam under each pedestal that hands the load to the frame: yes, about 5.2 kg in all.**
+
+| Way | Front | Rear |
+| --- | --- | --- |
+| Plate 160 wide, 240 or 300 long, 6 thick | 6 times our limit, **fails** | 8 times, **fails** |
+| Plate 400 or 500 long, 8 thick | 5.6 times, **fails** | 7 times, **fails** |
+| **Beam in the floor, standing on the frame** | **0.15** | **0.6** |
+
+**Why:** the push at 125 height tips the pedestal. Together with the weight its outer end presses 12 to 13 kN on the last centimetres of floor before the door, its inner end lifts 7 to 8. A plate only spreads that over soft foam. The push itself is easy for the floor.
+
+| Part, each side | Front | Rear |
+| --- | --- | --- |
+| Beam: aluminium tube 50 x 50 x 3 right under the inner skin, glued in when the panel is made; 130 to 140 MPa, 160 allowed, no weld on it | y 1,700 to 2,110, middle x 1,243 and 1,851 | x 4,150 to 4,650, middle y 893 and 1,386 |
+| **Strut through the floor,** glass-fibre tube 50 x 50 x 6, so the cold stays out | at y 2,090 down to the frame's arm (z -300), **7.8 kN** | at x 4,640 down to the last cross-member (x 4,612 to 4,714), **7.5 kN** |
+| Inner end | bolt M10 down to the frame's bracket a or b, y 1,733, **3.1 kN**: it takes the place of one of the bracket's own bolts | plate 140 x 160 x 6 under the skin at x 4,180, 2.6 kN lift; the frame has nothing to bolt to there |
+| Weight | 1.2 kg | 1.4 kg |
+
+- **Weak spot: the strut's fit.** It has to be shimmed tight once the house stands on the frame, 0.3 of play at most: with 1 of play the floor takes the load first.
+- **Rear, y 893:** the beam runs 3 beside the dosing machine's floor plate (to y 865), and its inner plate has to give way there: 140 wide from y 868. The crates' rings at x 4,575 clash with it; they leave with the crates.
+- **Cheaper still: lower pivots.** Every 25 less in height takes about a fifth off the tipping.
+- **A push on the handrail and sideways loads are left out so far;** interior has no figure yet. The beams have room for about a fifth more.
+- **Trailer counts:** 7.8 kN down on each front arm beside the 6.3 inward; 7.5 kN down at y 893 and 1,386 on the last cross-member; 3.1 kN up on brackets a and b.
+- Slots 30 x 60 x 150: yes, lined with glass fibre. Spring anchors 0.5 kN at z 1,000: yes, one plate 80 x 80 x 4 each, in the 5.2 kg. Lying flight on the road, 0.8 kN up on all points: yes.
+
 ## 5. Weight, line by line
 
 CALCULATED from sizes unless marked.

@@ -1,31 +1,37 @@
 LEAVING, two people, minutes: quick / likely / slow, from deciding to rolling, no evening before
-  target design, tanks emptied first                                   59 / 96 / 164   drawn: middle 107, 8 of 10 99 to 116; within 30: 0%, within 60: 0%
-  and both battery halves fill together in 3 minutes                   57 / 89 / 156   drawn: middle 101, 8 of 10 93 to 110; within 30: 0%, within 60: 0%
-  and tanks stay at travel level all the time: THE LOWEST              55 / 88 / 155   drawn: middle 99, 8 of 10 91 to 108; within 30: 0%, within 60: 0%
-  the same with powered legs                                           53 / 85 / 151   drawn: middle 96, 8 of 10 89 to 104; within 30: 0%, within 60: 0%
-  on its own power, no post to unplug                                  54 / 86 / 152   drawn: middle 97, 8 of 10 89 to 106; within 30: 0%, within 60: 0%
-  THE LOWEST from a stop by day, no straps or ladders to undo          49 / 78 / 138   drawn: middle 88, 8 of 10 80 to 97; within 30: 0%, within 60: 0%
-  in THE LOWEST: what each step is worth, likely minutes if it fell away: look 5, acid 5, tanks 0, rooms 6, waste 6, out 6, hoses 0, steps 3, gas 3, ladders 5, straps 5, under 4, hitch 23, tyres 5, start 5, go 5
+  as counted before, garden always at 25 L: OUT                        55 / 88 / 155   drawn: middle 99, 8 of 10 91 to 108; within 30: 0%, within 60: 0%
+  With the garden's steps and the table, in the best fixed order found:
+  1 BY THE GARDEN'S RULES, nothing the evening before                                       70 / 110 / 191   drawn: middle 124, 8 of 10 115 to 134; within 90: 0%
+  2 as 1, shake trial passed: plant food rides in the machine                                60 / 95 / 166   drawn: middle 108, 8 of 10 99 to 117; within 90: 0%
+  3 as 2, own power, no post to unplug                                                       59 / 93 / 163   drawn: middle 106, 8 of 10 97 to 115; within 90: 0%
+  4 as 1, plant food, acid, can and rinse bag the evening before                             55 / 81 / 142   drawn: middle 94, 8 of 10 87 to 103; within 90: 25%
+  5 as 4, garden pumped down that evening too, lamps off                                     51 / 79 / 138   drawn: middle 90, 8 of 10 83 to 99; within 90: 49%
+  6 as 1, a delivery of plant food just begun                                               90 / 140 / 226   drawn: middle 153, 8 of 10 142 to 164; within 90: 0%
+  7 as 1, from a stop by day, no straps or ladders                                          64 / 101 / 175   drawn: middle 114, 8 of 10 105 to 123; within 90: 0%
+  8 as 2, own power, powered legs too                                                        57 / 90 / 159   drawn: middle 103, 8 of 10 95 to 111; within 90: 1%
+  9 as 1, packing in one piece by both                                                      70 / 110 / 191   drawn: middle 125, 8 of 10 115 to 135; within 90: 0%
+  order of 1: look, stock, acid, measure, tanks, rooms two, bag, waste, plants, rooms, table, out, steps, ladders, straps, gas, hoses, under, hitch, tyres, start, go
+  in 1: minutes of the middle if a step fell away, same order: look 3, stock 17, acid 17, measure 0, tanks 0, rooms two 0, bag 7, waste 10, plants 0, rooms 0, table 0, out 7, steps 5, ladders 6, straps 2, gas 1, hoses 1, under 1, hitch 25, tyres 6, start 5, go 6
+  hands the evening before in 4, one person, likely: 27
   today without the public scale, every step likely: 5:06; first round 3:02
-  hands, likely: 91
+  hands, likely: 176.5
 ARRIVING, two people, minutes, until ready for the night
   target design, rules reworded                                       64 / 102 / 178   drawn: middle 114, 8 of 10 104 to 125; within 30: 0%, within 60: 0%
   and quick filling of the battery: THE LOWEST                         64 / 96 / 170   drawn: middle 108, 8 of 10 98 to 119; within 30: 0%, within 60: 0%
   the same with powered legs                                           64 / 94 / 167   drawn: middle 106, 8 of 10 96 to 117; within 30: 0%, within 60: 0%
   window ladders on fixed foot plates                                  64 / 85 / 149   drawn: middle 96, 8 of 10 87 to 104; within 30: 0%, within 60: 0%
-  on its own power, no post                                            64 / 92 / 165   drawn: middle 105, 8 of 10 95 to 116; within 30: 0%, within 60: 0%
+  on its own power, no post                                            64 / 92 / 165   drawn: middle 105, 8 of 10 95 to 115; within 30: 0%, within 60: 0%
   a calm night without straps, SAF-17 reworded                         64 / 78 / 141   drawn: middle 90, 8 of 10 81 to 99; within 30: 0%, within 60: 0%
   target design, every eye pulled, as today's rule asks              125 / 162 / 239   drawn: middle 175, 8 of 10 165 to 186
   and today's rule: every alarm tested with its own listening time   345 / 382 / 459   drawn: middle 395, 8 of 10 385 to 406
   in THE LOWEST: what each step is worth, likely minutes if it fell away: park 5, cool -1, unhitch 10, away 0, jacks 7, rod 2, straps 18, gas 3, ladders 20, steps 0, hoses 0, inside 2, rear 2, power 11, water 0, alarms 3, hubs 0, drive 2
-WEIGHT, kg
+WEIGHT, kg; base: the shared list, revision 34, which holds every part of this design but the garden's line
                                                   likely  middle to 5,670 under it may leave  hitch  share
-  today, as booked                                  5544    5628       42      60%       33%   1146  20.7%
-  today with the battery's fire floor               5549    5633       37      59%       32%   1146  20.6%
-  today's rear flight out, nothing in its place     5430    5514      156      84%       60%   1149  21.2%
-  TARGET DESIGN, legs by cordless driver            5569    5657       13      53%       27%   1167  21.0%
-  the same with powered legs                        5604    5696      -26      43%       20%   1187  21.2%
-COST, $, likely (low to high): front flight 2,200 (1,300 to 4,200); rear flight 2,200 (1,300 to 4,200); trailer 1,100 (600 to 2,000); front arms and hidden beams 600 (300 to 1,200); wiring 1,450 (700 to 2,500); buttons 1,200 (700 to 2,200); table and stools stay 150 (80 to 300); together 8,900 (4,980 to 16,600)
+  THIS DESIGN, as booked                            5554    5640       30      57%       31%   1176  21.2%
+  with the garden's valves and pipes                5556    5642       28      57%       30%   1176  21.2%
+  and the crates' things and chairs aboard again    5586    5672       -2      49%       24%   1170  20.9%
+  or with powered legs                              5591    5682      -12      47%       22%   1196  21.4%
+COST, $, likely (low to high): front flight 2,200 (1,300 to 4,200); rear flight 2,200 (1,300 to 4,200); trailer 1,100 (600 to 2,000); front arms and hidden beams 600 (300 to 1,200); wiring 1,450 (700 to 2,500); buttons 1,200 (700 to 2,200); together 8,750 (4,900 to 16,300)
 NIGHTS A YEAR WITHOUT STRAPS: forecast gust up to 3 m/s, or 6 on ground dry until morning; airport wind, gust 1.86 times the mean, forecast error 3.5 (twin study's file, unreviewed); in brackets those on which the wind alarm at a real 8 then sends people out
   Denver: 37 (12.3); nights with a real gust under 8: 88
   Minneapolis: 26 (9.9); nights with a real gust under 8: 69

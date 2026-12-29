@@ -4,7 +4,7 @@
 >
 > **NOBODY CAN TOW BY THIS PAGE YET.** Every minute is guessed. Steps ([stopped](23-taking-the-steps-off.md)) need more.
 
-**Two people needed.***
+**Two people needed.* Garden loops filled: the house [stays](9-garden-on-the-road.md).**
 
 **Days before**
 
@@ -24,10 +24,10 @@
 | Two people | Who | Alone | Step |
 | --- | --- | --- | --- |
 | 07:00-07:10 | A | 07:00-07:10 | Meter inside over 12 V direct or 5 V alternating: [card 13](../cards/13-voltage-or-moved.md). Gusts forecast under 13 mph (6 m/s), [card 10](../cards/10-sway-or-burst-tyre.md). Else stay |
-| 07:10-07:30 | B | 07:10-07:30 | Lamps off; garden tanks down to 12, 8, 5 L |
+| 07:10-07:30 | B | 07:10-07:30 | Lamps off; garden tanks low: forbidden today |
 | 07:10-07:20 | A | 07:30-07:40 | Bedding, seats to the truck |
 | 07:20-07:32 | A | 07:40-07:52 | Post breaker off, shore lead in; screens in |
-| 07:30-07:36 | B | 07:52-07:58 | Garden lids, plugs, pump pulses; sink washed |
+| 07:30-07:36 | B | 07:52-07:58 | Garden lids, plugs, pumps off |
 | 07:36-08:14 | A | 07:58-08:36 | Knob to Travel. Drinking tank empty, valve open 3 minutes or more: hot. Mild all the way: [page 15](15-water-after-a-move.md), else [page 11](11-water.md) |
 | 08:14-08:24 | B | 08:36-08:46 | Climate units, hob off; latches, windows; 12 L to cab. **All out** |
 | 08:24-08:50 | both | 08:46-09:12 **helper** | Red switch, roof solar off, one minute, measure; [steps up](23-taking-the-steps-off.md) |

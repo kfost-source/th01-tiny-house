@@ -57,7 +57,7 @@ def test_springs_leave_the_step_down():
 
 
 def test_page_and_results_are_current():
-    E = turnover(); F, R = (sum(E.weights(d).values()) for d in ("front", "rear")); assert f"| {F:.1f}; 11.1 |" in TEXT and f"| {R:.1f} | |" in TEXT and f"**{F + R + 16.3:.1f}**" in TEXT
+    E = turnover(); F, R = (sum(E.weights(d).values()) for d in ("front", "rear")); assert f"| {F:.1f}; 11.1 |" in TEXT and f"| {R:.1f} | |" in TEXT and f"**{F + R + 18.8:.1f}**" in TEXT
     assert (S.HERE / "results.txt").read_text(encoding="utf-8") == S.report() and (S.HERE / "turnover.txt").read_text(encoding="utf-8") == E.report()
 
 
@@ -81,3 +81,12 @@ def test_treads_that_fold_away_swing_and_stay_above_the_lowest_parts():
         d = [U.level(l) for l in ls]; assert all(x["pin_folded"] > U.LOW[side] for x in d) and all(x["lean"] < 0 for x in d[1:]) and 0 < d[0]["catch"] < 1
         for l, x in zip(ls, d): dx = (l[2][0] - l[4][0]) - (l[1][0] - l[3][0]); dz = (l[2][1] - l[4][1]) - (l[1][1] - l[3][1]); assert math.hypot(x["lean"] - dx, l[5] + dz) == pytest.approx(x["link"])      # the same length folded and in use
     assert (U.HERE / "under.txt").read_text(encoding="utf-8") == U.report()
+
+
+def test_doors_and_truck():
+    """By hand, bar's slide at 93 degrees: root of s² - 2 x 280 x sin 3 s = 448² - 280², 365. The leaf keeps room in a gust; nothing overlaps in the truck, its axle stays under the buying rule."""
+    import subprocess, sys
+    sp = importlib.util.spec_from_file_location("rest", ROOT / "sim/quick-steps/rest.py"); Q = importlib.util.module_from_spec(sp); sp.loader.exec_module(Q)
+    for d in ("front", "rear"): r = Q.door(d); assert r["slide_locks_at"] == pytest.approx(365, abs=1) and r["left"] > 20 and r["room_at_the_hinge"] > 5 and r["touches_at"] < 90
+    out = subprocess.run([sys.executable, "turning_steps.py"], cwd=ROOT / "sim/loading", capture_output=True, text=True).stdout; assert "faults: none" in out and "all of it 3858" in out
+    assert (S.HERE / "rest.txt").read_text(encoding="utf-8") == Q.report()

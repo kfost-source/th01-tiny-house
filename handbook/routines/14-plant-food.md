@@ -13,7 +13,7 @@
 
 ## At every fill of the house tank
 
-- [ ] Strip for **alkalinity** ("hardness" is another test) into the water: **up to 2.5 meq/L, about 125 mg/L as calcium carbonate.** More: mix with softer water. At 3.0 the machine delivers nothing.* <!-- dosing -->
+- [ ] Strip for **alkalinity** ("hardness" is another test): **up to 2.5 meq/L, about 125 mg/L as calcium carbonate.** More: mix with softer water. At 3.0 the machine delivers nothing.* <!-- dosing -->
 
 ## Every week, and after each calibration
 
@@ -39,15 +39,17 @@
 
 ## Cleaning the machine, or telling it that the water is new
 
+**Forbidden for now: the tub's water may hold garden water, [banned from every drain](9-garden-on-the-road.md).*** <!-- SAF-46, dosing -->
+
 **[Gas rules](4-weekly.md) first.** <!-- climate, SAF-25 -->
 
-**Up to 11 gal (40 L): into a 16 gal (60 L) tub. Somebody watches it all the time.** Tub, fittings: still to be built.* <!-- dosing -->
+**Up to 11 gal (40 L): into a 16 gal (60 L) tub. Somebody watches it all the time.** Tub, fittings: planned.* <!-- dosing -->
 
 - [ ] **Empty the rear dirty tank first:** 12 gal (45 L) must be free. <!-- dosing, water -->
 - [ ] **Hose, both floats to the tub, cleaning: acid bottle out;** then soda in, mixed as for [the can](17-rejected-food-can.md). <!-- dosing -->
-- [ ] **Cleaning:** After an acid alarm only when an ordinary drain into the can tested 7 or more. <!-- dosing -->
+- [ ] **Cleaning:** after an acid alarm only when an ordinary drain into the can tested 7 or more. <!-- dosing -->
 - [ ] **New water:** the acid bottle stays in, so nobody leaves the room. <!-- dosing -->
-- [ ] Afterwards stir and test with the **hand meter,** cleaner bleaches strips. 7 or more: jug by jug through the funnel behind the machine. <!-- dosing, water -->
+- [ ] Afterwards stir, test with the **hand meter,** cleaner bleaches strips. 7 or more: jug by jug through the funnel behind the machine. <!-- dosing, water -->
 
 ## Acid and a move
 
@@ -59,7 +61,7 @@
 
 **Acid on somebody:** [card 11](../cards/11-somebody-hurt.md). <!-- aid, dosing -->
 
-**Water of an eye rinse:** the dirty tank and every drain are forbidden for it, [its own page](22-water-of-an-eye-rinse.md).* <!-- dosing, water, SAF-46 -->
+**Water of an eye rinse:** every drain is forbidden for it, [its page](22-water-of-an-eye-rinse.md).* <!-- dosing, water, SAF-46 -->
 
 ---
 \* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-16 and M-55 in the [list](../../interfaces/mismatches.md).

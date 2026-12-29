@@ -2,7 +2,7 @@
 
 > **DRAFT. Relying on it is forbidden. House still to be built, every step still to be tested.**
 
-**Acid in old dirty water can make a deadly gas. Smell is no warning: strong gas numbs the nose.** <!-- water, SAF-15 -->
+**Acid, or the garden's sour water, in old dirty water can make a deadly gas. Smell is no warning: strong gas numbs the nose.** <!-- water, SAF-15 -->
 
 1. **Everybody out at once. Leave the doors open on the way.** In bed: out by the bed window. Touch no switch. <!-- water, SAF-15, SAF-40 -->
 2. Go 130 ft (40 m) away, to the side the wind comes from. Count everyone. <!-- NO RULE -->
@@ -14,6 +14,8 @@
 **Acid on skin or in an eye:** [card 11](11-somebody-hurt.md), with water from outside or the sealed water. <!-- aid -->
 
 **Unsure whether acid reached the drain? Do as if it did.** <!-- NO RULE -->
+
+**Garden water in a drain: the same, everybody out.** It is sour too. [Garden water](../routines/9-garden-on-the-road.md) is forbidden in every drain.* <!-- SAF-46, water -->
 
 ---
 \* provisional, may still change. Sources: branches `gate2/quick-drain` and `gate3/garden-safe-food`.

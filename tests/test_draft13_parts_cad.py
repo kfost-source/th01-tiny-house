@@ -233,9 +233,10 @@ def test_no_list_names_a_thing_twice():
     for f in sorted((spec.ROOT / "cad/route").rglob("*.yaml")): yaml.load(f.read_text(encoding="utf-8"), Strict)
 
 
-def test_every_part_keeps_inside_the_road_width():
+def test_every_part_keeps_inside_the_road_width(monkeypatch):
     """2,438 with lamps and everything that stands out, half to each side of the house's middle, which is y 0 in the whole house."""
     from models import house_detail
+    monkeypatch.setenv("TH01_PLAN", str(Path(__file__).resolve().parents[1] / "cad/route/plans/gooseneck-7400.yaml"))
     top = P["limits"]["travel_width"]["value"] / 2; mid = 0; bad = {}
     for q in house_detail.model(P).parts:
         for a in q.at:

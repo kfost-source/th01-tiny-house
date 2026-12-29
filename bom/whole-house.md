@@ -68,7 +68,7 @@ Products found since then, for the owner to judge: [candidates.md](candidates.md
 | T-04 | front legs of 52 kN, rear jacks of 28 kN | 4 | nothing yet | 3 | Trailer |
 | T-07 | six ground anchors with side plates, battery driver, strap gear, test stand | 1 | Kind is named: auger anchor for manufactured homes, 48 or 60 in. No model. About 134 kg in the truck and 20 kg of brackets on the house, ASSUMED. Strap gear and brackets about $1,900, stand and tools $1,100 | 6 | Build plan and service |
 
-The safety list counts 48 of 75 protections without a part (`safety/protections.md`). Most are grouped in the lines above; for nine a candidate stands in the whole list, and a few are only a check, not a part.
+The safety list counts 50 of 77 protections without a part (`safety/protections.md`). Most are grouped in the lines above; for nine a candidate stands in the whole list, and a few are only a check, not a part.
 
 ## 2. Parts that are no longer sold, or were sold out
 

@@ -2,10 +2,33 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shell: the floor after a fire over the hangers (2026-12-29)
+
+- **Parked on four legs, empty, calm or up to 25 m/s, the floor stays up** without foam, lower skin and glue over both rails (x 2,150 to 3,990). Without the middle's lower skin too, conditionally. **It fails once the middle's whole foam is gone, and with people on it once half is gone.** SIMULATED, separate reader's nine findings worked in; `reports/gate-3/floor-after-fire.md`. Strength only: gas, flame and time to leave belong to the heat and fire pages.
+- Proposal: a battery half is live only with all four legs loaded. The rear wall's hold-down bars need 12 bolts, the parts list says 8 to 10. Done in the cloud, still to be copied to Kurt's computer.
+
+## A house that leaves quickly: shared numbers revision 34 (2026-12-29)
+
+- **Weight: 5,640 kg in the middle, 30 under 5,670; the likely weights add up to 5,554, 116 under.** 9 of 10 draws lie between 5,385 and 5,901; 57% under the limit, 31% through the departure check. **The margins of 10 and 7% stay unmet.** CALCULATED from mostly ASSUMED weights ([line by line](gate-1/gooseneck-weight.md)).
+- **Hitch 1,176 kg at the likely weight, 49 under the most the scale may show; 1,200 at 5,670, 25 under.** With everything 100 mm further forward it is over. The axles can go to the rear only from the planned 5,610, so load moved to the rear wall is the cure; pieces and places are still to be named.
+- **Truck 1,882 kg, 159 to spare at a sticker of 4,500 lb;** its rear axle takes 3,858 lb, the buying rule of 4,160 stays.
+- **Decisions joined:** leaving in about 1½ hours (DEC-094) with its trailer part (DEC-095), cold evenings on a post (DEC-096), folding steps that stay on the house (DEC-097), water by hand on a clock (DEC-098). **Every safety rule stays in force word for word;** six carry a proposed new wording, marked OPEN.
+- **Failure table 150 rows, 81 can alone hurt somebody or stop something needed.** New: the panel's contact in the main valve's line (FM-P37) and the wind-up water clock (FM-P38), tested by P-80 and P-81. **New hazard HZ-77:** the garden's loop water in a waste tank lets gas out; it stays out of every drain (SAF-46) until plumbing's way outdoors is judged.
+- **Next free numbers:** DEC-099 (081 controls; 085 and 087 are free again), HZ-78, SAF-52, SYS-020, P-82, FM-P39, FM-C40, FM-W54, FM-K28, PT-77.
+- **Next:** mock-ups of both steps, a timed trial of a departure, the control program's eighth round. Still to be copied to Kurt's computer.
+
+## Wires the control program asked for (2026-12-29)
+
+- **A leak that only the program or the panel sees now shuts the main water valve by wire** ([the page](gate-3/wiring-program-wires.md)). A stopped program leaves the taps dry; a wind-up clock gives water for 15 minutes and stays behind leak tapes, road lock and water lamp. On paper; an electrician still has to judge it.
+- **Seventeen new signal lines** for water lock, rinse, garden tank, drains, front corner and alarm test. 1.4 kg more (ASSUMED).
+- **A confirmed 30 A post is shared 14 A for half A and 10 for half B:** frost nights at or under 80% fall from 83 to 26 a year in Minneapolis, 39 to 2 in Denver, good post (SIMULATED). Without the person's word 12 and 12 stay.
+- **Next:** the program takes over the new names; a smoke alarm with a contact for its own sensor is to be found; travel places' contacts, `box_cool_1` and a tilt sensor are still to be drawn. Hot water and starting a battery half stay forbidden.
+- Still to be copied to Kurt's computer.
+
 ## The garden and a quick move (2026-12-29)
 
 - **25 L all year is out** ([page](gate-4/quick-move-garden.md)): with the refill stopped the first tank is too low after 11 hours, 8 in July (CALCULATED), and the unchanged dosing machine starts no delivery under 19.4 L of room (SIMULATED). **Chosen: today's levels, one button pumps them to 25 L in about 17 minutes,** by a way of their own through the sun wall to the sewer, past both dirty tanks. **Drawn on paper by plumbing ([page](gate-3/garden-water-out.md)); until it is built and tried, loop water is forbidden in every drain (SAF-46, HZ-77), no loop is filled, and a house with filled loops stays where it is.**
-- **Leaving, drawn middle: 1:53 in place of 1:39; 2:04 with can, plants, feed tank and rinse bag, which the time table left out; 2:11 with plant food in bottles, today's rule.** The 30-minutes page orders the steps better and comes out lower. An hour's notice with acid aboard works only where the closed bottle may stay until fetched; otherwise the move waits.
+- **Leaving, drawn middle: 1:51 in place of 1:39; 2:08 with can, plants, feed tank and rinse bag, which the time table left out; 2:16 with plant food in bottles, today's rule.** The 30-minutes page orders the steps better and comes out lower. An hour's notice with acid aboard works only where the closed bottle may stay until fetched; otherwise the move waits.
 - Holder's legs and lids stay on all year; the machine's mixing tank empties itself after each delivery. The way outdoors: +3.35 kg on the house, +2.1 in the truck (ASSUMED).
 - **DEC-057 changed:** the dosing machine's can, cleaning tub and measuring water leave by the same way, by hand pump, only after soda, stirring and strip at pH 7 or more. The floor funnel goes. Until the way is built and tried: machine off, no acid.
 - **Shower and kitchen sink are withdrawn as ways** in five places: moving day, loop hygiene, food safety, the quick-move page and the floor tray's emptying in draft 12. **Open:** shell's word on the hole, wiring's chain of contacts, all trials. Handbook pages 3, 9, 14 and 17 wait for the guides thread. Every ban stays.
@@ -27,9 +50,9 @@
 
 - **[Page](gate-2/quick-steps.md), files `sim/quick-steps/`, branch `gate2/plan-5-places`.** Answers interior's brief of DEC-094. **Chosen: one stiff flight a door that turns over into the house and lies on the floor for the road.** A step that is up leaves its door free; one person tips it out from inside. Lowest part 162 above the ground.
 - **Dropped:** a flight that stands in the doorway (shuts the door), treads on links under the floor (reader: clash with the frame, ice). Their sums stay in the folder.
-- **Weight: 16 kg more than what they replace,** arms, hidden beams, covers and skirts counted; middle case about 5,659 of 5,670 kg. Plates over the sill are solid glass fibre, as wiring asks.
+- **Weight: 6.5 kg more than what they replace,** arms, hidden beams, covers, skirts and a stay for the front door counted. Table, stools, the crates' things and the chairs ride in the truck, 30.5 kg less in the house ([DEC-097](../decisions/DEC-097.md), [load list](gate-4/loading-plan.md)): middle case about 5,625 of 5,670 kg by the shared numbers.
 - **Today's rear steps stay out of use:** the outdoor units moved to y 1,500, so landing rail and stand of DEC-092 clash there. The stand falls away with the new flights.
-- **Next:** trailer and shell say yes (shell with a hidden beam under each pedestal); read three times, accepted after mends; next doors on second stop and slots; then handrail, catches, drawing, wooden mock-up. No step counts as a way out before its trial.
+- **Next:** trailer and shell say yes (shell with a hidden beam under each pedestal); read three times, accepted after mends; both doors pass with the leaf held at 93 degrees; next the parts list for CAD and the wooden mock-up. No step counts as a way out before its trial.
 
 ## Outdoor climate units inside the road width (2026-12-29)
 
@@ -60,11 +83,10 @@
 - **Owner's wish:** solar on the roof only, no set-up and reverse set-up. **"At once" is out of reach while people sleep aboard.** Two people, likely, ASSUMED minutes: leaving 5:36 today, 3:32 proposed (3:02 once the house's own scale is proven); arriving for a night 4:45 and 3:24, alarm tests of 3:48 on top.
 - **Proposal** ([page](gate-4/quick-to-move.md)): rear steps ride folded on the rear wall; anchors, front steps, ladders, prop stay at the place where people sleep; small parts built in.
 - **Weight without ground panels, axle hangers' 19 kg counted: middle 5,637, 33 under 5,670; likely 5,543; hitch 1,135 kg** (CALCULATED). Front steps on the house as well: 70 over.
-- **Second round, from a target of 30 minutes** ([page](gate-4/quick-to-move-30.md)): out of reach; the lowest found at a prepared place is 1:39 for leaving and 1:48 for arriving (drawn middles). Held there by hitching with its tests, straps and ladders, and power off and on. Glass-fibre flights at both doors (a metal one fails wiring's wet rule), tanks and garden at travel level; middle weight 5,657, 13 under, only with 30.5 kg of crates and chairs out of the house, 17 over with them; parts about $8,900 (5,000 to 16,600), ASSUMED, the owner's card said $3,400. Both flights turn in over the sill (interior, form E): somewhat worse to walk down than today, and they count only after mock-up, load and wet tests. Arriving so has no allowed form until SAF-05, 17, 40, 41, 45, 50 and "no power with straps on" are settled by their owners, an electrician, a fire and a structural engineer. Two separate readers, 11 and 8 findings in, mends read by the author only. Garden, controls and water still to answer.
+- **Second round, from a target of 30 minutes** ([page](gate-4/quick-to-move-30.md)): out of reach; the lowest found at a prepared place is 2:04 for leaving with everything on the day, 1:48 once a shake trial lets the plant food ride along, 1:34 to 1:43 with 27 minutes of work the evening before, all without the minutes for the garden's line outdoors, and 1:48 for arriving (drawn middles). Held there by hitching with its tests, straps and ladders, and power off and on. Glass-fibre flights at both doors (a metal one fails wiring's wet rule), tanks at travel level, garden pumped down by one button through a line of its own outdoors; **until that is built and tried, a house with filled loops stays put (SAF-46);** middle weight 5,640 by the shared list, 30 under, only with 30.5 kg of crates' things and chairs in the truck, 2 over with them aboard; the garden's line outdoors has no weight or minutes yet; parts about $8,800 (4,900 to 16,300), ASSUMED, the owner's card said $3,400. Both flights turn in over the sill (interior, form E): somewhat worse to walk down than today, and they count only after mock-up, load and wet tests. Arriving so has no allowed form until SAF-05, 17, 40, 41, 45, 50 and "no power with straps on" are settled by their owners, an electrician, a fire and a structural engineer. Three separate readers, 11, 8 and 6 findings in, mends read by the author only. Garden is in; controls and water still to answer.
 - **Unproven:** hinge, jaws and crank of the rear steps are an idea; the packet leans and stands about 330 deep. A stop by day with the rear steps alone waits for a fire engineer (SAF-01). Rules SAF-05 and SAF-50 need new wording for it. All bans stay.
 - **The owner chose the second round's design on 2026-12-29, DEC-094.** The first round's folded rear flight is dropped. **Next:** [who works out what](gate-4/quick-to-move-briefs.md).
 - One separate reader, 12 findings worked in, mends read by the author only. **Files:** `sim/quick-move/`. Still to be copied to Kurt's computer.
-
 ## Battery's fire floor makes room for the hangers' knees (2026-12-29)
 
 - **Answer: a notch only at the two rear knees, and only in the loose edge strip.** The front knees end 69 mm ahead of the fire floor. The main board moves its edges 90 mm inward (y 480 to 1,666) and stays whole; a removable closing piece fills the place at each rear knee.
@@ -95,7 +117,7 @@
 - **Two dangers entered on 2026-12-29:** on its legs without straps the house holds a real gust of 13 m/s on dry ground, 13.5 before (shell, deep cold); the forecast limit of 6 stays, with nothing to spare. And bare axle hangers lead a battery fire's heat past the fire floor: 5 to 6 minutes instead of 30, and less than three times the slowest way out (SAF-01, SAF-10, unmet; no minute is time to stay).
 - **Known, for the next count:** wiring about 2 kg lighter (two solar controllers in place of four, not taken off yet, so the list is on the careful side); 5 kg for the fire floor at the hangers' knees; build steps F1 and R2 follow the battery's new drawing (packer 10, bolts from the inside); outdoor units 60 mm toward the sun side, and with them new rear steps.
 - **Next:** leaving in about 1½ hours, the owner's newest choice (DEC-094); control program's round 8; house draft 13.
-- **Next free numbers:** DEC-098 (085 and 087 are free again; 081 controls and 097 the folding steps are given out), HZ-78, SAF-52, SYS-020, P-80, FM-P37, FM-C40, FM-W54, FM-K28, PT-77.
+- **Next free numbers:** see the first section.
 - Still to be copied to Kurt's computer.
 
 ## Climate: the battery mark on a frost night, and the outlet's drip (2026-12-29)
@@ -239,6 +261,7 @@
 - **Packing page follows DEC-084 and DEC-092 (2026-12-29):** 517 kg, rack 74.2 of 75 kg, at least 4,160 lb left on the truck's rear axle, heights provisional until measured on a real truck; new picture `sim/loading/truck-with-steps.svg`.
 - **Ground panels are out of the owner's pages (DEC-093, 2026-12-29):** the evening before a move takes 2 hours 10 in place of 2 hours 50, one person's set-up 3.2 hours in place of 3.6, pack-down 3.0 in place of 3.4, all ASSUMED; the moving day itself stays as it was. Both crates always ride along, even empty, because they carry the rear handrail.
 - **Living without a hookup, owner's guide 5 (2026-12-29):** its table held an older, kinder count. Now 182 to 278 days a year need outside power without a garden, 258 to 329 with the garden's machines (SIMULATED by wiring). Plugging in: house end first, hatch shut, post last; the dosing can: both plugs out first, back last.
+- **Garden water in the owner's pages (2026-12-29):** forbidden in every drain (SAF-46), so a house with filled loops stays put; pages 2, 4, 9, 10, 11, 14, cards 4 and 14, guide 4 changed. Cleaning the dosing machine rests until plumbing has judged the tub's water (`reports/gate-4/owner-guides.md`).
 - **Rear steps out of use in the owner's pages (2026-12-29):** the moved outdoor units stand where the landing rail and the stand need room. Until a new design has passed its trials nobody sleeps, cooks or plugs in; a sign for the glass door is worded on page 21 (`reports/gate-4/owner-guides.md`, last section). Open: a red bar that lifts off with one hand, the new steps themselves.
 - **Bedtime on a post in the owner's pages (2026-12-29):** a battery half under 90% at 20:00 means leave then; the reading at 22:00 only confirms (SIMULATED, `sim/controls/evening_mark.py`, provisional). With the full garden few cold nights pass: Denver 57 of 207, Minneapolis 4 of 152, Seattle none of 259, as planned. **Cure (climate, `reports/gate-3/cold-evenings.md`, SIMULATED): showers over by 16:00, hob off by 19:30 (now on the winter page) and the post shared 14 and 10 A: 200, 118 and 211 nights at 22:00.** New too: what to move when the hitch is too light, the leak tape's plug, panels on the ground forbidden.
 - **Steps at both doors, with the stand (2026-12-29):** pages 19 and 23 give the order the trial will test. Nobody takes a flight off or hangs one before that. A separate reader's 15 findings are worked in or listed; the mends are read by their author only. Open: the clock leaves out the stand's minutes, 95 off and 90 on by the interior's count (ASSUMED).
@@ -331,7 +354,7 @@
 - **Glass door's stay:** its eye holds with two through-bolts and a plate 240 x 160 x 6 in the wall (0.92 of our limit, eye at y 420). **A third strap over crates and steps** keeps both down when one is lost; without it the floor would be over our limit where they land (page, section 4e).
 - **Water treatment's five wall plates: yes,** rear bolts at x 4,600 (section 4). **Outdoor units 60 toward the sun side: yes,** uprights at y 1,655 and 2,109 (section 4f).
 - **House without ground panels in wind:** on its own legs wet 10 stands, **dry falls from 13.5 to 13 in deep cold;** six straps at 15 stand (section 4g).
-- **New folding steps:** the front one's floor pivots are on hold, interior moves that step to the frame; the rear one's catches hold (section 4h). SAF-08 and both load tests stay unmet.
+- **New folding steps:** the front one's floor pivots are on hold, replaced by steps that turn over into the house: the floor alone fails under their pivots, hidden beams that stand on the frame hold, about 5.2 kg (section 4i, first answer, no reader yet). SAF-08 and both load tests stay unmet.
 - **Weight: 6.1 kg in,** line by line in [the page](gate-3/shell-open-points.md); the garden floor's 26.9 kg are booked already.
 - **Next:** CAD, fixing list, shared numbers. Pull test PT-56 with the foam block. SAF-08 stays unmet. Still to be copied to Kurt's computer.
 
