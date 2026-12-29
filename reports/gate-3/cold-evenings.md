@@ -1,0 +1,87 @@
+# Cold evenings on a post: passing the 90% test at 20:00
+
+> 2026-12-29, climate. SIMULATED on wiring's hourly house, design stage. Nobody sleeps aboard today, and at 3 °C or colder nobody stays until the outdoor trays have passed their cold test. The protection stays as strict as it is: both battery halves at 90% at 20:00, and again at 22:00.
+
+**Result: three steps, no new part and no food lost, bring nearly every cold night through on a good 30 A post:**
+
+1. **Share the post's 24 A as 14 for half A and 10 for half B,** in place of 12 and 12 (wiring's idea; a setting on the inverters' panels).
+2. **On cold nights both showers are over by 16:00** in place of 19:00. The water heater runs as always.
+3. **Charge to 100% on cold afternoons** in place of 95%. Open: the battery maker's word on it is unread.
+
+| Nights a year that pass at 20:00 and still at 22:00 | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
+| --- | --- | --- | --- | --- | --- |
+| Cold nights, coldest hour -5 to +10 °C | 207 | 152 | 259 | 110 | 136 |
+| **As planned today,** good post | 55 | 4 | 0 | 75 | 2 |
+| **Steps 1 and 2, good post** | **200** | **118** | **211** | **110** | **128** |
+| **All three, good post** | **207** | **151** | **259** | **110** | **136** |
+| As planned, weak post (108 V) | 7 | 0 | 0 | 18 | 0 |
+| Steps 1 and 2, weak post | 175 | 71 | 32 | 104 | 70 |
+| All three, weak post | 194 | 100 | 116 | 109 | 111 |
+
+**Recommendation:** steps 1 and 2 now, step 3 as soon as the maker's word is read. **Step 3 matters for people:** with 1 and 2 alone 33 nights a year in Minneapolis and 48 in Seattle pass at 20:00 and fail at 22:00, so people leave late; with it 1 and 0. **A good 30 A post is enough; keep 50 A out of the design.**
+
+## Is the guides' count right?
+
+Yes. `sim/controls/evening_mark.py` was run again and gives the same: 70, 8, 0, 79 and 3 nights pass at 20:00 on a good post. The first figures passed on (57, 4, 0) are the nights at 90% at 22:00.
+
+**Why it fails.** Both halves stand full at 95% all afternoon, so charging earlier in the day brings nothing. Half B stays there. **Half A alone falls,** because hot water, sockets, heating and most relays meet on it: 1.5 to 1.7 kW from 18:00 and 1.9 to 2.3 from 19:00, against 1.44 from the post. And from 95% to 90% there are only 0.5 kWh.
+
+## The cures, one by one
+
+Nights at 20:00 / still at 22:00, good post.
+
+| Cure | Denver | Minneapolis | Seattle | Price |
+| --- | --- | --- | --- | --- |
+| As planned | 70 / 55 | 8 / 4 | 0 / 0 | |
+| **2. Showers over by 16:00** | 187 / 149 | 89 / 45 | 75 / 8 | a habit |
+| **1. Post shared 14 and 10 A** | 169 / 169 | 68 / 67 | 37 / 32 | a setting |
+| **3. Charged to 100%** | 169 / 126 | 65 / 31 | 31 / 4 | maker's word open |
+| **1 and 2** | 207 / 200 | 151 / 118 | 259 / 211 | |
+| **1, 2 and 3** | **207 / 207** | **152 / 151** | **259 / 259** | |
+| Lamps burn 2:00 to 18:00, same light | 86 / 76 | 14 / 9 | 1 / 0 | light and pumps while people sleep |
+| 1, 2 and those lamps | 207 / 206 | 152 / 134 | 259 / 254 | the way back if 100% is refused |
+| Lamps rest 17:00 to 22:00 | 86 / 76 | 14 / 9 | 1 / 0 | 5 of 16 lamp hours lost; grams uncounted |
+| Garden unit helps earlier (2 points apart) | 70 / 59 | 8 / 4 | 0 / 0 | little gained: it rests while the hob is on |
+| Sockets on half B | 180 / 180 | 79 / 79 | 56 / 54 | wires; half B has two of the six roof panels, so days on own power change |
+| 2 and sockets on half B | 207 / 207 | 151 / 137 | 259 / 254 | the same |
+| Heater rests 17:00 to 22:00, with 1 and 2 | 207 / 207 | 152 / 151 | 259 / 259 | **refused:** the tank cools under 55 °C and the germ lock (SAF-12) shuts the hot tap for about 4 h every evening (separate reader, `gas_and_heater.py`) |
+| Water heater on half B | 205 / 191 | 128 / 93 | 245 / 90 | refused by wiring: it meets the hob, 2.55 kW on an inverter of 2.4 |
+| 50 A post, 20 A for each half | 207 / 207 | 152 / 152 | 259 / 259 | about 6 kg in the house, 5 in the cord, $1,000 (wiring, ASSUMED); many places have only 30 A |
+
+**Food lost by the choice: none.** The garden's lamps, pumps and climate stay untouched. Resting the lamps is among the weakest cures and the only one that costs food.
+
+## When people live otherwise
+
+Nights that pass at 20:00 and 22:00, all three steps, good post:
+
+| | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
+| --- | --- | --- | --- | --- | --- |
+| As counted | 207 | 151 | 259 | 110 | 136 |
+| Dinner at 19:00 | 207 | 151 | 259 | 110 | 136 |
+| One of two showers at 19:00 after all | 205 | 130 | 248 | 110 | 134 |
+| **House loses half as much heat again** | 189 | **89** | **76** | 106 | 97 |
+| **A tool of 0.6 kW every evening, 0.3 counted** | 170 | **63** | **26** | 103 | 59 |
+
+- **A leaky house, a weak post or a strong tool in the evening still sends people away on many nights.** The test finds that out by itself, partly only at 22:00. Rule of thumb: from 17:00 to 22:00 no heater, hair dryer or big tool on the sockets.
+- **A late hob hits half B, and 10 A makes that worse.** Counted by the minute with 95%: hob off by 19:38, 149 of 152 nights still hold in Minneapolis; hob until 19:59, 54. With 100%: all of them. So until step 3 stands: **hob off by 19:30 on cold nights.**
+- **On nights that passed, the lower half stayed at 89.5% or more until 7:00** in every case counted, so the siren at 80% stays silent.
+- **On a weak post many passes are close.** The separate reader found 49 of 172 in Seattle within one point (counted with the resting heater). A meter that reads 2 points high lets such nights through; the night siren at 80% stays as the second line.
+
+## What it costs elsewhere
+
+- **Half B gets less from the post in deep cold.** Its lowest level in Minneapolis falls from 73% to about 40% on a good post, from 32 to 28% on a weak one, where 8 kWh a year of lamp light and extra fresh air are lost. Those are nights on which nobody is aboard.
+- **Smaller outlets and one inverter out:** the other settings of `system.yaml` count as before. 10 A lies close to the least of 9.5 A that the maker allows (wiring).
+
+## Asked of others
+
+- **Wiring:** `shore_limits` 14 and 10 in `electronics/power/system.yaml`, and in `post_hour.py`; half B's single minutes with 10 A; the battery maker's word on 100%.
+- **Control program:** `charge to` as a setting that stays at 95% until that word is read; then 100% by 17:00 on a post when the night's forecast is under 10 °C.
+- **Guides:** card 4 and the winter page: "Cold night: showers done by 4 pm, hob off by 7:30 pm, no big tool after 5 pm." The test itself stays word for word.
+
+## Unproven
+
+- A separate reader checked the first version (clock, patching, energy sums hold) and found the germ lock and the late hob; this version answers both and is read by its author only.
+- Hourly means, one course of the day (ASSUMED), no sun counted; the tool of 0.3 kW on the sockets is a guess and decides much (table above). Trial: a week of cold evenings on a real post with nobody staying, meters read every minute.
+- Battery's real charge at 95 to 100% is slow; the 100% rows let it run at full speed, so they are the best case.
+
+Rerun: `sim/controls/evening_cures.py` (two minutes), results in `evening_cures.json`; `tests/test_evening_cures.py`.

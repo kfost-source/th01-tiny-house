@@ -2,6 +2,13 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Cold evenings on a post: a cure for the 90% test (2026-12-29)
+
+- **Few cold nights pass the test at 20:00 as planned (Minneapolis 4 of 152, Seattle none), because half A alone falls:** hot water, sockets and heating meet on it. [The page](gate-3/cold-evenings.md), SIMULATED.
+- **Proposal, no part and no food lost:** post's 24 A shared 14 and 10, showers over by 16:00, charge to 100% on cold afternoons. Good 30 A post: Denver 207 of 207, Minneapolis 151 of 152, Seattle 259 of 259. The first two steps alone: 200, 118, 211.
+- **Still fails often:** weak post, leaky house, a strong tool in the evening. The test itself stays as strict as it is.
+- Next: wiring's settings, the battery maker's word on 100%, a line on card 4, a week's trial on a real post. A separate reader checked the first version; the mends are read by their author only. Still to be copied to Kurt's computer.
+
 ## Solar on the roof only, shared numbers revision 33 (2026-12-29)
 
 - **The owner decided: solar panels on the roof only, and a house that moves without a set-up routine ([DEC-093](../decisions/DEC-093.md)).** The eight ground panels, their straps, anchors, two controllers and leads leave the design. New rule SYS-019: no part may need a set-up or pack-away step for a move, unless that step protects people.
