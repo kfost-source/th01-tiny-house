@@ -2,6 +2,15 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Making the house quick to move, a proposal (2026-12-29)
+
+- **Owner's wish:** solar on the roof only, no set-up and reverse set-up. **"At once" is out of reach while people sleep aboard.** Two people, likely, ASSUMED minutes: leaving 5:36 today, 3:32 proposed (3:02 once the house's own scale is proven); arriving for a night 4:45 and 3:24, alarm tests of 3:48 on top.
+- **Proposal** ([page](gate-4/quick-to-move.md)): rear steps ride folded on the rear wall; anchors, front steps, ladders, prop stay at the place where people sleep; small parts built in.
+- **Weight without ground panels, axle hangers' 19 kg counted: middle 5,637, 33 under 5,670; likely 5,543; hitch 1,135 kg** (CALCULATED). Front steps on the house as well: 70 over.
+- **Second round, from a target of 30 minutes** ([page](gate-4/quick-to-move-30.md)): out of reach; the lowest found is about 1½ hours each way at a prepared place (drawn middle 1:33 and 1:34). Held there by hitching with its tests, straps and ladders, and power off and on. Bought folding front step, light rear step, tanks and garden at travel level; middle weight 5,625, 45 under; parts about $3,400, ASSUMED. Arriving so has no allowed form until SAF-05, 17, 40, 41, 45, 50 and "no power with straps on" are settled by their owners, an electrician, a fire and a structural engineer. One separate reader, 11 findings in, mends read by the author only.
+- **Unproven:** hinge, jaws and crank of the rear steps are an idea; the packet leans and stands about 330 deep. A stop by day with the rear steps alone waits for a fire engineer (SAF-01). Rules SAF-05 and SAF-50 need new wording for it. All bans stay.
+- **The owner chose the second round's design on 2026-12-29, DEC-094.** The first round's folded rear flight is dropped. **Next:** [who works out what](gate-4/quick-to-move-briefs.md).
+- One separate reader, 12 findings worked in, mends read by the author only. **Files:** `sim/quick-move/`. Still to be copied to Kurt's computer.
 ## Solar on the roof only, shared numbers revision 33 (2026-12-29)
 
 - **The owner decided: solar panels on the roof only, and a house that moves without a set-up routine ([DEC-093](../decisions/DEC-093.md)).** The eight ground panels, their straps, anchors, two controllers and leads leave the design. New rule SYS-019: no part may need a set-up or pack-away step for a move, unless that step protects people.

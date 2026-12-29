@@ -1,0 +1,31 @@
+LEAVING, two people, minutes: quick / likely / slow, from deciding to rolling, no evening before
+  target design, tanks emptied first                                   56 / 92 / 157   drawn: middle 103, 8 of 10 95 to 111; within 30: 0%, within 60: 0%
+  and the battery's capacitors fill in 1 to 3 minutes                  53 / 84 / 148   drawn: middle 96, 8 of 10 88 to 105; within 30: 0%, within 60: 0%
+  and tanks stay at travel level all the time: THE LOWEST              51 / 83 / 147   drawn: middle 93, 8 of 10 86 to 102; within 30: 0%, within 60: 0%
+  the same with powered legs                                           49 / 80 / 143   drawn: middle 91, 8 of 10 83 to 99; within 30: 0%, within 60: 0%
+  THE LOWEST from a stop by day, no straps or ladders to undo          45 / 73 / 130   drawn: middle 82, 8 of 10 75 to 91; within 30: 0%, within 60: 0%
+  in THE LOWEST: what each step is worth, likely minutes if it fell away: look 5, acid 5, tanks 0, rooms 6, waste 6, out 3, hoses 3, steps 2, gas 2, ladders 5, straps 5, under 4, hitch 23, tyres 5, start 4, go 5
+  today without the public scale, every step likely: 5:06; first round 3:02
+  hands, likely: 87
+ARRIVING, two people, minutes, until ready for the night
+  target design, rules reworded                                        64 / 92 / 158   drawn: middle 101, 8 of 10 91 to 111; within 30: 0%, within 60: 0%
+  and quick filling of the battery: THE LOWEST                         64 / 84 / 149   drawn: middle 94, 8 of 10 85 to 104; within 30: 0%, within 60: 0%
+  the same with powered legs                                           64 / 82 / 146   drawn: middle 92, 8 of 10 82 to 102; within 30: 0%, within 60: 0%
+  a calm night without straps, SAF-17 reworded                         64 / 66 / 120   drawn: middle 76, 8 of 10 68 to 84; within 30: 0%, within 60: 0%
+  target design, every eye pulled, as today's rule asks              125 / 152 / 219   drawn: middle 162, 8 of 10 152 to 173
+  and today's rule: every alarm tested with its own listening time   345 / 372 / 439   drawn: middle 382, 8 of 10 372 to 392
+  in THE LOWEST: what each step is worth, likely minutes if it fell away: park 5, cool -1, unhitch 11, away 0, jacks 5, straps 18, gas 4, ladders 18, steps 1, hoses 1, inside 2, start 4, water 0, alarms 3, hubs 0, drive 2
+WEIGHT, kg
+                                                  likely  middle to 5,670 under it may leave  hitch  share
+  revision 33 as it stands                          5535    5619       51      63%       36%   1144  20.7%
+  with the axle hangers' 19 kg                      5554    5643       27      57%       30%   1144  20.6%
+  today's rear flight out, nothing in its place     5464    5553      117      77%       51%   1154  21.1%
+  TARGET DESIGN, legs by cordless driver            5533    5625       45      61%       34%   1162  21.0%
+  the same with powered legs                        5568    5665        5      51%       26%   1182  21.2%
+COST, $, likely (low to high): front step 1,000 (600 to 1,800); rear step 800 (400 to 1,500); drivers 400 (250 to 600); buttons 1,200 (700 to 2,200); together 3,400 (1,950 to 6,100)
+NIGHTS A YEAR WITHOUT STRAPS: forecast gust up to 3 m/s, or 6 on ground dry until morning; airport wind, gust 1.86 times the mean, forecast error 3.5 (twin study's file, unreviewed); in brackets those on which the wind alarm at a real 8 then sends people out
+  Denver: 37 (12.3); nights with a real gust under 8: 88
+  Minneapolis: 26 (9.9); nights with a real gust under 8: 69
+  Seattle: 33 (9.3); nights with a real gust under 8: 124
+  Phoenix: 110 (17.1); nights with a real gust under 8: 212
+  Atlanta: 47 (14.1); nights with a real gust under 8: 113
