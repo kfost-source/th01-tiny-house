@@ -115,3 +115,10 @@ def test_steps_and_crates_tied_down_stay_inside_their_ring_plates():
     w = AL.worst(); assert not [n for n in w if "come to rest" in n]
     assert max(v for n, (v, _) in w.items() if n.startswith("ring x 3884")) < 4050 > 1000 and max(v for n, (v, _) in w.items() if n.startswith("ring x 4575")) < 2500
     assert max(v for n, (v, _) in w.items() if "corner lifts" in n) < 95          # height of the stops' corners
+
+
+def test_third_strap_keeps_crates_and_steps_down_when_one_is_lost():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "sim/fixings"))
+    import aisle_loads as AL
+    w = AL.worst(third=True, ea=AL.EA / 2); assert all(v < .5 for n, (v, _) in w.items() if "strap or loop lost" in n) and max(v for n, (v, _) in w.items() if n.startswith("ring x 3884")) < 3100
+    assert AL.worst()["crates: a corner lifts with a strap or loop lost, mm, one at a time"][0] > 5
