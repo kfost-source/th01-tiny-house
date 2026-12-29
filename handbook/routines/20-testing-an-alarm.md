@@ -36,13 +36,14 @@
 
 Machine idle, acid bottle out, [can emptied](17-rejected-food-can.md) by its rules: goggles, gloves, both climate units off, gas fans running. The lamp says: "Stopped. Look at can and tray, may be acid. Then reset." <!-- electrical, dosing, SAF-15, SAF-25 -->
 
-1. Lift the can's lower float (9 L): the feed pump has to stop. <!-- electrical, dosing -->
+1. Lift the can's lower float (9 L): only the feed pump has to stop, no lamp. <!-- electrical, dosing -->
 2. Lift the upper one (13 L): pump, machine, drain valve off, lamp on. <!-- electrical, dosing -->
-3. Damp cloth on the leak tape in the tray; then on the one in the trough; then its plug pulled. Each time, within 15 seconds, the same.* <!-- electrical, dosing -->
-4. After each, dry again, plug in: the machine stays dark until reset. <!-- electrical, dosing -->
-5. Can out: machine dark, lamp off. Can in: it comes back. <!-- electrical, dosing -->
+3. Damp cloth on the tray's leak tape: within 15 seconds the same.* <!-- electrical, dosing -->
+4. Then on the trough's: the same.* <!-- electrical, dosing -->
+5. After 2, 3 and 4, float down, tape dry: dark until reset. <!-- electrical, dosing -->
+6. Can out, then each plug: machine dark, no lamp. Back in: it returns. <!-- electrical, dosing -->
 
-**One of the five fails: machine off, acid stays out until it is repaired.** <!-- electrical, dosing, SAF-15 -->
+**One of the six fails: machine off, acid stays out until it is repaired.** <!-- electrical, dosing, SAF-15 -->
 
 ## Then it is a real alarm
 
