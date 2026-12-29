@@ -528,6 +528,7 @@ class Water(Controller):
         if self.pressed(s["btn_long"], "btn_hose") or not n["room"] and not n.get("fill_odd"): n["no_hose"] = 0.0
         n["no_hose"] = max(0.0, n.get("no_hose", 0.0) - n["gap"]); hose = n["no_hose"] <= 0 and n["room"] and not (self.night(now, s) and s["shore_ok"] is not True and s["house_empty"] is not True)
         hose = hose and n["no_hose"] <= 0
+        leaks = why is not None and not why.startswith(("floor wet", "salt"))      # a tape holds the water by its own wire, and beside a broken salt meter or tape people may still wind the clock; at a leak that only this program finds TAPS opens as well (DEC-098)
         pump_on = main_on and (lvl > c["dry_level"] if lvl is not None else not n.get("fill_stuck")) and back >= CFG["power"]["starts_s"]["pump"]      # the pump has no contact of its own: it follows the main valve's end switch (lines 905, 911), so the valve waits where the pump has to
         # line 947 tells whether the valve has really shut, line 943 whether the wind-up clock for water by hand runs
         told_shut = self.held.get("main_was") is False or bus.get(now, "pnl_leak") is True
@@ -548,7 +549,7 @@ class Water(Controller):
             n["mix"] = (t0, g0, d0, ran) if t0 < c["mix_s"] else (0.0, g, d, 0.0)
         if again and n.get("mixed"): n["mixed"] = False; n.pop("mix", None)
         if n.get("mixed"): alarms.append(GARDEN_TEXT)
-        out = {"danger": loud(alarms), "taps": lock and not n.get("uv_lies") and why is None and not n.get("main_stuck"), "fill": hose and (lvl is not None or now - self.held.get("long_t", -1e9) < c["long_ok_s"]) and not (self.nvm.get("tank_leak") or s["wet_tanks"] is not False) and mode != "TRAVEL", "main_valve": pump_on, "pump": pump_on, "draw_soon": any(self.held.get("soon", {}).values()) or any(z in rest for z in ZONES), **{f"zone_{z}": v for z, v in zone.items()}}
+        out = {"danger": loud(alarms), "taps": lock and not n.get("uv_lies") and not leaks and not n.get("main_stuck"), "fill": hose and (lvl is not None or now - self.held.get("long_t", -1e9) < c["long_ok_s"]) and not (self.nvm.get("tank_leak") or s["wet_tanks"] is not False) and mode != "TRAVEL", "main_valve": pump_on, "pump": pump_on, "draw_soon": any(self.held.get("soon", {}).values()) or any(z in rest for z in ZONES), **{f"zone_{z}": v for z, v in zone.items()}}
         self.held["fill_was"] = out["fill"]; self.held["taps_on"] = out["taps"]; self.held["main_was"] = out["main_valve"]; out.update(self.rinse(now, s, flows, main))
         return out, {"hot_stuck": bool(n.get("hot_stuck") or n.get("ps101")), "garden_drain": s["garden_drain_shut"] is False, "rinse": rinse, "leak": why or "", "water_on": bool(self.nvm["go"]) and not n.get("garden_high") and not n.get("dark_chain"), "wtr_alarm": alarms, **self.boots(now), "flushing": (flows["toilet"] or 0) >= c["flow_l_min"], "resting": sorted({*rest, *dry, *held}), "waste_full": full["waste"], "levels": {k: s[f"lvl_{k}"] for k in ("fresh", "grey", "waste", "garden")}}
 

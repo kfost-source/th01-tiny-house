@@ -105,7 +105,7 @@ def test_hob_and_garden_unit_never_run_together(faults):
 
 # ---------------------------------------------------------------- the dosing machine's own can (DEC-057)
 def test_the_can_stops_feeding_at_nine_litres_and_cuts_the_machine_at_thirteen():
-    h = H.House(hour=12); h.reject = 1.0; h.run(60); assert h.act["feed"]; h.run(8.2 * 60); assert not h.act["feed"] and says(h, "dosing can: test it"); h.run(3600); assert not h.act["doser"] and 13 <= h.can < 13.2 and says(h, "THE DOSING CAN IS FULL") and not h.harm
+    h = H.House(hour=12); h.reject = 1.0; h.run(60); assert h.act["feed"]; h.run(8.2 * 60); assert not h.act["feed"] and says(h, "the dosing can is nearly full"); h.run(3600); assert not h.act["doser"] and 13 <= h.can < 13.2 and says(h, "THE DOSING CAN IS FULL") and not h.harm
     h.can = 0.0; h.reject = 0.0; h.run(30); assert not h.act["doser"], "empty again, but no person has pressed its reset"; press(h, "can"); h.run(5); assert h.act["doser"] and h.act["feed"]
 
 

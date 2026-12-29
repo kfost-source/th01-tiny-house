@@ -311,3 +311,23 @@ def test_a_little_carbon_monoxide_and_untreated_water_reach_the_phones():
     said = lambda a: B.news({"alarms": []}, {"alarms": [a]})
     assert said("carbon monoxide at 9 ppm or more: go outside, find out why") == ["emergency"] and said("carbon monoxide meter dead: replace it, nobody sleeps here without it") == []
     assert said("the house valve of the water stands open: taps shut, use the canister. Untreated water may have passed. No tap until the water reset, then run each tap for a minute") == ["water"]
+
+
+def test_advice_about_dirty_water_follows_the_pages():
+    """Handbook: the dosing can's water has no allowed way out (page 17), dirty tanks and hoses only with the shore plug out (page 15), no garden loop is filled (page 9), no shower (card 14)."""
+    for words, _, do, card in T.RULES:
+        if re.search(r"(?i)\b(empty|shut) (the|this)( \w+)? (tank|dirty tank|hose)|only then (a knob|drain)|drain (it|them)", do): assert "plug out" in do, (words, do)
+        if "empty the" in do and "tank" in do or "this tank" in do: assert "cord in again" in do or "Look" in do, (words, do)
+        if "dosing can" in words.lower() or "dosing machine has been" in words: assert "achine off" in do and "gloves" in do and "soda" not in do and "est it" not in do and card == "17-rejected-food-can", (words, do)
+        assert "shower" not in do.lower() and "Fill the garden" not in do and len(do) <= 200, (words, do)
+        if "acid bottle" in do or "plug out" in do and "DRINKING TANK" not in words and "freezing and" not in words:
+            for live, go in ((True, False), (False, True)): assert not re.search("plug out|acid bottle|achine off", T.hold_back(do, live, go, T.SOON, words)), (words, do)
+    full = "THE DOSING CAN IS FULL AND MAY HOLD ACID: take the acid bottle out first, then test, empty, fresh soda, and only then press its reset"
+    for a in ("dosing can: test it, empty it, fresh soda. Feeding waits", full, "waste tank 80% full: empty it, the toilet cannot be stopped", "tanks close to freezing: drain them"):
+        [x] = [x for x in T.todo({"alarms": [a], "level_waste": 10, "level_fresh": 90, "t_out": 15}, 0, 0, 12) if x["level"] == T.SOON]; assert not re.search("empty|drain|test it", x["title"].lower()) and "soda" not in json.dumps(x), x
+    assert "card 14" in T.hold_back(T.rule(full)[1], True, False, T.SOON, full)      # beside a live frame the look for acid stays
+
+
+def test_out_of_use_rear_steps_get_no_visitors():
+    a = "ICE CAN FORM AT THE REAR STEPS within hours, the low tray is cold: look at the rear steps now and grit them"
+    for v in ({}, {"emergency": ["smoke"]}): x = " ".join(x["title"] + x["do"] for x in T.todo({"alarms": [a], "t_out": -2, "shore_ok": True, **v}, most=99)); assert "Keep off the rear steps" in x and "grit" not in x

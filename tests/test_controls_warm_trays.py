@@ -87,7 +87,7 @@ def test_beside_a_live_frame_nobody_is_sent_to_pack():
 
 @pytest.mark.parametrize("what", ({"smoke": True}, {"batt_gas": True}))
 def test_in_an_alarm_nobody_grits_steps_or_packs(what):
-    h = frost(); h.faults = {"cable_low": "dead"}; run(h, 2 * 3600 + 600); assert says(h, "grit them", "pack today")
+    h = frost(); h.faults = {"cable_low": "dead"}; run(h, 2 * 3600 + 600); assert says(h, "keep off them", "pack today")
     for k, v in what.items(): setattr(h, k, v)
     h.run(10); assert not says(h, "grit") and not says(h, "pack today"), words(h)
 
@@ -189,9 +189,9 @@ def test_a_wind_meter_may_read_low(wind, dark):
 # 7. what the first fresh reader found
 @pytest.mark.parametrize("what", ({"frame_v": 230.0}, {"wind": 20.0}, {"forecast_gust": 16.0}))
 def test_no_errand_outdoors_beside_a_live_frame_or_a_call_to_leave(what):
-    h = frost(); h.faults = {"cable_low": "dead", "t_waste": 1.0}; run(h, 7200); assert says(h, "grit them", "empty it now")
+    h = frost(); h.faults = {"cable_low": "dead", "t_waste": 1.0}; run(h, 7200); assert says(h, "keep off them", "empty it now")
     for k, v in what.items(): setattr(h, k, v)
-    run(h, 300); assert not count(h, "grit them", "empty it now", "pack today") and says(h, "ICE CAN FORM AT THE REAR STEPS"), words(h)
+    run(h, 300); assert not count(h, "keep off them", "empty it now", "pack today") and says(h, "ICE CAN FORM AT THE REAR STEPS"), words(h)
 
 
 @pytest.mark.parametrize("every", (3000, 3600))
@@ -305,9 +305,9 @@ def test_after_a_second_cut_the_machines_start_one_after_the_other_as_well(betwe
 @pytest.mark.parametrize("what", ({"frame_v": 230.0}, {"wind": 20.0}))
 def test_the_home_servers_screens_hold_the_same_errands_back(what):
     import todo as T
-    h = frost(); h.faults = {"cable_low": "dead", "t_waste": 1.0}; run(h, 7200); do = lambda: " ".join(x["do"] for x in T.todo({"alarms": words(h), "emergency": []}, most=99)); assert "grit them" in do() and "Empty this tank now" in do()
+    h = frost(); h.faults = {"cable_low": "dead", "t_waste": 1.0}; run(h, 7200); do = lambda: " ".join(x["do"] for x in T.todo({"alarms": words(h), "emergency": []}, most=99)); assert "Keep off the rear steps" in do() and "empty this tank" in do()
     for k, v in what.items(): setattr(h, k, v)
-    run(h, 300); assert not any(w in do() for w in ("grit them", "Empty this tank", "Pack today", "pack today")) and "This waits" in do(), do()
+    run(h, 300); assert not any(w in do() for w in ("grit them", "mpty this tank", "Pack today", "pack today")) and "This waits" in do(), do()
 
 
 def test_power_cuts_and_a_dead_thermometer_send_nobody_out_beside_a_live_frame():
@@ -332,7 +332,7 @@ def test_an_emptied_tank_holds_no_message_open():
 
 
 def test_people_who_leave_for_the_cold_are_told_about_the_steps():
-    h = frost(t_out=-9, hour=23.5); h.faults = {"cable_low": "dead", "cable_up": "dead"}; run(h, 2 * 3600); assert says(h, "WAKE UP and leave") and any("ICE CAN FORM" in a and "hold the rail" in a and "grit" not in a for a in words(h)), words(h)
+    h = frost(t_out=-9, hour=23.5); h.faults = {"cable_low": "dead", "cable_up": "dead"}; run(h, 2 * 3600); assert says(h, "WAKE UP and leave") and any("ICE CAN FORM" in a and "keep off the rear steps" in a for a in words(h)), words(h)
 
 
 def test_after_the_road_mats_and_trays_get_their_time():
@@ -356,12 +356,12 @@ def test_the_screens_know_every_call_to_leave_that_the_panel_knows():
 
 
 def test_smoke_outside_sends_nobody_to_the_tank_on_the_screens():
-    h = frost(); h.faults = {"cable_low": "dead", "t_waste": 1.0}; run(h, 7200); import todo as T; do = " ".join(x["do"] for x in T.todo({"alarms": words(h) + ["SMOKE OUTSIDE: get ready, leave when the way is clear"]}, most=99)); assert "grit" not in do and "Empty this" not in do and "Pack today" not in do and "Hold the rail" in do, do
+    h = frost(); h.faults = {"cable_low": "dead", "t_waste": 1.0}; run(h, 7200); import todo as T; do = " ".join(x["do"] for x in T.todo({"alarms": words(h) + ["SMOKE OUTSIDE: get ready, leave when the way is clear"]}, most=99)); assert "grit" not in do and "Empty this" not in do and "Pack today" not in do and "Keep off the rear steps" in do, do
 
 
 @pytest.mark.parametrize("tray", ("cable_low", "cable_up"))
 def test_who_leaves_in_smoke_reads_about_the_ice(tray):
-    h = frost(t_out=-4); h.faults = {tray: "dead"}; run(h, 7200); assert says(h, "ICE CAN FORM"); h.smoke = True; run(h, 100); assert "smoke" in h.bus.d["emergency"][0] and any("ICE CAN FORM" in a and "hold the rail" in a for a in words(h)), words(h)
+    h = frost(t_out=-4); h.faults = {tray: "dead"}; run(h, 7200); assert says(h, "ICE CAN FORM"); h.smoke = True; run(h, 100); assert "smoke" in h.bus.d["emergency"][0] and any("ICE CAN FORM" in a and "keep off the rear steps" in a for a in words(h)), words(h)
 
 
 def test_the_screens_name_no_dead_unit():
@@ -433,7 +433,7 @@ def test_the_sleep_page_holds_the_same_errands_back(danger):
     import may_we as W, todo as T
     from test_may_we import HOUSE, NIGHT, SETTLED, TIME, said
     a = ["ICE CAN FORM AT THE REAR STEPS within hours", "THE REAR DIRTY TANK IS ABOUT TO FREEZE: empty it now", "stale air: open a window", "freezing and battery low: get outside power"]; v = {**HOUSE, "t_out": 2, "shore_ok": False, "co2_a": 1500, "alarms": a, "emergency": []}
-    do = lambda v: " ".join(x["do"] for x in W.sleep(v, said({**NIGHT, "s_low": 2}), TIME, SETTLED, (8, 60))["why"]) + " ".join(x["do"] for x in T.todo(v, most=99)); full = do(v); assert "grit" in full and "bed window" in full
+    do = lambda v: " ".join(x["do"] for x in W.sleep(v, said({**NIGHT, "s_low": 2}), TIME, SETTLED, (8, 60))["why"]) + " ".join(x["do"] for x in T.todo(v, most=99)); full = do(v); assert "Keep off the rear steps" in full and "mpty this tank" in full and "bed window" in full
     v = {**v, "alarms": a + danger.get("alarms", []), "emergency": danger.get("emergency", [])}; held = do(v); assert "grit" not in held and "mpty this tank" not in held, held
     if "emergency" in danger: assert "pen a bed window" not in held, held
     else: assert "Plug into" not in held and "Get outside power" not in held, held

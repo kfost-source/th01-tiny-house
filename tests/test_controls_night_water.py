@@ -42,7 +42,7 @@ def test_a_dark_lamp_at_rest_is_no_alarm_and_a_tap_lights_it():
 
 @pytest.mark.parametrize("fault", ({"uv_lamp": "dead"}, {"uv_ok": None}))
 def test_a_lamp_that_stays_dark_while_water_is_wanted_shuts_the_water(fault):
-    h = H.House(**DAY).run(60); h.tap["kitchen"] = True; h.faults = dict(fault); h.run(C["leak"]["uv_wait_s"] + 5); assert not h.act["water"] and says(h, "ultraviolet light has failed"), words(h)
+    h = H.House(**DAY).run(60); h.tap["kitchen"] = True; h.faults = dict(fault); h.run(C["leak"]["uv_wait_s"] + 5 + C["leak"]["valve_close_s"]); assert not h.act["water"] and says(h, "ultraviolet light has failed"), words(h)
 
 
 def test_light_at_rest_shuts_the_taps_until_a_person_and_a_dark_sensor_say_otherwise():

@@ -317,7 +317,7 @@ def test_a_gas_fan_that_comes_and_goes_is_caught_and_stays_off_until_the_reset()
 
 def test_the_words_about_gas_fans_fit_together():
     h = H.House(hour=2, t_out=8).run(120); h.obey = False; h.faults = {"tray_r1": "dead"}; h.run(300); assert not any("sleep here only" in a or "ultraviolet light has failed" in a for a in words(h)) and says(h, "WAKE UP")
-    h = H.House(hour=12, t_out=-20).run(120); h.obey = False; h.faults = {"tray_r1": "dead"}; h.run(120); assert says(h, "drain the water and leave now") and h.act["text"]
+    h = H.House(hour=12, t_out=-20).run(120); h.obey = False; h.faults = {"tray_r1": "dead"}; h.run(120); assert says(h, "NOTHING HEATS: everybody leaves now") and h.act["text"]
     h = H.House(hour=14, t_out=38, t_room=27.8).run(60); h.obey = False; h.faults = {"tray_r1": "dead", "tray_g1": "dead"}; h.run(600); assert not any("Open the garden doors" in a for a in words(h))
     h = R.trip().run(20); h.faults = {"tray_r1": "dead"}; h.run(60); assert not h.act["ready"] and says(h, "no departure")
 

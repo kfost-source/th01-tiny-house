@@ -68,7 +68,7 @@ def test_leaking_tank_raises_an_alarm_and_normal_use_does_not():
 
 
 def test_bad_light_or_salt_stops_the_drinking_water():
-    for k, bad in (("uv_ok", False), ("uv_ok", None), ("salt_us_cm", 5000.0), ("salt_us_cm", None)): h = H.House().run(30); assert h.act["water"]; h.tap["kitchen"] = True; h.faults = {k: bad}; h.run(12); assert not h.act["water"], k      # the lamp burns only while water is wanted
+    for k, bad in (("uv_ok", False), ("uv_ok", None), ("salt_us_cm", 5000.0), ("salt_us_cm", None)): h = H.House().run(30); assert h.act["water"]; h.tap["kitchen"] = True; h.faults = {k: bad}; h.run(12 + C["leak"]["valve_close_s"]); assert not h.act["water"], k      # the lamp burns only while water is wanted
 
 
 def test_arrival_tests_the_pipes_before_the_zones_open():
@@ -113,7 +113,7 @@ def test_garden_pump_runs_on_the_road_and_the_cab_hears_when_it_stops():
 
 
 def test_hand_water_ends_by_itself():
-    h = H.House().run(30); h.faults = {"hidden_leak": True}; h.hand = {"main_valve": True, "pump": True}; h.leak = {"tanks": .6}; h.run(850); assert h.act["water"]; h.run(100); assert not h.act["water"]
+    h = H.House().run(30); h.faults = {"salt_us_cm": None}; h.run(60); assert not h.act["water"]; h.hand = {"main_valve": True, "pump": True}; h.run(850); assert h.act["water"]; h.run(100); assert not h.act["water"]
 
 
 def test_one_draw_ends_after_25_litres_or_5_minutes_and_comes_back_when_the_tap_shuts():
