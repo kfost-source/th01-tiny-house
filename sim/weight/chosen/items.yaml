@@ -126,9 +126,9 @@ rows:                                # name: [steps, known frame?]
   only the eight ground panels at home:                 [[eight], false]
   panels at home and the four lighter parts:            [[eight, aluminium, corner bolts, ducts, controls], false]
 
-# 557: everything named is added up by sim/loading/front_steps.py, 531 with 94 of belongings, here with the booked 120. Careful side: 14 of posts and foot panels may be in it twice (DEC-092)
+# 543: everything named is added up by sim/loading/front_steps.py, 517 with 94 of belongings, here with the booked 120 (DEC-092)
 # Before that, 509.5: sim/loading/results.txt 439, less two seats and other things 21 as before, less boxes A and C 11 (DEC-084), plus table and two stools 14, front steps 80 and landing rails 9 without the rear door's beam. Mostly ASSUMED
-truck: {people: 150, hitch kit: 60, load: 557, sticker_lb: 4500}     # 4,200 until the front steps grew; SAF-05 asks 4,500 for the same reason
+truck: {people: 150, hitch kit: 60, load: 543, sticker_lb: 4500}     # 4,200 until the front steps grew; SAF-05 asks 4,500 for the same reason
 hitch: {limit: 1225, least_share: .188}      # as shown on the scale, reviewed figures told on 2026-12-25; the frame that has to carry them is not proven
 
 # Open, not in the numbers

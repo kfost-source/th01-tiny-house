@@ -2,6 +2,18 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
+## Shared numbers revision 32 (2026-12-29)
+
+- **In:** stand on wheels for the steps, crates' stops, glass door's stay (DEC-092), heat alarm at 28 °C (DEC-090), dosing machine's holder (DEC-089), shell's last plates (DEC-083), food on the renewed household list, climate's ducts, garden, owners' pages. **All of it is on paper, nobody sleeps aboard or tows yet.**
+- **Weight: 5,745 kg in the middle, 75 over 5,670; the likely weights add up to 5,655, 15 under.** 9 of 10 draws lie between 5,482 and 6,012; 32% under the limit, 13% through the departure check. 5.2 kg came in ([line by line](gate-1/gooseneck-weight.md)). **Hitch 1,164 kg at 5,670, 3 less;** about 83 kg of loose load in the last metre at the rear wall, 134 allowed. CALCULATED from mostly ASSUMED weights.
+- **Truck: 34 kg more.** 1,978 kg with two people, 63 to spare at a sticker of 4,500 lb, 13 with two people of 100 kg. **Rear axle: at least 4,160 lb free with a full tank, 4,100 before;** the load asks about 4,126. The gas Ford F-350 has 190 to spare on paper, or misses by 5 if its published weight leaves the fuel out. The scale decides ([trucks](gate-1/truck-and-licence.md)).
+- **Acid:** a leak tape with its own circuit, second hoses, a drip cup and a boot come before any acid is aboard (SAF-15); the trial with water is new, PT-76. 76 real tests, 30 without a price.
+- **Fixing points:** 86 things, 248 points, 76 kg in one list (`interfaces/fixing-points.yaml`); 7 without a place, 11 ask too much.
+- **Unmet and open:** driving with steps or crates in the aisle stays forbidden until the straps are pulled in a trial (SAF-08); no flight is taken off until a trial with a dummy has passed; axle hangers; the heat alarm in the program (SAF-44).
+- **Next:** control program's round 8, axle hangers, wiring on a 30 A post (DEC-091).
+- **Next free numbers:** DEC-093 (085 and 087 are free again; 081 controls and 091 wiring are given out), HZ-77, SAF-52, P-79, FM-P36, FM-C40, FM-W54, FM-K28, PT-77.
+- Still to be copied to Kurt's computer.
+
 ## Wiring: a hot room says "leave now" (2026-12-28)
 
 - **Both sirens call at 30 °C in any room, and at 28 °C when cooling is lost** ([the page](gate-3/wiring-heat-alarm.md), [DEC-090](../decisions/DEC-090.md)). With cooling running, 28 °C gives the warning tone only.
@@ -28,9 +40,7 @@
 - **75 real tests:** PT-75 is new, windows and ladders beside that outlet after three nights at -20 °C. Until it has passed neither window on that wall counts as a sure way out in frost (SAF-40).
 - **Household power renewed:** relays draw 74 W, so outside power is needed on 187 to 272 days a year without a garden (SIMULATED), where 129 to 203 stood. The food runs still use the older list.
 - **Unmet and open:** a stop for the crates and the size of every strap in the aisle, so nobody drives with steps or crates there, and crates stay at home (SAF-08); who opens the steps' pins while two people hold 55 kg, so no flight is taken off until a trial; a place for the front handrail's posts and the foot panels; axle hangers.
-- **Next:** control program's round 8, heat alarm at 28 °C (DEC-090), hangers, the dosing machine's mount (DEC-089), food on the new list, the crates' stop.
-- **Next free numbers:** DEC-092 (085 and 087 are free again; 081 controls and 091 wiring are given out), HZ-77, SAF-52, P-79, FM-P36, FM-C40, FM-W54, FM-K28, PT-77.
-- Still to be copied to Kurt's computer.
+- **Merged** as pull request 124. The newer state stands in the section on revision 32.
 
 ## Food on the renewed household list (2026-12-28)
 
@@ -115,7 +125,7 @@
 - **Every small thing left over has a place, no wall or big block moves ([the page](gate-2/plan-5-places.md), [DEC-084](../decisions/DEC-084.md)).** Laptops and filters from the shelf over the rear door go into the entrance cupboard, never charging there. The rinse bag hangs from a bar over the garden window, its water falls into a folding tub of 36 L. The bath gets a curtain with 496 cm² for the exchanger's air; **fire still has to agree to curtain and laptops.** The folded rear steps lie with their middle at y 1,202.5, 11 mm free on each side.
 - **The front steps have a place in the truck on paper** (`sim/loading/front_steps.py`, 0 overlaps, tightest 4 mm), with the table; the loose parts have places, the cab's rack holds 74.2 of 75 kg. The ground boards are now lanes, 11.2 kg for both flights, in the truck. The glass door has a stay on paper, 90 and 150 degrees.
 - **Storage counted anew for floor plan 5:** 118.6 kg of named things in the house, 130 booked; 94.4 in the truck. Every place is about nine tenths full.
-- **Weight, for the shared numbers:** house 7.4 kg more, truck 34.1 more, hitch 13 to 15 less, line by line on the page. That is 5.4 less in the house than at 018b0330. The truck's rear axle reaches 4,101 to 4,157 lb; our buying rule is now 4,160, which the gas Ford F-350 meets on paper with 190 to spare, or misses by 5 if its published weight leaves the fuel out.
+- **Weight, for the shared numbers:** house 7.4 kg more, truck 34.1 more, hitch 13 to 15 less, line by line on the page. That is 5.4 less in the house than at 018b0330. The truck's rear axle reaches 4,070 to 4,126 lb; our buying rule is now 4,160, which the gas Ford F-350 meets on paper with 190 to spare, or misses by 5 if its published weight leaves the fuel out.
 - **Added the same day:** leg pads back within first reach in the truck; two folding cans take the caught rinse water, garden agrees with conditions.
 - **Bath window as a way out (SAF-40):** in frost the exchanger's damp air could have iced up its latches and ladder. The outlet moves to a flush slot at x 50 to 190, 1.0 m from them, 3.10 m from the intake. Shell says yes to the cuts; a frost trial decides.
 - **Taking the steps off ([page](gate-2/steps-on-and-off.md), [DEC-092](../decisions/DEC-092.md)):** a stand on wheels with a hand winch takes all of the weight before a latch opens; no hand carries it, about 13 kg of push (CALCULATED). The separate reader refused a first version and accepted the second after mends; those are read by their author only. **The handbook's stop stays until a trial with a dummy has passed.**

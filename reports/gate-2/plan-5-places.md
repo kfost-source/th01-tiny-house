@@ -197,7 +197,7 @@ Weights ASSUMED unless marked.
 
 - The house gets 5.4 kg lighter than at commit 018b0330, whose 12.8 are in the shared likely sum. The shared numbers thread books it.
 - **Belongings booked stay as they are.** Named are 118.6 kg in the house (104.5 before) and 94.4 in the truck (110 before): its boxes are full long before the 120 kg.
-- **Truck's rear axle: 4,101 lb with everything named, about 4,157 with the booked 120 kg; our buying rule is now 4,160** (CALCULATED, whole load on the axle; by the load's places it is 3,852).
+- **Truck's rear axle: 4,070 lb with everything named, about 4,126 with the booked 120 kg; our buying rule is now 4,160** (CALCULATED, whole load on the axle; by the load's places it is 3,828).
 - **Hitch: about 13 to 15 kg less** (CALCULATED by hand, axles 5,610 behind the pin), because crates and plate ride 0.7 to 1.4 m farther to the rear. The last metre at the rear wall then holds about 83 kg of loose load, 134 allowed. The shared numbers thread runs both again.
 
 ## Who has to answer

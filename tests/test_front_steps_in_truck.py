@@ -21,3 +21,9 @@ def test_the_check_sees_an_overlap():
 def test_the_owners_picture_is_current():
     import truck_with_steps as T
     assert T.OUT.read_text(encoding="utf-8") == T.draw() and f"({T.total():.0f} kg)" in (ROOT / "handbook/routines/8-packing-the-truck.md").read_text(encoding="utf-8")
+
+
+def test_front_flight_is_counted_once():
+    sys.path.insert(0, str(ROOT / "sim/door-steps")); import steps as S
+    parts = F.NEW["front steps, folded, on the spare wheel"][2] + F.RACK["handrail posts and tube, front flight"] + F.NEW["four foot panels of both flights, on the wheel box"][2] / 2
+    assert abs(parts - S.weights()["one flight, all of it"]) < .1

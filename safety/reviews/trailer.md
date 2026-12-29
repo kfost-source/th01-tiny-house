@@ -11,7 +11,7 @@
 | Frame drawing with welds | `chassis/frame-v1.yaml`, `reports/gate-2/frame-v1-1.md` | New axle hangers |
 | Axle hangers | `reports/gate-2/axle-hangers.md` (DEC-074), misses its long life | Redesign with the code's factor of 1.35, then PT-58 |
 | Rear guard with crush tubes, guard under the battery | `reports/gate-2/frame-v1-1.md`, `reports/gate-3/battery-guard.md` | PT-57 and PT-54 |
-| Weight and balance, every loading | `params/th01.yaml`, revision 31 | Reviewed final figures |
+| Weight and balance, every loading | `params/th01.yaml`, revision 32 | Reviewed final figures |
 | Strength and life | `reports/gate-1/neck-frame.md` | Repeat with the new hangers |
 | Sway, bends, braking | `reports/gate-2/sway-88.md` | Newest axle places, wet braking |
 | Parts with ratings: coupler, axles, tyres, brakes, anti-lock, chains | Few chosen | Maker's sheets |
@@ -24,7 +24,7 @@
 - The frame's 80,000 km rest on a ride of 0.20 g that is itself modelled as 0.17 to 0.23.
 - The open hitch beam first drawn for the gooseneck failed in twist; a closed box replaces it, review still due.
 - **The axle hangers miss their long life on paper:** 1.02 of the limit at the bolts, 1.37 with the code's factor.
-- On paper the house weighs 5,739 kg in the middle of the estimates, 69 over the 5,670 kg (12,500 lb) limit; the likely weights add up to 5,650. The label weight and every rating have next to no reserve.
+- On paper the house weighs 5,745 kg in the middle of the estimates, 75 over the 5,670 kg (12,500 lb) limit; the likely weights add up to 5,655. The label weight and every rating have next to no reserve.
 - The rear guard holds 350 kN only if its crush tubes start to fold at 215 kN or less each.
 - Chains have no sum at all. No burst-tyre run exists.
 

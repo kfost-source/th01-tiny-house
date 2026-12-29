@@ -7,7 +7,7 @@ import loading as L
 
 GONE = ("table, folded, on the wheel", "closed box A, on the table", "closed box B, with 8 L of water", "closed box C, the two seats", "strap gear, battery driver")
 NEW = {      # [x0, y0, z0], [dx, dy, dz], kg
-    "front steps, folded, on the spare wheel": ([-1310, -845, 235], [685, 1344, 188], 54.6),
+    "front steps, folded, on the spare wheel": ([-1310, -845, 235], [685, 1344, 188], 40.5),      # whole flight 54.6 (sim/door-steps/results.txt) less handrail posts and tube 9.7 and foot panels 4.4, which have their own rows
     "closed box B, lower, with 8 L of water": ([-1310, -55, 0], [850, 315, 232], 34),      # 9 box, 8 water, 17 belongings
     "strap gear, lower": ([-1310, 265, 0], [850, 340, 232], 27),      # 43 split by room, ASSUMED
     "rest of the strap gear, where box C stood": ([640, -840, 0], [500, 480, 235], 16),

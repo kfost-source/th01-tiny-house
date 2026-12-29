@@ -6,7 +6,7 @@
 
 **All weights provisional.*** Only two people ride.
 
-## The truck, about 1,172 lb (531 kg)
+## The truck, about 1,140 lb (517 kg)
 
 **Heights provisional.* The rear axle has little to spare: weigh first.*** <!-- guides, SAF-38 -->
 

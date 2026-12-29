@@ -49,7 +49,7 @@ Footnote: Ram's [2026 chassis cab](https://www.stellantisfleet.com/content/dam/f
 
 - **So the scale decides, before buying.** The empty weight comes from a car listing site; options over the axle use up the 190.
 - **A truck that shows less than 4,160 stays out.** The packing page allows 94 kg of belongings, which leaves about 59 lb unused.
-- **Sticker:** the whole load is 1,992 kg, 4,391 lb, with two people of 75 kg and 120 kg of belongings: 49 kg to spare at 4,500 lb. **With two people of 100 kg it is 1 kg over:** then 94 kg of belongings are the most. The gas Ford's 4,796 before options leaves more.
+- **Sticker:** the whole load is 1,978 kg, 4,361 lb, with two people of 75 kg and 120 kg of belongings: 63 kg to spare at 4,500 lb. **With two people of 100 kg 13 are left.** The gas Ford's 4,796 before options leaves more.
 - The gas Chevrolet has 172 to spare here and misses the sticker; the diesel Ford has about 20 by a guessed weight, so it counts as failing until weighed; both Rams fail.
 
 **Older, with 4,100 lb; its rear-axle column reads against the old limit:**
