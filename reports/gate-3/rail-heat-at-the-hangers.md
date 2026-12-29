@@ -1,140 +1,193 @@
-# Fire heat through the axle hangers into the rail and the floor's glue
+# Fire under the floor: rail, hangers, wheel boxes
 
-2026-12-29, floor battery. Design stage: CALCULATED on a coarse grid from partly ASSUMED inputs, for comparing cures; a burn test comes with PT-45. Continues [the fire floor at the knees](fire-floor-at-the-knees.md); belongs to [DEC-055](../../decisions/DEC-055.md). Heat only: gas, smoke and flame through gaps are outside this page. **The sleeping ban and the ban on starting a battery half stay as they are.**
+2026-12-29, floor battery. Design stage: CALCULATED on coarse models from partly ASSUMED inputs, for comparing cures; a burn test comes with PT-45 and PT-49. Continues [the fire floor at the knees](fire-floor-at-the-knees.md); belongs to [DEC-055](../../decisions/DEC-055.md). Heat only: battery gas is outside this page. **The sleeping ban and the ban on starting a battery half stay as they are.**
 
 **No minute on this page is time to stay in the house, stand near it or go back in. Everybody leaves at the first alarm, smell, hiss or smoke.**
 
 ## In short
 
-1. **No set of covers within the 29 kg left gives the whole house 7.5 minutes, SAF-10's threefold escape time, with gaps of 3 in 100. SAF-10 stays unmet.**
-2. **Weaker places than the hangers were found.** Where the floor is bare, a full fire is through in about 2 minutes, at the wheel boxes in under 1. The slowest way out takes 2.5.
-3. **For a battery fire between the rails, the smallest useful set is about 11 kg:** covers on the battery's tube ends 3, floor ahead of the fire floor 5, floor behind it 3. It passes 7.5 minutes whole at 800 and 1,000 °C, and with gaps at 800 only.
-4. **For a wheel fire, covers on the wheel boxes stay out:** 20 kg or more, about 4 mm of room beside the tire, and the garden window over the wheels breaks first, after 70 to 124 s. There siren, self-shutting bed door and leaving at once decide.
-5. **The middle strip's foam is kept by the fire floor itself, for no new weight,** as long as its board has no hole and no flame gets into the 10 mm above it.
-6. **A condition that costs nothing and decides all:** the 25 mm board outside each rail has to close the channel from flange edge to flange edge. Lying on the web alone it leaves the upper flange bare, the floor over it has 2 to 3 minutes, and every cover here buys nothing.
+1. **As the house is drawn, the floor over the rails has about 2 minutes in a full fire, and the bare rail loses most of its strength in 0.5 to 1.5. It may melt within 2 to 4.** The slowest way out takes 2.5. SAF-10 (7.5 minutes) and the 30 minutes stay unmet.
+2. **Why: the fire boards on the rails are in the design and missing in the drawing.** DEC-055 books 19 kg for them, ICD-14 names them, the build plan fits them. `dec-055.yaml` left them out, and draft 13 draws none. Our earlier 7, 12 and 19 minutes assumed a board that closes the rail's channel.
+3. **Proposed: draw both boards.** Inside, 10 mm, first against a battery fire. Outside, 25 mm, closing the rail's channel from flange to flange and at both ends, against a tire or grass fire. About 24 kg, 19 of them booked. The floor over the hangers then has 7 minutes at 800 °C and 5.5 at 1,000. A board on the web alone gives 3 and 2.
+4. **The 11 kg of covers rest.** They need the rail's boards first, and the floor's rear end stays open because the dirty tank stands there.
+5. **Wheel boxes, tire or brake fire:** flame could enter the room 0.6 to 4 minutes after a full fire starts, 4 to 7 if it grows over 5. People awake need about 1 minute from the first hot air at a sensor by a door, 2 to 3 by a bed window. **In the harsh case that is no margin.**
+6. **What helps there, lightest first:** a wheel check after every drive before anybody goes in, 0 kg. After that the first thing that buys real time is a steel liner with 13 mm of wool, about 8 kg a side, door side first. Bare steel with an air gap, 5 kg, buys about 1 minute.
 
-## The places, one by one
+## Is the board part of the design?
 
-800 / 1,000 °C. Over the hangers: minutes until the floor's underside passes 75 °C. Elsewhere: until the inner skin does. "Gaps": 3 of 100 of the cover open, spread evenly, which is kinder than one open slot.
+| Where | What it says |
+| --- | --- |
+| [Road study](floor-pack-road.md), third state | 25 mm on the outer face of each rail along 2.0 m at the wheels, 10 on the inner, in thin steel |
+| [ICD-14](../../interfaces/ICD-14-floor-battery.md) | the same |
+| DEC-055 weight list; `manufacturing/parts.yaml`, "Fire boards for the frame rails" | 19 kg: 12.8 outside, 6 inside |
+| Build guide, road page | fitted after the hangers' bolts are photographed |
+| `sim/floor-pack/dec-055.yaml`, the file CAD reads; draft 13 | **nothing until today: our gap** |
 
-| Place | As drawn | With its cover | Cover with gaps | kg |
-| --- | --- | --- | --- | --- |
-| **Battery fire** | | | | |
-| Over the hangers: wool 25 round angles, shoe and 100 mm of the battery's four tube ends | 7 / 5.5 | 12.5 / 10 | 9 / 7 | 3 |
-| Floor between the rails ahead of the fire floor, x 2,150 to 2,584: wool 25 in stainless | **2.1 / 1.6** | 14.4 / 11 | 9.1 / 6.7 | 5 |
-| Floor behind it, x 3,732 to 3,990: the same | **2.1 / 1.6** | 14.4 / 11 | 9.1 / 6.7 | 3 |
-| Middle, over the fire floor | over 30 | | 13.7 / 8.8 with gaps in the board | 0 |
-| **Wheel fire** | | | | |
-| Wheel boxes, x 2,293 to 4,093 | **0.6 / 0.5** | 8.9 / 6.7 | 4.8 / 3.3 | 20, out |
-| Strips of floor beside them, outside the rails | about 2 | | | 2 to 3, rough, out |
-| Garden window over the wheels | 1.2 to 2.1 ([window page](window-over-wheels.md)) | | | |
+**The sources disagree on its shape.** The build plan says "with a skirt", the road study's newest state "no skirt". Its 12.8 kg are 305 mm high, the rail's full height; such a board stands outside the flanges, 25 mm nearer to the tire. None says whether it closes the channel, and that decides everything. Steady fire from the first second, minutes at 800 / 1,000 °C:
 
-- **Order when weight is short, battery fire:** floor ahead and behind first, they are the first places through; then the tube ends. One without the other leaves an open door.
-- **Hot day, start at 50 °C, whole covers:** floor ahead 12.5 / 9.8, over the hangers 9.5 / 8.
-- **One open slot is worse than the average.** By the reader's rough slice a slot of 25 mm in a wheel box's wool is through after 1.4 / 1 minutes, in the floor ahead after 7.1 / 4.9. So sheets are lapped 50 mm or more, with no open slot.
-- **How soft the bare figures are:** melted foam leaves a hollow; how well it passes heat is ASSUMED. From 10 to 200 times the foam gives a wheel box 1.4 to 0.6 minutes. A fire that takes 3 minutes to grow gives under 2 (reader). The boxes' foam is XPS in the shell's file and PVC in DEC-027, which chars more.
-- **More at the hangers is poorly spent:** wool on hangers and knee bars as well, 10 kg in all, gives 15.5 / 12.5 whole and little more with gaps.
+| Rail | Floor over the hangers passes 75 °C | Rail's web passes 250 °C | 580 °C, near melting |
+| --- | --- | --- | --- |
+| **Fire below and beside, as at a tire or in grass** | | | |
+| **As drawn, no board** | **2 / 2** | **1.5 / 1** | **3.5 / 2** |
+| The same behind x 3,803, where the web is only 7.4 thick | 2 / 1.5 | 0.5 / 0.5 | 1.5 / 1 |
+| 25 on the web outside, 10 inside, flanges bare | 3 / 2 | 2 / 1 | |
+| **Both boards, channel closed** | **7 / 5.5** | **13 / 7.5** | over 30 |
+| The same behind x 3,803 | 6.5 / 5 | 7.5 / 4.5 | over 30 / 16.5 |
+| **Fire between the rails only, as from the battery** | | | |
+| As drawn | 4.5 / 3.5 | 2.5 / 1.5 | 8.5 / 3.5 |
+| **Inner board 10 alone, 6 kg, booked** | **7.5 / 5.5** | 16.5 / 9.5 | over 30 |
+| Inner board and the battery's tube ends covered | 13 / 10.5 | 21.5 / 11.5 | over 30 |
 
-## Does the floor stay up?
+At 250 °C the alloy keeps 0.38 of its strength, at 300 °C 0.20 (SOURCED for the sister alloy 6082-T6, [test and Eurocode 9](https://eprints.whiterose.ac.uk/114499/3/metals-07-00126.pdf)). Parked on its four legs the rail carries little there and passes at 300 °C, calm and at 15 m/s (shell). Bare it goes far beyond 300 within minutes. Then only the shell's last reserve is left, walls that bridge the gap with no rail at all: "nothing to build on".
 
-**It may, empty and on its four legs; nobody inside or under it.** The shell's answer: `reports/gate-3/floor-after-fire.md`, branch gate3/shell-open-points c455389e, SIMULATED. With foam, skin and glue over both rails gone from x 2,150 to 3,990 it sinks 5 mm where it sank 3. It fails once the middle strip's whole foam is gone, or half of it with people on it.
+## The board as a proposal
 
-- **That result needs the middle strip's foam and both its ends.** For the empty house about 67 of 135 mm have to stay cool, with people about 110.
-- **Middle:** the fire floor keeps all of it while whole. With gaps in the board 70 mm are left after 7.5 minutes at 800 °C, 15 at 1,000: too little for people in both, for the empty house at 1,000.
-- **Ends:** bare, their foam is gone within 2.5 minutes. With the covers 110 mm are left after 7.5 minutes at 800 °C and 70 at 1,000; with gaps 25 and none.
-- **So the floor's standing is shown for 7.5 minutes with whole covers only,** and with people at 800 °C only, just.
+For CAD: `sim/floor-pack/dec-055.yaml`, `rail_fire_boards`. House axes, sun side; the door side mirrored at y 1,073.
 
-## What the minutes protect
+| | Size |
+| --- | --- |
+| Outer board | 25 mm microporous board in stainless, 0.5 outside, 0.1 inside. x 2,158 to 4,158, y 250 to 276, z 409.5 to 684.5: it stands **inside** the channel, its face level with the flanges' edges, sealed round with a strip that swells. In 2 or 3 pieces with stepped joints, so that it comes out past the tires |
+| **End caps** | the same board across the channel at x 2,158 and 4,158. **With open ends flame runs in behind it and the outside is as good as bare: 2.5 / 2 minutes** |
+| Lip | the same board, 25 high and 25 thick, close under the house floor before the upper flange's edge: y 224 to 250, z 675 to 700 |
+| Inner board | 10 mm in foil on the web's inner face and under the lower flange, as booked; cut round rail angles, knees' feet and floor bracket c (x 3,868 to 4,218), whose aluminium leg is a way for heat that the sum leaves out |
+| Weight | about 18 outside and 6 inside for both rails, ESTIMATED; 19 are booked, so about 5 more |
 
-People first: they have to be out long before. After that the house. All counted from the start of the fire; an alarm that comes late takes its time off every row.
+- **Room beside wheels and arms:** below the lip nothing stands farther out than the rail's own flanges, so a board there needs no new room beside the wheel. **Hoses, wires and the bolts' nuts that use the channel have to be looked at.** The lip reaches 26 further, at z 675 to 700. The tire's inner face is at about house y 180 (235 mm wide, ASSUMED), so about 45 stay there. The swinging arm works far lower, near z 230 to 490. **The trailer has to confirm arm and tire at full travel.**
+- **Legs and steps:** the front steps' sleeves (house x 1,213 and 1,773) and the legs (house x -87 and 4,293) stand outside the board's length.
+- **What it hides:** the nuts of the hangers' bolts. It has to come off by hand for the yearly look. Behind it water must drain, through an opening that flame cannot pass; a wet board is ruined.
+- **The channel's lower edge stays bare** and is in the sum.
+
+## The 11 kg of covers
+
+Tube ends 3 kg, floor ahead of the fire floor 5, floor behind it 3 (`fire_covers_smallest`). 800 / 1,000 °C, minutes; "gaps" means 3 of 100 of every cover open.
+
+| Place and limit | Without cover | Cover whole | With gaps |
+| --- | --- | --- | --- |
+| Over the hangers, underside 75 °C, **both rail boards on** | 7 / 5.5 | 12 / 9.5 | 9 / 7 |
+| Over the hangers, underside 75 °C, **as drawn** | 2 / 2 | 2 / 2 | 2 / 2 |
+| Floor ahead, x 2,150 to 2,584, underside 75 °C: its lower skin goes | 0 | 4.7 / 3.7 | 1 / 0.5 |
+| The same, inner skin 75 °C: all its foam is gone | 2.1 / 1.6 | 14.4 / 11 | 9.1 / 6.7 |
+| **Floor behind, x 3,732 to 3,990,** the same two limits | **0 and 2.1 / 1.6** | **stays open: the rear dirty tank stands there** | |
+
+**They make sense only after two things: the rail's boards, and a closed rear end.** The tank stays as drawn, so they rest. If fire stands at the wheels too, the wheel boxes are through before any of these places. The middle strip's foam over the fire floor stays cool for over 30 minutes while the board is whole.
+
+**The shell's answer** (`reports/gate-3/floor-after-fire.md`, branch gate3/shell-open-points c455389e, SIMULATED) that an empty house on four legs may stay up without foam over the rails needs the middle strip's both ends whole. With the rear end bare that is open again.
+
+## A tire or brake fire at a wheel box
+
+**Which material goes first,** seen from the tire: 1.2 mm of glass-epoxy, then 40 mm of foam, then 0.8 mm of glass-epoxy, then the back of the furniture. The outer skin is at flame heat within seconds and burns; the foam shrinks or chars away; the inner skin is the last thing between fire and room.
+
+- **75 °C on the inner skin means:** the foam is gone and flame may follow within seconds. It is no warning to wait for.
+- **300 °C on the inner skin means:** it may light, and smoke comes off it shortly before. That is the first moment flame can stand in the room. 300 °C is ASSUMED, as in the road study.
+
+| Minutes | 800 °C at once | 1,000 °C at once | Grows evenly to 800 °C over 5 minutes |
+| --- | --- | --- | --- |
+| Foam gone | 0.6 | 0.5 | 2.8 |
+| **Flame may enter, box as drawn** | **0.8 to 4.3** | **0.6 to 3** | **3.7 to 7.4** |
+| With a steel liner, 0.4 mm and 15 mm of air | 1.8 to 5.7 | 1.1 to 3.8 | 5.3 to 9.1 |
+| With a steel liner and 13 mm of wool | 11 to 27 | 6.3 to 12 | 14 to over 30 |
+
+First figure: melted foam leaves an open hollow (XPS, as in the shell's file). Second: it chars and still insulates a little (PVC, as DEC-027 has it), ten times worse than foam. **Smoke may come sooner than flame,** along joints and past furniture; that has no sum.
+
+**The other way in:** over the sun-side wheels the garden window. Its strong panes can be gone 1.2 to 2.1 minutes after full flames, and it counts as open after 1 ([window page](window-over-wheels.md)). The door side has no window over the wheels (floor plan 5), so there box and wall come first. In the bus fires the flames came in by the windows, long before the floor ([NIST](https://www.nist.gov/publications/motorcoach-flammability-project-final-report-tire-fires-passenger-compartment)); after that nobody could have survived 7 minutes near the fire, 11 anywhere.
+
+**Where it stands to the ways out** (house x; the wheel boxes run from 2,293 to 4,093, both sides, 252 into the room):
+
+| Way out | Place | Door-side wheels burn | Sun-side wheels burn |
+| --- | --- | --- | --- |
+| Front door, door side | x 1,040 to 1,946, 0.35 m ahead of the box | **lost** | the way out |
+| Rear glass door | rear wall, x about 4,820, 0.7 m behind the boxes | for people already behind the wheels | the same |
+| Bed windows | 3 m and more ahead of the wheels, both sides | sun-side window, for everybody ahead of the wheels | door-side window, if the front door is blocked |
+| Bath window, sun side | x 500 to 1,160 | does not count: its ladder has no proven hold | does not count |
+
+- **Nobody goes past a burning side while any other way is left,** and nobody goes back for a thing.
+- **From the rear door: straight back from the house, then in a wide arc upwind, 40 m.** Never round the corners: the battery's gas pipes stand at the sun-side rear corner, the fire at the wheels.
+- **Indoors nobody can tell which side burns.** SAF-49's lit window, the one away from the fire, has to work by day too and be seen from the rooms.
+- **The bed windows need their ladders hanging whenever anybody is inside,** by day as well. Today that is asked only for sleeping.
+
+**Time people need, awake, by day:**
 
 | | Minutes | Kind |
 | --- | --- | --- |
-| **As drawn, first place through: wheel box / floor ahead of the fire floor** | **0.5 to 1.4 / 1.6 to 2.1** | CALCULATED here |
-| Two sleepers out by one bed window | 1.2, harsh case 1.9 | CALCULATED, times ASSUMED ([fire study](fire-options.md)) |
-| One of them helped, harsh case | 2.5 | the same ([barrier](fire-barrier.md)) |
-| Slowest way out times three, as SAF-10 asks | 7.5 | our rule |
-| Battery fire, the 11 kg with gaps, first place through | 9 at 800 °C, 6.7 at 1,000 | CALCULATED here |
-| Battery fire, the 11 kg whole | 12.5 at 800 °C, 10 at 1,000 | CALCULATED here |
-| The threefold time with 5 minutes for a late alarm | 12.5 | ASSUMED |
+| Siren after hot air at a wheel sensor | 0.5 at most | SAF-49, ASSUMED, no sensor chosen |
+| Two people by a door: react 5 s, 4 m, open, step down | 0.5, with help 1.5 | [barrier page](fire-barrier.md), ASSUMED times |
+| Two people by one bed window | 1.2 to 1.9, with help 1.7 to 2.5 | the same, counted for sleepers |
+| **By a door, siren included** | **1, with help 2** | |
+| **By a bed window, siren included: a door-side fire with people ahead of the wheels** | **1.7 to 2.4, with help 2.2 to 3** | |
 
-**Early warning and leaving at once are the protection of people. Covers add a margin to them and replace neither.**
+- **Harsh case, full fire at once: flame after 0.6 to 0.8 against 1 to 3. No margin.** Growing fire: 3.7 against 1 to 3, little more than enough for one who is helped through a window.
+- **Without a siren there is no time to speak of.** SAF-49 asks it at the pillow only. **By day it has to be heard in the whole house and outside too:** proposed.
 
-**What stands on ASSUMED fire temperatures: every minute in this page.** 800 and 1,000 °C are steady, from the first second, on every place at once. A real fire grows, and jets of single cells last tens of seconds; burning gas can also be hotter at one spot. The order of the cures is firmer than their minutes.
+## What buys minutes at the wheel boxes
 
-## The limits
+First flame, minutes, harsh end: 800 °C at once / 1,000 °C at once / growing.
+
+| Way | First flame | kg | Against it |
+| --- | --- | --- | --- |
+| As drawn | 0.8 / 0.6 / 3.7 | 0 | |
+| **1. Wheel check after every drive, before anybody goes in** | takes away the start of the fire that comes from our own wheels | 0 | nothing against dry grass, a neighbour's fire or arson |
+| 2. Steel liner, 0.4 stainless, 15 mm of air | 1.8 / 1.1 / 5.3 | 5 a side | buys about 1 minute, still no margin |
+| 3. Fire paint that swells, 3 mm | roughly 1.5 to 2.5 more in a [laboratory test](https://pmc.ncbi.nlm.nih.gov/articles/PMC5455531) at 50 kW/m², a milder fire: back of a glass-epoxy sheet at 180 °C after 166 to 222 s instead of 76 | about 5 a side | one of three coats lost its effect after a day in water; spray and stones untried |
+| **4. Steel liner with 13 mm of wool** | **11 / 6.3 / 14** | **8 a side** | about 14 mm stay beside the tire (width ASSUMED), so the trailer has to say yes; edges must be tight; water in the wool |
+
+**Recommended: 1 as a rule now. 4 on the door side when trailer and weight say yes, 8 kg.** On the sun side the window breaks first, so a liner makes sense there only with the window's curtain.
+
+**Rule proposed, "wheels first":** after every drive, before anybody goes in, one person walks round the wheels and reads the hub, tire and wheel-air sensors from outside. Go in only when all of this is true, twice, 15 minutes apart:
+
+- every hub at most 30 °C above the outdoor air and at most 20 above the coolest,
+- the second reading no higher than the first,
+- a hand held near each hub, clear of it, finds none hotter than the others; no smoke, no smell, no flat or rubbed tire.
+
+**Anything else, or a silent sensor: nobody inside,** the work outside goes on away from that wheel, and the double check starts again until it passes. **Smoke or smell of burning rubber: 40 m away, call 911.** For sleeping the hour of SAF-49 stays on top.
+
+Why these figures: rubber gives off gas that burns from about 260 to 290 °C, burns with a flame near it from 340 to 370, and lights by itself from about 455 to 480 (SOURCED, [a tire maker's engineer in a trade paper](https://www.truckinginfo.com/340034/how-to-prevent-wheel-end-fires)). The cause is a dragging brake or a failing bearing, and a driver may notice neither. By hand, a hub and drum of 25 kg cool with a time constant of about 40 minutes (ASSUMED): from 300 °C to about 160 in half an hour and 90 in one hour; from 500 it takes nearly two hours. Heat moves outward after the stop, so a rising reading counts as hot. Limits above the outdoor air catch four equally hot wheels in frost. 30, 20 and 15 are ASSUMED; if normal braking trips them often, a logger has to give better ones, because a rule that cries wolf is soon ignored. **The price is 15 minutes on arrival,** which the work outside can fill.
+
+## The limits used
 
 | What | Limit | Kind |
 | --- | --- | --- |
-| Floor's underside, skin and foam | 75 °C, 30 min (ICD-14, provisional) | XPS 75 °C SOURCED by the shell (Ravatherm XPS LB). The skin's epoxy may soften from 55 to 80 °C, from memory, still to be sourced |
-| Elastic glue strip | 90 °C for long, 150 for an hour | SOURCED for [one glue of this kind](https://industry.sika.com/content/dam/dms/us01/o/sikaflex-252.pdf); ours is still to be chosen. So the foam gives way before the glue |
-| Rail, 6061-T6 | 250 °C keeps 0.38 of the strength, 300 °C 0.20 | SOURCED for the sister alloy 6082-T6, [test and Eurocode 9](https://eprints.whiterose.ac.uk/114499/3/metals-07-00126.pdf) |
+| Floor's underside, skin and foam | 75 °C, 30 min (ICD-14, provisional) | XPS 75 °C SOURCED by the shell (Ravatherm XPS LB). The skin's epoxy may soften from 55 to 80 °C, from memory |
+| Elastic glue strip | 90 °C for long, 150 for an hour | SOURCED for [one glue of this kind](https://industry.sika.com/content/dam/dms/us01/o/sikaflex-252.pdf); ours is still to be chosen |
+| Rail, 6061-T6 | 250 °C; near melting 580 (from memory) | see above; at most 41 N/mm² on its wheels, the trailer says reckon with 50 (by message) |
 
-**The rail itself is in danger too.** Parked it carries at most 41 N/mm² on its wheels; the trailer says reckon with 50 (by message). That is about 0.21 of a yield of 240, so it would give way near 300 °C; at 250 it has about 1.8 times what it needs. Roof snow is outside that figure. The hottest spot of its web passes 250 °C after **16 minutes at 800 °C and 9.5 at 1,000 as drawn,** 20.5 and 11 with the tube ends covered. On its four legs the rail carries far less there, 8 N/mm² calm and 30 at 15 m/s (shell), and passes at 300 °C. **So the shell proposes: a battery half is live only with all four legs down and loaded.**
+**What stands on ASSUMED fire temperatures: every minute in this page.** 800 and 1,000 °C are steady, from the first second, on every place at once, unless a growing fire is named. The order of the ways is firmer than their minutes; read each figure as "a few minutes more or less", the short ones as "at once".
 
-## The cures at the hangers
+## Cures at the hangers, once the rail's board is closed
 
-Minutes until the floor's skin over the rail passes 75 °C, then the rail's web 250; steps of half a minute. Fire below and at the rail's outer face, which has its 25 mm of board. Weights ESTIMATED.
+A record of the comparison. Minutes at 800 / 1,000 °C until the floor's skin over the rail passes 75 °C. Weights ESTIMATED, beyond the board.
 
-| Cure | Skin, 800 / 1,000 °C | Rail's web, 800 / 1,000 | kg more | Weak spot |
-| --- | --- | --- | --- | --- |
-| 0. As drawn: jackets on the knees, caps | 7 / 5.5 | 16 / 9.5 | 0 | bare tube ends |
-| **E. The battery's tube ends alone, 100 long: chosen** | **12.5 / 10** | **20.5 / 11** | **3** | **gaps, bare hangers** |
-| E2. The same, wool on hangers and knee bars | 15.5 / 12.5 | 34 / 21.5 | 10 | gaps |
-| 1. Wool 25 on the hangers below the rail | 7 / 5.5 | 23 / 13 | 4 | tube ends |
-| 2. The same and the axle tube, 69 outside, 150 inside | 7.5 / 5.5 | 26 / 14 | 8 | tube ends |
-| 2b. As 2, and the battery's tube ends, 200 long | 15.5 / 12 | 43 / 29 | 13 | rail's 10 mm board, knee bars |
-| 3. As 2b, rail's inner board 25 instead of 10, knee bars wrapped over 200 | 19.5 / 15 | 52 / 34.5 | 24 | gaps, bolt heads, water in the wool, a loose jacket at a wheel |
-| 3b. As 3, swelling paint on the axle tube between | 19.5 / 15 | 56.5 / 37.5 | 28 | brings the floor nothing |
-| 3c. As 3, wool 50 and board 40 | 24 / 18.5 | 60 / 40 | 37 | room |
-| 4. Insulating layer, 3 mm, between hanger and rail, alone | 11.5 / 9.5 | 30.5 / 20.5 | 3 | the bolted joint lives by friction, a soft layer lets it slip: out, trailer agrees |
-| 5. Swelling paint on hangers and axle tube, alone | 7.5 / 5.5 | 26.5 / 14 | 6 | must stay off welds and joints; reckoned kindly, as if swollen from the first second |
-| 6. Carrying fire board 10 under the glue, alone | 14 / 11.5 | 16 / 9.5 | 4 | a brittle layer where the floor pulls, whole floor 5 to 10 higher: shell advises against it |
-| 7. 3 and 6 together | 29.5 / 24.5 | 52 / 34.5 | 28 | as 6. The longest here, still short of 30 |
-| 8. More back-up bolts beside the hangers | as 0 | as 0 | without a sum | their bushes sit in the same foam and soften with it: out |
-
-- **Why no single cure does it:** the heat comes by five ways: hanger, axle tube, the battery's tube ends, the rail's thin board, the knee bars. The tube ends hide the gain of the others until they are covered.
-- **How firm?** Skin, 800 / 1,000 °C:
-
-| Case | As drawn | **E** | Cure 3 |
+| Cure | Skin | kg more | Verdict |
 | --- | --- | --- | --- |
-| 3 of 100 of every cover open | 6.5 / 5 | **9 / 7** | 10.5 / 7.5 |
-| Outer board on the web only, upper flange bare | 3 / 2 | 3 / 2 | 3 / 2 |
-| 10 of 100 open | 5 / 4 | 6 / 4.5 | 6 / 4.5 |
-| Hot day, start at 50 °C instead of 35 | 5.5 / 4.5 | 9.5 / 8 | 14 / 10.5 |
-| Hot day and 3 of 100 open | 5 / 4 | 7 / 5.5 | 7.5 / 5.5 |
-| Rail's outer face stays cool | 7.5 / 5.5 | 13 / 10.5 | 22 / 16.5 |
+| 0. Jackets on the knees, caps | 7 / 5.5 | 0 | as designed |
+| E. The battery's tube ends, 100 long | 12 / 9.5 | 3 | best for its weight; rests |
+| E2. The same, wool on hangers and knee bars | 14 / 11 | 10 | little more |
+| 1. Wool 25 on the hangers below the rail | 7 / 5.5 | 4 | nothing while the tube ends are bare |
+| 2. The same and the axle tube | 7 / 5.5 | 8 | the same |
+| 2b. As 2, and the tube ends, 200 long | 13.5 / 11 | 13 | |
+| 3. As 2b, inner board 25, knee bars wrapped over 200 | 16.5 / 12.5 | 24 | too heavy; 10 / 7.5 with gaps |
+| 3c. As 3, wool 50 and board 40 | 19 / 14.5 | 37 | no room |
+| 4. Insulating layer between hanger and rail | 11 / 9 | 3 | the bolted joint lives by friction: out, trailer agrees |
+| 5. Swelling paint on hangers and axle tube | 7 / 5.5 | 6 | out |
+| 6. Fire board under the glue | 13.5 / 11 | 4 | brittle where the floor pulls: shell advises against it |
+| 7. 3 and 6 together | 25.5 / 21 | 28 | the longest, short of 30 |
 
-- **Five bare bolt heads on one hanger** are about 0.7 of 100 (the reader's count), so each wants its insulated cap.
-- **If the fire is longer than the rail's boards,** heat runs in along the bare rail: by the reader's own model the skin over the hangers then has 12 minutes at 800 °C with an earlier form of cure 3, and the skin over bare rail about 2. A burning battery alone is shorter than the boards; a fire under the whole house is outside every cure here.
+Limits from the trailer (by message) for covers on the tube ends, if they come back: shared bolts free by hand with 30 mm round them, the hanger's weld edges and the gap to the axle tube free (axles 20 forward, 15 back), nothing between tube, angle, hanger and web, a drain at the lowest point, foil all round, a coated web. The knee's upper bolt may sit under its jacket with captive fasteners, tightened again after about 100 km; the lower bolt stays bare. Every cover near a wheel needs a shake test.
 
-## How the 11 kg would be built
+## Rules proposed
 
-For CAD: `sim/floor-pack/dec-055.yaml`, `fire_covers_smallest`, PROPOSED. Cure 3 (`rail_heat_covers`) and the wheel boxes stay there as a record.
-
-- **Tube ends:** 25 mm wool over angles, shoe and 100 mm of tube, all four ends. Only 17 fit above the tube, under the fire floor. Three millimetres are free at the front knees, so wool from the knee's jacket closes that place. The trailer agreed (by message) with these limits: shared bolts free by hand with 30 mm round them, the hanger's weld edges and the gap to the axle tube free (axles 20 forward, 15 back), nothing between tube, angle, hanger and web, a drain at the lowest point, foil all round, a coated web. A loose cap over the bolts comes off by hand with the jacket.
-- **Floor ahead:** wool 25 in stainless, 0.4 below and 0.1 above, z 674 to 700, joined to the fire floor's front edge with a strip that swells. From x 2,394 on hanger plates, knees' feet and rail angles reach into that height, so the edges are loose notched strips like the fire floor's. The four lead holes at x 2,262 to 2,482 need stoppings.
-- **Floor behind:** the same, but the rear dirty tank stands from x 3,775 with its lid at z 697. **The sheet has no room there until the tank hangs about 25 mm lower;** plumbing has to say. Without it only 43 mm are covered and that end counts as bare.
-- **Rail's outer board:** closes the channel from flange edge to flange edge. No drawing found shows which way it is.
-- **Knee's upper bolt** may sit under its jacket (trailer): captive fasteners, off by hand, bolt tightened again after about 100 km. The lower bolt and its block stay bare.
-- **Before use: a shake test.** A cover that works loose beside a wheel is a danger of its own.
-
-## Rule proposed
-
-**After any fire, or when a rail may have been hotter than 150 °C, nobody tows the house or sleeps in it until an engineer has looked at the rails.** This aluminium stays weaker after it has cooled. From the trailer; the requirements thread decides where it goes.
+- **Wheels first,** above.
+- **Whenever anybody is inside: both bed-window ladders hang, and the wheel siren is heard in the whole house and outside.**
+- **After any fire, or when a rail may have been hotter than 150 °C, nobody tows the house or sleeps in it until an engineer has looked at the rails.** This aluminium stays weaker after it has cooled (trailer).
+- **A battery half is live only with all four legs down and loaded** (shell). On its wheels the house stands on the hangers, in the middle of the fire.
 
 ## Open
 
-- **Weight: about 11 kg of the about 29 left in the middle case** (coordinator's figure); coupler and jacks need part of it too.
-- **Shell:** both floor sheets, and whether its result holds with 70 to 110 mm of foam left at the ends. **Plumbing:** the rear tank's height. **Fire study:** the wheel boxes and the bare floor beside them belong to the wheel fire; the 42 kg steel field of the [road study](floor-pack-road.md) was reckoned for it and "buys nothing while the window beside it breaks first".
-- A steel foil under the inner skin over the rails (shell's idea, about 4 kg) would hold flame back after the foam. Without a sum so far.
-- The fire study has to read this page and count the bay's open area again with the jackets in it.
-- Left out: moving gas, melting or shrinking covers, wet wool. The swinging arm is reckoned as 0.5 m of bare tube, which is careful. Contacts between steel and aluminium and at the tube ends are ASSUMED. A grid twice as fine took 2 minutes off in the reader's model, so read every figure as "a few minutes more or less".
+- **Trailer:** room for the board, its lip and the liner beside tire, arm, hoses and wires at full travel. **CAD:** draw the rail's boards. **Shell:** which foam the wheel boxes have; fixing of the liner; the floor with a bare rear end. **Weight:** about 5 kg for the boards beyond the 19 booked, 8 for one liner. **Build plan:** "with a skirt" is outdated. **Fire study:** has to read this page. **Requirements:** the four rules.
+- **The rear dirty tank stays as drawn;** whether it can hang lower rests as an open question.
+- Left out: moving gas, melting or shrinking covers, wet wool, a bursting tire, wind. If the fire is longer than the rail's boards, heat runs in along the bare rail (12 minutes at 800 °C in the first reader's model of a better covered rail).
 
 ## Evidence
 
-`sim/floor-pack/floor_spots.py` and `.txt`: wheel box, floor ahead and middle as one line of layers. `rail_heat.py` and `.txt`: one rail with hangers every 900 mm as two flat layers in 25 mm squares, half a pitch, axle tube on both sides, the battery's tube end as a rod, glue, skin and foam on top. It replaces the slice in `knee_notch.py`, whose 9 and 19 minutes left out both tubes. Test: `tests/test_floor_pack.py`.
+`sim/floor-pack/rail_heat.py` and `.txt`: one rail with hangers every 900 mm as two flat layers in 25 mm squares, axle tube, the battery's tube end as a rod, glue, skin and foam on top. `floor_spots.py` and `.txt`: wheel box, floor ahead and middle as one line of layers; hub cooling as one lump. Tests: `tests/test_floor_pack.py`.
 
-**A separate reader** built an own model on 2026-12-29. It gave the same minutes for our first version, and the reader found twelve things, all worked in: the battery's tube ends left out, an escape sentence that was too kind, covers that clashed over the axle tube, the knee jackets and the rail's outer face left out. The first version had said 31 minutes for cure 3. Since then the last 50 mm of the rail's inner face count as covered by the fire floor, which adds about half a minute.
-
-**A second separate reader** went through the smallest set the same day and found ten things, all worked in. The first text had asked for 28 kg with wheel boxes and called 7.5 minutes reached; the sum had twice the steel that was weighed, bare floor and the breaking window were left out, and the cover hardly fits beside the tire. These corrections are read by the author only.
+**Separate readers, 2026-12-29:** the first found twelve things (the battery's tube ends left out), the second ten (twice the steel in a sum, bare floor and breaking window left out; the question whether the rail's board closes the channel), the third ten on this text (the thin liner's minutes twice too long by a wrong gap, the channel's open ends, the thin web behind the wheels, ways out that led round the wrong corner, a hub rule that let a warming wheel pass). All worked in; the last corrections are read by the author only.
