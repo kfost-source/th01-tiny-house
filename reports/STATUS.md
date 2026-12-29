@@ -2,9 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
-## PAUSED: axle hangers with a safety reserve (2026-12-27)
+## Axle hangers get knee braces against sideways shake (2026-12-28)
 
-- **Unfinished, on branch gate2/hanger-reserve.** Rear plate 15 mm on a 12.7 wall, front 10 mm on 9.5: 0.94 at the bolts with the factor of 1.35, hand and solid agree. Open: stress beside the washers, up to 1.45 with the factor in a stiff model. 19 kg more, likely sum about 5,658. **R2 stays stopped.** State and next steps: [the page](gate-2/axle-hangers.md), first section.
+- **What a reader found:** the long-life sums had left out the shake from side to side. With it welded plates of 10 mm alone stand at 1.4 of their life limit in front and 2.6 at the rear.
+- **Cure, free to draw but for one notch in the battery's fire floor:** two short knees per axle, all hanger plates 10 mm, both axle tubes with 9.5 mm walls, rail's web plates at the axles 16 mm. Hardest place 0.92 as welded, 0.73 with ground edges; beside the rear bolts 0.86; rail's web 0.81, 0.90 with the floor's glue gone; riser's foot 0.86 to 0.92. SIMULATED and CALCULATED from ASSUMED sections, at 0.20 g up and down and 0.04 sideways, three road lives in the limit.
+- **Unproven:** both shakes until a logger rides along; the place beside the rear bolts goes over 1 (1.11) if they press only over their washers and the sideways shake is a quarter higher; the Eurocode's extra 1.35 on top of the three lives is missed at the rear (1.30); the rest of the frame under sideways shake. SAF-06 stays unmet, **R2 keeps its STOP** until drawing, shaker test and an axle maker's word.
+- **Weight: 17 kg more.** Likely sum 5,656 of 5,670 kg, 14 under; middle 5,743, 73 over; hitch 1,173 kg at the likely sum. CALCULATED on a private copy; the shared numbers still have to take it over: chassis 1,567 / 1,691 / 1,831 in `sim/weight/chosen/items.yaml`, 17 more in `params/th01.yaml`.
+- **Floor holes:** 67/1,690, 4,330/500 and 4,330/180 are free from the frame's side. The rear leg now has a fixed space, `legs` in `chassis/frame-v1.yaml`.
+- **Files:** [page](gate-2/axle-hangers.md), `sim/gooseneck/axle_hanger.*`, `hanger_bolts.*`, `rail_local.py`, `chassis/frame-v1.yaml`, DEC-074. **Next:** the crash run of the rear guard's crush tube.
 
 ## Shared numbers, revision 29: hot water, drains, garden, climate, entry steps, hangers (2026-12-27)
 

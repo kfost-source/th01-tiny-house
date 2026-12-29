@@ -1,12 +1,12 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # Axle hanger: one plate a side, welded round the axle tube by the axle's maker, bolted to the rail. DEC-074. mm, kN, MPa; x from the hanger's middle, z over the road. Sections ASSUMED until bought. Read by axle_hanger.py
 plate:
-  t: {front: 10, rear: 15}                                             # 12 on both until 2026-12-27: the rear one then missed its life at the bolts, the front one had room
+  t: {front: 10, rear: 10}                                             # 12 on both until 2026-12-27. With the knees' brackets over two bolt columns 10 lasts at both axles; a rear plate of 15 is worse beside the tube's weld, 1.08
   yield: 460                                                           # fine-grained steel that welds well, S460; 420 gave 1.44 of 1.5 in the hardest side push with 60% on one axle. Its long life at the bolts is the same as that of 700 steel
   outline: [[225, 684], [225, 540], [180, 420], [170, 300], [120, 195]] # one half, from the top corner down; the plate closes under the tube
   bolt_z: [600, 662]
-  bolts: {front: [-200, -131, -63, 73, 200], rear: [-200, -100, 0, 105]}      # hanger_bolts of chassis/frame-v1.yaml, seen from the tubes' middles 5056 and 5956
-tube: {half: 51, wall: {front: 9.53, rear: 12.7}, corner: {front: 19, rear: 25}, z: [230, 382], long: 1580, yield: 317, was_wall: 6.35}   # 3/8 in front, 1/2 in at the rear, 1/4 on both at first: the wall over the plate decides the long life. corner: outer radius, twice the wall, ASSUMED
+  bolts: {front: [-200, -125, -63, 73, 200], rear: [-200, -100, 0, 105]}      # hanger_bolts of chassis/frame-v1.yaml, seen from the tubes' middles 5056 and 5956
+tube: {half: 51, wall: {front: 9.53, rear: 9.53}, corner: {front: 19, rear: 19}, z: [230, 382], long: 1580, yield: 317, was_wall: 6.35}   # 3/8 in, 1/4 at first: the wall over the plate decides the long life. corner: outer radius, twice the wall, ASSUMED
 weld: {leg: 10}                                                        # fillet on both faces of the plate, all round the tube
 toe_ground: 1.3                                                         # what grinding a weld's toe smooth adds to the stress that lasts, for classes up to 90: IIW recommendations (Haagensen and Maddox), read second-hand, outside EN 1993-1-9. Asks a round groove about 0.5 deep at the toe and a coating that lasts
 life:                                                                  # stress at 1 g that lasts 80,000 km three times at 0.20 g rms, 60% on one axle
@@ -15,6 +15,22 @@ life:                                                                  # stress 
   root_class: 36                                                       # through the weld's throat, table 8.5
   at_bolts: 48                                                         # class 90, as in savings.py
 clamp_tried: {wall: 6.35, bolt_kN: 42, bolts: 4, shoe: 76, wall_at: 47.8, flat_to: 38.3}      # pressed seat, withdrawn: the shoe can only stand on the tube's flat, 9.5 inside its walls
-safety: 1.35                                                           # EN 1993-1-9, table 3.1, where a crack endangers people; on every life below
+knee:                                                                  # NEW 2026-12-28: a flat bar on each side of each axle from the tube's top up to the hanger's bolts; it takes the sideways push off the plate
+  bar: [45, 12]                                                        # wide, thick, round ends, 3.5 over the slot's floor and 10.5 over the tube; one M16 class 8.8 at each end, tight, held on both faces
+  low: [429, 415]                                                      # |y|, z of the lower bolt, over the tube's middle line, in a slotted block welded on the tube's top by the axle's maker
+  high: [640, 576]                                                     # |y|, z of the upper bolt. The bar's line meets the hanger between its two bolt rows, near z 630
+  meets: {front: -174, rear: -50}                                      # x from the tube's middle where that line meets the hanger's face; its ears then stand midway between two bolt columns. The bar runs slantwise in plan
+  fork: {plate: 8, gap: 12, long: 80, up: 442, slot: 389}              # lower end: one block 28 x 80 along the bar, z 382 to 442, with a slot of 12.2 to 12.4 milled down to z 389, so that the bolt can still pull both cheeks shut on the bar
+  weld: 8                                                              # leg of the fillet all round the block, from outside; 6 at most at the upper ears, for the bolts' washers
+  foot: {t: 15, z: [578, 684], x: {front: [-222, -104], rear: [-122, 22]}, ears_z: [546, 632], ear: 6, weld: 6}      # upper bracket: foot under two columns of the hanger's own bolts, on 3 mm shims, two ears of 6. Low bolt heads inside, washers of 30, nuts outside
+  give: {front: 145, rear: 130}                                        # kN/mm, both joints together, from the solids; the frame model takes it
+  bolts_kg: .35
+ride:                                                                  # g rms at the body, 2.5 Hz
+  up: .20                                                              # as everywhere in the frame's sums
+  side: .04                                                            # SOURCED shape: loaded 25 t truck, 0 to 5 Hz, 99% of peaks under 0.10 g sideways and 0.52 up and down (Sandia, SAND78-0337, table I); a fifth of 0.20
+  side_high: .05                                                       # the same with a quarter more
+web_plate: {t: 16, was: 12.7, x: [4590, 6240], high: 280}              # aluminium plate on the outer face of the rail's web at the axles; the knees bend the web more
+hold: {washer: 30, shim: 3, t: 23.4, half: 400, z: [394.5, 699.5]}         # a tight bolt keeps the plate shut on a shim in a ring round it (cone of 30 degrees); behind it the rail's web 7.4 with its plate 16, held at 400 to both sides and along its top
+safety: 1.35                                                           # EN 1993-1-9, table 3.1, where a crack endangers people. Shown on top of the brief's own factor, three lives, which is 1.44 on stress for steel; missed at the rear, shown openly
 last: {t: 12, wall: 9.53, total: 100.9}                                 # DEC-074's first state, one plate and one tube for both axles
 before: {plate_kg: 13.47, clamps: 10.8, total: 97.2, booked: 87}       # a hanger, guard_and_clamps.py of 2026-12-26; total and booked: all four

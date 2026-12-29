@@ -1,32 +1,52 @@
-AXLE HANGER. SIMULATED with CalculiX and the frame model, hand sums CALCULATED; sections ASSUMED. Design stage, shaker test planned. 22.5% of 5,670 kg on the hitch, frame alone.
-Stress at 1 g that lasts 80,000 km three times, before the safety factor of 1.35 where a crack endangers people; lines that say 1.35 have it in: cut edge 67.3, beside a weld 48.4 (stress led to the toe), through a weld 19.4, at the bolts 48
+AXLE HANGER. SIMULATED with CalculiX and the frame model, hand sums CALCULATED; sections ASSUMED. Design stage, shaker test planned. 22.5% of 5,670 kg on the hitch, frame alone unless a line says shell.
+Life: 80,000 km three times, three lives being the brief's safety factor, 1.44 on stress for steel; 60% on one axle. Shake 0.2 g rms up and down with 0.04 g sideways, second number with 0.05. Stress at 1 g that lasts: cut edge 67.3, beside a weld 48.4 (stress led to the toe), through a weld 19.4, at the bolts 48
 
-CURES BY HAND, stress at 1 g of what lasts, kg for all four hangers against the drawing of 2026-12-26
+CURES BY HAND, up-and-down shake alone, stress at 1 g of what lasts, kg for all four hangers against the drawing of 2026-12-26
   0 as drawn on 2026-12-26, moments with their signs, corner 2.0: 74 of 67, use 1.10; +0.0 kg
   1 the same in 16 mm plate: 51 of 67, use 0.75; +22.9 kg
   2 a rib 60 x 10 welded over the notch, its weld ends decide: 39 of 43, use 0.90; +6.2 kg
-  3 the tube may lean freely in its clamp: the rails then take the side push alone: safety 1.25 of 1.5 asked; about -4 kg
-  4 bolts press the tube against a wide seat: the shoe stands on the tube's flat, 9.5 inside its walls; 42 kN a bolt bend the wall to 285 and the flat to 513 of 317: yields there while the bolts are tightened, so the pull is lost, and in the hard cases more is asked. WITHDRAWN; shoes that hold the corners are still to be looked at
-  5 plate of 12 welded round a tube of 9.53 wall, both axles alike: at the bolts by hand front 17, rear 49 of 48, 1.37 with 1.35, MISSES; +3.7 kg
-  6 THE SAME, front plate 10 on a wall of 9.53, rear 15 on 12.7 (chosen): model below; +22.8 kg
+  3 the tube may lean freely in its clamp: the rails then take the side push alone: safety 1.26 of 1.5 asked; about -4 kg
+  4 bolts press the tube against a wide seat: 42 kN a bolt bend the wall to 285 and the flat to 513 of 317: yields there while the bolts are tightened. WITHDRAWN
+  5 plate of 12 welded round a tube of 9.53 wall: at the bolts by hand front 17, rear 49 of 48, MISSES; +3.7 kg
+  6 plates 10 in front and 10 at the rear, walls 9.53 and 9.53, a knee on each side of each axle (chosen): below; +12.8 kg
 
-PLATE AND TUBE AS ONE SOLID, 54289 and 68780 tetrahedra of 10 nodes
-LIFE, stress at 1 g, use of the limit, over 1 misses; edges of the welds as welded, without the 1.35 but where it says so
-  front: tube beside the weld, outer side 40, use 0.84 (door side); plate beside the weld, outer face 31, use 0.63 (door side); tube beside the weld, inner side 29, use 0.59 (door side); plate beside the weld, inner face 20, use 0.41 (sun side); plate's edge 18, use 0.26 (door side); through the weld, by hand 5, use 0.26 (sun side). Hardest weld's edge 0.84 as welded, 0.64 ground smooth, WITH 1.35 1.13 and 0.87
-    at the lower bolts, limit 48: by hand over the whole width 19; in the solid 17 over the strip of the bolt at -131 (door side), use 0.36, WITH 1.35 0.48; beside a washer 31 of 67 for plain plate, with 1.35 0.63
-  rear: tube beside the weld, outer side 38, use 0.79 (door side); plate beside the weld, outer face 37, use 0.76 (door side); tube beside the weld, inner side 26, use 0.53 (door side); plate beside the weld, inner face 28, use 0.58 (door side); plate's edge 25, use 0.37 (door side); through the weld, by hand 5, use 0.28 (sun side). Hardest weld's edge 0.79 as welded, 0.61 ground smooth, WITH 1.35 1.07 and 0.82
-    at the lower bolts, limit 48: by hand over the whole width 33; in the solid 32 over the strip of the bolt at 0 (door side), use 0.67, WITH 1.35 0.90; beside a washer 62 of 67 for plain plate, with 1.35 1.24
-  check with 190820 tetrahedra, rear: tube beside the weld, outer side 37, use 0.76 (door side); plate beside the weld, outer face 36, use 0.74 (door side); tube beside the weld, inner side 23, use 0.48 (door side); plate beside the weld, inner face 27, use 0.57 (door side); plate's edge 27, use 0.40 (door side); through the weld, by hand 5, use 0.28 (sun side). Hardest weld's edge 0.76 as welded, 0.58 ground smooth, WITH 1.35 1.02 and 0.78
-    at the lower bolts, limit 48: by hand over the whole width 33; in the solid 32 over the strip of the bolt at 0 (door side), use 0.67, WITH 1.35 0.90; beside a washer 56 of 67 for plain plate, with 1.35 1.13
-  front tube by hand, plain bending inside the hanger: 16 at 1 g; the frame model's sum holds it to weld class 50, 26.9
-  rear tube by hand, plain bending inside the hanger: 14 at 1 g; the frame model's sum holds it to weld class 50, 26.9
+PLATE AND TUBE AS ONE SOLID, bolted through shims to a piece of the rail's web and its plate, 82044 and 82072 tetrahedra of 10 nodes
+LIFE, share used with sideways shake 0.04 and 0.05, over 1 misses; edges of the welds as welded; in brackets N/mm2 at 1 g up and at 1 g sideways
+  front: tube beside the weld, outer side 0.88 and 0.90 (41, 62, door); plate beside the weld, outer face 0.71 and 0.76 (31, 81, door); tube beside the weld, inner side 0.77 and 0.84 (30, 108, door); plate beside the weld, inner face 0.47 and 0.53 (17, 79, door); at the lower bolts, over one bolt's strip 0.39 and 0.43 (14, 60, door); beside the ring a bolt keeps shut, taken as class 90 0.56 and 0.65 (17, 107, sun); plate's cut edge 0.36 and 0.40 (18, 82, sun); through the weld, by hand 0.42 and 0.47 (6, 28, sun)
+    WORST 0.90; hardest weld's edge 0.90, ground smooth 0.69; with the code's 1.35 on top of three lives and ground 0.94
+  rear: tube beside the weld, outer side 0.92 and 0.94 (43, 62, door); plate beside the weld, outer face 0.74 and 0.83 (26, 123, sun); tube beside the weld, inner side 0.81 and 0.84 (35, 81, door); plate beside the weld, inner face 0.58 and 0.69 (14, 122, sun); at the lower bolts, over one bolt's strip 0.43 and 0.47 (17, 60, door); beside the ring a bolt keeps shut, taken as class 90 0.86 and 0.97 (30, 143, door); plate's cut edge 0.30 and 0.33 (16, 61, sun); through the weld, by hand 0.36 and 0.39 (6, 20, sun)
+    WORST 0.97; hardest weld's edge 0.94, ground smooth 0.72; with the code's 1.35 on top of three lives and ground 1.30
+  front, shell on the frame, hinged: tube beside the weld, outer side 0.85 and 0.86 (40, 44, door); plate beside the weld, outer face 0.57 and 0.57 (27, 20, door); tube beside the weld, inner side 0.64 and 0.65 (30, 45, door); plate beside the weld, inner face 0.33 and 0.34 (15, 31, sun); at the lower bolts, over one bolt's strip 0.26 and 0.27 (12, 20, door); beside the ring a bolt keeps shut, taken as class 90 0.34 and 0.35 (15, 30, door); plate's cut edge 0.24 and 0.24 (15, 22, door); through the weld, by hand 0.25 and 0.26 (5, 5, door)
+    WORST 0.86; hardest weld's edge 0.86, ground smooth 0.66; with the code's 1.35 on top of three lives and ground 0.89
+  rear, shell on the frame, hinged: tube beside the weld, outer side 0.92 and 0.94 (43, 59, door); plate beside the weld, outer face 0.67 and 0.73 (26, 93, sun); tube beside the weld, inner side 0.71 and 0.71 (34, 24, door); plate beside the weld, inner face 0.42 and 0.47 (14, 73, sun); at the lower bolts, over one bolt's strip 0.42 and 0.45 (17, 50, door); beside the ring a bolt keeps shut, taken as class 90 0.83 and 0.87 (37, 83, door); plate's cut edge 0.24 and 0.26 (14, 41, sun); through the weld, by hand 0.27 and 0.27 (5, 6, door)
+    WORST 0.94; hardest weld's edge 0.94, ground smooth 0.72; with the code's 1.35 on top of three lives and ground 1.17
+  front, WITHOUT ITS KNEES, for comparison: tube beside the weld, outer side 0.99 and 1.05 (42, 115, door); plate beside the weld, outer face 1.39 and 1.69 (26, 311, sun); tube beside the weld, inner side 0.82 and 0.91 (30, 131, door); plate beside the weld, inner face 1.36 and 1.68 (21, 314, sun); at the lower bolts, over one bolt's strip 0.78 and 0.93 (19, 162, sun); beside the ring a bolt keeps shut, taken as class 90 1.18 and 1.40 (29, 246, sun); plate's cut edge 0.52 and 0.62 (19, 147, sun); through the weld, by hand 0.39 and 0.45 (5, 28, sun)
+    WORST 1.69; hardest weld's edge 1.69, ground smooth 1.30; with the code's 1.35 on top of three lives and ground 1.89
+  rear, WITHOUT ITS KNEES, for comparison: tube beside the weld, outer side 1.21 and 1.34 (46, 182, door); plate beside the weld, outer face 2.55 and 3.16 (24, 605, sun); tube beside the weld, inner side 1.10 and 1.28 (33, 209, door); plate beside the weld, inner face 2.61 and 3.24 (25, 620, sun); at the lower bolts, over one bolt's strip 1.29 and 1.32 (59, 94, door); beside the ring a bolt keeps shut, taken as class 90 2.36 and 2.42 (109, 176, door); plate's cut edge 0.93 and 1.14 (20, 298, sun); through the weld, by hand 0.35 and 0.40 (5, 23, sun)
+    WORST 3.24; hardest weld's edge 3.24, ground smooth 2.49; with the code's 1.35 on top of three lives and ground 3.36
+  check with 148306 tetrahedra, rear: tube beside the weld, outer side 0.92 and 0.93 (43, 59, door); plate beside the weld, outer face 0.74 and 0.83 (26, 123, sun); tube beside the weld, inner side 0.77 and 0.81 (34, 80, door); plate beside the weld, inner face 0.56 and 0.67 (14, 118, sun); at the lower bolts, over one bolt's strip 0.45 and 0.49 (18, 62, door); beside the ring a bolt keeps shut, taken as class 90 0.83 and 0.93 (30, 136, door); plate's cut edge 0.31 and 0.34 (17, 63, sun); through the weld, by hand 0.36 and 0.39 (6, 20, sun)
+    WORST 0.93; hardest weld's edge 0.93, ground smooth 0.72; with the code's 1.35 on top of three lives and ground 1.26
+  rear, joined to the rail only over the washer's own size: tube beside the weld, outer side 0.93 and 0.95 (43, 63, door); plate beside the weld, outer face 0.76 and 0.85 (27, 125, sun); tube beside the weld, inner side 0.81 and 0.85 (36, 82, door); plate beside the weld, inner face 0.57 and 0.68 (14, 120, sun); at the lower bolts, over one bolt's strip 0.46 and 0.50 (18, 63, door); beside the ring a bolt keeps shut, taken as class 90 0.99 and 1.11 (36, 160, door); plate's cut edge 0.30 and 0.33 (16, 60, sun); through the weld, by hand 0.36 and 0.39 (6, 20, sun)
+    WORST 1.11; hardest weld's edge 0.95, ground smooth 0.73; with the code's 1.35 on top of three lives and ground 1.49
+  rear, every bolt held stiffly instead of in the rail's web: tube beside the weld, outer side 0.89 and 0.91 (41, 63, door); plate beside the weld, outer face 0.75 and 0.84 (27, 123, sun); tube beside the weld, inner side 0.81 and 0.85 (36, 80, door); plate beside the weld, inner face 0.55 and 0.65 (13, 115, sun); at the lower bolts, over one bolt's strip 0.44 and 0.48 (17, 61, door); beside the ring a bolt keeps shut, taken as class 90 0.90 and 1.02 (31, 152, door); plate's cut edge 0.29 and 0.31 (16, 55, sun); through the weld, by hand 0.36 and 0.39 (6, 20, sun)
+    WORST 1.02; hardest weld's edge 0.91, ground smooth 0.70; with the code's 1.35 on top of three lives and ground 1.38
+
+KNEE, bar 45 x 12, up to 296 between bolts; 4.9 kN at 1 g, 11.3 for 1 g sideways, most 14.8 (shock 3 g)
+  front: tube beside the lower block's weld, solid of 34888: 0.71 and 0.80 (24, 121); upper bracket's foot beside its ears' weld, in the hanger's solid: 0.14 and 0.15 (6, 15); strength of the tube there 82 of 317, 3.22 times with 60% on one axle (side 0.5 g and braking 0.4 g); give of the joints 272 and 284 kN/mm, together 139, taken 145
+  rear: tube beside the lower block's weld, solid of 34827: 0.77 and 0.84 (30, 112); upper bracket's foot beside its ears' weld, in the hanger's solid: 0.27 and 0.28 (12, 28); strength of the tube there 89 of 317, 2.96 times with 60% on one axle (shock 3 g); give of the joints 339 and 199 kN/mm, together 126, taken 130
+  by hand, bar across a hole, life with 0.05 g sideways: 17.2 of 48.4, use 0.36
+  by hand, lower block's weld all round, with the lever over the tube, life: 10.0 of 19.4, use 0.51
+  by hand, bar's strength at the hole, 60% on one axle: 53.9 of 230.0, use 0.23
+  by hand, bar against buckling, 60% on one axle, kN: 17.8 of 102.5, use 0.17
+  by hand, slip of the M16, two faces, 60% on one axle, kN: 17.8 of 44.0, use 0.40
+  rails' safety in the frame's hardest case with the knees 2.68
 
 STRENGTH, 1.5 asked, all of the frame's load cases, largest stress led to the weld's edge against yield; second number: 60% on one axle, all loads times 1.2
-  plate away from the weld: 172 of 460, 2.68 times, 2.23 with 60% on one axle (rear, side 0.5 g)
-  tube beside the weld: 132 of 317, 2.40 times, 2.00 with 60% on one axle (front, side 0.5 g and braking 0.4 g)
-  plate beside the weld: 183 of 460, 2.51 times, 2.09 with 60% on one axle (front, side 0.5 g and braking 0.4 g)
-  through the weld: 23 of 262, 11.26 times, 9.38 with 60% on one axle (rear, side 0.5 g and braking 0.4 g)
+  plate away from the weld: 120 of 460, 3.83 times, 3.19 with 60% on one axle (front, side 0.5 g and braking 0.4 g)
+  tube beside the weld: 128 of 317, 2.48 times, 2.07 with 60% on one axle (rear, shock 3 g)
+  plate beside the weld: 132 of 460, 3.48 times, 2.90 with 60% on one axle (front, side 0.5 g and braking 0.4 g)
+  through the weld: 23 of 262, 11.43 times, 9.53 with 60% on one axle (front, side 0.5 g and braking 0.4 g)
 
 WEIGHT, kg
-  plates: front 13.4, rear 20.1
-  all four plates with 1.5 of weld 68.5, thicker wall of both axle tubes 51.5, together 120.0, no clamps; the state before 100.9, with clamps 97.2, first booked 87
+  plates: front 13.4, rear 13.4 each
+  all four plates with 1.5 of weld 55.1, thicker wall of both axle tubes 35.1, four knees 19.9, together 110.0; the welded state before 100.9, with clamps 97.2, first booked 87
