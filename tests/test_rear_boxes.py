@@ -13,10 +13,11 @@ Q = load("electronics/power/rear_boxes.yaml"); H, B = Q["house"], Q["boxes"]
 
 
 def test_house_as_drawn():
-    f = load("cad/route/fixtures.yaml")["tray"]["units"]; p = load("cad/route/outdoor_units.yaml")["pipes"]
+    f = load("cad/route/fixtures.yaml")["tray"]["units"]; ways = load("cad/route/climate_draft12.yaml")["ways"]      # draft 13: the holes stand in rear_boxes.yaml alone, the pipes' ways in the climate file
     for u in ("rooms", "garden"):
         assert [round(v) for v in f[u]["box_y"]] == H["fans_y"][u] and abs(f[u]["pan_y"][0] - H["trays_y"][u][0]) <= 3 and abs(f[u]["pan_y"][1] - H["trays_y"][u][1]) <= 3
-        assert p["plug"][u] == Q["holes"][u]["hole"] and [sum(c[i] for c in Q["holes"][u]["pipes"].values()) / 2 for i in (0, 1)] == p[u][0][1:]
+        a, b, c, d = Q["holes"][u]["hole"]; start = ways[{"garden": "garden to coil"}.get(u, u)]["points"][0]
+        assert [sum(q[i] for q in Q["holes"][u]["pipes"].values()) / 2 for i in (0, 1)] == start[1:] and a < start[1] < b and c < start[2] < d
 
 
 def test_clear_of_way_out_units_and_fans():

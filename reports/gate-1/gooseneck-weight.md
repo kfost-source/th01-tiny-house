@@ -23,7 +23,7 @@
 - **The planned axle place stays at 5,610** (trailer, hand sums, a separate reader still to come): from there the axles can go 35 to the rear, which makes the hitch about 28 kg heavier, and forward by nothing. **So what is too heavy at the hitch has to be cured by load:** 40 kg from the middle of the house to the last metre before the rear wall take about 20 off. It counts once the loading plan names the pieces.
 - **New stop before the rails are drilled:** if real weights show more than about 1,215 kg at 5,670 with those 40 kg already at the rear, axles and battery move forward together on the drawing first.
 - **Truck 91 kg lighter:** front flight, arms, holders, boards, stand and landing rails are out, the crates' things in.
-- **Still outside this count:** a stronger coupler, stronger rear jacks, the garden's parts for a quick move (1.4), and the covers against fire heat at the axle hangers (24), proposed only.
+- **Still outside this count:** a stronger coupler, stronger rear jacks, the garden water's own way outdoors (3.35 in the house, 2.1 in the truck, [page](../gate-3/garden-water-out.md)), and the covers against fire heat at the axle hangers (24), proposed only.
 
 **Before that, revision 33, 2026-12-29: 111 kg less, because the owner wants solar panels on the roof only ([DEC-093](../../decisions/DEC-093.md)). Likely sum 5,544 kg, 126 under the limit; the middle is 42 under.**
 
