@@ -33,15 +33,6 @@
 - **Next, round 9:** take in the wires that wiring has drawn since, the main valve by wire (DEC-098), 14 and 10 A only after "30 A" is confirmed (DEC-096), loops out of sink and shower (SAF-46), a call for the leaking feed tank, a quieter first hour of the night, a shorter alarm round (SAF-45).
 - Still to be copied to Kurt's computer.
 
-## Fire under the floor: weak places and the smallest covers (2026-12-29)
-
-- **As drawn, a full fire heats the floor over the rails past 75 °C in about 2 minutes and the bare rail past 250 °C in 0.5 to 1.5.** SAF-10 and the 30 minutes stay unmet. Everybody leaves at the first alarm; no minute here is time to stay.
-- **Why:** the boards on the rails stand in DEC-055's weight (19 kg), ICD-14 and the build plan; the battery's CAD file left them out. Now in it, `rail_fire_boards`, PROPOSED: 10 inside, 25 outside closing the channel from flange to flange and at both ends, about 24 kg. Then 7 / 5.5 minutes at 800 / 1,000 °C.
-- **The 11 kg of covers at tube ends and floor rest:** they need these boards first, and the rear end stays open beside the dirty tank.
-- **Tire fire at a wheel box:** flame may enter after 0.6 to 4 minutes of full fire, 4 to 7 if it grows. People awake need 1 by a door, 2 to 3 by a bed window. **Proposed:** a wheel check after every drive before anybody goes in; later a steel liner with 13 mm of wool on the door side, 8 kg.
-- **All minutes stand on ASSUMED fire temperatures.** CALCULATED, coarse; nothing burned.
-- **Files:** [page](gate-3/rail-heat-at-the-hangers.md), `sim/floor-pack/rail_heat.py`, `floor_spots.py`, `dec-055.yaml`. Three separate readers, 32 findings worked in; the last corrections are read by the author only. **Next:** CAD draws the boards; trailer looks at the room beside tire and arm; requirements take the four rules; the fire study reads the page.
-
 ## Shell: the floor after a fire over the hangers (2026-12-29)
 
 - **Parked on four legs, empty, calm or up to 25 m/s, the floor stays up** without foam, lower skin and glue over both rails (x 2,150 to 3,990). Without the middle's lower skin too, conditionally. **It fails once the middle's whole foam is gone, and with people on it once half is gone.** SIMULATED, separate reader's nine findings worked in; `reports/gate-3/floor-after-fire.md`. Strength only: gas, flame and time to leave belong to the heat and fire pages.

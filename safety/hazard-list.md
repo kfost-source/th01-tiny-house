@@ -4,7 +4,7 @@ Reviewed at the end of Gate 1, 2026-12-24. **All are open.** None may be closed 
 
 | ID | Hazard | Who is hurt | Harm | First control | Requirement | Needs a professional |
 | --- | --- | --- | --- | --- | --- | --- |
-| HZ-01 | Lithium battery fire or gas. Bare rails and axle hangers lead the heat past the fire floor: the floor over them gets too hot after about 2 minutes as drawn, 7 / 5.5 with the rails' fire boards, 30 asked (CALCULATED) | Occupants | 5 | Listed cells, sealed bay vented outside, fire barrier, automatic disconnect | SAF-01, SAF-02, SAF-50 | Yes, electrical and fire |
+| HZ-01 | Lithium battery fire or gas. Bare rails and axle hangers lead the heat past the fire floor: the floor over them gets too hot after about 2 minutes as drawn, about 6 / 5 with the rails' fire boards and wool pads, 30 asked (CALCULATED) | Occupants | 5 | Listed cells, sealed bay vented outside, fire barrier, automatic disconnect | SAF-01, SAF-02, SAF-50 | Yes, electrical and fire |
 | HZ-02 | Trailer sway, brake or hitch failure. House wheels that lock in a gentle turn swing it out by 17 degrees on a dry road and 30 to 37 on a wet one (simulated) | Road users | 5 | Sway model, brakes on every wheel that stay free of locking, breakaway system, 88 km/h (55 mph) at most, decided by the owner (DEC-030), on labels and as a warning in the cab | SAF-03, SAF-04, SAF-06 | Yes, trailer engineer |
 | HZ-03 | Panel, glass or cargo comes loose on the road | Road users | 5 | Two independent latches, position sensors | SAF-08 | Yes, structural |
 | HZ-04 | Electric shock from battery, solar or shore power | Occupants, builders | 4 | Protection devices, bonding, rapid shutdown | SAF-09 | Yes, electrician |
