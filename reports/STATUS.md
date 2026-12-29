@@ -9,7 +9,7 @@
 - **The 11 kg of covers at tube ends and floor rest:** they need these boards first, and the rear end stays open beside the dirty tank.
 - **Tire fire at a wheel box:** flame may enter after 0.6 to 4 minutes of full fire, 4 to 7 if it grows. People awake need 1 by a door, 2 to 3 by a bed window. **Proposed:** a wheel check after every drive before anybody goes in; later a steel liner with 13 mm of wool on the door side, 8 kg.
 - **All minutes stand on ASSUMED fire temperatures.** CALCULATED, coarse; nothing burned.
-- **Files:** [page](gate-3/rail-heat-at-the-hangers.md), `sim/floor-pack/rail_heat.py`, `floor_spots.py`, `dec-055.yaml`. Four separate readers, 38 findings worked in; the last corrections are read by the author only. **Next:** CAD draws the boards; trailer confirms pads behind the knees' ears and the axle maker's drawing; requirements take the four rules; the fire study reads the page.
+- **Files:** [page](gate-3/rail-heat-at-the-hangers.md), `sim/floor-pack/rail_heat.py`, `floor_spots.py`, `dec-055.yaml`. Four separate readers, 38 findings worked in; the last corrections are read by the author only. **Next:** CAD draws the boards; trailer confirms pads behind the knees' ears and the axle maker's drawing; requirements take the four rules; the fire study reads the page. The whole list for a later start: "Next tasks for whoever picks this up" in the page.
 
 ## Battery's fire floor makes room for the hangers' knees (2026-12-29)
 

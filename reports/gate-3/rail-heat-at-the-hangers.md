@@ -216,6 +216,22 @@ Limits from the trailer (by message) for covers on the tube ends, if they come b
 - **The rear dirty tank stays as drawn;** whether it can hang lower rests as an open question.
 - Left out: moving gas, melting or shrinking covers, wet wool, a bursting tire, wind. If the fire is longer than the rail's boards, heat runs in along the bare rail (12 minutes at 800 °C in the first reader's model of a better covered rail).
 
+## Next tasks for whoever picks this up
+
+The project is being archived (2026-12-29). Floor battery, in this order. **Until 1 is done nobody sleeps aboard with this battery, and starting a battery half stays forbidden.**
+
+1. **A fire engineer judges the battery's gas and this page.** Before buying: the maker's written yes and test report for this use. Contacting anyone needs Kurt's yes.
+2. **Draw the rail's fire boards** (`rail_fire_boards` in `sim/floor-pack/dec-055.yaml`): boards, end caps, lip, pads on hangers and bracket c, tube wraps. Run the clash check again.
+3. **Trailer confirms** the 13 mm pad beside the knees, the space behind the outer board, clips on the lower flange, and tire, arm and hoses on an axle maker's drawing.
+4. **Book the weight:** 8 kg more for the boards, 5 kg for jackets and caps at the knees if still missing; 8 kg for the door-side wheel box liner if it is chosen.
+5. **Decide the four rules** above and put them into the requirements and the owner guides.
+6. **Find a way past SAF-10:** 7.5 minutes are asked, about 6 are reckoned. First candidates: covers on the battery's tube ends (`fire_covers_smallest`, 11 kg) and a rear dirty tank that leaves room for a cover.
+7. **Shell:** name the wheel boxes' foam, design the liner's fixing, look again at the floor with a bare rear end.
+8. **Burn tests PT-45 and PT-49,** with soaked boards, drain gaps and swelling strips; a shake test for clips and pads.
+9. **Before welding the front cross tube:** measure the battery's plug and socket on a real unit; the 135 mm are scaled from a picture. A welder confirms the seams in the 700 steel.
+
+Read by the author only: the mends after the fourth reader. Everything here is on branch gate2/battery-notch until it is collected into main.
+
 ## Evidence
 
 `sim/floor-pack/rail_heat.py` and `.txt`: one rail with hangers every 900 mm as two flat layers in 25 mm squares, axle tube, the battery's tube end as a rod, glue, skin and foam on top. `floor_spots.py` and `.txt`: wheel box, floor ahead and middle as one line of layers; hub cooling as one lump. Tests: `tests/test_floor_pack.py`.
