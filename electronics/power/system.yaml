@@ -145,6 +145,7 @@ mass_kg:                       # now: budget of DEC-016. new: this design. S whe
   "Shore cord and surge guard":            {now: 6, new: 7.5}
   "Rack":                                  {now: 8, new: 8}
   "Signal wires for the control program": {now: 0, new: 1.4}        # A, lines 931 to 946: 200 m of single 0.25 mm2 wire at 3.5 g, two input boxes 0.3, dial with handset 0.25, wind-up clock 0.1, float and thermostat 0.05
+  "Larger filling converters, step contacts, tilt alarm": {now: 0, new: 1.6}   # A: +0.7 for 8 A in place of 5 with two timers a half, six step switches 0.8, tilt 0.1
 
 # What the house uses in a day beyond heating, cooling, drying and frost, without garden lamps, plants and garden pumps. The one table for the yearly run (no_garden.py, roof_only.py). The 72-hour saver sum in size.py keeps its own lines; a test holds the two within 0.15 kWh. Not in it: the exchanger's frost preheater, 8 kWh a year in Denver, 78 in Minneapolis (gate2/daily-power).
 # w: watts at the machine all day, or kwh a day. a: share on half A. now: today's design. saving: gate2/daily-power's products and the water study's foam jacket. saver: the 72-hour mode, garden lamps off; missing = as now. offgrid: the normal life without a post: savings, one tank of hot water a day from the sun, dish 4 h, devices charged by day (PROPOSED). indoors: share that warms the rooms.

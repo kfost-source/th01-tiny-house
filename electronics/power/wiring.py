@@ -84,6 +84,7 @@ class House:
         """One line after the other, as real relays move: of two that lock each other out, one wins. Only lines that can have changed are looked at again."""
         dirty = set(range(len(LINES))) if dirty is None else set(dirty)
         for _ in range(60):
+            if not dirty and (late := {c for h in "AB" if not {f"KS{h}", f"KSC{h}"} & self.on for c in self.x if c.startswith(f"TQ.{h}") and not self.x[c] and c not in self.frozen}): dirty = set().union(*(USES[c] for c in late)); self.x |= dict.fromkeys(late, True)      # the clock of the filling goes back once both stop relays are out
             if not dirty: self.run = {t[1:] for i, l in enumerate(LINES) if self.go[i] for t in l["to"] if t[0] == "="}; return self
             now, dirty = sorted(dirty), set()
             for i in now:
@@ -114,7 +115,7 @@ class House:
 
     def start(self):
         """As people do: lock cleared, everything well, press start and both hand resets, let go, start window over, the box runs and allows, fill window over."""
-        self.unlock(); self.set(ARST=True); self.set(ARST=False); self.set(START=True, RESET=True, LEAKR=True); self.set(START=False, RESET=False, LEAKR=False); self.set(TW=False); self.set(BOXB=True); self.set(RUNS=True, AD=True, AC=True); return self.set(BOXB=False).set(TF=False, TB=False).set(DFON=True, CANR=True).set(DFON=False, CANR=False)
+        self.unlock(); self.set(ARST=True); self.set(ARST=False); self.set(START=True, RESET=True, LEAKR=True); self.set(START=False, RESET=False, LEAKR=False); self.set(TW=False); self.set(BOXB=True); self.set(RUNS=True, AD=True, AC=True); return self.set(BOXB=False).set(TF=False, TQ=False, TB=False).set(DFON=True, CANR=True).set(DFON=False, CANR=False)
 
     def fault(self, cut=(), weld=(), stuck=(), frozen=()):
         """Something breaks while the house runs."""
@@ -183,8 +184,8 @@ def case(name, house=None, **faults):
 
 
 BASES = {"both climate units on": {}, "cooking, both climate units off": {"HBS": True}, "drying in frost": {"ASK__CK1": False, "ASK__WH": False, "OUT3": False}, "asleep on a post": {"NLday": False, "NLslp": True, "NLnop": False}}      # what the household is doing
-PAIRS = ("HTO", "OUT10", "FROST", "HOBA", "SM", "CO", "BG", "WHEEL", "FV", "LT30", "WET", "HOT75", "battery probe", "H60", "RUNS", "TB", "TF")      # two devices: odd and even contacts
-HALVED = ("HOT75", "battery probe", "H60", "RUNS", "TB", "TF", "KEY")                                                   # and own ones for each half
+PAIRS = ("HTO", "OUT10", "FROST", "HOBA", "SM", "CO", "BG", "WHEEL", "FV", "LT30", "WET", "HOT75", "battery probe", "H60", "RUNS", "TB", "TF", "TQ")      # two devices: odd and even contacts
+HALVED = ("HOT75", "battery probe", "H60", "RUNS", "TB", "TF", "TQ", "KEY")                                                   # and own ones for each half
 
 
 def sensors():
@@ -270,9 +271,9 @@ def press(h, button="START", filling=(), box=True, trips=False):
     """One whole start by a person: START, filling, FULL, BOX. filling: a danger that comes and goes while it fills. box: it says yes. trips: it drops out right after. True: a half came on at some moment; with a danger or a trip only what comes after that counts. h.count: the halves that count, h.asked: the halves whose box was asked to run."""
     on = lambda: any(f"BUS{x}" in h.nodes for x in h.count); key = "BOXO" if button == "OUTS" else "BOXB"; no = dict(RUNS=False, AD=False, AC=False, DROP=False); h.asked = set()
     def hold_box(): h.set(**{key: True}); h.asked |= {x for x in "AB" if f"BOXKEY{x}" in h.run}; yes = {f"{n}__{x}": True for x in "AB" if f"BOXKEY{x}" in h.run for n in no}; h.set(**yes) if box and yes else None; came = on(); h.set(**{key: False}); return came
-    h.set(**no, VEQ=False, TW=True, TF=True, TB=True); h.set(**{button: True}); came = on(); h.set(**{button: False}); h.set(TW=False); came |= on()
+    h.set(**no, VEQ=False, TW=True, TF=True, TQ=True, TB=True); h.set(**{button: True}); came = on(); h.set(**{button: False}); h.set(TW=False); came |= on()
     if filling: h.set(**filling).set(**dict.fromkeys(filling, True)); came = on()
-    h.set(VEQ=True, DROP=True); came |= hold_box()
+    h.set(VEQ=True, DROP=True); h.set(TQ=False); came |= hold_box()
     if trips: h.count = "".join(h.asked); h.set(**no); came = on(); h.set(DROP=True); came |= hold_box()      # a half whose box a fault had kept from running has not tripped
     h.set(TB=False); came |= on(); h.set(TF=False); return came | on()
 
@@ -285,7 +286,7 @@ def owner_tries(h):
     for s in ("MAIN", "RED"):
         flick(s); resets()
         if press(h): return f"{s} off and on, START"
-    h.set(START=True, BOXB=True, TW=True, TB=True, TF=True, VEQ=True); flick("RED"); h.set(DROP=True, **{f"{n}__{x}": True for x in "AB" if f"BOXKEY{x}" in h.run for n in ("RUNS", "AD", "AC")})
+    h.set(START=True, BOXB=True, TW=True, TB=True, TF=True, TQ=True, VEQ=True); flick("RED"); h.set(DROP=True, **{f"{n}__{x}": True for x in "AB" if f"BOXKEY{x}" in h.run for n in ("RUNS", "AD", "AC")})
     if any(f"BUS{x}" in h.nodes for x in h.count): return "START and BOX jammed"
     h.set(START=False, BOXB=False, RUNS=False, AD=False, AC=False, PARK=False); flick("RED")
     if press(h, "OUTS"): return "START outside"

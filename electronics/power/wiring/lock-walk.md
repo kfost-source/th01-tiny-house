@@ -3,10 +3,11 @@
 
 SIMULATED by `electronics/power/lock_walk.py` on the lines of `wiring.yaml`. A way past means: the box can be started by its button although a trip, a refusal or a danger lies behind and nobody has turned the key since.
 
-Circuit and program: `8d0f484bf57d36ea`. The first and the last row try every single fault; the others the faults between their sensors and the lock, because all the rest is the same.
+Circuit and program: `2cfac24d2245cfcd`. The first and the last row try every single fault; the others the faults between their sensors and the lock, because all the rest is the same.
 
 **What the walk takes for granted**
 
+- The windows of 4 1/2 and 10 minutes end in both ways at the same moment. One that ends earlier leaves BOX dead, because it needs both stop relays (lines 127 and 128).
 - One fault at a time. Two faults together are outside the walk.
 - The maker's box obeys its interlock loop and its button.
 - The proof RUNS opens in the moment the box opens, for whatever reason; two devices a half. Such a proof is still to be found and to be tried with every kind of trip. A closing shorter than about 10 ms, too short for any relay, stays unseen.
@@ -20,15 +21,15 @@ Circuit and program: `8d0f484bf57d36ea`. The first and the last row try every si
 
 | Danger, buttons | All parts well: states | Way past | Single faults | States | Faults with a way past |
 | --- | --- | --- | --- | --- | --- |
-| Battery under 45 °C, same probe as 53 °C, half A | 1,348,136 | none | 278 | 202,293,848 | none |
-| Battery under 53 °C, own probe a half and way, half A | 1,348,136 | none | 38 | 28,257,568 | none |
-| Power bay heat, 75 °C, two switches a half, one a way, half A | 1,333,096 | none | 40 | 28,985,328 | none |
-| Battery under 45 °C, same probe as 53 °C, half B | 1,348,136 | none | 38 | 28,257,568 | none |
-| Battery under 53 °C, own probe a half and way, half B | 1,348,136 | none | 38 | 28,257,568 | none |
-| Power bay heat, 75 °C, two switches a half, one a way, half B | 1,348,136 | none | 38 | 28,257,568 | none |
-| Battery gas detector well, no gas | 1,448,520 | none | 38 | 31,367,616 | none |
-| No water at the batteries, own tape for each way | 1,348,136 | none | 38 | 28,257,568 | none |
-| Wheel heat, four sensors, own set for each board | 1,348,136 | none | 38 | 28,863,072 | none |
-| Heat under the house, 60 °C, own loop for each half and board, half A | 1,348,136 | none | 38 | 28,863,072 | none |
-| Heat under the house, 60 °C, own loop for each half and board, half B | 1,348,136 | none | 38 | 28,863,072 | none |
-| Battery under 45 °C, same probe as 53 °C, half A; buttons outside | 1,348,136 | none | 278 | 202,310,296 | none |
+| Battery under 45 °C, same probe as 53 °C, half A | 1,280,796 | none | 290 | 208,986,400 | none |
+| Battery under 53 °C, own probe a half and way, half A | 1,280,796 | none | 38 | 27,386,232 | none |
+| Power bay heat, 75 °C, two switches a half, one a way, half A | 1,249,692 | none | 40 | 27,473,456 | none |
+| Battery under 45 °C, same probe as 53 °C, half B | 1,280,796 | none | 38 | 27,386,232 | none |
+| Battery under 53 °C, own probe a half and way, half B | 1,280,796 | none | 38 | 27,386,232 | none |
+| Power bay heat, 75 °C, two switches a half, one a way, half B | 1,280,796 | none | 38 | 27,386,232 | none |
+| Battery gas detector well, no gas | 1,376,764 | none | 38 | 30,499,336 | none |
+| No water at the batteries, own tape for each way | 1,280,796 | none | 38 | 27,386,232 | none |
+| Wheel heat, four sensors, own set for each board | 1,280,796 | none | 38 | 28,045,112 | none |
+| Heat under the house, 60 °C, own loop for each half and board, half A | 1,280,796 | none | 38 | 28,045,112 | none |
+| Heat under the house, 60 °C, own loop for each half and board, half B | 1,280,796 | none | 38 | 28,045,112 | none |
+| Battery under 45 °C, same probe as 53 °C, half A; buttons outside | 1,280,796 | none | 290 | 208,986,112 | none |

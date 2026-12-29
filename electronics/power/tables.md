@@ -71,7 +71,7 @@
 - hours_a_12_to_5pct: 18.5
 - hours_b_12_to_5pct: 12.8
 - hours_b_with_95w_frost: 5.7
-- power electronics and wiring: 154.5 kg against 116 kg budgeted; this size adds 0 kg of battery
+- power electronics and wiring: 156.4 kg against 116 kg budgeted; this size adds 0 kg of battery
 
 ## Settings and shared limits
 
@@ -108,7 +108,7 @@
 | Two solar controllers (S) | 0 | 2.5 |
 | Truck charger (S) | 5 | 1.8 |
 | Fuses, breakers, buses, solar shutdown | 14 | 15.0 |
-| Relays and contactors of sheets E1 to E9 | 0 | 29.7 |
+| Relays and contactors of sheets E1 to E9 | 0 | 29.9 |
 | Four charge meters with shunts, earth-fault switch | 0 | 2.4 |
 | Two house panels and own/other switches | 5 | 6.0 |
 | Bus and truck cables, from the schedule | 6 | 7.5 |
@@ -119,6 +119,7 @@
 | Shore cord and surge guard | 6 | 7.5 |
 | Rack | 8 | 8.0 |
 | Signal wires for the control program | 0 | 1.4 |
+| Larger filling converters, step contacts, tilt alarm | 0 | 1.6 |
 
 ## 72 hours without sun, from full. Energy saver mode
 
