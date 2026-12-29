@@ -65,6 +65,22 @@ Rail with and without its boards, floor skin 75 C | rail's web 250 C | web 580 C
   the same, inner board and the battery's tube ends | 13.0 | 21.5 | over 30 // 10.5 | 11.5 | over 30
   the same, 3 of 100 of the covers open | 10.5 | 16.5 | over 30 // 8.0 | 9.0 | over 30
 
+Rail boards as the trailer lets them fit, floor skin 75 C | rail's web 250 C; 800 // 1,000 C; between the half minutes by a straight line
+  boards everywhere, as reckoned before | 6.8 | 12.5 // 5.3 | 7.1
+  trailer's changes, hangers and tube stretches bare | 4.4 | 3.1 // 3.6 | 1.5
+  wool pad 13 on the hangers, tube stretches bare | 6.4 | 5.6 // 5.1 | 2.4
+  PROPOSED, rear hanger: pad 13, soft wrap 6 at the tubes, the fire floor above the pad | 6.6 | 10.8 // 5.2 | 6.1
+  front hanger ahead of the fire floor, pad ends at z 648, bare above | 4.0 | 8.9 // 3.0 | 4.7
+  PROPOSED, front hanger: pad and inner board up to the floor | 6.4 | 10.8 // 5.1 | 6.1
+  behind x 3,803, web 7.4: floor bracket c bare | 3.4 | 3.8 // 2.6 | 1.6
+  PROPOSED: the same, wool 13 over bracket c | 5.9 | 6.5 // 4.7 | 3.9
+  front hanger, swelling strips fail, five times the gas | 6.1 | 10.0 // 4.8 | 5.8
+  front hanger, strips fail, boards, pads and wraps spoiled by water (3 times worse, ASSUMED) | 5.6 | 7.5 // 4.5 | 4.4
+  the same and 3 of 100 of the covers open | 5.1 | 6.8 // 4.1 | 4.0
+  front hanger, hot day, started at 50 C | 5.1 | 9.9 // 4.1 | 5.6
+  PROPOSED, front hanger, fire between the rails only | 6.6 | 13.4 // 5.2 | 7.7
+  the same, hangers and tube stretches bare | 4.5 | 3.4 // 3.6 | 1.7
+
 How firm at 800 C? now | E | cure 3, each as: rail's top 75 C | glue 150 C | floor skin 75 C | rail's web 250 C
   3 of 100 of every cover open | 3.5 | 8.5 | 6.5 | 10.5 || 6.0 | 13.5 | 9.0 | 12.0 || 6.5 | 17.5 | 10.0 | 22.5
   10 of 100 open | 2.5 | 6.0 | 5.0 | 8.0 || 3.0 | 8.0 | 6.0 | 8.5 || 3.0 | 8.5 | 6.0 | 12.5
@@ -87,4 +103,4 @@ How firm at 1000 C? now | E | cure 3, each as: rail's top 75 C | glue 150 C | fl
   upper flange's edge bare too | 2.0 | 5.0 | 4.5 | 7.0 || 3.0 | 9.0 | 6.0 | 8.0 || 3.5 | 12.0 | 6.5 | 18.0
   hot day and 3 of 100 open | 2.0 | 5.0 | 4.0 | 6.0 || 2.5 | 8.5 | 5.5 | 6.0 || 3.0 | 10.0 | 5.5 | 12.0
 
-Weight more, kg, all four hangers, ESTIMATED: outer board 18, E 3, E2 10, 1 4, 2 8, 2b 13, 2c 20, 3 24, 3b 28, 3c 37, 4 3, 5 6, 6 4, 7 28
+Weight more, kg, all four hangers, ESTIMATED: outer board 19, inner board without the hangers' faces and tube stretches 5, pads and wraps, bracket c with them 3, E 3, E2 10, 1 4, 2 8, 2b 13, 2c 20, 3 24, 3b 28, 3c 37, 4 3, 5 6, 6 4, 7 28

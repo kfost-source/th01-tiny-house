@@ -189,5 +189,8 @@ def test_rail_boards_and_wheel_box():
     import floor_spots as F, rail_heat as R
     import yaml
     F1 = yaml.safe_load((ROOT / "chassis/frame-v1.yaml").read_text(encoding="utf-8")); b = R.D["rail_fire_boards"]; f = F1["rails"]; o = b["outer"]; assert o["y"][0] == 1073 - f["b"] - f["web"][0] and f["z"][0] + f["tf"] + 2 < o["z"][0] and o["z"][1] < f["z"][1] - f["tf"] - 2 and b["lip"]["z"][1] <= 700
-    assert all(not o["x"][0] < F1["legs"][n]["x"] - 2437 < o["x"][1] for n in ("front", "rear")) and b["kg"]["outer_and_lip"] == round(R.kilos()["outer board"]) and R.D["wheel_box_liner"]["kg_each"] == round(F.kilos()["the same with wool 13"])
+    assert all(not o["x"][0] < F1["legs"][n]["x"] - 2437 < o["x"][1] for n in ("front", "rear")) and [b["kg"][k] for k in ("outer_and_lip", "inner", "pads_and_wraps")] == [round(v) for v in list(R.kilos().values())[:3]] and R.D["wheel_box_liner"]["kg_each"] == round(F.kilos()["the same with wool 13"])
+    m = R.D["axle_hangers"]["tube_middles_x"]; assert b["tube_wrap"]["x"] == [[round(c) - 90, round(c) + 85] for c in m] and b["hanger_pad"]["wool"] == R.FIT["plate"]
+    floor = lambda **k: R.when("floor skin 75 C", R.run(800, minutes=10, **k)); assert floor(**R.FIT) >= 6.5 > 5 > floor(**{**R.FIT, "plate": 0, "tubes_bare": True}) and floor(**{**R.FIT, "leak": (R.LEAK, 99.), "wet": 3.}) >= 5.5
+    assert floor(**R.FIT, high="pad") >= 6.5 > 4.5 >= floor(**R.FIT, high="bare") and floor(**R.FIT, web=.0074, bracket=13) >= 6 > 4 >= floor(**R.FIT, web=.0074, bracket=0)
     flame = lambda n, **k: F.run(800, *F.BOX[n], 40, limit=300, **k)[1]; assert flame("as drawn") < 1 < flame("steel 0.4 with 15 mm of air") < 2.5 and flame("steel 0.4 with wool 13") > 6 and flame("as drawn", grow=5) > 3
