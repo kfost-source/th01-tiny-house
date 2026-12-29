@@ -25,7 +25,7 @@ Weights are from the draft list of the shorter gooseneck and will change.*
 | Body: glass fibre glued to foam | 980 kg (2,150 lb) | **No good way today.** Reuse panels whole, for a shed or workshop. Otherwise landfill |
 | Glass, door, skylight | 340 kg (750 lb) | Reuse whole. Coated and laminated glass seldom goes in bottle recycling |
 | Battery packs and box | 320 kg (700 lb) | Second use only after a test by a specialist. Else battery recycler |
-| Solar panels | 190 kg (420 lb) | Sell while they work. Else a panel recycler: ask whether a waste test is needed |
+| Solar panels | 87 kg (190 lb) | Sell while they work. Else a panel recycler: ask whether a waste test is needed |
 | Dosing machine | 160 kg (350 lb) | Rinse, pass on whole: it runs without the house |
 | Climate units, fridge | About 125 kg (275 lb) | After step 2: appliance recycler |
 | Controllers, cables, lamps, alarms | About 200 kg (440 lb) | Electronics recycler. Alarms are too old to pass on after 10 years |

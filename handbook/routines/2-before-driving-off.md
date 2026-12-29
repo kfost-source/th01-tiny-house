@@ -34,7 +34,7 @@
 **Weigh**
 
 - [ ] Total shown: 12,250 lb (5,557 kg) or less. <!-- SAF-05 -->
-- [ ] **House level.** Hitch weight: **at least 18.8% of the house's weight, at most 2,700 lb (1,225 kg), always at least 2,360 lb (1,070 kg).***† Else stay parked, move things, weigh again. <!-- SAF-38, M-47, guides -->
+- [ ] **House level.** Hitch weight: **at least 18.8% of the house's weight, at most 2,700 lb (1,225 kg), always at least 2,360 lb (1,070 kg).***† Too light: things out of kitchen row and rear first, into stairs, entrance cupboard, within [their limits](8-packing-the-truck.md). Weigh again, else stay parked. <!-- SAF-38, M-47, guides -->
 - [ ] **Truck's rear axle, whole truck: at most its door label.** Else stay parked. <!-- SAF-38, guides -->
 - [ ] **Front wall and bed deck empty.** Hitch too heavy: empty the stairs first.* <!-- SAF-38, sway -->
 

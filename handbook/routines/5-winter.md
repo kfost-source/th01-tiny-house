@@ -6,7 +6,7 @@
 
 **Before the first hard frost**
 
-- [ ] A battery that is flat **and** frozen: **charging it below 37 °F (3 °C) in its cells is forbidden.** Leave warming it to others: call an electrician.† <!-- SAF-02, M-37, guides -->
+- [ ] A battery that is flat **and** frozen: **charging it below 37 °F (3 °C) in its cells is forbidden.** Call an electrician to warm it.† <!-- SAF-02, M-37, guides -->
 - [ ] Try both bed windows, screens shut. <!-- SAF-40 -->
 - [ ] Trays under the outdoor units: press both resets, feel both get warm. Try the second mats of the dirty tanks.* <!-- climate, electrical, SAF-02 -->
 - [ ] The water heater's drain box (still to be built), also at every set-up: two cups of water, 7 fl oz (0.2 L) each. The first, into its door side, has to arrive outdoors; after the second, into the relief funnel, nothing arrives outdoors. Else the heater stays empty.* <!-- water, SAF-34 -->
@@ -23,19 +23,19 @@
 - [ ] **37 °F (3 °C) or colder, measured or forecast before morning: nobody stays here.** The steps can ice over. That ends when the warm trays outdoors have passed a cold test; then the line is 23 °F (-5 °C), in strong wind 27 °F (-3 °C), by day too.* <!-- climate, electrical, SAF-22 -->
 - [ ] A climate unit stops at night, even one of the two: everybody up, dress, leave at once, card 4. **No working wake-up alarm: nobody sleeps here in frost.*** <!-- climate, M-36 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
-- [ ] **Forecast low under your line on [card 4](../cards/4-heating-lost.md): nobody sleeps here. Both battery halves at 90% at bedtime, bed door open, bed fan running, climate units on high all night, a thermometer at the bed.** A warm vehicle at hand. **Post fails on such a night: everybody up at once, into the vehicle, leave.** [Shore power](12-shore-power.md).* <!-- climate, electrical, M-36, SAF-43 -->
+- [ ] **Forecast low under your line on [card 4](../cards/4-heating-lost.md): nobody sleeps here. Both battery halves at 90%, read at 22:00 or later, after the last hot water: nobody in bed before; cannot wait: leave by 22:00. Bed door open, bed fan running, climate units on high all night, thermometer at bed.** A warm vehicle at hand. **Post fails on such a night: everybody up at once, into the vehicle, leave.** [Shore power](12-shore-power.md).* <!-- climate, electrical, M-36, SAF-43 -->
 - [ ] **No night in the raised bed, at any temperature, until the door that closes itself at an alarm is fitted and has been tried.*** <!-- climate, SAF-10 -->
-- [ ] Anybody who needs help to leave, and every pet, always has company.* <!-- SYS-006 -->
+- [ ] Whoever needs help to leave, and every pet, always has company.* <!-- SYS-006 -->
 
 **After snow**
 
-- [ ] Dig free: air intakes, front door, the ground below all windows. <!-- SAF-14, SAF-40 -->
+- [ ] Dig free: air intakes, front door, ground below all windows. <!-- SAF-14, SAF-40 -->
 - [ ] Snow on the roof: stay off it. When it gets deep, stay elsewhere.† <!-- SAF-26, SAF-29, M-51 -->
 
 **Nobody at home for a while**
 
 - [ ] Read the forecast for the whole time. **It may go under 5 °F (-15 °C): [drain the water](11-water.md) before you leave, also when plugged in.** One false smoke alarm stops the heat until somebody comes.* <!-- climate, SAF-22 -->
-- [ ] **Under -13 °F (-25 °C) the house gets cold,** even plugged in, without a fault. Expect to lose the plants.* <!-- climate -->
+- [ ] **Under -13 °F (-25 °C) the house gets cold,** even plugged in, without a fault. Plants may die.* <!-- climate -->
 - [ ] A message on the phone protects nothing unless somebody can be there within three hours.* <!-- climate, controls -->
 
 **Leaving the house for the winter**
@@ -45,4 +45,4 @@
 - [ ] Anchors stay fitted. <!-- SAF-17 -->
 
 ---
-\* provisional, may still change. † rests on something still to be designed, or on rules that disagree: see M-37, M-40, M-51 and M-52 in the [list](../../interfaces/mismatches.md).
+\* provisional, may still change. † still to be designed, or rules disagree: M-37, M-40, M-51, M-52: [list](../../interfaces/mismatches.md).
