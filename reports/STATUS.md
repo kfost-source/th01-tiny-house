@@ -4,6 +4,7 @@
 
 ## Control program, eighth round (2026-12-28)
 
+- **TEN FAULTS ARE OPEN, a simulation only, unfit for anything more** ([the list](gate-1/controls.md)). The worst: awake people on battery in real cold hear "heat will not last, leave now" up to 13 hours late when the climate controller is dead, 4 hours when the outdoor thermometer is silent. The ninth round mends them.
 - **What it is:** the program that runs water, power, climate and garden, tried in a simulated house. **A simulation only, away from people.** Page: [controls.md, eighth round](gate-1/controls.md), decision DEC-081.
 - **New:** it watches the water lock (lines 494 to 499, 930), counts the rinse after a scald trip, feeds the garden from 24 L, calls a garden tank that leaks or overfills, starts pump and heater one after the other after every blackout, and says when dry taps wait for the water reset.
 - **Stricter, as the pages ask:** 90% in both battery halves at bedtime on every night with shore power; everybody out at 28 °C without cooling, and at 40% of one half on battery in the cold; nobody who needs help alone from 25 °C; hot water lamp after an hour at 60 °C; taps rest at 75% of the front grey tank; road water 4, 3 and 2 L; alarm test for 19 devices.

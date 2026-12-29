@@ -1,5 +1,20 @@
 # Control system, concept
 
+**TEN FAULTS ARE OPEN IN THIS PROGRAM (separate reader, 2026-12-29). It is a simulation only, unfit for anything more.** The worst is the first: people may hear "leave now" hours late or not at all.
+
+1. **Climate controller dead, house on battery, real cold: the call "heat will not last, leave now" for people who are awake stays out for 13 hours.**
+2. **Outdoor thermometer silent: the same call comes 4 hours late.**
+3. One battery meter stuck high: a low half goes unheard by day.
+4. A weak post that just holds the level: siren up to 15 times a night.
+5. A blink of shore power of 10 seconds wakes a house that is filling.
+6. One battery meter at zero or stuck low: "everybody leaves" from a full house on a good post.
+7. Meters with steps of 1%: a false siren.
+8. Home after midnight, plugged in and full: "do not sleep, 95%" stays until 7:00.
+9. Rooms over 28 °C that swing or fall slowly: "everyone leave" comes late, or comes and goes.
+10. After a blackout a stuck "water wanted" contact is named late; a stuck one with a full rear tank stays unnamed.
+
+Mended on paper for the ninth round; its reader and its fault runs are to come. **Until then people go by the thermometer and the paper cards, whatever the panel says.**
+
 > **Version 2, first step, 2026-12-24. The program is newer than the text and the numbers below.** What changed is in [Version 2](#version-2); how the house behaves now is in [the README](../../software/control/README.md).
 >
 > **Correction: the simulated house counted shore power as sunshine.** A plugged-in house got 180 to 300 W of heat for nothing at night. All results below for a cold house on shore power are too good; do not use them.
@@ -688,6 +703,8 @@ Open from this round:
 - From the handover's "later" list: sleeping travel and garden controllers, taps shut at night, pump pulses on the road.
 
 ### Eighth round: the water lock, the rinse, the garden's feed tank
+
+**Ten faults found in this round by a later reader are open: the list at the top of the page.**
 
 2026-12-28, on main `c2ab1f71`, DEC-081. **A simulation, away from people.** It takes in what wiring (DEC-077), garden (DEC-076) and climate (DEC-075) asked of the program. All results SIMULATED, all new times and litres ASSUMED unless a line of the wiring gives them.
 
