@@ -7,8 +7,8 @@
 **Answers**
 
 - **Service: unmet.** Three of the 20 fit on paper, 11 cannot be shown because the part or its place is still to be drawn, and **six fail.**
-- **Set-up: unmet, on either trailer.** Until people may enter: **35 minutes** gooseneck (31 to 39), **36** bumper-pull (32 to 40). Six cheap fixes bring it to 23 and 22, still over. **The whole Arrival list, as SYS-002 is written now, takes about 3.6 hours alone;** the six ground anchors are two of them.
-- **Pack-down: about 3.4 hours,** 1.5 the day before and 1.9 on the day. No rule limits it.
+- **Set-up: unmet, on either trailer.** Until people may enter: **35 minutes** gooseneck (31 to 39), **36** bumper-pull (32 to 40). Five cheap fixes bring it to 23 and 22, still over. **The whole Arrival list, as SYS-002 is written now, takes about 3.2 hours alone;** the six ground anchors are two of them.
+- **Pack-down: about 3 hours,** 1.1 the day before and 1.9 on the day. No rule limits it.
 - **The two trailers are equal** within what paper can tell: the gooseneck loses time on ladders, the bumper-pull on four corner jacks.
 
 [Every job, step and minute](../../sim/service/results.md). Rebuild: `python sim/service/service.py`.
@@ -36,21 +36,20 @@
 
 | Before people may enter | Before sleeping | Next day, or when wanted |
 | --- | --- | --- |
-| **Wind and forecast looked at,** chocks, level, legs and jacks, steps, every way out open with its ladder, vents clear, alarms tried | Water in, leak test, **anchors**, shore power, latches off, plan for heat or cold | Eight ground panels, garden water, dosing machine, outside screens |
+| **Wind and forecast looked at,** chocks, level, legs and jacks, steps, every way out open with its ladder, vents clear, alarms tried | Water in, leak test, **anchors**, shore power, latches off, plan for heat or cold | Garden water, dosing machine, outside screens |
 
 | Minutes, one person | Gooseneck today | Gooseneck with the fixes | Bumper-pull today | Bumper-pull with the fixes |
 | --- | --- | --- | --- | --- |
 | Until people may enter, calm day | 35 | 23 | 36 | 22 |
 | Then, before sleeping | 146 | 66 | 144 | 64 |
-| Next day | 38 | 29 | 38 | 29 |
+| Next day (without ground panels since DEC-093) | 12 | 12 | 12 | 12 |
 | Enter within 20 minutes, share of draws | 0% | 6% | 0% | 16% |
 | Until people may enter in rain, dark or wind: anchors first | 232 | 95 | 234 | 93 |
 
-**The fixes, about 21 kg together (ASSUMED, not in any weight list):** levelling ramps, one cordless driver for jacks and anchors, ladders that stay fixed, linked alarms with one test button, hinged pairs of ground panels.
+**The fixes, about 17 kg together (ASSUMED, not in any weight list):** levelling ramps, one cordless driver for jacks and anchors, ladders that stay fixed, linked alarms with one test button.
 
 - **People may enter without anchors only by day, on dry level ground, under 15 m/s of wind, with somebody near** (the handbook's rule, provisional). In every other case the anchors come first, and entering takes hours.
 - **Anchors decide the evening.** Two people take about an hour for six, so one person takes about two, if one can do it at all. A strong driver might cut that to 35 minutes. It must be tried in real ground, and the anchors are still to be designed. Arriving late and tired, people will skip them. That is a safety finding, not a comfort one.
-- **Travelling with the battery full makes the ground panels a job for the next day.** The electrical work must confirm it for winter.
 - **Fewer alarm tests change a rule** (SAF-41 and the monthly page of the handbook). The requirements role decides.
 
 ## Proposed wording for SYS-002 (not applied)

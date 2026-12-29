@@ -49,7 +49,6 @@ setup:      # stage: enter = before anyone goes in for longer than the check; ev
   - {id: S12, stage: evening, name: "Shore power: test the post, plug in, if there is one", gooseneck: [1, 3, 5], bumper: [1, 3, 5], rule: "SAF-09"}
   - {id: S13, stage: evening, name: "Unlatch, put up table, curtain gap, 12 L of sealed water in", gooseneck: [4, 7, 12], bumper: [3, 5, 9], rule: "M-42"}
   - {id: S14, stage: evening, name: "Phone check, plan for heat or cold, read the cards aloud", gooseneck: [3, 5, 8], bumper: [3, 5, 8], rule: "SAF-43"}
-  - {id: S15, stage: later, name: "Eight ground panels: unstrap, carry, set, hold down, plug, switch on", gooseneck: [14, 24, 40], bumper: [14, 24, 40], rule: "SAF-09; the hold-down is not designed"}
   - {id: S16, stage: later, name: "Garden water, dosing machine out of parking", gooseneck: [3, 6, 12], bumper: [3, 6, 12], rule: "ICD-01"}
   - {id: S17, stage: later, name: "Outside screens, if hot and sunny", gooseneck: [2, 5, 9], bumper: [2, 5, 9], rule: "SAF-21"}
 setup_fixes:   # [step, new minutes, what it takes]. weight is what we would have to carry, all ASSUMED
@@ -58,12 +57,10 @@ setup_fixes:   # [step, new minutes, what it takes]. weight is what we would hav
   - {step: S06, to: [1, 2, 4], what: "Ladders that stay fixed in a box under each window, screens that open with the window", kg: 2}
   - {step: S08, to: [1, 2, 4], what: "Linked alarms with one test button; ground-fault breakers once a month, not at every stop", kg: 0}
   - {step: S11, to: [18, 35, 70], what: "Anchors screwed in with a strong cordless driver. One person, about 6 minutes each. Must be tried in real ground", kg: 6}
-  - {step: S15, to: [9, 15, 26], what: "Panels in four hinged pairs with one lead a pair and weights or pins that are designed", kg: 4}
 pack:       # stage: before = the day before; go = on the day
   - {id: K01, stage: before, name: "Empty the waste and grey tanks", gooseneck: [8, 13, 20], bumper: [8, 13, 20], rule: "SAF-05"}
   - {id: K02, stage: before, name: "Store loose things by the loading plan", gooseneck: [10, 20, 40], bumper: [10, 20, 40], rule: "SAF-38"}
   - {id: K03, stage: before, name: "Dosing machine emptied, parked, bottles locked, tray dry", gooseneck: [8, 15, 30], bumper: [8, 15, 30], rule: "SAF-15"}
-  - {id: K04, stage: before, name: "Ground panels: switch off, unplug, stow, strap", gooseneck: [10, 18, 30], bumper: [10, 18, 30], rule: "SAF-09"}
   - {id: K05, stage: before, name: "Garden glass sealed, storage tanks pumped down to 25 L, roots stay wet", gooseneck: [6, 12, 20], bumper: [6, 12, 20], rule: "garden study"}
   - {id: K06, stage: go, name: "Heater off, knob to Travel, water heater and pipes drained, 30 L left", gooseneck: [5, 9, 15], bumper: [5, 9, 15], rule: "handbook 2"}
   - {id: K07, stage: go, name: "Every latch, window, vent and skylight shut, table and seats strapped", gooseneck: [5, 9, 16], bumper: [4, 7, 13], rule: "SAF-05"}

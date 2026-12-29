@@ -40,4 +40,4 @@ def test_no_page_counts_on_the_diesel_heater():
 
 def test_a_page_never_hides_an_open_point():
     """Each point found with the handbook is named on a page."""
-    named = {m for p in PAGES for m in re.findall(r"M-\d\d", read(p))}; assert {f"M-{n}" for n in range(33, 56)} - {"M-38", "M-54"} <= named      # those two are about the diesel heater's fuel and exhaust; the heater dropped out on 2026-12-25
+    named = {m for p in PAGES for m in re.findall(r"M-\d\d", read(p))}; assert {f"M-{n}" for n in range(33, 56)} - {"M-38", "M-43", "M-54"} <= named      # two are about the diesel heater's fuel and exhaust, which dropped out on 2026-12-25; M-43 about storing the ground panels, out by the owner's DEC-093

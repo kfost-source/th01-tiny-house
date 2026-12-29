@@ -80,7 +80,7 @@ def page():
     o += ["", "## Every step", "", "Likely minutes for one adult, quickest and slowest in brackets.", "", "| Step | Waits | Today | All changes | Rule |", "| --- | --- | --- | --- | --- |"]
     for i, s in STEPS.items(): o.append(f"| {i}. {name(i)} | {F['clocks'][s['clock']]} | {tri(minutes(i))} | {tri(minutes(i, ALL))} | {rule(i)} |")
     hands = lambda c: sum(minutes(i, c)[1] for i, s in STEPS.items() if s["clock"] == "enter")
-    o += ["", f"Likely hands-on minutes before people may go in: {hands(()):.1f} today, {hands(BEST):.1f} recommended, {hands(ALL):.1f} with all changes, plus what is left of the 10 minutes of airing.", "", "S15 (eight ground panels) and S17 (outside screens) are not in Home mode here: next day, or when wanted.", "", "## Who does what, recommended changes, likely minutes", ""]
+    o += ["", f"Likely hands-on minutes before people may go in: {hands(()):.1f} today, {hands(BEST):.1f} recommended, {hands(ALL):.1f} with all changes, plus what is left of the 10 minutes of airing.", "", "S17 (outside screens) is a job for the next day, or when wanted, and stays out of Home mode here.", "", "## Who does what, recommended changes, likely minutes", ""]
     for p, who in ((1, "One person"), (2, "Two people")):
         out = schedule({i: minutes(i, BEST)[1] for i in STEPS}, p); c = clocks(out)
         o += [f"**{who}.** In after {c['enter']:.1f}, Home after {c['home']:.1f} minutes if every step takes its likely time.", "", "| From | To | Person | Step |", "| --- | --- | --- | --- |"] + [f"| {a:.1f} | {b:.1f} | {' and '.join('AB'[w] for w in w_)} | {i}. {name(i)} |" for i, (a, b, w_) in sorted(out.items(), key=lambda x: x[1][:2]) if STEPS[i]["clock"] != "night"] + [""]

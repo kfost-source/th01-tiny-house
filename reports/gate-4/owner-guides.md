@@ -211,11 +211,17 @@ On `gate3/collect-after-124` 094eb6be, after the interior's DEC-092 (`../gate-2/
 
 **Open, for the interior**
 
-1. **Crates at home: the rear handrail (1,005 long, x 3,650 to 4,655) then lies 400 lower and runs about 184 mm into the folded steps.** `steps-on-and-off.md` lays it straight on the floor; it has no place in that case. CALCULATED from its own figures.
+1. **Settled by the interior (378c700d):** without the crates the rear handrail (1,005 long) has no place, so both crates always ride along, empty or full. Pages 8 and 23 say it. Driving with them stays forbidden until the pull test.
 2. How hands take boards and foot panels off, and put blocks and belts on, while the flight hangs on the stand: the pages say from the side, winch at rest.
 3. Can the one on the ground reach the rear stop bar at x 3,834, about 0.8 m inside the door?
 4. Where the two stand while the flight is turned in the truck's bed.
-5. The stand's minutes: set up, used twice, taken apart, bars and belts. The clock of 18:16 leaves them out, and its page says so.
-6. The rear door's loose plate (9 kg on the crates) against plate and flight as one piece: still two answers, point 11 above.
+5. The stand's minutes: the interior now gives 95 for taking both flights off and 90 for hanging them (`../gate-2/steps-on-and-off.md`), against 20 and 20 in the clock of 18:16. The review of the moving day decides first; until then page 10 says the steps need more.
+6. **Settled by the interior:** one landing plate, part of the folded flight; the loose one was a leftover.
 
 Points 4, 12 and 14 above are answered on paper by the stand, apart from the trial.
+
+## Solar panels on the roof only (2026-12-29)
+
+On `gate3/solar-on-roof` ddf641e4, after the owner's decision DEC-093. **The ground panels are out of card 8, pages 1, 2 and 10, guides 1, 5 and 6, the moving-day clock and the service counts.** The evening before a move takes 2 hours 10 in place of 2 hours 50: 24 minutes for the panels, 15 for the dosing machine's bolts, since its holder stays on. The day itself stays at 18:16 for 100 miles. One person alone: set-up 3.2 hours in place of 3.6, pack-down 3.0 in place of 3.4. Every minute ASSUMED.
+
+Page 17 read with the new trough: its water goes into a cup with a sponge **before** the trough comes off, then into the can. Read by its author only.
