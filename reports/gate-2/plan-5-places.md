@@ -2,7 +2,7 @@
 
 2026-12-28. Status: Concept, for the next house drawing. Places CALCULATED on the plan's boxes, sizes ASSUMED unless a source stands beside them. Trials come with the first real parts.
 
-**Result: every small thing on the list has a place, no wall or big block moves, and the house gets about 3 kg heavier here, and 4 more with [hanging the steps and taking them off](steps-on-and-off.md).** The table rides in the truck, one stool there and one in the aisle, the 40 L from the shelf over the rear door go into the entrance cupboard, the bath gets a curtain, and the rinse gets a bar to hang from and a folding tub. **Acid stays forbidden aboard until rinse, bar and tub have been tried (SAF-46).**
+**Result: every small thing on the list has a place, no wall or big block moves, and the house gets about 3 kg heavier here, and 5.5 more with [hanging the steps and taking them off](steps-on-and-off.md).** The table rides in the truck, one stool there and one in the aisle, the 40 L from the shelf over the rear door go into the entrance cupboard, the bath gets a curtain, and the rinse gets a bar to hang from and a folding tub. **Acid stays forbidden aboard until rinse, bar and tub have been tried (SAF-46).**
 
 Axes as in the plan: x from the front wall of the lower room to the rear, y from the sun side, z from the lower floor. mm.
 
@@ -154,8 +154,8 @@ CALCULATED: outer faces y -137 and 2,283, roof's top at 2,560. The string counts
 
 | On the road | About, kg | Held by |
 | --- | --- | --- |
-| Folded steps, bare, with their blocks | 43 (60 in the sums below) | two straps lengthwise, laid as a cross, x 2,440 to 3,884, and the stops below |
-| Crates 24.5, two chairs 6, plate 9, beam 3.5, tub and cans 2, posts 9.7, stool 4 | 59 | two straps the same way, x 3,884 to 4,575, two belts round crates and load, two stop bars, four loops for what lies on top. **At most 30 kg in the crates** (50 before) |
+| Folded steps, bare, with their blocks | 43 (60 in the sums below) | three straps lengthwise, two as a cross, one along y 1,090, x 2,440 to 3,884, and the stops below |
+| Crates 24.5, two chairs 6, plate 9, beam 3.5, tub and cans 2, posts 9.7, stool 4 | 59 | three straps the same way, x 3,884 to 4,575, two belts round crates and load, two stop bars, four loops for what lies on top. **At most 30 kg in the crates** (50 before); they ride along empty too, because they carry the handrail |
 
 **Straps and the crates' stops:** [steps-on-and-off.md](steps-on-and-off.md#aisle-straps-and-a-stop-for-the-crates).
 
@@ -192,10 +192,10 @@ Weights ASSUMED unless marked.
 | Two more load rings with floor plates | +2.1 | |
 | Boxes A and C out, without what was in them | | -11.0 |
 | **Together, without the steps' handling** | **+3.1** | **-0.5** |
-| [Hanging the steps and taking them off](steps-on-and-off.md#weight) | +4.3 | +34.6 |
-| **Sum** | **+7.4** | **+34.1** |
+| [Hanging the steps and taking them off](steps-on-and-off.md#weight) | +5.5 | +34.6 |
+| **Sum** | **+8.6** | **+34.1** |
 
-- The house gets 5.4 kg lighter than at commit 018b0330, whose 12.8 are in the shared likely sum. The shared numbers thread books it.
+- The house gets 4.2 kg lighter than at commit 018b0330, whose 12.8 are in the shared likely sum. The shared numbers thread books it.
 - **Belongings booked stay as they are.** Named are 118.6 kg in the house (104.5 before) and 94.4 in the truck (110 before): its boxes are full long before the 120 kg.
 - **Truck's rear axle: 4,070 lb with everything named, about 4,126 with the booked 120 kg; 4,100 is our buying rule** (CALCULATED, whole load on the axle; by the load's places it is 3,828). The loading plan decides: raise the rule by 30 lb, or take less along.
 - **Hitch: about 13 to 15 kg less** (CALCULATED by hand, axles 5,610 behind the pin), because crates and plate ride 0.7 to 1.4 m farther to the rear. The last metre at the rear wall then holds about 83 kg of loose load, 134 allowed. The shared numbers thread runs both again.
@@ -204,7 +204,7 @@ Weights ASSUMED unless marked.
 
 | Who | What |
 | --- | --- |
-| Shell | a third strap over the crates; bolts of the glass door's stay |
+| Shell | pull test of the rings |
 | Garden, front | **yes to the shoe, 1.66 times to yield;** anything more on that rail needs a new run |
 | Chemicals | tub, its width and thinned acid |
 | Fire | does a curtain do for the bath, and in which class; laptops in a steel box in the entrance cupboard |
@@ -216,9 +216,9 @@ Weights ASSUMED unless marked.
 
 ## Checks
 
-- **Plan check:** nothing overlaps, nothing missing. Trial drawing of the plan's blocks: FreeCAD to STEP PASS, 4623 of 4623, to Blender PASS, 5547 of 5547; clash check PASS, 597 close pairs, 0 unplanned. The drawing tool ends with FAIL on weight, 5,764 kg, because it takes the largest of several lists for each line; the shared numbers' likely sum is the one that counts.
+- **Plan check:** nothing overlaps, nothing missing. Trial drawing of the plan's blocks: FreeCAD to STEP PASS, 4653 of 4653, to Blender PASS, 5583 of 5583; clash check PASS, 597 close pairs, 0 unplanned. The drawing tool ends with FAIL on weight, 5,765 kg, because it takes the largest of several lists for each line; the shared numbers' likely sum is the one that counts.
 - **The clash check knows blocks.** Bar, yoke and curtain meet the real garden front, strings, film and coats first in the next house drawing.
-- The plan's own list: 5,554.0 kg, 5,546.6 before.
+- The plan's own list: 5,555.2 kg, 5,546.6 before.
 - **Read by one separate reader:** 11 findings, among them an aluminium with too low a yield for the thin bar, the landing beam counted at twice its weight, and a tub that closed the aisle. All worked in or named here.
 - **Outlet, ducts, stops, leg pads and cans: a second separate reader, "accept after mends", 12 findings.** The worst: front steps booked 145 high where they are 188, a load standing on sloping treads, feet of the stops that would have bent, caps wider than the road allows. All worked in; **these mends are read by their author only.**
 - Run it: `PANELS=6 python interior/short/plan.py`, `python sim/loading/front_steps.py`, `python sim/loading/step_stops.py`, `python interior/storage/storage.py`, `pytest tests/test_storage.py tests/test_front_steps_in_truck.py tests/test_step_stops.py tests/test_interior_short.py`.

@@ -246,10 +246,11 @@ b["strap ring 6"]["kg"]["interior"] = 1.6; C["over_budget"]["interior"] += 2.1  
 # stops of the folded steps, bolted into the rings' plates, off before anybody sleeps aboard (sim/loading/step_stops.py)
 put("stop bar of the folded steps, front", [2470, 2490, 894, 1511, 0, 60], soft=True, mode="road", kg={"interior": 2.2}); put("stop bar of the folded steps, rear", [3834, 3854, 864, 1541, 0, 60], soft=True, mode="road", kg={"interior": 3.3}); C["over_budget"]["interior"] += 5.5
 put("stop bar of the crates, front", [3925, 3945, 895, 1505, 0, 60], soft=True, mode="road", kg={"interior": 2.2}); put("stop bar of the crates, rear", [4607, 4627, 895, 1505, 0, 60], soft=True, mode="road", kg={"interior": 5.5}); C["over_budget"]["interior"] += 7.7      # with their share of straps, loops, belts and bolts
+put("third strap, over the folded steps", [2440, 3884, 1077, 1103, 198, 202], soft=True, mode="road", kg={"interior": .6}); put("third strap, over the crates", [3944, 4575, 1077, 1103, 546, 550], soft=True, mode="road", kg={"interior": .6}); C["over_budget"]["interior"] += 1.2      # only their level part drawn; straight along y 1,090 on the rings, asked by shell (gate3/shell-open-points, 4e)
 put("bath curtain", [1181, 1209, 900, 1608, 20, 2050], kind="bath", soft=True, kg={"interior": 1.6}); C["over_budget"]["interior"] += 1.6
 for n_, x_, z_ in (("front side lamp", (-2540, -2445), (1215, 1240)), ("front side reflector", (-120, -25), (190, 250)), ("rear side lamp and reflector", (4690, 4785), (190, 250))):
     for s_, y_ in (("sun side", (-146, -140)), ("door side", (2286, 2292))): put(f"{n_}, {s_}", [*x_, *y_, *z_], kind="wall", outside="rear", kg={"rear_guard_tape": .1})
-put("stay of the glass door, against the wall", [4815, 4843, 345, 865, 40, 70], kind="wall", outside="rear", kg={"rear_guard_tape": 1.6}); C["over_budget"]["rear_guard_tape"] = C["over_budget"].get("rear_guard_tape", 0) + 1.6      # a bar that catches by itself at 90 degrees, a short one for 150 while the steps come off (DEC-092)
+put("stay of the glass door, against the wall", [4815, 4838, 405, 868, 65, 95], kind="wall", outside="rear", kg={"rear_guard_tape": 1.6}); C["over_budget"]["rear_guard_tape"] = C["over_budget"].get("rear_guard_tape", 0) + 1.6      # a bar that catches by itself at 90 degrees, a short one for 150 while the steps come off (DEC-092)
 # front clearance lamps: x -2600 to -2590, y -110 to -15 and 2161 to 2256, z 2370 to 2395. Not a block: the plan check allows nothing ahead of the front wall
 C["concepts"][A] = c
 

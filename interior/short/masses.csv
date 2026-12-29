@@ -139,6 +139,8 @@ interior,"stop bar of the folded steps, front",2.2,2480,1202,875,20
 interior,"stop bar of the folded steps, rear",3.3,3844,1202,875,20
 interior,"stop bar of the crates, front",2.2,3935,1200,875,20
 interior,"stop bar of the crates, rear",5.5,4617,1200,875,20
+interior,"third strap, over the folded steps",0.6,3162,1090,1045,1444
+interior,"third strap, over the crates",0.6,4260,1090,1393,631
 interior,bath curtain,1.6,1195,1254,1880,28
 rear_guard_tape,"front side lamp, sun side",0.1,-2492,-143,2072,95
 rear_guard_tape,"front side lamp, door side",0.1,-2492,2289,2072,95
@@ -146,7 +148,7 @@ rear_guard_tape,"front side reflector, sun side",0.1,-72,-143,1065,95
 rear_guard_tape,"front side reflector, door side",0.1,-72,2289,1065,95
 rear_guard_tape,"rear side lamp and reflector, sun side",0.1,4738,-143,1065,95
 rear_guard_tape,"rear side lamp and reflector, door side",0.1,4738,2289,1065,95
-rear_guard_tape,"stay of the glass door, against the wall",1.6,4829,605,900,28
+rear_guard_tape,"stay of the glass door, against the wall",1.6,4826,636,925,23
 solar,ground panels,110,2365,1163,1445,2050
 power_wiring,wiring,63,2038,1073,2745,4676
 climate,ducts,13.7,2038,1073,2745,4676

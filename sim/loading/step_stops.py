@@ -33,7 +33,7 @@ def bar(b):
 
 
 def straps(kg):
-    """Two straps lengthwise, laid crosswise so that each passes near the middle. One lost: the other holds with two legs against 3 g up, 1.5 on it. N a leg. How far the load then rolls about that strap is NOT counted."""
+    """Two straps lengthwise, laid crosswise so that each passes near the middle, and a third straight along y 1,090. Counted as if only ONE were left, with two legs against 3 g up, 1.5 on it. N a leg. With one of three lost nothing lifts (shell 4e)."""
     return kg * 9.81 * 3 * 1.5 / 2
 
 
@@ -53,11 +53,11 @@ def ring():
 
 
 def landing(lift, soft=.024):
-    """One strap of a cross lost: the crates' side has risen by `lift` mm (shell 4d: 26, up to 49) and falls back flat onto its foam mat. Energy, N mm: weight times half the lift, and 1.5 times that again for the other strap, stretched by 3 g, pulling down (upper bound). soft: N/mm2 the mat presses back for each mm, 0.12 at half of its 10 mm, ASSUMED. Returns J, the edge's crush in mm, N on the floor, N/mm2 at the edge."""
+    """Only if a whole ring plate is lost, or without the third strap: the crates' side has risen by `lift` mm (shell 4d: 26, up to 49) and falls back flat onto its foam mat. Energy, N mm: weight times half the lift, and 1.5 times that again for the other strap, stretched by 3 g, pulling down (upper bound). soft: N/mm2 the mat presses back for each mm, 0.12 at half of its 10 mm, ASSUMED. Returns J, the edge's crush in mm, N on the floor, N/mm2 at the edge."""
     area = HEAP["long"] * 2 * HEAP["half"]; e = CRATES * 9.81 * lift / 2 * 2.5; crush = (6 * e / soft / area) ** .5; return e / 1000, crush, soft * crush * area / 2, soft * crush
 
 
-def weight(): return dict(bars=bar(FRONT)["kg"] + bar(REAR)["kg"], crates_bars=bar(CRATE_FRONT)["kg"] + bar(CRATE_REAR)["kg"], bolts=.6, noses=.2, blocks=.7, four_straps=2.4, four_loops=1.6, second_belt=.3, mat=.2)
+def weight(): return dict(bars=bar(FRONT)["kg"] + bar(REAR)["kg"], crates_bars=bar(CRATE_FRONT)["kg"] + bar(CRATE_REAR)["kg"], bolts=.6, noses=.2, blocks=.7, four_straps=2.4, four_loops=1.6, third_straps=1.2, second_belt=.3, mat=.2)
 
 
 if __name__ == "__main__":
