@@ -1,5 +1,7 @@
 # Status
 
+**Newest state and next tasks: the list [at the end of this page](#where-to-pick-up-open-points-and-next-tasks-2026-12-29-at-the-archive).** The sections between are the history, newest first.
+
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
 ## Concept truck: a Rivian R1T on the house's gooseneck (2026-12-28)
@@ -53,7 +55,7 @@
 - **Truck 1,882 kg, 159 to spare at a sticker of 4,500 lb;** its rear axle takes 3,858 lb, the buying rule of 4,160 stays.
 - **Decisions joined:** leaving in about 1½ hours (DEC-094) with its trailer part (DEC-095), cold evenings on a post (DEC-096), folding steps that stay on the house (DEC-097), water by hand on a clock (DEC-098). **Every safety rule stays in force word for word;** six carry a proposed new wording, marked OPEN.
 - **Failure table 155 rows, 83 can alone hurt somebody or stop something needed.** New: the panel's and the program's contact in the main valve's line (FM-P37, FM-P39) and the wind-up water clock (FM-P38), tested by P-80 and P-81; the garden water's own way outdoors (FM-W54 to 56, P-82) and a shower with the tanks' vent blocked (FM-W57). **New hazard HZ-77:** loop and dosing water in a dirty tank let a deadly gas out. **Forbidden in every drain (SAF-46); nobody showers aboard before the tanks' roof vents stand; no loop is filled and no acid comes aboard before the [own way outdoors](gate-3/garden-water-out.md) is built and tried.** **Newer numbers: the section above.**
-- **Next free numbers:** DEC-102 (081 controls; 085 and 087 are free again, 099 stays unused for a test), HZ-78, SAF-52, SYS-020, P-85, FM-P42, FM-C40, FM-W61, FM-K28, PT-77.
+- **Next free numbers:** DEC-102 (085 and 087 are free again, 099 stays unused for a test), HZ-78, SAF-52, SYS-020, P-85, FM-P42, FM-C40, FM-W61, FM-K28, PT-77.
 - **Next:** mock-ups of both steps, a timed trial of a departure, the control program's eighth round. Still to be copied to Kurt's computer.
 
 ## Wires for the garden's water outdoors, on paper (2026-12-29)
@@ -2354,3 +2356,53 @@ See `reports/gate-1/combined.md`. Shared numbers: `params/th01.yaml`, revision 1
 - **New:** a filter in the duct against hydrogen fluoride. One published trial with another cell chemistry; counted as margin only.
 - **Still to prove:** all of it. Read by the bed fire thread, whose limits it uses; the separate review was stopped by an automatic filter. A fire engineer decides.
 - **Files:** `reports/gate-3/floor-battery-vent.md`, `floor-battery-filter.md`, `floor-battery-duct.md`, `fire-engineer-questions.md`, `fire-engineer-cost.md`, `fire-engineer-letter.md` and `battery-maker-letter.md` (both still UNSENT), `sim/fire/floor_vent.py`, `.txt`, `tests/test_floor_vent.py`.
+
+---
+
+# Where to pick up: open points and next tasks (2026-12-29, at the archive)
+
+**This list counts where an older section above says something else.** The project stops here as a design on paper: nothing is built, bought or tried on a real part. Every number is CALCULATED, SIMULATED, SOURCED or ASSUMED. The house may today neither be towed, slept in, nor started on its battery. The limit of 12,500 lb (5,670 kg) with everything aboard stays, and no rule is loosened to pass a check.
+
+## Rules that stay in force until somebody has shown otherwise
+
+| Forbidden | Until | Rule or page |
+| --- | --- | --- |
+| Sleeping aboard, naps too | a fire engineer has judged battery gas, bed fire and fire under the floor; the ways out are tried | SAF-01, SAF-10, SAF-40 |
+| Starting a battery half | the battery box proves by itself that its contactor is open, and an electrician has judged the start | DEC-063, DEC-101 |
+| Filling a garden loop; loop or dosing water in any drain; acid aboard | the garden water's own way outdoors is built and tried | SAF-46, [page](gate-3/garden-water-out.md) |
+| Showers | the dirty tanks' roof vents stand and are tried | SAF-46 |
+| Hot water | a draw from rest is measured at the tap | SAF-18 |
+| Opening a gas valve of the climate units | every condition of step C5 is met | SAF-25, [page](gate-3/climate-draft12.md) |
+| Being aboard at 3 °C or colder, measured or forecast before morning | the outdoor units' warm trays pass a cold test | SAF-22 |
+| Travelling with the outdoor units on the house | shaker test PT-55 | [page](gate-2/shell-rear-units.md) |
+| Building the axle hangers (step R2) | drawing, shaker test PT-58, an axle maker's word | DEC-074 |
+| Counting a folding step as a way out | mock-up, load test and wet electric test | DEC-097 |
+| Using the control program for anything but simulation | its open faults are mended, read and run | [controls](gate-1/controls.md) |
+
+## Next tasks, in this order
+
+1. **Weight.** Likely 5,577 kg, middle 5,665, only 5 under the limit; the margins of 10 and 7% are unmet. Take weight out on paper first ([what comes out first](gate-1/gooseneck-weight.md)), then weigh real parts. No belongings come out to pass the check. *Files:* `sim/weight/chosen/`, `params/th01.yaml`.
+2. **Fire under the floor.** Draw the rails' fire boards (`rail_fire_boards` in `sim/floor-pack/dec-055.yaml`). With them the floor holds about 6 minutes, 7.5 and 30 are asked. Then the nine tasks at the end of [the battery's page](gate-3/rail-heat-at-the-hangers.md). Four rules wait as proposals in SAF-45 and SAF-49.
+3. **Control program.** Mend the ten faults listed at the top of [its page](gate-1/controls.md), take in wiring's new wires, a fresh reader, then both fault runs and the home server's long run (`sim/controls/rerun_failed.py`, `sim/server/rig.py`).
+4. **House drawing.** Take in: folding steps from `sim/quick-steps/turnover.yaml`, rail boards, garden water's way, two water canisters, both filling converters, stronger front arms. Then the clash check and the three-program match.
+5. **Rear steps.** Handrail and pedestals beside the outdoor units, the first step's grip, a computer model of the side plates. Then the wooden mock-up ([plan](gate-2/quick-steps-parts.md)).
+6. **Trailer.** Crash run of the rear guard's crush tube; rear jacks (49 kN may be needed, 28 are planned); front arms for the steps read by a second person; frame file and drawing with the changes of DEC-095.
+7. **Garden water's way.** Hole in the sun wall (shell), flow switch and level contacts (garden), types of all parts, trial with clean water (P-82, P-84).
+8. **Wiring.** Four leg contacts in the START line; tilt alarm and step switch that take salt at -30 °C; bench trial of the 8 A converter; a smoke alarm with a contact for its own sensor; the type of solar controller (one with arc detection is 8.3 kg heavier).
+9. **Quick departure.** Timed trial. On paper 2:07 on the day, 1:49 with 28 minutes the evening before; the aim was 1½ hours. Six rules carry a proposed new wording, marked OPEN.
+10. **Protections without a part.** 53 of 80 have none ([most dangerous first](../safety/missing-parts.md)). 85 of 160 single failures can hurt somebody or stop something needed.
+11. **Real tests.** 76 are planned with their order in [physical tests](gate-4/physical-tests.md). None has been started.
+
+## What needs the owner or other people
+
+- **Contact with anyone needs the owner's yes:** fire engineer, battery maker, electrician, refrigerant technician, structural engineer, plumber, chemical specialist, RV inspector. Question sheets are ready as drafts in `safety/reviews/`.
+- **The weaker wording of SAF-22** needs the owner's own yes (DEC-058).
+- **Onshape:** nothing is uploaded before v1.0.0. Before that the owner confirms that the dosing machine is their own work and that nothing was traced from makers' models.
+- **Battery gas pages:** they had no independent review.
+
+## How to go on working
+
+- **Shared numbers** stand in `params/th01.yaml`, revision 35, and only there. **Decisions** are in `decisions/`, rules in `requirements/`, dangers and failures in `safety/`.
+- **Tables are made by scripts:** after a change run `safety/protections.py --write`, `interfaces/coverage.py --write`, `interfaces/first_tests.py --write`, `interfaces/check.py --write`, `requirements/trace.py --write`, `bom/whole_house.py`, `manufacturing/plan.py`, `params/check_params.py`. `python tools/rebuild.py` checks everything, about 80 minutes.
+- **Free numbers:** DEC-102, HZ-78, SAF-52, SYS-020, P-85, FM-P42, FM-C40, FM-W61, FM-K28, PT-77. DEC-085 and 087 are unused; DEC-099 stays unused, a test needs it.
+- **Left on branches, outside the main project:** `gate2/shell-v1` (first shell drawing, replaced) and `gate3/controls-2-tests` (tests that fail on purpose on an old program).
