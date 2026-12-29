@@ -187,7 +187,7 @@ def test_rejected_water_and_its_can():
     sys.path.insert(0, str(ROOT / "garden/acid")); import reject_can as R; text = (ROOT / "reports/gate-3/dosing-rejects.md").read_text(encoding="utf-8"); w = R.worst()
     assert 900 < w.loc["acid pump", "worst_go_net_acid_meq"] <= w.all_sour_water_meq.max() <= 1000 * R.BOTTLE and w.longest_go_l.max() < 33 and w.loc["no fault", "all_sour_water_meq"] == 0
     assert R.DOSE > 1.3 * R.BOTTLE * R.SODA and R.FEED + R.RINSE < R.DEAD < R.CAN < .33 * .525 * .12 * 1000 and 2 < R.days() < 2.1 and R.ph_after()[0] > 6 and R.ph_after()[1] >= 7
-    assert all(k in text for k in ("120 g", "At 9 L", "At 13 L", "no fixed pipe at all", "Stir first", "x 3,640 to 4,165, y 310 to 640, z 10 to 130"))
+    assert all(k in text for k in ("120 g", "At 9 L", "At 13 L", "No pipe leads to a dirty tank", "Stir first", "x 3,640 to 4,165, y 310 to 640, z 10 to 130"))
 
 
 def test_food_safety_plan_agrees_with_itself():

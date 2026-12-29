@@ -50,15 +50,17 @@ Sources: `reports/gate-3/plumbing-open-points.md`, `garden-draft12.md`, `dosing-
 
 **If it fails:** the machine stops and the plants live on what is in the loops, about six days by volume. If a loop pump stops, plants on a thin film wilt in 1 to 4 hours in warm air (food thread's judgement, ASSUMED). **If the kits are missing the machine feeds by the clock,** about 121 L/day against 20 needed. The first 43 L loop overflows after 12.5 hours (SIMULATED).
 
-## 4. Drains to the waste tank
+## 4. Drains: outdoors, past the dirty tanks
+
+**Changed 2026-12-29:** water from loops and dosing machine is forbidden in every drain of the house. It leaves by a way of its own through the sun wall ([page](../reports/gate-3/garden-water-out.md)), still to be built and tried; until then no loop is filled and no acid is aboard.
 
 | Item | Water side | Dosing side | State |
 | --- | --- | --- | --- |
-| Rinse and rejects | 4.2 L a day counted in the rear tank's sum, poured in by a person from the can at pH 7 or more (DEC-057) | About 2.8 L after each delivery | M-12 agreed |
-| Cleaning every 30 days | 45 L free in the rear tank before it starts | About 40 L in one go, by the can of 16 L | M-12 agreed |
+| Rinse and rejects | By hand pump from the can through the port, at pH 7 or more (DEC-057). The rear tank's sum still counts the 4.2 L a day, the careful side | About 2.8 L after each delivery | M-12 agreed |
+| Cleaning every 30 days | Way outdoors free, or four free cans indoors | About 40 L in one go, by the tub of 60 L | M-12 agreed |
 | Batch thrown away | Can of 16 L, emptied twice or more | 16 to 23 L for a 20 L delivery, 26 to 33 L for a 29 L one | M-05 |
-| Flow | Unstated | Up to 7.5 L/min | Open, size the drain |
-| Old nutrient water | 20 L/week, by hand | none | Agreed, ASSUMED |
+| Flow | Loops 6 L/min, 12 after a trial | Into the can up to 7.5 L/min | Agreed on paper |
+| Old nutrient water | About 17 L a week, by the loops' own pumps, outdoors | none | Agreed, ASSUMED |
 | Barrier | Free fall into the can | Free outlet needed | Agreed |
 | Full tank | At 90% a level switch shuts the house valve by wire and the program stops toilet, shower and sink. **The eye rinse stays on;** it hangs as a bag of its own, on no pipe | The machine drains into its own can: float at 9 L stops P-501, float at 13 L shuts the hose and cuts the 24 V | M-05 |
 | Chlorine | Tank cleaned with chlorine twice a year, only with the waste tank rinsed and the acid locked away | Acid aboard, never chlorine | **M-16** |
@@ -81,9 +83,9 @@ From the garden thread, `garden/moving-day.md`, 2026-12-25. CALCULATED by hand f
 | When | Garden | Water and waste | Dosing machine |
 | --- | --- | --- | --- |
 | Evening before the last day | Last feeding | | Feeds, then stops |
-| Morning | Tanks down to 12 L (leaf shelves), 8 (sun wall), 5 (root trays); lids on, plugs in the overflow pipes | Each loop's pump lifts about 45 L, up to 75, by the garden's own way outdoors into the place's sewer, **never into a drain of the house**; hose on before the shore plug goes in, off after it is out | Loops "out of use" only after that; empty and locked |
+| Morning | Tanks down to 12 L (leaf shelves), 8 (sun wall), 5 (root trays); lids on, plugs in the overflow pipes | The loops' pumps lift 24 to 84 L together, by the garden's own way outdoors into the place's sewer, **never into a drain of the house**; hose on before the shore plug goes in, off after it is out | Loops "out of use" only after that; empty and locked |
 | On the road | Every 5 minutes shelves 20 s and sun wall 30 s, root trays 30 s only at stops. **Always pulses, never a steady run, at stops too.** The next pulse waits until the tank is back within 1 L, read in its middle and averaged over 30 s. Alarm in the cab after two bad pulses; then pulses only at stops, for 10 minutes every 2 hours. The three low shelves across the walkway are on no loop: watered by hand | Main valve shut | Off |
 | Arrival | Plugs out, lamps off. 5 L of clean water by hand into each tank once there is a tap or the house tank is filled, the next morning at the latest | 130 to 160 L needed by the next day, waste tank almost empty | Off |
 | Next morning | Lamps on only after all loops are fed | Eye rinse water first, then the acid | Told that the water is new; 20 L for each loop |
 
-**Still to be settled:** two measurements of the new water pass the 110 L a day of pump P-501, so one feeding may slip a day; plant food water goes through the sink where food is washed, so hose, sink and tap need a rinse and the hose end must stay below the rim; no design keeps the garden at 25 °C on a sunny drive, **M-60**; nobody owns what holds the garden's glass front on the road, **M-61**. The rack is on paper in `reports/gate-3/garden-rack.md`, 95.8 kg by `garden-draft12.md`. **In main since:** the front stands on rails, and its hardest post uses 0.56 of what we allow (`reports/gate-2/shell-rear-units.md`); a pull test still has to show the anchors.
+**Still to be settled:** two measurements of the new water pass the 110 L a day of pump P-501, so one feeding may slip a day; no design keeps the garden at 25 °C on a sunny drive, **M-60**; nobody owns what holds the garden's glass front on the road, **M-61**. The rack is on paper in `reports/gate-3/garden-rack.md`, 95.8 kg by `garden-draft12.md`. **In main since:** the front stands on rails, and its hardest post uses 0.56 of what we allow (`reports/gate-2/shell-rear-units.md`); a pull test still has to show the anchors.
