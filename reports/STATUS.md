@@ -8,6 +8,14 @@
 - **Open, blocks the rear steps:** the landing's handrail (19 into the units) and the stand that takes the steps off (35) have to be designed anew. First ideas failed the separate reader's check; the rear steps stay out of use until then.
 - Front door's handle (4) and two weather grilles (3) still stand over the line; their owners bring them in.
 - Unproven: the real unit's width with its valve cover, 65 ASSUMED. Next: one full build of the house model. Still to be copied to Kurt's computer.
+## Wiring with solar panels on the roof only (2026-12-29)
+
+- **The ground panels are out of the power files, and all six roof panels are placed:** four on half A, two on half B, two controllers in place of four, at most 122 V in place of 183 ([the page](gate-3/solar-on-roof-wiring.md)). On paper; an electrician still has to judge it.
+- **Days on which outside power is needed, no garden: 182 / 266 / 241 / 256 / 278** (Denver, Minneapolis, Seattle, Phoenix, Atlanta; SIMULATED). The older 187 to 272 counted on a switch between the halves that no drawing holds. With the garden's machines running: 258 to 329.
+- **Open:** the type of solar controller; the one that detects arcs weighs 8.3 kg more than the list counts.
+- **Lid of the low power box:** lies in a pocket of the wall now, flush with it; as first written it stood out by 28. The inlet faces down, so the lid shuts with the cord in, **and it is shut before the cord goes into the post.**
+- **Leak tape under the dosing machine:** the trough has a tape of its own; taking it out every day with the can ends without a stop (sheet E4).
+- Still to be copied to Kurt's computer.
 
 ## Solar on the roof only, shared numbers revision 33 (2026-12-29)
 
