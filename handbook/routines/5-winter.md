@@ -19,18 +19,18 @@
 
 **On every frost day**
 
-- [ ] **Before anybody bends to the shore plug: ice off the sill above, with a broom, from the side.** Out of reach: wait.* <!-- electrical, climate -->
-- [ ] **37 °F (3 °C) or colder, measured or forecast before morning: nobody stays here.** The steps can ice over. Once the warm trays outdoors have passed a cold test, the line is 23 °F (-5 °C), in strong wind 27 °F (-3 °C), by day too.* <!-- climate, electrical, SAF-22 -->
+- [ ] **Before anybody bends to the shore plug: ice off the sill above, broom, from the side.** Out of reach: wait.* <!-- electrical, climate -->
+- [ ] **37 °F (3 °C) or colder, measured or forecast before morning: nobody stays here.** Steps can ice over. Once the warm trays outdoors have passed a cold test, the line is 23 °F (-5 °C), in strong wind 27 °F (-3 °C), by day too.* <!-- climate, electrical, SAF-22 -->
 - [ ] A climate unit stops at night, even one of the two, or the post fails: everybody up at once, dress, into the vehicle, leave, card 4. **No working wake-up alarm: nobody sleeps here in frost.*** <!-- climate, M-36 -->
 - [ ] Air alarm: open a bed window. Shut it again when the alarm is quiet **and a fan runs.**† <!-- SAF-14, M-40 -->
-- [ ] **Night under 50 °F (10 °C) on a post: showers, once allowed, over by 16:00; hob off by 19:30; 17:00 to 22:00 no hair dryer or big tool.*** <!-- climate -->
-- [ ] **Forecast low under your line on [card 4](../cards/4-heating-lost.md): nobody sleeps here. Both battery halves at 90%: a half short at 20:00, leave then; 22:00, hot water done, read again, short: leave. Nobody in bed before. Bed door open, bed fan running, climate units on high all night, thermometer at bed.** A warm vehicle at hand. [Shore power](12-shore-power.md).* <!-- climate, electrical, M-36, SAF-43 -->
+- [ ] **Night under 50 °F (10 °C) on a post: showers, once allowed, over by 16:00; dishes done by 19:00; hob 30 minutes at most, off by 19:30; 17:00 to 22:00 no hair dryer or big tool.*** <!-- climate -->
+- [ ] **Forecast low under your line on [card 4](../cards/4-heating-lost.md): nobody sleeps here. Both battery halves at 90%: a half short at 20:00, leave then; 22:00, hot water done, read again, short: leave. Nobody in bed before. Bed door open, bed fan running, climate units on high all night, thermometer at bed.** Warm vehicle at hand. [Shore power](12-shore-power.md).* <!-- climate, electrical, M-36, SAF-43 -->
 - [ ] **No night in the raised bed until its door closes itself and has been tried.*** <!-- climate, SAF-10 -->
-- [ ] Whoever needs help to leave, and every pet, always has company.* <!-- SYS-006 -->
+- [ ] Whoever needs help to leave, every pet: always with company.* <!-- SYS-006 -->
 
 **After snow**
 
-- [ ] Dig free: air intakes, front door, ground below all windows. <!-- SAF-14, SAF-40 -->
+- [ ] Dig free: air intakes, front door, below all windows. <!-- SAF-14, SAF-40 -->
 - [ ] Snow on the roof: stay off it. When it gets deep, stay elsewhere.† <!-- SAF-26, SAF-29, M-51 -->
 
 **Nobody at home for a while**

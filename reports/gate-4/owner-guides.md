@@ -269,7 +269,7 @@ Read by their author only.
 
 ## Cold evenings on a post: the cure (2026-12-29)
 
-**Climate ran the count again and it holds; the cure is three steps** (`../gate-3/cold-evenings.md`, 07cbc7bc on `gate3/cold-evenings`, SIMULATED there, read here). The winter page now has the one that belongs to the people: showers, once hot water is allowed, over by 16:00, hob off by 19:30, no hair dryer or big tool on the sockets from 17:00 to 22:00. Card 4 points to it. **The test at 20:00 and 22:00 keeps its words and its strictness.**
+**Climate ran the count again and it holds; the cure is three steps** (`../gate-3/cold-evenings.md`, 07cbc7bc on `gate3/cold-evenings`, SIMULATED there, read here). The winter page now has the one that belongs to the people: showers, once hot water is allowed, over by 16:00, dishes done by 19:00, hob at most 30 minutes and off by 19:30 (60 minutes until then fail on every cold night, climate's second reader), no hair dryer or big tool on the sockets from 17:00 to 22:00. Card 4 points to it. **The test at 20:00 and 22:00 keeps its words and its strictness.**
 
 | Nights a year that pass at 20:00 and still at 22:00, good post | Denver | Minneapolis | Seattle | Phoenix | Atlanta |
 | --- | --- | --- | --- | --- | --- |
