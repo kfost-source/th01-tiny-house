@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SOFT, EITHER = "GPL-3.0-or-later", "CERN-OHL-S-2.0 OR GPL-3.0-or-later"
 # Programs that draw parts, plans one builds from, or carry the parts from one CAD program to the next. Their helpers are found by themselves.
-DRAWS = ("cad/route/models/", "cad/route/build.py", "cad/route/freecad_job.py", "cad/route/step_job.py", "cad/route/blender_job.py", "cad/route/onshape.py",
+DRAWS = ("cad/route/models/", "cad/route/build.py", "cad/route/freecad_job.py", "cad/route/step_job.py", "cad/route/blender_job.py", "cad/route/onshape.py", "cad/truck/build_truck.py", "cad/truck/light.py",
          "chassis/chassis_model.py", "chassis/draw.py", "climate/sleeves/sleeves.py", "electronics/power/one_line.py", "interior/check.py", "interior/render.py",
          "layout/model.py", "layout/check_layout.py", "sim/gooseneck/draw.py", "sim/roof/roof_plan.py", "sim/shell-joints/step.py", "water/check_system.py")
 CODE = (".py", ".cpp", ".h", ".c", ".ino")

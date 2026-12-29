@@ -16,6 +16,14 @@
 - **Lid of the low power box:** lies in a pocket of the wall now, flush with it; as first written it stood out by 28. The inlet faces down, so the lid shuts with the cord in, **and it is shut before the cord goes into the post.**
 - **Leak tape under the dosing machine:** the trough has a tape of its own; taking it out every day with the can ends without a stop (sheet E4).
 - Still to be copied to Kurt's computer.
+## Concept truck: a Rivian R1T on the house's gooseneck (2026-12-28)
+
+- **Kurt asked for it, for a future truck rated for this load** ([the page](gate-2/concept-truck.md), [DEC-100](../decisions/DEC-100.md)). **Today's R1T may not tow this house:** 4,990 kg against up to 5,670, 499 kg on the hitch against about 1,160. The F-350 stays the truck in every rule and guide.
+- **Drawn:** truck, cab inside, bed and our own mount in FreeCAD, STEP and Blender with the same match and clash checks as the house, plus a light file for the page. Own files, `cad/truck/` and `th01-truck-concept.*`; no house file, shared number or weight changes.
+- **The ball has to slide:** 50 mm ahead of the axle on the road (touches at 31 degrees of turn, plan with 25), 380 mm behind it in the yard (free to 80, past 90 with a flat antenna, level ground only). That is a step before a tight turn, which SYS-019 does not want: a real mount needs a motor, pins that lock by themselves and a speed lock.
+- **Unproven:** the truck's frame, floor and battery under the mount are guesses; curves are judged from photos; checked against house draft 12, not 13; no fatigue or weld sums.
+- **Next:** `python cad/truck/with_house.py th01-house-draft-v13` once draft 13 is released, for one file with both; the light file into the web demo; Kurt's word on the maker's name in public files.
+- Decision number: 094 to 098 are in use on other branches and `tests/test_trace.py` uses 099 as a number that must not exist, so this one is DEC-100.
 
 ## Solar on the roof only, shared numbers revision 33 (2026-12-29)
 
