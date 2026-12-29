@@ -13,6 +13,12 @@
 - **Next free numbers:** DEC-094 (085 and 087 are free again; 081 controls is given out), HZ-77, SAF-52, SYS-020, P-79, FM-P36, FM-C40, FM-W54, FM-K28, PT-77.
 - Still to be copied to Kurt's computer.
 
+## Climate: the battery mark on a frost night, and the outlet's drip (2026-12-29)
+
+- **Proposal, 80% still in force:** on a post in frost wake people at 70% in either half, once the garden unit helps with the heating ([the page](gate-3/post-night-alarm.md)). SIMULATED: 12 false calls a year in Minneapolis in place of 83. After a dead charger at least 2.0 h of heat are left with one further fault in a leaky house (80%: 2.5), 1.8 with two. A first proposal of 60% fell through with the separate reader.
+- **The exchanger's outlet drips at x 90 to 95,** clear of the new hatch and the red switch.
+- **Next:** yes or no from control program and wiring; then program, wired relay, SYS-006, card 4 and ICD-13 change together. Still to be copied to Kurt's computer.
+
 ## Shared numbers revision 32 (2026-12-29)
 
 - **In:** stand on wheels for the steps, crates' stops, glass door's stay (DEC-092), heat alarm at 28 °C (DEC-090), dosing machine's holder (DEC-089), shell's last plates (DEC-083), food on the renewed household list, climate's ducts, garden, owners' pages. **All of it is on paper, nobody sleeps aboard or tows yet.**

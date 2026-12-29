@@ -49,8 +49,8 @@ def house(site):
     return r, part
 
 
-def walk(site_parts, limit, help=False):
-    """Both halves together, hour by hour, with the steps of the control program. help: while half A is 10 points under half B, the garden's unit on B takes half of the heating, except in hours in which it dries."""
+def walk(site_parts, limit, help=False, levels=False):
+    """Both halves together, hour by hour, with the steps of the control program. help: while half A is 10 points under half B, the garden's unit on B takes half of the heating, except in hours in which it dries. levels: also give the level of each half, hour by hour."""
     r, p = site_parts; h = r.hour.values; N = len(h); lived = r.temp_air.values > 3; heat = p["heating", "A"]; dries = p["drying", "B"] > .005; zero = np.zeros(N); need, light, other = {}, {}, {}
     for b in "AB":
         k = {n: v for (n, c), v in p.items() if c == b}; need[b] = sum(k.values()); pick = lambda s, lamps: sum((v * LETS_GO[n][s] for n, v in k.items() if n in LETS_GO and (n in ("garden lamps", "frost heater, fast step")) == lamps), zero)
@@ -66,7 +66,8 @@ def walk(site_parts, limit, help=False):
             mine = moved if b == "B" else -moved; rest = other[b][o][i] + (mine if o == 4 else 0.) + ((hot[i] if b == "A" and o < 3 else drying[i] if b == "B" and o < 4 else 0.) if strict else 0.); n = need[b][i] + mine - dark - rest; lost[b]["lamps_fast_air"] += dark; lost[b]["all_heat" if o == 4 else "hot_water_sockets_cooker"] += rest
             x[b] = min(START, x[b] + ((limit - n) * CHARGE if n < limit else (limit - n) / CHARGE) / HALF); tr[b][i] = x[b]
     both = np.minimum(tr["A"], tr["B"]); at_night = (h >= 21) | (h < 7); frost = r.temp_air.values < 0; night = (np.arange(N) + 12) // 24; nights = lambda m: round(len(set(night[at_night & frost & (both <= m)])) / 3)
-    return {b: dict(lowest_percent=round(tr[b].min() * 100), lowest_over_3C=round(tr[b][lived].min() * 100)) | {f"{n}_kwh_a_year": round(v / 3) for n, v in lost[b].items()} | dict(evenings_under_80_a_year=round(int((tr[b][h == 21] < .8).sum()) / 3)) for b in "AB"} | dict(hours_helped_a_year=round(helped / 3), strict_saver_hours=round(strict_h / 3), frost_nights_wake=nights(.8), frost_nights_all_out=nights(.2))
+    found = {b: dict(lowest_percent=round(tr[b].min() * 100), lowest_over_3C=round(tr[b][lived].min() * 100)) | {f"{n}_kwh_a_year": round(v / 3) for n, v in lost[b].items()} | dict(evenings_under_80_a_year=round(int((tr[b][h == 21] < .8).sum()) / 3)) for b in "AB"} | dict(hours_helped_a_year=round(helped / 3), strict_saver_hours=round(strict_h / 3), frost_nights_wake=nights(.8), frost_nights_all_out=nights(.2))
+    return (found, tr) if levels else found
 
 
 def one(site):

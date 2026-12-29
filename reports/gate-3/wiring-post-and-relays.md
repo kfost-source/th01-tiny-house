@@ -73,7 +73,7 @@ The box hangs under the floor on the sun side, x 100 to 1,100, its front flush w
 - **Shut at once after plugging in,** with two catches. Open, it is an edge 0.6 m over the road beside a way out. "Hatch shut" joins the evening round. The cable leaves through a rubber lip at the bottom. Shut, the lid is flush with the wall for the road and leaves the way under the window's ladder free.
 - Behind the hatch: shore plug, earth-fault switch, the guard's display. The rest of the front is screwed on.
 - **The lid protects hands and plug. A head bent over the hatch is still under the ice, and 4 J there hurt and can cut.** So the broom comes first: ice off the sill, from the side, before anybody bends there. Ice out of reach: wait for warmer hours or wear a helmet.
-- **A condition: the sill drips at x 100 or less, away from the hatch.** Climate's page has x 190, chosen to keep the red switch dry; both are to be met.
+- **A condition: the sill drips at x 100 or less, away from the hatch.** Climate agrees: x 90 to 95, clear of the red switch as well ([rear-wall-leak.md](rear-wall-leak.md), section 5).
 - **Trial:** a steel ball of 0.2 kg from 2.2 m, ten times, at -20 °C, on the open lid; then rain on the open lid with the plug in.
 - **A warm cable of 2 to 4 W in the outlet's sill** is drawn only if climate's trial shows icicles.
 - **Weight:** 0.5 kg more (ASSUMED).
