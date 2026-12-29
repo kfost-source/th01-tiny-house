@@ -49,6 +49,8 @@ JOBS = {"rack's upper bolt 1.4 kN, plate from x 3,085": lambda h: G.run([((2900,
         "rear foot, hardest screw 2.6 and 0.25 on two": lambda h: feet("rear", (0, .25, .25, 2.6), h),
         "fine front foot, hardest 2.6 of 3.1": lambda h: front_fine((0, .25, .25, 2.6), h), "fine front foot, hardest 2.02 of 3.1": lambda h: front_fine((0, .54, .54, 2.02), h),
         "fine rear foot, hardest 2.02 of 3.1": lambda h: rear_fine((0, .54, .54, 2.02), h, 4.), "fine rear foot, hardest 2.6 of 3.1": lambda h: rear_fine((0, .25, .25, 2.6), h, 4.),
+        "foot of 3.4 front, hardest 2.9": lambda h: front_fine((0, .25, .25, 2.9), h), "foot of 3.4 rear, plate of 6, hardest 2.9": lambda h: rear_fine((0, .25, .25, 2.9), h, 6.),
+        "foot of 3.4 front with all of plate 2, hardest 2.9": lambda h: feet("front", (0, .25, .25, 2.9), h),
         "fine rear foot, plate of 6, hardest 2.6 of 3.1": lambda h: rear_fine((0, .25, .25, 2.6), h, 6.)}
 
 

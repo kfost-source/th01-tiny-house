@@ -1,6 +1,6 @@
 # The floor under garden and dosing machine on three plates
 
-2026-12-28, fifth version: dosing machine's feet 3.1 kN each in place of 2.51, plate 3 back from 4 to 6 mm ([shell, section 4c](shell-open-points.md)). 2026-12-27, fourth version: thinner plates and stronger foam by [shell](../gate-2/shell-rear-units.md). `python garden/floor_points.py` checks and draws. CALCULATED; places from plumbing, interfaces, interior and the garden.
+2026-12-28, fifth version: dosing machine's feet 3.4 kN each in place of 2.51, plate 3 back from 4 to 6 mm ([shell, section 4c](shell-open-points.md)). 2026-12-27, fourth version: thinner plates and stronger foam by [shell](../gate-2/shell-rear-units.md). `python garden/floor_points.py` checks and draws. CALCULATED; places from plumbing, interfaces, interior and the garden.
 
 **Result: three aluminium plates of 6 mm carry every pull inside our limits, 25.9 kg with bushes and a strip of stronger foam** (31 with 8 mm before). Shell simulated all pulls at once: 0.89 of what we allow. A pull test comes next.
 
@@ -19,7 +19,7 @@ Plate 2 does not run on to plate 3: nothing pulls between them, and that saves a
 **The rule.** We measure from bolt to bolt; each bolt stands 100 mm or more from the plate's edge. **Two pulls nearer than 250 mm: 6.3 kN together** (shell, SIMULATED for post and ring on 6 mm). **A pull with all its near neighbours: 7.3** (a group of 6.55 kN uses 0.89 with every pull at once). Separate plates of 160 x 160 keep 5.3.
 
 - **Hardest pair:** the glass front's front post and the long garden tanks' first ring, 86 mm apart, **5.5 kN** of 6.3.
-- **Hardest group:** the glass front's rear post with the dosing machine's front foot and tray foot, 6.82 kN of 7.3; before the feet of 3.1 kN it was the garden tray's front foot with its three tanks, 6.55.
+- **Hardest group:** the glass front's rear post with the dosing machine's front foot and tray foot, 7.12 kN of 7.3; before the feet of 3.4 kN it was the garden tray's front foot with its three tanks, 6.55.
 - **The drinking tank's two rows** now stand 250 mm apart, so they count singly.
 - **No bolt is nearer than 100 mm to an edge.**
 
