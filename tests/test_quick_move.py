@@ -8,7 +8,7 @@ import quick_move as M
 
 
 def test_arms_and_guard_bar_hold():
-    f, kg, _, life = M.front(); assert all(lim / s >= 1.5 for _, s, lim in f + M.front(M.Q["steps"]["front"]["rail_push"])[0] + M.rear()[0]) and kg < 12 and life > 5 * M.Q["steps"]["front"]["strut_on_the_road"]
+    f, kg, _, life = M.front(); assert all(lim / s >= 1.5 for _, s, lim in f + M.front(M.Q["steps"]["front"]["rail_push"])[0] + M.rear()[0]) and kg < 13.5 and life > 5 * M.Q["steps"]["front"]["strut_on_the_road"]
 
 
 def test_only_a_bare_rear_face_or_a_thin_cover_passes_the_crash_push():

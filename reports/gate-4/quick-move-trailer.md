@@ -11,7 +11,7 @@
 | One driver for all legs and jacks | **Yes on paper,** with a slip adapter at each socket; a maker still has to allow it. The crank stays aboard |
 | Hubs read from indoors | **Yes, by wire.** What counts is the record of the drive: after one hour only 17 to 41% of the extra heat is left |
 | Neck prop | **The neck's strength is fine without it:** 12 times or more to yielding with four people over the pin. **Whether the front legs may be trusted alone is still open,** and that is what the prop is for. SAF-16 stays |
-| New steps, form E: they turn over into the house | **Front: yes,** on two fixed aluminium arms that also carry the shell's struts, 11.1 kg in place of 23.1. **Rear: yes,** the step only leans on the guard bar while parked, so the crash guard stays bare on the road |
+| New steps, form E: they turn over into the house | **Front: yes,** on two fixed aluminium arms that also carry the shell's struts, 13.1 kg in place of 23.1. **Rear: yes,** the step only leans on the guard bar while parked, so the crash guard stays bare on the road |
 
 ## Chains, cable, plug
 
@@ -94,22 +94,24 @@ The rule (SAF-32): coupler open, truck braking at 0.8 g, the hitch end stays in 
 
 ## New steps on the frame
 
-Form E of interior's [two steps](../gate-2/quick-steps.md) (branch `gate2/plan-5-places` 60191639): one stiff flight a door turns on two pivots over the sill and lies on the floor inside for the road. Loads from there and from the shell ([4i](../gate-3/shell-open-points.md), branch `gate3/shell-open-points`): two people of 2 kN on the lowest edge. 1.5 to yield asked.
+Form E of interior's [two steps](../gate-2/quick-steps.md) (branch `gate2/plan-5-places` 5fde5a52): one stiff flight a door turns on two pivots over the sill and lies on the floor inside for the road. Loads from there and from the shell ([4i](../gate-3/shell-open-points.md), branch `gate3/shell-open-points`): two people of 2 kN on the lowest edge. 1.5 to yield asked.
 
-**Front: two fixed arms, x 3,680 and 4,290 (house 1,243 and 1,853).** Aluminium tube 76 wide, 102 high, 4.8 thick, middle at z 545 (house -300), closed end at house y 2,262, on a plate 160 x 270 x 18 with two small gussets and four M12 through the rail's web. Each takes 6.7 kN of push at its end and 5.2 kN down from the strut at house y 2,090.
+**Front: two fixed arms, x 3,680 and 4,290 (house 1,243 and 1,853).** Aluminium tube 76 wide, 102 high, 6.35 thick, middle at z 545 (house -300), closed end at house y 2,262, on a plate 160 x 270 x 20 with two small gussets and four M12 through the rail's web. The pads stand at house x 1,274 and 1,822, 31 beside the arms' middles, on an end plate 110 wide, 60 high, 10 thick that reaches toward the door's middle. Each arm takes 6.5 kN of push there and 5.2 kN down from the strut at house y 2,090.
 
 | Times to yield | Two people | With a push on the handrail as well |
 | --- | --- | --- |
-| Arm at its weld, friction of 0.3 at the pad in the worst direction | 1.8 | 1.6 |
-| Plate on the rail's web | 1.8 | 1.6 |
-| Rail's web beside the bolts; rail's flanges | 3.5; 3.0 | |
+| Arm at its weld, friction of 0.3 at the pad in the worst direction | 2.1 | 1.8 |
+| Plate on the rail's web | 2.0 | 1.7 |
+| Rail's web beside the bolts; rail's flanges | 3.5; 3.1 | |
 
-- **Weak spot: the weld between tube and plate.** With the handrail case or a push 20 beside the pad's middle there is about 1.5 and no more, so the pad has to keep the push in the middle. On the road the strut passes shake into the weld: three lives of it, with the hangers' extra 1.35, allow 2.4 kN on a strut at 1 g. The shell finds 0.15 to 0.25 with the strut shimmed tight (SIMULATED, branch `gate3/shell-open-points` c455389e). The weld's class is from memory.
+- **Weak spot: the weld between tube and plate.** The wall grew from 4.8 to 6.35 when the pads moved: the thinner arm had 1.45 with the handrail push. On the road the strut passes shake into the weld: three lives of it, with the hangers' extra 1.35, allow 3.0 kN on a strut at 1 g. The shell finds 0.15 to 0.25 with the strut shimmed tight (SIMULATED, branch `gate3/shell-open-points` c455389e). The weld's class is from memory.
 - **The shell's floor beams pull 3.1 kN up at the floor brackets behind the arms** and take the place of one bolt in each. A rough sum of the reader gives about 70 N/mm² in the bracket: it holds.
 - **The floor brackets' bolts behind the arms move** by up to 40, so that none sits under a tube: places in `chassis/frame-v1.yaml`, `steps_form_e`.
 - The storm strap on the door side stands at x 3,305, 240 clear of the front arm's plate.
 
-**Rear: the plates lean on the guard bar's rear face** at house y 898 and 1,381, 7.0 kN each toward the house, only while parked. Bar 8.6 times to yield, at most 7.7 kN on a crush tube that is asked to fold at 215. The shell's struts stand on the last cross-member: 7.7 times, 3.7 with a storm strap at its limit on the same joint. Plastic pads 60 wide and 40 high, so that they end on the bar's flat face; nothing fastened.
+**Rear: the plates lean on the guard bar's rear face** at house y 929 and 1,350, 7.4 kN each toward the house, only while parked. Bar 7.7 times to yield, at most 8.1 kN on a crush tube that is asked to fold at 215. The shell's struts stand on the last cross-member: 7.7 times, 3.7 with a storm strap at its limit on the same joint. Plastic pads 60 wide and 40 high, so that they end on the bar's flat face; nothing fastened.
+
+**Ground under the parked steps:** their lowest parts stand 138 above the ground in front, 142 at the rear (interior). Ground that rises 3% away from the house takes 21 to 25 off. A kerb or bump over 100 within a metre of a door means another place. On the road the flights lie inside.
 
 **The guard bar in the crash rule's slow push.** Strength over need, 1.0 asked. This is why nothing hangs there on the road:
 
@@ -128,28 +130,46 @@ Form E of interior's [two steps](../gate-2/quick-steps.md) (branch `gate2/plan-5
 
 **Forms dropped on the way:** hooks for a step on the guard bar, and side plates for treads under the floor. Their sums stand in this branch's history.
 
+## Fire boards on the rails, room at the wheels
+
+Answer to the battery's [page on rail heat](../gate-3/rail-heat-at-the-hangers.md) (branch `gate2/battery-notch`), worked out by hand from drawn places. Tire size, arm and hoses are ASSUMED until an axle maker's drawing is there. House axes, sun side.
+
+- **Outer board, 25 inside the rail's channel, house x 2,158 to 4,158: fits.** It ends level with the flanges. The tire's inner face at y 180 leaves 70 to the flange and about 44 to the lip. About 28 stay behind the board for the hanger bolts' nuts. Hoses and wires run inside the rails, out of the channel.
+- **Water:** no hole is allowed in the lower flange between frame x 2,300 and 6,300. So the joint at the lower flange stays open for 30 every 500, and 5 under both end caps, with a swelling strip on the upper side of each gap. The fire study has to accept that.
+- **Inner board under the lower flange:** the axle tubes pass 12.5 under the rail, so the board stops 70 to both sides of each tube's middle (house x 2,619 and 3,519), with 20 forward and 15 back for the axles' place. Within 180 of a tube it comes off by hand, because the welds are looked at there.
+- **On the web's inner face** it stops at hanger plates and knee feet. Nothing goes under a foot.
+- **Fixing without holes in rail flanges or web;** a shake test belongs to it.
+- **Steel liner with 13 of wool in the door-side wheel box: fits on top,** about 100 above the tire at full travel. Beside the tire only about 16 stay free, thin for a leaning tire. Tire chains are out with it.
+
 ## Weight
 
 | kg, all ASSUMED but the arms | House |
 | --- | --- |
-| Two arms with pads in, sleeves and stronger plates out | 11.1 in, 23.1 out |
+| Two arms with pads in, sleeves and stronger plates out | 13.1 in, 23.1 out |
 | Three rods with clips | 1.8 |
 | Two soft links, stronger chains | 3.0, 1.0 |
 | Camera with lamp | 0.6 |
 | Four sockets with slip adapters and shafts | 2.0 |
 | Second set of hub sensors | 0.4 |
-| **Together** | **3.2 less** |
+| **Together** | **1.2 less** |
 
-A new coupler and the eyes on the frame come on top and still have to be weighed. Interior's own sum already holds the arms' 11.1. Driver and crank ride in the truck.
+A new coupler and the eyes on the frame come on top and still have to be weighed. Interior's own sum already holds 11.1 of the arms' 13.1. Driver and crank ride in the truck.
 
 ## What the reader found
 
-Eleven points, by a separate reader. The heaviest: chains on the coupler leave with it; the reach was reckoned with a person half under the house; the rear legs stood 500 too far back in the model. All three are mended above. **A second look** confirmed the sums and found that the breakaway cable would have pulled while the coupler was lifted and that one chain alone reaches the cab. Both are mended or stated above. **A third look** at the final form of the steps corrected the weld's long life, the breakaway cable's place and the leg runs, where the low side had never failed. Nothing it found stands against handing this over as a provisional paper design. The mends made after it are read by their author only.
+Eleven points, by a separate reader. The heaviest: chains on the coupler leave with it; the reach was reckoned with a person half under the house; the rear legs stood 500 too far back in the model. All three are mended above. **A second look** confirmed the sums and found that the breakaway cable would have pulled while the coupler was lifted and that one chain alone reaches the cab. Both are mended or stated above. **A third look** at the final form of the steps corrected the weld's long life, the breakaway cable's place and the leg runs, where the low side had never failed. Nothing it found stands against handing this over as a provisional paper design. The mends made after it are read by their author only, and so are the stronger arms and the section on fire boards.
 
 ## What comes next
 
-1. CAD of arms, moved bracket bolts and guard with `chassis/frame-v1.yaml`, `steps_form_e`.
-2. Mock-up of a bed side, ball and eyes: rods, hooks and camera, by two people, in the dark and with gloves.
-3. Soft link and eyes: find or design, then the pull test of SAF-32.
-4. A structural engineer on prop, front legs and snow; wind on the parked house with a front leg lost.
-5. Crash run of a crush tube.
+The project was put into an archive on 2026-12-29. Open work on the trailer, most important first:
+
+1. **Front legs under full snow:** 1.4 of the 2 asked on a 3% slope, about 1.0 with one leg gone. Stronger foot, bracket and frame above for the 89 kN leg, or a rule to clear the roof; a structural engineer decides, also on the neck prop and on wind with a leg lost.
+2. **Axle maker's drawing:** arm, hoses, tire, rubber's push, a word on plates, knees and welds of the [hangers](../gate-2/axle-hangers.md). Then a shaker test of the hangers. Frame drawing R2 keeps its STOP until then.
+3. **Crash run of a crush tube** of the rear guard, then its press test: 215 kN first peak is asked, a plain tube reaches about 380.
+4. **Chains, soft links and eyes for 110 kN:** find or design, then the pull test of SAF-32. With them the breakaway cable's bracket.
+5. **Contact on both front leg pins,** so that a pin left out shows before anybody goes in.
+6. **CAD** of arms, moved bracket bolts, bare guard bar and fire boards, from `chassis/frame-v1.yaml`, `steps_form_e`. Shared weights then take 13.1 kg for the arms.
+7. **Mock-up of a bed side, ball and eyes:** rods, hooks and camera, two people, in the dark and with gloves.
+8. **Rest of the frame under sideways shake,** and a logger on a real trailer for the assumed 0.20 g and 0.04 g.
+
+Start with: `python sim/gooseneck/quick_move.py prop` (seconds to minutes) and `python sim/gooseneck/legs.py rear` (about 40 minutes), and `tests/test_quick_move.py`.

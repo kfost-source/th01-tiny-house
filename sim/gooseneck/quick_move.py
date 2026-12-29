@@ -25,17 +25,17 @@ def endless(q, kN_per_MPa):
 def front(more=0.):
     """Fixed arm for the flight's pad and shell's strut: push inward, friction at the pad in the worst direction, weight of people on the strut."""
     q = Q["steps"]["front"]; a, p, w, fl = q["arm"], q["plate"], q["web"], q["flange"]; b, h, t = a["wide"], a["high"], a["t"]; free = q["end_y"] - q["web_y"] - p["t"]; N = (q["push"] + more) * 1e3; V = q["strut"] * 1e3; A = b * h - (b - 2 * t) * (h - 2 * t)
-    fr = q["friction"] * N * free; at = V * (q["strut_y"] - q["web_y"] - p["t"]); arm = N / A + max((at + fr) / Z(b, h, t), at / Z(b, h, t) + fr / Z(h, b, t)); e = (w["clear"] - h - a["gussets"]) / 2; share = p["t"] ** 3 / (p["t"] ** 3 + w["t"] ** 3); M = V * (q["strut_y"] - q["web_y"]); bolt = M / p["rows"] / 2
-    plate = (N / 2 * e + fr / w["clear"] * e) * share / (p["wide"] * p["t"] ** 2 / 6) + bolt * p["bolt_from_rib"] / (p["works"] * p["t"] ** 2 / 6); T = N * 275 + M; c, d = fl["from"]; flange = T / fl["apart"] * c * d / (c + d) / (fl["t"] * fl["b"] ** 2 / 6); web = .8 * 2 * bolt * 29.5 / (240 * w["t"] ** 2 / 6)
+    fr = q["friction"] * N * free; at = V * (q["strut_y"] - q["web_y"] - p["t"]); off = N * q["pad_off"]; arm = N / A + max((at + fr) / Z(b, h, t) + off / Z(h, b, t), at / Z(b, h, t) + (fr + off) / Z(h, b, t)); e = (w["clear"] - h - a["gussets"]) / 2; share = p["t"] ** 3 / (p["t"] ** 3 + w["t"] ** 3); M = V * (q["strut_y"] - q["web_y"]); bolt = M / p["rows"] / 2
+    plate = (N / 2 * e + fr / w["clear"] * e) * share / (p["wide"] * p["t"] ** 2 / 6) + (bolt + off / p["bolts_apart"] / 2) * p["bolt_from_rib"] / (p["works"] * p["t"] ** 2 / 6); T = N * 275 + M; c, d = fl["from"]; flange = T / fl["apart"] * c * d / (c + d) / (fl["t"] * fl["b"] ** 2 / 6); web = .8 * 2 * bolt * 29.5 / (240 * w["t"] ** 2 / 6)
     r = [("front: arm at its weld", arm, a["beside_weld"]), ("front: plate on the rail's web", plate, a["beside_weld"]), ("front: rail's web beside the bolts, no doubler", web, w["yield"]), ("front: rail's flanges, bent sideways by the twist", flange, w["yield"])]
     kg = 2 * (A * free * 2.7e-6 + p["wide"] * p["high"] * p["t"] * 2.7e-6 + 2 * 8 * a["gussets"] / 2 * 60 * 2.7e-6 + q["small_kg"]); life = endless(q["life"], Z(b, h, t) / (q["strut_y"] - q["web_y"] - p["t"]) / 1e3)
     return r, kg + q["seats_kg"], T / 1e6, life
 
 
 def rear():
-    q = Q["steps"]["rear"]; b, c, m, st = GC.G["bar"], GC.G["crush"], q["member"], q["strap"]; l = GC.G["arms_at"]; y1, y2 = q["y"]
-    def beam(P, l): R = sum(P * (l + y) for y in q["y"]) / 2 / l; return R, max(R * (l - y2), (2 * P - R) * (l + y1))
-    R, M = beam(q["push"], l); S, K = beam(q["strut"], m["half"]); T = 2 * q["push"] * q["below_middle"]; Am = (b["along"] - b["wall"]) * (b["high"] - b["wall"]); zz = Z(m["b"], m["d"], m["t"]); up = radians(st["up_from_ground"]); A = m["b"] * m["d"] - (m["b"] - 2 * m["t"]) * (m["d"] - 2 * m["t"])
+    q = Q["steps"]["rear"]; b, c, m, st = GC.G["bar"], GC.G["crush"], q["member"], q["strap"]; l = GC.G["arms_at"]; 
+    def beam(P, l, ys): y1, y2 = ys; R = sum(P * (l + y) for y in ys) / 2 / l; return R, max(R * (l - y2), (2 * P - R) * (l + y1))
+    R, M = beam(q["push"], l, q["y"]); S, K = beam(q["strut"], m["half"], q["struts_y"]); T = 2 * q["push"] * q["below_middle"]; Am = (b["along"] - b["wall"]) * (b["high"] - b["wall"]); zz = Z(m["b"], m["d"], m["t"]); up = radians(st["up_from_ground"]); A = m["b"] * m["d"] - (m["b"] - 2 * m["t"]) * (m["d"] - 2 * m["t"])
     r = [("rear: guard bar, bent toward the house and twisted", sqrt((M * 1e3 / GC.bar()[0]) ** 2 + 3 * (T * 1e3 / 2 / Am / b["wall"]) ** 2), b["yield"]), ("rear: last cross-member under the struts", K * 1e3 / zz, m["yield"]), ("rear: the same with a storm strap at its limit", K * 1e3 / zz + st["pull"] * 1e3 * (cos(up) / A + sin(up) * st["aside"] / zz), m["yield"])]
     return r, R, M / 1e3
 

@@ -1,18 +1,18 @@
 HAND SUMS by quick_move.py, CALCULATED from ASSUMED sections. Design stage: tests with real parts come next.
 
 NEW STEPS, form E, two people of 2 kN on the lowest edge, worse side
-  front: arm at its weld: 58 of 105 N/mm2, 1.81 times, 1.5 asked
-  front: plate on the rail's web: 58 of 105 N/mm2, 1.82 times, 1.5 asked
+  front: arm at its weld: 49 of 105 N/mm2, 2.14 times, 1.5 asked
+  front: plate on the rail's web: 53 of 105 N/mm2, 1.98 times, 1.5 asked
   front: rail's web beside the bolts, no doubler: 69 of 240 N/mm2, 3.47 times, 1.5 asked
-  front: rail's flanges, bent sideways by the twist: 79 of 240 N/mm2, 3.03 times, 1.5 asked
-  front: arm at its weld, with a push on the handrail as well: 66 of 105 N/mm2, 1.58 times, 1.5 asked
-  front: plate on the rail's web, with a push on the handrail as well: 66 of 105 N/mm2, 1.58 times, 1.5 asked
-  rear: guard bar, bent toward the house and twisted: 81 of 700 N/mm2, 8.59 times, 1.5 asked
+  front: rail's flanges, bent sideways by the twist: 78 of 240 N/mm2, 3.08 times, 1.5 asked
+  front: arm at its weld, with a push on the handrail as well: 57 of 105 N/mm2, 1.84 times, 1.5 asked
+  front: plate on the rail's web, with a push on the handrail as well: 63 of 105 N/mm2, 1.68 times, 1.5 asked
+  rear: guard bar, bent toward the house and twisted: 91 of 700 N/mm2, 7.69 times, 1.5 asked
   rear: last cross-member under the struts: 31 of 240 N/mm2, 7.68 times, 1.5 asked
   rear: the same with a storm strap at its limit: 65 of 240 N/mm2, 3.69 times, 1.5 asked
-  front: each arm turns the rail by 3.34 kNm, 3.21 with the steps of version 2; three lives of road shake allow 2.4 kN on the strut at 1 g, the shell finds 0.25
-  rear: 3.4 kNm in the guard bar, at most 7.7 kN on a crush tube that is asked to fold at 215
-  kg: two arms with interior's pads 11.1, in place of 17.4 for the sleeves and 5.7 for stronger plates
+  front: each arm turns the rail by 3.29 kNm, 3.21 with the steps of version 2; three lives of road shake allow 3.0 kN on the strut at 1 g, the shell finds 0.25
+  rear: 3.8 kNm in the guard bar, at most 8.1 kN on a crush tube that is asked to fold at 215
+  kg: two arms with interior's pads 13.1, in place of 17.4 for the sleeves and 5.7 for stronger plates
 
 GUARD BAR IN THE RULE'S SLOW PUSH, all of the section yielding against the moment, 1.0 asked: at the rule's 350 kN, and at the first peak ASKED of both crush tubes, 430 kN. That peak still has to be shown on a press: a plain tube reaches 380 and bends the bar
   nothing on the rear face, as with form E on the road: 1.36; 1.11

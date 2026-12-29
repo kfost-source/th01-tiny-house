@@ -1,10 +1,11 @@
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # Trailer's part of the design that leaves in about 1 1/2 hours (DEC-094). mm, kN, kg. Frame axes as chassis/frame-v1.yaml: x behind the pin, y from the middle line, z over the road; house x = x - 2437, y = y + 1073, z = z - 845.
 # Chosen: DEC-095. DESIGN STAGE. Sizes ASSUMED unless a line says otherwise; sums in quick_move.py.
-steps:                               # form E, turns over into the house: loads from interior, reports/gate-2/quick-steps.md, branch gate2/plan-5-places 60191639, and shell, reports/gate-3/shell-open-points.md 4i, branch gate3/shell-open-points e0fbc9bb
+steps:                               # form E, turns over into the house: loads from interior, reports/gate-2/quick-steps.md, branch gate2/plan-5-places 5fde5a52, and shell, reports/gate-3/shell-open-points.md 4i, branch gate3/shell-open-points e0fbc9bb
   asked: 1.5                         # to yield
   front:
-    push: 6.7                        # inward along each arm, z 545, both people at one edge, plain
+    push: 6.5                        # inward along each arm, z 545, both people at one edge, plain
+    pad_off: 31                      # pads at house x 1,274 and 1,822, beside the arms' middles
     strut: 5.2                       # down on each arm, shell's 7.8 with 1.5 taken out
     strut_y: 1017                    # house y 2,090
     rail_push: 2.1                   # more push, when somebody presses 890 N on the handrail
@@ -12,17 +13,18 @@ steps:                               # form E, turns over into the house: loads 
     arms_x: [3680, 4290]             # house 1,243 and 1,853
     end_y: 1189                      # house 2,262
     web_y: 728.4
-    arm: {wide: 76, high: 102, t: 4.76, material: 6061-T6, beside_weld: 105, gussets: 100}
-    plate: {wide: 160, high: 270, t: 18, bolt_from_rib: 40, works: 80, rows: 234}      # four M12 class 8.8, x 55 to both sides, z 430 and 664
+    arm: {wide: 76, high: 102, t: 6.35, material: 6061-T6, beside_weld: 105, gussets: 100}
+    plate: {wide: 160, high: 270, t: 20, bolts_apart: 110, bolt_from_rib: 40, works: 80, rows: 234}      # four M12 class 8.8, x 55 to both sides, z 430 and 664
     web: {t: 7.4, yield: 240, clear: 281}
     flange: {t: 11.9, b: 102, apart: 293, from: [252, 333]}
     life: {kind: 23, slopes: [3.4, 5.4], shake: 0.2, hz: 2.5, km: 80000, kmh: 88, lives: 3, more: 1.35}    # fillet weld of tube to plate, Eurocode 9, from memory; shake up and down as in axle_hanger.yaml, g, a middle value (rms), peaks go three to four times higher
     strut_on_the_road: 0.25          # kN at 1 g, shell, tight shim, branch gate3/shell-open-points c455389e
-    small_kg: 0.8                    # bolts, tape between metals, pad's plate, each
+    small_kg: 1.0                    # bolts, tape between metals, pad's plate, each
     seats_kg: 1.2                    # interior's pads and catches
   rear:
-    push: 7.0                        # each side toward the house on the bar's rear face, z 555, only while parked
-    y: [-175, 308]                   # house 898 and 1,381
+    push: 7.4                        # each side toward the house on the bar's rear face, z 555, only while parked
+    y: [-144, 277]                   # house 929 and 1,350
+    struts_y: [-175, 308]            # house 898 and 1,381
     below_middle: 30
     strut: 5.0                       # each side down on the last cross-member, shell's 7.5 with 1.5 taken out, house x 4,640
     member: {b: 102, d: 127, t: 4.76, yield: 240, half: 709}
