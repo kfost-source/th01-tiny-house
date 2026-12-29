@@ -34,6 +34,10 @@ for who, kgs in {"two asleep": (5200, 5083), "lived in, lightest": (4615, 4578),
             for w, high, x in (("", HIGH, MIDDLE),) + ((("; weight 20 mm higher, 21% on the front", HIGH + .02, NEW_MIDDLE),) if n == "now" else ()):
                 J.append((f"legs and wheels, {who}, {g}, 1 degree, -5 C, {n} {kg} kg{w}", "legs", kg, mu, 1, 1.317, high, x))
                 if who != "two asleep": J.append((f"six straps, one gone, {who}, {g}, 1 degree, {'-20' if who == 'empty' else '-5'} C, {n} {kg} kg{w}", "six", kg, mu, 1, 1.395 if who == "empty" else 1.317, high, x))
+for who, kg in {"two asleep": 5083, "lived in, lightest": 4578, "empty": 4383, "empty, before": 4420}.items():
+    for g, mu in {"wet 0.2": (.2, .2), "dry 0.4": (.4, .4)}.items(): J.append((f"cold: legs and wheels, {who}, {g}, 1 degree, -20 C, {kg} kg", "legs", kg, mu, 1, 1.395, HIGH, MIDDLE))
+J.append(("cold: six straps, one gone, lived in, lightest, wet 0.2, 1 degree, -20 C, 4578 kg", "six", 4578, (.2, .2), 1, 1.395, HIGH, MIDDLE))
 if __name__ == "__main__":
+    import sys
     with ProcessPoolExecutor(4) as p:
-        for r in p.map(one, sorted(J)): print(r, flush=True)
+        for r in p.map(one, [q for q in sorted(J) if not sys.argv[1:] or q[0].startswith(sys.argv[1])]): print(r, flush=True)
