@@ -79,6 +79,10 @@ CALCULATED for a closed tank at 25 °C, water and air in balance, which is the c
 
 **Shore power, found by wiring, 2026-12-29:** whoever stands on the soil and touches a plugged-in house can get up to 120 V through a broken site earth, and water in a hose counts as a wire (10 kΩ a metre, CALCULATED). **So both outside hoses go on before the plug goes into the post and come off after it is out. Nothing of the daily work happens outdoors:** button, port and cans are all inside. Touching an outside hose with the plug in stays forbidden; an electrician judges whether that can ever change.
 
+- **One opening with the two-way piece: garden first, dirty tanks last,** since a tank emptied at full bore can push up into the garden's arm. **Two openings of their own at the place: both may run at once.** The piece adds about 0.4 kg and $40 (ASSUMED).
+- **Ice closes the drop or the opening:** water backs up through the hose (3 L), then the funnel's float stops the pumps by wire. That water stays in the hose and freezes, so the hose is out of use until it is thawed with the plug out; meanwhile the cans indoors count.
+- **The open drop is a break for water and gas, for electricity only once tried:** a steady stream over 50 mm conducts, about 6 mA at 120 V over 2 m of hose (wiring, CALCULATED, conductivity ASSUMED; 5 is the limit). Trial: does a rose at the hose's end break it into drops at 6 L/min without clogging.
+
 ## 5. The dosing machine's water, and the regular change
 
 **Judged: with soda and pH 7 or more the gas grows no further; pouring by hand stays the weak point.** 9 L into the half full rear tank, its air in ppm:
