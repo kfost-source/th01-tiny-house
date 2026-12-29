@@ -26,7 +26,7 @@
 
 **Next device: from the top. No tap until the last one has passed; then each cold tap for a minute.** Nineteen devices, about 12 minutes each.* **Three of the four carbon monoxide devices are still missing in the test switch.***
 
-## Heat alarm: a test of its own
+## Heat alarm
 
 **Once a month in the hot season and after every move, in a cool room.*** A warm hand on each of its four small boxes, one at a time: first the warning tone, at 86 °F (30 °C) "leave now". <!-- SAF-21, SAF-44, electrical -->
 
