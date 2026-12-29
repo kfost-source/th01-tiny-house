@@ -14,5 +14,6 @@ rear: {wide: 426, joint: [-140, -10], start: 180, tops: [-196, -412, -629], y: [
 plate: {t: 22, strip: 60, down: 95, pin: 20, corner_radius: {front: 30, rear: 40}, of: laminate}      # solid glass-fibre sheet G10/FR4, cut in one piece; asked by wiring (gate3/quick-to-move-wiring.md, section 2)
 laminate: {break_mpa: 240, shear_mpa: 90, kg_m3: 1850, E: 18000}      # ASSUMED, crosswise values; the maker's sheet comes first
 rest_z: 8                      # what the lying flight keeps from the floor, on its mat
-spring: {anchor: [[-420, -290], [160, 1000]], crank: [40, 110], hand_n: 60, seat_nm: 20, lie_nm: 10}
+spring: {eye: [-280, 470], crank: 90, dead: 130, rise: .2, hand_n: 72, seat_nm: 15, lie_nm: 10}      # PULLING gas spring in the beam's strip; its post, a flat bar, stands at the strip's outer edge beside it; dead: length that is not stroke; rise: more pull at full stretch. All ASSUMED
+strong_tube: [44, 6.35]        # under the lower two treads, where the handrail has its feet
 lever: 500                     # hand lever that plugs into the pivot at the sill, for turning from outside

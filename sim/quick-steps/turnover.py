@@ -16,6 +16,7 @@ def treads(d):
 
 
 def gap(d): q = T[d]["x" if d == "front" else "y"]; return q[1] - q[0]
+def between_plates(d): return gap(d) - 40 - T["plate"]["t"]      # middle to middle
 def line(d): t = T[d]["tops"]; s = math.atan2((t[0] - t[2]) / 2, T["go"]); return s, (math.cos(s), -math.sin(s)), (math.sin(s), math.cos(s))
 
 
@@ -87,17 +88,17 @@ def bolts_inside(d):
 
 def forces(d, N=4000):
     """Two people on the lowest edge. The plate's strip over the sill is summed at its own middle, z -25, at both ends; its leg at the arm."""
-    q = T[d]; edge = T["first"] + 2 * T["go"] + T["deep"] - 50; s = .5 + P["load"]["off_middle"] / gap(d); lever = PV[1] - q["arm_z"]; push = N * (edge - PV[0]) / lever; one, down = push * s, N * s; pl = T["plate"]; Y = T[pl["of"]]["break_mpa"]
+    q = T[d]; edge = T["first"] + 2 * T["go"] + T["deep"] - 50; s = .5 + P["load"]["off_middle"] / between_plates(d); lever = PV[1] - q["arm_z"]; push = N * (edge - PV[0]) / lever; one, down = push * s, N * s; pl = T["plate"]; Y = T[pl["of"]]["break_mpa"]
     m = lambda y, z: abs(down * (y - PV[0]) - one * (PV[1] - z)); strip = max(m(y, -25) for y in (-120, 10)) / (pl["t"] * pl["strip"]**2 / 6) + one / pl["t"] / pl["strip"]; leg = m(67 if d == "front" else 240, q["arm_z"] + 25) / (pl["t"] * pl["down"]**2 / 6) + down / pl["t"] / pl["down"]
     over = m(150, -100) / (pl["t"] * 100**2 / 6) + one / pl["t"] / 100 if d == "rear" else 0
     sec = B.box(P["beam"]["b"], P["beam"]["h"], P["beam"]["t"]); sl = line(d)[0]; first_bolt = T["first"] + T["go"] + T["deep"] / 2 + T[d]["joint"][1] * math.cos(sl); arm = edge - first_bolt; w = B.box(*P["cross"]["light"][:1] * 2, P["cross"]["light"][1])["w"]; ew = ({"plate_over_bar": Y / over} if over else {}) | dict(edge=edge, pin_bearing=T["laminate"]["break_mpa"] * pl["pin"] * pl["t"] / math.hypot(one, down), pin_tears_out=T["laminate"]["shear_mpa"] * 2 * (pl["strip"] / 2 - pl["pin"] / 2) * pl["t"] / math.hypot(one, down), sink=sink(d, one, down, edge), pedestal_knm=one * (PV[1]) / 1e6, seat_all=push / 1e3, one_side=one / 1e3, pivot_down=down / 1e3, plate_over_sill=Y / strip, plate_down=Y / leg, beam=P["glass"]["break_mpa"] / (down * arm / sec["w"]), tread_tube=P["glass"]["break_mpa"] / (P["load"]["person"] * gap(d) / 4 / w))
-    j = B.joint(B.F, down, arm); return ew | dict(bolt_kn=j["bolt_kn"], bearing=j["bearing"], lowest=P["floor_over_ground"] + min(z for _, z in points(d)))
+    j = B.joint(B.F, down, arm); return ew | dict(bolt_kn=j["bolt_kn"], bearing=j["bearing"], lowest=P["floor_over_ground"] + min(min(z for _, z in points(d)), T[d]["tops"][2] - T["tread_t"] - T["strong_tube"][0]))
 
 
 def weights(d):
     g, st, al = (P[k]["kg_m3"] * 1e-9 for k in ("glass", "steel", "alu")); a = B.box(40, 80, 6)["a"]; b = beam(d); L = max(math.dist(b[0], b[1]), math.dist(b[2], b[3])); tb = lambda k: B.box(P["cross"][k][0], P["cross"][k][0], P["cross"][k][1])["a"]; pl = T["plate"]
-    w = {"three treads": 3 * T["deep"] * T[d]["wide"] * 1e-6 * P["grating_kg_m2"], "their cross tubes": (2 * tb("light") + 4 * tb("strong")) * (T[d]["wide"] + 40) * g, "two beams with doublers and bolts": 2 * L * a * g + 2 * 4 * 300 * 74 * 6 * g + .9, "two laminate plates from pivot to seat": plate_kg(d), "cross bar at the seats": gap(d) * B.box(60, 60, 6)["a"] * g,
-         "pivots, cranks, pedestals on the floor, bolts": 2 * (6 * 80 * 200 * al + 1.8), "handrail that lifts off": 5.0, "gas springs, dampers, covers, lever": 5.0, "catches in use and lying, contacts": 1.8, "covers, skirts, sleeves": 1.1, "pads, sill lips, mat, red bar": 2.8}
+    w = {"three treads": 3 * T["deep"] * T[d]["wide"] * 1e-6 * P["grating_kg_m2"], "their cross tubes": (2 * tb("light") + 4 * B.box(T["strong_tube"][0], T["strong_tube"][0], T["strong_tube"][1])["a"]) * (T[d]["wide"] + 40) * g, "two beams with doublers and bolts": 2 * L * a * g + 2 * 4 * 300 * 74 * 6 * g + .9, "two laminate plates from pivot to seat": plate_kg(d), "cross bar at the seats": gap(d) * B.box(60, 60, 6)["a"] * g,
+         "pivots, cranks, pedestals on the floor, bolts": 2 * (6 * 80 * 200 * al + 1.8), "handrail that lifts off": 5.0, "gas springs with dampers, posts, longer bases, covers, lever": 6.3, "four brackets for the lower tubes": 4 * 150 * 90 * 12 * 1850e-9, "catches in use and lying, contacts": 1.8, "covers, skirts, sleeves": 1.1, "pads, sill lips, mat, red bar": 2.8}
     return w
 
 
@@ -109,21 +110,28 @@ def gravity(d):
 
 
 def springs(d):
-    """Weakest pair of gas springs that helps on both sides of upright: (N each, anchor, crank, angle, lengths, hand N at most from -20 degrees to a hot day, least moment that keeps it in use, least that keeps it lying)."""
-    c = T["spring"]; _, t, arm = gravity(d); best = None; ks = (.86, 1, 1.1)
-    for ay in range(c["anchor"][0][0], c["anchor"][0][1] + 1, 40):
-        for az in range(c["anchor"][1][0], c["anchor"][1][1] + 1, 40):
-            dx, dz = ay - PV[0], az - PV[1]
-            for r in range(c["crank"][0], c["crank"][1] + 1, 10):
-                for a0 in range(-180, 180, 10):
-                    pos = [(r * math.cos(math.radians(a0 + a)), r * math.sin(math.radians(a0 + a))) for a, _ in t]; n = [math.hypot(x - dx, z - dz) for x, z in pos]
-                    if min(n) < 150 or max(n) > 1.6 * min(n) or min(z for _, z in pos) + PV[1] < -90: continue
-                    lev = [(x * (z - dz) - z * (x - dx)) / k / 1e3 for (x, z), k in zip(pos, n)]; f0 = sum(m * v for (_, m), v in zip(t, lev)) / sum(v * v for v in lev)
-                    if f0 <= 0: continue
-                    for part in (.6, .7, .8, .9, 1):
-                        f = f0 * part; net = [[m - k * f * v for (_, m), v in zip(t, lev)] for k in ks]; hand = max(abs(m) for e in net for m in e) / arm; use, lie = min(e[0] for e in net), min(-e[-1] for e in net)
-                        if hand <= c["hand_n"] and use >= c["seat_nm"] and lie >= c["lie_nm"] and (best is None or f / 2 < best[0]): best = (f / 2, (ay, az), r, a0, (min(n), max(n)), hand, use, lie)
+    """Weakest pair of PULLING gas springs that helps on both sides of upright: (N each at its shortest, upper eye, crank, angle, lengths, hand N at most from -20 degrees to a hot day, least moment that keeps it in use, least that keeps it lying).
+    They stand in the side beams' own strip, inside the circle round the pivot that no beam or tread ever sweeps, so they take no width."""
+    c = T["spring"]; _, t, arm = gravity(d); best = None; dx, dz = c["eye"][0] - PV[0], c["eye"][1] - PV[1]; r = c["crank"]; box = lambda p: any(abs(p[0] + (dx - p[0]) * k / 40) < 68 and p[1] + (dz - p[1]) * k / 40 < 35 for k in range(41))      # the pedestal's outer cheek
+    for a0 in range(-60, 61, 5):
+        pos = [(r * math.cos(math.radians(a0 + a)), r * math.sin(math.radians(a0 + a))) for a, _ in t]; n = [math.hypot(x - dx, z - dz) for x, z in pos]; run = max(n) - min(n)
+        if min(n) < run + c["dead"] or min(z for _, z in pos) + PV[1] < 30 or any(box(p) for p in pos): continue
+        lev = [(z * (x - dx) - x * (z - dz)) / k / 1e3 * (1 + c["rise"] * (k - min(n)) / run) for (x, z), k in zip(pos, n)]; f0 = sum(m * v for (_, m), v in zip(t, lev)) / sum(v * v for v in lev)
+        for part in range(50, 101, 2):
+            f = f0 * part / 100; net = [[m - k * f * v for (_, m), v in zip(t, lev)] for k in (.86, 1, 1.1)]; hand = max(abs(m) for e in net for m in e) / arm; use, lie = min(e[0] for e in net), min(-e[-1] for e in net)
+            if f0 > 0 and hand <= c["hand_n"] and use >= c["seat_nm"] and lie >= c["lie_nm"] and (best is None or hand < best[5]): best = (f / 2, tuple(c["eye"]), r, a0, (min(n), max(n)), hand, use, lie, max(let_go(t, e) for e in net))
     return best
+
+
+def let_go(t, net):
+    """Hardest landing, J, when the flight is let go anywhere with its springs on: work of the moment left over, toward use and toward lying."""
+    w = [(net[i] + net[i + 1]) / 2 * math.radians(t[1][0] - t[0][0]) for i in range(len(net) - 1)]; out = [sum(w[:i]) for i in range(len(w) + 1)]; back = [-sum(w[i:]) for i in range(len(w) + 1)]; return max(out + back)
+
+
+def sweep(d):
+    """Least distance from the pivot to a beam or tread, and to the outside of the spring's eye post, mm."""
+    b = beam(d); shapes = [[b[0], b[1], b[3], b[2]]] + [[q[0], q[1], q[3], q[2]] for q in treads(d)]
+    return min(math.dist((p[0] + (q[0] - p[0]) * k / 100, p[1] + (q[1] - p[1]) * k / 100), PV) for o in shapes for p, q in zip(o, o[1:] + o[:1]) for k in range(101)), math.dist(T["spring"]["eye"], PV) + 14
 
 
 def road(d):
