@@ -6,7 +6,7 @@ Decision: [DEC-100](../../decisions/DEC-100.md). Program: `cad/truck/`. Written 
 
 ![House and truck](../../cad/truck/pictures/front-left.png)
 
-More: [side](../../cad/truck/pictures/side.png), [coupling](../../cad/truck/pictures/coupling.png), [the mount](../../cad/truck/pictures/mount.png), [90 degrees of turn in the yard place](../../cad/truck/pictures/turn-90.png), [truck from the front](../../cad/truck/pictures/front-alone.png), [from behind](../../cad/truck/pictures/rear-right.png), [cab](../../cad/truck/pictures/cab.png).
+More: [side](../../cad/truck/pictures/side.png), [coupling](../../cad/truck/pictures/coupling.png), [the mount](../../cad/truck/pictures/mount.png), [90 degrees of turn in the yard place](../../cad/truck/pictures/turn-90.png) (drawn with the standard antenna, which meets the deck there; it takes a flat one), [truck from the front](../../cad/truck/pictures/front-alone.png), [from behind](../../cad/truck/pictures/rear-right.png), [cab](../../cad/truck/pictures/cab.png).
 
 ## Why today's truck may not
 
