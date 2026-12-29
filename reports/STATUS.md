@@ -2,12 +2,14 @@
 
 **2026-12-24. Stage: Concept. Gate 1: go, with conditions. Its 10% weight test is unmet so far.** See `reports/gate-1/closing.md`. The weight limit is now 12,500 lb. Recommendation: take weight out and check a frame before adding anything.
 
-## Fire heat through the axle hangers: worse than thought, five cures compared (2026-12-29)
+## Fire under the floor: weak places and the smallest covers (2026-12-29)
 
-- **Unmet: 30 minutes for the floor over the hangers.** As drawn its underside passes 75 °C after about 6 minutes at 800 °C and 5 at 1,000; the 9 in the section below left out the bare ends of the battery's cross tubes. That is under SAF-10's threefold escape time of 7.5. **No minute here is time to stay: everybody leaves at the first alarm.** The rail's hottest spot passes 250 °C after 15 and 9 minutes.
-- **Proposed: covers on all five ways of the heat,** hangers, axle tube, battery's tube ends, knee bars, thicker inner board: 19 and 14 minutes, about 24 kg. Gaps of 3 in 100 bring that down to 10 and 7. An insulating layer in the bolted joint, swelling paint and more bolts are out; a fire board under the glue is the longest together with the covers, 29 and 24, and the shell advises against it.
-- **All minutes stand on ASSUMED steady fire temperatures.** CALCULATED, coarse grid, nothing burned.
-- **Files:** [page](gate-3/rail-heat-at-the-hangers.md), `sim/floor-pack/rail_heat.py`, `rail_heat_covers` in `dec-055.yaml`. A separate reader with an own model found twelve things, all worked in; the new sums are read by the author only. **Next:** shell's run without glue and foam over the hangers; the fire study's reading; the weight; a proposed rule for rails that were hotter than 150 °C.
+- **SAF-10 stays unmet: no set of covers within the weight left gives the whole house 7.5 minutes with small gaps.** Everybody leaves at the first alarm; no minute here is time to stay.
+- **Weak places, minutes at 800 / 1,000 °C:** wheel boxes 0.6 / 0.5; bare floor between the rails ahead of and behind the battery's fire floor 2.1 / 1.6; floor over the axle hangers 7 / 5.5 (the 9 in the section below is outdated).
+- **Proposed against a battery fire, about 11 kg:** covers on the battery's tube ends, and wool in steel under the floor ahead of and behind the fire floor. Whole 12.5 / 10, with gaps of 3 in 100 9 / 6.7. The rail's outer board has to close the channel from flange to flange, or nothing is gained.
+- **Out:** covers on hangers, axle tubes and wheel boxes, paint, a layer in the bolted joint. In a wheel fire the garden window breaks first.
+- **All minutes stand on ASSUMED steady fire temperatures.** CALCULATED, coarse; nothing burned.
+- **Files:** [page](gate-3/rail-heat-at-the-hangers.md), `sim/floor-pack/rail_heat.py`, `floor_spots.py`, `fire_covers_smallest` in `dec-055.yaml`. Two separate readers, 22 findings worked in; the last corrections are read by the author only. **Next:** shell on the floor sheets, plumbing on the rear tank's height, the fire study's reading, the weight; proposed rules: nobody tows or sleeps in the house after a fire or a rail over 150 °C until an engineer has looked, and a battery half is live only with four loaded legs.
 
 ## Battery's fire floor makes room for the hangers' knees (2026-12-29)
 
