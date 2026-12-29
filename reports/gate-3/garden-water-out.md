@@ -101,7 +101,7 @@ Unused soda even holds the gas back. Two things speak against that way all the s
 
 - **How:** soda, stir, strip at 7 or more (tub: hand meter), **then** the hand pump. It hangs beside the strips, has 3 m of hose and goes into the can, or the 60 L tub for cleaning (40 L) and measuring (27 L). Its end sits in a port at x 1,610 to 1,640, y 762 to 798, z 442 to 474, behind a round opening in the garden's lift-off cover, over the garden's floor tray. Pump's end and port each shut by themselves.
 - **A line of its own** leads into the funnel by a closed tube down to z 440, under the loops' mouths, so nothing splashes back to the plants.
-- **The hand pump's stop is a valve in that line.** It is shut without power and opens by wire only with the hose on, funnel and pan dry and the loop pumps off.
+- **The hand pump's stop is a valve in that line.** It is shut without power and opens by wire only with the hose on, funnel and pan dry and no loop pumping outward; the plants' pumps run on meanwhile. It has an end switch for "shut". **This line has no pH contact: soda and strip are its only guard,** also for a loop with a dead pump, which goes out by it at pH 5 or more.
 - **After every use 1 L of clean water.** About 0.1 L stays in the line, so what stays is clean.
 - **How much and how often (garden, SIMULATED):** 3.6 L on a normal day, 4.1 in July, with soda and rinse 5 to 6. The can stops at 9 L: **once a day,** about 3 minutes with pumping and rinse; the outside hose stays on. After a power cut in a batch 16 to 26 L.
 - **Soda and strip stay as they are:** acid in the place's sewer makes the same gas there.
@@ -143,6 +143,7 @@ The dirty tanks then have their full room for the household, and the shower stay
 
 ## 8. Open
 
+- **Wiring has drawn it:** sheet E10, `reports/gate-4/garden-water-wires.md` on `gate4/wiring-garden-water-out`.
 - **Pages that still order an old way, to be mended by their owners before anybody follows them:** for the loops `garden/moving-day.md`, `garden/loop-hygiene.md`, `garden/food-safety.md`, `reports/gate-3/garden-draft12.md` (mended on `gate4/garden-water-outdoors`) and `handbook/routines/9-garden-on-the-road.md` (on `gate5/owner-guides-3`). **For the dosing machine's can and tub:** handbook page 17 and `handbook/routines/3-every-day.md`, `reports/gate-3/dosing-rejects.md`, DEC-057, the connection sheet ICD-02, the build guide's floor hole.
 - **After the two readers, by wiring's point:** hoses stay on, two-way piece at the sewer, cans filled indoors. Wiring read it as a separate reader: the change holds; its two findings are in.
 - **One litre by mistake into a drain** pushes out one litre of the tank's air, about 0.6 ppm in the bath at the very worst sulfide, more at the drain itself. The handbook's card 14 still says everybody out for any amount, since nobody can see how much acid came with it.
