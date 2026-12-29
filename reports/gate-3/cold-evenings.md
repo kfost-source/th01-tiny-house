@@ -82,12 +82,12 @@ Nights that pass at 20:00 and 22:00, all three steps, good post:
 ## What it costs elsewhere
 
 - **Half B gets less from the post in deep cold.** Its lowest level in Minneapolis falls from 73% to about 40% on a good post, from 32 to 28% on a weak one, where 8 kWh a year of lamp light and extra fresh air are lost. Those are nights on which nobody is aboard.
-- **14 A must be set back on a 15 A outlet, where 12 A is the most.** Today's 12 A happens to suit it, 14 would overload it: this is the one protection the change weakens. **So step 1 waits for wiring's stop:** 12 and 12 stay stored in the inverters; the program raises them only after a person pressed "30 A post", and every loss of the outlet's voltage takes that back. A dead program leaves 12 (that the inverters follow this over their data line is ASSUMED until a trial). One inverter alone and 20 A outlets have their own settings in `system.yaml`. 10 A lies close to the least of 9.5 A that the maker allows (wiring).
+- **14 A must be set back on a 15 A outlet, where 12 A is the most.** Today's 12 A happens to suit it, 14 would overload it: this is the one protection the change weakens. **Wiring's stop** ([section 5](wiring-program-wires.md)): 12 and 12 stay stored in the inverters; the program raises them to 14 and 10 only while two things agree: the panel has been told "30 A", and half B gets power from the post, which by wire needs the 30 A cord's coding pin (lines 308 and 309). Every loss of the outlet's voltage takes the person's word back, and a dead program leaves 12. An adapter on the 30 A cord would fool the pin; the person's answer and the rule "no adapters" stand against that. That the inverters follow the program over their data line is ASSUMED until a trial. One inverter alone and 20 A outlets have their own settings in `system.yaml`. 10 A lies close to the least of 9.5 A that the maker allows (wiring).
 
 ## Asked of others
 
-- **Wiring:** `shore_limits` 14 and 10 in `electronics/power/system.yaml`, and in `post_hour.py`; half B's single minutes with 10 A; what keeps 14 A away from a 15 A outlet; the battery maker's word on 100%.
-- **Control program:** `charge to` as a setting that stays at 95% until that word is read; then up from 13:00 at the latest and held until 22:00, on a post when the night's forecast is under 10 °C. From 15:00 is too late: 130 nights in Minneapolis in place of 146, the showers' water takes half A's spare power.
+- **Wiring:** 14 and 10 A, the stop and half B's minutes are done; how long the battery may stand full is open.
+- **Control program:** 14 and 10 A only under wiring's two conditions, else 12 and 12; `charge to` as a setting that stays at 95% until that word is read; then up from 13:00 at the latest and held until 22:00, on a post when the night's forecast is under 10 °C. From 15:00 is too late: 130 nights in Minneapolis in place of 146, the showers' water takes half A's spare power.
 - **Guides:** card 4 and the winter page: "Cold night: showers done by 4 pm, dishes before 7 pm, hob at most 30 minutes and off by 7:30 pm, no big tool from 5 to 10 pm." The test itself stays word for word.
 
 ## Unproven

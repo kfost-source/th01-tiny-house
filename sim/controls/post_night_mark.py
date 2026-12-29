@@ -9,6 +9,7 @@ from pathlib import Path
 import numpy as np
 ROOT = Path(__file__).resolve().parents[2]; sys.path.insert(0, str(ROOT / "electronics/power")); import post_hour as P
 
+EVEN = dict(A=12, B=12)          # A of each inverter, as the page counts; wiring's 14 and 10 (DEC-096) only makes half A fuller
 STOP = .12                       # the inverters end here
 STEP = 1 / 6                     # h
 SITES = ["Denver", "Minneapolis", "Seattle", "Phoenix", "Atlanta"]
@@ -65,7 +66,7 @@ def main():
         cold = np.full(night.max() + 1, 99.); np.minimum.at(cold, night[at], t[at]); cold = cold[night]
         for post, lim in P.LIMIT.items():
             for help, tight in ((False, True), (True, True), (False, False), (True, False)):
-                tr = P.walk(house[s] if tight else leaky, lim, help, levels=True)[1]; low = np.minimum(tr["A"], tr["B"])
+                tr = P.walk(house[s] if tight else leaky, lim, help, levels=True, share=EVEN)[1]; low = np.minimum(tr["A"], tr["B"])
                 out["round_8"][f"{s}, {post}, {'garden unit helps' if help else 'rooms unit alone'}{'' if tight else ', half as much heat lost again'}"] = dict(all_frost=nights(r, tr, -99, 0), minus_5_to_10=nights(r, tr, -5, 10))
                 fall = np.maximum(*(-np.diff(tr[b], prepend=tr[b][0]) for b in "AB")) / 2
                 hit = lambda rule, floor: round(len(set(night[at & (t < 0) & (cold >= floor) & called(low, fall, rule)])) / 3)
@@ -79,7 +80,7 @@ def main():
         for b in "AB":
             left, out20 = {n: [] for n in RULES}, {n: [] for n in RULES}; quiet = 0
             for s in SITES:
-                r = house[s][0]; h = r.hour.values; t = r.temp_air.values; tr = P.walk(house[s], P.LIMIT["120 V"], True, levels=True)[1]; need, cut = loads(house[s][1], b, more)
+                r = house[s][0]; h = r.hour.values; t = r.temp_air.values; tr = P.walk(house[s], P.LIMIT["120 V"], True, levels=True, share=EVEN)[1]; need, cut = loads(house[s][1], b, more)
                 for i in np.flatnonzero(((h >= 21) | (h < 7)) & (t < 0) & (t >= -10))[::3]:
                     if i + 41 > len(h): continue
                     for x0 in (tr[b][i], .95):

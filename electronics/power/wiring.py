@@ -51,7 +51,7 @@ USES = {}                                                                       
 for _i, _l in enumerate(LINES):
     for _n in [c.lstrip("/") for c in contacts(_l["row"])] + _l["from"]: USES.setdefault(_n, set()).add(_i)
 PLAIN = sorted({c.lstrip("/") for l in LINES for c in contacts(l["row"])} - COILS)
-OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "HBS", "SEEN", "GCC", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD", "KEY.", "FLS.", "OUT10.", "ZSH", "FILLB", "RB1", "RB2", "DVO", "T40", "RINA", "RINB", "TOV", "DFON", "CANR")      # not pressed, not chosen, not shut, not cold; ZSH: a tap runs, so the house valve stands open; T40: hot water in the pipes
+OPEN_AT_REST = ("START.", "OUTS.", "BOXB.", "BOXO.", "RESET.", "ARST.", "HBS", "SEEN", "GCC", "LEAKR.", "MUTE.", "NLbat", "NLslp", "COVB", "COVD", "KEY.", "FLS.", "OUT10.", "ZSH", "FILLB", "RB1", "RB2", "DVO", "T40", "RINA", "RINB", "TOV", "DFON", "CANR", "PNLW", "HANDW", "KNOPEN", "TESTB")      # not pressed, not chosen, not shut, not cold; ZSH: a tap runs, so the house valve stands open; T40: hot water in the pipes
 HEALTHY = {c: not c.startswith(OPEN_AT_REST) for c in PLAIN}
 
 
@@ -164,7 +164,10 @@ CASES = {
     "The same can at 13 L": (dict(CAN9=False, CAN13=False), {"GARDENFEED", "DOSING", "XVREJECT"}, {"GARDENPUMPS", "CANLAMP"}),
     "The same can taken out": (dict(CANIN=False), {"DOSING", "XVREJECT"}, {"GARDENPUMPS"}),
     "Leak tray under the dosing machine wet": (dict(DTAPE=False), {"GARDENFEED", "DOSING", "XVREJECT"}, {"GARDENPUMPS", "CANLAMP"}),
+    "A plug at the can pulled for the daily emptying": (dict(DPLG=False, DTROF=False, CAN13=False, CAN9=False), {"DOSING", "XVREJECT"}, {"GARDENPUMPS"}),
+    "Trough under the drain coupling wet": (dict(DTROF=False), {"GARDENFEED", "DOSING", "XVREJECT"}, {"GARDENPUMPS", "CANLAMP"}),
     "Floor wet": (dict(FLOOR=False), {"XV101+XV102", "WATERPUMP", "FLUSHPUMP", "XVIN"}, set()),
+    "The program finds a leak": (dict(MAINV=False, TAPS=False, XVO=False), {"XV101+XV102", "WATERPUMP"}, {"UVLAMP"}),
     "Fire outside": (dict(WHEEL=False), AIR | UNITS | TRAYS | HEAT | GASFANS | {"DOORMAGNET"}, SIRENS),
 }
 
