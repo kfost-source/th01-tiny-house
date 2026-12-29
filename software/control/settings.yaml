@@ -27,6 +27,7 @@ leak:
   rinse_wait_s: 10
   rinse_b_l: 1.5
   wanted_s: 900          # water wanted this long while next to nothing flows (line 480, wiring's page)
+  supply_back_s: 2100    # after a blackout the watch of supply A stays out for 30 minutes and says nothing about the feed. ASSUMED
   supply_s: 60           # a 24 V supply gone for this long (lines 478, 479). ASSUMED
   fill_from: 0.78        # city water fills the drinking tank from here
   fill_to: 0.95
@@ -84,8 +85,15 @@ power:                   # state of charge at which each stage of shedding start
   volts_fine: 51.4       # above this, lightly loaded, a half is not nearly empty, whatever one level sensor says
   night_wake: 0.40       # on a cold night on battery this level in either half wakes people, loud at once: the heat will not last until morning. Climate, CALCULATED, under review
   night_wake_shore: 0.80 # on shore power, whatever the forecast (SYS-006, card 4): the post gives less than the house uses
-  post_look_s: 900       # so often the level tells whether the battery fills at the post. ASSUMED
-  awake_room_c: 16       # outdoor thermometer silent: rooms under this count as cold outside. ASSUMED
+  post_look_s: 300       # so often the level of a half at the post is noted, for an hour back. ASSUMED
+  post_grace_s: 900      # after plugging in nobody is woken for a falling half before this. ASSUMED
+  post_blink_s: 120      # shore power away for less than this is a blink. ASSUMED
+  post_fell: 0.02        # a half that stands this much lower than within the last hour falls: 2% of a half is about 0.2 kWh. ASSUMED
+  post_rise: 0.012       # and it fills again once it is this much over its lowest level. ASSUMED
+  post_flat: 0.01        # or once it has held its level this well for an hour. ASSUMED
+  count_s: 172800        # two meters that differ: for so long the energy counted since they agreed tells which one is right. ASSUMED
+  pack_warm_c: 26        # outdoor thermometer and forecast silent: a pack under the floor this warm means that no frost stands outside. ASSUMED
+  awake_room_c: 26       # or rooms this warm. ASSUMED
   night_out: 0.20        # and here everybody goes. In the worst case 1.3 to 1.4 h lie between the two
   night_cold_c: 10       # a night counts as cold below this outdoors, or when nobody knows. ASSUMED
   last: 0.05             # the voltage relay opens a half's contactor here (DEC-024)
@@ -229,6 +237,7 @@ climate:
   post_lost_s: 60        # shore power gone for this long while people sleep on it. ASSUMED
   night_keep_s: 43200    # the last forecast counts this long while the home server rests for a night on battery. ASSUMED
   heating_late_s: 600    # asked for heat and standing still for this long: counts as a climate unit that is out. ASSUMED
+  leave_latest_s: 3600   # a unit that runs and lowers the rooms puts the call off for this long at most. ASSUMED
   leave_after_s: 1800    # everyone leaves if the cooling is not back by then. Our own choice, not a medical rule; never longer
   co2_alarm_own: 2000    # ppm, SAF-14, separate alarm with its own battery
   sensor_disagree_k: 3
