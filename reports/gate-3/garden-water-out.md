@@ -77,11 +77,15 @@ CALCULATED for a closed tank at 25 °C, water and air in balance, which is the c
 
 **The hose's end lies 3 m straight out from the sun wall,** so 3 m or more from every window there and from the rear door. The bath window, a way out, ends 426 mm forward of the hole: the hose stays rearward of it. A sewer opening closer than that, or farther than 5 m of hose, counts as no sewer. People stay upwind of an open sewer.
 
-**Shore power, found by wiring, 2026-12-29:** whoever stands on the soil and touches a plugged-in house can get up to 120 V through a broken site earth, and water in a hose counts as a wire (10 kΩ a metre, CALCULATED). **So both outside hoses go on before the plug goes into the post and come off after it is out. Nothing of the daily work happens outdoors:** button, port and cans are all inside. Touching an outside hose with the plug in stays forbidden; an electrician judges whether that can ever change.
+**Shore power, found by wiring, 2026-12-29:** whoever stands on the soil and touches a plugged-in house can get up to 120 V through a broken site earth, and water in a hose counts as a wire (about 8 kΩ a metre in our bore, CALCULATED by wiring, conductivity ASSUMED). **So both outside hoses go on before the plug goes into the post and come off after it is out. Nothing of the daily work happens outdoors:** button, port and cans are all inside. Touching an outside hose with the plug in stays forbidden; an electrician judges whether that can ever change.
+
+**The dirty tanks' valves fall under the same rule, plug out first** (wiring, 2026-12-29). They fill in 1.3 to 3 days, so on a post this comes every second day: post breaker off, cord out at the post, garden's hose first, then the dirty tanks, valves shut, cord in, tell the panel the post's size again. The batteries carry the house meanwhile; touching the house on its own power with both cord ends out is still OPEN for an electrician. **Next idea to work out: valves pulled by a cable from indoors,** so nobody stands on the soil for it.
+
+**After a total blackout the outward way stays dead** until the hose has been taken off and put on once with the plug out: the proof that both contacts can open is a latch that falls without power. The machine's can then goes into a labelled can indoors.
 
 - **One opening with the two-way piece: garden first, dirty tanks last,** since a tank emptied at full bore can push up into the garden's arm. **Two openings of their own at the place: both may run at once.** The piece adds about 0.4 kg and $40 (ASSUMED).
 - **Ice closes the drop or the opening:** water backs up through the hose (3 L), then the funnel's float stops the pumps by wire. That water stays in the hose and freezes, so the hose is out of use until it is thawed with the plug out; meanwhile the cans indoors count.
-- **The open drop is a break for water and gas, for electricity only once tried:** a steady stream over 50 mm conducts, about 6 mA at 120 V over 2 m of hose (wiring, CALCULATED, conductivity ASSUMED; 5 is the limit). Trial: does a rose at the hose's end break it into drops at 6 L/min without clogging.
+- **The open drop is a break for water and gas, for electricity only once tried:** a steady stream over 50 mm conducts, about 7.5 mA at 120 V over 2 m of hose, 3 over 5 m (wiring, CALCULATED, conductivity ASSUMED; 5 is the limit). Trial: does a rose at the hose's end break it into drops at 6 L/min without clogging.
 
 ## 5. The dosing machine's water, and the regular change
 
@@ -140,7 +144,8 @@ The dirty tanks then have their full room for the household, and the shower stay
 ## 8. Open
 
 - **Pages that still order an old way, to be mended by their owners before anybody follows them:** for the loops `garden/moving-day.md`, `garden/loop-hygiene.md`, `garden/food-safety.md`, `reports/gate-3/garden-draft12.md` (mended on `gate4/garden-water-outdoors`) and `handbook/routines/9-garden-on-the-road.md` (on `gate5/owner-guides-3`). **For the dosing machine's can and tub:** handbook page 17 and `handbook/routines/3-every-day.md`, `reports/gate-3/dosing-rejects.md`, DEC-057, the connection sheet ICD-02, the build guide's floor hole.
-- **After the two readers, by wiring's point:** hoses stay on, two-way piece at the sewer, cans filled indoors. Wiring is asked to read it.
+- **After the two readers, by wiring's point:** hoses stay on, two-way piece at the sewer, cans filled indoors. Wiring read it as a separate reader: the change holds; its two findings are in.
+- **One litre by mistake into a drain** pushes out one litre of the tank's air, about 0.6 ppm in the bath at the very worst sulfide, more at the drain itself. The handbook's card 14 still says everybody out for any amount, since nobody can see how much acid came with it.
 - **Garden says yes** (2026-12-29) to place, mouths, order, flow, valves and the port. Its wishes on cleaning, pump and splash are in.
 
 - **Shell** judges hole and outside pocket. **Wiring** draws coupling contact, float and end contacts as one chain by wire. **Garden** takes places and minutes over.
