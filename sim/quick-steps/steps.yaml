@@ -15,22 +15,23 @@ front:
   out: y                                             # the way the flight leads
   wall_face: 2283
   door: {hinge: [1062, 2283], leaf: 835, thick: 60, flap: 83, bar_from_hinge: 100, inner_face: 2223, clear_x: [1084, 1902], fold_at: 135}      # fold_at: second stop of the leaf, only for turning the step
-  room: {x: [1133, 1853], y: [1700, 2223], z: [5, 1349]}      # when folded; floor plan 5 is empty there from y 1,690
+  room: {x: [1133, 1853], y: [1690, 2223], z: [5, 1349]}      # when folded; floor plan 5 is empty there from y 1,690
   push_bar: {y: 2140, z: [850, 1150]}                # flap over the bar with the leaf shut; height ASSUMED
   pivot: [2076, -25]
-  first: 2290                                        # inner edge of the first tread
-  tops: [-211, -422, -633]
+  first: 2300                                        # inner edge of the first tread
+  tops: [-60, -256, -452, -648]                      # the first is a landing at today's height; it lies on the steel plates
+  joint_tread: 1                                     # the beams start under this tread
   go: 230
   deep: 240
   wide: 600
   stringer_x: [1160, 1826]                           # middles
-  lean: 0                                            # degrees short of upright when folded
+  lean: 5                                            # degrees short of upright when folded
   seat: [2262, -300]                                 # one steel plate a side from the pivot over the floor's edge down to here, joined by a cross bar that leans on two arms of the frame
   arm_x: [1213, 1773]
   bar: [40, 40, 4]
-  plate: {t: 10, over_sill: 60, down: 95, down_y: 2350, inner: [[2302, -70], [2302, -215], [2262, -285]]}      # inner: the edge that has to pass the floor while turning
-  rail: {x: 1878, d: 38, over_nosing: 900, hinge_over_nosing: 25, from_to: [30, 830], feet: [300, 760], post: [50, 50, 4]}      # latch side; two posts square to the slope, hinged at the height of the nosings, fold across the treads. from_to, feet: along the slope from the pivot
-  spring: {n: 2, x: [1098, 1925], body: 22, pin_low: -90, anchor_y: [1860, 2130], anchor_z: [150, 600], radius: [40, 100], seat_nm: 20, hand_n: 80}      # gas springs beside both beams, on brackets from the wall's inner face and cranks of the pivots
+  plate: {t: 8, over_sill: 60, down: 95, down_y: 2350, lug: [310, 110], inner: [[2302, -70], [2302, -215], [2262, -285]]}      # lug: the plate's arm out to the beam; inner: the edge that has to pass the floor while turning
+  rail: {x: 1878, out: 62, d: 38, over_nosing: 900, hinge_over_nosing: 25, from_to: [30, 1250], feet: [590, 1190], post: [50, 50, 4], socket: [2283, 860]}      # latch side; two posts square to the slope, cranked outward by 'out' so that the tube passes the door leaf; hinged at the height of the nosings, fold across the treads. from_to, feet: along the slope from the pivot. socket: (y, z) of a flush hole in the door frame; a folding end piece of the rail pins into it
+  spring: {n: 2, x: [1098, 1925], body: 22, pin_low: -90, anchor_y: [1860, 2130], anchor_z: [150, 600], radius: [40, 100], seat_nm: 20, hand_n: 89, friction_nm: 5, drop_nm: 10, drop_from: 18}      # gas springs beside both beams, on brackets from the wall's inner face and cranks of the pivots
 rear:
   out: x
   wall_face: 4823

@@ -21,9 +21,12 @@ def treads(q):
     return [[(a, z), (a + q["deep"], z), (a, z - P["tread_t"]), (a + q["deep"], z - P["tread_t"])] for a, z in ((q["first"] + i * q["go"], t) for i, t in enumerate(q["tops"]))]
 
 
+def start(q): i = q.get("joint_tread", 0); return q["first"] + i * q["go"] + q["deep"] / 2, q["tops"][i] - P["tread_t"] / 2
+
+
 def beam(q):
     """Corners of a side beam: middle line through the middle of every tread's side; upper end 'start' ahead of the first tread's middle, lower end cut level."""
-    s = slope(q); u, n = (math.cos(s), -math.sin(s)), (math.sin(s), math.cos(s)); m = (q["first"] + q["deep"] / 2, q["tops"][0] - P["tread_t"] / 2); h = bm(q)["h"] / 2; low = q["tops"][-1] - P["tread_t"] - bm(q)["end_under_tread"]; out = []
+    s = slope(q); u, n = (math.cos(s), -math.sin(s)), (math.sin(s), math.cos(s)); m = start(q); h = bm(q)["h"] / 2; low = q["tops"][-1] - P["tread_t"] - bm(q)["end_under_tread"]; out = []
     for k in (-h, h):
         a = (m[0] + n[0] * k, m[1] + n[1] * k); out += [(a[0] - bm(q)["start"] * u[0], a[1] - bm(q)["start"] * u[1]), (a[0] + (low - a[1]) / u[1] * u[0], low)]
     return out
@@ -42,13 +45,14 @@ def folded(q):
 def swing():
     """Front: least room past the floor's edge; to the push bar's flap with the leaf shut; between beam and flap of the leaf at its folding stop, at every angle of the turn."""
     far = max(math.dist(F["pivot"], (F["wall_face"], z)) for z in (0, -FLOOR)); near = min(math.dist(p, F["pivot"]) for p in points(F) if p[1] < -100); flap = F["push_bar"]["y"] - max(turn(F, p, full(F))[0] for p in [p for t in treads(F) for p in t] + beam(F))
-    d = F["door"]; side = lambda stop: F["stringer_x"][0] - P["beam"]["b"] / 2 - max(d["hinge"][0] + (d["thick"] + d["flap"]) * math.sin(math.radians(stop)) + r * math.cos(math.radians(stop)) for r in (d["bar_from_hinge"], d["leaf"])); return dict(floor=near - far, flap=flap, leaf_at_90=side(90), leaf_at_fold=side(d["fold_at"]))
+    sill = min(math.dist(p, F["pivot"]) for p in points(F) if p[1] >= -100 and p[0] > F["wall_face"]) - math.dist(F["pivot"], (F["wall_face"], 0))
+    d = F["door"]; side = lambda stop: F["stringer_x"][0] - P["beam"]["b"] / 2 - max(d["hinge"][0] + (d["thick"] + d["flap"]) * math.sin(math.radians(stop)) + r * math.cos(math.radians(stop)) for r in (d["bar_from_hinge"], d["leaf"])); return dict(floor=near - far, sill=sill, flap=flap, leaf_at_90=side(90), leaf_at_fold=side(d["fold_at"]))
 
 
 def rail():
-    """Front handrail: ends in use (y, z), post's length from the beam's middle, reach when folded, share of the worse post for a push at the rail's end."""
+    """Front handrail: ends in use (y, z), post's length from the beam's middle, reach when folded, share of the worse post for a push at the rail's lower end; the upper end is held by the wall."""
     q = F["rail"]; s = slope(F); u, n = (math.cos(s), -math.sin(s)), (math.sin(s), math.cos(s)); o = F["pivot"]; f = lambda p: (p[0] - o[0]) * n[0] + (p[1] - o[1]) * n[1]; mid = f((F["first"] + F["deep"] / 2, F["tops"][0] - 15)); nose = f((F["first"] + F["deep"], F["tops"][0])); top = nose + q["over_nosing"] * math.cos(s); a, b = q["feet"]
-    return dict(ends=[(o[0] + u[0] * k + n[0] * top, o[1] + u[1] * k + n[1] * top) for k in q["from_to"]], post=top - mid, folded_x=q["x"] - (top - nose - q["hinge_over_nosing"]) - q["d"] / 2, folded_y=o[0] - nose - q["hinge_over_nosing"] - q["d"] / 2, folded_z=[o[1] + k for k in q["from_to"]], worse=max((b - q["from_to"][0]) / (b - a), (q["from_to"][1] - a) / (b - a)))
+    return dict(ends=[(o[0] + u[0] * k + n[0] * top, o[1] + u[1] * k + n[1] * top) for k in q["from_to"]], post=top - mid, folded_x=q["x"] - (top - nose - q["hinge_over_nosing"]) - q["d"] / 2, folded_y=o[0] - nose - q["hinge_over_nosing"] - q["out"] - q["d"] / 2, folded_z=[o[1] + k for k in q["from_to"]], worse=max(1, (q["from_to"][1] - a) / (b - a)))
 
 
 def box(b, h, t): i = (b * h**3 - (b - 2 * t) * (h - 2 * t)**3) / 12; return dict(w=i / (h / 2), i=i, a=b * h - (b - 2 * t) * (h - 2 * t))
@@ -57,7 +61,12 @@ def share(q): return .5 + P["load"]["off_middle"] / (q["stringer_x"][1] - q["str
 
 def bolts(q):
     """The two bolts of the joint, (out, z), and how far each stays from the beam's upper end, mm."""
-    s = slope(q); m = (q["first"] + q["deep"] / 2, q["tops"][0] - P["tread_t"] / 2); return [(m[0] + k * math.cos(s), m[1] - k * math.sin(s)) for k in P["joint"]["at"]], [k + bm(q)["start"] for k in P["joint"]["at"]]
+    s = slope(q); m = start(q); return [(m[0] + k * math.cos(s), m[1] - k * math.sin(s)) for k in P["joint"]["at"]], [k + bm(q)["start"] for k in P["joint"]["at"]]
+
+
+def rail_end():
+    """Front: length of the rail's folding end piece to the door frame, and the room between the leaf's sweeping corner and the rail tube, mm."""
+    q, d = F["rail"], F["door"]; return math.dist(rail()["ends"][0], q["socket"]), q["x"] + q["out"] - q["d"] / 2 - d["hinge"][0] - math.hypot(d["leaf"], d["thick"])
 
 
 def spring_and_rail():
@@ -71,10 +80,10 @@ def joint(q, N, arm):
 
 
 def front(N=4000):
-    py, pz = F["pivot"]; sy, sz = F["seat"]; edge = F["first"] + 2 * F["go"] + F["deep"] - 50; s = share(F); push = N * (edge - py) / (pz - sz); one, down = push * s, N * s; pl = F["plate"]; Y = P["steel"]["yield_mpa"]; b = P["beam"]; sec = box(b["b"], b["h"], b["t"])
+    py, pz = F["pivot"]; sy, sz = F["seat"]; edge = F["first"] + (len(F["tops"]) - 1) * F["go"] + F["deep"] - 50; s = share(F); push = N * (edge - py) / (pz - sz); one, down = push * s, N * s; pl = F["plate"]; Y = P["steel"]["yield_mpa"]; b = P["beam"]; sec = box(b["b"], b["h"], b["t"])
     m = lambda y, z: abs(down * (y - py) - one * (pz - z)); sill = m(F["wall_face"] + 10, pz) / (pl["t"] * pl["over_sill"]**2 / 6) + one / pl["t"] / pl["over_sill"]; leg = m(pl["down_y"], sz + 25) / (pl["t"] * pl["down"]**2 / 6) + down / pl["t"] / pl["down"]
     first_bolt = bolts(F)[0][1][0]; arm = edge - first_bolt; side = P["load"]["rail"] * (rail()["ends"][1][0] - py) / (F["stringer_x"][1] - F["stringer_x"][0])
-    return dict(edge=edge, seat_all=push / 1e3, seat_one=one / 1e3, pivot_out=one / 1e3, pivot_down=down / 1e3, rail_adds=side / 1e3, plate_over_sill=Y / sill, plate_down=Y / leg, beam=P["glass"]["break_mpa"] / (down * arm / sec["w"]), cross_bar=Y / (one * abs(F["arm_x"][0] - F["stringer_x"][0]) / box(*F["bar"])["w"]), sinks=down * arm**3 / 3 / P["glass"]["E"] / sec["i"] / .8, **joint(F, down, arm))
+    return dict(edge=edge, seat_all=push / 1e3, seat_one=one / 1e3, pivot_out=one / 1e3, pivot_down=down / 1e3, rail_adds=side / 1e3, plate_over_sill=Y / sill, plate_down=Y / leg, plate_arm=Y / (down * (edge - pl["down_y"] - pl["down"] / 2) / (pl["t"] * pl["lug"][1]**2 / 6)), beam=P["glass"]["break_mpa"] / (down * arm / sec["w"]), cross_bar=Y / (one * abs(F["arm_x"][0] - F["stringer_x"][0]) / box(*F["bar"])["w"]), sinks=down * arm**3 / 3 / P["glass"]["E"] / sec["i"] / .8, **joint(F, down, arm))
 
 
 def rear(N=4000):
@@ -91,8 +100,8 @@ def treads_and_rail():
 
 def weights():
     g, st, al = (P[k]["kg_m3"] * 1e-9 for k in ("glass", "steel", "alu")); a = lambda q: box(bm(q)["b"], bm(q)["h"], bm(q)["t"])["a"]; tb = lambda k: box(P["cross"][k][0], P["cross"][k][0], P["cross"][k][1])["a"]; tr = lambda q: len(q["tops"]) * q["deep"] * q["wide"] * 1e-6 * P["grating_kg_m2"]; dbl = lambda q: 2 * 4 * 300 * (bm(q)["h"] - 6) * 6 * g; pl = F["plate"]
-    f = {"three treads, grating": tr(F), "their cross tubes": (2 * tb("light") + 4 * tb("strong")) * 640 * g, "two beams with doublers and bolts": 2 * length(F) * a(F) * g + dbl(F) + .9, "two steel plates from pivot to seat": 2 * pl["t"] * (270 * pl["over_sill"] + 340 * pl["down"] + 110 * 90) * st, "cross bar at the seats": 666 * box(*F["bar"])["a"] * st,
-         "pivots, cranks, hinge plates on the floor, bolts": 2 * (6 * 80 * 200 * st + 1.0), "handrail: two posts, rail tube, hinged feet with locks": 2 * rail()["post"] * box(*F["rail"]["post"])["a"] * al + 2.2, "two gas springs with mounts on the wall": 2 * 1.4, "catches up and down, contacts": 1.8, "sleeves, pads, lips of the slots, screws": 1.6}
+    f = {"landing and three treads, grating": tr(F), "their cross tubes": (4 * tb("light") + 4 * tb("strong")) * 640 * g, "two beams with doublers and bolts": 2 * length(F) * a(F) * g + dbl(F) + .9, "two steel plates from pivot to seat": 2 * pl["t"] * (270 * pl["over_sill"] + 340 * pl["down"] + pl["lug"][0] * pl["lug"][1]) * st, "cross bar at the seats": 666 * box(*F["bar"])["a"] * st,
+         "pivots, cranks, hinge plates on the floor, bolts": 2 * (6 * 80 * 200 * st + 1.0), "handrail: two posts, rail tube, hinged feet with locks, end piece with pin, lifting springs": 2 * (rail()["post"] + 60) * box(*F["rail"]["post"])["a"] * al + 4.1, "two gas springs with mounts on the wall": 2 * 1.4, "catches up and down, contacts, red handle inside with cables": 2.4, "sleeves, pads, lips of the slots, screws": 1.6}
     h = {"two arms in the frame's sleeves, tube 60 x 60 x 4, 360 long, seats, catches": 2 * (360 * 896 * st + .6)}
     r = {"fixed tread over the bar": 274 * 480 * 1e-6 * P["grating_kg_m2"] + 1.0, "two treads, grating": tr(R), "their cross tubes": 4 * 540 * tb("light") * g, "two beams with doublers and bolts": 2 * length(R) * a(R) * g + dbl(R) + .9, "two steel roots": 2 * R["root"]["t"] * (170 * 210 + 110 * 90) * st, "pivots": .8, "brackets on the guard bar": 2 * (2 * 6 * 70 * 190 * st + .3),
          "fixed handrail post, its foot and rail": 920 * box(*R["rail"]["post"])["a"] * al + 1.6, "folding rail with its strut": 1.5, "catches up and down, contacts, cable": 1.8, "coil springs, push spring, damper": 1.6, "sleeves, pads, screws": .8}
@@ -123,8 +132,8 @@ def front_springs():
                     lev = [(x * (z - dz) - z * (x - dx)) / k / 1e3 for (x, z), k in zip(pos, n)]; d = sum(v * v for v in lev); f0 = sum(m * v for (_, m), v in zip(t, lev)) / d
                     if f0 <= 0: continue
                     for part in (.8, .85, .9, .95, 1.0):
-                        f = f0 * part; hand = max(abs(m - k * f * v) for (_, m), v in zip(t, lev) for k in (.86, 1, 1.1)) / arm; seat = min(t[0][1] - k * f * lev[0] for k in (.86, 1, 1.1))
-                        if hand <= c["hand_n"] and seat >= c["seat_nm"] and (best is None or f / 2 < best[0]): best = (f / 2, (ay, az), r, a0, (min(n), max(n)), hand, seat)
+                        f = f0 * part; hand = max(abs(m - k * f * v) for (_, m), v in zip(t, lev) for k in (.86, 1, 1.1)) / arm; seat = min(t[0][1] - k * f * lev[0] for k in (.86, 1, 1.1)); drop = min(m - 1.1 * f * v for (a, m), v in zip(t, lev) if a <= full(F) - c["drop_from"]) - c["friction_nm"]
+                        if hand <= c["hand_n"] and seat >= c["seat_nm"] and drop >= c["drop_nm"] and (best is None or f / 2 < best[0]): best = (f / 2, (ay, az), r, a0, (min(n), max(n)), hand, seat, drop, max(-(t[-1][1] - k * f * lev[-1]) for k in (.86, 1, 1.1)) + c["friction_nm"])
     return best
 
 
@@ -149,13 +158,13 @@ def report():
     L = []; add = L.append; nums = lambda d: ", ".join(f"{k} {v:.2f}" for k, v in d.items())
     for n, q in (("FRONT", F), ("REAR", R)):
         z = [0] + ([R["fixed_tread"]["top"]] if q is R else []) + q["tops"] + [-P["floor_over_ground"]]; b = folded(q); add(f"{n}: rises {[a - c for a, c in zip(z, z[1:])]}, slope {math.degrees(slope(q)):.1f}, lowest part {lowest(q):.0f} over the ground; folded, turned {full(q):.0f} degrees, {q['out']} {b[0]} to {b[1]} of {q['room'][q['out']]}, z {b[2]} to {b[3]} of {q['room']['z']}")
-    r = rail(); e = r["ends"]; add("FRONT turning, room left: " + nums(swing()) + "; across: " + nums(spring_and_rail())); add(f"FRONT handrail from y {e[0][0]:.0f}, z {e[0][1]:.0f} to y {e[1][0]:.0f}, z {e[1][1]:.0f}; post {r['post']:.0f}, worse post takes {r['worse']:.2f}; folded to x {r['folded_x']:.0f}, y {r['folded_y']:.0f}, z {r['folded_z'][0]} to {r['folded_z'][1]}")
+    r = rail(); e = r["ends"]; add("FRONT turning, room left: " + nums(swing()) + "; across: " + nums(spring_and_rail())); add(f"FRONT handrail from y {e[0][0]:.0f}, z {e[0][1]:.0f} to y {e[1][0]:.0f}, z {e[1][1]:.0f}; post {r['post']:.0f}, worse post takes {r['worse']:.2f}; end piece to the frame {rail_end()[0]:.0f}, leaf passes it by {rail_end()[1]:.0f}; folded to x {r['folded_x']:.0f}, y {r['folded_y']:.0f}, z {r['folded_z'][0]} to {r['folded_z'][1]}")
     for n, fn in (("FRONT", front), ("REAR", rear)):
         for w, N in (("one person, 2 kN", 2000), ("two people, 4 kN", 4000)): add(f"{n} {w}: {nums(fn(N))}")
     add("TREADS AND RAIL: " + nums(treads_and_rail()))
     for n, w in zip(("front", "frame's arms for it", "rear"), weights()): add(f"WEIGHT {n}: {sum(w.values()):.1f} kg"); L.extend(f"  {k}: {v:.1f}" for k, v in w.items())
     for n, q in (("front", F), ("rear", R)): t, arm = gravity(q); add(f"TURNING {n}: {moving(q):.1f} kg, most {max(abs(m) for _, m in t):.0f} Nm, bare hand at the lowest edge {max(abs(m) for _, m in t) / arm:.0f} N, in use {t[0][1]:.0f}, folded {t[-1][1]:.0f} Nm")
-    s = front_springs(); add("  front gas springs: " + (f"two of {s[0]:.0f} N, anchors y {s[1][0]}, z {s[1][1]}, crank {s[2]} at {s[3]} degrees, {s[4][0]:.0f} to {s[4][1]:.0f} between pins; hand {s[5]:.0f} N at most from -20 degrees to a hot day, {s[6]:.0f} Nm at least press it on its seats" if s else "NONE FOUND")); add("  rear coil springs: " + nums(rear_drop()))
+    s = front_springs(); add("  front gas springs: " + (f"two of {s[0]:.0f} N, anchors y {s[1][0]}, z {s[1][1]}, crank {s[2]} at {s[3]} degrees, {s[4][0]:.0f} to {s[4][1]:.0f} between pins; hand {s[5]:.0f} N at most from -20 degrees to a hot day, {s[6]:.0f} Nm at least press it on its seats; pushed from inside: {s[8] / (math.dist((F['first'] + 3 * F['go'] + F['deep'], F['tops'][-1]), F['pivot']) / 1e3):.0f} N to start, falls by itself after {F['spring']['drop_from']} degrees with {s[7]:.0f} Nm left at least, friction of 5 taken off" if s else "NONE FOUND")); add("  rear coil springs: " + nums(rear_drop()))
     if s: add(f"  one front spring empty, the other at -20 degrees: hand {one_spring_dead():.0f} N")
     for n, d in road().items(): add(f"ROAD {n}: {nums(d)}")
     return "\n".join(L) + "\n"
