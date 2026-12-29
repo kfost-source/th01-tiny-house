@@ -25,3 +25,7 @@ fine rear foot, plate of 6, hardest 2.6 of 3.1, mesh 13: plate 0.09 at x 4206, 7
 foot of 3.4 front, hardest 2.9, mesh 17: plate 0.09 at x 3298, 702; foam 0.70 at x 3298, 702; top 0.24 at x 3214, 818; bot 0.04 at x 3264, 768
 foot of 3.4 rear, plate of 6, hardest 2.9, mesh 13: plate 0.10 at x 4206, 718; foam 0.62 at x 4193, 706; top 0.26 at x 4193, 706; bot 0.02 at x 4218, 406
 foot of 3.4 front with all of plate 2, hardest 2.9, mesh 30: plate 0.05 at x 3288, 732; foam 0.66 at x 3288, 702; top 0.20 at x 3288, 702; bot 0.14 at x 3200, 762; firm 0.75 at x 2877, 408
+# with side wall 1's bolt, 0.17 kN at x 3,188, z 750
+rack's lower plate with tray rail and side wall 1, without the shoe, load down, mesh 14: plate 0.07 at x 3117, 677; foam 0.70 at x 3117, 690; top 0.33 at x 3117, 690; bot 0.03 at x 3094, 795
+rack's lower plate with tray rail and side wall 1, without the shoe, load up, mesh 14: plate 0.07 at x 3117, 703; foam 0.70 at x 3117, 690; top 0.33 at x 3117, 690; bot 0.02 at x 2857, 795
+fine rack's lower bolt with the front shoe in a small piece of wall, mesh 17: plate 0.09 at x 3116, 682; foam 0.80 at x 3277, 378; top 0.31 at x 3116, 698; bot 0.05 at x 2858, 795
