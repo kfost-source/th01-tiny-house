@@ -2,7 +2,15 @@
 
 2026-12-29, for the owner's decision. Floor plan 5, two batteries of 23.6 kWh together, five cities, weather of three years. CALCULATED and SIMULATED from ASSUMED yields and loads (`garden/own_power_food.py`); the plants are still to be grown. **The design stays as it is; this page only compares.**
 
-## The answer
+## Decided by the owner, 28 December 2026 (Pacific time)
+
+**Solar panels on the roof only.** The house is to be movable at once, with nothing to set up or pack away. So:
+
+- **Ways 2a, 2b, 3c, 4b and 4c are out,** and the work on ground panels ends. They stay below as the record of the comparison.
+- **What remains:** grow on a post (343 g a day, part garden 202, winter only 79). Away from a post one lit shelf of pea shoots, about 17 g, or the garden rests.
+- **The eight loose panels no longer have a use.** They stand in the parts list with 110 kg. Without them the likely weights add up to about 5,540 kg, 130 under the limit, and the middle estimate to about 5,629, 41 under (CALCULATED by subtraction from revision 31; the weight books are still to be run again). The 140 kg used further below included gear that the parts list leaves out.
+
+## The answer, as compared before that decision
 
 - **A useful harvest without a hookup needs panels on the ground.** On the six roof panels the best way found gives about 17 to 28 g a day for two people, a garnish. Four boards on the ground bring 71 g, eight 145 g. **Connecting any ground panel stays forbidden** until the points below are solved.
 - **Power savings alone bring the garden from 1 to 8 g a day.** They help the house much more: fewer days on a post.
