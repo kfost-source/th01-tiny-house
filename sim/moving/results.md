@@ -68,6 +68,6 @@ Made by `python sim/moving/day.py` from `day.yaml`. **On paper only.** Every min
 | [Hitching](7-hitching.md), every test | 20 | 35 | 60 | our guess |
 | **Both battery gas pipes folded, caught.** Tyres, wheel nuts | 6 | 10 | 16 | sim/service J14 |
 | Packing part 2 | 10 | 15 | 25 | our guess |
-| Chocks back in. [Battery on](18-starting-the-battery.md), chocks out, strapped | 7 | 12 | 20 | wiring plans: 4 to 5 minutes of filling before each half may start |
+| Chocks back in. [Battery on](18-starting-the-battery.md), chocks out, strapped | 7 | 12 | 20 | wiring, 2026-12-29: both halves fill together in about 3 minutes, 8 A, CALCULATED; minutes here kept from the older 4 to 5 for each half until the bench trial |
 | **House's own scale read, every box of [Before driving off](2-before-driving-off.md) ticked?** Else stay parked. Go | 3 | 5 | 10 | our guess |
 | Public scale, second check. Over a limit: stop there | 15 | 30 | 60 | our guess |

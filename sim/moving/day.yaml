@@ -26,7 +26,7 @@ leave:
   - {id: hitch, min: [20, 35, 60], needs: [bed], together: true, text: "[Hitching](7-hitching.md), every test"}
   - {id: tyres, min: [6, 10, 16], needs: [hitch], src: "sim/service J14", text: "**Both battery gas pipes folded, caught.** Tyres, wheel nuts"}
   - {id: part2, min: [10, 15, 25], needs: [hitch], text: "Packing part 2"}
-  - {id: start, min: [7, 12, 20], needs: [tyres, part2], src: "wiring plans: 4 to 5 minutes of filling before each half may start", text: "Chocks back in. [Battery on](18-starting-the-battery.md), chocks out, strapped"}
+  - {id: start, min: [7, 12, 20], needs: [tyres, part2], src: "wiring, 2026-12-29: both halves fill together in about 3 minutes, 8 A, CALCULATED; minutes here kept from the older 4 to 5 for each half until the bench trial", text: "Chocks back in. [Battery on](18-starting-the-battery.md), chocks out, strapped"}
   - {id: round, min: [3, 5, 10], needs: [start], text: "**House's own scale read, every box of [Before driving off](2-before-driving-off.md) ticked?** Else stay parked. Go"}
   - {id: scale, min: [15, 30, 60], needs: [round], text: "Public scale, second check. Over a limit: stop there"}
 road:       # ASSUMED: average speed with a limit of 55 mph; stop every 2 hours, 10 minutes with the garden pumps on (garden study) and 10 more for chocks and a look; wheel nuts after the first 50 miles
