@@ -28,7 +28,7 @@
 1. **A drain knob is open by itself? Then it was a frost drain.*** <!-- water -->
 2. Heater's breaker still off. Fill the tank, water breaker on. Valve before the heater stays shut until hot water is allowed.* <!-- water, SAF-34 -->
 3. Button RINSE ALL, for one minute, before any shower. **Still to be designed.** Hot water is forbidden anyway until its [trial at the tap](11-water.md).*† <!-- water, M-52 -->
-4. Cold water at every tap for a minute, flush the toilet. The heater's breaker stays off until hot water is allowed. <!-- water -->
+4. Cold water at every tap for a minute, into a bucket, window open; pour it outdoors. Flush the toilet once. The heater's breaker stays off until hot water is allowed. <!-- water -->
 
 ## After a frost drain: peroxide, two days
 

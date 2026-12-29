@@ -4,7 +4,7 @@
 
 ## After an alarm, a drive or a power loss
 
-Alarm for gas, smoke, carbon monoxide or fire outside, a gas fan that stands, the knob on Travel, both battery halves off, or a 24 V supply gone: the water lamp is kept dark. **No tap until that alarm is cleared as its card says and the water is reset. Then run each cold tap for a minute,** and use it as usual. Either half off alone counts the same. Unsure why the lamp is dark: treat it as failed, next list.* [Why](../routines/11-water.md) <!-- SAF-12, water, electrical -->
+Alarm for gas, smoke, carbon monoxide or fire outside, a gas fan that stands, the knob on Travel, both battery halves off, or a 24 V supply gone: the water lamp is kept dark. **No tap until that alarm is cleared as its card says and the water is reset. Then run each cold tap for a minute into a bucket, shower head low inside it, window open,** and use it as usual. Either half off alone counts the same. Unsure why the lamp is dark: treat it as failed, next list.* [Why](../routines/11-water.md) <!-- SAF-12, water, electrical -->
 
 ## Water that may be bad
 
