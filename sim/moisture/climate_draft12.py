@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Climate's sums after house draft 12: electric boxes and cables beside the indoor units, the foot's stud, the boot's open end, the lower tray's sump, bends of the refrigerant pipes, the rooms unit's funnel.
+"""Climate's sums after house draft 12, on the places of draft 13: electric boxes and cables beside the indoor units, the foot's stud, the boot's open end, the lower tray's sump, bends of the refrigerant pipes, the rooms unit's funnel.
 Report: reports/gate-3/climate-draft12.md. python sim/moisture/climate_draft12.py (2 seconds). CALCULATED from mostly ASSUMED inputs; nothing measured. mm, plan axes."""
 import math
 import sys
@@ -15,7 +15,8 @@ import tray_fit as TF  # noqa: E402
 
 load = lambda p: yaml.safe_load((ROOT / p).read_text(encoding="utf-8"))
 BOX, OUTDOOR = load("electronics/power/rear_boxes.yaml"), load("cad/route/outdoor_units.yaml")
-CHANGE = load("cad/route/climate_draft12.yaml")              # what this page asks CAD to draw
+CHANGE = load("cad/route/climate_draft12.yaml")              # what this page asked CAD to draw; house draft 13 draws it, its model reads this list itself
+DRAFT12 = dict(boot=dict(z=(325, 885), up_to=352, slide=20, collar=14), cord_start=(4843, 1880), rooms=[(4676, 600, 2100), (4838, 600, 2090), (4838, 640, 2020), (4838, 2179, 1996), (4838, 2179, 665), (4866, 2312, 575), (4915, 2312, 500), (4949, 2312, 500)])      # the older drawing, kept to show why it changed
 
 # 1. boxes and cables -------------------------------------------------------------------------------------------------
 SPARK = dict(kva_one_phase=6.89, opening_mm=3.70)           # R-454B, IEC 60335-2-40 clauses 22.116 b and c as tabled by the Austrian trade chamber, for 230 V one phase: SOURCED, read through a summary
@@ -46,8 +47,8 @@ def foot(up=1060., side=690., down=1400.):
 
 
 def stack():
-    """z over the post's top: tip of stud and the room under the housing for the nut to come off."""
-    j, f = OUTDOOR["joint"], OUTDOOR["unit"]["foot"]; g = CHANGE["foot"]; low = 2 * (j["rubber"] - g["squeeze"]) + f["t"] + j["washer"]; tip = low + g["under_nut"] + j["nut"] + g["stud_over_nut"]; housing = j["rubber"] - g["squeeze"] + f["high"]
+    """Rubber as house draft 13 draws it, already squeezed. z over the post's top: tip of stud and the room under the housing for the nut to come off."""
+    j, f = OUTDOOR["joint"], OUTDOOR["unit"]["foot"]; g = CHANGE["foot"]; low = 2 * j["rubber"] + f["t"] + j["washer"]; tip = low + g["under_nut"] + j["nut"] + g["stud_over_nut"]; housing = j["rubber"] + f["high"]
     return dict(tip=tip, housing=housing, free=housing - tip, spare_over_the_nut=housing - tip - j["nut"])
 
 
@@ -65,15 +66,15 @@ def tray_at_spout(out, h):
 def boot(kind, out=-5., h=25., draught=0., tail=True):
     """Upper tray's drain from its open end (z 298) to the sheet (924), C: a rod along z in 1 mm cells, warmed by the thin cable and at its upper end by the tray, cooled through foam or bare. Water brings nothing.
     draught: m/s of outdoor air inside the open pipe, + rises, - falls; it takes heat from the wall and warms on its way (laminar, with the entrance's higher figure).
-    kind: "drawn" as in house draft 12; "first" as this page had it before the second reader; "new". tail: False for a dead cable."""
-    b, c = OUTDOOR["boot"], CHANGE["boot"]; top = OUTDOOR["levels"][1] + OUTDOOR["tray"]["under"] - 1; z = np.arange(b["to"], top, 1.) + .5; N = z.size; half = b["side"] / 2 * 1.08; s = b["sleeve"]      # square boot as a round one
-    if kind == "drawn": warm, foam, metal, collar = (s["up_to"] + s["slide"] + 2, top), (z > b["z"][0]) & ((z < b["z"][1]) | (z > OUTDOOR["levels"][1])), 0, top - b["collar"]
-    else: warm, foam, metal, collar = (c["cable"]["z"] if kind == "new" else [c["cable"]["z"][0], 870]), z > c["z"][0], c["sleeve"]["to"], c["collar_to"] if kind == "new" else top - b["collar"]
-    low = z < (metal or s["up_to"]); r = np.where(low, 18., 16.); kA = .4 * math.pi * 28.5e-3 * 3.5e-3 * np.ones(N)
+    kind: "draft 12" as that one had it; "first" as this page had it before the second reader; "new" as house draft 13 draws it. tail: False for a dead cable."""
+    b, c, o = OUTDOOR["boot"], CHANGE["boot"], DRAFT12["boot"]; end_z = c["sleeve"]["from"]; top = OUTDOOR["levels"][1] + OUTDOOR["tray"]["under"] - 1; z = np.arange(end_z, top, 1.) + .5; N = z.size; half = b["side"] / 2 * 1.08      # square boot as a round one
+    if kind == "draft 12": warm, foam, metal, collar = (o["up_to"] + o["slide"] + 2, top), (z > o["z"][0]) & ((z < o["z"][1]) | (z > OUTDOOR["levels"][1])), 0, top - o["collar"]
+    else: warm, foam, metal, collar = (c["cable"]["z"] if kind == "new" else [c["cable"]["z"][0], 870]), z > c["z"][0], c["sleeve"]["to"], c["collar_to"] if kind == "new" else top - o["collar"]
+    low = z < (metal or o["up_to"]); r = np.where(low, 18., 16.); kA = .4 * math.pi * 28.5e-3 * 3.5e-3 * np.ones(N)
     if metal: r = np.where(z < metal, 17.5, r)
     kA = kA + np.where(z > collar, 160 * math.pi * 24.6e-3 * .6e-3, 0)
     loss = np.where(foam, 1 / (np.log(half / r) / (2 * math.pi * .035) + 1 / (h * 2 * math.pi * half / 1000)), h * 2 * math.pi * r / 1000); q = np.where((z > warm[0]) & (z < warm[1]), TF.TAIL_W, 0.)
-    if kind != "drawn": a, b_ = c["turns"]["z"]; on = (z > a) & (z < b_); q = q + on * TF.TAIL_W * c["turns"]["n"] * 2 * math.pi * c["cable_middle"] / 1000 / (on.sum() / 1000)
+    if kind != "draft 12": a, b_ = c["turns"]["z"]; on = (z > a) & (z < b_); q = q + on * TF.TAIL_W * c["turns"]["n"] * 2 * math.pi * c["cable_middle"] / 1000 / (on.sum() / 1000)
     if kind == "new": q = np.where((z > c["slot"]["z"][0]) & (z < c["slot"]["z"][1]), 0., q)
     q = q * tail; dz = 1e-3; n_s = int((z < metal).sum()); loss_s, q_s = loss[:n_s].copy(), q[:n_s].copy()      # the loose sleeve is a body of its own: cable and foam touch it, a ring of still air parts it from the pipe
     if n_s: loss, q = np.where(z < metal, 0., loss), np.where(z < metal, 0., q)
@@ -87,7 +88,7 @@ def boot(kind, out=-5., h=25., draught=0., tail=True):
         e = 1 - np.exp(-hb / cap); d[order] += cap * e; keep = np.concatenate([[1.], np.cumprod(1 - e)])      # air arrives at a cell with what the cells before gave it
         for n in range(1, N): j = np.arange(n); A[order[n], order[j]] -= cap * e[n] * e[j] * keep[n] / keep[j + 1]
     A[np.arange(N), np.arange(N)] += d; t = out + np.linalg.solve(A, rhs); up = z > 700
-    return dict(z=z, t=t, tip=t[0], coldest=t.min(), lower=t[~up].min(), upper=t[up].min(), upper_at=float(z[up][t[up].argmin()]), bare=int((~foam).sum()), unheated=warm[0] - b["to"])
+    return dict(z=z, t=t, tip=t[0], coldest=t.min(), lower=t[~up].min(), upper=t[up].min(), upper_at=float(z[up][t[up].argmin()]), bare=int((~foam).sum()), unheated=warm[0] - end_z)
 
 
 def chimney(warm=10., high=.6):
@@ -146,7 +147,7 @@ def pipes():
     for w, q in CHANGE["ways"].items():
         if w == "coil": out[w] = dict(length=(1.5 * math.pi * q["radius"] + 2 * q["straight"]) / 1000, to_door=q["middle"][0] - q["straight"] - q["radius"] - 14 - 9.52 / 2 - 9 - BOX["house"]["door_y"][1]); continue
         p = q["points"]; out[w] = dict(bends=[round(a) for a in turns(p)], liquid=[round(v) for v in legs(w, -1)], gas=[round(v) for v in legs(w, 1)], length=sum(math.dist(a, b) for a, b in zip(p, p[1:])) / 1000)
-    p = [tuple(q) for q in OUTDOOR["pipes"]["rooms"]]; a = turns(p); out["with bends of 100, rooms as drawn"] = min(math.dist(p[i + 1], p[i + 2]) - 100 * (math.tan(math.radians(a[i]) / 2) + math.tan(math.radians(a[i + 1]) / 2)) for i in range(len(a) - 1))
+    p = [tuple(q) for q in DRAFT12["rooms"]]; a = turns(p); out["with bends of 100, rooms as in draft 12"] = min(math.dist(p[i + 1], p[i + 2]) - 100 * (math.tan(math.radians(a[i]) / 2) + math.tan(math.radians(a[i + 1]) / 2)) for i in range(len(a) - 1))
     return out
 
 
@@ -172,12 +173,12 @@ if __name__ == "__main__":
     r = lambda d: {k: ([round(float(x), 2) for x in v] if isinstance(v, (list, tuple)) else round(float(v), 2) if isinstance(v, (int, float, np.floating)) else v) for k, v in d.items()}
     print("boxes", r(boxes())); print("tray's air, L/s", r(gap_loss())); print("foot", r(foot())); print("over the post", r(stack()))
     for h, out in ((12., -5.), (25., -3.), (12., -8.4)):
-        for k in ("drawn", "first", "new"): print(f"upper tray's drain, {k}, {h:.0f} W/m2K, {out} C, tray at its spout {tray_at_spout(out, h):.1f}: " + "; ".join(f"{v:+.1f} m/s inside: lower end {q['lower']:.1f}, upper part {q['upper']:.1f} at z {q['upper_at']:.0f}" for v in DRAUGHTS for q in [boot(k, out, h, v)]))
-    for h in (12., 25.): print(f"0 C held down to, {h:.0f} W/m2K, worst draught:", {k: [round(boot_limit(k, h, p), 1) for p in ("lower", "upper")] for k in ("drawn", "first", "new")})
+        for k in ("draft 12", "first", "new"): print(f"upper tray's drain, {k}, {h:.0f} W/m2K, {out} C, tray at its spout {tray_at_spout(out, h):.1f}: " + "; ".join(f"{v:+.1f} m/s inside: lower end {q['lower']:.1f}, upper part {q['upper']:.1f} at z {q['upper_at']:.0f}" for v in DRAUGHTS for q in [boot(k, out, h, v)]))
+    for h in (12., 25.): print(f"0 C held down to, {h:.0f} W/m2K, worst draught:", {k: [round(boot_limit(k, h, p), 1) for p in ("lower", "upper")] for k in ("draft 12", "first", "new")})
     print("new, tail dead, -5 C, 12 W/m2K, coldest of the upper part:", [round(float(boot("new", -5., 12., v, tail=False)["upper"]), 1) for v in DRAUGHTS])
     print("air that rises in the pipe by itself, 5 and 15 K warmer:", round(chimney(5), 2), round(chimney(15), 2), "m/s")
-    way = [tuple(p) for p in OUTDOOR["cord"]["lower"]]; new = [tuple(p) for p in CHANGE["cord_lower_start"]] + way[2:]
-    for n, c, touch in (("page", TF.CABLE["lower"], 0), ("drawn", way, 0), ("new", new, 60)):
+    way = [tuple(p) for p in OUTDOOR["cord"]["lower"]]; old = [DRAFT12["cord_start"]] + way[3:]
+    for n, c, touch in (("page", TF.CABLE["lower"], 0), ("draft 12", old, 0), ("draft 13", way, 60)):
         for out, air in ((-5., 12.), (-3., 25.)): q = sump(c, out, air); print(f"sump, {n}, {out:.0f} C, {air:.0f}: edge {q['edge']:.1f}, bottom {sump_bottom(q['mean'], touch, out, air):.1f}, coldest floor {q['floor']:.1f}, {q['m']:.2f} m, {q['watts']:.0f} W")
     for u, p in pipes().items(): print("pipes", u, p)
     print("feed tank's lid under a leak fan", r(lid())); print("funnel", funnel()); print("weight", weight())
