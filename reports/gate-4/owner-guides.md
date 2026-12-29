@@ -294,7 +294,7 @@ SAF-45's new sentence (provisional, shared numbers): **after any fire nobody tow
 | 10 and `sim/moving/day.yaml` | "garden tanks down to 12, 8, 5 L", "sink washed" | "forbidden today"; the minutes are kept for the later way outdoors |
 | 2, before driving off | tanks at 25 L | loops filled: stay parked |
 | 11 and card 4, frost without heat | garden tanks emptied by hand | only the waste tanks; the loops stay full and may freeze |
-| 14, 4, the dosing machine's cleaning and "new water" | tub emptied through the funnel | stopped, because the tub may hold garden water; **plumbing and dosing have to say whether the can's rule (pH 7 or more, rear tank) covers the tub** |
+| 14, 4, the dosing machine's cleaning and "new water" | tub emptied through the funnel | stopped, because the tub may hold garden water; settled the same night, next section: the tub follows the can, and both are forbidden in every drain |
 | Card 14 | acid in a drain | garden water in a drain: the same, everybody out (the guides' own strict reading) |
 | Guide 4, end of life | | loops: a water specialist takes that water |
 
@@ -314,7 +314,7 @@ After plumbing's page `../gate-3/garden-water-out.md` and the stricter SAF-46. *
 | --- | --- |
 | 17, 3, 14, label in for-engineers | the can's and the tub's water is forbidden in every drain and both dirty tanks, also at pH 7; soda and strip stay; later a hand pump into the port at the garden's front (planned) |
 | 9, 1, guide 1 | loops stay empty until their own way straight outdoors is built and tried |
-| Card 14, found from card 0 | new part "A drain gurgles, or it smells of sewer": tap off, everybody out of the bath; sewer smell, also one that fades: out of the house by steps 1 to 6; only gurgling: no water into any drain until a plumber has looked at the vents |
+| Card 14, found from card 0 | new part "A drain gurgles, or it smells of sewer": the same steps at once: everybody out, doors open, water off only if it is on the way, no stop at a window (SAF-46, FM-W57); afterwards no water into any drain until a plumber has looked at the vents |
 | Card 14, 7, page 15, guide 1 | nobody showers before the roof vents of both dirty tanks stand and are tried (FM-W57) |
 | 1, 3, card 3, guide 1 | outside hoses and emptying a tank: only with the shore plug out |
 
@@ -325,3 +325,5 @@ After plumbing's page `../gate-3/garden-water-out.md` and the stricter SAF-46. *
 **A separate reader (Claude, a second program run, no person): eight findings, worked in, read by their author only.** The worst: frost draining and emptying the tanks with the shore plug still in; weekly pages that still ran the dosing machine.
 
 **Open:** draining in frost with the plug out also ends the heat, so it is the last job before leaving. An unused shower pipe now stands still (germs): water has to say whether it is shut off. An electrician decides on outside work on the house's own power.
+
+**Second round, from the shared numbers thread's reader:** page 12 now says 12 A for each half, 14 and 10 only later and by the program (DEC-096), and forbids setting amperes by hand. Page 8 names the newest packing list (421 kg, `loading-plan.md`) at its top and says that the house's weight holds only with the crates' things and both chairs in the truck; its own lines are the older list with the front steps, whose heights and small parts were shortened. Pages 19, 21 and 23 name DEC-097 as the design that replaces the old flights.
