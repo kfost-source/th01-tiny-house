@@ -31,7 +31,7 @@ CALCULATED by the shell study, reviewed there, passed on by the coordinator on 2
 
 | Case | Wet or unknown, real / forecast | Firm and dry, real / forecast |
 | --- | --- | --- |
-| Front legs and wheels only | 10 / **3** | 13.5 / **6** |
+| Front legs and wheels only | 10 / **3** | 13 / **6** (13.5 until 2026-12-29: shell had left deep cold out; the forecast limit stays, with nothing to spare) |
 | Coupled, legs down (nobody sleeps so: fire) | 14 / 7 | 18 / 11 |
 | Two front straps only | 15 / 8 | 17 / 10 |
 | **Six straps, straight out** (last word, 06:04 UTC, CALCULATED, review still due: wet ground, empty house, air at -20 °C, one anchor gone or soft anchors) | 15 / **8** | no figure of its own / **8** |
