@@ -97,3 +97,21 @@ A second reader, not the author, compared the drawing with photos and the maker'
 | Five visible differences: nose too short, mirrors, rear side window, flat doors, wheels | redrawn |
 
 Still open from that list: joint to the truck's frame, rear axle rating, other ride heights, how the finished coupler grips the ball. The reader's points on looks were judged by eye again after the corrections, by the author only.
+
+## Next tasks
+
+Nothing here is needed for the house itself. In this order:
+
+1. **Draft 13.** Repeat the clearance check with it: `python cad/truck/fit.py HOUSE_FOLDER road`, then `yard`, then `yard low`, where HOUSE_FOLDER is the house's working folder in `_scratch/cad/` after its build. Done when the table above holds or is corrected.
+2. **House and truck in one file.** `python cad/truck/with_house.py th01-house-draft-v13`, once both files lie in `cad/blender` and `cad/freecad`.
+3. **Web demo.** Put in `cad/truck/web/th01-truck-concept.glb` with a visible line that today's R1T may not tow this house. Its position is explained at the top of `cad/truck/light.py`. It has not been seen inside the page yet.
+4. **When a truck with the needed ratings exists:** get its frame drawing and its tow, hitch, rear axle and combined ratings. Then design the joint of the beams to that frame, with bolts, welds and fatigue. Until then the mount is a picture, not a plan to build from.
+5. **The slide:** a motor on the screw, pins that lock by themselves, a sign in the cab, a speed lock in the yard place (DEC-100).
+6. **The house's coupler:** its lower end, latch and chains are not drawn. Check how it grips the ball once they are.
+7. **Ride height:** repeat the check at the truck's lowest and highest setting.
+
+**The maker's name** stays off the truck unless the owner says otherwise. `cad/truck/badges.py` draws it only with `--badges`, and such a build cannot be released.
+
+## Making the files again
+
+With the project's tools loaded: `python cad/truck/build_truck.py --release` (about 15 minutes, one build at a time), `python cad/truck/light.py cad/truck/web/th01-truck-concept.glb`, and `python cad/truck/look.py shots HOUSE.blend cad/truck/pictures` for the pictures. The clearance log behind the table is `cad/truck/fit_results.txt`.
