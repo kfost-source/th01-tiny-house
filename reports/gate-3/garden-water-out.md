@@ -7,7 +7,7 @@
 1. **The gas is hydrogen sulfide.** It comes from the old dirty water; the garden's sour water sets more of it free and pushes the tank's air out, a litre for each litre.
 2. **Worst on paper: about 2,200 ppm in the tank's air, about 5,500 if a loop also holds a whole bottle of acid.** 500 ppm fells a person within 5 minutes. With the roof vent blocked it comes up in the bath: 46 ppm once mixed, 115 with the bottle, undiluted at the drain itself. 100 ppm counts as danger at once.
 3. **FORBIDDEN from today: water from the garden's loops and from the dosing machine in any drain of the house** (shower, basin, toilet, kitchen sink, floor funnel), by pump, hose, can or bucket. SAF-46 carries it for the loops (`gate4/collect-after-126`); the dosing water is asked for. Pages that still order the old way are listed in section 8.
-4. **The cure: one way of its own through the sun wall to the place's sewer, for all garden and dosing water.** It meets no dirty tank anywhere. +3.35 kg on the house, +1.7 kg in the truck, 3 minutes of hands (2 to 7), 15 minutes of pumping (11 if the trial allows all pumps at once).
+4. **The cure: one way of its own through the sun wall to the place's sewer, for all garden and dosing water.** It meets no dirty tank anywhere. +3.35 kg on the house, +2.1 kg in the truck, 3 minutes of hands (2 to 7), 15 minutes of pumping (11 if the trial allows all pumps at once).
 5. **The dosing machine's rejected plant food and rinse water join it** (section 5). Soda and strip stay; the floor funnel into the rear tank goes.
 6. **The rule stays until that way is built and tried.** Until then the garden has no allowed way to let its water out, so a house with filled loops stays where it is.
 
@@ -59,23 +59,25 @@ CALCULATED for a closed tank at 25 °C, water and air in balance, which is the c
 2. **Three lines of 16 mm,** at z 500 over the tanks, each to a mouth of its own over a small funnel. The mouths hang in open air 8 mm over the funnel's edge and above the tanks' rims (z 490). So **no tank can siphon empty and a sick root stays in its loop.**
 3. **The funnel** (x 1,564 to 1,608, y 12 to 192, z 376 to 484), between the entrance cupboard and the sun tank: three walls between the mouths, a lid, a float 30 mm under the edge and a second contact above it, either stops all pumps by wire. **A pan below catches funnel, flap and wall joint and has a leak tape of its own,** since the garden's floor tray begins only at x 1,603. The funnel takes 11 L/min on paper with careful losses, 6 come.
 4. **The pipe:** 32 mm, from a soft flap in the funnel through the sun wall at x 1,586, z 392, 8 mm of fall. The pipe runs empty after use, so frost finds it dry. The flap keeps cold air, insects and sewer gas out.
-5. **Outside:** a lever coupling set back under a lid, flush with the wall, shut on the road. On the hose's own coupling stands a 10 mm air tube, open outdoors at z 520: it lets out the air that a belly in the hose would trap. The coupling's size fits neither the drinking water's thread nor the dirty tanks' hose. A hose of 5 m ends 50 mm over a funnel of 200 mm that stands on its foot in the place's sewer opening: **open air between sewer and house.** The last 2 L of a loop, and a jug, go into the same funnel.
+5. **Outside:** a lever coupling set back under a lid, flush with the wall, shut on the road. On the hose's own coupling stands a 10 mm air tube, open outdoors at z 520: it lets out the air that a belly in the hose would trap. The coupling's size fits neither the drinking water's thread nor the dirty tanks' hose. A hose of 5 m ends 50 mm over a funnel of 200 mm on one arm of a two-way piece in the place's sewer opening, with a flap against sewer gas; the dirty tanks' hose sits on the other arm: **open air between sewer and house.** The last 2 L of a loop, and a jug, go into the same funnel, while the shore plug is out.
 
 **What makes the wrong way impossible by its pipes, what an interlock stops, and what stays a rule:**
 
 | Wrong way | What stops it |
 | --- | --- |
 | Pumping into a dirty tank | **No pipe leads there.** Four lines, one funnel, one hole outward |
-| Pumping without the hose | Outward they get current only through a contact in the coupling, seen open just before. It proves the house end; **somebody looks at the far end** |
+| Pumping without the hose | Outward they get current only through two contacts in the coupling, shut when it is seated, of different make, each seen open since the last move. They prove the house end; **somebody looks at the far end** when the hose goes on |
 | A valve stuck outward while the plants are fed | Each loop's pump runs only with its valve's contact on the plants' side |
 | Funnel full or hose kinked | Two contacts in the funnel and the tape in the pan, each by wire; 20 minutes at most |
-| Dirty tank's hose used for it, or the other way round | The couplings differ; the garden's funnel fills the sewer opening while it stands there |
-| Dirty tanks emptied at the same time | Same opening, one hose at a time. **Order: garden first, while the dirty tanks are still shut; dirty tanks last,** as in garden's time table |
+| Dirty tank's hose used for it, or the other way round | The couplings differ at the house. At the sewer both end in one two-way piece, the garden's in open air over its funnel: **they meet nowhere aboard** |
+| Dirty tanks emptied at the same time | One at a time. **Order: garden first, while the dirty tanks are still shut; dirty tanks last,** as in garden's time table |
 | Acid in a loop | Under pH 5, or after an acid alarm, the button is dead (garden's rule) |
 | The machine's can, its tub, a loop with a dead pump | A hand pump whose hose ends in a coupling that **opens only in the port at the garden's front** |
 | **A bucket carried to the sink, the hose's end laid in through a door** | **Only the rule and a label at each drain: hardware leaves this open** |
 
 **The hose's end lies 3 m straight out from the sun wall,** so 3 m or more from every window there and from the rear door. The bath window, a way out, ends 426 mm forward of the hole: the hose stays rearward of it. A sewer opening closer than that, or farther than 5 m of hose, counts as no sewer. People stay upwind of an open sewer.
+
+**Shore power, found by wiring, 2026-12-29:** whoever stands on the soil and touches a plugged-in house can get up to 120 V through a broken site earth, and water in a hose counts as a wire (10 kΩ a metre, CALCULATED). **So both outside hoses go on before the plug goes into the post and come off after it is out. Nothing of the daily work happens outdoors:** button, port and cans are all inside. Touching an outside hose with the plug in stays forbidden; an electrician judges whether that can ever change.
 
 ## 5. The dosing machine's water, and the regular change
 
@@ -93,7 +95,7 @@ Unused soda even holds the gas back. Two things speak against that way all the s
 - **A line of its own** leads into the funnel by a closed tube down to z 440, under the loops' mouths, so nothing splashes back to the plants.
 - **The hand pump's stop is a valve in that line.** It is shut without power and opens by wire only with the hose on, funnel and pan dry and the loop pumps off.
 - **After every use 1 L of clean water.** About 0.1 L stays in the line, so what stays is clean.
-- **How much and how often (garden, SIMULATED):** 3.6 L on a normal day, 4.1 in July, with soda and rinse 5 to 6. The can stops at 9 L: **once a day,** about 6 minutes with hose on, pumping, rinse, hose off. After a power cut in a batch 16 to 26 L.
+- **How much and how often (garden, SIMULATED):** 3.6 L on a normal day, 4.1 in July, with soda and rinse 5 to 6. The can stops at 9 L: **once a day,** about 3 minutes with pumping and rinse; the outside hose stays on. After a power cut in a batch 16 to 26 L.
 - **Soda and strip stay as they are:** acid in the place's sewer makes the same gas there.
 - **The rear tank gains that room.** The floor funnel D9 goes. Garden writes the new text of DEC-057.
 
@@ -101,7 +103,7 @@ Unused soda even holds the gas back. Two things speak against that way all the s
 
 **Road width:** the house is 2,420 mm wide, 2,438 allowed. Lid and coupling lie flush in the wall and add nothing; hose and funnel come off for the road.
 
-**Frost:** funnel, lines and pipe run empty by themselves after each use, all but the sun wall's 137 mm lies in warm air, and the lid is shut without a hose. The hose is shaken out and kept dry. **Ice in the place's sewer opening counts as no sewer.** Trial in deep cold still to come.
+**Frost:** funnel, lines and pipe run empty by themselves after each use, all but the sun wall's 137 mm lies in warm air, and the flap stands behind the coupling. The hose stays on while parked and has to hang so that it falls all the way: supports under it, since a belly full of water freezes. **Ice in the place's sewer opening counts as no sewer.** Trial in deep cold still to come.
 
 ## 6. Where the water may go
 
@@ -110,7 +112,7 @@ It carries plant food: about 180 mg/L of nitrogen and 37 of phosphorus.
 - **Into the place's sewer or dump station,** after a look at the place's own rules.
 - **A septic tank only with the owner's yes.** EPA's sheet for hemp and cannabis growers names nitrate, nitrite and phosphate as the concern and asks its Region 8 growers for a permit ([EPA](https://www.epa.gov/system/files/documents/2025-01/marijuana-grow-and-production-facility-fact-sheet.pdf)). That is a business; a household's share is smaller, and the place decides.
 - **Forbidden: a storm drain, a stream, the bare ground of a campground.** In US national parks a vehicle may drain only into facilities made for it ([36 CFR 2.14](https://www.law.cornell.edu/cfr/text/36/2.14)).
-- **No sewer at the place:** cans of 20 L with a vented cap stand below the hole outdoors and take garden water, and dosing water at pH 7 or more, only. They are labelled so and hold nothing from a dirty tank. One loop at a time; pumping runs only while a person holds the button in the outside pocket, and stops at 13 L, a new can for each press, which leaves room for what stands in the hose. 84 L are seven cans, a loop change (33 L) three, on a cart to a dump station. The dosing machine's water goes the same way, about one can in two days. **No sewer and no free can: machine off, no acid.** **For a quick move without a sewer, the tanks stay full and the house stays.**
+- **No sewer at the place:** cans of 20 L, filled **indoors** by the same hand pump, straight from the loop's tank or the machine's can. The can's cap has the port's own coupling and a vent; a line marks 13 L. They are labelled for garden water and dosing water at pH 7 or more, only, and hold nothing from a dirty tank. A loop change (33 L) is three cans and about 8 minutes of pumping, 84 L would be seven. The dosing machine fills about one in two days. Then on a cart to a dump station. **No sewer and no free can: machine off, no acid.** **For a quick move without a sewer, the tanks stay full and the house stays.**
 
 ## 7. Weight and minutes
 
@@ -120,20 +122,21 @@ It carries plant food: about 180 mg/L of nitrogen and 37 of phosphorus.
 | Funnel, float, lid 0.2; wall pipe, sleeve, flap 0.2; coupling, contact, outside lid 0.25; pan and tape 0.1 | 0.75 | |
 | Level sensors and button (garden's 0.2) | 0.2 | |
 | Hand pump with hose 0.9, its line and port 0.2, valve 0.3 | 1.4 | |
-| Hose of 5 m with air tube 1.3, funnel on its foot 0.4 | | 1.7 |
-| **Sum, ASSUMED** | **3.35, of it 1.95 more than garden's 1.4** | **1.7** |
+| Hose of 5 m with air tube 1.3, two-way piece with funnel 0.8 | | 2.1 |
+| **Sum, ASSUMED** | **3.35, of it 1.95 more than garden's 1.4** | **2.1** |
 
 | Minutes | Hands | Alone |
 | --- | --- | --- |
-| Hose on, funnel into the opening, look | 2 (1 to 4) | |
+| Once at a place, shore plug still out: hose on, two-way piece in, look | 2 (1 to 4) | |
 | Pumping: leaves alone, then sun wall and roots together, 6 L/min at most | | 15 |
-| Hose off, run out, lid shut | 1 (1 to 3) | |
+| Leaving, after the plug is out: hose off, run out, lid shut | 1 (1 to 3) | |
 
 The dirty tanks then have their full room for the household, and the shower stays free meanwhile.
 
 ## 8. Open
 
 - **Pages that still order an old way, to be mended by their owners before anybody follows them:** for the loops `garden/moving-day.md`, `garden/loop-hygiene.md`, `garden/food-safety.md`, `reports/gate-3/garden-draft12.md` (mended on `gate4/garden-water-outdoors`) and `handbook/routines/9-garden-on-the-road.md` (on `gate5/owner-guides-3`). **For the dosing machine's can and tub:** handbook page 17 and `handbook/routines/3-every-day.md`, `reports/gate-3/dosing-rejects.md`, DEC-057, the connection sheet ICD-02, the build guide's floor hole.
+- **After the two readers, by wiring's point:** hoses stay on, two-way piece at the sewer, cans filled indoors. Wiring is asked to read it.
 - **Garden says yes** (2026-12-29) to place, mouths, order, flow, valves and the port. Its wishes on cleaning, pump and splash are in.
 
 - **Shell** judges hole and outside pocket. **Wiring** draws coupling contact, float and end contacts as one chain by wire. **Garden** takes places and minutes over.
