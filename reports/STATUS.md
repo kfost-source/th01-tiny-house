@@ -116,7 +116,8 @@
 
 - **Five new pages, 44 in all:** hanging the steps at both doors, taking them off, living with them, testing an alarm, the water of an eye rinse. Hot water is forbidden on every page that names it, until the trial at the tap. No tap while the water lamp is kept dark, until the reset. One climate unit out has its own lines on card 3.
 - **Moving-day clock 40 minutes longer:** the steps have minutes of their own (ASSUMED). 100 miles with two people: ready at about 18:15, 23:05 if every step is slow. Arrive 6 hours before sunset. **The alarm tests come on top, 3 hours or more:** requirements has to say whether one listening time may cover several alarms.
-- **Packing page follows DEC-084;** rear axle counted, about 4,050 of 4,100 lb, heights provisional until measured on a real truck; new picture `sim/loading/truck-with-steps.svg`.
+- **Packing page follows DEC-084 and DEC-092 (2026-12-29):** 531 kg, rack 74.2 of 75 kg, at least 4,160 lb left on the truck's rear axle, heights provisional until measured on a real truck; new picture `sim/loading/truck-with-steps.svg`.
+- **Steps at both doors, with the stand (2026-12-29):** pages 19 and 23 give the order the trial will test. Nobody takes a flight off or hangs one before that. A separate reader's 15 findings are worked in or listed; the mends are read by their author only. Open: the rear handrail has no place while the crates stay at home; the clock leaves out the stand's minutes.
 - **One separate reader, 30 findings worked in or passed on, before the packing page changed; a second reader found 12 more in the mends and the packing page, worked in; those last mends are read by their author only.** Everything is still to be tried.
 - **Files:** `handbook/`, `sim/moving/`, `reports/gate-4/owner-guides.md` (last part: fifteen points for the owners of the designs), `reports/gate-4/moving-day.md`. Still to be copied to Kurt's computer.
 

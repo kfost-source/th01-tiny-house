@@ -21,7 +21,7 @@ def total(): return sum(v["kg"] for v in items().values())
 
 def draw():
     keep = L.P["truck_items"]; L.P["truck_items"] = items()
-    try: return L.draw_truck().replace("Nothing higher than 41 cm (16 in). DRAFT, never tried", "Provisional load with the front steps (DEC-084). DRAFT, trial still to come")
+    try: return L.draw_truck().replace("Nothing higher than 41 cm (16 in). DRAFT, never tried", "Provisional load with the front steps (DEC-084, DEC-092). DRAFT, trial still to come").replace('viewBox="0 0 1420 760"', f'viewBox="0 0 1420 {260 + 22 * len(L.P["truck_items"])}"')      # the list is longer than the bed
     finally: L.P["truck_items"] = keep
 
 
