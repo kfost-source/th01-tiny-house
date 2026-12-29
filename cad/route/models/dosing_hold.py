@@ -73,7 +73,7 @@ def small(add, al, ss):
     w, h, k = T["rail"]; a, b = T["rail_y"]; hy, hk = T["hook"]; top = z0 - FIT; low = top - h; cover = 172 + FIT; sy = T["screw_y"]; at = [Location((x, 0, 0)) for x in T["rail_x"]]; c = (-w / 2, w / 2); flat = (-8, 8)
     rail = box(c, (a, b), (low, top)) - box((-w / 2 + k, w / 2 - k), (a - 1, b + 1), (low + k, top + 1)) + box(c, (a, y0 - FIT), (low, cover + hk)) + box(c, (hy, y0 - FIT), (cover, cover + hk)) + box(c, (y0 - 1, y0 + 11), (z1 + FIT, cover + hk)) - rod(6.5, low - 1, low + 9, (0, sy), "z")
     add(2152, "Rail under the leak tray; its hook lies on the wheel cover and holds the tray's back edge down", rail.clean(), al, at)
-    add(2153, "Keeper over a rail's hook, glued to the wheel cover", box((-24, 24), (hy + 8, hy + 32), (cover, cover + hk + 2)) - box((-w / 2 - .3, w / 2 + .3), (0, 999), (cover - 1, cover + hk + FIT)), al, at)
+    add(2153, "Keeper over a rail's hook, glued to the wheel cover", box((-31, 31), (hy - .5, hy + 39.5), (cover, cover + hk + 2)) - box((-w / 2 - .3, w / 2 + .3), (0, 999), (cover - 1, cover + hk + FIT)), al, at)
     clip = z1 + FIT; add(2154, "Holder of the tray's front edge", (box(flat, (y1 - 8, sy + 9), (clip, clip + 2)) + box(flat, (y1 + FIT, y1 + 2), (z1 - 14, clip + 2)) - rod(6.5, clip - 1, clip + 3, (0, sy), "z")).clean(), al, at)
     tube = lambda u, v: rod(11, u, v, (0, sy), "z") - rod(6.5, u - 1, v + 1, (0, sy), "z")
     add(2155, "Spacer between rail and tray holder", tube(low + k + S["nut"][1] + FIT, clip - FIT), al, at); add(2156, "Spacer between tray holder and sheet", tube(clip + 2 + FIT, lip - FIT), al, at)
@@ -110,9 +110,16 @@ def small(add, al, ss):
     try: add(2171, "Second hose round the drain's upper part, ends over the leak tray", G.tube("_outer", G.D["bend"], [tuple(s0), B, tuple(last)]), pe)
     finally: del G.D["tubes"]["_outer"]
     ring = lambda r, r1, at, way, n: Plane(origin=at, z_dir=way) * (Cylinder(r, n, align=MID) - Pos(0, 0, -1) * Cylinder(r1, n + 2, align=MID)); r1 = own / 2 + FIT
-    add(2172, "Plug between drain and second hose, closes it above", ring(i / 2 - FIT, r1, s0, u, q["plug"]), ("FIN-QO-SEAL", "rubber")); way = last - Vector(*B); n = 6; at = last - way.normalized() * 12; P_ = Plane(origin=at, z_dir=way)
-    star = P_ * (Cylinder(i / 2 - FIT, n, align=MID) & (Cylinder(r1 + 1.2, n, align=MID) + Box(i + 2, 3, n, align=MID) + Box(3, i + 2, n, align=MID))) - P_ * Pos(0, 0, -1) * Cylinder(r1, n + 2, align=MID)
-    add(2173, "Star that keeps the second hose off the drain and lets water pass", star, ("FIN-QO-SEAL", "rubber"))
+    seal = ("FIN-QO-SEAL", "rubber"); lead = lambda end, way: ring(i / 2 - FIT, r1, end - way.normalized() * 12, way, 6) & Plane(origin=end - way.normalized() * 13, z_dir=way) * (Cylinder(r1 + 1.2, 8, align=MID) + Box(i + 2, 3, 8, align=MID) + Box(3, i + 2, 8, align=MID))
+    b = D["boot"]; ro, t = b["outlet"] / 2, b["wall"]; bx = b["x"]; way = u.normalized(); long = (s0 - Vector(*A)).length + b["over"]; run = lambda r, n: Plane(origin=A, z_dir=u) * Cylinder(r, n, align=MID); on = (A[1], A[2])
+    add(2172, "Boot over the machine's outlet, the elbow and the second hose's top", rod(2 * (ro + t), *bx, on, "x") + run(o / 2 + FIT + t, long) - rod(2 * ro, bx[0] + t, bx[1] + 1, on, "x") - run(o / 2 + FIT, long + 1), seal)
+    add(2173, "Star that keeps the upper second hose off the drain and lets water pass", lead(last, last - Vector(*B)), seal)
+    pts = dr[2][1]; a, b = Vector(*C), Vector(*pts[1]); s1 = Vector(*B) + (a - Vector(*B)) * ((q["low_x"] - B[0]) / (C[0] - B[0])) if q["low_x"] < C[0] else a + (b - a) * ((q["low_x"] - C[0]) / (b.X - C[0])); foot = Vector(b.X, b.Y, q["low_z"])
+    G.D["tubes"]["_outer"] = (o, i)
+    try: add(2174, "Second hose round the drain's lower part, open over the leak tray", G.tube("_outer", dr[2][0], [tuple(s1), tuple(b), tuple(foot)]), pe)
+    finally: del G.D["tubes"]["_outer"]
+    add(2175, "Plug that closes the lower second hose over the coupling", ring(i / 2 - FIT, r1, foot, Vector(0, 0, 1), q["plug"]), seal); add(2176, "Star that keeps the lower second hose off the drain and lets water pass", lead(s1, s1 - b), seal)
+    q = D["bead"]; add(2177, "Bead of sealant on the wheel cover's edge beside the tray", box(q["x"], q["y"], (cover, cover + q["high"])), seal)
 
 
 def model(p):

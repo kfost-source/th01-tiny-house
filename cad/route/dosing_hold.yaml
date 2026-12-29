@@ -31,7 +31,9 @@ tray: {x: [3250, 4130], y: [257, 650], z: [146, 171], t: 1, rail_x: [3440, 3830]
 flap: {to_x: 3205, rise: 2.9}      # soft flap of the liner under the machine's outlets (they end at x 3,244): the tray cannot reach there, because it has to come out between the legs
 liner: 0.5          # polyethylene sheet that lies loose in the tray, folded up its walls, so that a scratch in the coating does not let acid reach the aluminium (asked by the garden)
 tape: {wide: 12, thick: 2, inset: 8}      # room for one length of leak tape on the liner: round the tray, off the walls, and once along its middle. Wiring chooses the tape and its circuit
-outer_hose: {tube: [25, 21], from: 0.05, to_x: 3345, plug: 15}      # second hose round the upper part of drain 3551, which hangs outside the tray; from: share of its first fall; closed above by a rubber plug, open over the tray
+outer_hose: {tube: [25, 21], from: 0.07, to_x: 3345, low_x: 3620, low_z: 134, plug: 12}      # second hoses round drain 3551 where it hangs outside the tray. Upper: from (share of its first fall) to to_x, open over the tray. Lower: from low_x, open over the tray, down to low_z over the coupling, closed there; a tear fills it and runs back into the tray
+boot: {outlet: 38.04, wall: 2, x: [3208, 3262], over: 18}      # rubber boot over the machine's outlet 9 (38 outside), the elbow and the upper hose's top; two hose clamps
+bead: {x: [3205, 3254.9], y: [246, 251.9], high: 5}      # sealant on the wheel cover's front edge where the tray does not reach; leads water along to the tray. Part of the bead agreed with the shell; set after the machine is in
 wall_plate: {size: [250, 340, 5], z: [190, 530], bush: {d: 13, long: 14, collar: [20, 2]}}      # size and height: shell's answer of 2026-12-28 for 1.5 kN on one screw with one open; along the house its middle is the screws'. Bush chosen
 screw: {M8: {head: [14, 4.6], nut: [15, 6.5]}, M6: {head: [10.5, 3.5], nut: [11.5, 5]}, wall: 20, floor: 20}      # button heads and nuts as round blocks; length under the head of the screws into wall and floor
 hand_total: 19.0
@@ -49,7 +51,7 @@ hand:                # the study's list of reports/gate-3/garden-dosing-base.md;
   - ["Screws, nuts and sleeves", 0, [GRW-DOS-214]]
   - [Leak tray with its two rails, 1.20, [GRW-DOS-215]]
   - [Liner and leak tape of the tray, 0, [GRW-DOS-2166, GRW-DOS-2167, GRW-DOS-2168]]
-  - [Second hose round the drain with plug and star, 0, [GRW-DOS-217]]
+  - ["Second hoses round the drain with boot, plug, stars and bead", 0, [GRW-DOS-217]]
   - [Bracket of the drain valve and sleeve on the return pipe, 0, [GRW-DOS-2161, GRW-DOS-2162, GRW-DOS-2163, GRW-DOS-2164, GRW-DOS-2165]]
 undrawn:
   - [Strips and shims on the tongues, 0.05, ASSUMED, [GRW-DOS-2103]]
