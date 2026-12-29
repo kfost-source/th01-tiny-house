@@ -6,6 +6,8 @@
 
 ## Interior
 
+> **Answered:** form E, glass-fibre flights that turn in over the sill at both doors ([quick-steps.md](https://github.com/kfost-source/th01-tiny-house/blob/gate2/plan-5-places/reports/gate-2/quick-steps.md), 60191639). It replaces the shapes in this brief; what each step has to show still counts.
+
 | | Front step | Rear step, second way out |
 | --- | --- | --- |
 | What | A step like the bought ones that folds up into the doorway, on insulating mounts, with a handrail on both sides that folds with it | Light folding treads of glass fibre on the guard bar, tipped up outside the shut glass door, grab rails on both sides |
